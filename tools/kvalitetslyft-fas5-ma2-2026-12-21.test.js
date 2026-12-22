@@ -1315,3 +1315,14 @@ test('andragradsfunktion_graf (2.06–2.239): avläsning i steg med rubriker', (
   for (const x of ['2.45', '2.143']) assert.match(id(x).s, /<span class="fig smal"><svg/, x);
   assert.doesNotMatch(id('2.141').spelDelar[1].s, /x\^2-3x-4|a=1/);
 });
+
+test('andragradsfunktion_graf (2.244–2.313): avläsning i steg, inga mallmeningar', () => {
+  for (const x of ['2.244', '2.258', '2.273', '2.304', '2.305', '2.306', '2.307', '2.308', '2.309', '2.310', '2.311', '2.312', '2.313']) {
+    const q = id(x);
+    assert.equal(q.omr, 'andragradsfunktion_graf', x);
+    assert.match(q.s, /facit-rubrik[^>]*>[^<]*\\\(/, x);
+    assert.doesNotMatch(q.s, /\\Rightarrow|aligned|[Aa]lltså| x-axeln| y-axeln|Läs därför av/, x);
+    for (const d of q.spelDelar || []) assert.match(d.s, /facit-rubrik/, x + d.etikett);
+  }
+  assert.match(id('2.308').ledtrad, /\\\(y\\\)-axeln/);
+});

@@ -1980,4 +1980,26 @@ Skissfigurerna i 2.45 och 2.143 står kvar, och inga prickar läggs till i avlä
 
 Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
 
-Nästa: `andragradsfunktion_graf` 2.244–2.313.
+Nästa: `andragradsfunktion_graf` 2.244–2.313, se nedan.
+
+## `andragradsfunktion_graf`, andra delen: 2.244–2.313
+
+Den här delen omfattar 13 uppgifter (`tools/bygg-fas5-ma2-andragradsfunktion-graf-b-2026-12-22.py`).
+
+Vad som var fel:
+- Facit var stycken.
+- Varje del började med samma mallmening: ”Ett nollställe är ett \(x\)-värde där \(y=0\). Läs därför av …”.
+- ”x-axeln” stod som vanlig text.
+- Det fanns ⇒-rader och aligned-block.
+- Svaren var skrivna med semikolon.
+
+Vad som ändrades:
+- Facit har nu steg som säger vad man läser av eller räknar, och en räkning per rad.
+- Avläsningarna är kontrollerade mot kurvornas pixelkoordinater. I 2.313 ger toppen på 76,4, axeln på 189,1 och 28,2 pixlar per enhet \(y=4\). Verktyget `graf.cjs` gav här fel skala, så avläsningen gjordes för hand.
+- Ledtråden i 2.308 har matematikläge.
+
+Svaren är oförändrade.
+
+Kontroller: KG 0 fel och inga för breda rader. Validatorn och hela Ma2-sviten är oförändrade.
+
+Nästa: `andragradsfunktion_graf` 2.506–2.759 och 6.03.
