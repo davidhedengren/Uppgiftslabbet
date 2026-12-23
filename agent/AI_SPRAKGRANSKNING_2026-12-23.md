@@ -82,6 +82,16 @@ i kapitlet håller sig under 240 tecken (`ai-speltrad-kortare-2026-12-01`).
 - Lämnat: labyrintdrillen i DFS (1.41–1.63, 1.87–1.90) ställer samma fyra frågor i olika labyrinter. Det är avsiktlig
   mängdträning, och sammanhangen skiljer sig.
 
+## Omgång 6: A*-labyrinter med kopierade sammanhang och h(n) i 0.64 (klar)
+
+- 26 A*-uppgifter hade samma inledning som en annan uppgift med en annan karta (”En robotdammsugare ska städa hallen.” tre
+  gånger, ”En hund springer genom en hinderbana.” tre gånger …). De senare kopiorna har egna sammanhang (gruvrobot,
+  sopbil, matbutik, bibliotek, ambulans, dykare, ekorre, traktor, färja, riddare, räv …), och orden i facit, ledtrådar och
+  alternativ följer med (”skattkistan” blir ”vraket”). `tools/sprak/ai_astar_sammanhang_2026-12-23.py`; 25 ledtrådar i
+  `ai_egna_ledtradar.py`.
+- 0.64 ”om h aldrig överskattar” är ”om h(n) aldrig överskattar” i fråga, facit och ledtråd.
+- Lämnat: hinkproblemen 0.45–0.48 har samma regeltext. Reglerna måste stå i varje uppgift, och hinkstorlekarna skiljer sig.
+
 ## Lägestabell
 
 | Område | Läst | Åtgärdat | Kvar |
@@ -93,4 +103,6 @@ i kapitlet håller sig under 240 tecken (`ai-speltrad-kortare-2026-12-01`).
 | Kö och stack | papper, delkort | 1.77–1.82, 1.120 | – |
 | BFS och DFS | papper | 1.49, 1.87, 1.100–1.103, 1.133 | – |
 | Prioritetsköer | papper | 2.72, 2.82, 2.88–2.91 | – |
+| A* (värden och sökning) | inledningar | 26 kopierade sammanhang | läsa frågor, facit och alternativ |
+| Sökproblem | papper | 0.64 | – |
 | Övriga områden | maskinell sökning | – | läsa papper, delkort, kommentarer och facit |
