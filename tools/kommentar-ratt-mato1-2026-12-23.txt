@@ -13,10 +13,10 @@
 2.502|\(-(x-2)^2\) är negativ på båda sidor om 2.
 2.516|\(f'(x)=3x(x+2)\) har nollställena 0 och \(-2\).
 3.303|Två sidor tar \(2x\) av stängslet, så sidan längs väggen är \(80-2x\).
-3.343|Fyra sträckor har längden \(x\) och två har längden \(y\).
+3.343|Fyra delar har längden \(x\) och två har längden \(y\).
 3.361|Derivatan går från plus till minus vid \(-1\) och från minus till plus vid 3.
 3.362|Derivatan byter tecken vid 1 men inte vid \(-2\), där faktorn är en kvadrat.
-3.385|Två sidor tar \(2x\) av stängslet, så sidan längs väggen är \(60-2x\).
+3.385|Två sidor tar \(2x\) av räcket, så sidan längs väggen är \(60-2x\).
 3.395|Den andra sidan är \(\dfrac{144}{x}\), och omkretsen har två sidor av varje slag.
 3.466/a|\(1{,}2^x\) är större än 1 på hela intervallet, som har längden 5.
 3.468|Intervallen är lika långa, och funktionsvärdena är störst i det första.

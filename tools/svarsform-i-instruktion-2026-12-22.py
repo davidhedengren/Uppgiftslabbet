@@ -88,7 +88,7 @@ KG = {
         '0.1200': BRÅK, '0.1210': BRÅK, '0.1212': BRÅK, '0.1201': BRÅK_ENKLAST, '0.1203': BRÅK_ENKLAST, '2.678': 'Svara med en formel.',
     },
     'uppgiftermatf1.js': {'2.701': 'Svara med sex decimaler.', '4.469': 'Svara med kvoten mellan felen.', '1.820': 'Svara med en mängd.', '1.821': 'Svara med en mängd.'},
-    'uppgiftermato1.js': {'2.648': r'Svara med ett uttryck i a.', '2.712': 'Svara med två decimaler.', '2.821': 'Svara i individer per år.',
+    'uppgiftermato1.js': {'2.648': r'Svara med ett uttryck i a.', '2.712': 'Svara med två decimaler.',
                           '3.1600': 'Svara i areaenheter.'},
 }
 # Delkort som saknade kortets instruktion i Kunskapsgymmet: fil → [{id: (etiketter, text)}]

@@ -87,7 +87,7 @@ test('nivå 3–5 stämmer', () => {
   const f = (x) => 5 * x + 20 / x, xs = Array.from({ length: 9000 }, (_, i) => 0.1 + i / 1000).map(f);
   nara(Q('2.1913').rättSvar, Math.min(...xs), 1e-5);
   const aa = Q('2.1914').rättSvar; noll((x) => aa * Math.sqrt(x) + 2 * x, [4]);
-  const L = (x) => 2 * x + 200 / x; nara(Q('2.1915').rättSvar, Math.min(...Array.from({ length: 5000 }, (_, i) => L(1 + i / 100))), 1e-3);
+  const L = (x) => 2 * x + 392 / x; nara(Q('2.1915').rättSvar, Math.min(...Array.from({ length: 5000 }, (_, i) => L(1 + i / 100))), 1e-3);
   const [x0, y0] = Q('2.1916').rättSvar; nara(d((x) => x ** -2, x0), 16, 1e-4); nara(y0, x0 ** -2);
   const n = Q('2.1917').rättSvar; nara(n * 4 ** (n - 1), 1.75 * 4 ** n, 1e-6);
   for (const t of [0.5, 2, 9]) { const k = d((x) => 7 / x, t), m = 7 / t - k * t; nara(0.5 * (-m / k) * m, Q('2.1918').rättSvar, 1e-4); }

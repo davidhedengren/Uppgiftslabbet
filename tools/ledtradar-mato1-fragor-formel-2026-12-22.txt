@@ -2578,10 +2578,10 @@
 ? Hur lång är den andra sidan om den ena är \(x\)? Var är omkretsens derivata noll?
 
 ## 3.343
-? Hur många stängselsträckor har längden \(x\), och hur många har längden \(y\)?
+? Hur många av listens delar har längden \(x\), och hur många har längden \(y\)?
 
 ## 3.345
-? Hur mycket stängsel blir kvar till sidan längs väggen om de korta sidorna är \(x\)?
+? Hur mycket staket blir kvar till sidan längs väggen om de korta sidorna är \(x\)?
 
 ## 3.346
 ? Hur många stängselsträckor går ut från väggen? Hur mycket stängsel blir kvar?
@@ -2713,7 +2713,7 @@
 ? Hur skriver du arean som en funktion av \(x\)? För vilket \(x\) är den störst?
 
 ## 3.885
-? Hur mycket stängsel blir kvar till sidan längs väggen om de andra två är \(x\)?
+? Hur mycket sarg blir kvar till sidan längs väggen om de andra två är \(x\)?
 
 ## 3.911
 ? Hur mycket stängsel blir kvar till sidan längs väggen om de andra två är \(x\)?
@@ -2743,7 +2743,7 @@
 ? Hur stor är intäkten för \(x\) kilo? Hur får du vinsten av den och kostnaden?
 
 ## 3.1065
-? Hur lång är sidan längs väggen om de andra två är \(x\)? Vad är arean när \(A'(x)=0\)?
+? Hur lång är sidan längs stranden om de andra två är \(x\)? Vad är arean när \(A'(x)=0\)?
 
 ## 3.1076
 ? Vad blir kostnaden per affisch för var och en av de fyra storlekarna?

@@ -1,5 +1,5 @@
 'use strict';
-const{test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../uppgifter.js'),'utf8'),c);const q=id=>c.window.BANK.find(x=>x.id===id),L=Math.log(2),yr=3.156e7,day=86400,u=1.6605e-27,e=1.602e-19;
+const{test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../uppgifter.js'),'utf8'),c);require('./grundenheter.js')(c.window.BANK,'fy1');const q=id=>c.window.BANK.find(x=>x.id===id),L=Math.log(2),yr=3.156e7,day=86400,u=1.6605e-27,e=1.602e-19;
 const near=(a,b,id)=>{if(b===null)return;if(Array.isArray(b)){assert.ok(Array.isArray(a),id);assert.equal(a.length,b.length,id);b.forEach((v,i)=>near(a[i],v,id));return;}assert.equal(typeof a,'number',id);assert.ok(Math.abs(a-b)<=Math.abs(b)*1e-10+1e-30,id+': '+a+' / '+b);};
 const isotope=(H,w,m,energy,atom,T)=>H/w*m/(energy*1e6*e*yr)/(L/T)*atom*u;
 const mass=(A,T,atom)=>A*T/L*atom*u;

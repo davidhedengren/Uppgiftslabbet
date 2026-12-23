@@ -93,7 +93,7 @@ test('Kort med ändrade kraftlägen visar egna förutsättningar och använder i
  for(const[id,i]of [['4.31',2],['4.31',3],['4.53',3],['4.88',3],['4.206',2],['4.237',3]])assert.doesNotMatch(q(id).spelDelar[i].t,/<svg/);
  assert.match(q('4.93').spelDelar[3].t,/900 m\/s/);assert.match(q('4.653').spelDelar[3].t,/5,0° och konstant fart/);
  for(const i of [1,2])assert.doesNotMatch(q('4.569').spelDelar[i].t,/säcken/i);
- assert.match(q('4.53').spelDelar[2].t,/39,108 N/);assert.equal(q('4.5').spelDelar[0].traningsniva,1);
+ assert.match(q('4.53').spelDelar[2].t,/39,11 N/);assert.equal(q('4.5').spelDelar[0].traningsniva,1);
  assert.doesNotMatch(q('4.5').spelDelar[0].t,/\\\\\(/);assert.match(q('4.568').t,/Båda snördelarna är horisontella/);
  for(const id of ['4.662','4.667']){assert.match(q(id).s,/s_1=|v\^2=/);assert.match(q(id).s,/s_2=|s_\{\\text\{broms\}\}=/);}
 });

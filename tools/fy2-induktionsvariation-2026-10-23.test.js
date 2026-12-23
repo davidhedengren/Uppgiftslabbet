@@ -32,7 +32,7 @@ test('Diagrammens koordinater följer mätdata och tidsintervall',()=>{
 test('Aktiv stavlängd, slingans passage och vinkel är skalenliga',()=>{
  const q=get('3.523');assert.match(q.t,/<rect x="135" y="45" width="285" height="83"/);assert.match(q.t,/M285 60L285 230/);near((45+83-60)/(230-60),12/30);
  const loop=get('3.531');assert.match(loop.t,/<rect x="45" y="95" width="85" height="85"/);assert.match(loop.t,/<rect x="160" y="55" width="255"/);near(255/85,.6/.2);
- for(const id of ['3.421','3.438']){const q=get(id);assert.match(q.t,/vinkelrät mot rörelseriktningen/);const a=Math.atan2(200-100,273.205-100)*180/Math.PI;assert.ok(Math.abs(a-30)<.0001);assert.match(q.t,/Staven ses från ena änden/);}
+ for(const id of ['3.421','3.438']){const q=get(id);assert.match(q.t,/vinkelrät mot (?:både fältet och )?rörelseriktningen/);const a=Math.atan2(200-100,273.205-100)*180/Math.PI;assert.ok(Math.abs(a-30)<.0001);assert.match(q.t,/(?:Staven|Ledaren) ses från ena änden/);}
 });
 test('Äldre formelhjälp och kryssprodukt återinförs inte',()=>{
  for(const id of changed){const q=get(id);assert.doesNotMatch(q.t,/Inducerad spänning i en rak ledare:/,id);assert.equal(q.miniräknare,true);assert.equal(q.geogebra,false);}

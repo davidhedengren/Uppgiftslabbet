@@ -58,7 +58,7 @@ test('talsvaren räknas om', () => {
   assert.deepEqual(Q('3.1450').rättSvar, [2, -16]); assert.equal(Q('3.1450').svarsstruktur, 'ordnad');
   lika('3.1451', 2); lika('3.1453', 8); lika('3.1454', 10); lika('3.1455', 8 + 10);
   lika('3.1456', 11 - 18); lika('3.1457', -D((t) => 15 + 10 * t - 5 * t * t, 3));
-  lika('3.1458', 10 * 20); lika('3.1459', 2.5 * 5 / 2); lika('3.1460', 75);
+  lika('3.1458', 14 * 28); lika('3.1459', 2.5 * 5 / 2); lika('3.1460', 75);
   lika('3.1461', -2); lika('3.1462', 4); lika('3.1463', 20 + 4 + 4); lika('3.1464', 2 * 3 * (27 - 9));
   // största värden kontrolleras numeriskt
   const max = (f, a, b) => { let m = -Infinity; for (let x = a; x <= b; x += 0.001) m = Math.max(m, f(x)); return m; };

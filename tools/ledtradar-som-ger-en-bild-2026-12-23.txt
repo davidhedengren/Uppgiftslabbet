@@ -47,7 +47,7 @@
 5.703 Hur stor rörelseenergi har 1 kg vid farten 400 m/s?
 5.884 Lyftarbetet är lika med ökningen av lägesenergin. Hur många joule krävs för varje meter?
 6.2a Hur stor är tyngdkraften på varje kilogram?
-6.17c Hur stor massa ska kraften 12,737 N accelerera?
+6.17c Hur stor massa ska kraften 12,74 N accelerera?
 6.51c Hur stor är tyngdkraften på ett kilogram?
 6.55a Hur stor är tyngdkraften på varje kilogram av elefanten?
 6.98b Hur stor är tyngdkraften på ett kilogram? Är 24 N mer eller mindre än så?

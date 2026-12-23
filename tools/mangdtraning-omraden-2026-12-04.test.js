@@ -280,9 +280,9 @@ test('Fy2 relativistisk_energi: 6.358–6.365, svaren godtas med vanliga tabellv
   ok('6.365', 2);
 });
 
-const FY1 = bank('uppgifter.js', 'BANK');
+const FY1 = require('./grundenheter.js')(bank('uppgifter.js', 'BANK'), 'fy1');
 const qn = (id) => FY1.find((x) => x.id === id);
-const FY2V = bank('uppgifter2.js', 'BANK2');
+const FY2V = require('./grundenheter.js')(bank('uppgifter2.js', 'BANK2'), 'fy2');
 
 test('Fy1 newton1: 4.1150–4.1159 räknas om från kraftjämvikten med g = 9,82 och tål g = 9,81', () => {
   for (let n = 1150; n <= 1159; n++) {

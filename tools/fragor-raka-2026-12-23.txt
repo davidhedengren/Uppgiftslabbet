@@ -1,0 +1,148 @@
+# fy1
+3.94 | Undersök om mätvärdena är förenliga med konstant acceleration. | Stämmer mätvärdena med konstant acceleration?
+3.167 | Undersök om värdena passar med start från stillastående och konstant acceleration. | Stämmer värdena med start från stillastående och konstant acceleration?
+3.199 | Bestäm hur mycket farten minskar per sekund. | Hur mycket minskar farten per sekund?
+3.200 | Bestäm hur mycket farten minskar per sekund. | Hur mycket minskar farten per sekund?
+4.111 | Bestäm hur stor kraft personen måste dra i handtaget med, och hur långt handtaget måste dras för att viktmagasinet ska lyftas 20 cm. | Hur stor kraft måste personen dra i handtaget med? Hur långt måste handtaget dras för att viktmagasinet ska lyftas 20 cm?
+6.4 | Bestäm hur långt kolven ligger under sitt ursprungliga läge. | Hur långt ligger kolven under sitt ursprungliga läge?
+6.35 | Bestäm hur mycket sänkets beräknade massa ändras om man bortser från betet. | Hur mycket ändras sänkets beräknade massa om man bortser från betet?
+6.90 | Bestäm hur stor vattenmassa som ska tas in för balans mellan lyftkraft och tyngdkraft. | Hur stor massa vatten ska tas in för att lyftkraften och tyngdkraften ska bli lika stora?
+6.116 | Bestäm hur mycket höjden under vattenytan ökar. | Hur mycket ökar höjden under vattenytan?
+6.128 | Förklara varför detta inte innebär att bubblans fart måste öka obegränsat. | Lyftkraften ökar hela vägen upp. Varför ökar inte bubblans fart hela tiden?
+6.129 | Bestäm gasmängden uttryckt som motsvarande volym vid 1,00 bar. | Hur stor volym skulle luften i tanken ha vid 1,00 bar?
+6.129 | Bestäm hur stor motsvarande volym vid 1,00 bar som kan tas ut innan tanktrycket har sjunkit till 1,00 bar. | Luft släpps ut tills trycket i tanken är 1,00 bar. Hur stor volym har den utsläppta luften vid 1,00 bar?
+6.133 | Bestäm kraftresultantens storlek på luckan. | Hur stor är den resulterande kraften på luckan?
+6.139 | Bestäm hur många procent av klossens volym som ligger under ytan i havsvattnet. | Hur många procent av klossens volym ligger under ytan i havsvattnet?
+6.140 | Bestäm hur stor andel av ett flytande isberg som ligger under vattenytan. | Hur stor andel av isberget ligger under vattenytan?
+6.140 | Vilket antagande gör att slutsatsen i b inte ska tolkas som en exakt beskrivning av verkliga hav? | Vilket antagande gör att slutsatsen om det flytande isberget inte stämmer exakt för verkliga hav?
+6.147 | Vilket påstående om temperatur är korrekt? Markera ett alternativ. | Vilket påstående om temperatur är korrekt?
+6.150 | Bestäm vattenytans höjd på andra sidan över gränsytans nivå. | Hur högt över gränsytan mellan vätskorna står vattnet på den andra sidan?
+6.165 | Omgivningstrycket antas förbli 1 040 mbar. | Lufttrycket utanför ändras inte.
+6.169 | öppnas när den utåtriktade kraftresultanten på ventilen är 10,0 N. | öppnas när den resulterande kraften på ventilen är 10,0 N utåt.
+6.170 | Bestäm den utåtriktade kraftresultanten på en av lådans sidor. | Hur stor är den resulterande kraften utåt på en av lådans sidor?
+6.172 | Bestäm den minsta uppåtriktade kraft som behövs för att övervinna tryckskillnaden. | Hur stor kraft uppåt på locket behövs minst för att övervinna tryckskillnaden?
+6.177 | följer den kombinerade gaslagen. | följer allmänna gaslagen.
+6.211 | Bestäm hur stor andel av luftmolekylerna som lämnar huset. | Hur stor andel av luftmolekylerna lämnar huset?
+6.213 | Bestäm hur stor andel av gasmängden som släpps ut. | Hur stor andel av luften släpps ut?
+6.220 | när gasen expanderar till 1,00 atm. Bestäm den slutliga gasmängden uttryckt som motsvarande volym vid 1,00 atm. | när gasen expanderar till 1,00 atm. Vilken volym får gasen då?
+6.220 | Bestäm den slutliga gasmängden uttryckt som motsvarande volym vid 1,00 atm. | Hur stor volym skulle all gas i behållaren ha vid 1,00 atm efter påfyllningen?
+6.220 | Bestäm hur stor gasvolym vid 1,00 atm som har tillförts. | Hur stor volym gas, räknat vid 1,00 atm, har fyllts på?
+6.238 | Bestäm vilken diameter lyftkolven behöver ha. | Vilken diameter behöver lyftkolven ha?
+6.240 | Bestäm hur långt bilen rör sig uppåt. | Hur långt rör sig bilen uppåt?
+7.7 | Bestäm hur mycket energi som tillförs innan isen börjar smälta. | Hur mycket energi tillförs innan isen börjar smälta?
+7.8 | Bestäm hur mycket energi en liter luft respektive en liter vatten avger. | Hur mycket energi avger en liter luft, och hur mycket avger en liter vatten?
+7.10 | Bestäm hur hög den måste vara för att ha samma värmekapacitet som 1,0 m³ vatten. | Hur hög måste den vara för att ha samma värmekapacitet som 1,0 m³ vatten?
+7.29 | Avgör om all is kan smälta. | Kan all is smälta?
+7.32 | Bestäm hur länge denna energi motsvarar en bortförd effekt på 40 W. | Hur länge räcker den energin när omgivningen för bort 40 W?
+7.39 | Avgör om det beräknade värdet på metallens specifika värmekapacitet då blir för högt eller för lågt. | Blir det beräknade värdet på metallens specifika värmekapacitet då för högt eller för lågt?
+7.44 | Bestäm hur många personer som tillsammans avger 2,0 kW. | Hur många personer avger tillsammans 2,0 kW?
+5.112 | En skidåkare glider med farten 14 m/s på plan mark och stannar efter 22 m. | En skidåkare bromsar på plan mark. Farten är 14 m/s från början, och skidåkaren stannar efter 22 m.
+5.118 | Hur stor är vagnarnas totala rörelsemängd före krocken? | Hur stor är vagnarnas totala rörelsemängd före kopplingen?
+5.118 | Vilken hastighet får vagnarna efter krocken? | Vilken hastighet får vagnarna efter kopplingen?
+5.118 | Hur mycket rörelseenergi förloras vid krocken? | Hur mycket minskar vagnarnas totala rörelseenergi vid kopplingen?
+5.122 | Vad menas med nyttig energi i just den givna verkningsgraden? | Vilken energi ökar när drönaren stiger? Hur stor del av batteriets energi går dit?
+5.111 | N·s | Ns
+5.829 | N·s | Ns
+6.147 | Negativa kelvintemperaturer används inte på den vanliga termodynamiska skalan. | Kelvinskalan börjar vid 0 K, så en temperatur i kelvin kan inte vara negativ.
+4.53 | 39,108 N | 39,11 N
+4.53 | 39{,}108 | 39{,}11
+5.95 | 3667,2 J mekanisk | 3667 J mekanisk
+5.95 | \frac{3667{,}2}{90} | \frac{3667}{90}
+5.95 | \approx40{,}75\ | \approx40{,}7\
+5.95 | 40,75 N. | 40,7 N.
+5.114 | 1914,9 W | 1915 W
+5.114 | \frac{1914{,}9}{0{,}70}\approx2735{,}57 | \frac{1915}{0{,}70}\approx2736
+5.224 | 1,4457 N | 1,446 N
+5.224 | 1{,}4457 | 1{,}446
+6.17 | 12,737 N | 12,74 N
+# fy2
+3.28 | Bestäm hur många varv protonen gör per sekund. | Hur många varv gör protonen per sekund?
+4.54 | Bestäm hur stor effekt varje kvadratmeter av solytan strålar ut. | Hur stor effekt strålar varje kvadratmeter av solytan ut?
+# ma1
+6.128 | Nästa månad ökar nettolönen 3 % och fasta utgifter 4 %. | Nästa månad ökar nettolönen med 3 % och de fasta utgifterna med 4 %.
+6.128 | Hur mycket måste den övriga konsumtionen <strong>minska minst</strong>, i procent, för att sparmålet ska nås? | Med hur många procent måste den övriga konsumtionen minst minska för att sparmålet ska nås?
+6.130 | En persons nettolön är 23 500 kr. Fasta utgifter är 13 200 kr. Personen vill spara minst 20 % av nettolönen. | Alva har nettolönen 23 500 kr och fasta utgifter på 13 200 kr. Hon vill spara minst 20 % av nettolönen.
+6.130 | Hur mycket måste den maximala övriga konsumtionen då minska jämfört med denna månad? | Hur mycket mindre kan då som mest gå till övrig konsumtion, jämfört med denna månad?
+6.136 | <p><em>Endast rimliga och motiverade skäl krävs.</em></p> | <p>Motivera varje skäl.</p>
+7.59 | Bestäm hur många liter röret rymmer. 1 m³ = 1 000 liter. | Hur många liter rymmer röret?
+# matf1
+3.191 | Bestäm hur snabbt arean ökar när radien är 4 cm. | Hur snabbt ökar arean när radien är 4 cm?
+3.193 | Bestäm hur snabbt vätskans volym ökar när djupet är 6 cm. | Hur snabbt ökar vätskans volym när djupet är 6 cm?
+3.306 | Bestäm hur snabbt hypotenusan förändras. | Hur snabbt förändras hypotenusan?
+3.306 | Bestäm hur snabbt triangelns area förändras. | Hur snabbt förändras triangelns area?
+4.521 | Bestäm vilken saltmängd som nås i längden och när tanken innehåller 15 kg salt. | Vilket värde närmar sig saltmängden i det långa loppet? När innehåller tanken 15 kg salt?
+4.59 | Bestäm hur mycket salt tanken innehåller som mest och när detta sker. | Hur mycket salt innehåller tanken som mest, och när sker det?
+# mato1
+1.141 | Bestäm hur mycket tiden minskar när hastigheten ökar från 72 till 90 km/h. | Hur mycket minskar tiden när hastigheten ökar från 72 till 90 km/h?
+1.271 | Bestäm när det andra abonnemanget blir billigare. | När blir det andra abonnemanget billigare?
+2.311 | Bestäm när hastigheten är noll under intervallet \(0\le t\le5\). | När är hastigheten noll i intervallet \(0\le t\le5\)?
+2.321 | Bestäm när tillväxthastigheten är 150 individer per år. | När är tillväxthastigheten 150 individer per år?
+3.36 | Bestäm hur mycket olja som totalt har fyllts på från \(t=0\) tills flödet upphör. | Hur mycket olja har totalt fyllts på från \(t=0\) tills flödet upphör?
+3.62 | Bestäm när avståndet mellan dem är störst då \(0\le t\le3\). | När är avståndet mellan dem störst då \(0\le t\le3\)?
+3.164 | Bestäm när bilen byter färdriktning. | När byter bilen färdriktning?
+3.266 | Bestäm när avståndet mellan åkarna är som störst under intervallet \(0\le t\le3\), och hur stort avståndet då är. | När är avståndet mellan åkarna som störst i intervallet \(0\le t\le3\), och hur stort är det då?
+3.331 | Bestäm hur långt vardera löparen har sprungit efter 6 s. | Hur långt har var och en av löparna sprungit efter 6 s?
+3.431 | Bestäm hur mycket vatten som tillförs under perioden. | Hur mycket vatten tillförs under perioden?
+3.492 | Bestäm hur många bilar som passerar under perioden. | Hur många bilar passerar under perioden?
+3.518 | Bestäm när effekten är störst och hur stor den är. | När är effekten störst, och hur stor är den då?
+3.542 | Bestäm hur mycket vatten som har tillförts under 6 minuter. | Hur mycket vatten har tillförts efter 6 minuter?
+3.546 | Bestäm hur mycket vätska som pumpas in under de första 15 minuterna. | Hur mycket vätska pumpas in under de första 15 minuterna?
+3.549 | Bestäm hur mycket värme som avges under de första 10 sekunderna. | Hur mycket värme avges under de första 10 sekunderna?
+3.550 | Bestäm hur många bilar modellen ger under de sex timmarna. | Hur många bilar ger modellen under de sex timmarna?
+3.604 | Bestäm hur mycket vatten som passerar innan flödet blir noll. | Hur mycket vatten passerar innan flödet blir noll?
+3.607 | Bestäm hur mycket värme som avges under de första 8 sekunderna. | Hur mycket värme avges under de första 8 sekunderna?
+3.608 | Bestäm hur många bilar modellen ger. | Hur många bilar ger modellen under de fem timmarna?
+3.609 | Bestäm när de har färdats lika långt igen och hur långt de då har sprungit. | När har de hunnit lika långt igen, och hur långt har de då sprungit?
+3.729 | Bestäm hur långt hon kan köra som längst innan bensinen tar slut enligt modellen. | Hur långt kan hon enligt modellen köra innan bensinen tar slut?
+3.777 | Bestäm hur många bakterier modellen ger efter 6 timmar. | Hur många bakterier ger modellen efter 6 timmar?
+2.795 | Beräkna hur mycket vätska som faktiskt försvinner mellan \(t=1\) och \(t=2\) enligt modellen. | Hur mycket vätska försvinner enligt modellen mellan \(t=1\) och \(t=2\)?
+1.1529 | Beräkna hur många följare per vecka kontot i genomsnitt fick mellan vecka 2 och vecka 8. | Hur många följare per vecka fick kontot i genomsnitt mellan vecka 2 och vecka 8?
+# mato2
+1.173 | Bestäm hur många radianer hjulet roterar på en sekund. | Hur många radianer roterar hjulet på en sekund?
+1.169 | Bestäm när djupet är 2,4 m första gången efter midnatt. | När är djupet 2,4 m första gången efter midnatt?
+1.265 | Bestäm hur lång tid ett varv tar. | Hur lång tid tar ett varv?
+1.311 | Bestäm hur snabbt avståndet förändras vid \(t=2\) s. | Hur snabbt förändras avståndet vid \(t=2\) s?
+1.709 | Bestäm hur långt rampen sträcker sig längs marken. | Hur långt sträcker sig rampen längs marken?
+2.20 | Bestäm var P ska placeras för att minimera kostnaden. | Var ska P placeras för att kostnaden ska bli så låg som möjligt?
+2.125 | Bestäm hur snabbt ballongens volym ökar vid detta ögonblick. | Hur snabbt ökar ballongens volym i det ögonblicket?
+2.179 | Bestäm hur snabbt mossfläckens area ökar när radien är 75 cm. | Hur snabbt ökar mossfläckens area när radien är 75 cm?
+2.180 | Bestäm hur snabbt radien ökar vid detta ögonblick. | Hur snabbt ökar radien i det ögonblicket?
+2.182 | Bestäm hur snabbt radien minskar vid detta ögonblick. | Hur snabbt minskar radien i det ögonblicket?
+2.183 | Bestäm hur snabbt kubens volym ökar när sidlängden är 8,0 cm. | Hur snabbt ökar kubens volym när sidlängden är 8,0 cm?
+2.184 | Bestäm hur snabbt sidlängden ökar vid samma ögonblick. | Hur snabbt ökar sidlängden i samma ögonblick?
+2.184 | Bestäm hur snabbt sidlängden ökar. | Hur snabbt ökar sidlängden?
+2.185 | Bestäm hur snabbt bassängens volym ökar när radien är 2,0 m. | Hur snabbt ökar bassängens volym när radien är 2,0 m?
+2.186 | Bestäm hur snabbt basradien ökar när \(r=0{,}80\) m. | Hur snabbt ökar basradien när \(r=0{,}80\) m?
+2.187 | Bestäm hur snabbt det avsökta området ökar. | Hur snabbt ökar det avsökta områdets area?
+2.187 | Bestäm hur snabbt det avsökta områdets area ökar när radien är 6,0 km. | Hur snabbt ökar det avsökta områdets area när radien är 6,0 km?
+2.188 | Bestäm hur snabbt radien ökar. | Hur snabbt ökar radien?
+2.188 | Bestäm hur snabbt arean innanför vågfronten ökar. | Hur snabbt ökar arean innanför vågfronten?
+2.188 | Bestäm hur snabbt arean innanför vågfronten ökar när radien är 4,0 m. | Hur snabbt ökar arean innanför vågfronten när radien är 4,0 m?
+2.206 | Bestäm hur snabbt arean ökar när radien är 5 m. | Hur snabbt ökar arean när radien är 5 m?
+2.211 | Bestäm hur snabbt volymen ökar när \(r=3\) cm. | Hur snabbt ökar volymen när \(r=3\) cm?
+2.212 | Bestäm hur snabbt radien ökar då. | Hur snabbt ökar radien då?
+2.223 | Bestäm hur snabbt cylinderns volym ökar när \(r=3\) cm. | Hur snabbt ökar cylinderns volym när \(r=3\) cm?
+2.231 | Bestäm hur snabbt radien ökar när radien är 2,0 m. | Hur snabbt ökar radien när den är 2,0 m?
+2.237 | Bestäm hur snabbt högens höjd ökar när höjden är 1,5 m. | Hur snabbt ökar högens höjd när den är 1,5 m?
+2.242 | Bestäm när koncentrationen är som störst. | När är koncentrationen som störst?
+2.250 | Bestäm hur snabbt kvadratens area ökar när diagonalen är 10 cm. | Hur snabbt ökar kvadratens area när diagonalen är 10 cm?
+2.259 | Bestäm hur snabbt omkretsen ökar när radien är 3,0 cm. | Hur snabbt ökar omkretsen när radien är 3,0 cm?
+2.273 | Bestäm när effekten är som störst och hur stor den då är. | När är effekten som störst, och hur stor är den då?
+3.244 | Beräkna hur mycket regn som faller totalt. | Hur mycket regn faller totalt?
+3.105 | Bestäm hur stor vattenvolym som passerar under de 12 minuterna. | Hur stor volym vatten passerar under de 12 minuterna?
+3.246 | Beräkna hur många fordon som passerar under perioden. | Hur många fordon passerar under perioden?
+3.121 | Bestäm hur mycket vatten som passerar under de första 16 minuterna. | Hur mycket vatten passerar under de första 16 minuterna?
+3.210 | Bestäm hur mycket energi panelen producerar under dessa 8 timmar. | Hur mycket energi producerar panelen under dessa 8 timmar?
+3.214 | Bestäm hur långt cyklisten färdas under de 12 sekunderna. | Hur långt cyklar cyklisten under de 12 sekunderna?
+3.221 | Bestäm hur många detaljer modellen anger att maskinen producerar under dessa 10 timmar. | Hur många detaljer producerar maskinen enligt modellen under dessa 10 timmar?
+3.535 | Bestäm när effekten är som störst. | När är effekten som störst?
+3.536 | Bestäm när halten är som störst och hur länge halten är större än 15 mg/l. | När är halten som störst? Hur länge är den större än 15 mg/l?
+3.538 | Bestäm hur snabbt vattennivån \(h\) stiger. | Hur snabbt stiger vattennivån \(h\)?
+3.539 | Bestäm hur snabbt temperaturen utanför flygplanet ändras. | Hur snabbt ändras temperaturen utanför flygplanet?
+3.540 | Bestäm hur snabbt temperaturen stiger i °F per minut. | Hur snabbt stiger temperaturen i °F per minut?
+3.541 | Bestäm hur snabbt vatten hälls i vasen då, det vill säga \(\dfrac{dV}{dt}\). | Hur snabbt hälls vatten i vasen då? Bestäm alltså \(\dfrac{dV}{dt}\).
+3.542 | Bestäm hur snabbt skuggans spets rör sig bort från stolpen. | Hur snabbt rör sig skuggans spets bort från stolpen?
+3.543 | Bestäm hur snabbt trycket ökar när \(V=4\) liter. | Hur snabbt ökar trycket när \(V=4\) liter?
+3.544 | Bestäm hur snabbt degens area ökar när diametern är 30 cm. | Hur snabbt ökar degens area när diametern är 30 cm?
+3.545 | Bestäm hur snabbt effekten ökar när spänningen är 10 V. | Hur snabbt ökar effekten när spänningen är 10 V?
+4.630 | Bestäm hur mycket populationen förändras totalt under de första 12 månaderna. | Hur mycket förändras populationen totalt under de första 12 månaderna?

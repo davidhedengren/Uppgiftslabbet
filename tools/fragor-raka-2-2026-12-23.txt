@@ -1,0 +1,29 @@
+# fy1
+4.232 | Bestäm hur stor kraft som totalt drar personen bakåt, och hur stort friktionstalet mellan skorna och golvet minst måste vara för att hon ska stå kvar. | Hur stor kraft drar totalt personen bakåt? Hur stort måste friktionstalet mellan skorna och golvet minst vara för att hon ska stå kvar?
+4.269 | Bestäm vilken massa som ska hängas i fjäder B för att den ska dras ut 12 cm, och hur långt samma vikt skulle dra ut fjäder A. | Hur stor massa ska hängas i fjäder B för att den ska dras ut 12 cm? Hur långt drar samma vikt ut fjäder A?
+6.175 | Bestäm gasens nya tryck. | Hur stort blir gasens tryck?
+6.175 | </strong> 0,333 MPa. | </strong> 333 kPa.
+# fy2
+1.42 | Bestäm vilka vinkelintervall som enbart kravet på landningszonen tillåter. | Vilka kastvinklar gör att bollen landar i zonen, om man bortser från hindret?
+1.42 | Bestäm vilka vinklar som gör att bollen passerar över hindret. | Vilka kastvinklar gör att bollen passerar över hindret?
+1.42 | Kombinera villkoren och ange hela det tillåtna intervallet för kastvinkeln. | För vilka kastvinklar klarar bollen både hindret och zonen?
+2.80 | Bestäm vilken temperatur mätningen motsvarar och bedöm om resultatet är fysiskt rimligt för ett vanligt klassrum. | Vilken temperatur motsvarar mätningen? Är den rimlig i ett vanligt klassrum?
+# ma1
+0.193 | Bestäm hur stort felet i summan högst kan vara och förklara varför. Ge ett exempel där det största felet uppstår. | Hur stort kan felet i summan högst bli? Förklara varför och ge ett exempel där det största felet uppstår.
+1.277 | Bestäm när alternativen är lika dyra och vilket som är billigast för alla andra tillåtna antal. Motivera. | För vilket antal enheter är alternativen lika dyra? Vilket är billigast för alla andra antal? Motivera.
+2.72 | Bestäm vilket värde som är fel och rätta det. | Vilket värde är fel, och vad ska det vara?
+6.141 | Bestäm när kalendrarna visar samma årtal enligt modellen. | När visar kalendrarna samma årtal enligt modellen?
+# mato1
+3.245 | Bestäm hur många maximi- respektive minimipunkter \(f\) har och i vilken ordning de kommer från vänster till höger. | Hur många maximi- och minimipunkter har \(f\), och i vilken ordning kommer de från vänster till höger?
+3.734 | Bestäm vilka värden hastigheten som Albins vikt ökar med kan anta under perioden. | Viktökningen per år varierar under perioden. Vilken är den minsta och vilken är den största ökningen per år?
+3.746 | Arean för en rektangulär rastgård kan beskrivas av | En rektangulär rastgård med bredden \(x\) meter har arean \(A(x)\) m², där
+3.746 | Bestäm med hjälp av derivata det värde på \(x\) som ger så stor area som möjligt. | Använd derivata och bestäm vilken bredd som ger störst area.
+3.746 | </strong> 4</p> | </strong> 4 m</p>
+4.14 | Bestäm hur många av varje produkt som bör tillverkas för maximal vinst och ange den maximala vinsten. | Hur många av varje produkt ska bageriet göra för att vinsten ska bli så stor som möjligt? Hur stor blir vinsten då?
+4.100 | Bestäm vilken modell som ger störst total utbetalning under de första 8 åren och förklara varför modellerna växer olika. | Vilken modell ger störst total utbetalning under de första 8 åren? Förklara varför modellerna växer olika.
+4.305 | Bestäm hur många av varje produkt som ska tillverkas för att vinsten ska bli så stor som möjligt, och ange den maximala vinsten. | Hur många av varje produkt ska tillverkas för att vinsten ska bli så stor som möjligt? Hur stor blir vinsten då?
+# mato2
+2.272 | Bestäm när koncentrationen är som störst och ange det största värdet. | När är koncentrationen som störst, och hur stor är den då?
+3.533 | Bestäm när halten är störst och det största värdet. | När är halten som störst, och hur stor är den då?
+4.17 | Bestäm vilken kurva det är och ange dess medelpunkt och radie. | Vilken kurva är det? Ange dess medelpunkt och radie.
+4.06 | Villkoret nedan beskriver en mängd punkter i det komplexa talplanet. Bestäm vilken kurva punkterna bildar och rita den: | Vilken kurva bildar punkterna i det komplexa talplanet som uppfyller villkoret? Rita kurvan.

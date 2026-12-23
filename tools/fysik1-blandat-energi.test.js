@@ -86,8 +86,8 @@ test('Energimodeller, delkort och lärare har samma fullständiga givna värden'
  // Felrapport 2026-11-27 (885c4ca): inledningen gäller ett vågrätt skott, del c skjuter kulan rakt uppåt.
  assert.match(q('5.108').t,/Vid ett horisontellt skott/);
  assert.match(q('5.108').spelDelar[2].t,/rakt uppåt/);
- assert.match(q('5.95').t,/3667,2 J/);assert.match(q('5.95').spelDelar[2].t,/3667,2 J/);
- assert.match(q('5.114').t,/1914,9 W/);assert.match(q('5.114').spelDelar[1].t,/1914,9 W/);
+ assert.match(q('5.95').t,/3667 J/);assert.match(q('5.95').spelDelar[2].t,/3667 J/);
+ assert.match(q('5.114').t,/1915 W/);assert.match(q('5.114').spelDelar[1].t,/1915 W/);
  assert.match(q('5.118').t,/1,00 m\/s/);assert.match(q('5.118').spelDelar[3].t,/1,00 m\/s/);
  assert.doesNotMatch(q('5.118').spelDelar[0].s,/20\\,000/);
  assert.match(q('5.132').spelDelar[2].s,/\+0\{,\}045\\cdot9\{,\}82/);
