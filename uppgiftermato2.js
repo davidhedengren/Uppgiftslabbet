@@ -9063,8 +9063,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Lös ekvationerna. Ange alla lösningar.</p><p>a) \\(\\sin x=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos x=-1\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\tan x=\\sqrt3\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\sin x=\\frac12\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus är \\(y\\)-koordinaten: noll i \\((1,0)\\) och \\((-1,0)\\)</p><p>Det sker vid \\(0^\\circ\\) och \\(180^\\circ\\) under ett varv.</p></li><li><p class=\"facit-rubrik\">Nollställena kommer var \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=180^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=180^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus är \\(x\\)-koordinaten: \\(-1\\) i punkten \\((-1,0)\\)</p><p>Det sker vid \\(180^\\circ\\), en gång per varv.</p></li><li><p class=\"facit-rubrik\">Cosinus har perioden \\(360^\\circ\\)</p><div class=\"facit-matte\">\\[x=180^\\circ+360^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=180^\\circ+360^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundlösning: \\(\\tan60^\\circ=\\sqrt3\\)</p><p>En grundlösning räcker för tangens.</p></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=60^\\circ+180^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=60^\\circ+180^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Referensvinkel: \\(\\sin30^\\circ=\\tfrac12\\)</p><p>Sinus är positiv i första och andra kvadranten: \\(30^\\circ\\) och \\(150^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Sinus har perioden \\(360^\\circ\\)</p><div class=\"facit-matte\">\\[x=30^\\circ+360^\\circ n\\quad\\text{eller}\\quad x=150^\\circ+360^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=30^\\circ+360^\\circ n\\) eller \\(x=150^\\circ+360^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div></div>",
+    "t": "<p>Lös ekvationerna. Ange alla lösningar.</p><p>a) \\(\\sin x=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos x=-1\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\tan x=\\sqrt3\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\sin x=\\frac{\\sqrt2}{2}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus är \\(y\\)-koordinaten: noll i \\((1,0)\\) och \\((-1,0)\\)</p><p>Det sker vid \\(0^\\circ\\) och \\(180^\\circ\\) under ett varv.</p></li><li><p class=\"facit-rubrik\">Nollställena kommer var \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=180^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=180^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus är \\(x\\)-koordinaten: \\(-1\\) i punkten \\((-1,0)\\)</p><p>Det sker vid \\(180^\\circ\\), en gång per varv.</p></li><li><p class=\"facit-rubrik\">Cosinus har perioden \\(360^\\circ\\)</p><div class=\"facit-matte\">\\[x=180^\\circ+360^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=180^\\circ+360^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundlösning: \\(\\tan60^\\circ=\\sqrt3\\)</p><p>En grundlösning räcker för tangens.</p></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=60^\\circ+180^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=60^\\circ+180^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Referensvinkel: \\(\\sin45^\\circ=\\frac{\\sqrt2}{2}\\)</p><p>Sinus är positiv i första och andra kvadranten: \\(45^\\circ\\) och \\(180^\\circ-45^\\circ=135^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Sinus har perioden \\(360^\\circ\\)</p><div class=\"facit-matte\">\\[x=45^\\circ+360^\\circ n\\quad\\text{eller}\\quad x=135^\\circ+360^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=45^\\circ+360^\\circ n\\) eller \\(x=135^\\circ+360^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div></div>",
     "familj": "Trigonometriska ekvationer med generell lösning",
     "formaga": [
       "procedur"
@@ -9135,8 +9135,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(\\sin x=\\frac12\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Referensvinkel: \\(\\sin30^\\circ=\\tfrac12\\)</p><p>Sinus är positiv i första och andra kvadranten: \\(30^\\circ\\) och \\(150^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Sinus har perioden \\(360^\\circ\\)</p><div class=\"facit-matte\">\\[x=30^\\circ+360^\\circ n\\quad\\text{eller}\\quad x=150^\\circ+360^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=30^\\circ+360^\\circ n\\) eller \\(x=150^\\circ+360^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div>",
+        "fraga": "<p>\\(\\sin x=\\frac{\\sqrt2}{2}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Referensvinkel: \\(\\sin45^\\circ=\\frac{\\sqrt2}{2}\\)</p><p>Sinus är positiv i första och andra kvadranten: \\(45^\\circ\\) och \\(180^\\circ-45^\\circ=135^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Sinus har perioden \\(360^\\circ\\)</p><div class=\"facit-matte\">\\[x=45^\\circ+360^\\circ n\\quad\\text{eller}\\quad x=135^\\circ+360^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=45^\\circ+360^\\circ n\\) eller \\(x=135^\\circ+360^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -9643,8 +9643,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Ange alla lösningar i grader.</p><p>a) \\(\\sin x=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos x=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\tan x=\\sqrt3\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\cos x=1\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus (y-koordinaten) är noll vid \\(0^\\circ\\) och \\(180^\\circ\\)</p><p>Sedan upprepas nollställena varje halvt varv.</p></li><li><p class=\"facit-rubrik\">Avståndet mellan nollställena är \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=180^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=180^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus (x-koordinaten) är noll vid \\(90^\\circ\\) och \\(270^\\circ\\)</p><p>Punkterna rakt upp och rakt ned på cirkeln.</p></li><li><p class=\"facit-rubrik\">Avståndet mellan nollställena är \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=90^\\circ+180^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=90^\\circ+180^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundlösning: \\(\\tan60^\\circ=\\sqrt3\\)</p><p>Tangens upprepar sig efter ett halvt varv.</p></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=60^\\circ+180^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=60^\\circ+180^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus är 1 i punkten \\((1,0)\\)</p><p>Det sker vid \\(0^\\circ\\) och sedan efter varje helt varv.</p></li><li><p class=\"facit-rubrik\">Cosinus har perioden \\(360^\\circ\\)</p><div class=\"facit-matte\">\\[x=360^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=360^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div></div>",
+    "t": "<p>Ange alla lösningar i grader.</p><p>a) \\(\\sin x=-1\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos x=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\tan x=-1\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\cos x=1\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus (\\(y\\)-koordinaten) är \\(-1\\) bara längst ned på enhetscirkeln</p><p>Där är vinkeln \\(270^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Sinus har perioden \\(360^\\circ\\)</p><div class=\"facit-matte\">\\[x=270^\\circ+360^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=270^\\circ+360^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus (x-koordinaten) är noll vid \\(90^\\circ\\) och \\(270^\\circ\\)</p><p>Punkterna rakt upp och rakt ned på cirkeln.</p></li><li><p class=\"facit-rubrik\">Avståndet mellan nollställena är \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=90^\\circ+180^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=90^\\circ+180^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundlösning: \\(\\tan135^\\circ=-1\\)</p><p>Tangens är \\(-1\\) där \\(y\\)-koordinaten och \\(x\\)-koordinaten är lika stora men har olika tecken.</p></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=135^\\circ+180^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=135^\\circ+180^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus är 1 i punkten \\((1,0)\\)</p><p>Det sker vid \\(0^\\circ\\) och sedan efter varje helt varv.</p></li><li><p class=\"facit-rubrik\">Cosinus har perioden \\(360^\\circ\\)</p><div class=\"facit-matte\">\\[x=360^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=360^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div></div></div></div>",
     "familj": "Trigonometriska ekvationer med generell lösning",
     "formaga": [
       "procedur"
@@ -9669,19 +9669,19 @@ window.BANKMATO2 = [
       false
     ],
     "familjNyckel": "trig_grundekvationer__trigonometriska_ekvationer_med_generell_losning",
-    "ledtrad": "<p>Använd enhetscirkeln: var är \\(y\\)-koordinaten 0, \\(x\\)-koordinaten 0 och så vidare? Ange alla lösningar med perioden.</p>",
+    "ledtrad": "<p>Använd enhetscirkeln: var är \\(y\\)-koordinaten \\(-1\\), \\(x\\)-koordinaten 0 och så vidare? Ange alla lösningar med perioden.</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Ange alla lösningar i grader.</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(\\sin x=0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus (y-koordinaten) är noll vid \\(0^\\circ\\) och \\(180^\\circ\\)</p><p>Sedan upprepas nollställena varje halvt varv.</p></li><li><p class=\"facit-rubrik\">Avståndet mellan nollställena är \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=180^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=180^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div>",
+        "fraga": "<p>\\(\\sin x=-1\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus (\\(y\\)-koordinaten) är \\(-1\\) bara längst ned på enhetscirkeln</p><p>Där är vinkeln \\(270^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Sinus har perioden \\(360^\\circ\\)</p><div class=\"facit-matte\">\\[x=270^\\circ+360^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=270^\\circ+360^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Var på enhetscirkeln är \\(y\\)-koordinaten 0?</p>"
+        "ledtrad": "<p>Var på enhetscirkeln är \\(y\\)-koordinaten \\(-1\\)? Hur långt är det tills du är där igen?</p>"
       },
       {
         "etikett": "b",
@@ -9695,13 +9695,13 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(\\tan x=\\sqrt3\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundlösning: \\(\\tan60^\\circ=\\sqrt3\\)</p><p>Tangens upprepar sig efter ett halvt varv.</p></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=60^\\circ+180^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=60^\\circ+180^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div>",
+        "fraga": "<p>\\(\\tan x=-1\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundlösning: \\(\\tan135^\\circ=-1\\)</p><p>Tangens är \\(-1\\) där \\(y\\)-koordinaten och \\(x\\)-koordinaten är lika stora men har olika tecken.</p></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=135^\\circ+180^\\circ n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=135^\\circ+180^\\circ n\\), där \\(n\\in\\mathbb Z\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken standardvinkel har tangensvärdet \\(\\sqrt3\\)? Hur lång är perioden för tangens?</p>"
+        "ledtrad": "<p>Vad gäller för punktens koordinater när kvoten är \\(-1\\)? Hur lång är perioden för tangens?</p>"
       },
       {
         "etikett": "d",
@@ -11070,8 +11070,8 @@ window.BANKMATO2 = [
     "poang": "2/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Lös ekvationen \\(\\tan x=\\sqrt3\\) för \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundlösning: \\(\\tan60^\\circ=\\sqrt3\\)</p><p>Tangens är positiv i första och tredje kvadranten.</p></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=60^\\circ,\\quad x=60^\\circ+180^\\circ=240^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=60^\\circ\\) eller \\(x=240^\\circ\\)</p></div>",
+    "t": "<p>Lös ekvationen \\(\\tan x=\\sqrt3\\) för \\(-180^\\circ\\le x&lt;180^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundlösning: \\(\\tan60^\\circ=\\sqrt3\\)</p><p>Tangens är positiv i första och tredje kvadranten.</p></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\)</p><p>Gå ett halvt varv bakåt för att hamna i tredje kvadranten.</p><div class=\"facit-matte\">\\[x=60^\\circ,\\quad x=60^\\circ-180^\\circ=-120^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-120^\\circ\\) eller \\(x=60^\\circ\\)</p></div>",
     "familj": "Grundläggande trigonometriska ekvationer",
     "formaga": [
       "procedur"
@@ -13468,8 +13468,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Lös. Ange alla lösningar i \\(0^\\circ\\le x&lt;360^\\circ\\).</p><p>a) \\(2\\sin x+1=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos x=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\tan x=\\sqrt3\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(2\\sin x+\\sqrt2=0\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera sinus</p><div class=\"facit-matte\">\\[\\sin x=-\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(30^\\circ\\), sinus negativ</p><p>Tredje och fjärde kvadranten.</p></li><li><p class=\"facit-rubrik\">Vinklarna</p><div class=\"facit-matte\">\\[x=210^\\circ,\\quad x=330^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=210^\\circ\\) eller \\(x=330^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus är noll rakt upp och rakt ned</p><p>Punkterna \\((0,\\pm1)\\).</p></li><li><p class=\"facit-rubrik\">Vinklarna</p><div class=\"facit-matte\">\\[x=90^\\circ,\\quad x=270^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=90^\\circ\\) eller \\(x=270^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundlösning \\(\\tan60^\\circ=\\sqrt3\\)</p><p>Tangens positiv: första och tredje kvadranten.</p></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=60^\\circ,\\quad x=240^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=60^\\circ\\) eller \\(x=240^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera sinus</p><div class=\"facit-matte\">\\[2\\sin x=-\\sqrt2\\ \\Rightarrow\\ \\sin x=-\\frac{\\sqrt2}{2}\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(45^\\circ\\), tredje och fjärde kvadranten</p><div class=\"facit-matte\">\\[x=225^\\circ,\\quad x=315^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=225^\\circ\\) eller \\(x=315^\\circ\\)</p></div></div></div></div>",
+    "t": "<p>Lös. Ange alla lösningar i \\(0^\\circ\\le x&lt;360^\\circ\\).</p><p>a) \\(2\\sin x+1=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\sqrt2\\cos x=1\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(3\\tan x=\\sqrt3\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(2\\sin x+\\sqrt2=0\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera sinus</p><div class=\"facit-matte\">\\[\\sin x=-\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(30^\\circ\\), sinus negativ</p><p>Tredje och fjärde kvadranten.</p></li><li><p class=\"facit-rubrik\">Vinklarna</p><div class=\"facit-matte\">\\[x=210^\\circ,\\quad x=330^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=210^\\circ\\) eller \\(x=330^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde: \\(\\cos45^\\circ=\\frac1{\\sqrt2}\\)</p><div class=\"facit-matte\">\\[\\cos x=\\frac1{\\sqrt2}\\]</div><p>Cosinus är positiv i första och fjärde kvadranten.</p></li><li><p class=\"facit-rubrik\">Cosinus: \\(v\\) och \\(360^\\circ-v\\)</p><div class=\"facit-matte\">\\[x=45^\\circ,\\quad x=360^\\circ-45^\\circ=315^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=45^\\circ\\) eller \\(x=315^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde: \\(\\tan30^\\circ=\\frac{\\sqrt3}{3}\\)</p><div class=\"facit-matte\">\\[\\tan x=\\frac{\\sqrt3}{3}\\]</div><p>Tangens är positiv i första och tredje kvadranten.</p></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=30^\\circ,\\quad x=30^\\circ+180^\\circ=210^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=30^\\circ\\) eller \\(x=210^\\circ\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera sinus</p><div class=\"facit-matte\">\\[2\\sin x=-\\sqrt2\\ \\Rightarrow\\ \\sin x=-\\frac{\\sqrt2}{2}\\]</div></li><li><p class=\"facit-rubrik\">Referensvinkel \\(45^\\circ\\), tredje och fjärde kvadranten</p><div class=\"facit-matte\">\\[x=225^\\circ,\\quad x=315^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=225^\\circ\\) eller \\(x=315^\\circ\\)</p></div></div></div></div>",
     "familj": "Trigonometriska ekvationer med generell lösning",
     "formaga": [
       "procedur"
@@ -13481,12 +13481,12 @@ window.BANKMATO2 = [
         "330"
       ],
       [
-        "90",
-        "270"
+        "45",
+        "315"
       ],
       [
-        "60",
-        "240"
+        "30",
+        "210"
       ],
       [
         "225",
@@ -13556,23 +13556,23 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "b",
-        "fraga": "<p>\\(\\cos x=0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus är noll rakt upp och rakt ned</p><p>Punkterna \\((0,\\pm1)\\).</p></li><li><p class=\"facit-rubrik\">Vinklarna</p><div class=\"facit-matte\">\\[x=90^\\circ,\\quad x=270^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=90^\\circ\\) eller \\(x=270^\\circ\\)</p></div>",
+        "fraga": "<p>\\(\\sqrt2\\cos x=1\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde: \\(\\cos45^\\circ=\\frac1{\\sqrt2}\\)</p><div class=\"facit-matte\">\\[\\cos x=\\frac1{\\sqrt2}\\]</div><p>Cosinus är positiv i första och fjärde kvadranten.</p></li><li><p class=\"facit-rubrik\">Cosinus: \\(v\\) och \\(360^\\circ-v\\)</p><div class=\"facit-matte\">\\[x=45^\\circ,\\quad x=360^\\circ-45^\\circ=315^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=45^\\circ\\) eller \\(x=315^\\circ\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Var på enhetscirkeln är \\(x\\)-koordinaten 0?</p>"
+        "ledtrad": "<p>Vad blir \\(\\cos x\\) när det står ensamt? Vilken standardvinkel har det cosinusvärdet?</p>"
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(\\tan x=\\sqrt3\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grundlösning \\(\\tan60^\\circ=\\sqrt3\\)</p><p>Tangens positiv: första och tredje kvadranten.</p></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=60^\\circ,\\quad x=240^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=60^\\circ\\) eller \\(x=240^\\circ\\)</p></div>",
+        "fraga": "<p>\\(3\\tan x=\\sqrt3\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde: \\(\\tan30^\\circ=\\frac{\\sqrt3}{3}\\)</p><div class=\"facit-matte\">\\[\\tan x=\\frac{\\sqrt3}{3}\\]</div><p>Tangens är positiv i första och tredje kvadranten.</p></li><li><p class=\"facit-rubrik\">Tangens har perioden \\(180^\\circ\\)</p><div class=\"facit-matte\">\\[x=30^\\circ,\\quad x=30^\\circ+180^\\circ=210^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=30^\\circ\\) eller \\(x=210^\\circ\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken standardvinkel har tangensvärdet \\(\\sqrt3\\)? Hur långt är det till nästa lösning?</p>"
+        "ledtrad": "<p>Vad blir \\(\\tan x\\) när det står ensamt? Hur långt är det från den ena lösningen till nästa?</p>"
       },
       {
         "etikett": "d",
@@ -13748,6 +13748,12 @@ window.BANKMATO2 = [
     "arbetsinsats": 3,
     "omrTidigare": [
       "trig_ekvationer"
+    ],
+    "svarEnhet": [
+      null,
+      "°",
+      null,
+      null
     ]
   },
   {
@@ -14802,15 +14808,15 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Lös ekvationen \\(\\sin x=0\\) för \\(0^\\circ\\le x\\lt360^\\circ\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus är \\(y\\)-koordinaten på enhetscirkeln, och den är 0 på \\(x\\)-axeln</p><div class=\"facit-matte\">\\[x=0^\\circ\\quad\\text{och}\\quad x=180^\\circ\\]</div><p>\\(360^\\circ\\) ingår inte i intervallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0^\\circ\\) och \\(x=180^\\circ\\)</p></div>",
+    "t": "<p>Lös ekvationen \\(\\sin x=0\\) för \\(180^\\circ\\le x\\lt540^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus är \\(y\\)-koordinaten på enhetscirkeln, och den är 0 på \\(x\\)-axeln</p><div class=\"facit-matte\">\\[x=180^\\circ\\quad\\text{och}\\quad x=360^\\circ\\]</div><p>\\(540^\\circ\\) ingår inte i intervallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=180^\\circ\\) och \\(x=360^\\circ\\)</p></div>",
     "familj": "Grundläggande trigonometriska ekvationer",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      0,
-      180
+      180,
+      360
     ],
     "tolerans": [
       1e-09,
@@ -14826,7 +14832,7 @@ window.BANKMATO2 = [
       "grader"
     ],
     "svarEnhet": "°",
-    "ledtrad": "<p>Var på enhetscirkeln är \\(y\\)-koordinaten 0?</p>",
+    "ledtrad": "<p>Var på enhetscirkeln är \\(y\\)-koordinaten 0? Vilka av de vinklarna ligger i intervallet?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -21583,6 +21589,10 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "radianer"
+    ],
+    "svarEnhet": [
+      "rad",
+      null
     ]
   },
   {
@@ -22081,6 +22091,10 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "radianer"
+    ],
+    "svarEnhet": [
+      "cm",
+      "cm²"
     ]
   },
   {
@@ -22214,6 +22228,12 @@ window.BANKMATO2 = [
     "arbetsinsats": 3,
     "omrTidigare": [
       "radianer"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      "°",
+      "°"
     ]
   },
   {
@@ -22488,6 +22508,11 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "radianer"
+    ],
+    "svarEnhet": [
+      "cm",
+      "cm²",
+      "rad"
     ]
   },
   {
@@ -22518,7 +22543,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "omrTidigare": [
       "radianer"
-    ]
+    ],
+    "svarEnhet": "°"
   },
   {
     "id": "1.166",
@@ -22860,6 +22886,12 @@ window.BANKMATO2 = [
     "arbetsinsats": 3,
     "omrTidigare": [
       "radianer"
+    ],
+    "svarEnhet": [
+      "°",
+      "°",
+      null,
+      null
     ]
   },
   {
@@ -23103,7 +23135,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "omrTidigare": [
       "radianer"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "1.259",
@@ -23516,7 +23549,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "omrTidigare": [
       "radianer"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "1.280",
@@ -23546,7 +23580,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "radianer"
-    ]
+    ],
+    "svarEnhet": "°"
   },
   {
     "id": "1.471",
@@ -23710,6 +23745,12 @@ window.BANKMATO2 = [
     "arbetsinsats": 3,
     "omrTidigare": [
       "radianer"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      "°",
+      "°"
     ]
   },
   {
@@ -23812,6 +23853,10 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "radianer"
+    ],
+    "svarEnhet": [
+      null,
+      "cm²"
     ]
   },
   {
@@ -23842,7 +23887,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "omrTidigare": [
       "radianer"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "1.306",
@@ -24983,7 +25029,13 @@ window.BANKMATO2 = [
       "2c"
     ],
     "familjNyckel": "radianbegreppet__omvandling_mellan_grader_och_radianer",
-    "arbetsinsats": 3
+    "arbetsinsats": 3,
+    "svarEnhet": [
+      null,
+      null,
+      "°",
+      "°"
+    ]
   },
   {
     "id": "1.02",
@@ -25067,6 +25119,10 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "trig_modeller"
+    ],
+    "svarEnhet": [
+      null,
+      "min"
     ]
   },
   {
@@ -27317,6 +27373,10 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "trig_modeller"
+    ],
+    "svarEnhet": [
+      null,
+      "s"
     ]
   },
   {
@@ -27434,6 +27494,11 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "trig_modeller"
+    ],
+    "svarEnhet": [
+      null,
+      "°C",
+      "°C"
     ]
   },
   {
@@ -27655,7 +27720,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "omrTidigare": [
       "trig_modeller"
-    ]
+    ],
+    "svarEnhet": "h"
   },
   {
     "id": "1.314",
@@ -41838,7 +41904,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 3,
     "omrTidigare": [
       "tillampningar_derivata"
-    ]
+    ],
+    "svarEnhet": "km"
   },
   {
     "id": "2.455",
@@ -42366,7 +42433,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "tillampningar_derivata"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "2.270",
@@ -42893,7 +42961,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 3,
     "omrTidigare": [
       "tillampningar_derivata"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "2.181",
@@ -43345,7 +43414,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "tillampningar_derivata"
-    ]
+    ],
+    "svarEnhet": "m²"
   },
   {
     "id": "2.205",
@@ -43378,7 +43448,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "tillampningar_derivata"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "2.272",
@@ -43663,7 +43734,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "tillampningar_derivata"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "2.231",
@@ -44315,7 +44387,8 @@ window.BANKMATO2 = [
     "omrTidigare": [
       "tillampningar_derivata"
     ],
-    "kgInstruktion": "Avrunda till två decimaler."
+    "kgInstruktion": "Avrunda till två decimaler.",
+    "svarEnhet": "°C/min"
   },
   {
     "id": "2.406",
@@ -58947,6 +59020,10 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
+    ],
+    "svarEnhet": [
+      "h",
+      "kWh"
     ]
   },
   {
@@ -58977,7 +59054,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.27",
@@ -59008,7 +59086,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 3,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.35",
@@ -59156,6 +59235,11 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
+    ],
+    "svarEnhet": [
+      "h",
+      "m³",
+      "m³"
     ]
   },
   {
@@ -59187,7 +59271,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.244",
@@ -59217,7 +59302,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "mm"
   },
   {
     "id": "3.469",
@@ -59319,6 +59405,10 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -59349,7 +59439,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.69",
@@ -59411,7 +59502,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.76",
@@ -59649,6 +59741,10 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
+    ],
+    "svarEnhet": [
+      null,
+      "liter"
     ]
   },
   {
@@ -59680,7 +59776,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.245",
@@ -59775,7 +59872,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.89",
@@ -59891,6 +59989,11 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
+    ],
+    "svarEnhet": [
+      "m",
+      "m",
+      "m"
     ]
   },
   {
@@ -59983,7 +60086,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "min"
   },
   {
     "id": "3.425",
@@ -60044,7 +60148,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "kg"
   },
   {
     "id": "3.470",
@@ -60231,7 +60336,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.123",
@@ -60301,6 +60407,10 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -60488,7 +60598,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.137",
@@ -60638,6 +60749,11 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
+    ],
+    "svarEnhet": [
+      "m",
+      "m/s",
+      "m"
     ]
   },
   {
@@ -60708,6 +60824,10 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
+    ],
+    "svarEnhet": [
+      null,
+      "m"
     ]
   },
   {
@@ -60778,6 +60898,10 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
+    ],
+    "svarEnhet": [
+      "mg",
+      "h"
     ]
   },
   {
@@ -60928,7 +61052,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.183",
@@ -60958,7 +61083,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.184",
@@ -61050,7 +61176,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.195",
@@ -61080,7 +61207,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "J"
   },
   {
     "id": "3.196",
@@ -61234,7 +61362,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "min"
   },
   {
     "id": "3.209",
@@ -61369,7 +61498,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.428",
@@ -61493,7 +61623,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.231",
@@ -61597,7 +61728,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 1,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "J"
   },
   {
     "id": "3.402",
@@ -61627,7 +61759,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "integral_tillampningar"
-    ]
+    ],
+    "svarEnhet": "J"
   },
   {
     "id": "3.403",
@@ -63920,7 +64053,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "sannolikhetsintegraler"
-    ]
+    ],
+    "svarEnhet": "%"
   },
   {
     "id": "3.257",
@@ -64833,7 +64967,8 @@ window.BANKMATO2 = [
     "arbetsinsats": 2,
     "omrTidigare": [
       "sannolikhetsintegraler"
-    ]
+    ],
+    "svarEnhet": "%"
   },
   {
     "id": "3.406",
@@ -65886,7 +66021,8 @@ window.BANKMATO2 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Livslängden \\(t\\) år hos ett batteri är exponentialfördelad med medelvärdet 5 år, \\(f(t)=\\dfrac15e^{-t/5}\\) för \\(t\\ge0\\).</p>",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Hur stor är sannolikheten att batteriet håller mer än 8 år?",
         "t": "<p>Livslängden \\(t\\) år hos ett batteri är exponentialfördelad med medelvärdet 5 år, \\(f(t)=\\dfrac15e^{-t/5}\\) för \\(t\\ge0\\).</p><p>Hur stor är sannolikheten att batteriet håller mer än 8 år?</p>",
@@ -65909,14 +66045,19 @@ window.BANKMATO2 = [
         "poang": "0/2/0",
         "traningsniva": 3,
         "arbetsinsats": 2
-      }],
+      }
+    ],
     "ledtrad": "<p>Vilken area under täthetsfunktionen hör till frågan? Är det lättare att räkna ut arean på andra sidan?</p>",
     "traningsniva": 3,
     "kurs": [
       "2c"
     ],
     "familjNyckel": "sannolikhetsfordelning__sannolikhet_och_kvantiler_fran_tathetsfunktion",
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "svarEnhet": [
+      null,
+      "år"
+    ]
   },
   {
     "kap": 4,
@@ -65946,7 +66087,8 @@ window.BANKMATO2 = [
       "2c"
     ],
     "familjNyckel": "sannolikhetsfordelning__normalisera_tathetsfunktion_och_bestam_parameter",
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "svarEnhet": "m"
   },
   {
     "kap": 4,
@@ -66223,7 +66365,12 @@ window.BANKMATO2 = [
       "2c"
     ],
     "familjNyckel": "sannolikhetsfordelning__sannolikhet_och_kvantiler_fran_tathetsfunktion",
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "svarEnhet": [
+      null,
+      null,
+      "år"
+    ]
   },
   {
     "kap": 4,
@@ -66321,7 +66468,8 @@ window.BANKMATO2 = [
       "2c"
     ],
     "familjNyckel": "sannolikhetsfordelning__normalisera_tathetsfunktion_och_bestam_parameter",
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "svarEnhet": "h"
   },
   {
     "kap": 4,
@@ -66350,7 +66498,8 @@ window.BANKMATO2 = [
       "2c"
     ],
     "familjNyckel": "sannolikhetsfordelning__normalisera_tathetsfunktion_och_bestam_parameter",
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "svarEnhet": "cm"
   },
   {
     "id": "3.21",
@@ -95025,20 +95174,20 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Hur många lösningar har ekvationen \\(\\sin x=0{,}4\\) i intervallet \\(0^\\circ\\le x\\lt 360^\\circ\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rita \\(y=\\sin x\\) och linjen \\(y=0{,}4\\)</p><p>Under ett varv går sinuskurvan från 0 upp till 1, ned till \\(-1\\) och tillbaka.</p></li><li><p class=\"facit-rubrik\">Linjen skärs en gång på väg upp och en gång på väg ned</p><p>Med räknare: \\(x\\approx23{,}6^\\circ\\) och \\(x\\approx180^\\circ-23{,}6^\\circ=156{,}4^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 lösningar</p></div>",
+    "t": "<p>Hur många lösningar har ekvationen \\(\\sin x=1{,}4\\) i intervallet \\(0^\\circ\\le x\\lt 360^\\circ\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rita \\(y=\\sin x\\) och linjen \\(y=1{,}4\\)</p><p>Sinuskurvan ligger hela tiden mellan \\(-1\\) och 1.</p></li><li><p class=\"facit-rubrik\">Linjen ligger ovanför hela kurvan</p><p>Den skär aldrig kurvan, så ingen vinkel har sinusvärdet 1,4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0 lösningar</p></div>",
     "familj": "Grundläggande trigonometriska ekvationer",
     "formaga": [
       "begrepp"
     ],
     "svarstyp": "numeriskt",
-    "rättSvar": 2,
+    "rättSvar": 0,
     "tolerans": 1e-09,
     "självrättning": true,
     "svarFormat": "numeriskt",
     "spel": true,
     "familjNyckel": "trig_grundekvationer__grundlaggande_trigonometriska_ekvationer",
-    "ledtrad": "<p>Rita linjen \\(y=0{,}4\\) i samma figur som \\(y=\\sin x\\). Hur många skärningspunkter blir det under ett varv?</p>",
+    "ledtrad": "<p>Hur ligger linjen \\(y=1{,}4\\) jämfört med kurvan \\(y=\\sin x\\)? Vilket är det största värde som sinus kan ha?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "omrTidigare": [
@@ -106767,8 +106916,8 @@ window.BANKMATO2 = [
     ],
     "niva": "C",
     "poang": "1/1/0",
-    "t": "<p>Lös ekvationen \\(\\sin x=\\frac12\\) för alla reella vinklar \\(x\\), angivna i grader.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde: \\(\\sin30^\\circ=\\frac12\\)</p><div class=\"facit-matte\">\\[x=30^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Sinus: \\(v\\) och \\(180^\\circ-v\\)</p><div class=\"facit-matte\">\\[x=180^\\circ-30^\\circ=150^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Lägg till hela varv</p><div class=\"facit-matte\">\\[x=30^\\circ+n\\cdot360^\\circ\\quad\\text{eller}\\quad x=150^\\circ+n\\cdot360^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=30^\\circ+n\\cdot360^\\circ\\) eller \\(x=150^\\circ+n\\cdot360^\\circ\\), där \\(n\\) är ett heltal.</p></div>",
+    "t": "<p>Lös ekvationen \\(2\\sin x+\\sqrt3=0\\) för alla reella vinklar \\(x\\), angivna i grader.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt värde: \\(\\sin60^\\circ=\\frac{\\sqrt3}{2}\\)</p><div class=\"facit-matte\">\\[\\sin x=-\\frac{\\sqrt3}{2}\\]</div><p>Sinus är negativ i tredje och fjärde kvadranten.</p></li><li><p class=\"facit-rubrik\">Vinklar med samma avstånd till \\(x\\)-axeln: \\(180^\\circ+v\\) och \\(360^\\circ-v\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=180^\\circ+60^\\circ=240^\\circ\\\\&x=360^\\circ-60^\\circ=300^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till hela varv</p><div class=\"facit-matte\">\\[x=240^\\circ+n\\cdot360^\\circ\\quad\\text{eller}\\quad x=300^\\circ+n\\cdot360^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=240^\\circ+n\\cdot360^\\circ\\) eller \\(x=300^\\circ+n\\cdot360^\\circ\\), där \\(n\\) är ett heltal.</p></div>",
     "familj": "Trigonometriska ekvationer med generell lösning",
     "geogebra": false,
     "miniräknare": false,
@@ -106780,7 +106929,7 @@ window.BANKMATO2 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Vilka två vinklar på ett varv har sinusvärdet \\(\\frac12\\)? Hur får du med alla varv?</p>",
+    "ledtrad": "<p>Vad blir \\(\\sin x\\) när det står ensamt? I vilka kvadranter är sinus negativ, och hur får du med alla varv?</p>",
     "traningsniva": 3,
     "arbetsinsats": 3,
     "spel": false,
@@ -106923,7 +107072,8 @@ window.BANKMATO2 = [
     "familjTidigare": [
       "Lösa trigonometriska ekvationer"
     ],
-    "idTidigare": "mato1 4.410"
+    "idTidigare": "mato1 4.410",
+    "svarEnhet": "°"
   },
   {
     "id": "1.703",
@@ -107717,7 +107867,8 @@ window.BANKMATO2 = [
       "Rörelse och hastighet"
     ],
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "idTidigare": "mato1 3.530"
+    "idTidigare": "mato1 3.530",
+    "svarEnhet": "h"
   },
   {
     "id": "3.536",
@@ -108138,7 +108289,8 @@ window.BANKMATO2 = [
       "Integraler med digitalt verktyg"
     ],
     "familjNyckel": "integraler_storheter__stracka_som_integral_av_hastighet",
-    "idTidigare": "mato1 3.589"
+    "idTidigare": "mato1 3.589",
+    "svarEnhet": "m"
   },
   {
     "id": "4.630",
@@ -108212,7 +108364,8 @@ window.BANKMATO2 = [
       "Tolka integraler i tillämpningar"
     ],
     "familjNyckel": "integraler_storheter__energi_som_integral_av_effekt",
-    "idTidigare": "mato1 3.548"
+    "idTidigare": "mato1 3.548",
+    "svarEnhet": "kWh"
   },
   {
     "id": "4.632",

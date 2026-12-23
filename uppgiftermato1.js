@@ -12132,7 +12132,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "rationella_uttryck"
-    ]
+    ],
+    "svarEnhet": "h"
   },
   {
     "id": "1.416",
@@ -12682,7 +12683,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Gränsvärde i kostnadsmodell"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "1.433",
@@ -13218,7 +13220,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna och tolka förändringskvot"
-    ]
+    ],
+    "svarEnhet": "cm/vecka"
   },
   {
     "id": "2.02",
@@ -16556,7 +16559,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "exponential_ln_derivata"
-    ]
+    ],
+    "svarEnhet": "år"
   },
   {
     "id": "2.77",
@@ -19016,7 +19020,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Derivata som momentan förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "2.132",
@@ -19246,7 +19251,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Derivata i rörelseproblem"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "2.139",
@@ -22895,7 +22901,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "exponential_ln_derivata"
-    ]
+    ],
+    "svarEnhet": "år"
   },
   {
     "id": "2.241",
@@ -25535,7 +25542,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Tolka derivata som hastighet"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "2.311",
@@ -27936,7 +27944,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna och tolka förändringskvot"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "2.386",
@@ -30786,7 +30795,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Exponentialmodell och logaritm"
-    ]
+    ],
+    "svarEnhet": "månader"
   },
   {
     "id": "2.565",
@@ -31125,7 +31135,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.07",
@@ -31370,7 +31381,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.13",
@@ -31614,7 +31626,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "m³"
   },
   {
     "id": "3.19",
@@ -31684,7 +31697,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "3.21",
@@ -31902,7 +31916,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "3.27",
@@ -32049,7 +32064,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.31",
@@ -32120,7 +32136,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "3.33",
@@ -32256,7 +32273,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "m³"
   },
   {
     "id": "3.37",
@@ -33115,7 +33133,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.61",
@@ -33319,7 +33338,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.67",
@@ -33530,7 +33550,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.73",
@@ -33601,7 +33622,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "3.75",
@@ -34168,7 +34190,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "mm"
   },
   {
     "id": "3.91",
@@ -34675,7 +34698,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "3.105",
@@ -34820,7 +34844,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.109",
@@ -35043,7 +35068,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "mg"
   },
   {
     "id": "3.115",
@@ -35398,7 +35424,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.125",
@@ -35531,7 +35558,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.129",
@@ -35973,7 +36001,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "mg"
   },
   {
     "id": "3.141",
@@ -37190,7 +37219,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.177",
@@ -37327,7 +37357,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.181",
@@ -38891,7 +38922,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "3.227",
@@ -39670,7 +39702,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.249",
@@ -39838,7 +39871,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.253",
@@ -40047,7 +40081,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.259",
@@ -40118,7 +40153,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.261",
@@ -40476,7 +40512,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.271",
@@ -40510,7 +40547,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "dm³"
   },
   {
     "id": "3.272",
@@ -40544,7 +40582,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "3.273",
@@ -41436,7 +41475,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Maximera area med ett enkelt villkor"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "3.297",
@@ -42446,7 +42486,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.326",
@@ -42480,7 +42521,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.327",
@@ -42515,7 +42557,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Ackumulerad förändring från graf"
-    ]
+    ],
+    "svarEnhet": "%"
   },
   {
     "id": "3.328",
@@ -42596,7 +42639,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.330",
@@ -42710,7 +42754,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.333",
@@ -43070,7 +43115,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "3.342",
@@ -43104,7 +43150,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Minimera omkrets vid given area"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "3.343",
@@ -43194,7 +43241,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Maximera triangelarea"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "3.345",
@@ -43229,7 +43277,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "m²"
   },
   {
     "id": "3.346",
@@ -44477,7 +44526,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "m²"
   },
   {
     "id": "3.376",
@@ -44546,7 +44596,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera tillämpade andragradsmodeller"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.378",
@@ -44649,7 +44700,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "extremvardesproblem"
-    ]
+    ],
+    "svarEnhet": "km/h"
   },
   {
     "id": "3.381",
@@ -44683,7 +44735,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera tillämpade andragradsmodeller"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.382",
@@ -45019,7 +45072,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "3.390",
@@ -45056,7 +45110,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med linjevillkor"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "3.391",
@@ -45395,7 +45450,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Maximera rektangelarea vid given omkrets"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "3.399",
@@ -45430,7 +45486,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Ekonomisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "3.400",
@@ -45772,7 +45829,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "m²"
   },
   {
     "id": "3.409",
@@ -46639,7 +46697,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestäm tillförd volym från flöde"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.432",
@@ -46674,7 +46733,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestäm sträcka från hastighetsfunktion"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.433",
@@ -46743,7 +46803,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.435",
@@ -46777,7 +46838,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.436",
@@ -46856,7 +46918,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera geometriska tillämpningar med derivata"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "3.438",
@@ -47256,7 +47319,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Maximera tvärsnittsarea för vikt plåt"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "3.449",
@@ -47360,7 +47424,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Maximera rektangel i halvcirkel"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "3.452",
@@ -47531,7 +47596,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Maximera area i rätvinklig triangel"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "3.456",
@@ -47610,7 +47676,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera geometriska tillämpningar med derivata"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "3.458",
@@ -47645,7 +47712,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera geometriska tillämpningar med derivata"
-    ]
+    ],
+    "svarEnhet": "m²"
   },
   {
     "id": "3.459",
@@ -47680,7 +47748,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Tolka derivata i ekonomisk modell"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "3.460",
@@ -48727,7 +48796,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.483",
@@ -48795,7 +48865,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "cm³"
   },
   {
     "id": "3.485",
@@ -48829,7 +48900,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Tolka och använda integraler i tillämpningar"
-    ]
+    ],
+    "svarEnhet": "J"
   },
   {
     "id": "3.486",
@@ -48898,7 +48970,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Tolka och använda integraler i tillämpningar"
-    ]
+    ],
+    "svarEnhet": "V"
   },
   {
     "id": "3.488",
@@ -48932,7 +49005,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.489",
@@ -49001,7 +49075,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.491",
@@ -49035,7 +49110,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Tolka och använda integraler i tillämpningar"
-    ]
+    ],
+    "svarEnhet": "kWh"
   },
   {
     "id": "3.492",
@@ -49103,7 +49179,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "mm"
   },
   {
     "id": "3.494",
@@ -49204,7 +49281,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "ml"
   },
   {
     "id": "3.497",
@@ -49272,7 +49350,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.499",
@@ -49306,7 +49385,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.500",
@@ -50033,7 +50113,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Ekonomisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "kr/enhet"
   },
   {
     "id": "3.522",
@@ -50282,7 +50363,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Ekonomisk optimering med derivata"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "3.528",
@@ -50572,7 +50654,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.542",
@@ -50607,7 +50690,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.543",
@@ -50677,7 +50761,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Sträcka från hastighetsgraf"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.545",
@@ -50712,7 +50797,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Ackumulerad mängd från flödesgraf"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.546",
@@ -50746,7 +50832,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.549",
@@ -50781,7 +50868,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "J"
   },
   {
     "id": "3.550",
@@ -51278,7 +51366,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Hitta maximum med derivata"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.563",
@@ -51414,7 +51503,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Koppla hastighet och acceleration med derivata"
-    ]
+    ],
+    "svarEnhet": "s"
   },
   {
     "id": "3.567",
@@ -51601,7 +51691,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera geometriska tillämpningar med derivata"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "3.572",
@@ -52207,7 +52298,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.594",
@@ -52241,7 +52333,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestäm position från hastighet och startvärde"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.595",
@@ -52343,7 +52436,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.598",
@@ -52377,7 +52471,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna förändring från hastighet med integral"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.599",
@@ -52467,7 +52562,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "mg"
   },
   {
     "id": "3.601",
@@ -52501,7 +52597,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.602",
@@ -52605,7 +52702,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
-    ]
+    ],
+    "svarEnhet": "liter"
   },
   {
     "id": "3.605",
@@ -55455,7 +55553,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Integral som ackumulerad förbrukning"
-    ]
+    ],
+    "svarEnhet": "mil"
   },
   {
     "id": "3.730",
@@ -55701,7 +55800,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Ackumulera förändringshastighet med integral"
-    ]
+    ],
+    "svarEnhet": "min"
   },
   {
     "id": "3.736",
@@ -56094,7 +56194,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.03",
@@ -56536,7 +56637,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.13",
@@ -56569,7 +56671,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna areor i trigonometriska tillämpningar"
-    ]
+    ],
+    "svarEnhet": "m²"
   },
   {
     "id": "4.14",
@@ -56728,7 +56831,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna triangelarea med två sidor och mellanliggande vinkel"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "4.18",
@@ -56762,7 +56866,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Trigonometrisk problemlösning i rätvinkliga trianglar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "4.19",
@@ -56923,7 +57028,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Trigonometrisk problemlösning och metodval"
-    ]
+    ],
+    "svarEnhet": "km"
   },
   {
     "id": "4.24",
@@ -57168,7 +57274,8 @@ window.BANKMATO1 = [
     "spel": true,
     "familjTidigare": [
       "Använda geometriska summor i tillämpningar"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "4.31",
@@ -57239,7 +57346,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.33",
@@ -57333,7 +57441,8 @@ window.BANKMATO1 = [
     "spel": true,
     "familjTidigare": [
       "Använda geometriska summor i tillämpningar"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "4.36",
@@ -57572,7 +57681,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.43",
@@ -57605,7 +57715,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Trigonometrisk problemlösning i rätvinkliga trianglar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "4.44",
@@ -57775,7 +57886,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Trigonometrisk problemlösning i rätvinkliga trianglar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "4.49",
@@ -58106,7 +58218,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Trigonometrisk problemlösning i rätvinkliga trianglar"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.57",
@@ -58186,7 +58299,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Triangulering med sinussatsen"
-    ]
+    ],
+    "svarEnhet": "km"
   },
   {
     "id": "4.59",
@@ -58478,7 +58592,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestämma koordinater och vinklar i enhetscirkeln"
-    ]
+    ],
+    "svarEnhet": "°"
   },
   {
     "id": "4.67",
@@ -58508,7 +58623,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.68",
@@ -58541,7 +58657,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Rätvinklig trigonometri i sammansatta figurer"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "4.69",
@@ -58707,7 +58824,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Trigonometrisk problemlösning och metodval"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "4.74",
@@ -58869,7 +58987,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna areor i trigonometriska tillämpningar"
-    ]
+    ],
+    "svarEnhet": "km²"
   },
   {
     "id": "4.79",
@@ -59203,7 +59322,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.88",
@@ -59549,7 +59669,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.98",
@@ -59673,7 +59794,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.102",
@@ -59802,7 +59924,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.106",
@@ -59834,7 +59957,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestämma avstånd och sidor i trianglar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "4.107",
@@ -59900,7 +60024,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Trigonometrisk problemlösning och metodval"
-    ]
+    ],
+    "svarEnhet": "°"
   },
   {
     "id": "4.109",
@@ -59930,7 +60055,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.110",
@@ -59963,7 +60089,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna areor i trigonometriska tillämpningar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "4.111",
@@ -59993,7 +60120,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.112",
@@ -60056,7 +60184,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.114",
@@ -60120,7 +60249,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.116",
@@ -60152,7 +60282,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestämma avstånd och sidor i trianglar"
-    ]
+    ],
+    "svarEnhet": "km"
   },
   {
     "id": "4.117",
@@ -60181,7 +60312,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.118",
@@ -60388,7 +60520,8 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "°"
   },
   {
     "id": "4.124",
@@ -60455,7 +60588,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna triangelarea med två sidor och mellanliggande vinkel"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.126",
@@ -60487,7 +60621,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestämma avstånd och sidor i trianglar"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "4.127",
@@ -62174,7 +62309,8 @@ window.BANKMATO1 = [
     "spel": true,
     "familjTidigare": [
       "Använda geometriska summor i tillämpningar"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "4.171",
@@ -63349,7 +63485,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna triangelarea med två sidor och mellanliggande vinkel"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "4.205",
@@ -63740,6 +63877,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Lösa trigonometriska ekvationer med enhetscirkeln"
+    ],
+    "svarEnhet": [
+      "°",
+      "°"
     ]
   },
   {
@@ -63870,6 +64011,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Lösa trigonometriska ekvationer med enhetscirkeln"
+    ],
+    "svarEnhet": [
+      "°",
+      "°"
     ]
   },
   {
@@ -64087,7 +64232,8 @@ window.BANKMATO1 = [
     "spel": true,
     "familjTidigare": [
       "Ställa upp och lösa linjära optimeringsproblem"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "4.221",
@@ -64148,7 +64294,8 @@ window.BANKMATO1 = [
     "spel": true,
     "familjTidigare": [
       "Ställa upp och lösa linjära optimeringsproblem"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "4.223",
@@ -64399,7 +64546,8 @@ window.BANKMATO1 = [
     "spel": true,
     "familjTidigare": [
       "Använda geometriska summor i tillämpningar"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "4.231",
@@ -64583,7 +64731,8 @@ window.BANKMATO1 = [
     "spel": true,
     "familjTidigare": [
       "Använda geometriska summor i tillämpningar"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "4.237",
@@ -65312,7 +65461,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Ställa upp och lösa linjära optimeringsproblem"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "4.259",
@@ -65569,7 +65719,8 @@ window.BANKMATO1 = [
     "spel": true,
     "familjTidigare": [
       "Ställa upp och lösa linjära optimeringsproblem"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "4.267",
@@ -65697,7 +65848,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "trig_tillampningar_bevis"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.271",
@@ -65728,7 +65880,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "trig_tillampningar_bevis"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.272",
@@ -65758,7 +65911,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "trig_tillampningar_bevis"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.273",
@@ -65788,7 +65942,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "trig_tillampningar_bevis"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "4.274",
@@ -65821,7 +65976,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna areor i trigonometriska tillämpningar"
-    ]
+    ],
+    "svarEnhet": "m²"
   },
   {
     "id": "4.275",
@@ -65854,7 +66010,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestämma avstånd och sidor i trianglar"
-    ]
+    ],
+    "svarEnhet": "km"
   },
   {
     "id": "4.276",
@@ -66196,7 +66353,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.285",
@@ -66226,7 +66384,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.286",
@@ -66256,7 +66415,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.287",
@@ -66318,7 +66478,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "°"
   },
   {
     "id": "4.289",
@@ -66349,7 +66510,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "°"
   },
   {
     "id": "4.290",
@@ -66379,7 +66541,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.291",
@@ -66409,7 +66572,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.292",
@@ -66442,7 +66606,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna triangelarea med två sidor och mellanliggande vinkel"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "4.293",
@@ -67393,7 +67558,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestämma avstånd och sidor i trianglar"
-    ]
+    ],
+    "svarEnhet": "km"
   },
   {
     "id": "4.404",
@@ -67948,7 +68114,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Triangelsatser i indirekt avståndsmätning"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "4.422",
@@ -68509,7 +68676,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Lösa exponentialmodell"
-    ]
+    ],
+    "svarEnhet": "år"
   },
   {
     "id": "2.544",
@@ -68544,7 +68712,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Tolka derivata i exponentialmodell"
-    ]
+    ],
+    "svarEnhet": "cm/år"
   },
   {
     "id": "2.545",
@@ -69003,7 +69172,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Genomsnittlig förändringshastighet i modell"
-    ]
+    ],
+    "svarEnhet": "g"
   },
   {
     "id": "2.552",
@@ -69518,7 +69688,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Exponentialmodell"
-    ]
+    ],
+    "svarEnhet": "°C"
   },
   {
     "id": "2.571",
@@ -71075,7 +71246,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Från acceleration till sträcka med startvillkor"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.784",
@@ -72575,7 +72747,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna och tolka gränsvärden"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "1.516",
@@ -73787,7 +73960,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Analysera rörelse och förändringshastighet med derivata"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "2.590",
@@ -73822,7 +73996,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Analysera rörelse och förändringshastighet med derivata"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "2.591",
@@ -74181,7 +74356,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Analysera rörelse och förändringshastighet med derivata"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "2.602",
@@ -74838,7 +75014,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Analysera rörelse och förändringshastighet med derivata"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "2.621",
@@ -76110,7 +76287,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Derivata som förändringshastighet och tangentlutning"
-    ]
+    ],
+    "svarEnhet": "°C/h"
   },
   {
     "id": "2.658",
@@ -77074,7 +77252,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Derivata som förändringshastighet och tangentlutning"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "2.683",
@@ -77329,7 +77508,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera geometriska tillämpningar med derivata"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "2.690",
@@ -78127,7 +78307,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna och tolka förändringskvot"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "2.709",
@@ -78610,7 +78791,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Derivata i sönderfallsmodell"
-    ]
+    ],
+    "svarEnhet": "g/h"
   },
   {
     "id": "2.721",
@@ -78645,7 +78827,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Derivata i sönderfallsmodell"
-    ]
+    ],
+    "svarEnhet": "mg/dygn"
   },
   {
     "id": "2.722",
@@ -79201,7 +79384,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "exponential_ln_derivata"
-    ]
+    ],
+    "svarEnhet": "år"
   },
   {
     "id": "2.735",
@@ -79263,7 +79447,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Hastighet som derivata"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "2.737",
@@ -79723,7 +79908,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.795",
@@ -79826,7 +80012,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera tillämpade andragradsmodeller"
-    ]
+    ],
+    "svarEnhet": "s"
   },
   {
     "id": "3.798",
@@ -81461,7 +81648,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Hastighet som derivata och riktningsbyte"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.842",
@@ -81495,7 +81683,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Hastighet som derivata och riktningsbyte"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.843",
@@ -81762,7 +81951,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Tolka derivatan i en modell"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.851",
@@ -83689,7 +83879,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Förflyttning och sträcka från hastighetsgraf"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.904",
@@ -84877,7 +85068,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med linjevillkor"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "3.936",
@@ -85013,7 +85205,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Maximera intäkt från linjär efterfrågemodell"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.940",
@@ -85047,7 +85240,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Maximera intäkt från linjär efterfrågemodell"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.941",
@@ -85081,7 +85275,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera geometriska tillämpningar med derivata"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.942",
@@ -85460,7 +85655,8 @@ window.BANKMATO1 = [
     "svarstyp": "numeriskt",
     "rättSvar": 2,
     "tolerans": null,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°C/h"
   },
   {
     "id": "3.953",
@@ -85529,7 +85725,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Maximera rektangel i halvcirkel"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.955",
@@ -86582,7 +86779,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Två odlingsrutor mot mur"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.984",
@@ -86686,7 +86884,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Minimera material för cylinder utan lock"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.987",
@@ -86755,7 +86954,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Minimera avstånd till parabel"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "id": "3.989",
@@ -86789,7 +86989,8 @@ window.BANKMATO1 = [
     "svarstyp": "numeriskt",
     "rättSvar": 2,
     "tolerans": null,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°C/h"
   },
   {
     "id": "3.990",
@@ -88641,7 +88842,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Tolka integral av hastighet"
-    ]
+    ],
+    "svarEnhet": "mm"
   },
   {
     "id": "3.1042",
@@ -88843,7 +89045,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Ackumulera förändringshastighet med integral"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.1048",
@@ -89332,7 +89535,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.431",
@@ -89524,7 +89728,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna areor i trigonometriska tillämpningar"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "4.437",
@@ -89622,7 +89827,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Trigonometrisk problemlösning och metodval"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "4.480",
@@ -89788,7 +89994,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "omrTidigare": [
       "triangelsatser"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "id": "4.481",
@@ -90016,7 +90223,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Analysera det tvetydiga fallet i sinussatsen"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "4.482",
@@ -90127,7 +90335,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Generalisera areasatsen"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "4.452",
@@ -92104,7 +92313,8 @@ window.BANKMATO1 = [
     "svarstyp": "numeriskt",
     "rättSvar": 3,
     "tolerans": null,
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°C/h"
   },
   {
     "id": "2.764",
@@ -97313,6 +97523,11 @@ window.BANKMATO1 = [
     ],
     "omrTidigare": [
       "exponential_ln_derivata"
+    ],
+    "svarEnhet": [
+      "kr",
+      "kr/år",
+      null
     ]
   },
   {
@@ -97509,6 +97724,11 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Exponentialmodeller med gränsvärde"
+    ],
+    "svarEnhet": [
+      "°C",
+      "°C/min",
+      null
     ]
   },
   {
@@ -97604,6 +97824,11 @@ window.BANKMATO1 = [
     ],
     "omrTidigare": [
       "exponential_ln_derivata"
+    ],
+    "svarEnhet": [
+      "kr",
+      null,
+      null
     ]
   },
   {
@@ -98009,6 +98234,11 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Exponentialmodeller med gränsvärde"
+    ],
+    "svarEnhet": [
+      null,
+      "°C/min",
+      null
     ]
   },
   {
@@ -98809,6 +99039,11 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Tolka derivata i exponentialmodell"
+    ],
+    "svarEnhet": [
+      "g",
+      null,
+      null
     ]
   },
   {
@@ -139538,7 +139773,8 @@ window.BANKMATO1 = [
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Hur stor är skillnaden mellan vattnets och rummets temperatur? Vad blir \\(D'(t)\\) då?</p>",
-    "tillagd": "ma3 derivata exponential 2026-12-07"
+    "tillagd": "ma3 derivata exponential 2026-12-07",
+    "svarEnhet": "°C/min"
   },
   {
     "id": "2.1335",
@@ -139884,7 +140120,8 @@ window.BANKMATO1 = [
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Hur mycket alger finns det just nu? Hur mycket finns det efter ökningen?</p>",
-    "tillagd": "ma3 derivata exponential 2026-12-07"
+    "tillagd": "ma3 derivata exponential 2026-12-07",
+    "svarEnhet": "ton/vecka"
   },
   {
     "id": "2.1344",
@@ -140224,7 +140461,8 @@ window.BANKMATO1 = [
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>På vilken av de två sträckorna ligger \\(t=30\\)? Vilken lutning har den?</p>",
-    "tillagd": "ma3 deriverbarhet 2026-12-07"
+    "tillagd": "ma3 deriverbarhet 2026-12-07",
+    "svarEnhet": "cm/min"
   },
   {
     "id": "3.1388",
@@ -165414,7 +165652,8 @@ window.BANKMATO1 = [
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Vilket värde ska \\(T^{\\prime}(t)\\) ha när temperaturen sjunker med 1 °C per timme?</p>",
-    "tillagd": "ma3 problemlosning_derivata 2026-12-08"
+    "tillagd": "ma3 problemlosning_derivata 2026-12-08",
+    "svarEnhet": "h"
   },
   {
     "id": "3.1454",
@@ -167628,7 +167867,8 @@ window.BANKMATO1 = [
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Andelen 0,25 är en fjärdedel. Hur stor ska hela blandningen \\(2+x\\) vara?</p>",
-    "tillagd": "ma3 rationella_ekvationer 2026-12-08"
+    "tillagd": "ma3 rationella_ekvationer 2026-12-08",
+    "svarEnhet": "dl"
   },
   {
     "id": "1.1484",
@@ -167804,7 +168044,8 @@ window.BANKMATO1 = [
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Hur mycket ren saft och hur mycket blandning finns det när du har hällt i \\(x\\) dl?</p>",
-    "tillagd": "ma3 rationella_ekvationer 2026-12-08"
+    "tillagd": "ma3 rationella_ekvationer 2026-12-08",
+    "svarEnhet": "dl"
   },
   {
     "id": "1.1490",
@@ -182319,7 +182560,8 @@ window.BANKMATO1 = [
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Vad blir \\(T(10+h)-T(10)\\)? Vilka termer tar ut varandra?</p>",
-    "tillagd": "ma3 derivatans_definition 2026-12-09"
+    "tillagd": "ma3 derivatans_definition 2026-12-09",
+    "svarEnhet": "°C/min"
   },
   {
     "id": "2.1661",
@@ -184997,7 +185239,7 @@ window.BANKMATO1 = [
     "svarEnhet": [
       "cm",
       "cm",
-      null
+      "cm²"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Figuren visar en rätvinklig triangel med hypotenusan 15 cm och vinkeln 28°.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 177\" width=\"320\" height=\"177\" role=\"img\" aria-label=\"Rätvinklig triangel med hypotenusan 15 cm, vinkeln 28 grader, kateten a mitt emot och kateten b intill vinkeln\" style=\"max-width:100%;height:auto\"><title>Rätvinklig triangel med hypotenusan 15 cm, vinkeln 28 grader, kateten a mitt emot och kateten b intill vinkeln</title><rect width=\"320\" height=\"177\" fill=\"#fff\"/><polygon points=\"40.0,142.0 270.0,142.0 270.0,20.1\" fill=\"#edf4f8\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"258.0\" y1=\"142.0\" x2=\"258.0\" y2=\"130.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"258.0\" y1=\"130.0\" x2=\"270.0\" y2=\"130.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><polyline points=\"80.0,142.0 80.0,141.4 80.0,140.7 80.0,140.1 79.9,139.4 79.9,138.8 79.8,138.1 79.7,137.5 79.7,136.8 79.6,136.2 79.5,135.5 79.4,134.9 79.2,134.3 79.1,133.6 79.0,133.0 78.8,132.3 78.7,131.7 78.5,131.1 78.3,130.5 78.1,129.8 77.9,129.2 77.7,128.6 77.5,128.0 77.2,127.4 77.0,126.8 76.7,126.2 76.5,125.6 76.2,125.0 75.9,124.4 75.6,123.8 75.3,123.3\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.6\"/><text x=\"92.0\" y=\"136.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\">28°</text><text x=\"147.0\" y=\"71.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\">15 cm</text><text x=\"280.0\" y=\"86.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" font-style=\"italic\">a</text><text x=\"155.0\" y=\"164.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\">b</text></svg></span>",
@@ -185330,7 +185572,8 @@ window.BANKMATO1 = [
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Dra höjden från toppen. Vilken vinkel får du i varje halva?</p>",
-    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09",
+    "svarEnhet": "cm²"
   },
   {
     "id": "4.974",
@@ -185679,7 +185922,8 @@ window.BANKMATO1 = [
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Vilka fem trianglar får du från medelpunkten? Hur stor är vinkeln där, och hur hög är en triangel?</p>",
-    "tillagd": "ma3 trig_ratvinkliga 2026-12-09"
+    "tillagd": "ma3 trig_ratvinkliga 2026-12-09",
+    "svarEnhet": "cm²"
   },
   {
     "id": "4.985",
@@ -193586,7 +193830,8 @@ window.BANKMATO1 = [
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Hur mycket ändras vattennivån från \\(t=11\\) till \\(t=13\\)? Stiger eller sjunker den?</p>",
-    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10",
+    "svarEnhet": "cm/h"
   },
   {
     "id": "2.1836",

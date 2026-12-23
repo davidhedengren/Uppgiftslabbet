@@ -72,7 +72,7 @@ test('lösningarna stämmer', () => {
     for (const x of noll) a.ok(u.s.split('Svar:')[1].includes(`x=${x}\\)`), id);
     a.equal(u.kgInstruktion, undefined, id);
   }
-  a.deepEqual(Q('uppgiftermato2.js')['1.582'].rättSvar, [0, 180]);
+  a.deepEqual(Q('uppgiftermato2.js')['1.582'].rättSvar, [180, 360]);
 });
 
 test('alla ledtrådar i Fy1, Fy2, Matf1, Ma1, Ma3c och Ma4 ställer en fråga', () => {

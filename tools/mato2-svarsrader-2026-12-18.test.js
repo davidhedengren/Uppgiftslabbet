@@ -65,7 +65,7 @@ test('svarsradernas innehåll', () => {
   assert.match(svar(Q['4.195'].s), /a=3\\\) och \\\(b=2/);
   assert.match(svar(Q['4.137'].s), /\\sqrt\{13\}/);
   assert.match(svar(Q['4.05'].s), /1-i.*z\^4-2z\^3/);
-  assert.match(svar(Q['1.699'].s), /150\^\\circ\+n/);
+  assert.match(svar(Q['1.699'].s), /240\^\\circ\+n/);
 });
 
 test('kapitel 2: svar per del och i spelläget', () => {

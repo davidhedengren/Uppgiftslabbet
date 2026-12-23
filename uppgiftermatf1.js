@@ -8988,7 +8988,8 @@ window.BANKMATF1 = [
     ],
     "familjTidigare": [
       "Delbarhet, primtalsfaktorisering och SGD/MGM"
-    ]
+    ],
+    "svarEnhet": "cm"
   },
   {
     "kap": 2,
@@ -9371,7 +9372,8 @@ window.BANKMATF1 = [
     ],
     "familjTidigare": [
       "Delbarhet, primtalsfaktorisering och SGD/MGM"
-    ]
+    ],
+    "svarEnhet": "min"
   },
   {
     "id": "2.216",
@@ -13246,7 +13248,8 @@ window.BANKMATF1 = [
     ],
     "familjTidigare": [
       "Aritmetiska och geometriska talföljder och summor"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "kap": 2,
@@ -13436,7 +13439,8 @@ window.BANKMATF1 = [
     ],
     "familjTidigare": [
       "Aritmetiska och geometriska talföljder och summor"
-    ]
+    ],
+    "svarEnhet": "år"
   },
   {
     "kap": 2,
@@ -13781,7 +13785,8 @@ window.BANKMATF1 = [
     ],
     "familjTidigare": [
       "Aritmetiska och geometriska talföljder och summor"
-    ]
+    ],
+    "svarEnhet": "mg"
   },
   {
     "kap": 2,
@@ -13812,7 +13817,8 @@ window.BANKMATF1 = [
     ],
     "familjTidigare": [
       "Aritmetiska och geometriska talföljder och summor"
-    ]
+    ],
+    "svarEnhet": "mg"
   },
   {
     "kap": 2,
@@ -14231,7 +14237,8 @@ window.BANKMATF1 = [
     ],
     "familjTidigare": [
       "Aritmetiska och geometriska talföljder och summor"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "kap": 2,
@@ -14260,7 +14267,8 @@ window.BANKMATF1 = [
     ],
     "familjTidigare": [
       "Aritmetiska och geometriska talföljder och summor"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "2.582",
@@ -15749,11 +15757,12 @@ window.BANKMATF1 = [
     ],
     "svarEnhet": [
       "kr",
-      null
+      "år"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Olga fick 100 kr av sin farfar när hon fyllde 1 år. Varje födelsedag därefter ökade beloppet med 20 % jämfört med året före.</p>",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Hur mycket fick Olga på sin 10-årsdag?",
         "t": "<p>Olga fick 100 kr av sin farfar när hon fyllde 1 år. Varje födelsedag därefter ökade beloppet med 20 % jämfört med året före.</p><p>Hur mycket fick Olga på sin 10-årsdag?</p>",
@@ -15773,7 +15782,8 @@ window.BANKMATF1 = [
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
-      }],
+      }
+    ],
     "ledtrad": "<p>Vilken förändringsfaktor hör till ökningen? Vilken sorts talföljd bildar beloppen?</p>",
     "traningsniva": 3
   },
@@ -17804,7 +17814,11 @@ window.BANKMATF1 = [
     "omrTidigare": [
       "rekursiva_talfoljder"
     ],
-    "spelIntro": "<p>Ett konto innehåller från början 10 000 kr. I slutet av varje år läggs först 3 % ränta till och därefter sätts 2 000 kr in. Låt \\(a_n\\) vara saldot efter \\(n\\) år.</p>"
+    "spelIntro": "<p>Ett konto innehåller från början 10 000 kr. I slutet av varje år läggs först 3 % ränta till och därefter sätts 2 000 kr in. Låt \\(a_n\\) vara saldot efter \\(n\\) år.</p>",
+    "svarEnhet": [
+      null,
+      "kr"
+    ]
   },
   {
     "kap": 2,
@@ -18193,7 +18207,11 @@ window.BANKMATF1 = [
     "omrTidigare": [
       "rekursiva_talfoljder"
     ],
-    "spelIntro": "<p>Ett sparkonto innehåller 5000 kr. I slutet av varje år får kontot 4 % ränta och därefter sätts 1200 kr in.</p><p>Låt \\(S_n\\) vara saldot efter \\(n\\) år.</p>"
+    "spelIntro": "<p>Ett sparkonto innehåller 5000 kr. I slutet av varje år får kontot 4 % ränta och därefter sätts 1200 kr in.</p><p>Låt \\(S_n\\) vara saldot efter \\(n\\) år.</p>",
+    "svarEnhet": [
+      null,
+      "kr"
+    ]
   },
   {
     "kap": 2,
@@ -21911,7 +21929,8 @@ window.BANKMATF1 = [
     "traningsniva": 1,
     "omrTidigare": [
       "derivata_tillampningar"
-    ]
+    ],
+    "svarEnhet": "cm²/s"
   },
   {
     "kap": 3,
@@ -22469,7 +22488,8 @@ window.BANKMATF1 = [
     "traningsniva": 1,
     "omrTidigare": [
       "derivata_tillampningar"
-    ]
+    ],
+    "svarEnhet": "cm³/s"
   },
   {
     "kap": 3,
@@ -22525,7 +22545,8 @@ window.BANKMATF1 = [
     "traningsniva": 3,
     "omrTidigare": [
       "derivata_tillampningar"
-    ]
+    ],
+    "svarEnhet": "dm/s"
   },
   {
     "kap": 3,
@@ -26073,7 +26094,8 @@ window.BANKMATF1 = [
     "typ": "beräkna temperatur från Newtonmodell",
     "omrTidigare": [
       "forsta_ordningen"
-    ]
+    ],
+    "svarEnhet": "°C"
   },
   {
     "id": "4.485",
@@ -26251,7 +26273,12 @@ window.BANKMATF1 = [
     "omrTidigare": [
       "forsta_ordningen"
     ],
-    "spelIntro": "<p>Mängden alger i en damm betecknas med \\(A(t)\\) kg, där \\(t\\) är tiden i dygn. Från början finns det 60 kg alger.</p>"
+    "spelIntro": "<p>Mängden alger i en damm betecknas med \\(A(t)\\) kg, där \\(t\\) är tiden i dygn. Från början finns det 60 kg alger.</p>",
+    "svarEnhet": [
+      null,
+      "kg",
+      "kg"
+    ]
   },
   {
     "id": "4.488",
@@ -29673,7 +29700,8 @@ window.BANKMATF1 = [
     "traningsniva": 3,
     "omrTidigare": [
       "modellering_digitalt"
-    ]
+    ],
+    "svarEnhet": "°C"
   },
   {
     "kap": 4,
@@ -29786,7 +29814,8 @@ window.BANKMATF1 = [
     "traningsniva": 2,
     "omrTidigare": [
       "modellering_digitalt"
-    ]
+    ],
+    "svarEnhet": "m/s"
   },
   {
     "kap": 4,
@@ -30403,7 +30432,8 @@ window.BANKMATF1 = [
     "traningsniva": 1,
     "omrTidigare": [
       "modellering_digitalt"
-    ]
+    ],
+    "svarEnhet": "mg"
   },
   {
     "kap": 4,
@@ -45516,7 +45546,8 @@ window.BANKMATF1 = [
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Vad måste gälla för avståndet om det ska stå en stolpe i varje hörn?</p>",
-    "traningsniva": 3
+    "traningsniva": 3,
+    "svarEnhet": "m"
   },
   {
     "kap": 2,
@@ -50303,7 +50334,8 @@ window.BANKMATF1 = [
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En bakterieodling har från början 500 bakterier och kan som mest rymma 10 000. Tillväxten är logistisk med \\(k=0{,}085\\ \\text{h}^{-1}\\).</p>",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "fraga": "Hur många bakterier finns efter 50 timmar?",
         "t": "<p>En bakterieodling har från början 500 bakterier och kan som mest rymma 10 000. Tillväxten är logistisk med \\(k=0{,}085\\ \\text{h}^{-1}\\).</p><p>Hur många bakterier finns efter 50 timmar?</p>",
@@ -50335,9 +50367,15 @@ window.BANKMATF1 = [
         "niva": "C",
         "poang": "0/2/0",
         "traningsniva": 3
-      }],
+      }
+    ],
     "ledtrad": "<p>Vilken lösning har den logistiska ekvationen? Hur bestämmer startvärdet konstanten?</p>",
-    "traningsniva": 3
+    "traningsniva": 3,
+    "svarEnhet": [
+      null,
+      "h",
+      null
+    ]
   },
   {
     "kap": 4,
@@ -50723,7 +50761,12 @@ window.BANKMATF1 = [
       }
     ],
     "ledtrad": "<p>Vilken lösning har den logistiska ekvationen? Hur bestämmer startvärdet konstanten?</p>",
-    "traningsniva": 3
+    "traningsniva": 3,
+    "svarEnhet": [
+      null,
+      null,
+      "veckor"
+    ]
   },
   {
     "kap": 4,

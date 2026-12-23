@@ -42925,7 +42925,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Linjära ekvationer"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "°"
   },
   {
     "id": "1.978",
@@ -43168,7 +43169,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Linjära ekvationer"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "cm²"
   },
   {
     "id": "1.985",
@@ -44440,7 +44442,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Linjära ekvationer"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "°C"
   },
   {
     "id": "1.1021",
@@ -44580,7 +44583,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Linjära ekvationer"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "°"
   },
   {
     "id": "1.1025",
@@ -45617,7 +45621,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Formler"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "cm²"
   },
   {
     "id": "1.1051",
@@ -45683,7 +45688,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Formler"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "m"
   },
   {
     "id": "1.1053",
@@ -45716,7 +45722,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Formler"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "km"
   },
   {
     "id": "1.1054",
@@ -45749,7 +45756,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Formler"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "km/h"
   },
   {
     "id": "1.1055",
@@ -45782,7 +45790,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Formler"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "km"
   },
   {
     "id": "1.1056",
@@ -52120,7 +52129,11 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Tolka linjära modeller i en situation"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      null,
+      "min"
+    ]
   },
   {
     "id": "2.112",
@@ -53715,7 +53728,11 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Tolka linjära funktioner från graf och formel"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      "kr",
+      null
+    ]
   },
   {
     "id": "2.150",
@@ -55701,7 +55718,12 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Tolka förändringsfaktor i exponentialfunktion"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      null,
+      "kr",
+      "kr"
+    ]
   },
   {
     "id": "2.194",
@@ -55785,7 +55807,12 @@ window.BANKMA1 = [
         "miniräknare": false
       }
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      "cm³",
+      "cm",
+      null
+    ]
   },
   {
     "id": "2.195",
@@ -56860,7 +56887,11 @@ window.BANKMA1 = [
         "arbetsinsats": 2
       }
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      null,
+      "kr"
+    ]
   },
   {
     "id": "2.219",
@@ -57076,7 +57107,11 @@ window.BANKMA1 = [
         "arbetsinsats": 2
       }
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      null,
+      "°C"
+    ]
   },
   {
     "id": "2.224",
@@ -58894,7 +58929,11 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bestämma och använda exponentialfunktion"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      "%",
+      "kr"
+    ]
   },
   {
     "id": "2.265",
@@ -59303,7 +59342,11 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Använda och tolka funktionsnotation"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      "liter",
+      "min"
+    ]
   },
   {
     "id": "2.272",
@@ -60931,7 +60974,11 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Använda och tolka funktionsnotation"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      null,
+      "liter"
+    ]
   },
   {
     "id": "2.304",
@@ -61531,7 +61578,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "min"
   },
   {
     "id": "2.318",
@@ -62550,7 +62598,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "h"
   },
   {
     "id": "2.345",
@@ -63229,7 +63278,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Tolka exponentialfunktioner från graf och formel"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "%"
   },
   {
     "id": "2.367",
@@ -63262,7 +63312,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Tolka exponentialfunktioner från graf och formel"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "%"
   },
   {
     "id": "2.368",
@@ -63393,7 +63444,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Tolka exponentialfunktioner från graf och formel"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "%"
   },
   {
     "id": "2.371",
@@ -63561,7 +63613,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bestämma och använda exponentialfunktion"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "%"
   },
   {
     "id": "2.375",
@@ -65973,7 +66026,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bestämma och använda exponentialfunktion"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "kr"
   },
   {
     "id": "2.453",
@@ -68033,7 +68087,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Definitionsmängd och värdemängd"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "km"
   },
   {
     "id": "2.510",
@@ -68319,7 +68374,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Beräkna funktionsvärden från formel"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "kr"
   },
   {
     "id": "2.515",
@@ -68352,7 +68408,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Beräkna funktionsvärden från formel"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "cm"
   },
   {
     "id": "2.516",
@@ -68649,7 +68706,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bestämma och använda exponentialfunktion"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "kr"
   },
   {
     "id": "2.525",
@@ -68859,7 +68917,8 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "cm²"
   },
   {
     "id": "2.531",
@@ -72934,7 +72993,12 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Beräkna och tolka index"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      "kr",
+      null,
+      null
+    ]
   },
   {
     "id": "3.74",
@@ -76630,7 +76694,12 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      "%",
+      "%",
+      "%"
+    ]
   },
   {
     "id": "3.160",
@@ -76781,7 +76850,12 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Upprepade procentuella förändringar"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      null,
+      "kr",
+      null
+    ]
   },
   {
     "id": "3.163",
@@ -76906,7 +76980,11 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Upprepade procentuella förändringar"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      null,
+      "kr"
+    ]
   },
   {
     "id": "3.166",
@@ -78036,7 +78114,11 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Upprepade procentuella förändringar"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      null,
+      "%"
+    ]
   },
   {
     "id": "3.189",
@@ -79454,7 +79536,12 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      null,
+      "kr",
+      "kr"
+    ]
   },
   {
     "id": "3.222",
@@ -82591,7 +82678,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Beräkna procent och procentuell förändring"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "kr"
   },
   {
     "id": "3.446",
@@ -82624,7 +82712,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Beräkna procent och procentuell förändring"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "kr"
   },
   {
     "id": "3.447",
@@ -82689,7 +82778,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna procent och procentuell förändring"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "3.449",
@@ -82787,7 +82877,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna procent och procentuell förändring"
-    ]
+    ],
+    "svarEnhet": "kr"
   },
   {
     "id": "3.452",
@@ -86461,7 +86552,12 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Beräkna med sinus, cosinus och tangens"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      "cm",
+      "cm",
+      "cm"
+    ]
   },
   {
     "id": "4.14",
@@ -88507,7 +88603,11 @@ window.BANKMA1 = [
         "arbetsinsats": 2
       }
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      null,
+      "cm"
+    ]
   },
   {
     "id": "4.65",
@@ -88577,7 +88677,11 @@ window.BANKMA1 = [
         "arbetsinsats": 2
       }
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      null,
+      "°"
+    ]
   },
   {
     "id": "4.66",
@@ -89038,7 +89142,12 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bestämma en katet med Pythagoras sats"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      "cm",
+      "cm",
+      null
+    ]
   },
   {
     "id": "4.78",
@@ -93188,7 +93297,11 @@ window.BANKMA1 = [
         "arbetsinsats": 2
       }
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      "m",
+      "m"
+    ]
   },
   {
     "id": "4.168",
@@ -93249,7 +93362,11 @@ window.BANKMA1 = [
         "arbetsinsats": 2
       }
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      "m",
+      "m"
+    ]
   },
   {
     "id": "4.169",
@@ -96085,7 +96202,11 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bestämma hypotenusan med Pythagoras sats"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      null,
+      "dm"
+    ]
   },
   {
     "id": "4.402",
@@ -104333,7 +104454,12 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Risk och sannolikhet"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      null,
+      "kr",
+      null
+    ]
   },
   {
     "id": "5.41",
@@ -112928,7 +113054,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Risk och sannolikhet"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "kr"
   },
   {
     "id": "5.230",
@@ -122946,7 +123073,12 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Kalkylprogram och formler"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      null,
+      "km",
+      null
+    ]
   },
   {
     "id": "6.09",
@@ -123256,7 +123388,12 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Matematik och enkla algoritmer"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      null,
+      null,
+      "kr"
+    ]
   },
   {
     "id": "6.15",
@@ -124517,7 +124654,11 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Skapa och använda matematiska modeller"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      null,
+      "h"
+    ]
   },
   {
     "id": "6.42",
@@ -124851,7 +124992,12 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Kalkylprogram och formler"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      null,
+      "kr",
+      null
+    ]
   },
   {
     "id": "6.47",
@@ -125131,7 +125277,11 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Kalkylprogram och formler"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      null,
+      "°C"
+    ]
   },
   {
     "id": "6.52",
@@ -126951,7 +127101,11 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Skapa och använda matematiska modeller"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      null,
+      "cm"
+    ]
   },
   {
     "id": "6.90",
@@ -128563,7 +128717,11 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Privatekonomiska beräkningar"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      "kr",
+      "kr"
+    ]
   },
   {
     "id": "6.131",
@@ -129160,7 +129318,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Matematik och enkla algoritmer"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "cm"
   },
   {
     "id": "6.403",
@@ -132780,7 +132939,12 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Skala och likformighet"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      null,
+      "m²",
+      null
+    ]
   },
   {
     "id": "7.27",
@@ -133175,7 +133339,12 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Kostnadsberäkningar"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      "kr",
+      "kr",
+      null
+    ]
   },
   {
     "id": "7.32",
@@ -137839,7 +138008,11 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Mätfel och felmarginal"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      null,
+      "kg"
+    ]
   },
   {
     "id": "7.136",
@@ -137956,7 +138129,12 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Mätfel och felmarginal"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      null,
+      null,
+      "cm"
+    ]
   },
   {
     "id": "7.137",
@@ -138105,7 +138283,11 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Mätfel och felmarginal"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      "mm",
+      "mm"
+    ]
   },
   {
     "id": "7.140",
@@ -141756,7 +141938,11 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      null,
+      "kr"
+    ]
   },
   {
     "id": "7.226",
@@ -141821,7 +142007,11 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": [
+      null,
+      "kr"
+    ]
   },
   {
     "id": "7.227",
@@ -147205,7 +147395,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Andelar där totalmängden förändras"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "dl"
   },
   {
     "id": "0.816",
@@ -147520,7 +147711,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Skala upp ett förhållande"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "g"
   },
   {
     "id": "0.825",
@@ -147656,7 +147848,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Kombinera förhållande och andel"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "kg"
   },
   {
     "id": "0.829",
@@ -148045,7 +148238,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Skala och area"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "m²"
   },
   {
     "id": "0.840",
@@ -162684,7 +162878,8 @@ window.BANKMA1 = [
   "rättSvar": 14,
   "tolerans": 0,
   "svarFormat": "numeriskt",
-  "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  "ändrad": "kvalitetslyft fas 5 2026-12-16",
+  "svarEnhet": "år"
 },
 {
   "id": "1.1196",
