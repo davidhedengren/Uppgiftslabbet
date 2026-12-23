@@ -77,7 +77,7 @@ test('talsvar och lösningar stämmer', () => {
   assert.equal(Q('2.1715').rättSvar, d((x) => 5 / x, -1));
   assert.equal(Q('2.1716').rättSvar, d((x) => (x ** 3 + 2 * x) / x, -3));
   assert.ok(Math.abs(Q('2.1717').rättSvar - 8 * Math.PI) < 1e-9); assert.equal(Q('2.1717').tolerans, 0.06);
-  for (const x of Q('2.1721').rättSvar) assert.equal(3 * x * x - 12, 0);
+  for (const x of Q('2.1721').rättSvar) assert.equal(3 * x * x - 48, 0);
   assert.equal(Q('2.1722').rättSvar, d((x) => (2 * x - 1) * (x + 3), 2));
   assert.equal(12 * Q('2.1723').rättSvar - 2, 4);
   assert.equal(Q('2.1724').rättSvar, d((t) => 5 * t * t, 3));

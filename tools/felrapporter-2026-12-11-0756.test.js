@@ -22,11 +22,11 @@ test('polära svar i Ma4 har formatet polar eller polar_0_2pi', () => {
 test('4.107 c frågar efter |1/z| och svaret är 1/2', () => {
   const q = Q(M4, '4.107');
   assert.equal(JSON.stringify(q.rättSvar), JSON.stringify(['16-16\\sqrt3 i', null, 0.5]));
-  assert.match(q.t, /c\) Bestäm \\\(\|1\/z\|\\\) och kontrollera/);
-  assert.match(q.spelDelar[2].fraga, /^<p>Bestäm \\\(\|1\/z\|\\\)/);
+  assert.match(q.t, /c\) Bestäm \\\(\\left\|\\dfrac\{1\}\{z\}\\right\|\\\) och kontrollera/);
+  assert.match(q.spelDelar[2].fraga, /^<p>Bestäm \\\(\\left\|\\dfrac\{1\}\{z\}\\right\|\\\)/);
   for (const s of [q.s, q.spelDelar[2].s]) {
     assert.match(s, /Absolutbelopp: \\\(\|a\+bi\|=\\sqrt\{a\^2\+b\^2\}\\\)/);
-    assert.match(s, /\|1\/z\|=\\dfrac12/);
+    assert.match(s, /\\left\|\\dfrac\{1\}\{z\}\\right\|=\\dfrac12/);
   }
   assert.match(q.spelDelar[2].s, /Förläng med konjugatet/);
 });

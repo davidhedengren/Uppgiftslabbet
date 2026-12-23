@@ -1,0 +1,186 @@
+## 1.59
+a: Hur långt är det från det minsta till det största värdet? Hur stor del av det är amplituden?
+b: Vilket värde ligger mitt emellan det största och det minsta?
+c: Hur långt är det mellan två toppar?
+## 1.160
+a: Hur mycket måste \(x\) öka för att argumentet ska öka med ett helt varv?
+b: Vilket är det minsta värde cosinus kan ha? Vad blir hela uttrycket då?
+## 1.72
+a: Vilket tal bestämmer hur högt grafen svänger?
+b: Hur mycket måste \(x\) öka för att \(2x\) ska öka med ett helt varv?
+c: Vilket tal flyttar hela grafen uppåt eller nedåt?
+d: Vad blir uttrycket när sinus är 1, och när sinus är \(-1\)?
+## 1.73
+a: Hur lång period har \(\tan x\)? Vad gör faktorn 2 med den?
+b: För vilka vinklar är tangens inte definierad? Vad ska \(2x\) alltså vara?
+## 1.158
+a: Hur mycket måste \(x\) öka för att \(3x\) ska öka med ett helt varv?
+b: Vilket värde på cosinus gör uttrycket så litet som möjligt?
+## 1.93
+a: Vilket tal bestämmer hur högt grafen svänger?
+b: Hur mycket måste \(x\) öka för att \(3x\) ska öka med ett helt varv?
+c: Vad blir uttrycket när sinus är 1, och när sinus är \(-1\)?
+## 1.110
+a: Hur skrivs tangens med sinus och cosinus? När är nämnaren noll?
+b: Hur långt är det mellan två asymptoter som ligger intill varandra?
+c: Hur skrivs tangens med sinus och cosinus? När är täljaren noll?
+## 1.136
+a: Vilket tal bestämmer hur högt grafen svänger?
+b: Hur mycket måste \(x\) öka för att \(2x\) ska öka med ett helt varv?
+c: Vilket är det största värde cosinus kan ha? Vad blir \(f(x)\) då?
+d: Vilket är det minsta värde cosinus kan ha? Vad blir \(f(x)\) då?
+## 1.150
+a: Vad blir \(R\sin(x+v)\) när du utvecklar det? Vad ska koefficienterna framför \(\sin x\) och \(\cos x\) vara?
+b: Vilken amplitud får uttrycket när det skrivs som en enda sinusfunktion?
+c: Vad ska sinus vara när uttrycket är skrivet som en enda sinusfunktion? Vilka två vinklar på varvet passar?
+## 1.151
+a: Vilka tal läser du direkt i formeln? Hur mycket måste \(x\) öka för att \(\frac x2\) ska öka med ett helt varv?
+b: Vad ska argumentet vara när cosinus har sitt största värde?
+c: Vad blir uttrycket när cosinus är 1, och när cosinus är \(-1\)?
+## 1.154
+a: Hur lång period har \(\tan x\)? Vad gör faktorn 3 med den?
+b: För vilka vinklar är tangens inte definierad? Vad ska \(3x\) alltså vara?
+c: För vilka vinklar är tangens noll? Vad ska \(3x\) alltså vara?
+## 1.155
+a: Hur långt måste \(x\) gå för att \(3x\) ska öka med \(\pi\)?
+b: Hur långt måste \(x\) gå för att \(\frac x2\) ska öka med \(\pi\)?
+c: För vilka vinklar är tangens inte definierad?
+d: För vilka vinklar är tangens inte definierad? Vad ska \(2x\) alltså vara?
+## 1.291
+a: Vilket tal bestämmer hur högt grafen svänger?
+b: Hur mycket måste \(x\) öka för att \(2x\) ska öka med ett helt varv?
+c: Vilket tal flyttar hela grafen uppåt eller nedåt?
+d: Vad blir uttrycket när sinus är 1, och när sinus är \(-1\)?
+## 1.297
+a: Kan en amplitud vara negativ?
+b: Hur mycket måste \(x\) öka för att \(3x\) ska öka med ett helt varv?
+c: Vilket tal flyttar hela grafen uppåt eller nedåt?
+d: Vilket värde på cosinus gör uttrycket så stort som möjligt?
+## 1.27
+a: Vilket samband gäller mellan \(180^\circ\) och \(\pi\) radianer? Hur stor del av \(180^\circ\) är vinkeln?
+b: Vilket samband gäller mellan \(180^\circ\) och \(\pi\) radianer? Hur stor del av \(180^\circ\) är vinkeln?
+c: Hur många grader är \(\pi\) radianer?
+d: Hur många grader är 1 radian?
+## 1.40
+a: Hur många radier lång är bågen?
+b: Hur många grader är \(\pi\) radianer?
+## 1.46
+a: Hur många radianer är ett helt varv?
+b: Hur många radianer är ett helt varv? Vad blir tre fjärdedelar av det?
+c: Hur många radianer är ett helt varv? Kan en rotation vara större än ett varv?
+## 1.64
+a: Hur många radier lång är bågen?
+b: Vilken triangel bildar radierna med den raka sträckan? Vad händer om du delar den i två lika delar?
+## 1.83
+a: Hur många radier lång är bågen?
+b: Hur stor del av hela omkretsen är bågen?
+## 1.263
+a: Hur många radier lång är bågen?
+b: Hur stor del av hela omkretsen är bågen?
+## 1.86
+a: Hur många radier lång är bågen när vinkeln är 1,2 radianer?
+b: Vilken formel ger sektorns area när vinkeln är i radianer?
+## 1.114
+a: Hur stor del av \(180^\circ\) är vinkeln?
+b: Är vinkeln större eller mindre än \(\pi\) radianer? Hur stor del av \(180^\circ\) är den?
+c: Hur många grader är \(\pi\) radianer?
+d: Hur många grader är \(\pi\) radianer?
+## 1.118
+a: Hur stor del av ett varv vrids visaren? Hur många radianer är ett varv?
+b: Hur stor del av hela omkretsen rör sig spetsen?
+c: Hur stor del av hela cirkelns area sveper visaren över?
+## 1.124
+a: Vilken formel ger båglängden när vinkeln är i radianer?
+b: Vilken formel ger sektorns area när vinkeln är i radianer?
+c: Hur många radier lång är bågen?
+## 1.167
+a: Vilken formel ger båglängden när vinkeln är i radianer?
+b: Vilken formel ger sektorns area när vinkeln är i radianer?
+## 1.172
+a: Vilken formel ger båglängden när vinkeln är i radianer?
+b: Vilken formel ger sektorns area när vinkeln är i radianer?
+## 1.171
+a: Hur många grader är \(\pi\) radianer?
+b: Hur många grader är \(\pi\) radianer? Är vinkeln större än ett halvt varv?
+c: Hur stor del av \(180^\circ\) är vinkeln?
+d: Hur mycket fattas till ett helt varv?
+## 1.173
+a: Hur många radianer är ett varv?
+b: Hur lång är hjulets omkrets? Hur många varv hinner hjulet på en sekund?
+## 1.286
+a: Hur stor del av \(180^\circ\) är vinkeln?
+b: Hur mycket fattas till ett helt varv?
+c: Hur många grader är \(\pi\) radianer?
+d: Hur många grader är \(\pi\) radianer?
+## 1.287
+a: Hur många radier lång är bågen?
+b: Vad har sektorns area med båglängden och radien att göra?
+## 1.325
+a: Hur kan sektorns area skrivas med båglängden och radien?
+b: Hur många radier lång är bågen?
+## 1.02
+a: Vilka värden kan sinus ha som mest och som minst? Vad blir höjden då?
+b: Vad ska sinus vara när höjden är 31 m? Vilken vinkel passar först efter start?
+## 1.11
+a: Vilken höjd ligger mitt emellan den högsta och den lägsta? Hur lång tid tar ett varv i grafen?
+b: Vad ska sinus vara när höjden är precis 11 m? Vid vilka två tider händer det under varvet?
+## 1.76
+a: Hur högt når sensorn som mest och som minst? När är den högst?
+b: Vad ska cosinus vara när höjden är 9? Hur långt är det från toppen till de tiderna?
+c: Vad ska cosinus vara när höjden är 9? Vid vilka tider är sensorn som högst?
+## 1.484
+a: Vilket värde svänger grafen kring?
+b: Hur långt från medellinjen når grafen som mest?
+## 1.485
+a: Vilket är det minsta värde sinus kan ha? Vad blir \(f(t)\) då?
+b: Vilket är det största värde sinus kan ha? Vad blir \(f(t)\) då?
+## 1.90
+a: Hur högt över marken ligger hjulets mitt? Hur lång tid tar ett varv?
+b: Vad ska sinus vara när höjden är 30 m? Vilken vinkel passar först?
+## 1.487
+a: Hur långt är det från medellinjen till toppen och till dalen?
+b: Vad blir derivatan av cosinus? Vilken inre derivata har funktionen?
+## 1.337
+från: Vad ska sinus vara när dagsljuset är 16 timmar? Vilken vinkel passar först?
+till: Vad ska sinus vara när dagsljuset är 16 timmar? Vilken är den andra vinkeln på varvet?
+## 1.129
+a: Vilka är den största och den minsta höjden? När är gondolen högst?
+b: Vad ska cosinus vara när höjden är 37 m? Hur långt är det från toppen till de tiderna?
+## 1.490
+a: Vilken temperatur ligger mitt emellan den högsta och den lägsta?
+b: Hur långt är det från medelvärdet till den högsta temperaturen?
+c: Vad ska parentesen vara när cosinus är som störst? Vid vilken tid händer det?
+## 1.170
+m: Vilken temperatur ligger mitt emellan den högsta och den lägsta?
+A: Hur långt är det från medelvärdet till den högsta temperaturen?
+c: Vad ska parentesen vara när cosinus är som störst? Vid vilken tid händer det?
+## 1.491
+a: Vilket värde ligger mitt emellan det största och det minsta?
+b: Hur långt är det från medelvärdet till det största värdet?
+c: Hur mycket ska \(Bt\) öka när \(t\) ökar med en hel period?
+## 1.174
+a: Vilket tal svänger funktionen kring?
+b: Hur långt från medellinjen når funktionen?
+c: Hur mycket måste \(t\) öka för att vinkeln ska öka med \(2\pi\)?
+## 1.265
+a: Vad blir höjden när cosinus är 1, och när cosinus är \(-1\)?
+b: Hur mycket måste \(t\) öka för att vinkeln ska öka med \(2\pi\)?
+c: Vad ska cosinus vara när höjden är 14 m? Vilken vinkel passar först?
+## 1.294
+a: Hur högt över marken ligger hjulets mitt? Vilken av sinus och cosinus börjar i mitten på väg uppåt?
+b: Vad ska sinus vara när höjden är 35 m? Vilken vinkel passar först?
+## 1.310
+a: Vilket värde har cosinus när det är som varmast? Vad ska vinkeln då vara?
+b: Vilket är det minsta värde cosinus kan ha?
+c: Vad blir vinkeln när \(t=8\)? Vilket cosinusvärde har den?
+## 1.311
+a: Vad blir vinkeln när \(t=2\)? Vad är tangens för den?
+b: Vad beskriver hur snabbt en funktion förändras? Vilken inre derivata har modellen?
+## 1.314
+a: Hur mycket måste \(t\) öka för att vinkeln ska öka med \(2\pi\)?
+b: Vad blir höjden när sinus är 1, och när sinus är \(-1\)?
+c: Vilken vinkel ger den högsta punkten? Vad blir \(t\) då?
+## 1.328
+a: Hur mycket måste \(t\) öka för att vinkeln ska öka med ett helt varv?
+b: Vad blir vinkeln när \(t=2\)? Vilket cosinusvärde har den?
+c: Vad ska cosinus vara när höjden är 1,2 m? Vilken vinkel passar först?

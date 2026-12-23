@@ -2303,7 +2303,7 @@ window.BANKMA1 = [
       {
         "txt": "\\(0+\\frac35\\)",
         "ratt": false,
-        "kommentar": "Att addera 0 ändrar inte talet; värdet är 3/5."
+        "kommentar": "Att addera 0 ändrar inte talet; värdet är \\(\\frac{3}{5}\\)."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -2878,17 +2878,17 @@ window.BANKMA1 = [
       {
         "txt": "subtraktion",
         "ratt": false,
-        "kommentar": "2/3 är mindre än 3/4, så skillnaden blir negativ."
+        "kommentar": "\\(\\frac{2}{3}\\) är mindre än \\(\\frac{3}{4}\\), så skillnaden blir negativ."
       },
       {
         "txt": "multiplikation",
         "ratt": false,
-        "kommentar": "2/3 · 3/4 = 6/12 = 1/2, inte 8/9."
+        "kommentar": "\\(\\frac{2}{3}\\cdot\\frac{3}{4}=\\frac{6}{12}=\\frac{1}{2}\\), inte \\(\\frac{8}{9}\\)."
       },
       {
         "txt": "addition",
         "ratt": false,
-        "kommentar": "Summan blir större än 1, men 8/9 är mindre än 1."
+        "kommentar": "Summan blir större än 1, men \\(\\frac{8}{9}\\) är mindre än 1."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -3037,7 +3037,7 @@ window.BANKMA1 = [
       {
         "txt": "Produkten är större; kvoten är mindre.",
         "ratt": false,
-        "kommentar": "Det är omvänt. Att multiplicera med 2/5 ger mindre, och att dela med 2/5 ger mer."
+        "kommentar": "Det är omvänt. Att multiplicera med \\(\\frac{2}{5}\\) ger mindre, och att dela med \\(\\frac{2}{5}\\) ger mer."
       },
       {
         "txt": "Produkten är större; kvoten är större.",
@@ -4489,12 +4489,12 @@ window.BANKMA1 = [
       {
         "txt": "Det ligger under båda, eller är lika med båda.",
         "ratt": false,
-        "kommentar": "Pröva 1/2 och 1/3: (1 + 1)/(2 + 3) = 2/5, som ligger mellan dem."
+        "kommentar": "Pröva \\(\\frac{1}{2}\\) och \\(\\frac{1}{3}\\): \\(\\frac{1+1}{2+3}=\\frac{2}{5}\\), som ligger mellan dem."
       },
       {
         "txt": "Det ligger över båda, eller är lika med båda.",
         "ratt": false,
-        "kommentar": "Pröva 1/2 och 1/3: (1 + 1)/(2 + 3) = 2/5, som ligger mellan dem."
+        "kommentar": "Pröva \\(\\frac{1}{2}\\) och \\(\\frac{1}{3}\\): \\(\\frac{1+1}{2+3}=\\frac{2}{5}\\), som ligger mellan dem."
       },
       {
         "txt": "Det ligger mellan båda, eller är lika med båda.",
@@ -4503,7 +4503,7 @@ window.BANKMA1 = [
       {
         "txt": "Det är summan av båda, även när de är lika.",
         "ratt": false,
-        "kommentar": "Pröva 1/2 och 1/2: (1 + 1)/(2 + 2) = 1/2, inte 1."
+        "kommentar": "Pröva \\(\\frac{1}{2}\\) och \\(\\frac{1}{2}\\): \\(\\frac{1+1}{2+2}=\\frac{1}{2}\\), inte 1."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -7746,17 +7746,17 @@ window.BANKMA1 = [
       {
         "txt": "\\(A\\gt B\\) när \\(0\\lt c\\lt1\\); \\(A=B\\) när \\(c=1\\); \\(A\\lt B\\) när \\(c\\gt1\\).",
         "ratt": false,
-        "kommentar": "Jämförelserna är omvända. \\(A=12\\) för alla \\(c\\), men \\(B=12/c^2\\) blir större än 12 när \\(c\\lt1\\)."
+        "kommentar": "Jämförelserna är omvända. \\(A=12\\) för alla \\(c\\), men \\(B=\\dfrac{12}{c^2}\\) blir större än 12 när \\(c\\lt1\\)."
       },
       {
         "txt": "\\(A=B\\) när \\(0\\lt c\\lt1\\); \\(A\\lt B\\) när \\(c=1\\); \\(A\\gt B\\) när \\(c\\gt1\\).",
         "ratt": false,
-        "kommentar": "\\(A=12\\) för alla \\(c\\), och \\(B=12/c^2\\) är lika med 12 bara när \\(c=1\\)."
+        "kommentar": "\\(A=12\\) för alla \\(c\\), och \\(B=\\dfrac{12}{c^2}\\) är lika med 12 bara när \\(c=1\\)."
       },
       {
         "txt": "\\(A\\lt B\\) när \\(0\\lt c\\lt1\\); \\(A\\gt B\\) när \\(c=1\\); \\(A=B\\) när \\(c\\gt1\\).",
         "ratt": false,
-        "kommentar": "\\(A=12\\) för alla \\(c\\), och \\(B=12/c^2\\) är lika med 12 bara när \\(c=1\\)."
+        "kommentar": "\\(A=12\\) för alla \\(c\\), och \\(B=\\dfrac{12}{c^2}\\) är lika med 12 bara när \\(c=1\\)."
       }
     ]
   },
@@ -12589,105 +12589,105 @@ window.BANKMA1 = [
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
-  "id": "0.305",
-  "kap": 0,
-  "omr": "brakrakning",
-  "kurs": [
-    "1a",
-    "1b",
-    "1c"
-  ],
-  "geogebra": false,
-  "miniräknare": false,
-  "t": "<p>Vilket av bråken är störst?</p>",
-  "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng utan att ändra värdet: \\(\\frac ab=\\frac{ak}{bk}\\)</p><p>Jämför bråken som hundratjugondelar.</p><div class=\"facit-matte\">\\[\\begin{aligned}\\frac58&=\\frac{75}{120}\\\\[0.6em]\\frac35&=\\frac{72}{120}\\\\[0.6em]\\frac23&=\\frac{80}{120}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämför täljarna när nämnarna är lika</p><p>80 hundratjugondelar är mer än 75 och 72 hundratjugondelar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac23\\).</p></div>",
-  "ledtrad": "<p>Vilken nämnare kan alla bråken få? Vilken täljare blir då störst?</p>",
-  "niva": "E",
-  "poang": "1/0/0",
-  "familj": "Räkna med bråk",
-  "formaga": [
-    "procedur",
-    "begrepp"
-  ],
-  "svarstyp": "alternativ",
-  "rättSvar": null,
-  "tolerans": null,
-  "självrättning": true,
-  "traningsniva": 2,
-  "arbetsinsats": 1,
-  "spel": true,
-  "familjTidigare": [
-    "Grundläggande bråkräkning"
-  ],
-  "alternativ": [
-    {
-      "txt": "\\(\\frac58\\)",
-      "ratt": false,
-      "kommentar": "5/8 är 75/120, vilket är mindre än 80/120."
-    },
-    {
-      "txt": "\\(\\frac35\\)",
-      "ratt": false,
-      "kommentar": "3/5 är 72/120, vilket är mindre än 80/120."
-    },
-    {
-      "txt": "\\(\\frac23\\)",
-      "ratt": true,
-      "kommentar": "2/3 är 80/120, det största av de tre bråken."
-    }
-  ]
-},
+    "id": "0.305",
+    "kap": 0,
+    "omr": "brakrakning",
+    "kurs": [
+      "1a",
+      "1b",
+      "1c"
+    ],
+    "geogebra": false,
+    "miniräknare": false,
+    "t": "<p>Vilket av bråken är störst?</p>",
+    "visaAlternativ": true,
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng utan att ändra värdet: \\(\\frac ab=\\frac{ak}{bk}\\)</p><p>Jämför bråken som hundratjugondelar.</p><div class=\"facit-matte\">\\[\\begin{aligned}\\frac58&=\\frac{75}{120}\\\\[0.6em]\\frac35&=\\frac{72}{120}\\\\[0.6em]\\frac23&=\\frac{80}{120}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämför täljarna när nämnarna är lika</p><p>80 hundratjugondelar är mer än 75 och 72 hundratjugondelar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac23\\).</p></div>",
+    "ledtrad": "<p>Vilken nämnare kan alla bråken få? Vilken täljare blir då störst?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "familj": "Räkna med bråk",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "spel": true,
+    "familjTidigare": [
+      "Grundläggande bråkräkning"
+    ],
+    "alternativ": [
+      {
+        "txt": "\\(\\frac58\\)",
+        "ratt": false,
+        "kommentar": "\\(\\frac{5}{8}\\) är \\(\\frac{75}{120}\\), vilket är mindre än \\(\\frac{80}{120}\\)."
+      },
+      {
+        "txt": "\\(\\frac35\\)",
+        "ratt": false,
+        "kommentar": "\\(\\frac{3}{5}\\) är \\(\\frac{72}{120}\\), vilket är mindre än \\(\\frac{80}{120}\\)."
+      },
+      {
+        "txt": "\\(\\frac23\\)",
+        "ratt": true,
+        "kommentar": "\\(\\frac{2}{3}\\) är \\(\\frac{80}{120}\\), det största av de tre bråken."
+      }
+    ]
+  },
   {
-  "id": "0.306",
-  "kap": 0,
-  "omr": "brakform",
-  "kurs": [
-    "1a",
-    "1b",
-    "1c"
-  ],
-  "geogebra": false,
-  "miniräknare": false,
-  "t": "<p>Vilket bråk ligger närmast 1?</p>",
-  "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet till 1: \\(1-\\frac ab\\)</p><p>Alla bråken är mindre än 1. Räkna hur mycket som fattas.</p><div class=\"facit-matte\">\\[\\begin{aligned}1-\\frac58&=\\frac38\\\\1-\\frac7{10}&=\\frac3{10}\\\\1-\\frac23&=\\frac13\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämför avstånden med samma nämnare</p><p>Det minsta avståndet ger bråket närmast 1.</p><div class=\"facit-matte\">\\[\\begin{aligned}\\frac38&=\\frac{45}{120}\\\\[0.6em]\\frac3{10}&=\\frac{36}{120}\\\\[0.6em]\\frac13&=\\frac{40}{120}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac7{10}\\).</p></div>",
-  "ledtrad": "<p>Hur mycket fattas till 1 för vart och ett av bråken?</p>",
-  "niva": "E",
-  "poang": "1/0/0",
-  "familj": "Jämföra och ordna bråk",
-  "formaga": [
-    "begrepp"
-  ],
-  "svarstyp": "alternativ",
-  "rättSvar": null,
-  "tolerans": null,
-  "självrättning": true,
-  "traningsniva": 2,
-  "arbetsinsats": 1,
-  "spel": true,
-  "omrTidigare": "brakrakning",
-  "familjTidigare": [
-    "Jämföra avstånd till ett heltal"
-  ],
-  "alternativ": [
-    {
-      "txt": "\\(\\frac58\\)",
-      "ratt": false,
-      "kommentar": "Avståndet 3/8 = 45/120 är större än 36/120."
-    },
-    {
-      "txt": "\\(\\frac7{10}\\)",
-      "ratt": true,
-      "kommentar": "Avståndet 3/10 = 36/120 är minst av de tre avstånden."
-    },
-    {
-      "txt": "\\(\\frac23\\)",
-      "ratt": false,
-      "kommentar": "Avståndet 1/3 = 40/120 är större än 36/120."
-    }
-  ]
-},
+    "id": "0.306",
+    "kap": 0,
+    "omr": "brakform",
+    "kurs": [
+      "1a",
+      "1b",
+      "1c"
+    ],
+    "geogebra": false,
+    "miniräknare": false,
+    "t": "<p>Vilket bråk ligger närmast 1?</p>",
+    "visaAlternativ": true,
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet till 1: \\(1-\\frac ab\\)</p><p>Alla bråken är mindre än 1. Räkna hur mycket som fattas.</p><div class=\"facit-matte\">\\[\\begin{aligned}1-\\frac58&=\\frac38\\\\1-\\frac7{10}&=\\frac3{10}\\\\1-\\frac23&=\\frac13\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämför avstånden med samma nämnare</p><p>Det minsta avståndet ger bråket närmast 1.</p><div class=\"facit-matte\">\\[\\begin{aligned}\\frac38&=\\frac{45}{120}\\\\[0.6em]\\frac3{10}&=\\frac{36}{120}\\\\[0.6em]\\frac13&=\\frac{40}{120}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac7{10}\\).</p></div>",
+    "ledtrad": "<p>Hur mycket fattas till 1 för vart och ett av bråken?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "familj": "Jämföra och ordna bråk",
+    "formaga": [
+      "begrepp"
+    ],
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "spel": true,
+    "omrTidigare": "brakrakning",
+    "familjTidigare": [
+      "Jämföra avstånd till ett heltal"
+    ],
+    "alternativ": [
+      {
+        "txt": "\\(\\frac58\\)",
+        "ratt": false,
+        "kommentar": "Avståndet \\(\\frac{3}{8}=\\frac{45}{120}\\) är större än \\(\\frac{36}{120}\\)."
+      },
+      {
+        "txt": "\\(\\frac7{10}\\)",
+        "ratt": true,
+        "kommentar": "Avståndet \\(\\frac{3}{10}=\\frac{36}{120}\\) är minst av de tre avstånden."
+      },
+      {
+        "txt": "\\(\\frac23\\)",
+        "ratt": false,
+        "kommentar": "Avståndet \\(\\frac{1}{3}=\\frac{40}{120}\\) är större än \\(\\frac{36}{120}\\)."
+      }
+    ]
+  },
   {
     "id": "0.307",
     "kap": 0,
@@ -12727,7 +12727,7 @@ window.BANKMA1 = [
       {
         "txt": "\\(\\frac59\\)",
         "ratt": false,
-        "kommentar": "Niondelar är mindre bitar än sjundedelar, så 5/9 är mindre."
+        "kommentar": "Niondelar är mindre bitar än sjundedelar, så \\(\\frac{5}{9}\\) är mindre."
       },
       {
         "txt": "\\(\\frac57\\)",
@@ -12824,12 +12824,12 @@ window.BANKMA1 = [
       {
         "txt": "\\(\\frac49\\gt \\frac5{11}\\)",
         "ratt": false,
-        "kommentar": "Gemensam nämnare ger 4/9 = 44/99 och 5/11 = 45/99, så det första är mindre."
+        "kommentar": "Gemensam nämnare ger \\(\\frac{4}{9}=\\frac{44}{99}\\) och \\(\\frac{5}{11}=\\frac{45}{99}\\), så det första är mindre."
       },
       {
         "txt": "Bråken är lika stora",
         "ratt": false,
-        "kommentar": "Gemensam nämnare ger 44/99 och 45/99. De är inte lika stora."
+        "kommentar": "Gemensam nämnare ger \\(\\frac{44}{99}\\) och \\(\\frac{45}{99}\\). De är inte lika stora."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -13918,7 +13918,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket av talen ligger mellan 2,49 och 2,50?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv gränserna som 2,490 och 2,500</p><p>Skriv gränserna som 2,490 och 2,500. Endast det första alternativet ligger mellan dem.</p><div class=\"facit-matte\">\\[2{,}490\\lt2{,}495\\lt2{,}500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,495.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv gränserna som 2,490 och 2,500</p><p>Endast det första alternativet ligger mellan dem.</p><div class=\"facit-matte\">\\[2{,}490\\lt2{,}495\\lt2{,}500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,495.</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -16746,7 +16746,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>En rätblocksformad låda har måtten \\(x\\), \\(y\\) och \\(z\\) centimeter. Sara påstår att volymen i liter är xyz/100. Visa på två olika sätt vilken formel som är rätt, och förklara hur stort Saras fel blir. En ny längdenhet är \\(k\\) cm, där \\(k\\gt0\\). För vilka \\(k\\) ger produkten av lådans tre mått i den nya enheten direkt volymen i liter? Motivera att du har hittat alla möjligheter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första sättet: omvandla volymen</p><p>Volymen är \\(xyz\\) cm³ och 1 l = 1 000 cm³.</p><div class=\"facit-matte\">\\[V=\\frac{xyz}{1\\,000}\\ \\text{l}\\]</div></li><li><p class=\"facit-rubrik\">Andra sättet: omvandla kantmåtten till dm</p><p>Kantmåtten i dm är \\(x/10\\), \\(y/10\\) och \\(z/10\\), och 1 dm³ = 1 l.</p><div class=\"facit-matte\">\\[V=\\frac{x}{10}\\cdot\\frac{y}{10}\\cdot\\frac{z}{10}\\]</div><div class=\"facit-matte\">\\[=\\frac{xyz}{1\\,000}\\ \\text{l}\\]</div></li><li><p class=\"facit-rubrik\">Saras värde är tio gånger för stort</p><div class=\"facit-matte\">\\[\\frac{xyz/100}{xyz/1\\,000}=10\\]</div><p>Det är en överskattning med 900 procent.</p></li><li><p class=\"facit-rubrik\">Ny längdenhet \\(k\\) cm: \\(k^3=1\\,000\\)</p><p>Talvärdena blir \\(x/k\\), \\(y/k\\) och \\(z/k\\). Produkten \\(xyz/k^3\\) ska vara \\(xyz/1\\,000\\), och eftersom \\(xyz\\gt0\\) krävs</p><div class=\"facit-matte\">\\[k^3=1\\,000\\]</div></li><li><p class=\"facit-rubrik\">Den enda lösningen är \\(k=10\\)</p><p>För positiva \\(k\\) växer \\(k^3\\) när \\(k\\) växer, så det finns bara en lösning. Enheten är decimeter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen är \\(xyz/1\\,000\\) liter. Saras värde är tio gånger för stort (900 % för stort). Bara \\(k=10\\), alltså decimeter, ger liter direkt.</p></div><p><strong>Kontrollera ditt resonemang:</strong> Har du två härledningar, rätt procentuellt fel och en förklaring till vilken längdenhet som ger liter direkt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första sättet: omvandla volymen</p><p>Volymen är \\(xyz\\) cm³ och 1 l = 1 000 cm³.</p><div class=\"facit-matte\">\\[V=\\frac{xyz}{1\\,000}\\ \\text{l}\\]</div></li><li><p class=\"facit-rubrik\">Andra sättet: omvandla kantmåtten till dm</p><p>Kantmåtten i dm är \\(\\dfrac{x}{10}\\), \\(\\dfrac{y}{10}\\) och \\(\\dfrac{z}{10}\\), och 1 dm³ = 1 l.</p><div class=\"facit-matte\">\\[V=\\frac{x}{10}\\cdot\\frac{y}{10}\\cdot\\frac{z}{10}\\]</div><div class=\"facit-matte\">\\[=\\frac{xyz}{1\\,000}\\ \\text{l}\\]</div></li><li><p class=\"facit-rubrik\">Saras värde är tio gånger för stort</p><div class=\"facit-matte\">\\[\\frac{xyz/100}{xyz/1\\,000}=10\\]</div><p>Det är en överskattning med 900 procent.</p></li><li><p class=\"facit-rubrik\">Ny längdenhet \\(k\\) cm: \\(k^3=1\\,000\\)</p><p>Talvärdena blir \\(\\dfrac{x}{k}\\), \\(\\dfrac{y}{k}\\) och \\(\\dfrac{z}{k}\\). Produkten \\(\\dfrac{xyz}{k^3}\\) ska vara \\(\\dfrac{xyz}{1\\,000}\\), och eftersom \\(xyz\\gt0\\) krävs</p><div class=\"facit-matte\">\\[k^3=1\\,000\\]</div></li><li><p class=\"facit-rubrik\">Den enda lösningen är \\(k=10\\)</p><p>För positiva \\(k\\) växer \\(k^3\\) när \\(k\\) växer, så det finns bara en lösning. Enheten är decimeter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen är \\(\\dfrac{xyz}{1\\,000}\\) liter. Saras värde är tio gånger för stort (900 % för stort). Bara \\(k=10\\), alltså decimeter, ger liter direkt.</p></div><p><strong>Kontrollera ditt resonemang:</strong> Har du två härledningar, rätt procentuellt fel och en förklaring till vilken längdenhet som ger liter direkt?</p>",
     "ledtrad": "<p>Hur många kubikcentimeter är en liter? Vad händer med produkten när alla tre måtten delas med samma tal?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -16780,7 +16780,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En låda är 0,4 m lång, 25 cm bred och 2 dm hög. Omar multiplicerar 0,4 · 25 · 2 och skriver svaret 20 l. Svaret råkar vara rätt. Förklara varför enhetsfelen tar ut varandra. Fungerar metoden alltid när ett mått anges i m, ett i cm och ett i dm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera volymen med mått i decimeter</p><div class=\"facit-matte\">\\[0{,}4\\,\\mathrm{m}=4\\,\\mathrm{dm},\\]</div><div class=\"facit-matte\">\\[25\\,\\mathrm{cm}=2{,}5\\,\\mathrm{dm}.\\]</div><div class=\"facit-matte\">\\[V=4\\cdot2{,}5\\cdot2=20\\,\\mathrm{dm}^3=20\\,\\mathrm{l}.\\]</div></li><li><p class=\"facit-rubrik\">Förklara varför talvärdena ger rätt produkt</p><p>Talvärdet 0,4 i meter är en tiondel av talvärdet 4 i decimeter. Talvärdet 25 i centimeter är tio gånger talvärdet 2,5 i decimeter. Faktorerna \\(\\frac1{10}\\) och 10 tar därför ut varandra.</p></li><li><p class=\"facit-rubrik\">Visa att det gäller generellt</p><p>För måtten \\(a\\) m, \\(b\\) cm och \\(c\\) dm blir måtten i decimeter \\(10a\\), \\(b/10\\) och \\(c\\):</p><div class=\"facit-matte\">\\[V=(10a)\\cdot\\frac b{10}\\cdot c=abc\\,\\mathrm{dm}^3=abc\\,\\mathrm{l}.\\]</div><p>Det gäller oavsett måttens talvärden, när exakt ett mått är i meter, ett i centimeter och ett i decimeter. Samma talregel gäller inte för tre godtyckliga enheter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, produkten av talvärdena ger alltid antalet liter med just denna fördelning av enheter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera volymen med mått i decimeter</p><div class=\"facit-matte\">\\[0{,}4\\,\\mathrm{m}=4\\,\\mathrm{dm},\\]</div><div class=\"facit-matte\">\\[25\\,\\mathrm{cm}=2{,}5\\,\\mathrm{dm}.\\]</div><div class=\"facit-matte\">\\[V=4\\cdot2{,}5\\cdot2=20\\,\\mathrm{dm}^3=20\\,\\mathrm{l}.\\]</div></li><li><p class=\"facit-rubrik\">Förklara varför talvärdena ger rätt produkt</p><p>Talvärdet 0,4 i meter är en tiondel av talvärdet 4 i decimeter. Talvärdet 25 i centimeter är tio gånger talvärdet 2,5 i decimeter. Faktorerna \\(\\frac1{10}\\) och 10 tar därför ut varandra.</p></li><li><p class=\"facit-rubrik\">Visa att det gäller generellt</p><p>För måtten \\(a\\) m, \\(b\\) cm och \\(c\\) dm blir måtten i decimeter \\(10a\\), \\(\\dfrac{b}{10}\\) och \\(c\\):</p><div class=\"facit-matte\">\\[V=(10a)\\cdot\\frac b{10}\\cdot c=abc\\,\\mathrm{dm}^3=abc\\,\\mathrm{l}.\\]</div><p>Det gäller oavsett måttens talvärden, när exakt ett mått är i meter, ett i centimeter och ett i decimeter. Samma talregel gäller inte för tre godtyckliga enheter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, produkten av talvärdena ger alltid antalet liter med just denna fördelning av enheter.</p></div>",
     "ledtrad": "<p>Hur många decimeter är varje mått? Vad händer när ett tal blir tio gånger större och ett annat tio gånger mindre?</p>",
     "niva": "A",
     "poang": "0/0/2",
@@ -17104,8 +17104,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En pump ger \\(p\\) ml/s under \\(t\\) minuter, där \\(p\\) och \\(t\\) är positiva. Ta fram en formel för volymen V i m³. Emil föreslår V = pt/1 000. Kan Emils formel ge rätt svar för några positiva \\(p\\) och \\(t\\)? Hur förhåller sig Emils svar till det rätta?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla tiden till sekunder</p><p>Tiden är \\(60t\\) sekunder. Pumpen ger \\(p\\) milliliter varje sekund, så volymen är \\(60pt\\) milliliter.</p></li><li><p class=\"facit-rubrik\">Omvandla volymen till kubikmeter</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^3=1\\,000\\,000\\,\\mathrm{ml}.\\]</div><p>Volymens talvärde i kubikmeter blir därför</p><div class=\"facit-matte\">\\[V=\\frac{60pt}{1\\,000\\,000}=0{,}00006pt.\\]</div></li><li><p class=\"facit-rubrik\">Jämför med Emils formel</p><div class=\"facit-matte\">\\[\\frac{pt/1000}{0{,}00006pt}=\\frac{50}{3}.\\]</div><p>Vi får förkorta med \\(pt\\), eftersom både \\(p\\) och \\(t\\) är positiva. Emils värde är alltid \\(50/3\\) gånger det korrekta, alltså för stort. Likhet skulle kräva \\(pt=0\\), vilket inte är tillåtet här.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V=0{,}00006pt\\). Emils formel ger aldrig rätt svar för positiva \\(p\\) och \\(t\\).</p></div>",
+    "t": "<p>En pump ger \\(p\\) ml/s under \\(t\\) minuter, där \\(p\\) och \\(t\\) är positiva. Ta fram en formel för volymen \\(V\\) i m³. Emil föreslår \\(V=\\dfrac{pt}{1\\,000}\\). Kan Emils formel ge rätt svar för några positiva \\(p\\) och \\(t\\)? Hur förhåller sig Emils svar till det rätta?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla tiden till sekunder</p><p>Tiden är \\(60t\\) sekunder. Pumpen ger \\(p\\) milliliter varje sekund, så volymen är \\(60pt\\) milliliter.</p></li><li><p class=\"facit-rubrik\">Omvandla volymen till kubikmeter</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}^3=1\\,000\\,000\\,\\mathrm{ml}.\\]</div><p>Volymens talvärde i kubikmeter blir därför</p><div class=\"facit-matte\">\\[V=\\frac{60pt}{1\\,000\\,000}=0{,}00006pt.\\]</div></li><li><p class=\"facit-rubrik\">Jämför med Emils formel</p><div class=\"facit-matte\">\\[\\frac{pt/1000}{0{,}00006pt}=\\frac{50}{3}.\\]</div><p>Vi får förkorta med \\(pt\\), eftersom både \\(p\\) och \\(t\\) är positiva. Emils värde är alltid \\(\\dfrac{50}{3}\\) gånger det korrekta, alltså för stort. Likhet skulle kräva \\(pt=0\\), vilket inte är tillåtet här.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V=0{,}00006pt\\). Emils formel ger aldrig rätt svar för positiva \\(p\\) och \\(t\\).</p></div>",
     "ledtrad": "<p>Hur många sekunder är \\(t\\) minuter? Hur många milliliter är en kubikmeter?</p>",
     "niva": "A",
     "poang": "0/0/2",
@@ -17464,8 +17464,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En positiv densitet skrivs som talet \\(d\\) i enheten \\(M/U^3\\). En ny massenhet \\(M^{\\prime}\\) är \\(a\\) gånger så stor som M och en ny längdenhet \\(U^{\\prime}\\) är \\(b\\) gånger så stor som U, där \\(a\\),\\(b\\gt0\\). Härled densitetens nya talvärde och ange precis när det ökar, minskar eller är oförändrat.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck den gamla massenheten med den nya</p><div class=\"facit-matte\">\\[M^{\\prime}=aM\\quad\\Longrightarrow\\quad M=\\frac{M^{\\prime}}a.\\]</div></li><li><p class=\"facit-rubrik\">Uttryck den gamla volymenheten med den nya</p><div class=\"facit-matte\">\\[U^{\\prime}=bU\\quad\\Longrightarrow\\quad U^3=\\frac{(U^{\\prime})^3}{b^3}.\\]</div></li><li><p class=\"facit-rubrik\">Sätt in båda sambanden</p><div class=\"facit-matte\">\\[d\\frac M{U^3}=d\\frac{M^{\\prime}/a}{(U^{\\prime})^3/b^3}=\\frac{db^3}a\\frac{M^{\\prime}}{(U^{\\prime})^3}.\\]</div><p>Det nya talvärdet är alltså \\(db^3/a\\).</p></li><li><p class=\"facit-rubrik\">Jämför det nya talvärdet med det gamla</p><p>Eftersom \\(d\\), \\(a\\) och \\(b\\) är positiva avgör faktorn \\(b^3/a\\):</p><ul><li>Talvärdet ökar om \\(b^3\\gt a\\).</li><li>Talvärdet minskar om \\(b^3\\lt a\\).</li><li>Talvärdet är oförändrat om \\(b^3=a\\).</li></ul><p>Man behöver alltså ta hänsyn till både massenheten och längdenhetens kubiska faktor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(d_{\\mathrm{ny}}=db^3/a\\), med de tre villkoren ovan.</p></div>",
+    "t": "<p>En positiv densitet skrivs som talet \\(d\\) i enheten \\(\\dfrac{M}{U^3}\\). En ny massenhet \\(M^{\\prime}\\) är \\(a\\) gånger så stor som \\(M\\) och en ny längdenhet \\(U^{\\prime}\\) är \\(b\\) gånger så stor som \\(U\\), där \\(a\\),\\(b\\gt0\\). Härled densitetens nya talvärde och ange precis när det ökar, minskar eller är oförändrat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck den gamla massenheten med den nya</p><div class=\"facit-matte\">\\[M^{\\prime}=aM\\quad\\Longrightarrow\\quad M=\\frac{M^{\\prime}}a.\\]</div></li><li><p class=\"facit-rubrik\">Uttryck den gamla volymenheten med den nya</p><div class=\"facit-matte\">\\[U^{\\prime}=bU\\quad\\Longrightarrow\\quad U^3=\\frac{(U^{\\prime})^3}{b^3}.\\]</div></li><li><p class=\"facit-rubrik\">Sätt in båda sambanden</p><div class=\"facit-matte\">\\[d\\frac M{U^3}=d\\frac{M^{\\prime}/a}{(U^{\\prime})^3/b^3}=\\frac{db^3}a\\frac{M^{\\prime}}{(U^{\\prime})^3}.\\]</div><p>Det nya talvärdet är alltså \\(\\dfrac{db^3}{a}\\).</p></li><li><p class=\"facit-rubrik\">Jämför det nya talvärdet med det gamla</p><p>Eftersom \\(d\\), \\(a\\) och \\(b\\) är positiva avgör faktorn \\(\\dfrac{b^3}{a}\\):</p><ul><li>Talvärdet ökar om \\(b^3\\gt a\\).</li><li>Talvärdet minskar om \\(b^3\\lt a\\).</li><li>Talvärdet är oförändrat om \\(b^3=a\\).</li></ul><p>Man behöver alltså ta hänsyn till både massenheten och längdenhetens kubiska faktor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(d_{\\mathrm{ny}}=\\dfrac{db^3}{a}\\), med de tre villkoren ovan.</p></div>",
     "ledtrad": "<p>Vad är en gammal massenhet uttryckt i den nya? Vad är en gammal volymenhet uttryckt i den nya?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -17750,7 +17750,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Nora omvandlar en hastighet från m/s till km/h och sedan tillbaka. Först multipliceras talvärdet med \\(a\\) och sedan med \\(b\\), där \\(a\\), \\(b\\gt0\\). Resultatet blir alltid det tal Nora började med. Bevisar det att båda omvandlingarna är rätt? Ge ett motexempel, ange när startvärdet alltid kommer tillbaka och förklara vilken kontroll som också behövs.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm vad tur-och-retur-testet visar</p><p>Startvärdet \\(v\\gt0\\) blir \\(av\\) efter första steget och \\(abv\\) efter andra:</p><div class=\"facit-matte\">\\[abv=v\\quad\\Longleftrightarrow\\quad ab=1.\\]</div></li><li><p class=\"facit-rubrik\">Ge ett motexempel</p><p>Med \\(a=2\\) och \\(b=0{,}5\\) är produkten 1. Man får alltid tillbaka startvärdet, trots att båda omvandlingsfaktorerna är fel.</p></li><li><p class=\"facit-rubrik\">Gör en oberoende enhetskontroll</p><p>Vid 1 m/s färdas man 3600 m, alltså 3,6 km, på en timme:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m/s}=3600\\,\\mathrm{m/h}=3{,}6\\,\\mathrm{km/h}.\\]</div><p>Det ger \\(a=3{,}6\\). Tillsammans med \\(ab=1\\) följer \\(b=1/3{,}6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Testet visar bara \\(ab=1\\); minst en faktor måste även kontrolleras mot ett känt enhetssamband.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm vad tur-och-retur-testet visar</p><p>Startvärdet \\(v\\gt0\\) blir \\(av\\) efter första steget och \\(abv\\) efter andra:</p><div class=\"facit-matte\">\\[abv=v\\quad\\Longleftrightarrow\\quad ab=1.\\]</div></li><li><p class=\"facit-rubrik\">Ge ett motexempel</p><p>Med \\(a=2\\) och \\(b=0{,}5\\) är produkten 1. Man får alltid tillbaka startvärdet, trots att båda omvandlingsfaktorerna är fel.</p></li><li><p class=\"facit-rubrik\">Gör en oberoende enhetskontroll</p><p>Vid 1 m/s färdas man 3600 m, alltså 3,6 km, på en timme:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m/s}=3600\\,\\mathrm{m/h}=3{,}6\\,\\mathrm{km/h}.\\]</div><p>Det ger \\(a=3{,}6\\). Tillsammans med \\(ab=1\\) följer \\(b=\\dfrac{1}{3{,}6}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Testet visar bara \\(ab=1\\); minst en faktor måste även kontrolleras mot ett känt enhetssamband.</p></div>",
     "ledtrad": "<p>Vilket villkor uppfyller två faktorer som tar ut varandra?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -17784,7 +17784,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En sträcka anges till 1,2 km avrundat till närmaste tiondels kilometer. Tiden anges till 4 min avrundat till närmaste hela minut. Undersök vilka medelhastigheter i m/s som är möjliga och om uppgifterna garanterar en hastighet under 6 m/s.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm de möjliga sträckorna och tiderna</p><p>Avrundning uppåt vid halva steg ger följande gränser, med \\(s\\) i meter och \\(t\\) i sekunder:</p><div class=\"facit-matte\">\\[1150\\le s\\lt1250,\\]</div><div class=\"facit-matte\">\\[210\\le t\\lt270.\\]</div></li><li><p class=\"facit-rubrik\">Bestäm hastighetens nedre och övre gräns</p><p>Kvoten \\(s/t\\) blir mindre med kortare sträcka och längre tid, och större med längre sträcka och kortare tid:</p><div class=\"facit-matte\">\\[\\frac{1150}{270}=\\frac{115}{27}\\approx4{,}259,\\]</div><div class=\"facit-matte\">\\[\\frac{1250}{210}=\\frac{125}{21}\\approx5{,}952.\\]</div><p>Den nedre gränsen uppnås inte eftersom 270 s inte ingår. Den övre uppnås inte eftersom 1250 m inte ingår. Alla mellanliggande värden är möjliga när sträckan och tiden varierar kontinuerligt inom sina intervall.</p></li><li><p class=\"facit-rubrik\">Jämför med 6 m/s</p><div class=\"facit-matte\">\\[\\frac{115}{27}\\lt v\\lt\\frac{125}{21}\\quad\\text{(talvärden i m/s)}.\\]</div><div class=\"facit-matte\">\\[\\frac{125}{21}\\lt\\frac{126}{21}=6.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(115/27\\lt v\\lt125/21\\) m/s. Hastigheten är säkert under 6 m/s.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm de möjliga sträckorna och tiderna</p><p>Avrundning uppåt vid halva steg ger följande gränser, med \\(s\\) i meter och \\(t\\) i sekunder:</p><div class=\"facit-matte\">\\[1150\\le s\\lt1250,\\]</div><div class=\"facit-matte\">\\[210\\le t\\lt270.\\]</div></li><li><p class=\"facit-rubrik\">Bestäm hastighetens nedre och övre gräns</p><p>Kvoten \\(\\dfrac{s}{t}\\) blir mindre med kortare sträcka och längre tid, och större med längre sträcka och kortare tid:</p><div class=\"facit-matte\">\\[\\frac{1150}{270}=\\frac{115}{27}\\approx4{,}259,\\]</div><div class=\"facit-matte\">\\[\\frac{1250}{210}=\\frac{125}{21}\\approx5{,}952.\\]</div><p>Den nedre gränsen uppnås inte eftersom 270 s inte ingår. Den övre uppnås inte eftersom 1250 m inte ingår. Alla mellanliggande värden är möjliga när sträckan och tiden varierar kontinuerligt inom sina intervall.</p></li><li><p class=\"facit-rubrik\">Jämför med 6 m/s</p><div class=\"facit-matte\">\\[\\frac{115}{27}\\lt v\\lt\\frac{125}{21}\\quad\\text{(talvärden i m/s)}.\\]</div><div class=\"facit-matte\">\\[\\frac{125}{21}\\lt\\frac{126}{21}=6.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{115}{27}\\lt v\\lt\\dfrac{125}{21}\\) m/s. Hastigheten är säkert under 6 m/s.</p></div>",
     "ledtrad": "<p>Vilka kombinationer av sträcka och tid gör kvoten minst respektive störst?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -17885,8 +17885,8 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/0/3",
     "familj": "Negativa tal och prioriteringsregler",
-    "t": "<p>Två heltal har summan −10. Hur stor kan deras produkt som mest bli? Kan produkten bli hur negativ som helst?</p><p>Generalisera: summan är \\(-N\\), där N är ett positivt heltal. Bestäm den största möjliga produkten för både jämna och udda N. Motivera att ingen annan taluppdelning ger en större produkt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan −10: ju närmare varandra talen ligger, desto större produkt</p><p>Paren \\(-1\\) och \\(-9\\), \\(-3\\) och \\(-7\\) samt \\(-5\\) och \\(-5\\) ger 9, 21 och 25.</p><div class=\"facit-matte\">\\[(-5)\\cdot(-5)=25\\]</div></li><li><p class=\"facit-rubrik\">Generellt med \\(a+b=-N\\): kvadreringsreglerna ger \\(4ab\\)</p><div class=\"facit-matte\">\\[4ab=(a+b)^2-(a-b)^2\\]</div><div class=\"facit-matte\">\\[4ab=N^2-(a-b)^2\\]</div></li><li><p class=\"facit-rubrik\">Produkten är störst när \\((a-b)^2\\) är minst</p><p>Talen ska alltså ligga så nära varandra som möjligt.</p></li><li><p class=\"facit-rubrik\">Jämnt \\(N\\): talen kan vara lika</p><div class=\"facit-matte\">\\[a=b=-\\tfrac{N}{2}\\]</div><div class=\"facit-matte\">\\[ab=\\tfrac{N^2}{4}\\]</div></li><li><p class=\"facit-rubrik\">Udda \\(N\\): minsta skillnaden är 1</p><div class=\"facit-matte\">\\[a=-\\tfrac{N-1}{2}\\ \\text{och}\\ b=-\\tfrac{N+1}{2}\\]</div><div class=\"facit-matte\">\\[ab=\\tfrac{N^2-1}{4}\\]</div></li><li><p class=\"facit-rubrik\">Ingen minsta produkt: välj \\(a=k\\) och \\(b=-N-k\\)</p><div class=\"facit-matte\">\\[ab=k(-N-k)=-k(N+k)\\]</div><p>När det positiva heltalet \\(k\\) växer blir produkten hur negativ som helst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> För summan −10 är största produkten 25 (\\(-5\\) och \\(-5\\)), men produkten kan bli hur negativ som helst. Största produkten är \\(N^2/4\\) för jämna \\(N\\) och \\((N^2-1)/4\\) för udda \\(N\\).</p></div>",
+    "t": "<p>Två heltal har summan −10. Hur stor kan deras produkt som mest bli? Kan produkten bli hur negativ som helst?</p><p>Generalisera: summan är \\(-N\\), där \\(N\\) är ett positivt heltal. Bestäm den största möjliga produkten för både jämna och udda \\(N\\). Motivera att ingen annan taluppdelning ger en större produkt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan −10: ju närmare varandra talen ligger, desto större produkt</p><p>Paren \\(-1\\) och \\(-9\\), \\(-3\\) och \\(-7\\) samt \\(-5\\) och \\(-5\\) ger 9, 21 och 25.</p><div class=\"facit-matte\">\\[(-5)\\cdot(-5)=25\\]</div></li><li><p class=\"facit-rubrik\">Generellt med \\(a+b=-N\\): kvadreringsreglerna ger \\(4ab\\)</p><div class=\"facit-matte\">\\[4ab=(a+b)^2-(a-b)^2\\]</div><div class=\"facit-matte\">\\[4ab=N^2-(a-b)^2\\]</div></li><li><p class=\"facit-rubrik\">Produkten är störst när \\((a-b)^2\\) är minst</p><p>Talen ska alltså ligga så nära varandra som möjligt.</p></li><li><p class=\"facit-rubrik\">Jämnt \\(N\\): talen kan vara lika</p><div class=\"facit-matte\">\\[a=b=-\\tfrac{N}{2}\\]</div><div class=\"facit-matte\">\\[ab=\\tfrac{N^2}{4}\\]</div></li><li><p class=\"facit-rubrik\">Udda \\(N\\): minsta skillnaden är 1</p><div class=\"facit-matte\">\\[a=-\\tfrac{N-1}{2}\\ \\text{och}\\ b=-\\tfrac{N+1}{2}\\]</div><div class=\"facit-matte\">\\[ab=\\tfrac{N^2-1}{4}\\]</div></li><li><p class=\"facit-rubrik\">Ingen minsta produkt: välj \\(a=k\\) och \\(b=-N-k\\)</p><div class=\"facit-matte\">\\[ab=k(-N-k)=-k(N+k)\\]</div><p>När det positiva heltalet \\(k\\) växer blir produkten hur negativ som helst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> För summan −10 är största produkten 25 (\\(-5\\) och \\(-5\\)), men produkten kan bli hur negativ som helst. Största produkten är \\(\\dfrac{N^2}{4}\\) för jämna \\(N\\) och \\(\\dfrac{N^2-1}{4}\\) för udda \\(N\\).</p></div>",
     "ledtrad": "<p>Vad händer med produkten när två tal med samma summa ligger närmare varandra? Kan du koppla produkten till kvadraten på deras skillnad?</p>",
     "geogebra": false,
     "miniräknare": false,
@@ -19779,7 +19779,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Talen \\(a\\cdot10^m\\) och \\(b\\cdot10^n\\) är positiva och skrivna i grundpotensform. Vilken exponent får deras kvot \\(\\frac{a\\cdot10^m}{b\\cdot10^n}\\) när även den skrivs i grundpotensform?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera talfaktorerna för sig och tiopotenserna för sig</p><div class=\"facit-matte\">\\[\\frac{a\\cdot10^m}{b\\cdot10^n}=\\frac{a}{b}\\cdot10^{m-n}\\]</div></li><li><p class=\"facit-rubrik\">Eftersom \\(1\\le a\\lt10\\) och \\(1\\le b\\lt10\\) ligger \\(\\frac ab\\) mellan 0,1 och 10</p><p>Om \\(\\frac ab\\ge1\\) är kvoten redan i grundpotensform, med exponenten \\(m-n\\).</p></li><li><p class=\"facit-rubrik\">Om \\(\\frac ab\\lt1\\): multiplicera talfaktorn med 10 och minska exponenten med 1</p><p>Till exempel ger \\(\\frac{2\\cdot10^7}{5\\cdot10^3}\\) talfaktorn 0,4:</p><div class=\"facit-matte\">\\[0{,}4\\cdot10^{4}=4\\cdot10^{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m-n\\) om \\(a/b\\ge1\\); \\(m-n-1\\) om \\(a/b\\lt1\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera talfaktorerna för sig och tiopotenserna för sig</p><div class=\"facit-matte\">\\[\\frac{a\\cdot10^m}{b\\cdot10^n}=\\frac{a}{b}\\cdot10^{m-n}\\]</div></li><li><p class=\"facit-rubrik\">Eftersom \\(1\\le a\\lt10\\) och \\(1\\le b\\lt10\\) ligger \\(\\frac ab\\) mellan 0,1 och 10</p><p>Om \\(\\frac ab\\ge1\\) är kvoten redan i grundpotensform, med exponenten \\(m-n\\).</p></li><li><p class=\"facit-rubrik\">Om \\(\\frac ab\\lt1\\): multiplicera talfaktorn med 10 och minska exponenten med 1</p><p>Till exempel ger \\(\\frac{2\\cdot10^7}{5\\cdot10^3}\\) talfaktorn 0,4:</p><div class=\"facit-matte\">\\[0{,}4\\cdot10^{4}=4\\cdot10^{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m-n\\) om \\(\\dfrac{a}{b}\\ge1\\); \\(m-n-1\\) om \\(\\dfrac{a}{b}\\lt1\\).</p></div>",
     "ledtrad": "<p>Vad händer med exponenten om talfaktorn måste multipliceras med 10?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -19800,23 +19800,23 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "\\(m-n\\) om \\(a/b\\ge1\\); \\(m-n-1\\) om \\(a/b\\lt1\\).",
+        "txt": "\\(m-n\\) om \\(\\dfrac{a}{b}\\ge1\\); \\(m-n-1\\) om \\(\\dfrac{a}{b}\\lt1\\).",
         "ratt": true
       },
       {
-        "txt": "\\(m-n\\) om \\(a/b\\ge1\\); \\(m-n+1\\) om \\(a/b\\lt1\\).",
+        "txt": "\\(m-n\\) om \\(\\dfrac{a}{b}\\ge1\\); \\(m-n+1\\) om \\(\\dfrac{a}{b}\\lt1\\).",
         "ratt": false,
-        "kommentar": "Om \\(a/b\\lt1\\) multipliceras talfaktorn med 10. Då ska exponenten minska med 1, inte öka."
+        "kommentar": "Om \\(\\dfrac{a}{b}\\lt1\\) multipliceras talfaktorn med 10. Då ska exponenten minska med 1, inte öka."
       },
       {
-        "txt": "\\(m/n\\) i båda fallen.",
+        "txt": "\\(\\dfrac{m}{n}\\) i båda fallen.",
         "ratt": false,
         "kommentar": "Vid division subtraheras exponenterna. De divideras inte."
       },
       {
         "txt": "\\(m-n\\) i båda fallen.",
         "ratt": false,
-        "kommentar": "Om \\(a/b\\lt1\\) är talfaktorn mindre än 1, och då måste exponenten minska med 1."
+        "kommentar": "Om \\(\\dfrac{a}{b}\\lt1\\) är talfaktorn mindre än 1, och då måste exponenten minska med 1."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -22397,7 +22397,7 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beräkna \\(-24/(-3)\\).</p>",
+    "t": "<p>Beräkna \\(-\\dfrac{24}{-3}\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm tecknet: negativt delat med negativt ger positiv kvot</p><p>Svaret blir positivt.</p></li><li><p class=\"facit-rubrik\">Dividera talens storlek</p><div class=\"facit-matte\">\\[24\\div3=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div>",
     "familj": "Negativa tal och prioriteringsregler",
     "geogebra": false,
@@ -22729,8 +22729,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beräkna \\(30-18/6\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division görs före subtraktion</p><div class=\"facit-matte\">\\[18/6=3\\]</div></li><li><p class=\"facit-rubrik\">Dra bort kvoten från 30</p><div class=\"facit-matte\">\\[30-3=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27</p></div>",
+    "t": "<p>Beräkna \\(30-\\dfrac{18}{6}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division görs före subtraktion</p><div class=\"facit-matte\">\\[\\frac{18}{6}=3\\]</div></li><li><p class=\"facit-rubrik\">Dra bort kvoten från 30</p><div class=\"facit-matte\">\\[30-3=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27</p></div>",
     "familj": "Prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -22742,7 +22742,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Är det 18 eller kvoten 18/6 som ska dras bort från 30?</p>",
+    "ledtrad": "<p>Är det 18 eller kvoten \\(\\frac{18}{6}\\) som ska dras bort från 30?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -23012,7 +23012,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda 12 849 till närmaste hundratal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">12 849 ligger mellan 12 800 och 12 900</p><p>12 849 ligger mellan 12 800 och 12 900.</p></li><li><p class=\"facit-rubrik\">49 till 12 800 men 51 till 12 900</p><p>Avståndet till 12 800 är 49 och till 12 900 är 51. Välj det närmaste talet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 800.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">12 849 ligger mellan 12 800 och 12 900</p></li><li><p class=\"facit-rubrik\">49 till 12 800 men 51 till 12 900</p><p>Avståndet till 12 800 är 49 och till 12 900 är 51. Välj det närmaste talet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 800.</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -23042,7 +23042,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda 4650 till närmaste tusental.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">4650 ligger mellan 4000 och 5000</p><p>4650 ligger mellan 4000 och 5000.</p></li><li><p class=\"facit-rubrik\">650 till 4000 men 350 till 5000</p><p>Avståndet till 4000 är 650 och till 5000 är 350. Välj det närmaste talet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5000.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">4650 ligger mellan 4000 och 5000</p></li><li><p class=\"facit-rubrik\">650 till 4000 men 350 till 5000</p><p>Avståndet till 4000 är 650 och till 5000 är 350. Välj det närmaste talet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5000.</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -23072,7 +23072,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda 38 472 till närmaste tiotal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">38 472 ligger mellan 38 470 och 38 480</p><p>38 472 ligger mellan 38 470 och 38 480.</p></li><li><p class=\"facit-rubrik\">2 till 38 470 men 8 till 38 480</p><p>Avståndet till 38 470 är 2 och till 38 480 är 8. Välj det närmaste talet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 38 470.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">38 472 ligger mellan 38 470 och 38 480</p></li><li><p class=\"facit-rubrik\">2 till 38 470 men 8 till 38 480</p><p>Avståndet till 38 470 är 2 och till 38 480 är 8. Välj det närmaste talet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 38 470.</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -23102,7 +23102,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda 995 till närmaste tiotal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">995 ligger mellan 990 och 1000</p><p>995 ligger mellan 990 och 1000.</p></li><li><p class=\"facit-rubrik\">995 ligger precis i mitten och avrundas uppåt</p><p>995 ligger exakt mitt emellan 990 och 1000. Vid ett halvt steg avrundar vi uppåt, alltså till 1000.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1000.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">995 ligger mellan 990 och 1000</p></li><li><p class=\"facit-rubrik\">995 ligger precis i mitten och avrundas uppåt</p><p>995 ligger exakt mitt emellan 990 och 1000. Vid ett halvt steg avrundar vi uppåt, alltså till 1000.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1000.</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -23132,7 +23132,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda 149 999 till närmaste tusental.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">149 999 ligger mellan 149 000 och 150 000</p><p>149 999 ligger mellan 149 000 och 150 000.</p></li><li><p class=\"facit-rubrik\">999 till 149 000 men bara 1 till 150 000</p><p>Avståndet till 149 000 är 999 och till 150 000 är 1. Välj det närmaste talet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 150 000.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">149 999 ligger mellan 149 000 och 150 000</p></li><li><p class=\"facit-rubrik\">999 till 149 000 men bara 1 till 150 000</p><p>Avståndet till 149 000 är 999 och till 150 000 är 1. Välj det närmaste talet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 150 000.</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -23294,7 +23294,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda 28 460 till två värdesiffror.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De två första värdesiffrorna i 28 460 är 2 och 8</p><p>I 28 460 är de två första värdesiffrorna 2 och 8.</p></li><li><p class=\"facit-rubrik\">Nästa siffra är 4, så 28 står kvar</p><p>Nästa siffra är 4, så 28 behålls. Övriga platser fylls med nollor:</p><div class=\"facit-matte\">\\[28\\,460\\approx28\\,000=2{,}8\\cdot10^4.\\]</div><p>Grundpotensformen visar tydligt de två värdesiffrorna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(28\\,000\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De två första värdesiffrorna i 28 460 är 2 och 8</p></li><li><p class=\"facit-rubrik\">Nästa siffra är 4, så 28 står kvar</p><p>Övriga platser fylls med nollor:</p><div class=\"facit-matte\">\\[28\\,460\\approx28\\,000=2{,}8\\cdot10^4.\\]</div><p>Grundpotensformen visar tydligt de två värdesiffrorna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(28\\,000\\).</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -23324,7 +23324,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Avrunda 0,2081 till tre värdesiffror.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De tre första värdesiffrorna i 0,2081 är 2, 0 och 8</p><p>I 0,2081 är de tre första värdesiffrorna 2, 0 och 8. Den inledande nollan räknas inte, men nollan mellan 2 och 8 räknas.</p></li><li><p class=\"facit-rubrik\">Nästa siffra är 1, så 0,208 står kvar</p><p>Nästa siffra är 1, så de tre värdesiffrorna behålls:</p><div class=\"facit-matte\">\\[0{,}2081\\approx0{,}208.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}208\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De tre första värdesiffrorna i 0,2081 är 2, 0 och 8</p><p>Den inledande nollan räknas inte, men nollan mellan 2 och 8 räknas.</p></li><li><p class=\"facit-rubrik\">Nästa siffra är 1, så 0,208 står kvar</p><p>Nästa siffra är 1, så de tre värdesiffrorna behålls:</p><div class=\"facit-matte\">\\[0{,}2081\\approx0{,}208.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}208\\).</p></div>",
     "familj": "Avrunda till angiven noggrannhet",
     "geogebra": false,
     "miniräknare": false,
@@ -23443,7 +23443,7 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Gör ett överslag av \\(612/19\\). Avrunda täljaren till närmaste hundratal och nämnaren till närmaste tiotal.</p><p>Vilket värde ger överslaget?</p>",
+    "t": "<p>Gör ett överslag av \\(\\dfrac{612}{19}\\). Avrunda täljaren till närmaste hundratal och nämnaren till närmaste tiotal.</p><p>Vilket värde ger överslaget?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">612 blir 600 och 19 blir 20</p><div class=\"facit-matte\">\\[612\\approx600\\]</div><div class=\"facit-matte\">\\[19\\approx20\\]</div></li><li><p class=\"facit-rubrik\">Överslaget blir 600 delat med 20</p><div class=\"facit-matte\">\\[\\frac{600}{20}=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30</p></div>",
     "familj": "Överslag med angiven avrundning",
     "geogebra": false,
@@ -23533,7 +23533,7 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Gör ett överslag av \\(3\\,120/4{,}9\\). Avrunda täljaren till närmaste tusental och nämnaren till närmaste heltal.</p><p>Vilket värde ger överslaget?</p>",
+    "t": "<p>Gör ett överslag av \\(\\dfrac{3\\,120}{4{,}9}\\). Avrunda täljaren till närmaste tusental och nämnaren till närmaste heltal.</p><p>Vilket värde ger överslaget?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">3 120 blir 3 000 och 4,9 blir 5</p><div class=\"facit-matte\">\\[3\\,120\\approx3\\,000\\]</div><div class=\"facit-matte\">\\[4{,}9\\approx5\\]</div></li><li><p class=\"facit-rubrik\">Överslaget blir 3 000 delat med 5</p><div class=\"facit-matte\">\\[\\frac{3\\,000}{5}=600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600</p></div>",
     "familj": "Överslag med angiven avrundning",
     "geogebra": false,
@@ -23726,7 +23726,7 @@ window.BANKMA1 = [
       {
         "txt": "Ungefär 20 kr",
         "ratt": false,
-        "kommentar": "Det är tio gånger för litet. Överslaget blir 1 200 / 6 = 200."
+        "kommentar": "Det är tio gånger för litet. Överslaget blir \\(\\frac{1\\,200}{6}=200\\)."
       },
       {
         "txt": "Ungefär 200 kr",
@@ -23735,12 +23735,12 @@ window.BANKMA1 = [
       {
         "txt": "Ungefär 2 000 kr",
         "ratt": false,
-        "kommentar": "Det är tio gånger för stort. Överslaget blir 1 200 / 6 = 200."
+        "kommentar": "Det är tio gånger för stort. Överslaget blir \\(\\frac{1\\,200}{6}=200\\)."
       },
       {
         "txt": "Ungefär 600 kr",
         "ratt": false,
-        "kommentar": "Det blir 1 200 / 6 = 200. Du har kanske delat med 2 i stället för 6."
+        "kommentar": "Det blir \\(\\frac{1\\,200}{6}=200\\). Du har kanske delat med 2 i stället för 6."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -24880,7 +24880,7 @@ window.BANKMA1 = [
       {
         "txt": "Blandning B",
         "ratt": false,
-        "kommentar": "A har andelen 2/9 ≈ 22 %, och B har andelen 3/14 ≈ 21 %."
+        "kommentar": "A har andelen \\(\\frac{2}{9}\\approx22\\,\\%\\), och B har andelen \\(\\frac{3}{14}\\approx21\\,\\%\\)."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -25296,48 +25296,48 @@ window.BANKMA1 = [
     ]
   },
   {
-  "id": "0.782",
-  "kap": 0,
-  "omr": "andelar",
-  "kurs": [
-    "1a",
-    "1b"
-  ],
-  "niva": "E",
-  "poang": "1/0/0",
-  "t": "<p>Vilken andel är störst?</p>",
-  "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procent som bråk: \\(p\\,\\%=\\frac p{100}\\)</p><p>42 procent är 42 hundradelar.</p><div class=\"facit-matte\">\\[42\\,\\%=\\frac{42}{100}=\\frac{21}{50}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med gemensam nämnare</p><p>126 trehundradelar är mer än 125 trehundradelar.</p><div class=\"facit-matte\">\\[\\begin{aligned}\\frac5{12}&=\\frac{125}{300}\\\\[0.6em]\\frac{21}{50}&=\\frac{126}{300}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42 %.</p></div>",
-  "familj": "Jämföra och omvandla andelar",
-  "geogebra": false,
-  "miniräknare": true,
-  "svarstyp": "alternativ",
-  "rättSvar": null,
-  "tolerans": null,
-  "självrättning": true,
-  "formaga": [
-    "begrepp"
-  ],
-  "ledtrad": "<p>Vad blir varje andel om du skriver alla i procent?</p>",
-  "spel": true,
-  "traningsniva": 2,
-  "arbetsinsats": 2,
-  "familjTidigare": [
-    "Jämföra andelar"
-  ],
-  "alternativ": [
-    {
-      "txt": "\\(\\frac5{12}\\)",
-      "ratt": false,
-      "kommentar": "5/12 = 125/300 är mindre än 42 % = 126/300."
-    },
-    {
-      "txt": "42 %",
-      "ratt": true,
-      "kommentar": "42 % = 126/300 är större än 5/12 = 125/300."
-    }
-  ]
-},
+    "id": "0.782",
+    "kap": 0,
+    "omr": "andelar",
+    "kurs": [
+      "1a",
+      "1b"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilken andel är störst?</p>",
+    "visaAlternativ": true,
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procent som bråk: \\(p\\,\\%=\\frac p{100}\\)</p><p>42 procent är 42 hundradelar.</p><div class=\"facit-matte\">\\[42\\,\\%=\\frac{42}{100}=\\frac{21}{50}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med gemensam nämnare</p><p>126 trehundradelar är mer än 125 trehundradelar.</p><div class=\"facit-matte\">\\[\\begin{aligned}\\frac5{12}&=\\frac{125}{300}\\\\[0.6em]\\frac{21}{50}&=\\frac{126}{300}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42 %.</p></div>",
+    "familj": "Jämföra och omvandla andelar",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": true,
+    "formaga": [
+      "begrepp"
+    ],
+    "ledtrad": "<p>Vad blir varje andel om du skriver alla i procent?</p>",
+    "spel": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "familjTidigare": [
+      "Jämföra andelar"
+    ],
+    "alternativ": [
+      {
+        "txt": "\\(\\frac5{12}\\)",
+        "ratt": false,
+        "kommentar": "\\(\\frac{5}{12}=\\frac{125}{300}\\) är mindre än \\(42\\,\\%=\\frac{126}{300}\\)."
+      },
+      {
+        "txt": "42 %",
+        "ratt": true,
+        "kommentar": "\\(42\\,\\%=\\frac{126}{300}\\) är större än \\(\\frac{5}{12}=\\frac{125}{300}\\)."
+      }
+    ]
+  },
   {
     "id": "0.783",
     "kap": 0,
@@ -25983,7 +25983,7 @@ window.BANKMA1 = [
       {
         "txt": "Tabell B",
         "ratt": false,
-        "kommentar": "I tabell B är kvoten \\(y/x\\) inte konstant: 7/2 = 3,5 men 13/4 = 3,25."
+        "kommentar": "I tabell B är kvoten \\(\\dfrac{y}{x}\\) inte konstant: \\(\\frac{7}{2}=3{,}5\\) men \\(\\frac{13}{4}=3{,}25\\)."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -26087,7 +26087,7 @@ window.BANKMA1 = [
       {
         "txt": "Butik A",
         "ratt": false,
-        "kommentar": "A kostar 72/3 = 24 kr/kg och B kostar 115/5 = 23 kr/kg."
+        "kommentar": "A kostar \\(\\frac{72}{3}=24\\) kr/kg och B kostar \\(\\frac{115}{5}=23\\) kr/kg."
       },
       {
         "txt": "Butik B",
@@ -27034,7 +27034,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 3,
     "t": "<p>Låt \\(E(a)=2(a+3(a-2))-4(a-1)\\) och \\(F(a)=a+10\\).</p>\n<p>a) Förenkla \\(E(a)\\).<br>b) Bestäm det värde på \\(a\\) för vilket \\(E(a)=F(a)\\).<br>c) Bestäm det gemensamma värdet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med den innersta parentesen</p><div class=\"facit-matte\">\\[a+3(a-2)=a+3a-6=4a-6\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 2 och \\(-4\\)</p><div class=\"facit-matte\">\\[E(a)=2(4a-6)-4(a-1)=8a-12-4a+4\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna</p><div class=\"facit-matte\">\\[E(a)=4a-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(E(a)=4a-8\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förenkla \\(E(a)\\) och sätt den lika med \\(F(a)\\)</p><div class=\"facit-matte\">\\[4a-8=a+10\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[3a=18\\ \\Rightarrow\\ a=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=6\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(a=6\\) i det enklare uttrycket \\(F(a)\\)</p><div class=\"facit-matte\">\\[F(6)=6+10=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med den innersta parentesen</p><div class=\"facit-matte\">\\[a+3(a-2)=a+3a-6=4a-6\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 2 och \\(-4\\)</p><div class=\"facit-matte\">\\[E(a)=2(4a-6)-4(a-1)=8a-12-4a+4\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna</p><div class=\"facit-matte\">\\[E(a)=4a-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(E(a)=4a-8\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förenkla \\(E(a)\\) och sätt den lika med \\(F(a)\\)</p><div class=\"facit-matte\">\\[4a-8=a+10\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(a\\) i vänsterledet</p><div class=\"facit-matte\">\\[3a=18\\ \\Rightarrow\\ a=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=6\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(a=6\\) i det enklare uttrycket \\(F(a)\\)</p><div class=\"facit-matte\">\\[F(6)=6+10=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16</p></div></div></div></div>",
     "ledtrad": "<p>Vad blir den innersta parentesen i \\(E(a)\\)? Vilken ekvation får du sedan i b)?</p>",
     "niva": "C",
     "poang": "2/1/0",
@@ -27078,7 +27078,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Låt \\(E(a)=2(a+3(a-2))-4(a-1)\\) och \\(F(a)=a+10\\).</p><p>Bestäm det värde på \\(a\\) för vilket \\(E(a)=F(a)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förenkla \\(E(a)\\) och sätt den lika med \\(F(a)\\)</p><div class=\"facit-matte\">\\[4a-8=a+10\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[3a=18\\ \\Rightarrow\\ a=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=6\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förenkla \\(E(a)\\) och sätt den lika med \\(F(a)\\)</p><div class=\"facit-matte\">\\[4a-8=a+10\\]</div></li><li><p class=\"facit-rubrik\">Samla \\(a\\) i vänsterledet</p><div class=\"facit-matte\">\\[3a=18\\ \\Rightarrow\\ a=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=6\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "ledtrad": "<p>Hur skriver du \\(E(a)\\) så enkelt som möjligt? Vilken ekvation får du då?</p>",
@@ -27362,7 +27362,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "arbetsinsats": 3,
-    "t": "<p>Uttrycken är \\(A=30x^2-45x\\) och \\(B=20x^2-30x\\).</p>\n<p>a) Faktorisera båda så långt som möjligt.<br>b) Visa med de faktoriserade formerna att kvoten \\(A/B\\) är konstant där den är definierad.<br>c) Ange för vilka \\(x\\) kvoten \\(A/B\\) inte är definierad.</p>",
+    "t": "<p>Uttrycken är \\(A=30x^2-45x\\) och \\(B=20x^2-30x\\).</p>\n<p>a) Faktorisera båda så långt som möjligt.<br>b) Visa med de faktoriserade formerna att kvoten \\(\\dfrac{A}{B}\\) är konstant där den är definierad.<br>c) Ange för vilka \\(x\\) kvoten \\(\\dfrac{A}{B}\\) inte är definierad.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(15x\\) ur \\(A\\) och \\(10x\\) ur \\(B\\)</p><div class=\"facit-matte\">\\[A=15x(2x-3)\\]</div><div class=\"facit-matte\">\\[B=10x(2x-3)\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med de gemensamma faktorerna \\(5x\\) och \\((2x-3)\\)</p><div class=\"facit-matte\">\\[\\frac AB=\\frac{15x(2x-3)}{10x(2x-3)}=\\frac32\\]</div></li><li><p class=\"facit-rubrik\">Kvoten är inte definierad där nämnaren är noll</p><div class=\"facit-matte\">\\[10x(2x-3)=0\\]</div><div class=\"facit-matte\">\\[x=0\\ \\text{eller}\\ x=\\frac32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(A=15x(2x-3)\\), \\(B=10x(2x-3)\\) b) \\(\\frac AB=\\frac32\\) c) \\(x=0\\) och \\(x=\\frac32\\)</p></div>",
     "ledtrad": "<p>Vilka faktorer är gemensamma, och när är nämnaren noll?</p>",
     "niva": "C",
@@ -27548,7 +27548,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Omkretsen av en rektangel är \\(P=2l+2b\\). Vilken formel ger bredden \\(b\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(2l\\) från båda leden</p><div class=\"facit-matte\">\\[P-2l=2b\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[b=\\frac{P-2l}{2}=\\frac P2-l\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=P/2-l\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(2l\\) från båda leden</p><div class=\"facit-matte\">\\[P-2l=2b\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[b=\\frac{P-2l}{2}=\\frac P2-l\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\dfrac{P}{2}-l\\)</p></div>",
     "ledtrad": "<p>Vilka två steg får \\(b\\) att stå ensamt?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -27569,7 +27569,7 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "\\(b=(P-l)/2\\)",
+        "txt": "\\(b=\\dfrac{P-l}{2}\\)",
         "ratt": false,
         "kommentar": "Det är 2l som ska dras från P, inte \\(l\\)."
       },
@@ -27579,12 +27579,12 @@ window.BANKMA1 = [
         "kommentar": "Efter \\(P-2l=2b\\) måste båda leden också delas med 2."
       },
       {
-        "txt": "\\(b=P/2-2l\\)",
+        "txt": "\\(b=\\dfrac{P}{2}-2l\\)",
         "ratt": false,
-        "kommentar": "När \\(P-2l\\) delas med 2 blir det \\(P/2-l\\), inte \\(P/2-2l\\)."
+        "kommentar": "När \\(P-2l\\) delas med 2 blir det \\(\\dfrac{P}{2}-l\\), inte \\(\\dfrac{P}{2}-2l\\)."
       },
       {
-        "txt": "\\(b=P/2-l\\)",
+        "txt": "\\(b=\\dfrac{P}{2}-l\\)",
         "ratt": true
       }
     ],
@@ -27601,7 +27601,7 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En bil som kör \\(s\\) km och använder F liter bensin har förbrukningen \\(c=100F/s\\) liter per 100 km. Bil A använder 18 liter på 240 km och bil B 14 liter på 200 km. Hur många liter mindre bensin använder bil B än bil A på en resa som är 600 km?</p>",
+    "t": "<p>En bil som kör \\(s\\) km och använder \\(F\\) liter bensin har förbrukningen \\(c=\\dfrac{100F}{s}\\) liter per 100 km. Bil A använder 18 liter på 240 km och bil B 14 liter på 200 km. Hur många liter mindre bensin använder bil B än bil A på en resa som är 600 km?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förbrukning per 100 km: \\(c=\\frac{100F}{s}\\)</p><div class=\"facit-matte\">\\[c_A=\\frac{100\\cdot18}{240}=7{,}5\\]</div><div class=\"facit-matte\">\\[c_B=\\frac{100\\cdot14}{200}=7\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden på 600 km, alltså 6 gånger 100 km</p><div class=\"facit-matte\">\\[(7{,}5-7)\\cdot6=3\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 liter</p></div>",
     "ledtrad": "<p>Hur mycket bensin drar varje bil på 100 km? Hur många sådana sträckor är resan?</p>",
     "niva": "E",
@@ -27635,7 +27635,7 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>En triangel har arean 63 cm² och basen 9 cm. Använd \\(A=bh/2\\) för att bestämma höjden.</p>",
+    "t": "<p>En triangel har arean 63 cm² och basen 9 cm. Använd \\(A=\\dfrac{bh}{2}\\) för att bestämma höjden.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in i \\(A=\\frac{bh}{2}\\)</p><div class=\"facit-matte\">\\[63=\\frac{9h}{2}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med 2 och dela med 9</p><div class=\"facit-matte\">\\[126=9h\\]</div><div class=\"facit-matte\">\\[h=14\\,\\text{cm}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\frac{9\\cdot14}{2}=63\\,\\text{cm}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 cm</p></div>",
     "ledtrad": "<p>Hur får du bort divisionen med 2?</p>",
     "niva": "E",
@@ -27722,8 +27722,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Energiformeln är \\(E=Pt\\), där \\(P\\gt0\\). Vilken omskrivning ger tiden \\(t\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut den sökta storheten genom att göra samma sak i båda leden</p><p>Dela båda leden med P.</p><div class=\"facit-matte\">\\[E=Pt\\quad\\Rightarrow\\quad t=\\frac EP\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=\\frac EP\\)</p></div>",
-    "ledtrad": "<p>Vilken räkneoperation tar bort multiplikationen med P?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut den sökta storheten genom att göra samma sak i båda leden</p><p>Dela båda leden med \\(P\\).</p><div class=\"facit-matte\">\\[E=Pt\\quad\\Rightarrow\\quad t=\\frac EP\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=\\frac EP\\)</p></div>",
+    "ledtrad": "<p>Vilken räkneoperation tar bort multiplikationen med \\(P\\)?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "arbetsinsats": 1,
@@ -27743,23 +27743,23 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "\\(t=E/P\\)",
+        "txt": "\\(t=\\dfrac{E}{P}\\)",
         "ratt": true
       },
       {
         "txt": "\\(t=EP\\)",
         "ratt": false,
-        "kommentar": "Dela båda leden med P. Då ska P stå i nämnaren."
+        "kommentar": "Dela båda leden med \\(P\\). Då ska \\(P\\) stå i nämnaren."
       },
       {
-        "txt": "\\(t=P/E\\)",
+        "txt": "\\(t=\\dfrac{P}{E}\\)",
         "ratt": false,
-        "kommentar": "\\(E/P\\) ger \\(t\\), inte \\(P/E\\)."
+        "kommentar": "\\(\\dfrac{E}{P}\\) ger \\(t\\), inte \\(\\dfrac{P}{E}\\)."
       },
       {
         "txt": "\\(t=E-P\\)",
         "ratt": false,
-        "kommentar": "P och \\(t\\) multipliceras. Då ska man dela, inte subtrahera."
+        "kommentar": "\\(P\\) och \\(t\\) multipliceras. Då ska man dela, inte subtrahera."
       }
     ]
   },
@@ -27841,7 +27841,7 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>Lös ekvationen \\(-2x/3+1=x/4+5/2\\).</p>",
+    "t": "<p>Lös ekvationen \\(-\\dfrac{2x}{3}+1=\\dfrac{x}{4}+\\dfrac{5}{2}\\).</p>",
     "kgInstruktion": "Svara exakt med ett bråk.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">12 är delbart med 3, 4 och 2: multiplicera alla termer med 12</p><p>\\(12\\cdot\\frac{2x}3=8x\\), \\(12\\cdot\\frac x4=3x\\) och \\(12\\cdot\\frac52=30\\).</p><div class=\"facit-matte\">\\[-8x+12=3x+30\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(3x\\) och 12 från båda leden</p><div class=\"facit-matte\">\\[-11x=18\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(-11\\)</p><div class=\"facit-matte\">\\[x=-\\frac{18}{11}\\]</div></li><li><p class=\"facit-rubrik\">Båda leden blir \\(\\frac{23}{11}\\)</p><div class=\"facit-matte\">\\[\\text{VL}=-\\frac23\\cdot\\left(-\\frac{18}{11}\\right)+1\\]</div><div class=\"facit-matte\">\\[=\\frac{12}{11}+1=\\frac{23}{11}\\]</div><div class=\"facit-matte\">\\[\\text{HL}=\\frac14\\cdot\\left(-\\frac{18}{11}\\right)+\\frac52\\]</div><div class=\"facit-matte\">\\[=-\\frac9{22}+\\frac{55}{22}\\]</div><div class=\"facit-matte\">\\[=\\frac{46}{22}=\\frac{23}{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-\\frac{18}{11}\\)</p></div>",
     "ledtrad": "<p>Vilket tal tar bort alla nämnarna samtidigt?</p>",
@@ -28168,9 +28168,9 @@ window.BANKMA1 = [
         "ratt": true
       },
       {
-        "txt": "\\(x/2=5\\)",
+        "txt": "\\(\\dfrac{x}{2}=5\\)",
         "ratt": false,
-        "kommentar": "\\(x/2=5\\) ger \\(x=10\\)."
+        "kommentar": "\\(\\dfrac{x}{2}=5\\) ger \\(x=10\\)."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -28447,7 +28447,7 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Ett batteri får användas från och med −15 °C upp till, men inte inklusive, 45 °C. Vilket villkor gäller för temperaturen T?</p>",
+    "t": "<p>Ett batteri får användas från och med −15 °C upp till, men inte inklusive, 45 °C. Vilket villkor gäller för temperaturen \\(T\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från och med −15 °C: gränsen −15 ingår</p><div class=\"facit-matte\">\\[T\\ge-15\\]</div></li><li><p class=\"facit-rubrik\">Upp till, men inte inklusive, 45 °C: gränsen 45 ingår inte</p><div class=\"facit-matte\">\\[T\\lt45\\]</div></li><li><p class=\"facit-rubrik\">Skriv båda gränserna i en olikhet</p><div class=\"facit-matte\">\\[-15\\le T\\lt45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-15\\le T\\lt45\\)</p></div>",
     "ledtrad": "<p>Vilken formulering tar med en gräns och vilken utesluter den?</p>",
     "niva": "E",
@@ -29042,8 +29042,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Låt \\(A(B)=\\frac{B+2}{B}\\), där \\(B\\neq0\\). Undersök om A ökar, minskar eller är oförändrat när B ersätts av 2B. Behandla både positiva och negativa B och motivera generellt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp bråket i två termer</p><div class=\"facit-matte\">\\[A(B)=\\frac{B+2}{B}=1+\\frac2B\\]</div></li><li><p class=\"facit-rubrik\">Ersätt B med 2B</p><div class=\"facit-matte\">\\[A(2B)=1+\\frac2{2B}=1+\\frac1B\\]</div></li><li><p class=\"facit-rubrik\">Undersök skillnaden mellan nytt och gammalt värde</p><div class=\"facit-matte\">\\[A(2B)-A(B)=\\frac1B-\\frac2B=-\\frac1B\\]</div></li><li><p class=\"facit-rubrik\">Tecknet på \\(-\\frac1B\\) beror på B</p><p>För \\(B\\gt0\\) är \\(-\\frac1B\\lt0\\), så A minskar. För \\(B\\lt0\\) är \\(-\\frac1B\\gt0\\), så A ökar. Skillnaden är aldrig noll, så A är aldrig oförändrat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A minskar när \\(B\\gt0\\) och ökar när \\(B\\lt0\\).</p></div>",
+    "t": "<p>Låt \\(A(B)=\\frac{B+2}{B}\\), där \\(B\\neq0\\). Undersök om \\(A\\) ökar, minskar eller är oförändrat när \\(B\\) ersätts av 2B. Behandla både positiva och negativa \\(B\\) och motivera generellt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp bråket i två termer</p><div class=\"facit-matte\">\\[A(B)=\\frac{B+2}{B}=1+\\frac2B\\]</div></li><li><p class=\"facit-rubrik\">Ersätt \\(B\\) med 2B</p><div class=\"facit-matte\">\\[A(2B)=1+\\frac2{2B}=1+\\frac1B\\]</div></li><li><p class=\"facit-rubrik\">Undersök skillnaden mellan nytt och gammalt värde</p><div class=\"facit-matte\">\\[A(2B)-A(B)=\\frac1B-\\frac2B=-\\frac1B\\]</div></li><li><p class=\"facit-rubrik\">Tecknet på \\(-\\frac1B\\) beror på \\(B\\)</p><p>För \\(B\\gt0\\) är \\(-\\frac1B\\lt0\\), så \\(A\\) minskar. För \\(B\\lt0\\) är \\(-\\frac1B\\gt0\\), så \\(A\\) ökar. Skillnaden är aldrig noll, så \\(A\\) är aldrig oförändrat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\) minskar när \\(B\\gt0\\) och ökar när \\(B\\lt0\\).</p></div>",
     "ledtrad": "<p>Vilket tecken har skillnaden mellan det nya och det gamla värdet?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -30150,7 +30150,7 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Ett rätblock har volymen V = lbh. Volymen är 120 cm³, längden 6 cm och bredden 4 cm. Bestäm höjden.</p>",
+    "t": "<p>Ett rätblock har volymen \\(V=lbh\\). Volymen är 120 cm³, längden 6 cm och bredden 4 cm. Bestäm höjden.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in de kända värdena i formeln \\(V=lbh\\)</p><div class=\"facit-matte\">\\[120=6\\cdot4\\cdot h\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera ihop de kända faktorerna</p><div class=\"facit-matte\">\\[120=24h\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 24 för att få \\(h\\) ensamt</p><div class=\"facit-matte\">\\[h=\\frac{120}{24}=5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in höjden i formeln</p><div class=\"facit-matte\">\\[6\\cdot4\\cdot5=120\\ \\mathrm{cm^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Höjden är 5 cm.</p></div>",
     "ledtrad": "<p>Sätt in volymen, längden och bredden i formeln \\(V=lbh\\). Vilken ekvation får du för \\(h\\)?</p>",
     "niva": "E",
@@ -30361,7 +30361,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Två fordon startar samtidigt och kör samma sträcka på 24 km med konstant fart. Det ena kör dubbelt så fort som det andra och kommer fram 10 minuter tidigare. Bestäm båda farterna i km/h, den lägre först. Du kan använda s = vt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv farterna och restiderna</p><p>Låt den lägre farten vara \\(v\\) km/h. Den högre är då 2v km/h. Sträcka dividerad med fart ger tiderna i timmar:</p><div class=\"facit-matte\">\\[t_\\mathrm{långsam}=\\frac{24}{v}\\]</div><div class=\"facit-matte\">\\[t_\\mathrm{snabb}=\\frac{24}{2v}=\\frac{12}{v}.\\]</div></li><li><p class=\"facit-rubrik\">Skriv tidsskillnaden i samma enhet</p><div class=\"facit-matte\">\\[10\\,\\mathrm{min}=\\frac{10}{60}\\,\\mathrm{h}=\\frac16\\,\\mathrm{h}.\\]</div><div class=\"facit-matte\">\\[\\frac{24}{v}-\\frac{12}{v}=\\frac16.\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[\\frac{12}{v}=\\frac16\\quad\\Rightarrow\\quad72=v.\\]</div><p>Farterna är därför 72 km/h och \\(2\\cdot72=144\\) km/h.</p></li><li><p class=\"facit-rubrik\">Kontrollera restiderna</p><div class=\"facit-matte\">\\[\\frac{24}{72}\\,\\mathrm{h}=20\\,\\mathrm{min}\\]</div><div class=\"facit-matte\">\\[\\frac{24}{144}\\,\\mathrm{h}=10\\,\\mathrm{min}.\\]</div><p>Skillnaden är 10 minuter, som i frågan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 km/h och 144 km/h.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv farterna och restiderna</p><p>Låt den lägre farten vara \\(v\\) km/h. Den högre är då 2v km/h. Sträcka dividerad med fart ger tiderna i timmar:</p><div class=\"facit-matte\">\\[t_\\mathrm{långsam}=\\frac{24}{v}\\]</div><div class=\"facit-matte\">\\[t_\\mathrm{snabb}=\\frac{24}{2v}=\\frac{12}{v}.\\]</div></li><li><p class=\"facit-rubrik\">Skriv tidsskillnaden i samma enhet</p><div class=\"facit-matte\">\\[10\\,\\mathrm{min}=\\frac{10}{60}\\,\\mathrm{h}=\\frac16\\,\\mathrm{h}.\\]</div><div class=\"facit-matte\">\\[\\frac{24}{v}-\\frac{12}{v}=\\frac16.\\]</div></li><li><p class=\"facit-rubrik\">Förenkla vänsterledet och lös ut \\(v\\)</p><div class=\"facit-matte\">\\[\\frac{12}{v}=\\frac16\\quad\\Rightarrow\\quad72=v.\\]</div><p>Farterna är därför 72 km/h och \\(2\\cdot72=144\\) km/h.</p></li><li><p class=\"facit-rubrik\">Kontrollera restiderna</p><div class=\"facit-matte\">\\[\\frac{24}{72}\\,\\mathrm{h}=20\\,\\mathrm{min}\\]</div><div class=\"facit-matte\">\\[\\frac{24}{144}\\,\\mathrm{h}=10\\,\\mathrm{min}.\\]</div><p>Skillnaden är 10 minuter, som i frågan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 km/h och 144 km/h.</p></div>",
     "ledtrad": "<p>Hur uttrycker du restiden med sträckan och farten?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -30409,7 +30409,7 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>Ett ljus är från början 14 cm högt. Modellen \\(H=14-t/3\\) ger höjden efter \\(t\\) timmar och används för \\(0\\le t\\le42\\). Hur högt är ljuset enligt modellen efter 9 timmar?</p>",
+    "t": "<p>Ett ljus är från början 14 cm högt. Modellen \\(H=14-\\dfrac{t}{3}\\) ger höjden efter \\(t\\) timmar och används för \\(0\\le t\\le42\\). Hur högt är ljuset enligt modellen efter 9 timmar?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in de kända värdena i formeln</p><div class=\"facit-matte\">\\[H=14-\\frac93=14-3=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 cm</p></div>",
     "ledtrad": "<p>Hur många centimeter har brunnit ner på 9 timmar?</p>",
     "niva": "E",
@@ -30542,7 +30542,7 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>Lös ekvationen \\((x-2)/5=3\\).</p>",
+    "t": "<p>Lös ekvationen \\(\\dfrac{x-2}{5}=3\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela täljaren delas med 5: multiplicera båda leden med 5</p><div class=\"facit-matte\">\\[x-2=15\\]</div></li><li><p class=\"facit-rubrik\">Addera 2 till båda leden</p><div class=\"facit-matte\">\\[x=17\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=17\\)</p><div class=\"facit-matte\">\\[\\frac{17-2}5=\\frac{15}5=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=17\\)</p></div>",
     "ledtrad": "<p>Vad måste \\(x-2\\) vara om en femtedel av det är 3?</p>",
     "niva": "E",
@@ -30645,7 +30645,7 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>Lös ekvationen \\((5x+1)/6=(2x+5)/3\\).</p>",
+    "t": "<p>Lös ekvationen \\(\\dfrac{5x+1}{6}=\\dfrac{2x+5}{3}\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">6 tar bort båda nämnarna; högerledet får faktorn 2</p><div class=\"facit-matte\">\\[5x+1=2(2x+5)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in 2</p><div class=\"facit-matte\">\\[5x+1=4x+10\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(4x\\) och 1 från båda leden</p><div class=\"facit-matte\">\\[x=9\\]</div></li><li><p class=\"facit-rubrik\">Båda leden blir \\(\\frac{23}3\\)</p><div class=\"facit-matte\">\\[\\frac{5\\cdot9+1}6=\\frac{46}6=\\frac{23}3\\]</div><div class=\"facit-matte\">\\[\\frac{2\\cdot9+5}3=\\frac{23}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=9\\)</p></div>",
     "ledtrad": "<p>Vilket tal kan du multiplicera båda leden med för att få bort båda nämnarna?</p>",
     "niva": "E",
@@ -30976,7 +30976,7 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En givare fungerar när \\(-20&lt;T\\le50\\), där T är temperaturen i °C. Vilken beskrivning stämmer?</p>",
+    "t": "<p>En givare fungerar när \\(-20&lt;T\\le50\\), där \\(T\\) är temperaturen i °C. Vilken beskrivning stämmer?</p>",
     "visaAlternativ": true,
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid −20 står \\(\\lt\\): −20 ingår inte</p><p>Givaren fungerar bara vid temperaturer över −20 °C.</p></li><li><p class=\"facit-rubrik\">Vid 50 står \\(\\le\\): 50 ingår</p><p>Givaren fungerar också vid precis 50 °C.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 °C är tillåtet men inte −20 °C.</p></div>",
     "ledtrad": "<p>Fungerar givaren vid precis \\(-20\\) °C? Fungerar den vid precis 50 °C?</p>",
@@ -31784,7 +31784,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Låt \\(E(x)=a(x+2)-b(2x-1)\\). Man vet att \\(E(3)=20\\) och att</p><p>\\(E(x)-E(-x)=10x\\)</p><p>för alla \\(x\\).</p><p>Bestäm \\(a\\), \\(b\\) och ett förenklat uttryck för \\(E(x)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(a\\) och \\(b\\) och samla</p><div class=\"facit-matte\">\\[E(x)=ax+2a-2bx+b\\]</div><div class=\"facit-matte\">\\[=(a-2b)x+(2a+b)\\]</div></li><li><p class=\"facit-rubrik\">I \\(E(x)-E(-x)\\) tar talen ut varandra</p><div class=\"facit-matte\">\\[E(x)-E(-x)=2(a-2b)x\\]</div><p>Detta ska vara \\(10x\\) för alla \\(x\\), så</p><div class=\"facit-matte\">\\[a-2b=5\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(E(3)=20\\)</p><div class=\"facit-matte\">\\[3(a-2b)+2a+b=20\\]</div><div class=\"facit-matte\">\\[15+2a+b=20\\]</div><div class=\"facit-matte\">\\[2a+b=5\\]</div></li><li><p class=\"facit-rubrik\">Lös de två villkoren</p><p>Det första villkoret ger \\(a=5+2b\\). Sätt in i det andra:</p><div class=\"facit-matte\">\\[2(5+2b)+b=5\\]</div><div class=\"facit-matte\">\\[10+5b=5\\]</div><div class=\"facit-matte\">\\[b=-1\\]</div><div class=\"facit-matte\">\\[a=5+2\\cdot(-1)=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(a\\) och \\(b\\)</p><div class=\"facit-matte\">\\[E(x)=(3+2)x+(6-1)\\]</div><div class=\"facit-matte\">\\[=5x+5\\]</div><p>Kontroll: \\(E(3)=15+5=20\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\), \\(b=-1\\) och \\(E(x)=5x+5\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(a\\) och \\(b\\) och samla</p><div class=\"facit-matte\">\\[E(x)=ax+2a-2bx+b\\]</div><div class=\"facit-matte\">\\[=(a-2b)x+(2a+b)\\]</div></li><li><p class=\"facit-rubrik\">I \\(E(x)-E(-x)\\) tar talen ut varandra</p><div class=\"facit-matte\">\\[E(x)-E(-x)=2(a-2b)x\\]</div><p>Detta ska vara \\(10x\\) för alla \\(x\\), så</p><div class=\"facit-matte\">\\[a-2b=5\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(E(3)=20\\)</p><div class=\"facit-matte\">\\[3(a-2b)+2a+b=20\\]</div><div class=\"facit-matte\">\\[15+2a+b=20\\]</div><div class=\"facit-matte\">\\[2a+b=5\\]</div></li><li><p class=\"facit-rubrik\">Lös de två villkoren</p><p>Det första villkoret ger \\(a=5+2b\\). Sätt in i det andra:</p><div class=\"facit-matte\">\\[2(5+2b)+b=5\\]</div><div class=\"facit-matte\">\\[10+5b=5\\]</div><div class=\"facit-matte\">\\[b=-1\\]</div><div class=\"facit-matte\">\\[a=5+2\\cdot(-1)=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(a\\) och \\(b\\)</p><div class=\"facit-matte\">\\[E(x)=(3+2)x+(6-1)\\]</div><div class=\"facit-matte\">\\[=5x+5\\]</div><p>Kontroll:</p><div class=\"facit-matte\">\\[E(3)=15+5=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\), \\(b=-1\\) och \\(E(x)=5x+5\\).</p></div>",
     "ledtrad": "<p>Vilka termer försvinner när du subtraherar \\(E(-x)\\) från \\(E(x)\\)?</p>",
     "niva": "A",
     "poang": "0/0/2",
@@ -32779,7 +32779,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Formeln \\(y=ax+b\\), där \\(a\\ne0\\), ska lösas ut med avseende på \\(x\\). Albin påstår att lösningen är</p><p>\\(x=\\frac ya-b.\\)</p><p>För vilka värden på \\(a\\) och \\(b\\) stämmer Albins formel för alla värden på \\(y\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut \\(x\\) korrekt</p><p>Eftersom \\(a\\neq0\\) kan båda leden divideras med \\(a\\):</p><div class=\"facit-matte\">\\[x=\\frac{y-b}{a}=\\frac ya-\\frac ba.\\]</div></li><li><p class=\"facit-rubrik\">Jämför med Albins formel</p><p>Y-termerna är redan lika. Konstanterna måste också vara lika:</p><div class=\"facit-matte\">\\[\\frac ba=b.\\]</div></li><li><p class=\"facit-rubrik\">Bestäm alla parameterfall</p><p>Multiplicera med \\(a\\), som inte är noll:</p><div class=\"facit-matte\">\\[b=ab\\quad\\Rightarrow\\quad b(1-a)=0.\\]</div><p>En produkt är noll när minst en faktor är noll. Alltså \\(b=0\\) eller \\(a=1\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera båda fallen</p><p>Om \\(b=0\\) blir båda formlerna \\(x=y/a\\), för varje \\(a\\neq0\\). Om \\(a=1\\) blir båda \\(x=y-b\\), för varje \\(b\\). Villkoren behövs och räcker för att formlerna ska vara lika för alla \\(y\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=0\\) eller \\(a=1\\), med det givna kravet \\(a\\ne0\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut \\(x\\) korrekt</p><p>Eftersom \\(a\\neq0\\) kan båda leden divideras med \\(a\\):</p><div class=\"facit-matte\">\\[x=\\frac{y-b}{a}=\\frac ya-\\frac ba.\\]</div></li><li><p class=\"facit-rubrik\">Jämför med Albins formel</p><p>Y-termerna är redan lika. Konstanterna måste också vara lika:</p><div class=\"facit-matte\">\\[\\frac ba=b.\\]</div></li><li><p class=\"facit-rubrik\">Bestäm alla parameterfall</p><p>Multiplicera med \\(a\\), som inte är noll:</p><div class=\"facit-matte\">\\[b=ab\\quad\\Rightarrow\\quad b(1-a)=0.\\]</div><p>En produkt är noll när minst en faktor är noll. Alltså \\(b=0\\) eller \\(a=1\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera båda fallen</p><p>Om \\(b=0\\) blir båda formlerna \\(x=\\dfrac{y}{a}\\), för varje \\(a\\neq0\\). Om \\(a=1\\) blir båda \\(x=y-b\\), för varje \\(b\\). Villkoren behövs och räcker för att formlerna ska vara lika för alla \\(y\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=0\\) eller \\(a=1\\), med det givna kravet \\(a\\ne0\\).</p></div>",
     "ledtrad": "<p>Vad får du om du först drar bort \\(b\\) och sedan delar hela ledet med \\(a\\)? När är det lika med Albins svar?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -32811,9 +32811,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>Ohms lag är U = IR, där U är spänningen i volt, I strömmen i ampere och R resistansen i ohm. Bestäm R när \\(U=12\\) V och \\(I=0{,}5\\) A.</p>",
+    "t": "<p>Ohms lag är \\(U=IR\\), där \\(U\\) är spänningen i volt, \\(I\\) strömmen i ampere och \\(R\\) resistansen i ohm. Bestäm \\(R\\) när \\(U=12\\) V och \\(I=0{,}5\\) A.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=IR\\). Dela båda leden med \\(I\\)</p><div class=\"facit-matte\">\\[R=\\frac UI\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[R=\\frac{12}{0{,}5}=24\\,\\Omega\\]</div><p>Kontroll: \\(0{,}5\\cdot24=12\\) V.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(24\\,\\Omega\\)</p></div>",
-    "ledtrad": "<p>Vilken operation får R att stå ensamt?</p>",
+    "ledtrad": "<p>Vilken operation får \\(R\\) att stå ensamt?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "arbetsinsats": 1,
@@ -32932,7 +32932,7 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En rektangel har omkretsen P och en sida \\(a\\gt0\\). Lös ut den andra sidan \\(b\\) ur \\(P=2a+2b\\). Bestäm också villkoret på P och \\(a\\) för att rektangeln ska ha två positiva sidlängder. Motivera.</p>",
+    "t": "<p>En rektangel har omkretsen \\(P\\) och en sida \\(a\\gt0\\). Lös ut den andra sidan \\(b\\) ur \\(P=2a+2b\\). Bestäm också villkoret på \\(P\\) och \\(a\\) för att rektangeln ska ha två positiva sidlängder. Motivera.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(2a\\) och dela med 2</p><div class=\"facit-matte\">\\[b=\\frac P2-a\\]</div></li><li><p class=\"facit-rubrik\">Villkor: \\(b\\gt0\\)</p><div class=\"facit-matte\">\\[\\frac P2-a\\gt0\\ \\Leftrightarrow\\ P\\gt2a\\]</div><p>Tillsammans med \\(a\\gt0\\) ger det två positiva sidor med omkretsen \\(P\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\frac P2-a\\), med villkoret \\(P\\gt2a\\).</p></div>",
     "ledtrad": "<p>Vilket villkor måste den framräknade bredden uppfylla?</p>",
     "niva": "C",
@@ -33442,12 +33442,12 @@ window.BANKMA1 = [
         "ratt": true
       },
       {
-        "txt": "\\(6x=32/8\\)",
+        "txt": "\\(6x=\\dfrac{32}{8}\\)",
         "ratt": false,
         "kommentar": "8 läggs till \\(6x\\), så den ska subtraheras, inte divideras bort."
       },
       {
-        "txt": "\\(x+8=32/6\\)",
+        "txt": "\\(x+8=\\dfrac{32}{6}\\)",
         "ratt": false,
         "kommentar": "Om man delar med 6 måste alla termer delas, även 8."
       }
@@ -33545,8 +33545,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Låt \\(A=5x+4-2x\\) och \\(B=2(x+3)+x-2\\). Visa att \\(A=B\\) för alla \\(x\\). Undersök sedan om något tal \\(k\\) gör att \\(C=k(x+1)+2x\\) också är lika med A för alla \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förenkla A och B</p><div class=\"facit-matte\">\\[A=5x-2x+4=3x+4\\]</div><div class=\"facit-matte\">\\[B=2x+6+x-2=3x+4\\]</div><p>A och B är samma uttryck, så \\(A=B\\) för alla \\(x\\).</p></li><li><p class=\"facit-rubrik\">Multiplicera in \\(k\\) i C och samla \\(x\\)-termerna</p><div class=\"facit-matte\">\\[C=kx+k+2x=(k+2)x+k\\]</div></li><li><p class=\"facit-rubrik\">Både \\(x\\)-termen och talet måste stämma med A</p><div class=\"facit-matte\">\\[k+2=3\\]</div><div class=\"facit-matte\">\\[k=4\\]</div><p>Det första villkoret ger \\(k=1\\) och det andra \\(k=4\\). Inget \\(k\\) uppfyller båda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A=B\\) för alla \\(x\\). Det finns inget tal \\(k\\) som gör C lika med A för alla \\(x\\).</p></div>",
+    "t": "<p>Låt \\(A=5x+4-2x\\) och \\(B=2(x+3)+x-2\\). Visa att \\(A=B\\) för alla \\(x\\). Undersök sedan om något tal \\(k\\) gör att \\(C=k(x+1)+2x\\) också är lika med \\(A\\) för alla \\(x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förenkla \\(A\\) och \\(B\\)</p><div class=\"facit-matte\">\\[A=5x-2x+4=3x+4\\]</div><div class=\"facit-matte\">\\[B=2x+6+x-2=3x+4\\]</div><p>\\(A\\) och \\(B\\) är samma uttryck, så \\(A=B\\) för alla \\(x\\).</p></li><li><p class=\"facit-rubrik\">Multiplicera in \\(k\\) i C och samla \\(x\\)-termerna</p><div class=\"facit-matte\">\\[C=kx+k+2x=(k+2)x+k\\]</div></li><li><p class=\"facit-rubrik\">Både \\(x\\)-termen och talet måste stämma med \\(A\\)</p><div class=\"facit-matte\">\\[k+2=3\\]</div><div class=\"facit-matte\">\\[k=4\\]</div><p>Det första villkoret ger \\(k=1\\) och det andra \\(k=4\\). Inget \\(k\\) uppfyller båda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A=B\\) för alla \\(x\\). Det finns inget tal \\(k\\) som gör C lika med \\(A\\) för alla \\(x\\).</p></div>",
     "ledtrad": "<p>Hur skriver du \\(A\\) och \\(B\\) så enkelt som möjligt? Vad måste \\(k\\) vara för både \\(x\\)-termen och talet?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -33734,7 +33734,7 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>Lös \\(x/2\\ge7\\).</p>",
+    "t": "<p>Lös \\(\\dfrac{x}{2}\\ge7\\).</p>",
     "kgInstruktion": "Svara med en olikhet.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med det positiva talet 2</p><div class=\"facit-matte\">\\[x\\ge14\\]</div><p>Multiplikation med ett positivt tal behåller olikhetens riktning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\ge14\\)</p></div>",
     "ledtrad": "<p>Vilken operation tar bort divisionen med 2?</p>",
@@ -33962,7 +33962,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Om Elias tjänade 3 000 kr mer skulle Elias lön vara 1,4 gånger Saras lön. Saras lön är \\(x\\) kr. Skriv ett förenklat uttryck för Elias lön.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">3 000 kr mer än Elias lön är \\(1{,}4x\\) kr</p><p>Kalla Elias lön L. Då gäller</p><div class=\"facit-matte\">\\[L+3000=1{,}4x\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 3 000 kr</p><div class=\"facit-matte\">\\[L=1{,}4x-3000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}4x-3000\\) kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">3 000 kr mer än Elias lön är \\(1{,}4x\\) kr</p><p>Kalla Elias lön \\(L\\). Då gäller</p><div class=\"facit-matte\">\\[L+3000=1{,}4x\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 3 000 kr</p><div class=\"facit-matte\">\\[L=1{,}4x-3000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}4x-3000\\) kr</p></div>",
     "ledtrad": "<p>Vilket belopp beskriver \\(1{,}4x\\): Elias nuvarande lön eller lönen efter ökningen?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -34346,7 +34346,7 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Energin E i joule ges av \\(E=Pt\\), där P mäts i watt och \\(t\\) i sekunder. En apparat har effekten 750 W och används i 2 minuter. Bestäm energin i joule.</p>",
+    "t": "<p>Energin \\(E\\) i joule ges av \\(E=Pt\\), där P mäts i watt och \\(t\\) i sekunder. En apparat har effekten 750 W och används i 2 minuter. Bestäm energin i joule.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Formeln kräver tiden i sekunder</p><div class=\"facit-matte\">\\[t=2\\cdot60=120\\,\\text{s}\\]</div></li><li><p class=\"facit-rubrik\">Energi: \\(E=Pt\\)</p><div class=\"facit-matte\">\\[E=750\\cdot120=90\\,000\\,\\text{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 000 J</p></div>",
     "ledtrad": "<p>Vilken tidsenhet kräver formeln?</p>",
     "niva": "E",
@@ -34402,7 +34402,7 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "\\(l=4\\) och \\(b=3\\) ger \\(A=7\\), men 7/4 = 1,75.",
+        "txt": "\\(l=4\\) och \\(b=3\\) ger \\(A=7\\), men \\(\\frac{7}{4}=1{,}75\\).",
         "ratt": false,
         "kommentar": "\\(l=4\\) och \\(b=3\\) ger \\(A=12\\), inte 7."
       },
@@ -34412,9 +34412,9 @@ window.BANKMA1 = [
         "kommentar": "\\(l=4\\) och \\(b=3\\) ger \\(A=12\\), inte 7."
       },
       {
-        "txt": "\\(l=4\\) och \\(b=3\\) ger \\(A=12\\), men 12/4 = 3.",
+        "txt": "\\(l=4\\) och \\(b=3\\) ger \\(A=12\\), men \\(\\frac{12}{4}=3\\).",
         "ratt": false,
-        "kommentar": "Det visar att \\(b=A/l\\) fungerar, men inte vad Kalles formel ger."
+        "kommentar": "Det visar att \\(b=\\dfrac{A}{l}\\) fungerar, men inte vad Kalles formel ger."
       },
       {
         "txt": "\\(l=4\\) och \\(b=3\\) ger \\(A=12\\), men 12 − 4 = 8.",
@@ -36024,7 +36024,7 @@ window.BANKMA1 = [
         "kommentar": "Det är omvänt: 14 kr per km ska multipliceras med \\(x\\)."
       },
       {
-        "txt": "\\(14+55/x\\)",
+        "txt": "\\(14+\\dfrac{55}{x}\\)",
         "ratt": false,
         "kommentar": "Priset per km ska multipliceras med antalet km."
       }
@@ -36801,7 +36801,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Tre likadana anteckningsböcker och en penna för 18 kr kostar tillsammans 93 kr. Vad kostar en anteckningsbok?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset för böckerna plus pennan</p><p>Låt en anteckningsbok kosta \\(x\\) kr.</p><div class=\"facit-matte\">\\[3x+18=93\\]</div></li><li><p class=\"facit-rubrik\">Dra bort pennans pris</p><div class=\"facit-matte\">\\[3x=75\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3, antalet böcker</p><div class=\"facit-matte\">\\[x=25\\]</div><p>Kontroll: \\(3\\cdot25+18=75+18=93\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset för böckerna plus pennan</p><p>Låt en anteckningsbok kosta \\(x\\) kr.</p><div class=\"facit-matte\">\\[3x+18=93\\]</div></li><li><p class=\"facit-rubrik\">Dra bort pennans pris</p><div class=\"facit-matte\">\\[3x=75\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3, antalet böcker</p><div class=\"facit-matte\">\\[x=25\\]</div><p>Kontroll:</p><div class=\"facit-matte\">\\[3\\cdot25+18=75+18=93\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 kr.</p></div>",
     "ledtrad": "<p>Vilka olika varor ingår i det totala priset?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -37466,7 +37466,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "arbetsinsats": 2,
-    "t": "<p>Två uttryck är \\(A=12x+18\\) och \\(B=2x+3\\). För \\(x\\neq-1{,}5\\) ska A vara \\(k\\) gånger B. Bestäm \\(k\\).</p>",
+    "t": "<p>Två uttryck är \\(A=12x+18\\) och \\(B=2x+3\\). För \\(x\\neq-1{,}5\\) ska \\(A\\) vara \\(k\\) gånger \\(B\\). Bestäm \\(k\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 6 ur \\(A\\)</p><div class=\"facit-matte\">\\[A=6(2x+3)=6B\\]</div></li><li><p class=\"facit-rubrik\">\\(B\\neq0\\) när \\(x\\neq-1{,}5\\)</p><div class=\"facit-matte\">\\[\\frac AB=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=6\\)</p></div>",
     "ledtrad": "<p>Vilken faktor binder samman de två uttrycken?</p>",
     "niva": "E",
@@ -38331,7 +38331,7 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En trapets har positiva baslängder \\(a\\) och \\(b\\). Arean ges av \\(A=(a+b)h/2\\). Lös ut höjden \\(h\\) och visa dina steg.</p>",
+    "t": "<p>En trapets har positiva baslängder \\(a\\) och \\(b\\). Arean ges av \\(A=\\dfrac{(a+b)h}{2}\\). Lös ut höjden \\(h\\) och visa dina steg.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med 2</p><div class=\"facit-matte\">\\[2A=(a+b)h\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med hela summan \\(a+b\\)</p><div class=\"facit-matte\">\\[h=\\frac{2A}{a+b}\\]</div><p>Baserna är positiva, så \\(a+b\\gt0\\) och divisionen är tillåten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h=\\frac{2A}{a+b}\\)</p></div>",
     "ledtrad": "<p>Vilken hel faktor multipliceras höjden med?</p>",
     "niva": "C",
@@ -38451,9 +38451,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>För två parallellkopplade resistorer gäller \\(1/R=1/R_1+1/R_2\\), där \\(R_1\\) och \\(R_2\\) är positiva. Härled en formel för R. Visa sedan att R alltid är mindre än var och en av \\(R_1\\) och \\(R_2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv högerledet med gemensam nämnare</p><p>De positiva resistanserna \\(R_1\\) och \\(R_2\\) ger en positiv nämnare:</p><div class=\"facit-matte\">\\[\\frac1R=\\frac1{R_1}+\\frac1{R_2}=\\frac{R_1+R_2}{R_1R_2}.\\]</div></li><li><p class=\"facit-rubrik\">Lös ut R</p><p>Båda sidor är positiva och skilda från noll. Ta därför det omvända värdet i båda leden:</p><div class=\"facit-matte\">\\[R=\\frac{R_1R_2}{R_1+R_2}.\\]</div></li><li><p class=\"facit-rubrik\">Jämför med \\(R_1\\)</p><div class=\"facit-matte\">\\[\\frac R{R_1}=\\frac{R_2}{R_1+R_2}\\lt1.\\]</div><p>Nämnaren är större än täljaren eftersom \\(R_1\\gt0\\). Därför är \\(R\\lt R_1\\).</p></li><li><p class=\"facit-rubrik\">Jämför med \\(R_2\\)</p><div class=\"facit-matte\">\\[\\frac R{R_2}=\\frac{R_1}{R_1+R_2}\\lt1.\\]</div><p>På samma sätt ger \\(R_2\\gt0\\) att \\(R\\lt R_2\\). Resonemanget gäller alla positiva resistanser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(R=\\frac{R_1R_2}{R_1+R_2}\\), med \\(R\\lt R_1\\) och \\(R\\lt R_2\\).</p></div>",
-    "ledtrad": "<p>Skriv högerledet som ett enda bråk. Hur kan du därefter jämföra R med \\(R_1\\)?</p>",
+    "t": "<p>För två parallellkopplade resistorer gäller \\(\\dfrac{1}{R}=\\dfrac{1}{R_1}+\\dfrac{1}{R_2}\\), där \\(R_1\\) och \\(R_2\\) är positiva. Härled en formel för \\(R\\). Visa sedan att \\(R\\) alltid är mindre än var och en av \\(R_1\\) och \\(R_2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv högerledet med gemensam nämnare</p><p>De positiva resistanserna \\(R_1\\) och \\(R_2\\) ger en positiv nämnare:</p><div class=\"facit-matte\">\\[\\frac1R=\\frac1{R_1}+\\frac1{R_2}=\\frac{R_1+R_2}{R_1R_2}.\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(R\\)</p><p>Båda sidor är positiva och skilda från noll. Ta därför det omvända värdet i båda leden:</p><div class=\"facit-matte\">\\[R=\\frac{R_1R_2}{R_1+R_2}.\\]</div></li><li><p class=\"facit-rubrik\">Jämför med \\(R_1\\)</p><div class=\"facit-matte\">\\[\\frac R{R_1}=\\frac{R_2}{R_1+R_2}\\lt1.\\]</div><p>Nämnaren är större än täljaren eftersom \\(R_1\\gt0\\). Därför är \\(R\\lt R_1\\).</p></li><li><p class=\"facit-rubrik\">Jämför med \\(R_2\\)</p><div class=\"facit-matte\">\\[\\frac R{R_2}=\\frac{R_1}{R_1+R_2}\\lt1.\\]</div><p>På samma sätt ger \\(R_2\\gt0\\) att \\(R\\lt R_2\\). Resonemanget gäller alla positiva resistanser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(R=\\frac{R_1R_2}{R_1+R_2}\\), med \\(R\\lt R_1\\) och \\(R\\lt R_2\\).</p></div>",
+    "ledtrad": "<p>Skriv högerledet som ett enda bråk. Hur kan du därefter jämföra \\(R\\) med \\(R_1\\)?</p>",
     "niva": "A",
     "poang": "0/0/3",
     "arbetsinsats": 3,
@@ -38484,7 +38484,7 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Arean av en parallelltrapets är \\(A=(a+b)h/2\\). Antag att A, \\(b\\) och \\(h\\) är positiva. Lös ut \\(a\\). När blir även \\(a\\) positiv? Förklara vad gränsfallet betyder.</p>",
+    "t": "<p>Arean av en parallelltrapets är \\(A=\\dfrac{(a+b)h}{2}\\). Antag att A, \\(b\\) och \\(h\\) är positiva. Lös ut \\(a\\). När blir även \\(a\\) positiv? Förklara vad gränsfallet betyder.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera med 2 och dela med \\(h\\)</p><div class=\"facit-matte\">\\[\\frac{2A}{h}=a+b\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(b\\)</p><div class=\"facit-matte\">\\[a=\\frac{2A}{h}-b\\]</div></li><li><p class=\"facit-rubrik\">När är \\(a\\gt0\\)?</p><div class=\"facit-matte\">\\[\\frac{2A}{h}\\gt b\\ \\Leftrightarrow\\ 2A\\gt bh\\]</div><p>Om \\(2A=bh\\) blir \\(a=0\\), och figuren är en triangel i stället för en parallelltrapets. Om \\(2A\\lt bh\\) blir \\(a\\) negativ, vilket är omöjligt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=\\frac{2A}{h}-b\\), positiv när \\(2A\\gt bh\\).</p></div>",
     "ledtrad": "<p>Vilka krav ställer geometrin på värdet av den bas du löser ut?</p>",
     "niva": "C",
@@ -39098,7 +39098,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "arbetsinsats": 3,
-    "t": "<p>Låt \\(D=(x+a)^2-(x-a)^2\\) för reella \\(x\\) och \\(a\\). Härled en förenklad form och bestäm precis när D är positivt, negativt respektive noll. Undersök också när D är oberoende av \\(x\\).</p>",
+    "t": "<p>Låt \\(D=(x+a)^2-(x-a)^2\\) för reella \\(x\\) och \\(a\\). Härled en förenklad form och bestäm precis när \\(D\\) är positivt, negativt respektive noll. Undersök också när \\(D\\) är oberoende av \\(x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsreglerna: \\((x\\pm a)^2=x^2\\pm2ax+a^2\\)</p><div class=\"facit-matte\">\\[D=x^2+2ax+a^2-(x^2-2ax+a^2)\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2\\) och \\(a^2\\) tar ut varandra</p><div class=\"facit-matte\">\\[D=4ax\\]</div></li><li><p class=\"facit-rubrik\">Tecknet på \\(D\\) är tecknet på produkten \\(ax\\)</p><p>\\(D\\gt0\\) när \\(a\\) och \\(x\\) har samma tecken, \\(D\\lt0\\) när de har olika tecken och \\(D=0\\) när \\(a=0\\) eller \\(x=0\\).</p></li><li><p class=\"facit-rubrik\">Oberoende av \\(x\\)</p><p>För ett fast \\(a\\) beror \\(4ax\\) inte av \\(x\\) bara när \\(a=0\\). Då är \\(D=0\\) för alla \\(x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(D=4ax\\). Positivt vid samma tecken, negativt vid olika tecken, noll när \\(a=0\\) eller \\(x=0\\). Oberoende av \\(x\\) bara när \\(a=0\\).</p></div>",
     "ledtrad": "<p>Vilka termer tar ut varandra när hela den andra kvadraten subtraheras?</p>",
     "niva": "A",
@@ -39235,7 +39235,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Multiplicera ett tal med 3 och subtrahera sedan 7. Resultatet är 26. Bestäm talet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Översätt meningen till en ekvation</p><p>Kalla talet \\(x\\). Först gånger 3, sedan minus 7:</p><div class=\"facit-matte\">\\[3x-7=26\\]</div></li><li><p class=\"facit-rubrik\">Gör den sista operationen baklänges: addera 7</p><div class=\"facit-matte\">\\[3x=33\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3</p><div class=\"facit-matte\">\\[x=11\\]</div><p>Kontroll: \\(3\\cdot11-7=33-7=26\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Översätt meningen till en ekvation</p><p>Kalla talet \\(x\\). Först gånger 3, sedan minus 7:</p><div class=\"facit-matte\">\\[3x-7=26\\]</div></li><li><p class=\"facit-rubrik\">Gör den sista operationen baklänges: addera 7</p><div class=\"facit-matte\">\\[3x=33\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3</p><div class=\"facit-matte\">\\[x=11\\]</div><p>Kontroll:</p><div class=\"facit-matte\">\\[3\\cdot11-7=33-7=26\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11</p></div>",
     "ledtrad": "<p>Vilken operation gjordes sist, och hur gör du den baklänges?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -39302,7 +39302,7 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En taxi tar 45 kr i startavgift och 12 kr per km. En kund räknar ut sträckan som 165/12 när resan kostade 165 kr. Hur många kilometer för stort blir kundens svar?</p>",
+    "t": "<p>En taxi tar 45 kr i startavgift och 12 kr per km. En kund räknar ut sträckan som \\(\\frac{165}{12}\\) när resan kostade 165 kr. Hur många kilometer för stort blir kundens svar?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kundens beräkning</p><div class=\"facit-matte\">\\[\\frac{165}{12}=13{,}75\\,\\mathrm{km}\\]</div></li><li><p class=\"facit-rubrik\">Startavgiften ger ingen körsträcka</p><p>Bara \\(165-45=120\\) kr betalas för kilometrarna.</p><div class=\"facit-matte\">\\[\\frac{120}{12}=10\\,\\mathrm{km}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mellan svaren</p><div class=\"facit-matte\">\\[13{,}75-10=3{,}75\\,\\mathrm{km}\\]</div><p>Felet är startavgiften delad med kilometerpriset, \\(\\frac{45}{12}=3{,}75\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,75 km för stort.</p></div>",
     "ledtrad": "<p>Vilken del av betalningen motsvarar ingen körsträcka?</p>",
     "niva": "E",
@@ -39372,8 +39372,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En rektangel har omkretsen \\(P\\gt0\\). Skillnaden mellan den längre och den kortare sidan är \\(d\\ge0\\). Härled uttryck för båda sidlängderna. Bestäm precis vilket villkor på P och \\(d\\) som krävs för att båda sidorna ska vara positiva. Tolka även fallet \\(d=0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv sidlängderna</p><p>Låt \\(b\\) vara den kortare sidan. Den andra sidan är \\(b+d\\). Omkretsen ger</p><div class=\"facit-matte\">\\[P=2b+2(b+d)=4b+2d.\\]</div></li><li><p class=\"facit-rubrik\">Lös ut båda sidorna</p><div class=\"facit-matte\">\\[b=\\frac{P-2d}{4}\\]</div><div class=\"facit-matte\">\\[b+d=\\frac{P+2d}{4}.\\]</div></li><li><p class=\"facit-rubrik\">Undersök när sidorna är positiva</p><p>Eftersom \\(P\\gt0\\) och \\(d\\ge0\\) är \\(P+2d\\) positivt. Den längre sidan är därför alltid positiv under de givna villkoren. Den kortare sidan kräver</p><div class=\"facit-matte\">\\[\\frac{P-2d}{4}\\gt0\\quad\\Longleftrightarrow\\quad P\\gt2d.\\]</div><p>Vid \\(P=2d\\) blir den kortare sidan noll. Vid \\(P\\lt2d\\) blir den negativ. Kravet \\(P\\gt2d\\) behövs och räcker alltså för en rektangel med två positiva sidlängder.</p></li><li><p class=\"facit-rubrik\">Tolka lika långa sidor</p><p>Om \\(d=0\\) är båda sidorna \\(P/4\\). Rektangeln är då en kvadrat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidorna är \\(\\frac{P-2d}{4}\\) och \\(\\frac{P+2d}{4}\\). De är positiva precis när \\(P\\gt2d\\). \\(d=0\\) ger en kvadrat.</p></div>",
+    "t": "<p>En rektangel har omkretsen \\(P\\gt0\\). Skillnaden mellan den längre och den kortare sidan är \\(d\\ge0\\). Härled uttryck för båda sidlängderna. Bestäm precis vilket villkor på \\(P\\) och \\(d\\) som krävs för att båda sidorna ska vara positiva. Tolka även fallet \\(d=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv sidlängderna</p><p>Låt \\(b\\) vara den kortare sidan. Den andra sidan är \\(b+d\\). Omkretsen ger</p><div class=\"facit-matte\">\\[P=2b+2(b+d)=4b+2d.\\]</div></li><li><p class=\"facit-rubrik\">Lös ut båda sidorna</p><div class=\"facit-matte\">\\[b=\\frac{P-2d}{4}\\]</div><div class=\"facit-matte\">\\[b+d=\\frac{P+2d}{4}.\\]</div></li><li><p class=\"facit-rubrik\">Undersök när sidorna är positiva</p><p>Eftersom \\(P\\gt0\\) och \\(d\\ge0\\) är \\(P+2d\\) positivt. Den längre sidan är därför alltid positiv under de givna villkoren. Den kortare sidan kräver</p><div class=\"facit-matte\">\\[\\frac{P-2d}{4}\\gt0\\quad\\Longleftrightarrow\\quad P\\gt2d.\\]</div><p>Vid \\(P=2d\\) blir den kortare sidan noll. Vid \\(P\\lt2d\\) blir den negativ. Kravet \\(P\\gt2d\\) behövs och räcker alltså för en rektangel med två positiva sidlängder.</p></li><li><p class=\"facit-rubrik\">Tolka lika långa sidor</p><p>Om \\(d=0\\) är båda sidorna \\(\\dfrac{P}{4}\\). Rektangeln är då en kvadrat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidorna är \\(\\frac{P-2d}{4}\\) och \\(\\frac{P+2d}{4}\\). De är positiva precis när \\(P\\gt2d\\). \\(d=0\\) ger en kvadrat.</p></div>",
     "ledtrad": "<p>Uttryck först båda sidorna med samma variabel. Vad kräver en positiv kortsida?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -39545,7 +39545,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Ett belopp ökas först med 25 % och minskas därefter med 30 kr. Resultatet blir 70 kr.</p><p>Bestäm det ursprungliga beloppet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökning med 25 %: förändringsfaktorn 1,25</p><p>Låt beloppet vara \\(x\\) kr. Efter ökningen är det \\(1{,}25x\\) kr, och sedan dras 30 kr bort.</p><div class=\"facit-matte\">\\[1{,}25x-30=70\\]</div></li><li><p class=\"facit-rubrik\">Lägg tillbaka de 30 kronorna</p><div class=\"facit-matte\">\\[1{,}25x=100\\]</div></li><li><p class=\"facit-rubrik\">Dela med förändringsfaktorn</p><div class=\"facit-matte\">\\[x=\\frac{100}{1{,}25}=80\\]</div><p>Kontroll: \\(80\\cdot1{,}25-30=100-30=70\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökning med 25 %: förändringsfaktorn 1,25</p><p>Låt beloppet vara \\(x\\) kr. Efter ökningen är det \\(1{,}25x\\) kr, och sedan dras 30 kr bort.</p><div class=\"facit-matte\">\\[1{,}25x-30=70\\]</div></li><li><p class=\"facit-rubrik\">Lägg tillbaka de 30 kronorna</p><div class=\"facit-matte\">\\[1{,}25x=100\\]</div></li><li><p class=\"facit-rubrik\">Dela med förändringsfaktorn</p><div class=\"facit-matte\">\\[x=\\frac{100}{1{,}25}=80\\]</div><p>Kontroll:</p><div class=\"facit-matte\">\\[80\\cdot1{,}25-30=100-30=70\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80 kr.</p></div>",
     "ledtrad": "<p>Vad var beloppet innan de 30 kronorna drogs bort? Hur många procent av startbeloppet är det?</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -40401,7 +40401,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 1,
     "t": "<p>Vilken faktor kan brytas ut ur både \\(x^2\\) och \\(x\\) om det som återstår ska ha heltalskoefficienter och inga negativa exponenter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera faktorn \\(x\\)</p><div class=\"facit-matte\">\\[x^2=x\\cdot x,\\]</div><div class=\"facit-matte\">\\[x=x\\cdot1.\\]</div><p>Det som återstår har heltalskoefficienter och inga negativa exponenter.</p></li><li><p class=\"facit-rubrik\">Kontrollera de andra alternativen</p><p>Om \\(x^2\\) eller \\(x^3\\) bryts ut ur termen \\(x\\) behövs negativa exponenter. Om \\(2x\\) bryts ut blir koefficienterna 1/2. Dessa alternativ uppfyller därför inte båda kraven.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera faktorn \\(x\\)</p><div class=\"facit-matte\">\\[x^2=x\\cdot x,\\]</div><div class=\"facit-matte\">\\[x=x\\cdot1.\\]</div><p>Det som återstår har heltalskoefficienter och inga negativa exponenter.</p></li><li><p class=\"facit-rubrik\">Kontrollera de andra alternativen</p><p>Om \\(x^2\\) eller \\(x^3\\) bryts ut ur termen \\(x\\) behövs negativa exponenter. Om \\(2x\\) bryts ut blir koefficienterna \\(\\frac{1}{2}\\). Dessa alternativ uppfyller därför inte båda kraven.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\).</p></div>",
     "ledtrad": "<p>Hur många \\(x\\)-faktorer har den term som innehåller minst antal \\(x\\)?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -40775,12 +40775,12 @@ window.BANKMA1 = [
         "kommentar": "\\(b\\) och \\(h\\) multipliceras. Då ska man dela, inte subtrahera."
       },
       {
-        "txt": "\\(h=b/A\\)",
+        "txt": "\\(h=\\dfrac{b}{A}\\)",
         "ratt": false,
         "kommentar": "Dela båda leden med \\(b\\). Då ska \\(b\\) stå i nämnaren."
       },
       {
-        "txt": "\\(h=A/b\\)",
+        "txt": "\\(h=\\dfrac{A}{b}\\)",
         "ratt": true
       },
       {
@@ -40823,7 +40823,7 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "\\(t=v/s\\)",
+        "txt": "\\(t=\\dfrac{v}{s}\\)",
         "ratt": false,
         "kommentar": "Dela båda leden med \\(v\\). Då ska \\(v\\) stå i nämnaren."
       },
@@ -40838,7 +40838,7 @@ window.BANKMA1 = [
         "kommentar": "\\(v\\) och \\(t\\) multipliceras. Då ska man dela, inte subtrahera."
       },
       {
-        "txt": "\\(t=s/v\\)",
+        "txt": "\\(t=\\dfrac{s}{v}\\)",
         "ratt": true
       }
     ]
@@ -40913,7 +40913,7 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "\\(x=y/2\\)",
+        "txt": "\\(x=\\dfrac{y}{2}\\)",
         "ratt": true
       },
       {
@@ -40927,7 +40927,7 @@ window.BANKMA1 = [
         "kommentar": "2 och \\(x\\) multipliceras. Då ska man dela, inte subtrahera."
       },
       {
-        "txt": "\\(x=2/y\\)",
+        "txt": "\\(x=\\dfrac{2}{y}\\)",
         "ratt": false,
         "kommentar": "Dela båda leden med 2. Då ska 2 stå i nämnaren."
       }
@@ -42433,7 +42433,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett tal multipliceras med 4 och sedan adderas 9. Resultatet blir 45.</p><p>Vilket är talet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv räkneoperationerna i samma ordning som i texten</p><p>Kalla talet \\(x\\).</p><div class=\"facit-matte\">\\[4x+9=45\\]</div></li><li><p class=\"facit-rubrik\">Gör den sista operationen baklänges: subtrahera 9</p><div class=\"facit-matte\">\\[4x=36\\]</div></li><li><p class=\"facit-rubrik\">Gör multiplikationen baklänges: dela med 4</p><div class=\"facit-matte\">\\[x=9\\]</div><p>Kontroll: \\(4\\cdot9+9=36+9=45\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv räkneoperationerna i samma ordning som i texten</p><p>Kalla talet \\(x\\).</p><div class=\"facit-matte\">\\[4x+9=45\\]</div></li><li><p class=\"facit-rubrik\">Gör den sista operationen baklänges: subtrahera 9</p><div class=\"facit-matte\">\\[4x=36\\]</div></li><li><p class=\"facit-rubrik\">Gör multiplikationen baklänges: dela med 4</p><div class=\"facit-matte\">\\[x=9\\]</div><p>Kontroll:</p><div class=\"facit-matte\">\\[4\\cdot9+9=36+9=45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9</p></div>",
     "familj": "Ställa upp och lösa ekvationer",
     "geogebra": false,
     "miniräknare": true,
@@ -42502,7 +42502,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En rektangel har omkretsen 50 cm. Längden är 15 cm.</p><p>Hur bred är rektangeln?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen är två längder och två bredder</p><p>Kalla bredden \\(b\\) cm.</p><div class=\"facit-matte\">\\[2\\cdot15+2b=50\\]</div></li><li><p class=\"facit-rubrik\">Dra bort de två längderna</p><div class=\"facit-matte\">\\[30+2b=50\\]</div><div class=\"facit-matte\">\\[2b=20\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[b=10\\]</div><p>Kontroll: \\(2\\cdot15+2\\cdot10=30+20=50\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen är två längder och två bredder</p><p>Kalla bredden \\(b\\) cm.</p><div class=\"facit-matte\">\\[2\\cdot15+2b=50\\]</div></li><li><p class=\"facit-rubrik\">Dra bort de två längderna</p><div class=\"facit-matte\">\\[30+2b=50\\]</div><div class=\"facit-matte\">\\[2b=20\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[b=10\\]</div><p>Kontroll:</p><div class=\"facit-matte\">\\[2\\cdot15+2\\cdot10=30+20=50\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 cm.</p></div>",
     "familj": "Ställa upp och lösa ekvationer",
     "geogebra": false,
     "miniräknare": true,
@@ -42537,7 +42537,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett gym tar ut en startavgift på 250 kr och sedan 30 kr per besök. Lina har totalt betalat 580 kr.</p><p>Hur många gånger har Lina besökt gymmet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden är startavgift plus 30 kr per besök</p><p>Med \\(x\\) besök är kostnaden \\(250+30x\\) kr.</p><div class=\"facit-matte\">\\[250+30x=580\\]</div></li><li><p class=\"facit-rubrik\">Dra bort startavgiften</p><div class=\"facit-matte\">\\[30x=330\\]</div></li><li><p class=\"facit-rubrik\">Dela med priset per besök</p><div class=\"facit-matte\">\\[x=11\\]</div><p>Kontroll: \\(250+30\\cdot11=250+330=580\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 besök.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden är startavgift plus 30 kr per besök</p><p>Med \\(x\\) besök är kostnaden \\(250+30x\\) kr.</p><div class=\"facit-matte\">\\[250+30x=580\\]</div></li><li><p class=\"facit-rubrik\">Dra bort startavgiften</p><div class=\"facit-matte\">\\[30x=330\\]</div></li><li><p class=\"facit-rubrik\">Dela med priset per besök</p><div class=\"facit-matte\">\\[x=11\\]</div><p>Kontroll:</p><div class=\"facit-matte\">\\[250+30\\cdot11=250+330=580\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 besök.</p></div>",
     "familj": "Ställa upp och lösa ekvationer",
     "geogebra": false,
     "miniräknare": true,
@@ -42571,7 +42571,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En taxiresa kostar 45 kr i grundavgift plus 14 kr per kilometer. En resa kostade 283 kr.</p><p>Hur många kilometer var resan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset är grundavgift plus 14 kr per kilometer</p><p>Kalla sträckan \\(x\\) km.</p><div class=\"facit-matte\">\\[45+14x=283\\]</div></li><li><p class=\"facit-rubrik\">Det som beror på sträckan: dra bort grundavgiften</p><div class=\"facit-matte\">\\[14x=238\\]</div></li><li><p class=\"facit-rubrik\">Dela med kilometerpriset</p><div class=\"facit-matte\">\\[x=17\\]</div><p>Kontroll: \\(45+14\\cdot17=45+238=283\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 km.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset är grundavgift plus 14 kr per kilometer</p><p>Kalla sträckan \\(x\\) km.</p><div class=\"facit-matte\">\\[45+14x=283\\]</div></li><li><p class=\"facit-rubrik\">Det som beror på sträckan: dra bort grundavgiften</p><div class=\"facit-matte\">\\[14x=238\\]</div></li><li><p class=\"facit-rubrik\">Dela med kilometerpriset</p><div class=\"facit-matte\">\\[x=17\\]</div><p>Kontroll:</p><div class=\"facit-matte\">\\[45+14\\cdot17=45+238=283\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 km.</p></div>",
     "familj": "Ställa upp och lösa ekvationer",
     "geogebra": false,
     "miniräknare": true,
@@ -42709,7 +42709,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En cykeluthyrning tar 60 kr i fast avgift och 25 kr per timme. Omar betalade 185 kr.</p><p>Hur många timmar hyrde Omar cykeln?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden är fast avgift plus 25 kr per timme</p><p>Kalla antalet timmar \\(x\\).</p><div class=\"facit-matte\">\\[60+25x=185\\]</div></li><li><p class=\"facit-rubrik\">Dra bort den fasta avgiften</p><div class=\"facit-matte\">\\[25x=125\\]</div></li><li><p class=\"facit-rubrik\">Dela med timpriset</p><div class=\"facit-matte\">\\[x=5\\]</div><p>Kontroll: \\(60+25\\cdot5=60+125=185\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 timmar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden är fast avgift plus 25 kr per timme</p><p>Kalla antalet timmar \\(x\\).</p><div class=\"facit-matte\">\\[60+25x=185\\]</div></li><li><p class=\"facit-rubrik\">Dra bort den fasta avgiften</p><div class=\"facit-matte\">\\[25x=125\\]</div></li><li><p class=\"facit-rubrik\">Dela med timpriset</p><div class=\"facit-matte\">\\[x=5\\]</div><p>Kontroll:</p><div class=\"facit-matte\">\\[60+25\\cdot5=60+125=185\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 timmar.</p></div>",
     "familj": "Ställa upp och lösa ekvationer",
     "geogebra": false,
     "miniräknare": true,
@@ -42743,7 +42743,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Tre vänner delar lika på en restaurangnota. Dessutom lägger var och en till 20 kr i dricks. Var och en betalar då 145 kr.</p><p>Hur mycket var notan utan dricks?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Var och en betalar en tredjedel av notan plus dricks</p><p>Kalla notan \\(x\\) kr.</p><div class=\"facit-matte\">\\[\\frac{x}{3}+20=145\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dricksen</p><div class=\"facit-matte\">\\[\\frac{x}{3}=125\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 3 för hela notan</p><div class=\"facit-matte\">\\[x=375\\]</div><p>Kontroll: \\(375/3=125\\) och \\(125+20=145\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 375 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Var och en betalar en tredjedel av notan plus dricks</p><p>Kalla notan \\(x\\) kr.</p><div class=\"facit-matte\">\\[\\frac{x}{3}+20=145\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dricksen</p><div class=\"facit-matte\">\\[\\frac{x}{3}=125\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 3 för hela notan</p><div class=\"facit-matte\">\\[x=375\\]</div><p>Kontroll: \\(\\dfrac{375}{3}=125\\) och \\(125+20=145\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 375 kr.</p></div>",
     "familj": "Ställa upp och lösa ekvationer",
     "geogebra": false,
     "miniräknare": true,
@@ -42779,7 +42779,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hälften av ett tal minskat med 7 är lika med 11.</p><p>Vilket är talet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hälften av talet, minskat med 7</p><p>Kalla talet \\(x\\).</p><div class=\"facit-matte\">\\[\\frac{x}{2}-7=11\\]</div></li><li><p class=\"facit-rubrik\">Addera 7 till båda leden</p><div class=\"facit-matte\">\\[\\frac{x}{2}=18\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 2</p><div class=\"facit-matte\">\\[x=36\\]</div><p>Kontroll: \\(36/2-7=18-7=11\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hälften av talet, minskat med 7</p><p>Kalla talet \\(x\\).</p><div class=\"facit-matte\">\\[\\frac{x}{2}-7=11\\]</div></li><li><p class=\"facit-rubrik\">Addera 7 till båda leden</p><div class=\"facit-matte\">\\[\\frac{x}{2}=18\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 2</p><div class=\"facit-matte\">\\[x=36\\]</div><p>Kontroll:</p><div class=\"facit-matte\">\\[\\frac{36}{2}-7=18-7=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36</p></div>",
     "familj": "Ställa upp och lösa ekvationer",
     "geogebra": false,
     "miniräknare": true,
@@ -43236,7 +43236,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En lärare köper pennor för 8 kr styck och suddgummin för 5 kr styck. Läraren köper dubbelt så många pennor som suddgummin och betalar 294 kr.</p><p>Hur många pennor köper läraren?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck antalet pennor med antalet suddgummin</p><p>Kalla antalet suddgummin \\(x\\). Pennorna är dubbelt så många, \\(2x\\).</p></li><li><p class=\"facit-rubrik\">Antal gånger pris för båda varorna</p><div class=\"facit-matte\">\\[8\\cdot2x+5x=294\\]</div><div class=\"facit-matte\">\\[21x=294\\]</div><div class=\"facit-matte\">\\[x=14\\]</div></li><li><p class=\"facit-rubrik\">Frågan gäller pennorna</p><div class=\"facit-matte\">\\[2\\cdot14=28\\]</div><p>Kontroll: \\(28\\cdot8+14\\cdot5=224+70=294\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 pennor.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck antalet pennor med antalet suddgummin</p><p>Kalla antalet suddgummin \\(x\\). Pennorna är dubbelt så många, \\(2x\\).</p></li><li><p class=\"facit-rubrik\">Antal gånger pris för båda varorna</p><div class=\"facit-matte\">\\[8\\cdot2x+5x=294\\]</div><div class=\"facit-matte\">\\[21x=294\\]</div><div class=\"facit-matte\">\\[x=14\\]</div></li><li><p class=\"facit-rubrik\">Frågan gäller pennorna</p><div class=\"facit-matte\">\\[2\\cdot14=28\\]</div><p>Kontroll:</p><div class=\"facit-matte\">\\[28\\cdot8+14\\cdot5=224+70=294\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 pennor.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -43481,7 +43481,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Ett företag säljer två produkter. Produkt A ger 40 kr i vinst per styck och produkt B ger 25 kr. De säljer tre gånger så många av B som av A och får totalt 13 800 kr i vinst.</p><p>Hur många av produkt B säljer de?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck antalet B med antalet A</p><p>Kalla antalet sålda av A \\(x\\). Av B säljs \\(3x\\).</p></li><li><p class=\"facit-rubrik\">Vinsten från båda produkterna</p><div class=\"facit-matte\">\\[40x+25\\cdot3x=13\\,800\\]</div><div class=\"facit-matte\">\\[115x=13\\,800\\]</div><div class=\"facit-matte\">\\[x=120\\]</div></li><li><p class=\"facit-rubrik\">Frågan gäller produkt B</p><div class=\"facit-matte\">\\[3\\cdot120=360\\]</div><p>Kontroll: \\(40\\cdot120+25\\cdot360=4\\,800+9\\,000=13\\,800\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 360 st.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck antalet B med antalet A</p><p>Kalla antalet sålda av A \\(x\\). Av B säljs \\(3x\\).</p></li><li><p class=\"facit-rubrik\">Vinsten från båda produkterna</p><div class=\"facit-matte\">\\[40x+25\\cdot3x=13\\,800\\]</div><div class=\"facit-matte\">\\[115x=13\\,800\\]</div><div class=\"facit-matte\">\\[x=120\\]</div></li><li><p class=\"facit-rubrik\">Frågan gäller produkt B</p><div class=\"facit-matte\">\\[3\\cdot120=360\\]</div><p>Kontroll:</p><div class=\"facit-matte\">\\[\\begin{aligned}40\\cdot120+25\\cdot360&=4\\,800+9\\,000\\\\&=13\\,800\\ \\text{kr}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 360 st.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -44188,8 +44188,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Temperatur kan omvandlas med \\(F=1{,}8C+32\\), där C är grader Celsius och F grader Fahrenheit.</p><p>Vid vilken temperatur i grader Celsius är talet på Fahrenheittermometern dubbelt så stort som talet på Celsiustermometern?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbelt så stort betyder \\(F=2C\\): ersätt \\(F\\) med \\(2C\\)</p><div class=\"facit-matte\">\\[2C=1{,}8C+32\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(1{,}8C\\) från båda leden</p><div class=\"facit-matte\">\\[0{,}2C=32\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(0{,}2\\)</p><div class=\"facit-matte\">\\[C=160\\]</div><p>Kontroll: \\(1{,}8\\cdot160+32=288+32=320=2\\cdot160\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(160\\) °C.</p></div>",
+    "t": "<p>Temperatur kan omvandlas med \\(F=1{,}8C+32\\), där \\(C\\) är grader Celsius och \\(F\\) grader Fahrenheit.</p><p>Vid vilken temperatur i grader Celsius är talet på Fahrenheittermometern dubbelt så stort som talet på Celsiustermometern?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dubbelt så stort betyder \\(F=2C\\): ersätt \\(F\\) med \\(2C\\)</p><div class=\"facit-matte\">\\[2C=1{,}8C+32\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(1{,}8C\\) från båda leden</p><div class=\"facit-matte\">\\[0{,}2C=32\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(0{,}2\\)</p><div class=\"facit-matte\">\\[C=160\\]</div><p>Kontroll:</p><div class=\"facit-matte\">\\[\\begin{aligned}1{,}8\\cdot160+32&=288+32\\\\&=320\\\\&=2\\cdot160\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(160\\) °C.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": false,
@@ -44202,7 +44202,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur skriver du med F och C att det ena talet är dubbelt så stort som det andra? Vad kan du då sätta in i stället för F?</p>",
+    "ledtrad": "<p>Hur skriver du med \\(F\\) och \\(C\\) att det ena talet är dubbelt så stort som det andra? Vad kan du då sätta in i stället för \\(F\\)?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
@@ -44436,7 +44436,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/0/2",
     "t": "<p>En båt åker 24 km uppströms på 3 timmar. Samma sträcka nedströms tar 2 timmar. Båtens fart i stilla vatten är densamma hela tiden.</p><p>Hur fort rör sig strömmen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farterna relativt land: \\(v=\\frac{s}{t}\\)</p><div class=\"facit-matte\">\\[\\text{uppströms: }\\frac{24}{3}=8\\,\\mathrm{km/h}\\]</div><div class=\"facit-matte\">\\[\\text{nedströms: }\\frac{24}{2}=12\\,\\mathrm{km/h}\\]</div></li><li><p class=\"facit-rubrik\">Båtens egen fart skriven på två sätt</p><p>Kalla strömmens fart \\(s\\) km/h. Strömmen bromsar uppströms och hjälper till nedströms.</p><div class=\"facit-matte\">\\[8+s=12-s\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(s\\)</p><div class=\"facit-matte\">\\[2s=4\\]</div><div class=\"facit-matte\">\\[s=2\\]</div><p>Kontroll: båtens fart i stilla vatten är \\(8+2=12-2=10\\) km/h.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 km/h.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farterna relativt land: \\(v=\\frac{s}{t}\\)</p><div class=\"facit-matte\">\\[\\text{uppströms: }\\frac{24}{3}=8\\,\\mathrm{km/h}\\]</div><div class=\"facit-matte\">\\[\\text{nedströms: }\\frac{24}{2}=12\\,\\mathrm{km/h}\\]</div></li><li><p class=\"facit-rubrik\">Båtens egen fart skriven på två sätt</p><p>Kalla strömmens fart \\(s\\) km/h. Strömmen bromsar uppströms och hjälper till nedströms.</p><div class=\"facit-matte\">\\[8+s=12-s\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(s\\)</p><div class=\"facit-matte\">\\[2s=4\\]</div><div class=\"facit-matte\">\\[s=2\\]</div><p>Kontroll: båtens fart i stilla vatten är</p><div class=\"facit-matte\">\\[8+2=12-2=10\\ \\text{km/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 km/h.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -45400,7 +45400,7 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Temperatur i Fahrenheit beräknas med \\(F=1{,}8C+32\\). Beräkna F då \\(C=25\\).</p>",
+    "t": "<p>Temperatur i Fahrenheit beräknas med \\(F=1{,}8C+32\\). Beräkna \\(F\\) då \\(C=25\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(C=25\\) i \\(F=1{,}8C+32\\)</p><div class=\"facit-matte\">\\[F=1{,}8\\cdot25+32=45+32=77\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 77</p></div>",
     "familj": "Beräkningar med formler",
     "geogebra": false,
@@ -47634,7 +47634,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>En trafikskola tar 1 800 kr i fast avgift och 620 kr per körlektion.</p><p>a) Skriv en formel för priset \\(y\\) kr för \\(x\\) körlektioner.</p><p>b) Sara betalade totalt 9 240 kr. Hur många körlektioner tog hon?</p><p>c) Vad betyder \\(k\\) och \\(m\\) för priset på trafikskolan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset för \\(x\\) körlektioner</p><div class=\"facit-matte\">\\[620\\cdot x=620x\\]</div></li><li><p class=\"facit-rubrik\">Lägg till den fasta avgiften</p><div class=\"facit-matte\">\\[y=620x+1800\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=620x+1800\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som gick till lektionerna</p><div class=\"facit-matte\">\\[9240-1800=7440\\ \\mathrm{kr}\\]</div></li><li><p class=\"facit-rubrik\">Antalet lektioner</p><div class=\"facit-matte\">\\[x=7440/620=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 körlektioner.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med \\(y=kx+m\\)</p><div class=\"facit-matte\">\\[y=620x+1800\\]</div></li><li><p class=\"facit-rubrik\">Priset för en lektion till</p><p>Priset ökar med 620 kr. Avgiften på 1 800 kr är densamma oavsett antalet lektioner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\) är priset per lektion och \\(m\\) är den fasta avgiften.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset för \\(x\\) körlektioner</p><div class=\"facit-matte\">\\[620\\cdot x=620x\\]</div></li><li><p class=\"facit-rubrik\">Lägg till den fasta avgiften</p><div class=\"facit-matte\">\\[y=620x+1800\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=620x+1800\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som gick till lektionerna</p><div class=\"facit-matte\">\\[9240-1800=7440\\ \\mathrm{kr}\\]</div></li><li><p class=\"facit-rubrik\">Antalet lektioner</p><div class=\"facit-matte\">\\[x=\\frac{7440}{620}=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 körlektioner.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med \\(y=kx+m\\)</p><div class=\"facit-matte\">\\[y=620x+1800\\]</div></li><li><p class=\"facit-rubrik\">Priset för en lektion till</p><p>Priset ökar med 620 kr. Avgiften på 1 800 kr är densamma oavsett antalet lektioner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\) är priset per lektion och \\(m\\) är den fasta avgiften.</p></div></div></div></div>",
     "familj": "Egenskaper hos linjära funktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -47685,7 +47685,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>En trafikskola tar 1 800 kr i fast avgift och 620 kr per körlektion.</p><p>Sara betalade totalt 9 240 kr. Hur många körlektioner tog hon?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som gick till lektionerna</p><div class=\"facit-matte\">\\[9240-1800=7440\\ \\mathrm{kr}\\]</div></li><li><p class=\"facit-rubrik\">Antalet lektioner</p><div class=\"facit-matte\">\\[x=7440/620=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 körlektioner.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som gick till lektionerna</p><div class=\"facit-matte\">\\[9240-1800=7440\\ \\mathrm{kr}\\]</div></li><li><p class=\"facit-rubrik\">Antalet lektioner</p><div class=\"facit-matte\">\\[x=\\frac{7440}{620}=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 körlektioner.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "ledtrad": "<p>Hur mycket av beloppet är körlektioner? Hur många gånger går 620 i det?</p>",
@@ -48435,7 +48435,7 @@ window.BANKMA1 = [
     "poang": "3/0/0",
     "t": "<p>Du ska investera 100 000 kr i ett av två företag.</p><p><strong>A. Sun-Sational Energy:</strong> värdet ökar med 11 000 kr per år<br><strong>B. Energy Eco-lution:</strong> värdet ökar med 8,5 % per år</p><p>a) Ställ upp en matematisk modell för varje företag, där värdet \\(y\\) kr beror av tiden \\(x\\) år.<br>b) Beräkna investeringens värde efter 4 år enligt båda modellerna.<br>c) Vilket företag ger högst värde efter 4 år?</p>",
     "kgInstruktion": "Avrunda värdena i b) till hela hundratal kronor och svara A eller B i c).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A ökar med lika många kronor varje år: linjär modell</p><div class=\"facit-matte\">\\[y_A=100\\,000+11\\,000x\\]</div></li><li><p class=\"facit-rubrik\">B ökar med 8,5 % varje år: exponentiell modell</p><div class=\"facit-matte\">\\[y_B=100\\,000\\cdot1{,}085^x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y_A=100\\,000+11\\,000x\\) och \\(y_B=100\\,000\\cdot1{,}085^x\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) i A</p><div class=\"facit-matte\">\\[y_A=100\\,000+11\\,000\\cdot4\\]</div><div class=\"facit-matte\">\\[y_A=144\\,000\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) i B</p><div class=\"facit-matte\">\\[y_B=100\\,000\\cdot1{,}085^4\\]</div><div class=\"facit-matte\">\\[y_B\\approx138\\,600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A: 144 000 kr, B: cirka 138 600 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför värdena efter 4 år</p><div class=\"facit-matte\">\\[144\\,000\\gt138\\,600\\]</div><p>B:s procentuella ökning har inte hunnit ikapp A:s fasta ökning efter fyra år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sun-Sational Energy (A)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A ökar med lika många kronor varje år: linjär modell</p><div class=\"facit-matte\">\\[y_A=100\\,000+11\\,000x\\]</div></li><li><p class=\"facit-rubrik\">B ökar med 8,5 % varje år: exponentiell modell</p><div class=\"facit-matte\">\\[y_B=100\\,000\\cdot1{,}085^x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y_A=100\\,000+11\\,000x\\) och \\(y_B=100\\,000\\cdot1{,}085^x\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) i A</p><div class=\"facit-matte\">\\[y_A=100\\,000+11\\,000\\cdot4\\]</div><div class=\"facit-matte\">\\[y_A=144\\,000\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) i B</p><div class=\"facit-matte\">\\[y_B=100\\,000\\cdot1{,}085^4\\]</div><div class=\"facit-matte\">\\[y_B\\approx138\\,600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A: 144 000 kr, B: cirka 138 600 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför värdena efter 4 år</p><div class=\"facit-matte\">\\[\\begin{aligned}&y_A=100\\,000+11\\,000\\cdot4=144\\,000\\\\&y_B=100\\,000\\cdot1{,}085^4\\approx138\\,600\\end{aligned}\\]</div><p>B:s procentuella ökning har inte hunnit ikapp A:s fasta ökning efter fyra år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sun-Sational Energy (A)</p></div></div></div></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -48522,7 +48522,7 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Du ska investera 100 000 kr i ett av två företag.</p><p><strong>A. Sun-Sational Energy:</strong> värdet ökar med 11 000 kr per år<br><strong>B. Energy Eco-lution:</strong> värdet ökar med 8,5 % per år</p><p>Vilket företag ger högst värde efter 4 år?</p>",
         "kgInstruktion": "Svara A eller B.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför värdena efter 4 år</p><div class=\"facit-matte\">\\[144\\,000\\gt138\\,600\\]</div><p>B:s procentuella ökning har inte hunnit ikapp A:s fasta ökning efter fyra år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sun-Sational Energy (A)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför värdena efter 4 år</p><div class=\"facit-matte\">\\[\\begin{aligned}&y_A=100\\,000+11\\,000\\cdot4=144\\,000\\\\&y_B=100\\,000\\cdot1{,}085^4\\approx138\\,600\\end{aligned}\\]</div><p>B:s procentuella ökning har inte hunnit ikapp A:s fasta ökning efter fyra år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sun-Sational Energy (A)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "ledtrad": "<p>Vilket av de två värdena efter 4 år är störst?</p>",
@@ -49848,7 +49848,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>En tank innehåller 600 liter vatten. De första 4 minuterna rinner lika mycket vatten ut varje minut. Sedan rinner det ut hälften så mycket per minut. Efter 10 minuter finns 320 liter kvar.</p><p>a) Hur många liter rinner ut per minut under de första 4 minuterna?</p><p>b) Skriv två formler för hur många liter \\(y\\) som finns kvar efter \\(x\\) minuter. En ska gälla de första 4 minuterna och en de följande 6 minuterna.</p><p>c) Gör en tabell som visar hur många liter \\(y\\) som finns kvar efter 0, 4 och 10 minuter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet som har runnit ut</p><div class=\"facit-matte\">\\[600-320=280\\ \\mathrm{liter}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till minuter med den högre takten</p><div class=\"facit-matte\">\\[4+6/2=7\\]</div><div class=\"facit-matte\">\\[280/7=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 liter per minut.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De första 4 minuterna</p><div class=\"facit-matte\">\\[y=600-40x\\]</div><div class=\"facit-matte\">\\[600-40\\cdot4=440\\]</div></li><li><p class=\"facit-rubrik\">Sedan rinner det ut 20 liter per minut</p><div class=\"facit-matte\">\\[y=440-20(x-4)\\]</div><div class=\"facit-matte\">\\[y=520-20x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=600-40x\\) under de första 4 minuterna och \\(y=520-20x\\) under de följande 6 minuterna.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter 4 minuter</p><div class=\"facit-matte\">\\[600-40\\cdot4=440\\]</div></li><li><p class=\"facit-rubrik\">\\(x\\) i minuter och \\(y\\) i liter</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>4</td><td>10</td></tr><tr><th scope=\"row\">y</th><td>600</td><td>440</td><td>320</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600 liter, 440 liter och 320 liter.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet som har runnit ut</p><div class=\"facit-matte\">\\[600-320=280\\ \\mathrm{liter}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till minuter med den högre takten</p><div class=\"facit-matte\">\\[4+\\frac{6}{2}=7\\]</div><div class=\"facit-matte\">\\[\\frac{280}{7}=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 liter per minut.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De första 4 minuterna</p><div class=\"facit-matte\">\\[y=600-40x\\]</div><div class=\"facit-matte\">\\[600-40\\cdot4=440\\]</div></li><li><p class=\"facit-rubrik\">Sedan rinner det ut 20 liter per minut</p><div class=\"facit-matte\">\\[y=440-20(x-4)\\]</div><div class=\"facit-matte\">\\[y=520-20x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=600-40x\\) under de första 4 minuterna och \\(y=520-20x\\) under de följande 6 minuterna.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter 4 minuter</p><div class=\"facit-matte\">\\[600-40\\cdot4=440\\]</div></li><li><p class=\"facit-rubrik\">\\(x\\) i minuter och \\(y\\) i liter</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>4</td><td>10</td></tr><tr><th scope=\"row\">y</th><td>600</td><td>440</td><td>320</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600 liter, 440 liter och 320 liter.</p></div></div></div></div>",
     "familj": "Linjär funktion från villkor",
     "geogebra": false,
     "miniräknare": true,
@@ -49897,7 +49897,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En tank innehåller 600 liter vatten. De första 4 minuterna rinner lika mycket vatten ut varje minut. Sedan rinner det ut hälften så mycket per minut. Efter 10 minuter finns 320 liter kvar.</p><p>Hur många liter rinner ut per minut under de första 4 minuterna?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet som har runnit ut</p><div class=\"facit-matte\">\\[600-320=280\\ \\mathrm{liter}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till minuter med den högre takten</p><div class=\"facit-matte\">\\[4+6/2=7\\]</div><div class=\"facit-matte\">\\[280/7=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 liter per minut.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet som har runnit ut</p><div class=\"facit-matte\">\\[600-320=280\\ \\mathrm{liter}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till minuter med den högre takten</p><div class=\"facit-matte\">\\[4+\\frac{6}{2}=7\\]</div><div class=\"facit-matte\">\\[\\frac{280}{7}=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 liter per minut.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "ledtrad": "<p>Hur mycket vatten har runnit ut efter 10 minuter? Hur många minuter med full takt motsvarar det?</p>",
@@ -51611,7 +51611,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Vattendjupet i en hamn minskar med lika mycket varje timme under ett dygn. Klockan 06.00 är djupet 3,8 m och klockan 15.00 är det 2,9 m.</p><p>a) Skriv en formel för djupet \\(y\\) meter när det har gått \\(x\\) timmar sedan midnatt.</p><p>b) Hur många timmar efter midnatt är djupet 2,5 m?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskningen per timme</p><div class=\"facit-matte\">\\[(3{,}8-2{,}9)/9=0{,}1\\]</div></li><li><p class=\"facit-rubrik\">Djupet vid midnatt</p><div class=\"facit-matte\">\\[3{,}8+6\\cdot0{,}1=4{,}4\\]</div></li><li><p class=\"facit-rubrik\">Djupet efter \\(x\\) timmar</p><div class=\"facit-matte\">\\[y=4{,}4-0{,}1x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4{,}4-0{,}1x\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y\\) lika med 2,5</p><div class=\"facit-matte\">\\[4{,}4-0{,}1x=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Tiden efter midnatt</p><div class=\"facit-matte\">\\[x=1{,}9/0{,}1=19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19 timmar efter midnatt, alltså klockan 19.00.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskningen per timme</p><div class=\"facit-matte\">\\[\\frac{3{,}8-2{,}9}{9}=0{,}1\\]</div></li><li><p class=\"facit-rubrik\">Djupet vid midnatt</p><div class=\"facit-matte\">\\[3{,}8+6\\cdot0{,}1=4{,}4\\]</div></li><li><p class=\"facit-rubrik\">Djupet efter \\(x\\) timmar</p><div class=\"facit-matte\">\\[y=4{,}4-0{,}1x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4{,}4-0{,}1x\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y\\) lika med 2,5</p><div class=\"facit-matte\">\\[4{,}4-0{,}1x=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Tiden efter midnatt</p><div class=\"facit-matte\">\\[x=\\frac{1{,}9}{0{,}1}=19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19 timmar efter midnatt, alltså klockan 19.00.</p></div></div></div></div>",
     "familj": "Linjära funktioner i vardagliga sammanhang",
     "geogebra": false,
     "miniräknare": true,
@@ -51644,7 +51644,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Vattendjupet i en hamn minskar med lika mycket varje timme under ett dygn. Klockan 06.00 är djupet 3,8 m och klockan 15.00 är det 2,9 m.</p><p>Skriv en formel för djupet \\(y\\) meter när det har gått \\(x\\) timmar sedan midnatt.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskningen per timme</p><div class=\"facit-matte\">\\[(3{,}8-2{,}9)/9=0{,}1\\]</div></li><li><p class=\"facit-rubrik\">Djupet vid midnatt</p><div class=\"facit-matte\">\\[3{,}8+6\\cdot0{,}1=4{,}4\\]</div></li><li><p class=\"facit-rubrik\">Djupet efter \\(x\\) timmar</p><div class=\"facit-matte\">\\[y=4{,}4-0{,}1x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4{,}4-0{,}1x\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskningen per timme</p><div class=\"facit-matte\">\\[\\frac{3{,}8-2{,}9}{9}=0{,}1\\]</div></li><li><p class=\"facit-rubrik\">Djupet vid midnatt</p><div class=\"facit-matte\">\\[3{,}8+6\\cdot0{,}1=4{,}4\\]</div></li><li><p class=\"facit-rubrik\">Djupet efter \\(x\\) timmar</p><div class=\"facit-matte\">\\[y=4{,}4-0{,}1x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4{,}4-0{,}1x\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "ledtrad": "<p>Hur mycket minskar djupet på 9 timmar? Räkna sedan bakåt från klockan 06.00.</p>",
@@ -51654,7 +51654,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Vattendjupet i en hamn minskar med lika mycket varje timme under ett dygn. Klockan 06.00 är djupet 3,8 m och klockan 15.00 är det 2,9 m.</p><p>Djupet \\(y\\) meter efter \\(x\\) timmar är \\(y=4{,}4-0{,}1x\\). Hur många timmar efter midnatt är djupet 2,5 m?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y\\) lika med 2,5</p><div class=\"facit-matte\">\\[4{,}4-0{,}1x=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Tiden efter midnatt</p><div class=\"facit-matte\">\\[x=1{,}9/0{,}1=19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19 timmar efter midnatt, alltså klockan 19.00.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y\\) lika med 2,5</p><div class=\"facit-matte\">\\[4{,}4-0{,}1x=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Tiden efter midnatt</p><div class=\"facit-matte\">\\[x=\\frac{1{,}9}{0{,}1}=19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19 timmar efter midnatt, alltså klockan 19.00.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "ledtrad": "<p>Hur lång tid tar det att gå från 2,9 m till 2,5 m?</p>",
@@ -51964,7 +51964,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>En klass betalar 2 400 kr för lokal och DJ till ett disco. Biljetterna kostar 60 kr styck.</p><p>a) Hur stor blir vinsten om klassen säljer 80 biljetter?</p><p>b) Skriv en formel för vinsten \\(y\\) kr om klassen säljer \\(x\\) biljetter.</p><p>c) Hur många biljetter måste klassen minst sälja för att gå med vinst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pengar från 80 biljetter</p><div class=\"facit-matte\">\\[80\\cdot60=4800\\]</div></li><li><p class=\"facit-rubrik\">Vinsten i kronor</p><div class=\"facit-matte\">\\[4800-2400=2400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 400 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Biljettintäkterna i kronor</p><div class=\"facit-matte\">\\[60\\cdot x=60x\\]</div></li><li><p class=\"facit-rubrik\">Dra bort utgifterna</p><div class=\"facit-matte\">\\[y=60x-2400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=60x-2400\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Så många biljetter täcker kostnaden</p><div class=\"facit-matte\">\\[2400/60=40\\]</div></li><li><p class=\"facit-rubrik\">Första biljetten som ger vinst</p><p>Vid 40 biljetter är vinsten noll. Det behövs en till.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 41 biljetter.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pengar från 80 biljetter</p><div class=\"facit-matte\">\\[80\\cdot60=4800\\]</div></li><li><p class=\"facit-rubrik\">Vinsten i kronor</p><div class=\"facit-matte\">\\[4800-2400=2400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 400 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Biljettintäkterna i kronor</p><div class=\"facit-matte\">\\[60\\cdot x=60x\\]</div></li><li><p class=\"facit-rubrik\">Dra bort utgifterna</p><div class=\"facit-matte\">\\[y=60x-2400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=60x-2400\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Så många biljetter täcker kostnaden</p><div class=\"facit-matte\">\\[\\frac{2400}{60}=40\\]</div></li><li><p class=\"facit-rubrik\">Första biljetten som ger vinst</p><p>Vid 40 biljetter är vinsten noll. Det behövs en till.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 41 biljetter.</p></div></div></div></div>",
     "familj": "Linjära funktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -52009,7 +52009,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>En klass betalar 2 400 kr för lokal och DJ till ett disco. Biljetterna kostar 60 kr styck.</p><p>Hur många biljetter måste klassen minst sälja för att gå med vinst?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Så många biljetter täcker kostnaden</p><div class=\"facit-matte\">\\[2400/60=40\\]</div></li><li><p class=\"facit-rubrik\">Första biljetten som ger vinst</p><p>Vid 40 biljetter är vinsten noll. Det behövs en till.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 41 biljetter.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Så många biljetter täcker kostnaden</p><div class=\"facit-matte\">\\[\\frac{2400}{60}=40\\]</div></li><li><p class=\"facit-rubrik\">Första biljetten som ger vinst</p><p>Vid 40 biljetter är vinsten noll. Det behövs en till.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 41 biljetter.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "ledtrad": "<p>Hur många biljetter täcker precis utgifterna?</p>",
@@ -52096,7 +52096,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Vatten rinner ur en tank i jämn takt. Efter 2 minuter finns 84 liter kvar och efter 7 minuter finns 54 liter kvar.</p><p>a) Skriv en formel för hur många liter \\(y\\) som finns kvar efter \\(x\\) minuter.</p><p>b) Efter hur många minuter finns hälften av vattnet kvar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal liter som rinner ut per minut</p><div class=\"facit-matte\">\\[(84-54)/(7-2)=6\\]</div></li><li><p class=\"facit-rubrik\">Från början fanns det fler än 84 liter</p><div class=\"facit-matte\">\\[84+2\\cdot6=96\\]</div></li><li><p class=\"facit-rubrik\">Efter \\(x\\) minuter</p><div class=\"facit-matte\">\\[y=96-6x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=96-6x\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hälften av 96 liter</p><div class=\"facit-matte\">\\[96/2=48\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(y\\) lika med 48</p><div class=\"facit-matte\">\\[96-6x=48\\]</div><div class=\"facit-matte\">\\[x=48/6=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 minuter.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal liter som rinner ut per minut</p><div class=\"facit-matte\">\\[\\frac{84-54}{7-2}=6\\]</div></li><li><p class=\"facit-rubrik\">Från början fanns det fler än 84 liter</p><div class=\"facit-matte\">\\[84+2\\cdot6=96\\]</div></li><li><p class=\"facit-rubrik\">Efter \\(x\\) minuter</p><div class=\"facit-matte\">\\[y=96-6x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=96-6x\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hälften av 96 liter</p><div class=\"facit-matte\">\\[\\frac{96}{2}=48\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(y\\) lika med 48</p><div class=\"facit-matte\">\\[96-6x=48\\]</div><div class=\"facit-matte\">\\[x=\\frac{48}{6}=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 minuter.</p></div></div></div></div>",
     "familj": "Linjära funktioner i vardagliga sammanhang",
     "geogebra": false,
     "miniräknare": true,
@@ -52129,7 +52129,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Vatten rinner ur en tank i jämn takt. Efter 2 minuter finns 84 liter kvar och efter 7 minuter finns 54 liter kvar.</p><p>Skriv en formel för hur många liter \\(y\\) som finns kvar efter \\(x\\) minuter.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal liter som rinner ut per minut</p><div class=\"facit-matte\">\\[(84-54)/(7-2)=6\\]</div></li><li><p class=\"facit-rubrik\">Från början fanns det fler än 84 liter</p><div class=\"facit-matte\">\\[84+2\\cdot6=96\\]</div></li><li><p class=\"facit-rubrik\">Efter \\(x\\) minuter</p><div class=\"facit-matte\">\\[y=96-6x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=96-6x\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal liter som rinner ut per minut</p><div class=\"facit-matte\">\\[\\frac{84-54}{7-2}=6\\]</div></li><li><p class=\"facit-rubrik\">Från början fanns det fler än 84 liter</p><div class=\"facit-matte\">\\[84+2\\cdot6=96\\]</div></li><li><p class=\"facit-rubrik\">Efter \\(x\\) minuter</p><div class=\"facit-matte\">\\[y=96-6x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=96-6x\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "ledtrad": "<p>Hur mycket vatten rinner ut på en minut? Hur mycket fanns då från början?</p>",
@@ -52139,7 +52139,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Vatten rinner ur en tank i jämn takt. Efter 2 minuter finns 84 liter kvar och efter 7 minuter finns 54 liter kvar.</p><p>Efter \\(x\\) minuter finns \\(y=96-6x\\) liter kvar. Efter hur många minuter finns hälften av vattnet kvar?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hälften av 96 liter</p><div class=\"facit-matte\">\\[96/2=48\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(y\\) lika med 48</p><div class=\"facit-matte\">\\[96-6x=48\\]</div><div class=\"facit-matte\">\\[x=48/6=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 minuter.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hälften av 96 liter</p><div class=\"facit-matte\">\\[\\frac{96}{2}=48\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(y\\) lika med 48</p><div class=\"facit-matte\">\\[96-6x=48\\]</div><div class=\"facit-matte\">\\[x=\\frac{48}{6}=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 minuter.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "ledtrad": "<p>Hur många liter fanns i tanken när \\(x\\) var noll?</p>",
@@ -52808,7 +52808,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>Två företag hyr ut maskiner. Båda tar en fast avgift och ett timpris. Hos företag A kostar 4 timmar 610 kr och 10 timmar 970 kr. Företag B tar 250 kr i fast avgift och 75 kr per timme. För vilka tider \\(x\\) i timmar är A billigare än B?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Timpriset hos A</p><div class=\"facit-matte\">\\[(970-610)/(10-4)=60\\]</div></li><li><p class=\"facit-rubrik\">Den fasta avgiften hos A</p><div class=\"facit-matte\">\\[610-4\\cdot60=370\\]</div></li><li><p class=\"facit-rubrik\">När är priset hos A lägre?</p><div class=\"facit-matte\">\\[370+60x\\lt 250+75x\\]</div><div class=\"facit-matte\">\\[120\\lt 15x\\]</div><div class=\"facit-matte\">\\[x\\gt 8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A är billigare när \\(x\\gt 8\\), alltså vid mer än 8 timmar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Timpriset hos A</p><div class=\"facit-matte\">\\[\\frac{970-610}{10-4}=60\\]</div></li><li><p class=\"facit-rubrik\">Den fasta avgiften hos A</p><div class=\"facit-matte\">\\[610-4\\cdot60=370\\]</div></li><li><p class=\"facit-rubrik\">När är priset hos A lägre?</p><div class=\"facit-matte\">\\[370+60x\\lt 250+75x\\]</div><div class=\"facit-matte\">\\[120\\lt 15x\\]</div><div class=\"facit-matte\">\\[x\\gt 8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A är billigare när \\(x\\gt 8\\), alltså vid mer än 8 timmar.</p></div>",
     "familj": "Linjär funktion från villkor",
     "geogebra": false,
     "miniräknare": true,
@@ -55849,7 +55849,7 @@ window.BANKMA1 = [
     ],
     "delfacit": [
       "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Jämför skillnaderna</strong></p><p>När \\(x\\) ökar med 1 ökar \\(y\\) med 10 varje gång: \\(15-5=25-15=35-25=10\\).</p><p><strong>Svar:</strong> Tabellen beskriver en linjär modell eftersom differensen är konstant.</p></div>",
-      "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Jämför kvoterna</strong></p><p>När \\(x\\) ökar med 1 multipliceras \\(y\\) varje gång med samma faktor: \\(15/5=45/15=135/45=3\\).</p><p><strong>Svar:</strong> Tabellen beskriver en exponentiell modell eftersom förändringsfaktorn är konstant.</p></div>",
+      "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Jämför kvoterna</strong></p><p>När \\(x\\) ökar med 1 multipliceras \\(y\\) varje gång med samma faktor: \\(\\dfrac{15}{5}=\\dfrac{45}{15}=\\dfrac{135}{45}=3\\).</p><p><strong>Svar:</strong> Tabellen beskriver en exponentiell modell eftersom förändringsfaktorn är konstant.</p></div>",
       "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Använd startvärde och förändringsfaktor</strong></p><p>När \\(x=0\\) är \\(y=5\\), och för varje steg i \\(x\\) multipliceras värdet med 3.</p><p><strong>Svar:</strong> \\(y=5\\cdot3^x\\).</p></div>"
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -56665,7 +56665,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En linjär funktion \\(f\\) uppfyller \\(f(1)=a\\), \\(f(a)=1\\) och \\(f(0)=3\\).</p><p>Bestäm alla möjliga värden på \\(a\\) och alla motsvarande funktionsuttryck. Behandla fallet \\(a=1\\) separat.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(0)=3\\) ger konstanttermen</p><div class=\"facit-matte\">\\[f(x)=kx+3\\]</div></li><li><p class=\"facit-rubrik\">Fallet \\(a=1\\): båda villkoren blir \\(f(1)=1\\)</p><div class=\"facit-matte\">\\[k+3=1\\]</div><div class=\"facit-matte\">\\[k=-2\\]</div><div class=\"facit-matte\">\\[f(x)=-2x+3\\]</div></li><li><p class=\"facit-rubrik\">Fallet \\(a\\ne1\\): punkterna \\((1,a)\\) och \\((a,1)\\) ger \\(k\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{1-a}{a-1}=-1\\]</div><div class=\"facit-matte\">\\[f(x)=-x+3\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(f(1)=a\\) bestämmer \\(a\\)</p><div class=\"facit-matte\">\\[a=-1+3=2\\]</div><p>Kontroll: \\(f(2)=-2+3=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=1\\) ger \\(f(x)=-2x+3\\), och \\(a=2\\) ger \\(f(x)=-x+3\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(0)=3\\) ger konstanttermen</p><div class=\"facit-matte\">\\[f(x)=kx+3\\]</div></li><li><p class=\"facit-rubrik\">Fallet \\(a=1\\): båda villkoren blir \\(f(1)=1\\)</p><div class=\"facit-matte\">\\[k+3=1\\]</div><div class=\"facit-matte\">\\[k=-2\\]</div><div class=\"facit-matte\">\\[f(x)=-2x+3\\]</div></li><li><p class=\"facit-rubrik\">Fallet \\(a\\ne1\\): punkterna \\((1,a)\\) och \\((a,1)\\) ger \\(k\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{1-a}{a-1}=-1\\]</div><div class=\"facit-matte\">\\[f(x)=-x+3\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(f(1)=a\\) bestämmer \\(a\\)</p><div class=\"facit-matte\">\\[a=-1+3=2\\]</div><p>Kontroll:</p><div class=\"facit-matte\">\\[f(2)=-2+3=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=1\\) ger \\(f(x)=-2x+3\\), och \\(a=2\\) ger \\(f(x)=-x+3\\).</p></div>",
     "familj": "Linjär funktion från villkor",
     "geogebra": false,
     "miniräknare": true,
@@ -57198,7 +57198,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/3",
     "t": "<p>En linjär funktion \\(f\\) uppfyller</p><p>\\[f(f(x))=9x-8\\quad\\text{för alla }x\\]</p><p>och \\(f(1)=1\\). Bestäm alla möjliga funktionsuttryck för \\(f\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(f(x)=ax+b\\) och sätt in \\(f(x)\\) i \\(f\\)</p><div class=\"facit-matte\">\\[f(f(x))=a(ax+b)+b\\]</div><div class=\"facit-matte\">\\[=a^2x+ab+b\\]</div></li><li><p class=\"facit-rubrik\">Jämför med \\(9x-8\\): talen framför \\(x\\)</p><div class=\"facit-matte\">\\[a^2=9\\]</div><p>Det ger två fall: \\(a=3\\) eller \\(a=-3\\).</p></li><li><p class=\"facit-rubrik\">Fall \\(a=3\\): använd \\(f(1)=1\\)</p><div class=\"facit-matte\">\\[3+b=1\\]</div><div class=\"facit-matte\">\\[b=-2\\]</div><p>Kontroll av konstanttermen: \\(ab+b=-6-2=-8\\).</p></li><li><p class=\"facit-rubrik\">Fall \\(a=-3\\): använd \\(f(1)=1\\)</p><div class=\"facit-matte\">\\[-3+b=1\\]</div><div class=\"facit-matte\">\\[b=4\\]</div><p>Kontroll av konstanttermen: \\(ab+b=-12+4=-8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=3x-2\\) eller \\(f(x)=-3x+4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(f(x)=ax+b\\) och sätt in \\(f(x)\\) i \\(f\\)</p><div class=\"facit-matte\">\\[f(f(x))=a(ax+b)+b\\]</div><div class=\"facit-matte\">\\[=a^2x+ab+b\\]</div></li><li><p class=\"facit-rubrik\">Jämför med \\(9x-8\\): talen framför \\(x\\)</p><div class=\"facit-matte\">\\[a^2=9\\]</div><p>Det ger två fall: \\(a=3\\) eller \\(a=-3\\).</p></li><li><p class=\"facit-rubrik\">Fall \\(a=3\\): använd \\(f(1)=1\\)</p><div class=\"facit-matte\">\\[3+b=1\\]</div><div class=\"facit-matte\">\\[b=-2\\]</div><p>Kontroll av konstanttermen:</p><div class=\"facit-matte\">\\[ab+b=-6-2=-8\\]</div></li><li><p class=\"facit-rubrik\">Fall \\(a=-3\\): använd \\(f(1)=1\\)</p><div class=\"facit-matte\">\\[-3+b=1\\]</div><div class=\"facit-matte\">\\[b=4\\]</div><p>Kontroll av konstanttermen:</p><div class=\"facit-matte\">\\[ab+b=-12+4=-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=3x-2\\) eller \\(f(x)=-3x+4\\)</p></div>",
     "familj": "Funktionsvärden från formel",
     "geogebra": false,
     "miniräknare": true,
@@ -57368,7 +57368,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En linjär funktion har riktningskoefficienten \\(k=-3\\). Vilken beskrivning stämmer?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><p>Med \\(\\Delta x=1\\) blir \\(\\Delta y=-3\\cdot1=-3\\).</p></li><li><p class=\"facit-rubrik\">Negativt \\(k\\) betyder att \\(y\\) minskar</p><p>När \\(x\\) ökar med 1 minskar \\(y\\) med 3. Ökar \\(x\\) med 3 minskar \\(y\\) med 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När \\(x\\) ökar med 1 minskar \\(y\\) med 3.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><p>Med \\(\\Delta x=1\\) blir</p><div class=\"facit-matte\">\\[\\Delta y=-3\\cdot1=-3\\]</div></li><li><p class=\"facit-rubrik\">Negativt \\(k\\) betyder att \\(y\\) minskar</p><p>När \\(x\\) ökar med 1 minskar \\(y\\) med 3. Ökar \\(x\\) med 3 minskar \\(y\\) med 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När \\(x\\) ökar med 1 minskar \\(y\\) med 3.</p></div>",
     "familj": "Linjära funktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -57379,7 +57379,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Tolka \\(k=\\Delta y/\\Delta x\\). Vad blir förändringen i \\(y\\) om förändringen i \\(x\\) är exakt 1?</p>",
+    "ledtrad": "<p>Tolka \\(k=\\dfrac{\\Delta y}{\\Delta x}\\). Vad blir förändringen i \\(y\\) om förändringen i \\(x\\) är exakt 1?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -59279,7 +59279,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=x^2+1\\). Omar skriver att \\(f(-3)=-8\\).</p><p>Förklara felet och beräkna det rätta värdet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-3\\) med parentes</p><div class=\"facit-matte\">\\[f(-3)=(-3)^2+1\\]</div></li><li><p class=\"facit-rubrik\">\\((-3)^2=(-3)\\cdot(-3)=9\\)</p><div class=\"facit-matte\">\\[f(-3)=9+1=10\\]</div></li><li><p class=\"facit-rubrik\">Omars fel</p><p>Omar har räknat \\(-3^2+1=-9+1=-8\\). Utan parentes kvadreras bara 3, och minustecknet hamnar utanför.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rätt värde är \\(f(-3)=10\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-3\\) med parentes</p><div class=\"facit-matte\">\\[f(-3)=(-3)^2+1\\]</div></li><li><p class=\"facit-rubrik\">\\((-3)^2=(-3)\\cdot(-3)=9\\)</p><div class=\"facit-matte\">\\[f(-3)=9+1=10\\]</div></li><li><p class=\"facit-rubrik\">Omars fel</p><p>Omar har räknat</p><div class=\"facit-matte\">\\[-3^2+1=-9+1=-8\\]</div><p>Utan parentes kvadreras bara 3, och minustecknet hamnar utanför.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rätt värde är \\(f(-3)=10\\).</p></div>",
     "familj": "Funktionsvärden från formel",
     "geogebra": false,
     "miniräknare": true,
@@ -60169,7 +60169,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>Funktionerna är \\(f(x)=ax+b\\) och \\(g(x)=2x-1\\).</p><p>Det gäller att \\(f(g(2))=11\\) och \\(g(f(1))=9\\).</p><p>Bestäm \\(a\\) och \\(b\\). Beräkna därefter \\(f(g(5))\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja inifrån: \\(g(2)=2\\cdot2-1=3\\)</p><div class=\"facit-matte\">\\[f(g(2))=f(3)=3a+b\\]</div><div class=\"facit-matte\">\\[3a+b=11\\]</div></li><li><p class=\"facit-rubrik\">Skriv \\(g(f(1))\\) med \\(f(1)=a+b\\)</p><div class=\"facit-matte\">\\[g(f(1))=2(a+b)-1\\]</div><div class=\"facit-matte\">\\[2(a+b)-1=9\\]</div><div class=\"facit-matte\">\\[a+b=5\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(b\\) och sätt in i \\(3a+b=11\\)</p><div class=\"facit-matte\">\\[b=5-a\\]</div><div class=\"facit-matte\">\\[3a+5-a=11\\]</div><div class=\"facit-matte\">\\[2a=6\\]</div><div class=\"facit-matte\">\\[a=3\\]</div><p>Då är \\(b=5-3=2\\).</p></li><li><p class=\"facit-rubrik\">Beräkna \\(f(g(5))\\) med \\(f(x)=3x+2\\)</p><div class=\"facit-matte\">\\[g(5)=2\\cdot5-1=9\\]</div><div class=\"facit-matte\">\\[f(9)=3\\cdot9+2=29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\), \\(b=2\\) och \\(f(g(5))=29\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja inifrån: \\(g(2)=2\\cdot2-1=3\\)</p><div class=\"facit-matte\">\\[f(g(2))=f(3)=3a+b\\]</div><div class=\"facit-matte\">\\[3a+b=11\\]</div></li><li><p class=\"facit-rubrik\">Skriv \\(g(f(1))\\) med \\(f(1)=a+b\\)</p><div class=\"facit-matte\">\\[g(f(1))=2(a+b)-1\\]</div><div class=\"facit-matte\">\\[2(a+b)-1=9\\]</div><div class=\"facit-matte\">\\[a+b=5\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(b\\) och sätt in i \\(3a+b=11\\)</p><div class=\"facit-matte\">\\[b=5-a\\]</div><div class=\"facit-matte\">\\[3a+5-a=11\\]</div><div class=\"facit-matte\">\\[2a=6\\]</div><div class=\"facit-matte\">\\[a=3\\]</div><p>Då är</p><div class=\"facit-matte\">\\[b=5-3=2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(f(g(5))\\) med \\(f(x)=3x+2\\)</p><div class=\"facit-matte\">\\[g(5)=2\\cdot5-1=9\\]</div><div class=\"facit-matte\">\\[f(9)=3\\cdot9+2=29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\), \\(b=2\\) och \\(f(g(5))=29\\)</p></div>",
     "familj": "Använda och tolka f(x)",
     "geogebra": false,
     "miniräknare": true,
@@ -61371,7 +61371,7 @@ window.BANKMA1 = [
       {
         "txt": "\\(0\\le t\\le96\\), eftersom 96 är den ursprungliga volymen i liter.",
         "ratt": false,
-        "kommentar": "96 är startvolymen i liter. Behållaren töms på 96/6=16 minuter."
+        "kommentar": "96 är startvolymen i liter. Behållaren töms på \\(\\frac{96}{6}=16\\) minuter."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -63452,7 +63452,7 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En funktion ges av tabellen.</p><table class=\"data\"><tr><th>x</th><th>0</th><th>1</th><th>2</th><th>3</th></tr><tr><th>f(x)</th><td>2</td><td>6</td><td>18</td><td>54</td></tr></table><p>Bestäm kvoten \\(f(3)/f(1)\\).</p>",
+    "t": "<p>En funktion ges av tabellen.</p><table class=\"data\"><tr><th>x</th><th>0</th><th>1</th><th>2</th><th>3</th></tr><tr><th>f(x)</th><td>2</td><td>6</td><td>18</td><td>54</td></tr></table><p>Bestäm kvoten \\(\\dfrac{f(3)}{f(1)}\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av \\(f(3)=54\\) och \\(f(1)=6\\)</p><div class=\"facit-matte\">\\[\\frac{f(3)}{f(1)}=\\frac{54}{6}=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9</p></div>",
     "familj": "Funktionsvärden från tabell",
     "geogebra": false,
@@ -63637,7 +63637,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Tabellen visar tre punkter på en rät linje.</p><table class=\"data\"><tbody><tr><th scope=\"row\">\\(x\\)</th><td>0</td><td>4</td><td>10</td></tr><tr><th scope=\"row\">\\(y\\)</th><td>−3</td><td>5</td><td>17</td></tr></tbody></table><p>Vad är \\(y\\) när \\(x=7\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mitt emellan 4 och 10</p><p>På en rät linje ligger också \\(y\\) mitt emellan 5 och 17.</p></li><li><p class=\"facit-rubrik\">Medelvärdet av 5 och 17</p><div class=\"facit-matte\">\\[y=(5+17)/2=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=11\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mitt emellan 4 och 10</p><p>På en rät linje ligger också \\(y\\) mitt emellan 5 och 17.</p></li><li><p class=\"facit-rubrik\">Medelvärdet av 5 och 17</p><div class=\"facit-matte\">\\[y=\\frac{5+17}{2}=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=11\\).</p></div>",
     "familj": "Linjär funktion från tabell",
     "geogebra": false,
     "miniräknare": true,
@@ -69729,7 +69729,7 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>Skriv som en potens med basen 2.</p><p>a) \\(2^3\\cdot2^4\\)<br>b) \\(2^5/2^2\\)<br>c) \\((2^3)^2\\cdot2\\)</p>",
+    "t": "<p>Skriv som en potens med basen 2.</p><p>a) \\(2^3\\cdot2^4\\)<br>b) \\(\\dfrac{2^5}{2^2}\\)<br>c) \\((2^3)^2\\cdot2\\)</p>",
     "kgInstruktion": "Svara med exponenterna.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma bas multipliceras: \\(a^m\\cdot a^n=a^{m+n}\\)</p><div class=\"facit-matte\">\\[2^3\\cdot2^4=2^{3+4}=2^7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2^7\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma bas divideras: \\(\\frac{a^m}{a^n}=a^{m-n}\\)</p><div class=\"facit-matte\">\\[\\frac{2^5}{2^2}=2^{5-2}=2^3\\]</div><p>Två faktorer 2 förkortas bort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2^3\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potens av potens: \\(\\left(a^m\\right)^n=a^{m\\cdot n}\\)</p><div class=\"facit-matte\">\\[(2^3)^2=2^{3\\cdot2}=2^6\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med \\(2=2^1\\)</p><div class=\"facit-matte\">\\[2^6\\cdot2^1=2^7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2^7\\)</p></div></div></div></div>",
     "ledtrad": "<p>a) Räkna det totala antalet faktorer 2.</p><p>b) Vilka faktorer kan förkortas bort?</p><p>c) Skriv först ut vad kvadraten av 2³ betyder.</p>",
@@ -69766,7 +69766,7 @@ window.BANKMA1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Skriv \\(2^5/2^2\\) som en potens med basen 2.</p>",
+        "t": "<p>Skriv \\(\\dfrac{2^5}{2^2}\\) som en potens med basen 2.</p>",
         "kgInstruktion": "Svara med exponenten.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma bas divideras: \\(\\frac{a^m}{a^n}=a^{m-n}\\)</p><div class=\"facit-matte\">\\[\\frac{2^5}{2^2}=2^{5-2}=2^3\\]</div><p>Två faktorer 2 förkortas bort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2^3\\)</p></div>",
         "ledtrad": "<p>Vilka faktorer kan förkortas bort?</p>",
@@ -71853,17 +71853,17 @@ window.BANKMA1 = [
       {
         "txt": "\\(x=2\\)",
         "ratt": false,
-        "kommentar": "Pröva: vänsterledet blir \\(5\\cdot9=45\\) men högerledet \\(81/5=16{,}2\\)."
+        "kommentar": "Pröva: vänsterledet blir \\(5\\cdot9=45\\) men högerledet \\(\\dfrac{81}{5}=16{,}2\\)."
       },
       {
         "txt": "\\(x=0\\)",
         "ratt": false,
-        "kommentar": "Pröva: vänsterledet blir 5 men högerledet \\(9/5=1{,}8\\)."
+        "kommentar": "Pröva: vänsterledet blir 5 men högerledet \\(\\dfrac{9}{5}=1{,}8\\)."
       },
       {
         "txt": "\\(x=-2\\)",
         "ratt": false,
-        "kommentar": "Pröva: vänsterledet blir \\(5/9\\) men högerledet \\(1/5\\)."
+        "kommentar": "Pröva: vänsterledet blir \\(\\dfrac{5}{9}\\) men högerledet \\(\\dfrac{1}{5}\\)."
       },
       {
         "txt": "Ekvationen saknar lösning.",
@@ -72127,7 +72127,7 @@ window.BANKMA1 = [
       "procedur",
       "resonemang"
     ],
-    "ledtrad": "<p>Sätt \\(r=p/100\\). Vilken tredjegradsfunktion får du av \\((1+r)^2(1-r)=1{,}152\\), och hur kan ett digitalt verktyg hjälpa dig undersöka rötterna i intervallet \\(0\\le r\\le1\\)?</p>",
+    "ledtrad": "<p>Sätt \\(r=\\dfrac{p}{100}\\). Vilken tredjegradsfunktion får du av \\((1+r)^2(1-r)=1{,}152\\), och hur kan ett digitalt verktyg hjälpa dig undersöka rötterna i intervallet \\(0\\le r\\le1\\)?</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": false,
@@ -72473,94 +72473,94 @@ window.BANKMA1 = [
   "svarEnhet": "%"
 },
   {
-  "id": "3.71",
-  "kap": 3,
-  "omr": "procent",
-  "kurs": [
-    "1a",
-    "1b",
-    "1c"
-  ],
-  "niva": "C",
-  "poang": "0/2/0",
-  "t": "<p>Alex måste låna ett belopp som motsvarar 25 % av sina egna pengar för att betala en insats. Sam betalar samma insats och har sedan 20 % av sina pengar kvar. Hur många procent mer pengar hade Sam än Alex från början?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv samma insats på två sätt</p><p>Låt A och S vara pengarna de har från början. Alex betalar 125 % av A och Sam 80 % av S.</p><div class=\"facit-matte\">\\[1{,}25A=0{,}80S\\]</div></li><li><p class=\"facit-rubrik\">Jämför med Alex ursprungliga belopp</p><div class=\"facit-matte\">\\[\\frac SA=\\frac{1{,}25}{0{,}80}=1{,}5625\\]</div><div class=\"facit-matte\">\\[(1{,}5625-1)\\cdot100=56{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sam hade \\(56{,}25\\,\\%\\) mer pengar än Alex.</p></div>",
-  "familj": "Procentuell ökning och minskning",
-  "geogebra": false,
-  "miniräknare": true,
-  "svarstyp": "numeriskt",
-  "rättSvar": 56.25,
-  "tolerans": 1e-10,
-  "självrättning": true,
-  "formaga": [
-    "begrepp"
-  ],
-  "ledtrad": "<p>Låt Alex ha \\(A\\) kronor från början. Insatsen är då \\(1{,}25A\\). Hur stor andel av Sams ursprungliga pengar motsvarar samma insats?</p>",
-  "traningsniva": 4,
-  "arbetsinsats": 1,
-  "spel": true,
-  "familjTidigare": [
-    "Jämföra procent, procentenheter och procentuell skillnad"
-  ],
-  "svarFormat": "numeriskt",
-  "svarEnhet": "%"
-},
+    "id": "3.71",
+    "kap": 3,
+    "omr": "procent",
+    "kurs": [
+      "1a",
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Alex måste låna ett belopp som motsvarar 25 % av sina egna pengar för att betala en insats. Sam betalar samma insats och har sedan 20 % av sina pengar kvar. Hur många procent mer pengar hade Sam än Alex från början?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv samma insats på två sätt</p><p>Låt \\(A\\) och \\(S\\) vara pengarna de har från början. Alex betalar 125 % av \\(A\\) och Sam 80 % av \\(S\\).</p><div class=\"facit-matte\">\\[1{,}25A=0{,}80S\\]</div></li><li><p class=\"facit-rubrik\">Jämför med Alex ursprungliga belopp</p><div class=\"facit-matte\">\\[\\frac SA=\\frac{1{,}25}{0{,}80}=1{,}5625\\]</div><div class=\"facit-matte\">\\[(1{,}5625-1)\\cdot100=56{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sam hade \\(56{,}25\\,\\%\\) mer pengar än Alex.</p></div>",
+    "familj": "Procentuell ökning och minskning",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 56.25,
+    "tolerans": 1e-10,
+    "självrättning": true,
+    "formaga": [
+      "begrepp"
+    ],
+    "ledtrad": "<p>Låt Alex ha \\(A\\) kronor från början. Insatsen är då \\(1{,}25A\\). Hur stor andel av Sams ursprungliga pengar motsvarar samma insats?</p>",
+    "traningsniva": 4,
+    "arbetsinsats": 1,
+    "spel": true,
+    "familjTidigare": [
+      "Jämföra procent, procentenheter och procentuell skillnad"
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%"
+  },
   {
-  "id": "3.72",
-  "kap": 3,
-  "omr": "procent",
-  "kurs": [
-    "1a",
-    "1b",
-    "1c"
-  ],
-  "niva": "C",
-  "poang": "0/2/0",
-  "t": "<p>Vilka av påståendena är sanna?</p>",
-  "visaAlternativ": true,
-  "kgInstruktion": "Välj alla sanna påståenden.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskning med 8 %</p><div class=\"facit-matte\">\\[1-0{,}08=0{,}92\\]</div><p>Påståendet om faktorn 0,92 är sant.</p></li><li><p class=\"facit-rubrik\">Ökning från 200 kr till 260 kr</p><div class=\"facit-matte\">\\[\\frac{260-200}{200}\\cdot100=30\\]</div><p>Ökningen är 30 %, så påståendet om 13 % är falskt.</p></li><li><p class=\"facit-rubrik\">Höjning med 25 % och sänkning med 20 %</p><div class=\"facit-matte\">\\[1{,}25\\cdot0{,}80=1\\]</div><p>Priset återgår till det ursprungliga. Påståendet är sant.</p></li><li><p class=\"facit-rubrik\">Förändringsfaktorn 1,40</p><p>Det nya värdet är 140 % av det gamla, alltså 40 % större. Påståendet är sant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alla påståenden utom det om 13 % är sanna.</p></div>",
-  "familj": "Procentuell ökning och minskning",
-  "geogebra": false,
-  "miniräknare": true,
-  "svarstyp": "alternativ",
-  "rättSvar": null,
-  "tolerans": null,
-  "självrättning": true,
-  "formaga": [
-    "procedur",
-    "begrepp"
-  ],
-  "ledtrad": "<p>Vilket värde ska varje förändring jämföras med? Vad blir det när du räknar efter?</p>",
-  "traningsniva": 3,
-  "arbetsinsats": 1,
-  "spel": true,
-  "alternativ": [
-    {
-      "txt": "En minskning med 8 % har förändringsfaktorn 0,92.",
-      "ratt": true,
-      "kommentar": "Ja. 100 % − 8 % = 92 %, alltså faktor 0,92."
-    },
-    {
-      "txt": "En ökning från 200 kr till 260 kr är 13 %.",
-      "ratt": false,
-      "kommentar": "Nej. Ökningen är 60/200 = 30 %."
-    },
-    {
-      "txt": "En höjning med 25 % följd av en sänkning med 20 % ger ursprungspriset tillbaka.",
-      "ratt": true,
-      "kommentar": "Ja. 1,25 · 0,80 = 1."
-    },
-    {
-      "txt": "Om nytt värde dividerat med gammalt värde är 1,40 har värdet ökat med 40 %.",
-      "ratt": true,
-      "kommentar": "Ja. Faktor 1,40 motsvarar 140 % av ursprungsvärdet."
-    }
-  ],
-  "familjTidigare": [
-    "Beräkna procent och procentuell förändring"
-  ]
-},
+    "id": "3.72",
+    "kap": 3,
+    "omr": "procent",
+    "kurs": [
+      "1a",
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Vilka av påståendena är sanna?</p>",
+    "visaAlternativ": true,
+    "kgInstruktion": "Välj alla sanna påståenden.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskning med 8 %</p><div class=\"facit-matte\">\\[1-0{,}08=0{,}92\\]</div><p>Påståendet om faktorn 0,92 är sant.</p></li><li><p class=\"facit-rubrik\">Ökning från 200 kr till 260 kr</p><div class=\"facit-matte\">\\[\\frac{260-200}{200}\\cdot100=30\\]</div><p>Ökningen är 30 %, så påståendet om 13 % är falskt.</p></li><li><p class=\"facit-rubrik\">Höjning med 25 % och sänkning med 20 %</p><div class=\"facit-matte\">\\[1{,}25\\cdot0{,}80=1\\]</div><p>Priset återgår till det ursprungliga. Påståendet är sant.</p></li><li><p class=\"facit-rubrik\">Förändringsfaktorn 1,40</p><p>Det nya värdet är 140 % av det gamla, alltså 40 % större. Påståendet är sant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alla påståenden utom det om 13 % är sanna.</p></div>",
+    "familj": "Procentuell ökning och minskning",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": true,
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "ledtrad": "<p>Vilket värde ska varje förändring jämföras med? Vad blir det när du räknar efter?</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 1,
+    "spel": true,
+    "alternativ": [
+      {
+        "txt": "En minskning med 8 % har förändringsfaktorn 0,92.",
+        "ratt": true,
+        "kommentar": "Ja. 100 % − 8 % = 92 %, alltså faktor 0,92."
+      },
+      {
+        "txt": "En ökning från 200 kr till 260 kr är 13 %.",
+        "ratt": false,
+        "kommentar": "Nej. Ökningen är \\(\\frac{60}{200}=30\\,\\%\\)."
+      },
+      {
+        "txt": "En höjning med 25 % följd av en sänkning med 20 % ger ursprungspriset tillbaka.",
+        "ratt": true,
+        "kommentar": "Ja. 1,25 · 0,80 = 1."
+      },
+      {
+        "txt": "Om nytt värde dividerat med gammalt värde är 1,40 har värdet ökat med 40 %.",
+        "ratt": true,
+        "kommentar": "Ja. Faktor 1,40 motsvarar 140 % av ursprungsvärdet."
+      }
+    ],
+    "familjTidigare": [
+      "Beräkna procent och procentuell förändring"
+    ]
+  },
   {
     "id": "3.73",
     "kap": 3,
@@ -74282,38 +74282,38 @@ window.BANKMA1 = [
     ]
   },
   {
-  "id": "3.114",
-  "kap": 3,
-  "omr": "procent",
-  "kurs": [
-    "1a",
-    "1b",
-    "1c"
-  ],
-  "niva": "C",
-  "poang": "0/2/0",
-  "t": "<p>Almas lön höjs med 12 % och Beas lön sänks med 12 %. Efter förändringarna har de lika hög lön. Hur många procent högre lön hade Bea än Alma från början?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv lönerna efter förändringen</p><p>Låt A vara Almas och B Beas ursprungliga lön. Efter förändringen är lönerna lika.</p><div class=\"facit-matte\">\\[1{,}12A=0{,}88B\\]</div></li><li><p class=\"facit-rubrik\">Jämför de ursprungliga lönerna</p><div class=\"facit-matte\">\\[\\frac BA=\\frac{1{,}12}{0{,}88}=\\frac{14}{11}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna hur många procent högre Beas lön var</p><div class=\"facit-matte\">\\[\\left(\\frac{14}{11}-1\\right)\\cdot100=\\frac{300}{11}\\]</div><div class=\"facit-matte\">\\[\\frac{300}{11}\\approx27{,}2727\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Beas lön var cirka \\(27\\,\\%\\) högre (mer noggrant \\(27{,}27\\,\\%\\)).</p></div>",
-  "familj": "Procentuell ökning och minskning",
-  "geogebra": false,
-  "miniräknare": true,
-  "svarstyp": "numeriskt",
-  "rättSvar": 27.272727272727273,
-  "tolerans": 1e-10,
-  "självrättning": true,
-  "formaga": [
-    "begrepp"
-  ],
-  "ledtrad": "<p>Vilken förändringsfaktor har varje lön? Vad vet du om de två nya lönerna?</p>",
-  "traningsniva": 3,
-  "arbetsinsats": 1,
-  "spel": true,
-  "familjTidigare": [
-    "Jämföra procent, procentenheter och procentuell skillnad"
-  ],
-  "svarFormat": "numeriskt",
-  "svarEnhet": "%"
-},
+    "id": "3.114",
+    "kap": 3,
+    "omr": "procent",
+    "kurs": [
+      "1a",
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Almas lön höjs med 12 % och Beas lön sänks med 12 %. Efter förändringarna har de lika hög lön. Hur många procent högre lön hade Bea än Alma från början?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv lönerna efter förändringen</p><p>Låt \\(A\\) vara Almas och \\(B\\) Beas ursprungliga lön. Efter förändringen är lönerna lika.</p><div class=\"facit-matte\">\\[1{,}12A=0{,}88B\\]</div></li><li><p class=\"facit-rubrik\">Jämför de ursprungliga lönerna</p><div class=\"facit-matte\">\\[\\frac BA=\\frac{1{,}12}{0{,}88}=\\frac{14}{11}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna hur många procent högre Beas lön var</p><div class=\"facit-matte\">\\[\\left(\\frac{14}{11}-1\\right)\\cdot100=\\frac{300}{11}\\]</div><div class=\"facit-matte\">\\[\\frac{300}{11}\\approx27{,}2727\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Beas lön var cirka \\(27\\,\\%\\) högre (mer noggrant \\(27{,}27\\,\\%\\)).</p></div>",
+    "familj": "Procentuell ökning och minskning",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 27.272727272727273,
+    "tolerans": 1e-10,
+    "självrättning": true,
+    "formaga": [
+      "begrepp"
+    ],
+    "ledtrad": "<p>Vilken förändringsfaktor har varje lön? Vad vet du om de två nya lönerna?</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 1,
+    "spel": true,
+    "familjTidigare": [
+      "Jämföra procent, procentenheter och procentuell skillnad"
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%"
+  },
   {
     "id": "3.115",
     "kap": 3,
@@ -74377,9 +74377,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>Tre positiva tal är \\(A=2^{30}\\), \\(B=4^{14}\\cdot8\\) och \\(C=8^{10}/2\\).</p><p>Ordna talen från det minsta till det största utan att beräkna dem.</p>",
+    "t": "<p>Tre positiva tal är \\(A=2^{30}\\), \\(B=4^{14}\\cdot8\\) och \\(C=\\dfrac{8^{10}}{2}\\).</p><p>Ordna talen från det minsta till det största utan att beräkna dem.</p>",
     "kgInstruktion": "Skriv en bokstav i varje fält, det minsta talet först.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv B och C med basen 2</p><div class=\"facit-matte\">\\[\\begin{aligned}&B=4^{14}\\cdot8=(2^2)^{14}\\cdot2^3=2^{31}\\\\&C=\\frac{8^{10}}{2}=\\frac{(2^3)^{10}}{2}=2^{29}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samma bas: jämför exponenterna</p><div class=\"facit-matte\">\\[2^{29}\\lt2^{30}\\lt2^{31}\\]</div><p>Basen 2 är större än 1, så en större exponent ger ett större tal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C, A, B</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(B\\) och \\(C\\) med basen 2</p><div class=\"facit-matte\">\\[\\begin{aligned}&B=4^{14}\\cdot8=(2^2)^{14}\\cdot2^3=2^{31}\\\\&C=\\frac{8^{10}}{2}=\\frac{(2^3)^{10}}{2}=2^{29}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samma bas: jämför exponenterna</p><div class=\"facit-matte\">\\[2^{29}\\lt2^{30}\\lt2^{31}\\]</div><p>Basen 2 är större än 1, så en större exponent ger ett större tal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C\\), \\(A\\), \\(B\\)</p></div>",
     "ledtrad": "<p>Vilken potens av 2 är varje tal? Vilken exponent är minst?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -74451,7 +74451,7 @@ window.BANKMA1 = [
         "kommentar": "Vid multiplikation adderas exponenterna: 4 + 7 = 11."
       },
       {
-        "txt": "\\(x^9/x^3=x^3\\)",
+        "txt": "\\(\\dfrac{x^9}{x^3}=x^3\\)",
         "ratt": false,
         "kommentar": "Vid division subtraheras exponenterna: 9 − 3 = 6."
       },
@@ -74580,7 +74580,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Varför är \\(7^0=1\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela ett tal med sig självt</p><div class=\"facit-matte\">\\[\\frac{7^3}{7^3}=\\frac{343}{343}=1\\]</div></li><li><p class=\"facit-rubrik\">Samma kvot med potensregeln \\(\\frac{a^m}{a^n}=a^{m-n}\\)</p><div class=\"facit-matte\">\\[\\frac{7^3}{7^3}=7^{3-3}=7^0\\]</div></li><li><p class=\"facit-rubrik\">Samma kvot kan inte ha två värden</p><p>Därför måste \\(7^0=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7^3/7^3=7^{3-3}\\), och kvoten är 1.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela ett tal med sig självt</p><div class=\"facit-matte\">\\[\\frac{7^3}{7^3}=\\frac{343}{343}=1\\]</div></li><li><p class=\"facit-rubrik\">Samma kvot med potensregeln \\(\\frac{a^m}{a^n}=a^{m-n}\\)</p><div class=\"facit-matte\">\\[\\frac{7^3}{7^3}=7^{3-3}=7^0\\]</div></li><li><p class=\"facit-rubrik\">Samma kvot kan inte ha två värden</p><p>Därför måste \\(7^0=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{7^3}{7^3}=7^{3-3}\\), och kvoten är 1.</p></div>",
     "ledtrad": "<p>Vilken räkneoperation med två lika tal ger 1?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -74605,7 +74605,7 @@ window.BANKMA1 = [
         "kommentar": "7³ − 7³ = 0, inte 7⁰."
       },
       {
-        "txt": "\\(7^3/7^3=7^{3-3}\\) och kvoten är 1.",
+        "txt": "\\(\\dfrac{7^3}{7^3}=7^{3-3}\\) och kvoten är 1.",
         "ratt": true
       },
       {
@@ -75057,7 +75057,7 @@ window.BANKMA1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Vilket tal gånger sig självt blir 405/500?</p>",
+    "ledtrad": "<p>Vilket tal gånger sig självt blir \\(\\frac{405}{500}\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -75111,7 +75111,7 @@ window.BANKMA1 = [
     "poang": "0/1/2",
     "t": "<p>Värdet på en aktiefond förändrades under fem år. De två första åren ökade värdet med \\(p\\) % per år. De tre sista åren ökade det med \\((p-4)\\) % per år. Över hela femårsperioden blev den genomsnittliga årliga ökningen exakt 6 %. Bestäm \\(p\\). Kontrollera att svaret är rimligt.</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv förändringarna som faktorer</p><p>Låt \\(r=p/100\\). De två första åren är faktorn \\(1+r\\) och de tre sista \\(1+r-0{,}04\\).</p></li><li><p class=\"facit-rubrik\">Samma slutvärde som 6 % per år i fem år</p><div class=\"facit-matte\">\\[(1+r)^2(1+r-0{,}04)^3=1{,}06^5\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen grafiskt i GeoGebra</p><p>Rita \\(y=(1+x)^2(x+0{,}96)^3\\) och \\(y=1{,}06^5\\). Skärningspunkten är \\(x\\approx0{,}0842\\).</p></li><li><p class=\"facit-rubrik\">Kontroll av rimligheten</p><p>Ökningen är cirka 8,42 % de två första åren och 4,42 % de tre sista. Genomsnittet 6 % ligger mellan dem och närmare 4,42 %, eftersom den lägre ökningen gäller tre av fem år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p\\approx8{,}42\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv förändringarna som faktorer</p><p>Låt \\(r=\\dfrac{p}{100}\\). De två första åren är faktorn \\(1+r\\) och de tre sista \\(1+r-0{,}04\\).</p></li><li><p class=\"facit-rubrik\">Samma slutvärde som 6 % per år i fem år</p><div class=\"facit-matte\">\\[(1+r)^2(1+r-0{,}04)^3=1{,}06^5\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen grafiskt i GeoGebra</p><p>Rita \\(y=(1+x)^2(x+0{,}96)^3\\) och \\(y=1{,}06^5\\). Skärningspunkten är \\(x\\approx0{,}0842\\).</p></li><li><p class=\"facit-rubrik\">Kontroll av rimligheten</p><p>Ökningen är cirka 8,42 % de två första åren och 4,42 % de tre sista. Genomsnittet 6 % ligger mellan dem och närmare 4,42 %, eftersom den lägre ökningen gäller tre av fem år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p\\approx8{,}42\\)</p></div>",
     "familj": "Genomsnittlig förändring i problem",
     "geogebra": true,
     "miniräknare": true,
@@ -75398,8 +75398,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>Antalet resenärer på en färjelinje ökade med \\(p\\) % per år under två år. Under de följande tre åren minskade antalet med \\(p/2\\) % per år. Efter fem år var antalet 4 % större än från början. Bestäm alla möjliga värden på \\(p\\) mellan 0 och 50. Förklara varför det kan finnas två lösningar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv de fem åren som faktorer</p><p>Låt \\(r=p/100\\). Två år med faktorn \\(1+r\\) och tre år med faktorn \\(1-r/2\\).</p><div class=\"facit-matte\">\\[(1+r)^2(1-r/2)^3=1{,}04\\]</div></li><li><p class=\"facit-rubrik\">Lös grafiskt i GeoGebra</p><p>Rita \\(y=(1+x)^2(1-x/2)^3\\) för \\(0\\le x\\le0{,}5\\) och linjen \\(y=1{,}04\\). Kurvan skär linjen två gånger: \\(x\\approx0{,}1110\\) och \\(x\\approx0{,}2905\\).</p></li><li><p class=\"facit-rubrik\">Varför två lösningar?</p><p>För små \\(p\\) väger de två ökningarna tyngst, så den totala faktorn växer när \\(p\\) växer. För stora \\(p\\) blir de tre minskningarna allt kraftigare och drar ner faktorn igen. Kurvan har sin topp, cirka 1,05, vid \\(p=20\\) och passerar 1,04 en gång på väg upp och en gång på väg ner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p\\approx11{,}10\\) eller \\(p\\approx29{,}05\\)</p></div>",
+    "t": "<p>Antalet resenärer på en färjelinje ökade med \\(p\\) % per år under två år. Under de följande tre åren minskade antalet med \\(\\dfrac{p}{2}\\) % per år. Efter fem år var antalet 4 % större än från början. Bestäm alla möjliga värden på \\(p\\) mellan 0 och 50. Förklara varför det kan finnas två lösningar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv de fem åren som faktorer</p><p>Låt \\(r=\\dfrac{p}{100}\\). Två år med faktorn \\(1+r\\) och tre år med faktorn \\(1-\\dfrac{r}{2}\\).</p><div class=\"facit-matte\">\\[(1+r)^2\\left(1-\\frac{r}{2}\\right)^3=1{,}04\\]</div></li><li><p class=\"facit-rubrik\">Lös grafiskt i GeoGebra</p><p>Rita \\(y=(1+x)^2\\left(1-\\dfrac{x}{2}\\right)^3\\) för \\(0\\le x\\le0{,}5\\) och linjen \\(y=1{,}04\\). Kurvan skär linjen två gånger: \\(x\\approx0{,}1110\\) och \\(x\\approx0{,}2905\\).</p></li><li><p class=\"facit-rubrik\">Varför två lösningar?</p><p>För små \\(p\\) väger de två ökningarna tyngst, så den totala faktorn växer när \\(p\\) växer. För stora \\(p\\) blir de tre minskningarna allt kraftigare och drar ner faktorn igen. Kurvan har sin topp, cirka 1,05, vid \\(p=20\\) och passerar 1,04 en gång på väg upp och en gång på väg ner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p\\approx11{,}10\\) eller \\(p\\approx29{,}05\\)</p></div>",
     "familj": "Genomsnittlig förändring i problem",
     "geogebra": true,
     "miniräknare": true,
@@ -75430,9 +75430,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>I uppgifterna är \\(a\\ne0\\).</p><p>a) Skriv \\(a^9/a^4\\) som en potens av \\(a\\).<br>b) Beräkna \\(a^5/a^5\\).<br>c) Skriv \\(a^3/a^7\\) som en potens av \\(a\\).</p>",
+    "t": "<p>I uppgifterna är \\(a\\ne0\\).</p><p>a) Skriv \\(\\dfrac{a^9}{a^4}\\) som en potens av \\(a\\).<br>b) Beräkna \\(\\dfrac{a^5}{a^5}\\).<br>c) Skriv \\(\\dfrac{a^3}{a^7}\\) som en potens av \\(a\\).</p>",
     "kgInstruktion": "Svara med exponenten i a) och c).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma bas divideras: \\(\\frac{a^m}{a^n}=a^{m-n}\\)</p><div class=\"facit-matte\">\\[\\frac{a^9}{a^4}=a^{9-4}=a^5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a^5\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljare och nämnare är lika</p><div class=\"facit-matte\">\\[\\frac{a^5}{a^5}=1\\]</div><p>Med potensregeln: \\(a^{5-5}=a^0=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fler faktorer i nämnaren</p><div class=\"facit-matte\">\\[\\frac{a^3}{a^7}=a^{3-7}=a^{-4}=\\frac{1}{a^4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a^{-4}=\\frac{1}{a^4}\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma bas divideras: \\(\\frac{a^m}{a^n}=a^{m-n}\\)</p><div class=\"facit-matte\">\\[\\frac{a^9}{a^4}=a^{9-4}=a^5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a^5\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljare och nämnare är lika</p><div class=\"facit-matte\">\\[\\frac{a^5}{a^5}=1\\]</div><p>Med potensregeln:</p><div class=\"facit-matte\">\\[a^{5-5}=a^0=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fler faktorer i nämnaren</p><div class=\"facit-matte\">\\[\\frac{a^3}{a^7}=a^{3-7}=a^{-4}=\\frac{1}{a^4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a^{-4}=\\frac{1}{a^4}\\)</p></div></div></div></div>",
     "ledtrad": "<p>a) Hur många faktorer \\(a\\) återstår efter förkortning?</p><p>b) Är täljaren och nämnaren olika?</p><p>c) Finns det fler faktorer i täljaren eller nämnaren?</p>",
     "niva": "E",
     "poang": "3/0/0",
@@ -75458,7 +75458,7 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Skriv \\(a^9/a^4\\) som en potens av \\(a\\), där \\(a\\ne0\\).</p>",
+        "t": "<p>Skriv \\(\\dfrac{a^9}{a^4}\\) som en potens av \\(a\\), där \\(a\\ne0\\).</p>",
         "kgInstruktion": "Svara med exponenten.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma bas divideras: \\(\\frac{a^m}{a^n}=a^{m-n}\\)</p><div class=\"facit-matte\">\\[\\frac{a^9}{a^4}=a^{9-4}=a^5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a^5\\)</p></div>",
         "ledtrad": "<p>Hur många faktorer \\(a\\) återstår efter förkortning?</p>",
@@ -75467,15 +75467,15 @@ window.BANKMA1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Beräkna \\(a^5/a^5\\), där \\(a\\ne0\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljare och nämnare är lika</p><div class=\"facit-matte\">\\[\\frac{a^5}{a^5}=1\\]</div><p>Med potensregeln: \\(a^{5-5}=a^0=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
+        "t": "<p>Beräkna \\(\\dfrac{a^5}{a^5}\\), där \\(a\\ne0\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljare och nämnare är lika</p><div class=\"facit-matte\">\\[\\frac{a^5}{a^5}=1\\]</div><p>Med potensregeln:</p><div class=\"facit-matte\">\\[a^{5-5}=a^0=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
         "ledtrad": "<p>Är täljaren och nämnaren olika?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
-        "t": "<p>Skriv \\(a^3/a^7\\) som en potens av \\(a\\), där \\(a\\ne0\\).</p>",
+        "t": "<p>Skriv \\(\\dfrac{a^3}{a^7}\\) som en potens av \\(a\\), där \\(a\\ne0\\).</p>",
         "kgInstruktion": "Svara med exponenten.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fler faktorer i nämnaren</p><div class=\"facit-matte\">\\[\\frac{a^3}{a^7}=a^{3-7}=a^{-4}=\\frac{1}{a^4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a^{-4}=\\frac{1}{a^4}\\)</p></div>",
         "ledtrad": "<p>Finns det fler faktorer i täljaren eller i nämnaren?</p>",
@@ -76977,7 +76977,7 @@ window.BANKMA1 = [
         "poang": "0/1/0"
       }
     ],
-    "ledtrad": "<p>Börja med regeln \\(x^{-n}=1/x^n\\). I vilken deluppgift behöver du komma ihåg två rötter?</p>",
+    "ledtrad": "<p>Börja med regeln \\(x^{-n}=\\dfrac{1}{x^n}\\). I vilken deluppgift behöver du komma ihåg två rötter?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -78518,7 +78518,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Uttrycken gäller samma positiva \\(a\\). Om \\(a^{\\frac{2}{3}}=16\\), bestäm \\(a^{\\frac{1}{3}}\\) och \\(a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(t=a^{1/3}\\)</p><div class=\"facit-matte\">\\[a^{2/3}=\\left(a^{1/3}\\right)^2=t^2\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[t^2=16\\ \\Rightarrow\\ t=4\\]</div><p>Eftersom \\(a\\gt0\\) är \\(t\\gt0\\), så \\(t=-4\\) är inte möjligt.</p></li><li><p class=\"facit-rubrik\">Från \\(a^{1/3}\\) till \\(a\\)</p><div class=\"facit-matte\">\\[a=\\left(a^{1/3}\\right)^3=4^3=64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a^{1/3}=4\\) och \\(a=64\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(t=a^{1/3}\\)</p><div class=\"facit-matte\">\\[a^{2/3}=\\left(a^{1/3}\\right)^2=t^2\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur \\(t^2=16\\)</p><div class=\"facit-matte\">\\[t^2=16\\ \\Rightarrow\\ t=4\\]</div><p>Eftersom \\(a\\gt0\\) är \\(t\\gt0\\), så \\(t=-4\\) är inte möjligt.</p></li><li><p class=\"facit-rubrik\">Från \\(a^{1/3}\\) till \\(a\\)</p><div class=\"facit-matte\">\\[a=\\left(a^{1/3}\\right)^3=4^3=64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a^{1/3}=4\\) och \\(a=64\\)</p></div>",
     "ledtrad": "<p>Kalla \\(a^{1/3}\\) för \\(t\\). Vad blir då \\(a^{2/3}\\)?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -78561,7 +78561,7 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>a) Skriv \\(a^5/a^8\\) som \\(1/a^n\\), där \\(a\\ne0\\).<br>b) Beräkna \\(4^{-1}\\cdot4^3\\).<br>c) Beräkna \\((3^{-2})^{-1}\\).</p>",
+    "t": "<p>a) Skriv \\(\\dfrac{a^5}{a^8}\\) som \\(\\dfrac{1}{a^n}\\), där \\(a\\ne0\\).<br>b) Beräkna \\(4^{-1}\\cdot4^3\\).<br>c) Beräkna \\((3^{-2})^{-1}\\).</p>",
     "kgInstruktion": "Svara med n i a).",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fler faktorer i nämnaren</p><div class=\"facit-matte\">\\[\\frac{a^5}{a^8}=a^{5-8}=a^{-3}=\\frac{1}{a^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{a^3}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma bas multipliceras: \\(a^m\\cdot a^n=a^{m+n}\\)</p><div class=\"facit-matte\">\\[4^{-1}\\cdot4^3=4^{-1+3}=4^2=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potens av potens: \\(\\left(a^m\\right)^n=a^{m\\cdot n}\\)</p><div class=\"facit-matte\">\\[(3^{-2})^{-1}=3^{(-2)(-1)}=3^2=9\\]</div><p>Kontroll: \\(3^{-2}=\\frac19\\), och det omvända talet till \\(\\frac19\\) är 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9</p></div></div></div></div>",
     "ledtrad": "<p>a) I vilken del av bråket finns de faktorer som blir kvar?</p><p>b) Vilken regel gäller vid multiplikation med samma bas?</p><p>c) Vad är det omvända talet till en niondel?</p>",
@@ -78589,7 +78589,7 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Skriv \\(a^5/a^8\\) som \\(1/a^n\\), där \\(a\\ne0\\).</p>",
+        "t": "<p>Skriv \\(\\dfrac{a^5}{a^8}\\) som \\(\\dfrac{1}{a^n}\\), där \\(a\\ne0\\).</p>",
         "kgInstruktion": "Svara med n.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fler faktorer i nämnaren</p><div class=\"facit-matte\">\\[\\frac{a^5}{a^8}=a^{5-8}=a^{-3}=\\frac{1}{a^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{a^3}\\)</p></div>",
         "ledtrad": "<p>I vilken del av bråket finns de faktorer som blir kvar?</p>",
@@ -80930,7 +80930,7 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Antalet bensinstationer i ett län minskade från 500 till 320 på fem år, med lika många procent varje år. Moa säger: ”Den totala minskningen är 36 %, så den årliga minskningen är \\(36/5=7{,}2\\%\\).” Vilken bedömning av hennes resonemang stämmer?</p>",
+    "t": "<p>Antalet bensinstationer i ett län minskade från 500 till 320 på fem år, med lika många procent varje år. Moa säger: ”Den totala minskningen är 36 %, så den årliga minskningen är \\(\\dfrac{36}{5}=7{,}2\\%\\).” Vilken bedömning av hennes resonemang stämmer?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procent i flera steg multipliceras</p><p>Varje års minskning räknas på det antal som är kvar, så fem faktorer multipliceras.</p></li><li><p class=\"facit-rubrik\">Den totala förändringsfaktorn</p><div class=\"facit-matte\">\\[\\frac{320}{500}=0{,}64\\]</div></li><li><p class=\"facit-rubrik\">Fem lika stora årsfaktorer: \\(q^5=0{,}64\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[5]{0{,}64}\\approx0{,}9146\\]</div><div class=\"facit-matte\">\\[1-0{,}9146\\approx8{,}54\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Pröva Moas svar</p><div class=\"facit-matte\">\\[500\\cdot0{,}928^5\\approx344\\]</div><p>Med 7,2 % per år skulle det finnas cirka 344 stationer kvar, inte 320.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Moa har fel. Den årliga minskningen är cirka 8,54 %, eftersom \\(q^5=0{,}64\\).</p></div>",
     "familj": "Genomsnittlig förändring i problem",
     "geogebra": false,
@@ -80952,12 +80952,12 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Metoden är fel: fem år innebär fyra förändringar; \\(36/4=9{,}0\\%\\) per år.",
+        "txt": "Metoden är fel: fem år innebär fyra förändringar; \\(\\dfrac{36}{4}=9{,}0\\%\\) per år.",
         "ratt": false,
         "kommentar": "Det är fem förändringar på fem år."
       },
       {
-        "txt": "Metoden är rätt: lika stora procentuella minskningar kan fördelas additivt; \\(36/5=7{,}2\\%\\) per år.",
+        "txt": "Metoden är rätt: lika stora procentuella minskningar kan fördelas additivt; \\(\\dfrac{36}{5}=7{,}2\\%\\) per år.",
         "ratt": false,
         "kommentar": "Procentuella förändringar multipliceras. De kan inte delas lika mellan åren."
       },
@@ -81380,7 +81380,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vad blir \\(25^2/25^2\\)? Skriv kvoten med potensregeln för division.</p>",
+    "ledtrad": "<p>Vad blir \\(\\dfrac{25^2}{25^2}\\)? Skriv kvoten med potensregeln för division.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -82552,7 +82552,27 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Jämföra procent, procentenheter och procentuell skillnad"
     ],
-    "alternativ": [{"txt": "Priset har ökat med 10 procentenheter.", "ratt": false, "kommentar": "Procentenheter används för skillnaden mellan två procentsatser, inte mellan två priser."}, {"txt": "Priset har ökat med 9 %.", "ratt": false, "kommentar": "Ökningen är 20 kr av 200 kr, alltså 20/200=10 %."}, {"txt": "Priset har ökat med 20 %.", "ratt": false, "kommentar": "Ökningen är 20 kr, men det är 10 % av det ursprungliga priset 200 kr."}, {"txt": "Priset har ökat med 10 %.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Priset har ökat med 10 procentenheter.",
+        "ratt": false,
+        "kommentar": "Procentenheter används för skillnaden mellan två procentsatser, inte mellan två priser."
+      },
+      {
+        "txt": "Priset har ökat med 9 %.",
+        "ratt": false,
+        "kommentar": "Ökningen är 20 kr av 200 kr, alltså \\(\\frac{20}{200}=10\\,\\%\\)."
+      },
+      {
+        "txt": "Priset har ökat med 20 %.",
+        "ratt": false,
+        "kommentar": "Ökningen är 20 kr, men det är 10 % av det ursprungliga priset 200 kr."
+      },
+      {
+        "txt": "Priset har ökat med 10 %.",
+        "ratt": true
+      }
+    ]
   },
   {
     "id": "3.454",
@@ -82585,7 +82605,27 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Jämföra procent, procentenheter och procentuell skillnad"
     ],
-    "alternativ": [{"txt": "Stödet ökade med 20 procentenheter.", "ratt": false, "kommentar": "Skillnaden mellan procentsatserna är 25−20=5 procentenheter."}, {"txt": "Stödet ökade med 5 %.", "ratt": false, "kommentar": "Fem procentenheter är inte samma som 5 % relativ ökning; 5/20=25 %."}, {"txt": "Stödet ökade med 125 %.", "ratt": false, "kommentar": "125 % är det nya stödets andel av det gamla; den relativa ökningen är 25 %."}, {"txt": "Stödet ökade med 5 procentenheter.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Stödet ökade med 20 procentenheter.",
+        "ratt": false,
+        "kommentar": "Skillnaden mellan procentsatserna är 25−20=5 procentenheter."
+      },
+      {
+        "txt": "Stödet ökade med 5 %.",
+        "ratt": false,
+        "kommentar": "Fem procentenheter är inte samma som 5 % relativ ökning; \\(\\frac{5}{20}=25\\,\\%\\)."
+      },
+      {
+        "txt": "Stödet ökade med 125 %.",
+        "ratt": false,
+        "kommentar": "125 % är det nya stödets andel av det gamla; den relativa ökningen är 25 %."
+      },
+      {
+        "txt": "Stödet ökade med 5 procentenheter.",
+        "ratt": true
+      }
+    ]
   },
   {
     "id": "3.541",
@@ -82846,17 +82886,17 @@ window.BANKMA1 = [
       {
         "txt": "Nej. Lunchpriset och KPI har båda ökat med 25 %, så lunchen har inte blivit dyrare när man tar hänsyn till inflationen.",
         "ratt": true,
-        "kommentar": "Ja. Förändringsfaktorerna är lika: 120/96 = 1,25 och 150/120 = 1,25."
+        "kommentar": "Ja. Förändringsfaktorerna är lika: \\(\\frac{120}{96}=1{,}25\\) och \\(\\frac{150}{120}=1{,}25\\)."
       },
       {
         "txt": "Ja. Lunchen kostar 24 kr mer än förut.",
         "ratt": false,
-        "kommentar": "24 kr är ökningen i kronor, men inflationen gör att nästan allt kostar mer. Jämför lunchens ökning i procent med KPI:s: 24/96 = 25 % och 30/120 = 25 %."
+        "kommentar": "24 kr är ökningen i kronor, men inflationen gör att nästan allt kostar mer. Jämför lunchens ökning i procent med KPI:s: \\(\\frac{24}{96}=25\\,\\%\\) och \\(\\frac{30}{120}=25\\,\\%\\)."
       },
       {
         "txt": "Ja. Lunchen har ökat med 25 %, men KPI bara med 20 %.",
         "ratt": false,
-        "kommentar": "KPI:s ökning ska räknas från startvärdet 120: 30/120 = 25 %. Du har delat med slutvärdet 150."
+        "kommentar": "KPI:s ökning ska räknas från startvärdet 120: \\(\\frac{30}{120}=25\\,\\%\\). Du har delat med slutvärdet 150."
       },
       {
         "txt": "Nej. Lunchen har blivit billigare, eftersom KPI har ökat med 30 men lunchen bara med 24 kr.",
@@ -83147,7 +83187,7 @@ window.BANKMA1 = [
       {
         "txt": "Priserna har ökat med 30 %",
         "ratt": false,
-        "kommentar": "Ökningen är 30 indexenheter, men 30/300 = 10 %."
+        "kommentar": "Ökningen är 30 indexenheter, men \\(\\frac{30}{300}=10\\,\\%\\)."
       },
       {
         "txt": "Alla varor har blivit 30 kr dyrare",
@@ -84740,14 +84780,14 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Det är rätt, eftersom 30/3 = 10.",
+        "txt": "Det är rätt, eftersom \\(\\frac{30}{3}=10\\).",
         "ratt": false,
         "kommentar": "Årliga procentuella förändringar multipliceras: 1,10³ är ungefär 1,33."
       },
       {
         "txt": "Det är fel, eftersom ökningen måste vara 30 % per år.",
         "ratt": false,
-        "kommentar": "30 % gäller för hela perioden. Samma årliga procentsats ger faktorn ³√1,30."
+        "kommentar": "30 % gäller för hela perioden. Samma årliga procentsats ger faktorn \\(\\sqrt[3]{1{,}30}\\)."
       },
       {
         "txt": "Det är rätt, eftersom procent alltid kan delas med antalet år.",
@@ -87534,7 +87574,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Tolka \\(\\sin v=5/13\\) som motstående/hypotenusa. Vilken längd får den närliggande kateten?</p>",
+    "ledtrad": "<p>Tolka \\(\\sin v=\\dfrac{5}{13}\\) som motstående/hypotenusa. Vilken längd får den närliggande kateten?</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
@@ -87918,7 +87958,7 @@ window.BANKMA1 = [
         "ratt": true
       },
       {
-        "txt": "\\(1/\\tan(0{,}75)\\)",
+        "txt": "\\(\\dfrac{1}{\\tan(0{,}75)}\\)",
         "ratt": false,
         "kommentar": "Det ger inte vinkeln."
       },
@@ -88272,7 +88312,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "2/2/0",
     "t": "<p>Ett tak har lutningen 1:2,5. Det stiger 1 m på 2,5 m horisontellt.</p><span class=\"fig\"><svg width=\"430\" height=\"230\" viewBox=\"0 0 430 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"taklutning som höjd genom horisontell sträcka\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"75\" y1=\"175\" x2=\"212.5\" y2=\"175\" stroke=\"#2B2527\" stroke-width=\"3\"/>\n<line x1=\"212.5\" y1=\"175\" x2=\"212.5\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"3\"/>\n<line x1=\"75\" y1=\"175\" x2=\"212.5\" y2=\"120\" stroke=\"#B43123\" stroke-width=\"3\"/>\n<text x=\"143.75\" y=\"200\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.11\">2,5</text>\n<text x=\"230.5\" y=\"147.5\" font-family=\"monospace\" font-size=\"14.11\">1</text>\n<text x=\"129\" y=\"171\" font-family=\"monospace\" font-size=\"14.11\" text-anchor=\"middle\">v</text>\n</svg></span><p>a) Bestäm takvinkeln.<br>b) Om förhållandet ändras till 1:1,25, blir vinkeln då dubbelt så stor? Motivera ditt svar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den vågräta sträckan är kateter: \\(\\tan v=\\frac{1}{2{,}5}=0{,}4\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}4\\approx21{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 21,8°</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den nya lutningen: \\(\\tan v=\\frac{1}{1{,}25}=0{,}8\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}8\\approx38{,}7^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>\\(2\\cdot21{,}8^\\circ=43{,}6^\\circ\\), men vinkeln blir bara 38,7°. Vinkeln växer inte i takt med kvoten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, vinkeln blir cirka 38,7°, inte 43,6°.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den vågräta sträckan är kateter: \\(\\tan v=\\frac{1}{2{,}5}=0{,}4\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}4\\approx21{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 21,8°</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den gamla lutningen: \\(\\tan v=\\dfrac{1}{2{,}5}=0{,}4\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}4\\approx21{,}8^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Den nya lutningen: \\(\\tan v=\\frac{1}{1{,}25}=0{,}8\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}8\\approx38{,}7^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>\\(2\\cdot21{,}8^\\circ=43{,}6^\\circ\\), men vinkeln blir bara 38,7°. Vinkeln växer inte i takt med kvoten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, vinkeln blir cirka 38,7°, inte 43,6°.</p></div></div></div></div>",
     "familj": "Trigonometri i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -88329,7 +88369,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Ett tak har lutningen 1:2,5. Det stiger 1 m på 2,5 m horisontellt.</p><span class=\"fig\"><svg width=\"430\" height=\"230\" viewBox=\"0 0 430 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"taklutning som höjd genom horisontell sträcka\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"75\" y1=\"175\" x2=\"212.5\" y2=\"175\" stroke=\"#2B2527\" stroke-width=\"3\"/>\n<line x1=\"212.5\" y1=\"175\" x2=\"212.5\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"3\"/>\n<line x1=\"75\" y1=\"175\" x2=\"212.5\" y2=\"120\" stroke=\"#B43123\" stroke-width=\"3\"/>\n<text x=\"143.75\" y=\"200\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.11\">2,5</text>\n<text x=\"230.5\" y=\"147.5\" font-family=\"monospace\" font-size=\"14.11\">1</text>\n<text x=\"129\" y=\"171\" font-family=\"monospace\" font-size=\"14.11\" text-anchor=\"middle\">v</text>\n</svg></span><p>Om förhållandet ändras till 1:1,25, blir vinkeln då dubbelt så stor? Motivera ditt svar.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den nya lutningen: \\(\\tan v=\\frac{1}{1{,}25}=0{,}8\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}8\\approx38{,}7^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>\\(2\\cdot21{,}8^\\circ=43{,}6^\\circ\\), men vinkeln blir bara 38,7°. Vinkeln växer inte i takt med kvoten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, vinkeln blir cirka 38,7°, inte 43,6°.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den gamla lutningen: \\(\\tan v=\\dfrac{1}{2{,}5}=0{,}4\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}4\\approx21{,}8^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Den nya lutningen: \\(\\tan v=\\frac{1}{1{,}25}=0{,}8\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}8\\approx38{,}7^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>\\(2\\cdot21{,}8^\\circ=43{,}6^\\circ\\), men vinkeln blir bara 38,7°. Vinkeln växer inte i takt med kvoten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, vinkeln blir cirka 38,7°, inte 43,6°.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "ledtrad": "<p>Vilken vinkel har tangensvärdet 0,8? Är det dubbelt så mycket som den gamla?</p>",
@@ -88451,20 +88491,20 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En låda har innermåtten 30 cm × 40 cm × 120 cm. Hur lång är den längsta raka stav som ryms i lådan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen i botten: \\(d^2=30^2+40^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&d^2=900+1\\,600=2\\,500\\\\&d=50\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bottendiagonalen och höjden är kateter</p><p>Den längsta staven går från ett bottenhörn till det motsatta takhörnet.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats igen: \\(D^2=50^2+120^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&D^2=2\\,500+14\\,400=16\\,900\\\\&D=130\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 130 cm</p></div>",
+    "t": "<p>En låda har innermåtten 90 cm × 120 cm × 80 cm. Hur lång är den längsta raka stav som ryms i lådan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen i botten: \\(d^2=90^2+120^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&d^2=8\\,100+14\\,400=22\\,500\\\\&d=150\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bottendiagonalen och höjden är kateter</p><p>Den längsta staven går från ett bottenhörn till det motsatta takhörnet.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats igen: \\(D^2=150^2+80^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&D^2=22\\,500+6\\,400=28\\,900\\\\&D=170\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 170 cm</p></div>",
     "familj": "Pythagoras sats i problemlösning",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 130,
+    "rättSvar": 170,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur",
       "problemlösning"
     ],
-    "ledtrad": "<p>Hur lång är diagonalen i lådans botten? Vad händer när höjden 120 cm läggs till som katet?</p>",
+    "ledtrad": "<p>Hur lång är diagonalen i lådans botten? Vad händer när höjden 80 cm läggs till som katet?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -90425,7 +90465,7 @@ window.BANKMA1 = [
     "poang": "0/2/0",
     "t": "<p>Vilka uträkningar ger vinkeln \\(v\\) i figuren?</p><span class=\"fig smal\"><svg width=\"430\" height=\"262\" viewBox=\"0 0 430 262\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rätvinklig triangel med utsatta mått\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"260\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><polygon points=\"46.0,216.0 272.7,216.0 272.7,46.0\" fill=\"#F7F5F3\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"259.7,216.0 259.7,203.0 272.7,203.0\" fill=\"none\" stroke=\"#50494B\" stroke-width=\"1.6\"/><text x=\"159.3\" y=\"237.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">8,0 cm</text><text x=\"282.7\" y=\"136.0\" font-family=\"sans-serif\" font-size=\"13\">6,0 cm</text><text x=\"135.5\" y=\"114.6\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">10,0 cm</text><path d=\"M 72.0 216.0 A 26 26 0 0 0 66.8 200.4\" fill=\"none\" stroke=\"#50494B\" stroke-width=\"1.6\"/><text x=\"81.0\" y=\"208.0\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"600\">v</text></svg></span>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidorna sett från \\(v\\)</p><p>Kateten 6,0 cm ligger mitt emot \\(v\\), kateten 8,0 cm intill \\(v\\) och 10,0 cm är hypotenusan.</p></li><li><p class=\"facit-rubrik\">Tre kvoter med rätt sidor</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\sin v=\\frac{6{,}0}{10{,}0}\\\\&\\cos v=\\frac{8{,}0}{10{,}0}\\\\&\\tan v=\\frac{6{,}0}{8{,}0}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Arcusfunktionerna ger vinkeln</p><p>Därför ger \\(\\sin^{-1}(6{,}0/10{,}0)\\), \\(\\cos^{-1}(8{,}0/10{,}0)\\) och \\(\\tan^{-1}(6{,}0/8{,}0)\\) samma vinkel, cirka 36,9°. \\(\\sin(6{,}0/10{,}0)\\) ger ett sinusvärde, inte en vinkel, och \\(\\tan^{-1}(8{,}0/6{,}0)\\) ger den andra spetsiga vinkeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin^{-1}(6{,}0/10{,}0)\\), \\(\\cos^{-1}(8{,}0/10{,}0)\\) och \\(\\tan^{-1}(6{,}0/8{,}0)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidorna sett från \\(v\\)</p><p>Kateten 6,0 cm ligger mitt emot \\(v\\), kateten 8,0 cm intill \\(v\\) och 10,0 cm är hypotenusan.</p></li><li><p class=\"facit-rubrik\">Tre kvoter med rätt sidor</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\sin v=\\frac{6{,}0}{10{,}0}\\\\&\\cos v=\\frac{8{,}0}{10{,}0}\\\\&\\tan v=\\frac{6{,}0}{8{,}0}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Arcusfunktionerna ger vinkeln</p><p>Därför ger \\(\\sin^{-1}\\left(\\dfrac{6{,}0}{10{,}0}\\right)\\), \\(\\cos^{-1}\\left(\\dfrac{8{,}0}{10{,}0}\\right)\\) och \\(\\tan^{-1}\\left(\\dfrac{6{,}0}{8{,}0}\\right)\\) samma vinkel, cirka 36,9°. \\(\\sin\\left(\\dfrac{6{,}0}{10{,}0}\\right)\\) ger ett sinusvärde, inte en vinkel, och \\(\\tan^{-1}\\left(\\dfrac{8{,}0}{6{,}0}\\right)\\) ger den andra spetsiga vinkeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin^{-1}\\left(\\dfrac{6{,}0}{10{,}0}\\right)\\), \\(\\cos^{-1}\\left(\\dfrac{8{,}0}{10{,}0}\\right)\\) och \\(\\tan^{-1}\\left(\\dfrac{6{,}0}{8{,}0}\\right)\\)</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
@@ -90442,32 +90482,32 @@ window.BANKMA1 = [
     "spel": true,
     "alternativ": [
       {
-        "txt": "\\(\\sin(6{,}0/10{,}0)\\)",
+        "txt": "\\(\\sin\\left(\\dfrac{6{,}0}{10{,}0}\\right)\\)",
         "ratt": false,
         "kommentar": "Det ger ett sinusvärde, inte vinkeln."
       },
       {
-        "txt": "\\(\\sin^{-1}(6{,}0/10{,}0)\\)",
+        "txt": "\\(\\sin^{-1}\\left(\\dfrac{6{,}0}{10{,}0}\\right)\\)",
         "ratt": true,
-        "kommentar": "Motstående/hypotenusa = 6/10."
+        "kommentar": "Motstående katet genom hypotenusan är \\(\\frac{6}{10}\\)."
       },
       {
-        "txt": "\\(\\cos^{-1}(8{,}0/10{,}0)\\)",
+        "txt": "\\(\\cos^{-1}\\left(\\dfrac{8{,}0}{10{,}0}\\right)\\)",
         "ratt": true,
-        "kommentar": "Närliggande/hypotenusa = 8/10."
+        "kommentar": "Närliggande katet genom hypotenusan är \\(\\frac{8}{10}\\)."
       },
       {
-        "txt": "\\(\\tan^{-1}(8{,}0/6{,}0)\\)",
+        "txt": "\\(\\tan^{-1}\\left(\\dfrac{8{,}0}{6{,}0}\\right)\\)",
         "ratt": false,
         "kommentar": "Kvoten är omvänd och ger den andra spetsiga vinkeln."
       },
       {
-        "txt": "\\(\\tan^{-1}(6{,}0/8{,}0)\\)",
+        "txt": "\\(\\tan^{-1}\\left(\\dfrac{6{,}0}{8{,}0}\\right)\\)",
         "ratt": true,
-        "kommentar": "Motstående/närliggande = 6/8."
+        "kommentar": "Motstående katet genom närliggande katet är \\(\\frac{6}{8}\\)."
       },
       {
-        "txt": "\\(\\cos^{-1}(6{,}0/8{,}0)\\)",
+        "txt": "\\(\\cos^{-1}\\left(\\dfrac{6{,}0}{8{,}0}\\right)\\)",
         "ratt": false,
         "kommentar": "Cosinus ska jämföra närliggande katet med hypotenusan."
       }
@@ -91053,7 +91093,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En robot gör fyra förflyttningar. De tre första är \\((4,3)\\), \\((-7,2)\\) och \\((1,-6)\\). Den fjärde ska föra roboten tillbaka till startpunkten.</p>\n<p>a) Bestäm den fjärde vektorn.<br>b) Hur långt har roboten kört totalt om den kör rakt på varje delsträcka?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop de tre första</p><div class=\"facit-matte\">\\[\\begin{aligned}&(4,\\ 3)+(-7,\\ 2)+(1,\\ -6)\\\\&=(4-7+1,\\ 3+2-6)\\\\&=(-2,\\ -1)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Den fjärde är den motsatta vektorn</p><div class=\"facit-matte\">\\[-(-2,\\ -1)=(2,\\ 1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2,\\ 1)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala sträckan är summan av längderna</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\sqrt{4^2+3^2}+\\sqrt{(-7)^2+2^2}\\\\&+\\sqrt{1^2+(-6)^2}+\\sqrt{2^2+1^2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut</p><div class=\"facit-matte\">\\[\\begin{aligned}&=5+\\sqrt{53}+\\sqrt{37}+\\sqrt5\\\\&\\approx20{,}6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 20,6 längdenheter</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop de tre första</p><div class=\"facit-matte\">\\[\\begin{aligned}&(4,\\ 3)+(-7,\\ 2)+(1,\\ -6)\\\\&=(4-7+1,\\ 3+2-6)\\\\&=(-2,\\ -1)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Den fjärde är den motsatta vektorn</p><div class=\"facit-matte\">\\[-(-2,\\ -1)=(2,\\ 1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2,\\ 1)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala sträckan är summan av längderna</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\sqrt{4^2+3^2}+\\sqrt{(-7)^2+2^2}\\\\&+\\sqrt{1^2+(-6)^2}+\\sqrt{2^2+1^2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Rötternas värden</p><div class=\"facit-matte\">\\[\\begin{aligned}&=5+\\sqrt{53}+\\sqrt{37}+\\sqrt5\\\\&\\approx20{,}6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 20,6 längdenheter</p></div></div></div></div>",
     "familj": "Addera och subtrahera vektorer",
     "geogebra": false,
     "miniräknare": true,
@@ -91085,7 +91125,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>En robot gör fyra förflyttningar. De tre första är \\((4,3)\\), \\((-7,2)\\) och \\((1,-6)\\). Den fjärde ska föra roboten tillbaka till startpunkten.</p>\n<div class=\"spel-en-del\">Hur långt har roboten kört totalt om den kör rakt på varje delsträcka?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala sträckan är summan av längderna</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\sqrt{4^2+3^2}+\\sqrt{(-7)^2+2^2}\\\\&+\\sqrt{1^2+(-6)^2}+\\sqrt{2^2+1^2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut</p><div class=\"facit-matte\">\\[\\begin{aligned}&=5+\\sqrt{53}+\\sqrt{37}+\\sqrt5\\\\&\\approx20{,}6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 20,6 längdenheter</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala sträckan är summan av längderna</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\sqrt{4^2+3^2}+\\sqrt{(-7)^2+2^2}\\\\&+\\sqrt{1^2+(-6)^2}+\\sqrt{2^2+1^2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Rötternas värden</p><div class=\"facit-matte\">\\[\\begin{aligned}&=5+\\sqrt{53}+\\sqrt{37}+\\sqrt5\\\\&\\approx20{,}6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 20,6 längdenheter</p></div>",
         "ledtrad": "<p>Hur lång är varje förflyttning? Hur långt är det tillbaka till starten?</p>",
         "niva": "C",
         "poang": "0/1/0"
@@ -91156,7 +91196,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>Två vektorer \\(\\vec u\\) och \\(\\vec v\\) uppfyller \\(2\\vec u-\\vec v=(7,1)\\) och \\(\\vec u+2\\vec v=(-1,8)\\).</p><p>Bestäm \\(\\vec u\\) och \\(\\vec v\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut \\(\\vec v\\) ur den första ekvationen</p><div class=\"facit-matte\">\\[\\vec v=2\\vec u-(7,\\ 1)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i den andra ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\vec u+2\\bigl(2\\vec u-(7,\\ 1)\\bigr)=(-1,\\ 8)\\\\&5\\vec u-(14,\\ 2)=(-1,\\ 8)\\\\&5\\vec u=(13,\\ 10)\\\\&\\vec u=\\left(\\frac{13}{5},\\ 2\\right)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(\\vec v\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\vec v=2\\left(\\frac{13}{5},\\ 2\\right)-(7,\\ 1)\\\\&=\\left(\\frac{26}{5}-7,\\ 4-1\\right)\\\\&=\\left(-\\frac95,\\ 3\\right)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(2\\vec u-\\vec v=\\left(\\frac{26}{5}+\\frac95,\\ 4-3\\right)=(7,\\ 1)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\vec u=\\left(\\frac{13}{5},\\ 2\\right)\\) och \\(\\vec v=\\left(-\\frac95,\\ 3\\right)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut \\(\\vec v\\) ur den första ekvationen</p><div class=\"facit-matte\">\\[\\vec v=2\\vec u-(7,\\ 1)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i den andra ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\vec u+2\\bigl(2\\vec u-(7,\\ 1)\\bigr)=(-1,\\ 8)\\\\&5\\vec u-(14,\\ 2)=(-1,\\ 8)\\\\&5\\vec u=(13,\\ 10)\\\\&\\vec u=\\left(\\frac{13}{5},\\ 2\\right)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(\\vec v\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\vec v=2\\left(\\frac{13}{5},\\ 2\\right)-(7,\\ 1)\\\\&=\\left(\\frac{26}{5}-7,\\ 4-1\\right)\\\\&=\\left(-\\frac95,\\ 3\\right)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[2\\vec u-\\vec v=\\left(\\frac{26}{5}+\\frac95,\\ 4-3\\right)=(7,\\ 1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\vec u=\\left(\\frac{13}{5},\\ 2\\right)\\) och \\(\\vec v=\\left(-\\frac95,\\ 3\\right)\\)</p></div>",
     "familj": "Addera och subtrahera vektorer",
     "geogebra": false,
     "miniräknare": true,
@@ -91471,7 +91511,7 @@ window.BANKMA1 = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x=5\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\vec v-(3,\\ 4)=(5-3,\\ 12-4)\\\\&=(2,\\ 8)\\\\&|(2,\\ 8)|=\\sqrt{68}=2\\sqrt{17}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(x=-5\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\vec v-(3,\\ 4)=(-5-3,\\ 12-4)\\\\&=(-8,\\ 8)\\\\&|(-8,\\ 8)|=\\sqrt{128}=8\\sqrt2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\sqrt{17}\\) när \\(x=5\\) och \\(8\\sqrt2\\) när \\(x=-5\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Vad blir \\((5{,}12)-(3{,}4)\\)? Vad blir \\((-5{,}12)-(3{,}4)\\)?</p>",
+        "ledtrad": "<p>Vad blir \\((5,\\,12)-(3,\\,4)\\)? Vad blir \\((-5,\\,12)-(3,\\,4)\\)?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
@@ -91671,7 +91711,7 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>\\(\\vec u=(6,8)\\) och \\(\\vec v=(9,12)\\).</p><div class=\"fig smal\"><svg width=\"270\" height=\"330\" viewBox=\"0 0 270 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"268\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"305.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"45.0\" y1=\"305.0\" x2=\"45.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"65.0\" y1=\"305.0\" x2=\"65.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"85.0\" y1=\"305.0\" x2=\"85.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"105.0\" y1=\"305.0\" x2=\"105.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"125.0\" y1=\"305.0\" x2=\"125.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"145.0\" y1=\"305.0\" x2=\"145.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"165.0\" y1=\"305.0\" x2=\"165.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"185.0\" y1=\"305.0\" x2=\"185.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"205.0\" y1=\"305.0\" x2=\"205.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"225.0\" y1=\"305.0\" x2=\"225.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"245.0\" y1=\"305.0\" x2=\"245.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"305.0\" x2=\"245.0\" y2=\"305.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"285.0\" x2=\"245.0\" y2=\"285.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"265.0\" x2=\"245.0\" y2=\"265.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"245.0\" x2=\"245.0\" y2=\"245.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"225.0\" x2=\"245.0\" y2=\"225.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"205.0\" x2=\"245.0\" y2=\"205.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"185.0\" x2=\"245.0\" y2=\"185.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"165.0\" x2=\"245.0\" y2=\"165.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"145.0\" x2=\"245.0\" y2=\"145.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"125.0\" x2=\"245.0\" y2=\"125.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"105.0\" x2=\"245.0\" y2=\"105.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"85.0\" x2=\"245.0\" y2=\"85.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"65.0\" x2=\"245.0\" y2=\"65.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"45.0\" x2=\"245.0\" y2=\"45.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"245.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"285.0\" x2=\"253.0\" y2=\"285.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M259.0 285.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"45.0\" y1=\"305.0\" x2=\"45.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M45.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"43.0\" y=\"0\" font-size=\"0\"></text><text x=\"249.0\" y=\"276.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"54.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"65.0\" y1=\"282.0\" x2=\"65.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"65.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"85.0\" y1=\"282.0\" x2=\"85.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"85.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"105.0\" y1=\"282.0\" x2=\"105.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"105.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"125.0\" y1=\"282.0\" x2=\"125.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"125.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"145.0\" y1=\"282.0\" x2=\"145.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"145.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">5</text><line x1=\"165.0\" y1=\"282.0\" x2=\"165.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"165.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">6</text><line x1=\"185.0\" y1=\"282.0\" x2=\"185.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"185.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">7</text><line x1=\"205.0\" y1=\"282.0\" x2=\"205.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"205.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">8</text><line x1=\"225.0\" y1=\"282.0\" x2=\"225.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"225.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">9</text><line x1=\"42.0\" y1=\"265.0\" x2=\"48.0\" y2=\"265.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"269.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"42.0\" y1=\"245.0\" x2=\"48.0\" y2=\"245.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"249.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"42.0\" y1=\"225.0\" x2=\"48.0\" y2=\"225.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"229.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"42.0\" y1=\"205.0\" x2=\"48.0\" y2=\"205.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"209.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"42.0\" y1=\"185.0\" x2=\"48.0\" y2=\"185.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"189.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">5</text><line x1=\"42.0\" y1=\"165.0\" x2=\"48.0\" y2=\"165.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"169.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">6</text><line x1=\"42.0\" y1=\"145.0\" x2=\"48.0\" y2=\"145.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"149.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">7</text><line x1=\"42.0\" y1=\"125.0\" x2=\"48.0\" y2=\"125.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"129.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">8</text><line x1=\"42.0\" y1=\"105.0\" x2=\"48.0\" y2=\"105.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"109.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">9</text><line x1=\"42.0\" y1=\"85.0\" x2=\"48.0\" y2=\"85.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"89.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">10</text><line x1=\"42.0\" y1=\"65.0\" x2=\"48.0\" y2=\"65.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"69.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">11</text><line x1=\"42.0\" y1=\"45.0\" x2=\"48.0\" y2=\"45.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"49.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">12</text><line x1=\"45.0\" y1=\"285.0\" x2=\"217.8\" y2=\"54.6\" stroke=\"#1f9aa3\" stroke-width=\"3\"/><path d=\"M225.0 45.0 L222.6 58.2 L213.0 51.0 Z\" fill=\"#1f9aa3\"/><text x=\"122.2\" y=\"160.4\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#1f9aa3\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M116.2 144.4 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#1f9aa3\" stroke-width=\"1.4\"/><line x1=\"45.0\" y1=\"285.0\" x2=\"157.8\" y2=\"134.6\" stroke=\"#d9822b\" stroke-width=\"3\"/><path d=\"M165.0 125.0 L162.6 138.2 L153.0 131.0 Z\" fill=\"#d9822b\"/><text x=\"92.2\" y=\"200.4\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#d9822b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">u</text><path d=\"M86.2 184.4 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#d9822b\" stroke-width=\"1.4\"/></svg></div>\n<p>a) Visa att \\(\\vec v=k\\vec u\\) och bestäm \\(k\\).<br>b) Förklara hur detta värde hänger ihop med kvoten \\(|\\vec v|/|\\vec u|\\).<br>c) Bestäm en vektor med samma riktning som \\(\\vec u\\) och absolutbelopp 25.</p>",
+    "t": "<p>\\(\\vec u=(6,8)\\) och \\(\\vec v=(9,12)\\).</p><div class=\"fig smal\"><svg width=\"270\" height=\"330\" viewBox=\"0 0 270 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"268\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"305.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"45.0\" y1=\"305.0\" x2=\"45.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"65.0\" y1=\"305.0\" x2=\"65.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"85.0\" y1=\"305.0\" x2=\"85.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"105.0\" y1=\"305.0\" x2=\"105.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"125.0\" y1=\"305.0\" x2=\"125.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"145.0\" y1=\"305.0\" x2=\"145.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"165.0\" y1=\"305.0\" x2=\"165.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"185.0\" y1=\"305.0\" x2=\"185.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"205.0\" y1=\"305.0\" x2=\"205.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"225.0\" y1=\"305.0\" x2=\"225.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"245.0\" y1=\"305.0\" x2=\"245.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"305.0\" x2=\"245.0\" y2=\"305.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"285.0\" x2=\"245.0\" y2=\"285.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"265.0\" x2=\"245.0\" y2=\"265.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"245.0\" x2=\"245.0\" y2=\"245.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"225.0\" x2=\"245.0\" y2=\"225.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"205.0\" x2=\"245.0\" y2=\"205.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"185.0\" x2=\"245.0\" y2=\"185.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"165.0\" x2=\"245.0\" y2=\"165.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"145.0\" x2=\"245.0\" y2=\"145.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"125.0\" x2=\"245.0\" y2=\"125.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"105.0\" x2=\"245.0\" y2=\"105.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"85.0\" x2=\"245.0\" y2=\"85.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"65.0\" x2=\"245.0\" y2=\"65.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"45.0\" x2=\"245.0\" y2=\"45.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"245.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"285.0\" x2=\"253.0\" y2=\"285.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M259.0 285.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"45.0\" y1=\"305.0\" x2=\"45.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M45.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"43.0\" y=\"0\" font-size=\"0\"></text><text x=\"249.0\" y=\"276.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"54.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"65.0\" y1=\"282.0\" x2=\"65.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"65.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"85.0\" y1=\"282.0\" x2=\"85.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"85.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"105.0\" y1=\"282.0\" x2=\"105.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"105.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"125.0\" y1=\"282.0\" x2=\"125.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"125.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"145.0\" y1=\"282.0\" x2=\"145.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"145.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">5</text><line x1=\"165.0\" y1=\"282.0\" x2=\"165.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"165.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">6</text><line x1=\"185.0\" y1=\"282.0\" x2=\"185.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"185.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">7</text><line x1=\"205.0\" y1=\"282.0\" x2=\"205.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"205.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">8</text><line x1=\"225.0\" y1=\"282.0\" x2=\"225.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"225.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">9</text><line x1=\"42.0\" y1=\"265.0\" x2=\"48.0\" y2=\"265.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"269.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"42.0\" y1=\"245.0\" x2=\"48.0\" y2=\"245.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"249.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"42.0\" y1=\"225.0\" x2=\"48.0\" y2=\"225.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"229.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"42.0\" y1=\"205.0\" x2=\"48.0\" y2=\"205.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"209.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"42.0\" y1=\"185.0\" x2=\"48.0\" y2=\"185.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"189.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">5</text><line x1=\"42.0\" y1=\"165.0\" x2=\"48.0\" y2=\"165.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"169.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">6</text><line x1=\"42.0\" y1=\"145.0\" x2=\"48.0\" y2=\"145.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"149.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">7</text><line x1=\"42.0\" y1=\"125.0\" x2=\"48.0\" y2=\"125.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"129.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">8</text><line x1=\"42.0\" y1=\"105.0\" x2=\"48.0\" y2=\"105.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"109.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">9</text><line x1=\"42.0\" y1=\"85.0\" x2=\"48.0\" y2=\"85.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"89.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">10</text><line x1=\"42.0\" y1=\"65.0\" x2=\"48.0\" y2=\"65.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"69.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">11</text><line x1=\"42.0\" y1=\"45.0\" x2=\"48.0\" y2=\"45.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"49.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">12</text><line x1=\"45.0\" y1=\"285.0\" x2=\"217.8\" y2=\"54.6\" stroke=\"#1f9aa3\" stroke-width=\"3\"/><path d=\"M225.0 45.0 L222.6 58.2 L213.0 51.0 Z\" fill=\"#1f9aa3\"/><text x=\"122.2\" y=\"160.4\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#1f9aa3\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M116.2 144.4 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#1f9aa3\" stroke-width=\"1.4\"/><line x1=\"45.0\" y1=\"285.0\" x2=\"157.8\" y2=\"134.6\" stroke=\"#d9822b\" stroke-width=\"3\"/><path d=\"M165.0 125.0 L162.6 138.2 L153.0 131.0 Z\" fill=\"#d9822b\"/><text x=\"92.2\" y=\"200.4\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#d9822b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">u</text><path d=\"M86.2 184.4 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#d9822b\" stroke-width=\"1.4\"/></svg></div>\n<p>a) Visa att \\(\\vec v=k\\vec u\\) och bestäm \\(k\\).<br>b) Förklara hur detta värde hänger ihop med kvoten \\(\\dfrac{|\\vec v|}{|\\vec u|}\\).<br>c) Bestäm en vektor med samma riktning som \\(\\vec u\\) och absolutbelopp 25.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\vec v=k\\vec u\\) betyder \\((9,\\ 12)=k\\cdot(6,\\ 8)\\)</p><div class=\"facit-matte\">\\[k=\\frac96=\\frac{12}{8}=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Samma kvot för båda komponenterna</p><p>Därför är \\(\\vec v=1{,}5\\vec u\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=1{,}5\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm längderna</p><div class=\"facit-matte\">\\[\\begin{aligned}&|\\vec u|=\\sqrt{6^2+8^2}=10\\\\&|\\vec v|=\\sqrt{9^2+12^2}=15\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kvoten mellan längderna är samma tal som \\(k\\)</p><div class=\"facit-matte\">\\[\\frac{|\\vec v|}{|\\vec u|}=\\frac{15}{10}=1{,}5\\]</div><p>När en vektor multipliceras med ett positivt tal \\(k\\) blir den \\(k\\) gånger så lång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{|\\vec v|}{|\\vec u|}=k=1{,}5\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn som ger längden 25: \\(\\frac{25}{|\\vec u|}\\)</p><div class=\"facit-matte\">\\[\\frac{25}{10}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera \\(\\vec u\\) med 2,5</p><div class=\"facit-matte\">\\[2{,}5\\cdot(6,\\ 8)=(15,\\ 20)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\sqrt{15^2+20^2}=\\sqrt{625}=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((15,\\ 20)\\)</p></div></div></div></div>",
     "familj": "Längd i tillämpningar och resonemang",
     "geogebra": false,
@@ -91726,7 +91766,7 @@ window.BANKMA1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>\\(\\vec u=(6,8)\\) och \\(\\vec v=(9,12)\\).</p><div class=\"fig smal\"><svg width=\"270\" height=\"330\" viewBox=\"0 0 270 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"268\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"305.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"45.0\" y1=\"305.0\" x2=\"45.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"65.0\" y1=\"305.0\" x2=\"65.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"85.0\" y1=\"305.0\" x2=\"85.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"105.0\" y1=\"305.0\" x2=\"105.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"125.0\" y1=\"305.0\" x2=\"125.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"145.0\" y1=\"305.0\" x2=\"145.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"165.0\" y1=\"305.0\" x2=\"165.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"185.0\" y1=\"305.0\" x2=\"185.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"205.0\" y1=\"305.0\" x2=\"205.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"225.0\" y1=\"305.0\" x2=\"225.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"245.0\" y1=\"305.0\" x2=\"245.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"305.0\" x2=\"245.0\" y2=\"305.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"285.0\" x2=\"245.0\" y2=\"285.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"265.0\" x2=\"245.0\" y2=\"265.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"245.0\" x2=\"245.0\" y2=\"245.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"225.0\" x2=\"245.0\" y2=\"225.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"205.0\" x2=\"245.0\" y2=\"205.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"185.0\" x2=\"245.0\" y2=\"185.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"165.0\" x2=\"245.0\" y2=\"165.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"145.0\" x2=\"245.0\" y2=\"145.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"125.0\" x2=\"245.0\" y2=\"125.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"105.0\" x2=\"245.0\" y2=\"105.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"85.0\" x2=\"245.0\" y2=\"85.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"65.0\" x2=\"245.0\" y2=\"65.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"45.0\" x2=\"245.0\" y2=\"45.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"245.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"285.0\" x2=\"253.0\" y2=\"285.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M259.0 285.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"45.0\" y1=\"305.0\" x2=\"45.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M45.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"43.0\" y=\"0\" font-size=\"0\"></text><text x=\"249.0\" y=\"276.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"54.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"65.0\" y1=\"282.0\" x2=\"65.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"65.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"85.0\" y1=\"282.0\" x2=\"85.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"85.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"105.0\" y1=\"282.0\" x2=\"105.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"105.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"125.0\" y1=\"282.0\" x2=\"125.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"125.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"145.0\" y1=\"282.0\" x2=\"145.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"145.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">5</text><line x1=\"165.0\" y1=\"282.0\" x2=\"165.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"165.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">6</text><line x1=\"185.0\" y1=\"282.0\" x2=\"185.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"185.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">7</text><line x1=\"205.0\" y1=\"282.0\" x2=\"205.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"205.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">8</text><line x1=\"225.0\" y1=\"282.0\" x2=\"225.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"225.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">9</text><line x1=\"42.0\" y1=\"265.0\" x2=\"48.0\" y2=\"265.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"269.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"42.0\" y1=\"245.0\" x2=\"48.0\" y2=\"245.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"249.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"42.0\" y1=\"225.0\" x2=\"48.0\" y2=\"225.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"229.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"42.0\" y1=\"205.0\" x2=\"48.0\" y2=\"205.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"209.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"42.0\" y1=\"185.0\" x2=\"48.0\" y2=\"185.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"189.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">5</text><line x1=\"42.0\" y1=\"165.0\" x2=\"48.0\" y2=\"165.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"169.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">6</text><line x1=\"42.0\" y1=\"145.0\" x2=\"48.0\" y2=\"145.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"149.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">7</text><line x1=\"42.0\" y1=\"125.0\" x2=\"48.0\" y2=\"125.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"129.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">8</text><line x1=\"42.0\" y1=\"105.0\" x2=\"48.0\" y2=\"105.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"109.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">9</text><line x1=\"42.0\" y1=\"85.0\" x2=\"48.0\" y2=\"85.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"89.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">10</text><line x1=\"42.0\" y1=\"65.0\" x2=\"48.0\" y2=\"65.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"69.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">11</text><line x1=\"42.0\" y1=\"45.0\" x2=\"48.0\" y2=\"45.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"49.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">12</text><line x1=\"45.0\" y1=\"285.0\" x2=\"217.8\" y2=\"54.6\" stroke=\"#1f9aa3\" stroke-width=\"3\"/><path d=\"M225.0 45.0 L222.6 58.2 L213.0 51.0 Z\" fill=\"#1f9aa3\"/><text x=\"122.2\" y=\"160.4\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#1f9aa3\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M116.2 144.4 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#1f9aa3\" stroke-width=\"1.4\"/><line x1=\"45.0\" y1=\"285.0\" x2=\"157.8\" y2=\"134.6\" stroke=\"#d9822b\" stroke-width=\"3\"/><path d=\"M165.0 125.0 L162.6 138.2 L153.0 131.0 Z\" fill=\"#d9822b\"/><text x=\"92.2\" y=\"200.4\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#d9822b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">u</text><path d=\"M86.2 184.4 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#d9822b\" stroke-width=\"1.4\"/></svg></div><p>Det gäller att \\(\\vec v=k\\vec u\\). Förklara hur talet \\(k\\) hänger ihop med kvoten \\(|\\vec v|/|\\vec u|\\).</p><p><em>Du kan använda \\(k=1{,}5\\).</em></p>",
+        "t": "<p>\\(\\vec u=(6,8)\\) och \\(\\vec v=(9,12)\\).</p><div class=\"fig smal\"><svg width=\"270\" height=\"330\" viewBox=\"0 0 270 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"268\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"305.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"45.0\" y1=\"305.0\" x2=\"45.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"65.0\" y1=\"305.0\" x2=\"65.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"85.0\" y1=\"305.0\" x2=\"85.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"105.0\" y1=\"305.0\" x2=\"105.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"125.0\" y1=\"305.0\" x2=\"125.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"145.0\" y1=\"305.0\" x2=\"145.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"165.0\" y1=\"305.0\" x2=\"165.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"185.0\" y1=\"305.0\" x2=\"185.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"205.0\" y1=\"305.0\" x2=\"205.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"225.0\" y1=\"305.0\" x2=\"225.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"245.0\" y1=\"305.0\" x2=\"245.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"305.0\" x2=\"245.0\" y2=\"305.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"285.0\" x2=\"245.0\" y2=\"285.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"265.0\" x2=\"245.0\" y2=\"265.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"245.0\" x2=\"245.0\" y2=\"245.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"225.0\" x2=\"245.0\" y2=\"225.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"205.0\" x2=\"245.0\" y2=\"205.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"185.0\" x2=\"245.0\" y2=\"185.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"165.0\" x2=\"245.0\" y2=\"165.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"145.0\" x2=\"245.0\" y2=\"145.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"125.0\" x2=\"245.0\" y2=\"125.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"105.0\" x2=\"245.0\" y2=\"105.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"85.0\" x2=\"245.0\" y2=\"85.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"65.0\" x2=\"245.0\" y2=\"65.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"45.0\" x2=\"245.0\" y2=\"45.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"245.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"285.0\" x2=\"253.0\" y2=\"285.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M259.0 285.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"45.0\" y1=\"305.0\" x2=\"45.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M45.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"43.0\" y=\"0\" font-size=\"0\"></text><text x=\"249.0\" y=\"276.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"54.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"65.0\" y1=\"282.0\" x2=\"65.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"65.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"85.0\" y1=\"282.0\" x2=\"85.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"85.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"105.0\" y1=\"282.0\" x2=\"105.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"105.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"125.0\" y1=\"282.0\" x2=\"125.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"125.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"145.0\" y1=\"282.0\" x2=\"145.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"145.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">5</text><line x1=\"165.0\" y1=\"282.0\" x2=\"165.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"165.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">6</text><line x1=\"185.0\" y1=\"282.0\" x2=\"185.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"185.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">7</text><line x1=\"205.0\" y1=\"282.0\" x2=\"205.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"205.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">8</text><line x1=\"225.0\" y1=\"282.0\" x2=\"225.0\" y2=\"288.0\" stroke=\"#24262b\"/><text x=\"225.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">9</text><line x1=\"42.0\" y1=\"265.0\" x2=\"48.0\" y2=\"265.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"269.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"42.0\" y1=\"245.0\" x2=\"48.0\" y2=\"245.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"249.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"42.0\" y1=\"225.0\" x2=\"48.0\" y2=\"225.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"229.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"42.0\" y1=\"205.0\" x2=\"48.0\" y2=\"205.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"209.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"42.0\" y1=\"185.0\" x2=\"48.0\" y2=\"185.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"189.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">5</text><line x1=\"42.0\" y1=\"165.0\" x2=\"48.0\" y2=\"165.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"169.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">6</text><line x1=\"42.0\" y1=\"145.0\" x2=\"48.0\" y2=\"145.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"149.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">7</text><line x1=\"42.0\" y1=\"125.0\" x2=\"48.0\" y2=\"125.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"129.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">8</text><line x1=\"42.0\" y1=\"105.0\" x2=\"48.0\" y2=\"105.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"109.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">9</text><line x1=\"42.0\" y1=\"85.0\" x2=\"48.0\" y2=\"85.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"89.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">10</text><line x1=\"42.0\" y1=\"65.0\" x2=\"48.0\" y2=\"65.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"69.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">11</text><line x1=\"42.0\" y1=\"45.0\" x2=\"48.0\" y2=\"45.0\" stroke=\"#24262b\"/><text x=\"39.0\" y=\"49.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">12</text><line x1=\"45.0\" y1=\"285.0\" x2=\"217.8\" y2=\"54.6\" stroke=\"#1f9aa3\" stroke-width=\"3\"/><path d=\"M225.0 45.0 L222.6 58.2 L213.0 51.0 Z\" fill=\"#1f9aa3\"/><text x=\"122.2\" y=\"160.4\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#1f9aa3\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M116.2 144.4 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#1f9aa3\" stroke-width=\"1.4\"/><line x1=\"45.0\" y1=\"285.0\" x2=\"157.8\" y2=\"134.6\" stroke=\"#d9822b\" stroke-width=\"3\"/><path d=\"M165.0 125.0 L162.6 138.2 L153.0 131.0 Z\" fill=\"#d9822b\"/><text x=\"92.2\" y=\"200.4\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#d9822b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">u</text><path d=\"M86.2 184.4 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#d9822b\" stroke-width=\"1.4\"/></svg></div><p>Det gäller att \\(\\vec v=k\\vec u\\). Förklara hur talet \\(k\\) hänger ihop med kvoten \\(\\dfrac{|\\vec v|}{|\\vec u|}\\).</p><p><em>Du kan använda \\(k=1{,}5\\).</em></p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm längderna</p><div class=\"facit-matte\">\\[\\begin{aligned}&|\\vec u|=\\sqrt{6^2+8^2}=10\\\\&|\\vec v|=\\sqrt{9^2+12^2}=15\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kvoten mellan längderna är samma tal som \\(k\\)</p><div class=\"facit-matte\">\\[\\frac{|\\vec v|}{|\\vec u|}=\\frac{15}{10}=1{,}5\\]</div><p>När en vektor multipliceras med ett positivt tal \\(k\\) blir den \\(k\\) gånger så lång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{|\\vec v|}{|\\vec u|}=k=1{,}5\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
@@ -93226,7 +93266,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>En kvadrat har diagonalen \\(d\\). Hur kan du uttrycka kvadratens area med hjälp av \\(d\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen är hypotenusan, kateterna är sidan \\(s\\)</p><div class=\"facit-matte\">\\[d^2=s^2+s^2=2s^2\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(s^2\\)</p><div class=\"facit-matte\">\\[s^2=\\frac{d^2}{2}\\]</div></li><li><p class=\"facit-rubrik\">Kvadratens area: \\(A=s^2\\)</p><div class=\"facit-matte\">\\[A=\\frac{d^2}{2}\\]</div><p>Kontroll med sidan 1: \\(d^2=2\\), så \\(A=\\frac22=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A=\\frac{d^2}{2}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen är hypotenusan, kateterna är sidan \\(s\\)</p><div class=\"facit-matte\">\\[d^2=s^2+s^2=2s^2\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(s^2\\)</p><div class=\"facit-matte\">\\[s^2=\\frac{d^2}{2}\\]</div></li><li><p class=\"facit-rubrik\">Kvadratens area: \\(A=s^2\\)</p><div class=\"facit-matte\">\\[A=\\frac{d^2}{2}\\]</div><p>Kontroll med sidan 1: \\(d^2=2\\), så</p><div class=\"facit-matte\">\\[A=\\frac22=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A=\\frac{d^2}{2}\\)</p></div>",
     "familj": "Bestämma hypotenusan",
     "geogebra": false,
     "miniräknare": true,
@@ -94275,7 +94315,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En rätvinklig triangel har hypotenusan 17 cm och en katet som är 8 cm lång. Ali vill räkna ut den andra katetens längd och skriver \\(x=\\sqrt{17^2+8^2}\\). Vad är fel i hans beräkning?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv Pythagoras sats med hypotenusan 17 cm ensam: \\(x^2+8^2=17^2\\)</p><div class=\"facit-matte\">\\[x^2=17^2-8^2=289-64=225\\]</div></li><li><p class=\"facit-rubrik\">Alis fel</p><p>Ali adderade kvadraterna. Då blir \\(x=\\sqrt{353}\\approx18{,}8\\) cm, längre än hypotenusan, och det går inte. Rätt är \\(x=\\sqrt{225}=15\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den kända katetens kvadrat ska subtraheras från hypotenusans kvadrat.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv Pythagoras sats med hypotenusan 17 cm ensam: \\(x^2+8^2=17^2\\)</p><div class=\"facit-matte\">\\[x^2=17^2-8^2=289-64=225\\]</div></li><li><p class=\"facit-rubrik\">Alis fel</p><p>Ali adderade kvadraterna. Då blir \\(x=\\sqrt{353}\\approx18{,}8\\) cm, längre än hypotenusan, och det går inte. Rätt är</p><div class=\"facit-matte\">\\[x=\\sqrt{225}=15\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den kända katetens kvadrat ska subtraheras från hypotenusans kvadrat.</p></div>",
     "familj": "Bestämma en katet",
     "geogebra": false,
     "miniräknare": true,
@@ -94645,14 +94685,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Du står 9 m från en husvägg. Från dina ögon ser du takfoten under vinkeln 40° mot det vågräta. Hur högt över dina ögon ligger takfoten?</p>",
+    "t": "<p>Du står 12 m från en husvägg. Från dina ögon ser du takfoten under vinkeln 35° mot det vågräta. Hur högt över dina ögon ligger takfoten?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet till väggen ligger intill 40° och höjden mitt emot: \\(\\tan40^\\circ=\\frac{h}{9}\\)</p><div class=\"facit-matte\">\\[h=9\\tan40^\\circ\\approx7{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 7,6 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet till väggen ligger intill 35° och höjden mitt emot: \\(\\tan35^\\circ=\\frac{h}{12}\\)</p><div class=\"facit-matte\">\\[h=12\\tan35^\\circ\\approx8{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 8,4 m</p></div>",
     "familj": "Beräkna sidor med sinus, cosinus och tangens",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 7.55189668059552,
+    "rättSvar": 8.402490458516,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
@@ -95117,7 +95157,7 @@ window.BANKMA1 = [
       {
         "txt": "De två kateterna har förhållandet 4:5.",
         "ratt": false,
-        "kommentar": "0,80 = 4/5 är kvoten mellan närliggande katet och hypotenusa, inte mellan kateterna."
+        "kommentar": "\\(0{,}80=\\frac{4}{5}\\) är kvoten mellan närliggande katet och hypotenusa, inte mellan kateterna."
       },
       {
         "txt": "Motstående katet är 80 % av hypotenusan.",
@@ -95145,7 +95185,7 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En rätvinklig triangel har motstående katet 9 cm och närliggande katet 12 cm till vinkeln \\(v\\). Alex skriver \\(v=\\sin^{-1}(9/12)\\). Hur ska Alex räkna för att få rätt vinkel?</p>",
+    "t": "<p>En rätvinklig triangel har motstående katet 9 cm och närliggande katet 12 cm till vinkeln \\(v\\). Alex skriver \\(v=\\sin^{-1}\\left(\\dfrac{9}{12}\\right)\\). Hur ska Alex räkna för att få rätt vinkel?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda kända sidorna är kateter</p><p>9 cm ligger mitt emot \\(v\\) och 12 cm intill \\(v\\). Ingen av dem är hypotenusan, så sinus passar inte.</p></li><li><p class=\"facit-rubrik\">Tangens: \\(\\tan v=\\frac{\\text{motstående katet}}{\\text{närliggande katet}}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\tan v=\\frac{9}{12}\\\\&v=\\tan^{-1}\\frac{9}{12}\\approx36{,}9^\\circ\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alex ska räkna \\(v=\\tan^{-1}\\frac{9}{12}\\approx36{,}9^\\circ\\).</p></div>",
     "familj": "Välja rätt trigonometriskt samband",
     "geogebra": false,
@@ -95169,17 +95209,17 @@ window.BANKMA1 = [
         "kommentar": "Sinus kräver hypotenusan, men 9 och 12 är båda kateter."
       },
       {
-        "txt": "Använd \\(v=\\cos^{-1}(9/12)\\), eftersom 12 är hypotenusan.",
+        "txt": "Använd \\(v=\\cos^{-1}\\left(\\dfrac{9}{12}\\right)\\), eftersom 12 är hypotenusan.",
         "ratt": false,
         "kommentar": "12 är en katet, inte hypotenusan. Hypotenusan är 15 cm."
       },
       {
-        "txt": "Behåll sinus men byt kvoten till \\(12/9\\).",
+        "txt": "Behåll sinus men byt kvoten till \\(\\dfrac{12}{9}\\).",
         "ratt": false,
-        "kommentar": "Kvoten 12/9 är större än 1, och det kan sinus aldrig vara."
+        "kommentar": "Kvoten \\(\\frac{12}{9}\\) är större än 1, och det kan sinus aldrig vara."
       },
       {
-        "txt": "Använd \\(v=\\tan^{-1}(9/12)\\), eftersom båda kända sidorna är kateter.",
+        "txt": "Använd \\(v=\\tan^{-1}\\left(\\dfrac{9}{12}\\right)\\), eftersom båda kända sidorna är kateter.",
         "ratt": true
       }
     ],
@@ -96012,20 +96052,20 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En vajer går från marken till toppen av en 12 m hög mast. Vajerns markfäste ligger 5,0 m från mastens fot.</p><p>Hur lång är vajern?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vajern är hypotenusan</p><p>Masten står lodrätt, så den bildar en rät vinkel med marken.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(L^2=12^2+5^2\\)</p><div class=\"facit-matte\">\\[L^2=144+25=169\\]</div></li><li><p class=\"facit-rubrik\">Längden är den positiva roten</p><div class=\"facit-matte\">\\[L=\\sqrt{169}=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 m</p></div>",
+    "t": "<p>En vajer går från marken till toppen av en 24 m hög mast. Vajerns markfäste ligger 7,0 m från mastens fot.</p><p>Hur lång är vajern?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vajern är hypotenusan</p><p>Masten står lodrätt, så den bildar en rät vinkel med marken.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(L^2=24^2+7^2\\)</p><div class=\"facit-matte\">\\[L^2=576+49=625\\]</div></li><li><p class=\"facit-rubrik\">Längden är den positiva roten</p><div class=\"facit-matte\">\\[L=\\sqrt{625}=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 m</p></div>",
     "familj": "Bestämma hypotenusan",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 13,
+    "rättSvar": 25,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vad är \\(12^2+5^2\\)? Vilken sida är vajern?</p>",
+    "ledtrad": "<p>Vad är \\(24^2+7^2\\)? Vilken sida är vajern?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -97901,7 +97941,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur långa är kateterna om du ritar en rätvinklig triangel mellan \\((1{,}1)\\) och \\((3{,}4)\\)?</p>",
+    "ledtrad": "<p>Hur långa är kateterna om du ritar en rätvinklig triangel mellan \\((1,\\,1)\\) och \\((3,\\,4)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -99845,7 +99885,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Vilken av vektorerna har längden 5?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längden 5 kräver att kvadratsumman är 25</p><div class=\"facit-matte\">\\[\\begin{aligned}&(2,\\ 3):\\ 4+9=13\\\\&(5,\\ 5):\\ 25+25=50\\\\&(-3,\\ -4):\\ 9+16=25\\\\&(1,\\ 4):\\ 1+16=17\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bara en vektor har kvadratsumman 25</p><p>\\(|(-3,\\ -4)|=\\sqrt{25}=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-3,\\ -4)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längden 5 kräver att kvadratsumman är 25</p><div class=\"facit-matte\">\\[\\begin{aligned}&(2,\\ 3):\\ 4+9=13\\\\&(5,\\ 5):\\ 25+25=50\\\\&(-3,\\ -4):\\ 9+16=25\\\\&(1,\\ 4):\\ 1+16=17\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bara en vektor har kvadratsumman 25</p><div class=\"facit-matte\">\\[|(-3,\\ -4)|=\\sqrt{25}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-3,\\ -4)\\)</p></div>",
     "familj": "Längd ur koordinater",
     "geogebra": false,
     "miniräknare": false,
@@ -100081,7 +100121,7 @@ window.BANKMA1 = [
       "x-komponent",
       "y-komponent"
     ],
-    "ledtrad": "<p>Vilken vektor ger nollvektorn när du lägger ihop den med \\((-5{,}2)\\)?</p>",
+    "ledtrad": "<p>Vilken vektor ger nollvektorn när du lägger ihop den med \\((-5,\\,2)\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -100519,7 +100559,7 @@ window.BANKMA1 = [
       {
         "txt": "Den blir hälften så lång",
         "ratt": false,
-        "kommentar": "Längden multipliceras med 2, inte med 1/2."
+        "kommentar": "Längden multipliceras med 2, inte med \\(\\frac{1}{2}\\)."
       },
       {
         "txt": "Den blir vinkelrät mot \\(\\vec v\\)",
@@ -100570,7 +100610,7 @@ window.BANKMA1 = [
       {
         "txt": "3",
         "ratt": false,
-        "kommentar": "6/3 = 2, inte 3."
+        "kommentar": "\\(\\frac{6}{3}=2\\), inte 3."
       },
       {
         "txt": "2",
@@ -100584,7 +100624,7 @@ window.BANKMA1 = [
       {
         "txt": "6",
         "ratt": false,
-        "kommentar": "Längden ändras när vektorn multipliceras med 1/3."
+        "kommentar": "Längden ändras när vektorn multipliceras med \\(\\frac{1}{3}\\)."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -102932,7 +102972,7 @@ window.BANKMA1 = [
         "kommentar": "Mynten har inget minne. Sannolikheten är densamma i varje kast."
       },
       {
-        "txt": "Nej, sannolikheten är fortfarande \\(1/2\\).",
+        "txt": "Nej, sannolikheten är fortfarande \\(\\dfrac{1}{2}\\).",
         "ratt": true
       }
     ],
@@ -104032,7 +104072,7 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>När Nora kastar en vanlig sexsidig tärning vill hon få mer än 4. Hon tror att chansen är \\(1/2\\) eftersom två sidor ger vinst och fyra ger förlust. Hur stor är hennes vinstchans?</p>",
+    "t": "<p>När Nora kastar en vanlig sexsidig tärning vill hon få mer än 4. Hon tror att chansen är \\(\\dfrac{1}{2}\\) eftersom två sidor ger vinst och fyra ger förlust. Hur stor är hennes vinstchans?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidorna är lika sannolika, inte vinst och förlust</p><p>Vinst och förlust är inte lika sannolika, eftersom fyra sidor ger förlust och bara två ger vinst.</p></li><li><p class=\"facit-rubrik\">Gynnsamma utfall</p><p>Mer än 4 betyder 5 eller 6, alltså 2 av 6 sidor.</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><div class=\"facit-matte\">\\[P(\\text{mer än 4})=\\frac26=\\frac13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac13\\)</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
@@ -104303,22 +104343,22 @@ window.BANKMA1 = [
     "spel": true,
     "alternativ": [
       {
-        "txt": "\\(1/4\\), eftersom de fyra korten är de lika sannolika utfallen och bara kortet 2 är jämnt.",
+        "txt": "\\(\\dfrac{1}{4}\\), eftersom de fyra korten är de lika sannolika utfallen och bara kortet 2 är jämnt.",
         "ratt": true,
         "kommentar": "Ja. Kortens fysiska exemplar, inte de olika siffervärdena, är de lika sannolika utfallen."
       },
       {
-        "txt": "\\(1/3\\), eftersom de möjliga siffervärdena är 1, 2 och 3 och ett av dem är jämnt.",
+        "txt": "\\(\\dfrac{1}{3}\\), eftersom de möjliga siffervärdena är 1, 2 och 3 och ett av dem är jämnt.",
         "ratt": false,
         "kommentar": "De tre siffervärdena är inte lika sannolika eftersom talet 1 finns på två kort."
       },
       {
-        "txt": "\\(1/2\\), eftersom två av de fyra skrivna talen är olika från 1.",
+        "txt": "\\(\\dfrac{1}{2}\\), eftersom två av de fyra skrivna talen är olika från 1.",
         "ratt": false,
         "kommentar": "Att ett tal skiljer sig från 1 är inte samma händelse som att talet är jämnt."
       },
       {
-        "txt": "\\(2/4\\), eftersom talet 2 räknas som två gynnsamma utfall.",
+        "txt": "\\(\\dfrac{2}{4}\\), eftersom talet 2 räknas som två gynnsamma utfall.",
         "ratt": false,
         "kommentar": "Det finns bara ett kort märkt 2."
       }
@@ -104592,7 +104632,7 @@ window.BANKMA1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>En påse innehåller 5 röda och 4 blå kulor. Två kulor dras.</p><p>Hur stor är skillnaden mellan sannolikheterna?</p><p>Utan återläggning är sannolikheten \\(5/9\\) och med återläggning \\(40/81\\).</p>",
+        "t": "<p>En påse innehåller 5 röda och 4 blå kulor. Två kulor dras.</p><p>Hur stor är skillnaden mellan sannolikheterna?</p><p>Utan återläggning är sannolikheten \\(\\dfrac{5}{9}\\) och med återläggning \\(\\dfrac{40}{81}\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med samma nämnare och subtrahera</p><div class=\"facit-matte\">\\[\\frac59-\\frac{40}{81}=\\frac{45}{81}-\\frac{40}{81}=\\frac5{81}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{81}\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
@@ -106859,7 +106899,7 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Slumpningen garanterar att exakt 1/12 av varje program, kön och årskurs kommer med.",
+        "txt": "Slumpningen garanterar att exakt \\(\\frac{1}{12}\\) av varje program, kön och årskurs kommer med.",
         "ratt": false,
         "kommentar": "Slumpen kan ge olika andelar i ett enskilt urval, även när alla har chans att väljas."
       },
@@ -107928,7 +107968,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Du singlar slant och kastar en vanlig tärning.</p><p>a) Hur stor är sannolikheten att du får krona och en sexa?<br>b) Hur stor är sannolikheten att du får klave och ett jämnt tal på tärningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{krona och sexa})=\\frac12\\cdot\\frac16\\\\&=\\frac{1}{12}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{12}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämnt tal på tärningen</p><p>2, 4 och 6, alltså \\(P(\\text{jämnt})=\\frac36=\\frac12\\).</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{klave och jämnt})=\\frac12\\cdot\\frac12\\\\&=\\frac14\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac14\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{krona och sexa})=\\frac12\\cdot\\frac16\\\\&=\\frac{1}{12}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{12}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämnt tal på tärningen</p><p>2, 4 och 6, alltså</p><div class=\"facit-matte\">\\[P(\\text{jämnt})=\\frac36=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{klave och jämnt})=\\frac12\\cdot\\frac12\\\\&=\\frac14\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac14\\)</p></div></div></div></div>",
     "familj": "Multiplikationsprincipen",
     "geogebra": false,
     "miniräknare": false,
@@ -107957,7 +107997,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Du singlar slant och kastar en vanlig tärning.</p><div class=\"spel-en-del\">Hur stor är sannolikheten att du får klave och ett jämnt tal på tärningen?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämnt tal på tärningen</p><p>2, 4 och 6, alltså \\(P(\\text{jämnt})=\\frac36=\\frac12\\).</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{klave och jämnt})=\\frac12\\cdot\\frac12\\\\&=\\frac14\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac14\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämnt tal på tärningen</p><p>2, 4 och 6, alltså</p><div class=\"facit-matte\">\\[P(\\text{jämnt})=\\frac36=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{klave och jämnt})=\\frac12\\cdot\\frac12\\\\&=\\frac14\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac14\\)</p></div>",
         "ledtrad": "<p>Hur stor är sannolikheten för ett jämnt tal på tärningen?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -108797,7 +108837,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Om antalet röda är \\(r\\) och \\(P(\\text{röd})=1/3\\), hur många blå måste det då vara uttryckt i \\(r\\)?</p>",
+    "ledtrad": "<p>Om antalet röda är \\(r\\) och \\(P(\\text{röd})=\\dfrac{1}{3}\\), hur många blå måste det då vara uttryckt i \\(r\\)?</p>",
     "traningsniva": 4,
     "arbetsinsats": 1,
     "spel": true,
@@ -109414,7 +109454,7 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett lyckohjul har lika stora fält. Tre fält är gröna och sannolikheten för grönt är \\(3/8\\). Hur många fält har hjulet totalt?</p>",
+    "t": "<p>Ett lyckohjul har lika stora fält. Tre fält är gröna och sannolikheten för grönt är \\(\\dfrac{3}{8}\\). Hur många fält har hjulet totalt?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><p>Med \\(n\\) fält är</p><div class=\"facit-matte\">\\[\\frac{3}{n}=\\frac38\\]</div></li><li><p class=\"facit-rubrik\">Jämför nämnarna</p><p>Täljarna är lika, så nämnarna är också lika: \\(n=8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 fält</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
@@ -112348,7 +112388,7 @@ window.BANKMA1 = [
       {
         "txt": "System A",
         "ratt": false,
-        "kommentar": "A: 6/1 200 = 0,5 %. B: 8/2 000 = 0,4 %."
+        "kommentar": "A: \\(\\frac{6}{1\\,200}=0{,}5\\,\\%\\). B: \\(\\frac{8}{2\\,000}=0{,}4\\,\\%\\)."
       },
       {
         "txt": "System B",
@@ -112357,7 +112397,7 @@ window.BANKMA1 = [
       {
         "txt": "De har samma felrisk",
         "ratt": false,
-        "kommentar": "A: 6/1 200 = 0,5 %. B: 8/2 000 = 0,4 %."
+        "kommentar": "A: \\(\\frac{6}{1\\,200}=0{,}5\\,\\%\\). B: \\(\\frac{8}{2\\,000}=0{,}4\\,\\%\\)."
       },
       {
         "txt": "Det går inte att jämföra eftersom antalet användningar skiljer sig",
@@ -112691,7 +112731,7 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Leo räknar ut sannolikheten att få ett jämnt tal med en vanlig sexsidig tärning. Han räknar med 2 och 4 och får svaret \\(2/6\\). Vilket tal har han glömt?</p>",
+    "t": "<p>Leo räknar ut sannolikheten att få ett jämnt tal med en vanlig sexsidig tärning. Han räknar med 2 och 4 och får svaret \\(\\dfrac{2}{6}\\). Vilket tal har han glömt?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lista de jämna utfallen</p><p>Av 1, 2, 3, 4, 5 och 6 är 2, 4 och 6 jämna.</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><div class=\"facit-matte\">\\[P(\\text{jämnt})=\\frac36=\\frac12\\]</div><p>Leo har glömt 6 och fick därför \\(\\frac26\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
@@ -112818,7 +112858,7 @@ window.BANKMA1 = [
       {
         "txt": "Lotteri A",
         "ratt": false,
-        "kommentar": "A ger 3/8 = 37,5 %, B ger 4/10 = 40 %."
+        "kommentar": "A ger \\(\\frac{3}{8}=37{,}5\\,\\%\\), B ger \\(\\frac{4}{10}=40\\,\\%\\)."
       },
       {
         "txt": "Lotteri B",
@@ -112827,7 +112867,7 @@ window.BANKMA1 = [
       {
         "txt": "Samma i båda",
         "ratt": false,
-        "kommentar": "A ger 3/8 = 37,5 %, B ger 4/10 = 40 %."
+        "kommentar": "A ger \\(\\frac{3}{8}=37{,}5\\,\\%\\), B ger \\(\\frac{4}{10}=40\\,\\%\\)."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -113734,8 +113774,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Träffsannolikheten är 35 % i vart och ett av två oberoende försök.</p><p>a) Bestäm sannolikheten för minst en träff.<br>b) Bestäm sannolikheten för exakt en träff.<br>c) Förklara skillnaden genom att ange sannolikheten för två träffar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen träff: två missar</p><div class=\"facit-matte\">\\[P(\\text{två missar})=0{,}65^2=0{,}4225\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}4225=0{,}5775\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5775</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt en träff: träff–miss eller miss–träff</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{T, M})=0{,}35\\cdot0{,}65=0{,}2275\\\\&P(\\text{M, T})=0{,}65\\cdot0{,}35=0{,}2275\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop de två ordningarna</p><div class=\"facit-matte\">\\[0{,}2275+0{,}2275=0{,}455\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,455</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två träffar</p><div class=\"facit-matte\">\\[P(\\text{två träffar})=0{,}35^2=0{,}1225\\]</div></li><li><p class=\"facit-rubrik\">Minst en träff = exakt en träff eller två träffar</p><div class=\"facit-matte\">\\[0{,}455+0{,}1225=0{,}5775\\]</div><p>Skillnaden mellan a och b är just fallet med två träffar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,1225</p></div></div></div></div>",
+    "t": "<p>Träffsannolikheten är 35 % i vart och ett av två oberoende försök.</p><p>a) Bestäm sannolikheten för minst en träff.<br>b) Bestäm sannolikheten för exakt en träff.<br>c) Bestäm sannolikheten för två träffar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen träff: två missar</p><div class=\"facit-matte\">\\[P(\\text{två missar})=0{,}65^2=0{,}4225\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}4225=0{,}5775\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5775</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt en träff: träff–miss eller miss–träff</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{T, M})=0{,}35\\cdot0{,}65=0{,}2275\\\\&P(\\text{M, T})=0{,}65\\cdot0{,}35=0{,}2275\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop de två ordningarna</p><div class=\"facit-matte\">\\[0{,}2275+0{,}2275=0{,}455\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,455</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två träffar</p><div class=\"facit-matte\">\\[P(\\text{två träffar})=0{,}35^2=0{,}1225\\]</div></li><li><p class=\"facit-rubrik\">Minst en träff = exakt en träff eller två träffar</p><div class=\"facit-matte\">\\[2\\cdot0{,}35\\cdot0{,}65+0{,}1225=0{,}5775\\]</div><p>Fallet med två träffar är alltså skillnaden mellan minst en träff och exakt en träff.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,1225</p></div></div></div></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
@@ -113789,8 +113829,8 @@ window.BANKMA1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>Träffsannolikheten är 35 % i vart och ett av två oberoende försök.</p><p>Förklara skillnaden genom att ange sannolikheten för två träffar.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två träffar</p><div class=\"facit-matte\">\\[P(\\text{två träffar})=0{,}35^2=0{,}1225\\]</div></li><li><p class=\"facit-rubrik\">Minst en träff = exakt en träff eller två träffar</p><div class=\"facit-matte\">\\[0{,}455+0{,}1225=0{,}5775\\]</div><p>Skillnaden mellan a och b är just fallet med två träffar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,1225</p></div>",
+        "t": "<p>Träffsannolikheten är 35 % i vart och ett av två oberoende försök.</p><p>Bestäm sannolikheten för två träffar.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två träffar</p><div class=\"facit-matte\">\\[P(\\text{två träffar})=0{,}35^2=0{,}1225\\]</div></li><li><p class=\"facit-rubrik\">Minst en träff = exakt en träff eller två träffar</p><div class=\"facit-matte\">\\[2\\cdot0{,}35\\cdot0{,}65+0{,}1225=0{,}5775\\]</div><p>Fallet med två träffar är alltså skillnaden mellan minst en träff och exakt en träff.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,1225</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "ledtrad": "<p>Vilket fall ingår i ”minst en träff” men inte i ”exakt en träff”?</p>",
@@ -114905,9 +114945,9 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>Mira singlar slant tre gånger. Hon räknar ut att sannolikheten för exakt två kronor är \\((1/2)^3=1/8\\). Vad har hon missat?</p>",
+    "t": "<p>Mira singlar slant tre gånger. Hon räknar ut att sannolikheten för exakt två kronor är \\(\\left(\\dfrac{1}{2}\\right)^3=\\dfrac{1}{8}\\). Vad har hon missat?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\((1/2)^3\\) är sannolikheten för en bestämd ordning</p><p>Till exempel KKL, alltså krona, krona, klave.</p></li><li><p class=\"facit-rubrik\">Två kronor kan komma i tre ordningar</p><p>KKL, KLK och LKK.</p></li><li><p class=\"facit-rubrik\">Lägg ihop sannolikheterna för de olika ordningarna</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{exakt två kronor})=3\\cdot\\frac18\\\\&=\\frac38\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hon har bara räknat en ordning. Det finns tre ordningar, så sannolikheten är \\(\\frac38\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\left(\\dfrac{1}{2}\\right)^3\\) är sannolikheten för en bestämd ordning</p><p>Till exempel KKL, alltså krona, krona, klave.</p></li><li><p class=\"facit-rubrik\">Två kronor kan komma i tre ordningar</p><p>KKL, KLK och LKK.</p></li><li><p class=\"facit-rubrik\">Lägg ihop sannolikheterna för de olika ordningarna</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{exakt två kronor})=3\\cdot\\frac18\\\\&=\\frac38\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hon har bara räknat en ordning. Det finns tre ordningar, så sannolikheten är \\(\\frac38\\).</p></div>",
     "familj": "Exakt antal träffar",
     "geogebra": false,
     "miniräknare": true,
@@ -114928,21 +114968,21 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Det finns två möjliga placeringar av de två kronorna, så sannolikheten är \\(2/8\\).",
+        "txt": "Det finns två möjliga placeringar av de två kronorna, så sannolikheten är \\(\\dfrac{2}{8}\\).",
         "ratt": false,
         "kommentar": "Två kronor kan komma i kast 1 och 2, 1 och 3 eller 2 och 3. Det är tre placeringar."
       },
       {
-        "txt": "Det finns tre möjliga placeringar av de två kronorna, så sannolikheten är \\(3/8\\).",
+        "txt": "Det finns tre möjliga placeringar av de två kronorna, så sannolikheten är \\(\\dfrac{3}{8}\\).",
         "ratt": true
       },
       {
-        "txt": "Man ska räkna komplementet till tre kronor, så sannolikheten är \\(7/8\\).",
+        "txt": "Man ska räkna komplementet till tre kronor, så sannolikheten är \\(\\dfrac{7}{8}\\).",
         "ratt": false,
-        "kommentar": "7/8 är sannolikheten för att inte få tre kronor."
+        "kommentar": "\\(\\frac{7}{8}\\) är sannolikheten för att inte få tre kronor."
       },
       {
-        "txt": "Myntkasten är beroende, så produkten \\((1/2)^3\\) får inte användas.",
+        "txt": "Myntkasten är beroende, så produkten \\(\\left(\\dfrac{1}{2}\\right)^3\\) får inte användas.",
         "ratt": false,
         "kommentar": "Myntkasten är oberoende, så produkten får användas."
       }
@@ -116728,7 +116768,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Varje kast ger ingen sexa med sannolikheten 5/6. Hur blir det för tre kast i rad?</p>",
+    "ledtrad": "<p>Varje kast ger ingen sexa med sannolikheten \\(\\frac{5}{6}\\). Hur blir det för tre kast i rad?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -117021,23 +117061,23 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Det är fel eftersom P(inte A) = 0,6",
+        "txt": "Det är fel eftersom \\(P(\\text{inte }A)=0{,}6\\)",
         "ratt": true
       },
       {
         "txt": "Det är rätt eftersom händelserna är lika sannolika",
         "ratt": false,
-        "kommentar": "\\(P(A)\\) och P(inte A) ska tillsammans bli 1."
+        "kommentar": "\\(P(A)\\) och \\(P(\\text{inte }A)\\) ska tillsammans bli 1."
       },
       {
-        "txt": "Det är fel eftersom P(inte A) = −0,4",
+        "txt": "Det är fel eftersom \\(P(\\text{inte }A)=-0{,}4\\)",
         "ratt": false,
         "kommentar": "En sannolikhet kan inte vara negativ."
       },
       {
         "txt": "Det går inte att avgöra",
         "ratt": false,
-        "kommentar": "P(inte A) = 1 − 0,4 = 0,6."
+        "kommentar": "\\(P(\\text{inte }A)=1-0{,}4=0{,}6\\)."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -117800,12 +117840,12 @@ window.BANKMA1 = [
       {
         "txt": "3 på 2 000",
         "ratt": false,
-        "kommentar": "3/2 000 = 0,15 %."
+        "kommentar": "\\(\\frac{3}{2\\,000}=0{,}15\\,\\%\\)."
       },
       {
         "txt": "1 på 400",
         "ratt": false,
-        "kommentar": "1/400 = 0,25 %."
+        "kommentar": "\\(\\frac{1}{400}=0{,}25\\,\\%\\)."
       },
       {
         "txt": "0,2 %",
@@ -121548,9 +121588,9 @@ window.BANKMA1 = [
     "spel": true,
     "alternativ": [
       {
-        "txt": "Den blir exakt 1/6 efter 60 kast.",
+        "txt": "Den blir exakt \\(\\frac{1}{6}\\) efter 60 kast.",
         "ratt": false,
-        "kommentar": "Den relativa frekvensen blir sällan exakt 1/6."
+        "kommentar": "Den relativa frekvensen blir sällan exakt \\(\\frac{1}{6}\\)."
       },
       {
         "txt": "Den blir allt mer slumpmässig.",
@@ -121560,10 +121600,10 @@ window.BANKMA1 = [
       {
         "txt": "Den växer hela tiden.",
         "ratt": false,
-        "kommentar": "Den kan både öka och minska, men den hamnar nära 1/6."
+        "kommentar": "Den kan både öka och minska, men den hamnar nära \\(\\frac{1}{6}\\)."
       },
       {
-        "txt": "Den närmar sig 1/6.",
+        "txt": "Den närmar sig \\(\\frac{1}{6}\\).",
         "ratt": true
       }
     ],
@@ -121726,7 +121766,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>I en påse finns 15 blå kulor och ett okänt antal röda. Du drar en kula på måfå, antecknar färgen och lägger tillbaka kulan. Efter 200 dragningar har du fått rött 72 gånger. Ungefär hur många röda kulor finns i påsen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativ frekvens: \\(\\dfrac{\\text{antal gånger det inträffade}}{\\text{antal försök}}\\)</p><div class=\"facit-matte\">\\[\\frac{72}{200}=0{,}36\\]</div><p>Den används som uppskattning av sannolikheten för rött.</p></li><li><p class=\"facit-rubrik\">Ställ upp en ekvation för antalet röda</p><p>Med \\(r\\) röda kulor finns \\(r+15\\) kulor.</p><div class=\"facit-matte\">\\[\\frac{r}{r+15}=0{,}36\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&r=0{,}36(r+15)\\\\&r=0{,}36r+5{,}4\\\\&0{,}64r=5{,}4\\\\&r\\approx8{,}4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Antalet är ett heltal</p><p>Det finns troligen cirka 8 röda kulor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 8 röda kulor</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativ frekvens: \\(\\dfrac{\\text{antal gånger det inträffade}}{\\text{antal försök}}\\)</p><div class=\"facit-matte\">\\[\\frac{72}{200}=0{,}36\\]</div><p>Den används som uppskattning av sannolikheten för rött.</p></li><li><p class=\"facit-rubrik\">Ställ upp en ekvation för antalet röda</p><p>Med \\(r\\) röda kulor finns \\(r+15\\) kulor.</p><div class=\"facit-matte\">\\[\\frac{r}{r+15}=0{,}36\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med \\(r+15\\) och lös ut \\(r\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&r=0{,}36(r+15)\\\\&r=0{,}36r+5{,}4\\\\&0{,}64r=5{,}4\\\\&r\\approx8{,}4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Antalet är ett heltal</p><p>Det finns troligen cirka 8 röda kulor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 8 röda kulor</p></div>",
     "familj": "Sannolikhet och relativ frekvens",
     "formaga": [
       "problemlösning",
@@ -122009,7 +122049,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "3/1/0",
     "t": "<p>En skola har 480 elever i åk 1, 420 i åk 2 och 300 i åk 3. Man gör ett stratifierat urval på 80 elever, där varje årskurs är representerad i proportion till sin storlek.</p><p><strong>a)</strong> Hur många elever väljs från varje årskurs?</p><p><strong>b)</strong> I urvalet svarar 62,5 % av eleverna i åk 1, 50 % i åk 2 och 30 % i åk 3 ja på en fråga. Uppskatta hur många procent av skolans alla elever som skulle svara ja.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Hur stor del av skolan ingår i urvalet?</p><div class=\"facit-matte\">\\[\\frac{80}{480+420+300}=\\frac{80}{1\\,200}=\\frac1{15}\\]</div></li><li><p class=\"facit-rubrik\">a) Samma andel i varje årskurs</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{åk 1: }480/15=32\\\\&\\text{åk 2: }420/15=28\\\\&\\text{åk 3: }300/15=20\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">b) Antal ja-svar i varje årskurs</p><div class=\"facit-matte\">\\[\\begin{aligned}&32\\cdot0{,}625=20\\\\&28\\cdot0{,}50=14\\\\&20\\cdot0{,}30=6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">b) Andel ja-svar i hela urvalet</p><div class=\"facit-matte\">\\[\\frac{20+14+6}{80}=\\frac{40}{80}=50\\,\\%\\]</div><p>Urvalet har samma fördelning som skolan, så andelen gäller för hela skolan.</p></li><li><p class=\"facit-rubrik\">Varför man inte tar medelvärdet av procenttalen</p><p>Medelvärdet av 62,5 %, 50 % och 30 % är 47,5 %. Då får den lilla årskurs 3 lika stor vikt som den stora årskurs 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 32, 28 och 20 elever, b) 50 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Hur stor del av skolan ingår i urvalet?</p><div class=\"facit-matte\">\\[\\frac{80}{480+420+300}=\\frac{80}{1\\,200}=\\frac1{15}\\]</div></li><li><p class=\"facit-rubrik\">a) Samma andel i varje årskurs</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{åk 1: }\\frac{480}{15}=32\\\\&\\text{åk 2: }\\frac{420}{15}=28\\\\&\\text{åk 3: }\\frac{300}{15}=20\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">b) Antal ja-svar i varje årskurs</p><div class=\"facit-matte\">\\[\\begin{aligned}&32\\cdot0{,}625=20\\\\&28\\cdot0{,}50=14\\\\&20\\cdot0{,}30=6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">b) Andel ja-svar i hela urvalet</p><div class=\"facit-matte\">\\[\\frac{20+14+6}{80}=\\frac{40}{80}=50\\,\\%\\]</div><p>Urvalet har samma fördelning som skolan, så andelen gäller för hela skolan.</p></li><li><p class=\"facit-rubrik\">Varför man inte tar medelvärdet av procenttalen</p><p>Medelvärdet av 62,5 %, 50 % och 30 % är 47,5 %. Då får den lilla årskurs 3 lika stor vikt som den stora årskurs 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 32, 28 och 20 elever, b) 50 %</p></div>",
     "familj": "Bedöma urval och representativitet",
     "formaga": [
       "problemlösning",
@@ -125219,7 +125259,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Mängden av ett ämne är \\(M(t)=300\\cdot0{,}90^t\\) efter \\(t\\) tidsenheter.</p><p>a) Lös ekvationen \\(M(t)=100\\).<br>b) Efter hur många hela tidsenheter är mängden för första gången mindre än 100?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt modellen lika med 100</p><div class=\"facit-matte\">\\[300\\cdot0{,}90^t=100\\]</div></li><li><p class=\"facit-rubrik\">Rita \\(y=300\\cdot0{,}90^x\\) och \\(y=100\\)</p><p>Skärningspunkten ger lösningen.</p><div class=\"facit-matte\">\\[t\\approx10{,}43\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t\\approx10{,}43\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva heltalen på var sin sida om 10,43</p><div class=\"facit-matte\">\\[M(10)=300\\cdot0{,}90^{10}\\approx104{,}6\\]</div><div class=\"facit-matte\">\\[M(11)=300\\cdot0{,}90^{11}\\approx94{,}1\\]</div></li><li><p class=\"facit-rubrik\">Mängden är under 100 först när \\(t=11\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 tidsenheter.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt modellen lika med 100</p><div class=\"facit-matte\">\\[300\\cdot0{,}90^t=100\\]</div></li><li><p class=\"facit-rubrik\">Rita \\(y=300\\cdot0{,}90^x\\) och \\(y=100\\)</p><p>Skärningspunkten ger lösningen.</p><div class=\"facit-matte\">\\[t\\approx10{,}43\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t\\approx10{,}43\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva heltalen på var sin sida om lösningen till \\(M(t)=100\\)</p><p>Grafen skär linjen \\(y=100\\) vid \\(t\\approx10{,}43\\).</p><div class=\"facit-matte\">\\[M(10)=300\\cdot0{,}90^{10}\\approx104{,}6\\]</div><div class=\"facit-matte\">\\[M(11)=300\\cdot0{,}90^{11}\\approx94{,}1\\]</div></li><li><p class=\"facit-rubrik\">Mängden är under 100 först när \\(t=11\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 tidsenheter.</p></div></div></div></div>",
     "familj": "Ekvationslösning med digitalt verktyg",
     "geogebra": true,
     "miniräknare": true,
@@ -125253,7 +125293,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Mängden av ett ämne är \\(M(t)=300\\cdot0{,}90^t\\) efter \\(t\\) tidsenheter.</p><p>Efter hur många hela tidsenheter är mängden för första gången mindre än 100?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva heltalen på var sin sida om 10,43</p><div class=\"facit-matte\">\\[M(10)=300\\cdot0{,}90^{10}\\approx104{,}6\\]</div><div class=\"facit-matte\">\\[M(11)=300\\cdot0{,}90^{11}\\approx94{,}1\\]</div></li><li><p class=\"facit-rubrik\">Mängden är under 100 först när \\(t=11\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 tidsenheter.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva heltalen på var sin sida om lösningen till \\(M(t)=100\\)</p><p>Grafen skär linjen \\(y=100\\) vid \\(t\\approx10{,}43\\).</p><div class=\"facit-matte\">\\[M(10)=300\\cdot0{,}90^{10}\\approx104{,}6\\]</div><div class=\"facit-matte\">\\[M(11)=300\\cdot0{,}90^{11}\\approx94{,}1\\]</div></li><li><p class=\"facit-rubrik\">Mängden är under 100 först när \\(t=11\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 tidsenheter.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "ledtrad": "<p>Hur mycket är kvar efter 10 tidsenheter? Hur mycket är kvar efter 11?</p>",
@@ -125402,8 +125442,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>En linjär modell är \\(L(t)=100+10t\\). En exponentiell modell ska ha formen \\(E(t)=100(1+p)^t\\).</p><p>a) Bestäm \\(p\\) så att modellerna har samma värde vid \\(t=8\\).<br>b) Bestäm alla skärningspunkter för \\(t\\ge0\\).<br>c) I vilka intervall är L respektive E störst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den linjära modellens värde vid \\(t=8\\)</p><div class=\"facit-matte\">\\[L(8)=100+10\\cdot8=180\\]</div></li><li><p class=\"facit-rubrik\">Den exponentiella modellen ska också ge 180</p><div class=\"facit-matte\">\\[100(1+p)^8=180\\]</div><div class=\"facit-matte\">\\[(1+p)^8=1{,}8\\]</div></li><li><p class=\"facit-rubrik\">Lös grafiskt: rita \\(y=x^8\\) och \\(y=1{,}8\\)</p><p>Skärningen ger förändringsfaktorn.</p><div class=\"facit-matte\">\\[1+p\\approx1{,}0762\\]</div><div class=\"facit-matte\">\\[p\\approx0{,}0762\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p\\approx0{,}0762\\), alltså cirka 7,62 %</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda modellerna börjar på 100</p><div class=\"facit-matte\">\\[L(0)=E(0)=100\\]</div></li><li><p class=\"facit-rubrik\">Villkoret i a) ger en skärning till vid \\(t=8\\)</p><p>En rät linje och en exponentiell kurva kan skära varandra högst två gånger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=0\\) och \\(t=8\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva en tid mellan skärningarna</p><div class=\"facit-matte\">\\[L(4)=140\\]</div><div class=\"facit-matte\">\\[E(4)=100\\cdot1{,}0762^4\\approx134\\]</div></li><li><p class=\"facit-rubrik\">Pröva en tid efter \\(t=8\\)</p><div class=\"facit-matte\">\\[L(12)=220\\]</div><div class=\"facit-matte\">\\[E(12)=100\\cdot1{,}0762^{12}\\approx241\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> L är störst för \\(0\\lt t\\lt8\\) och E är störst för \\(t\\gt8\\).</p></div></div></div></div>",
+    "t": "<p>En linjär modell är \\(L(t)=100+10t\\). En exponentiell modell ska ha formen \\(E(t)=100(1+p)^t\\).</p><p>a) Bestäm \\(p\\) så att modellerna har samma värde vid \\(t=8\\).<br>b) Bestäm alla skärningspunkter för \\(t\\ge0\\).<br>c) I vilka intervall är \\(L\\) respektive \\(E\\) störst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den linjära modellens värde vid \\(t=8\\)</p><div class=\"facit-matte\">\\[L(8)=100+10\\cdot8=180\\]</div></li><li><p class=\"facit-rubrik\">Den exponentiella modellen ska också ge 180</p><div class=\"facit-matte\">\\[100(1+p)^8=180\\]</div><div class=\"facit-matte\">\\[(1+p)^8=1{,}8\\]</div></li><li><p class=\"facit-rubrik\">Lös grafiskt: rita \\(y=x^8\\) och \\(y=1{,}8\\)</p><p>Skärningen ger förändringsfaktorn.</p><div class=\"facit-matte\">\\[1+p\\approx1{,}0762\\]</div><div class=\"facit-matte\">\\[p\\approx0{,}0762\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p\\approx0{,}0762\\), alltså cirka 7,62 %</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda modellerna börjar på 100</p><div class=\"facit-matte\">\\[L(0)=E(0)=100\\]</div></li><li><p class=\"facit-rubrik\">Villkoret i a) ger en skärning till vid \\(t=8\\)</p><p>En rät linje och en exponentiell kurva kan skära varandra högst två gånger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=0\\) och \\(t=8\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva en tid mellan skärningarna</p><div class=\"facit-matte\">\\[L(4)=140\\]</div><div class=\"facit-matte\">\\[E(4)=100\\cdot1{,}0762^4\\approx134\\]</div></li><li><p class=\"facit-rubrik\">Pröva en tid efter \\(t=8\\)</p><div class=\"facit-matte\">\\[L(12)=220\\]</div><div class=\"facit-matte\">\\[E(12)=100\\cdot1{,}0762^{12}\\approx241\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(L\\) är störst för \\(0\\lt t\\lt8\\) och \\(E\\) är störst för \\(t\\gt8\\).</p></div></div></div></div>",
     "familj": "Ekvationslösning med digitalt verktyg",
     "geogebra": true,
     "miniräknare": true,
@@ -125885,7 +125925,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>De två modellerna är \\(L(x)=100+5x\\) och \\(E(x)=80\\cdot1{,}06^x\\).</p><span class=\"fig\"><svg width=\"440\" height=\"300\" viewBox=\"0 0 440 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"graf i koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#d8d8d8\"/><line x1=\"55.0\" y1=\"25\" x2=\"55.0\" y2=\"258\" stroke=\"#e8e8e8\"/><text x=\"55.0\" y=\"276\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">0</text><line x1=\"91.5\" y1=\"25\" x2=\"91.5\" y2=\"258\" stroke=\"#e8e8e8\"/><text x=\"91.5\" y=\"276\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">2</text><line x1=\"128.0\" y1=\"25\" x2=\"128.0\" y2=\"258\" stroke=\"#e8e8e8\"/><text x=\"128.0\" y=\"276\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">4</text><line x1=\"164.5\" y1=\"25\" x2=\"164.5\" y2=\"258\" stroke=\"#e8e8e8\"/><text x=\"164.5\" y=\"276\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">6</text><line x1=\"201.0\" y1=\"25\" x2=\"201.0\" y2=\"258\" stroke=\"#e8e8e8\"/><text x=\"201.0\" y=\"276\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">8</text><line x1=\"237.5\" y1=\"25\" x2=\"237.5\" y2=\"258\" stroke=\"#e8e8e8\"/><text x=\"237.5\" y=\"276\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">10</text><line x1=\"274.0\" y1=\"25\" x2=\"274.0\" y2=\"258\" stroke=\"#e8e8e8\"/><text x=\"274.0\" y=\"276\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">12</text><line x1=\"310.5\" y1=\"25\" x2=\"310.5\" y2=\"258\" stroke=\"#e8e8e8\"/><text x=\"310.5\" y=\"276\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">14</text><line x1=\"347.0\" y1=\"25\" x2=\"347.0\" y2=\"258\" stroke=\"#e8e8e8\"/><text x=\"347.0\" y=\"276\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">16</text><line x1=\"383.5\" y1=\"25\" x2=\"383.5\" y2=\"258\" stroke=\"#e8e8e8\"/><text x=\"383.5\" y=\"276\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">18</text><line x1=\"420.0\" y1=\"25\" x2=\"420.0\" y2=\"258\" stroke=\"#e8e8e8\"/><text x=\"420.0\" y=\"276\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">20</text><line x1=\"55\" y1=\"258.0\" x2=\"420\" y2=\"258.0\" stroke=\"#e8e8e8\"/><text x=\"48\" y=\"261.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">60</text><line x1=\"55\" y1=\"228.9\" x2=\"420\" y2=\"228.9\" stroke=\"#e8e8e8\"/><text x=\"48\" y=\"231.9\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">80</text><line x1=\"55\" y1=\"199.8\" x2=\"420\" y2=\"199.8\" stroke=\"#e8e8e8\"/><text x=\"48\" y=\"202.8\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">100</text><line x1=\"55\" y1=\"170.6\" x2=\"420\" y2=\"170.6\" stroke=\"#e8e8e8\"/><text x=\"48\" y=\"173.6\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">120</text><line x1=\"55\" y1=\"141.5\" x2=\"420\" y2=\"141.5\" stroke=\"#e8e8e8\"/><text x=\"48\" y=\"144.5\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">140</text><line x1=\"55\" y1=\"112.4\" x2=\"420\" y2=\"112.4\" stroke=\"#e8e8e8\"/><text x=\"48\" y=\"115.4\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">160</text><line x1=\"55\" y1=\"83.2\" x2=\"420\" y2=\"83.2\" stroke=\"#e8e8e8\"/><text x=\"48\" y=\"86.2\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">180</text><line x1=\"55\" y1=\"54.1\" x2=\"420\" y2=\"54.1\" stroke=\"#e8e8e8\"/><text x=\"48\" y=\"57.1\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">200</text><line x1=\"55\" y1=\"25.0\" x2=\"420\" y2=\"25.0\" stroke=\"#e8e8e8\"/><text x=\"48\" y=\"28.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">220</text><line x1=\"55.0\" y1=\"258\" x2=\"55.0\" y2=\"25\" stroke=\"#333\" stroke-width=\"1.6\"/><polyline points=\"55.0,199.8 56.5,199.1 58.0,198.5 59.6,197.9 61.1,197.3 62.6,196.7 64.1,196.1 65.6,195.5 67.2,194.9 68.7,194.3 70.2,193.7 71.7,193.1 73.2,192.5 74.8,191.9 76.3,191.3 77.8,190.6 79.3,190.0 80.9,189.4 82.4,188.8 83.9,188.2 85.4,187.6 86.9,187.0 88.5,186.4 90.0,185.8 91.5,185.2 93.0,184.6 94.5,184.0 96.1,183.4 97.6,182.8 99.1,182.2 100.6,181.5 102.1,180.9 103.7,180.3 105.2,179.7 106.7,179.1 108.2,178.5 109.8,177.9 111.3,177.3 112.8,176.7 114.3,176.1 115.8,175.5 117.4,174.9 118.9,174.3 120.4,173.7 121.9,173.1 123.4,172.4 125.0,171.8 126.5,171.2 128.0,170.6 129.5,170.0 131.0,169.4 132.6,168.8 134.1,168.2 135.6,167.6 137.1,167.0 138.6,166.4 140.2,165.8 141.7,165.2 143.2,164.6 144.7,164.0 146.2,163.3 147.8,162.7 149.3,162.1 150.8,161.5 152.3,160.9 153.9,160.3 155.4,159.7 156.9,159.1 158.4,158.5 159.9,157.9 161.5,157.3 163.0,156.7 164.5,156.1 166.0,155.5 167.5,154.8 169.1,154.2 170.6,153.6 172.1,153.0 173.6,152.4 175.1,151.8 176.7,151.2 178.2,150.6 179.7,150.0 181.2,149.4 182.8,148.8 184.3,148.2 185.8,147.6 187.3,147.0 188.8,146.4 190.4,145.7 191.9,145.1 193.4,144.5 194.9,143.9 196.4,143.3 198.0,142.7 199.5,142.1 201.0,141.5 202.5,140.9 204.0,140.3 205.6,139.7 207.1,139.1 208.6,138.5 210.1,137.9 211.6,137.3 213.2,136.6 214.7,136.0 216.2,135.4 217.7,134.8 219.2,134.2 220.8,133.6 222.3,133.0 223.8,132.4 225.3,131.8 226.9,131.2 228.4,130.6 229.9,130.0 231.4,129.4 232.9,128.8 234.5,128.2 236.0,127.5 237.5,126.9 239.0,126.3 240.5,125.7 242.1,125.1 243.6,124.5 245.1,123.9 246.6,123.3 248.1,122.7 249.7,122.1 251.2,121.5 252.7,120.9 254.2,120.3 255.8,119.7 257.3,119.0 258.8,118.4 260.3,117.8 261.8,117.2 263.4,116.6 264.9,116.0 266.4,115.4 267.9,114.8 269.4,114.2 271.0,113.6 272.5,113.0 274.0,112.4 275.5,111.8 277.0,111.2 278.6,110.6 280.1,109.9 281.6,109.3 283.1,108.7 284.6,108.1 286.2,107.5 287.7,106.9 289.2,106.3 290.7,105.7 292.2,105.1 293.8,104.5 295.3,103.9 296.8,103.3 298.3,102.7 299.9,102.1 301.4,101.5 302.9,100.8 304.4,100.2 305.9,99.6 307.5,99.0 309.0,98.4 310.5,97.8 312.0,97.2 313.5,96.6 315.1,96.0 316.6,95.4 318.1,94.8 319.6,94.2 321.1,93.6 322.7,93.0 324.2,92.4 325.7,91.7 327.2,91.1 328.8,90.5 330.3,89.9 331.8,89.3 333.3,88.7 334.8,88.1 336.4,87.5 337.9,86.9 339.4,86.3 340.9,85.7 342.4,85.1 344.0,84.5 345.5,83.9 347.0,83.2 348.5,82.6 350.0,82.0 351.6,81.4 353.1,80.8 354.6,80.2 356.1,79.6 357.6,79.0 359.2,78.4 360.7,77.8 362.2,77.2 363.7,76.6 365.2,76.0 366.8,75.4 368.3,74.8 369.8,74.1 371.3,73.5 372.9,72.9 374.4,72.3 375.9,71.7 377.4,71.1 378.9,70.5 380.5,69.9 382.0,69.3 383.5,68.7 385.0,68.1 386.5,67.5 388.1,66.9 389.6,66.3 391.1,65.7 392.6,65.0 394.1,64.4 395.7,63.8 397.2,63.2 398.7,62.6 400.2,62.0 401.8,61.4 403.3,60.8 404.8,60.2 406.3,59.6 407.8,59.0 409.4,58.4 410.9,57.8 412.4,57.2 413.9,56.6 415.4,55.9 417.0,55.3 418.5,54.7 420.0,54.1\" fill=\"none\" stroke=\"#3F7FB8\" stroke-width=\"2.5\"/><text x=\"315.7\" y=\"112.7\" font-family=\"monospace\" font-size=\"16.5\" fill=\"#3F7FB8\">L</text><polyline points=\"55.0,228.9 56.5,228.3 58.0,227.7 59.6,227.2 61.1,226.6 62.6,226.0 64.1,225.4 65.6,224.8 67.2,224.3 68.7,223.7 70.2,223.1 71.7,222.5 73.2,221.9 74.8,221.3 76.3,220.7 77.8,220.1 79.3,219.5 80.9,218.9 82.4,218.2 83.9,217.6 85.4,217.0 86.9,216.4 88.5,215.7 90.0,215.1 91.5,214.5 93.0,213.8 94.5,213.2 96.1,212.6 97.6,211.9 99.1,211.3 100.6,210.6 102.1,209.9 103.7,209.3 105.2,208.6 106.7,208.0 108.2,207.3 109.8,206.6 111.3,205.9 112.8,205.3 114.3,204.6 115.8,203.9 117.4,203.2 118.9,202.5 120.4,201.8 121.9,201.1 123.4,200.4 125.0,199.7 126.5,199.0 128.0,198.3 129.5,197.6 131.0,196.9 132.6,196.1 134.1,195.4 135.6,194.7 137.1,193.9 138.6,193.2 140.2,192.5 141.7,191.7 143.2,191.0 144.7,190.2 146.2,189.5 147.8,188.7 149.3,188.0 150.8,187.2 152.3,186.4 153.9,185.6 155.4,184.9 156.9,184.1 158.4,183.3 159.9,182.5 161.5,181.7 163.0,180.9 164.5,180.1 166.0,179.3 167.5,178.5 169.1,177.7 170.6,176.9 172.1,176.1 173.6,175.2 175.1,174.4 176.7,173.6 178.2,172.7 179.7,171.9 181.2,171.1 182.8,170.2 184.3,169.3 185.8,168.5 187.3,167.6 188.8,166.8 190.4,165.9 191.9,165.0 193.4,164.1 194.9,163.3 196.4,162.4 198.0,161.5 199.5,160.6 201.0,159.7 202.5,158.8 204.0,157.9 205.6,157.0 207.1,156.0 208.6,155.1 210.1,154.2 211.6,153.3 213.2,152.3 214.7,151.4 216.2,150.5 217.7,149.5 219.2,148.6 220.8,147.6 222.3,146.6 223.8,145.7 225.3,144.7 226.9,143.7 228.4,142.7 229.9,141.7 231.4,140.8 232.9,139.8 234.5,138.8 236.0,137.8 237.5,136.7 239.0,135.7 240.5,134.7 242.1,133.7 243.6,132.6 245.1,131.6 246.6,130.6 248.1,129.5 249.7,128.5 251.2,127.4 252.7,126.4 254.2,125.3 255.8,124.2 257.3,123.1 258.8,122.1 260.3,121.0 261.8,119.9 263.4,118.8 264.9,117.7 266.4,116.6 267.9,115.5 269.4,114.3 271.0,113.2 272.5,112.1 274.0,111.0 275.5,109.8 277.0,108.7 278.6,107.5 280.1,106.4 281.6,105.2 283.1,104.0 284.6,102.8 286.2,101.7 287.7,100.5 289.2,99.3 290.7,98.1 292.2,96.9 293.8,95.7 295.3,94.5 296.8,93.2 298.3,92.0 299.9,90.8 301.4,89.5 302.9,88.3 304.4,87.0 305.9,85.8 307.5,84.5 309.0,83.3 310.5,82.0 312.0,80.7 313.5,79.4 315.1,78.1 316.6,76.8 318.1,75.5 319.6,74.2 321.1,72.9 322.7,71.5 324.2,70.2 325.7,68.9 327.2,67.5 328.8,66.2 330.3,64.8 331.8,63.5 333.3,62.1 334.8,60.7 336.4,59.3 337.9,57.9 339.4,56.5 340.9,55.1 342.4,53.7 344.0,52.3 345.5,50.9 347.0,49.4 348.5,48.0 350.0,46.5 351.6,45.1 353.1,43.6 354.6,42.2 356.1,40.7 357.6,39.2 359.2,37.7 360.7,36.2 362.2,34.7 363.7,33.2 365.2,31.7 366.8,30.1 368.3,28.6 369.8,27.1 371.3,25.5 372.9,24.0 374.4,22.4 375.9,20.8 377.4,19.2 378.9,17.7 380.5,16.1 382.0,14.5 383.5,12.8 385.0,11.2 386.5,9.6 388.1,8.0 389.6,6.3 391.1,4.7 392.6,3.0 394.1,1.3 395.7,-0.3 397.2,-2.0 398.7,-3.7 400.2,-5.4 401.8,-7.1 403.3,-8.8 404.8,-10.5 406.3,-12.3 407.8,-14.0 409.4,-15.8 410.9,-17.5 412.4,-19.3 413.9,-21.1 415.4,-22.9 417.0,-24.6 418.5,-26.4 420.0,-28.3\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.5\"/><text x=\"330\" y=\"49.5\" font-family=\"monospace\" font-size=\"16.5\" fill=\"#b2371a\">E</text></svg></span><p>Vilket alternativ beskriver deras skärning och ordning bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skärningen (digitalt)</p><p>\\(L(x)=E(x)\\) vid ungefär \\(x=11{,}77\\).</p></li><li><p class=\"facit-rubrik\">Jämför vid \\(x=0\\)</p><div class=\"facit-matte\">\\[L(0)=100\\]</div><div class=\"facit-matte\">\\[E(0)=80\\]</div><p>L är störst före skärningen.</p></li><li><p class=\"facit-rubrik\">Efter skärningen</p><p>Den exponentiella modellen växer allt snabbare och går förbi L.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De är lika vid ungefär \\(x=11{,}77\\); \\(L\\) är störst före och \\(E\\) efter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skärningen (digitalt)</p><p>\\(L(x)=E(x)\\) vid ungefär \\(x=11{,}77\\).</p></li><li><p class=\"facit-rubrik\">Jämför vid \\(x=0\\)</p><div class=\"facit-matte\">\\[L(0)=100\\]</div><div class=\"facit-matte\">\\[E(0)=80\\]</div><p>\\(L\\) är störst före skärningen.</p></li><li><p class=\"facit-rubrik\">Efter skärningen</p><p>Den exponentiella modellen växer allt snabbare och går förbi \\(L\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De är lika vid ungefär \\(x=11{,}77\\); \\(L\\) är störst före och \\(E\\) efter.</p></div>",
     "familj": "Rita grafer med digitala verktyg",
     "geogebra": false,
     "miniräknare": true,
@@ -125908,7 +125948,7 @@ window.BANKMA1 = [
       {
         "txt": "De är lika vid ungefär \\(x=11{,}77\\); \\(E\\) är störst före och \\(L\\) efter.",
         "ratt": false,
-        "kommentar": "Det är omvänt. \\(L(0)=100\\) och \\(E(0)=80\\), så L är störst från början."
+        "kommentar": "Det är omvänt. \\(L(0)=100\\) och \\(E(0)=80\\), så \\(L\\) är störst från början."
       },
       {
         "txt": "De är lika vid ungefär \\(x=11{,}77\\); \\(L\\) är störst före och \\(E\\) efter.",
@@ -125922,7 +125962,7 @@ window.BANKMA1 = [
       {
         "txt": "De skär inte varandra för \\(x\\ge0\\).",
         "ratt": false,
-        "kommentar": "E växer exponentiellt och kommer till slut ikapp L."
+        "kommentar": "\\(E\\) växer exponentiellt och kommer till slut ikapp \\(L\\)."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -126569,7 +126609,7 @@ window.BANKMA1 = [
       {
         "txt": "Andelen ökade med exakt 5 % relativt, eftersom 25−20=5.",
         "ratt": false,
-        "kommentar": "25 − 20 = 5 är procentenheter. Den relativa ökningen är 5/20 = 25 %."
+        "kommentar": "25 − 20 = 5 är procentenheter. Den relativa ökningen är \\(\\frac{5}{20}=25\\,\\%\\)."
       },
       {
         "txt": "Andelen ökade med 25 procentenheter och 5 % relativt.",
@@ -128503,7 +128543,7 @@ window.BANKMA1 = [
     "poang": "0/1/2",
     "t": "<p>Ett sparkonto ger 5 % ränta per år, och varje år tas 500 kr ut efter att räntan har lagts till. I ett kalkylblad skrivs startbeloppet i cell A1. I cell A2 står formeln <code>=A1*1,05-500</code>, och den kopieras nedåt.</p><p><strong>a)</strong> Startbeloppet är 12 000 kr. Vilket värde står i cell A11?</p><p><strong>b)</strong> Vilket startbelopp gör att alla celler visar samma värde?</p>",
     "kgInstruktion": "Avrunda till hela kronor.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Formeln lägger på 5 % och drar sedan bort 500 kr</p><p>A11 ligger tio rader under A1, alltså tio år senare. Kalkylbladet visar 13 257,79.</p></li><li><p class=\"facit-rubrik\">Kontroll: räntan på 10 000 kr täcker precis uttaget</p><p>Det som ligger över 10 000 kr växer därför med 5 % per år.</p><div class=\"facit-matte\">\\[\\begin{aligned}&12\\,000-10\\,000=2\\,000\\\\&10\\,000+2\\,000\\cdot1{,}05^{10}\\approx13\\,258\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 13 258 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värdet ändras inte när räntan precis täcker uttaget</p><div class=\"facit-matte\">\\[0{,}05x=500\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[x=\\frac{500}{0{,}05}=10\\,000\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[10\\,000\\cdot1{,}05-500=10\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 000 kr</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Formeln lägger på 5 % och drar sedan bort 500 kr</p><p>A11 ligger tio rader under A1, alltså tio år senare. Kalkylbladet visar 13 257,79.</p></li><li><p class=\"facit-rubrik\">Kontroll: räntan på 10 000 kr täcker precis uttaget</p><p>Det som ligger över 10 000 kr växer därför med 5 % per år.</p><div class=\"facit-matte\">\\[\\begin{aligned}&12\\,000-10\\,000=2\\,000\\\\&10\\,000+2\\,000\\cdot1{,}05^{10}\\approx13\\,258\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 13 258 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värdet ändras inte när räntan precis täcker uttaget</p><div class=\"facit-matte\">\\[0{,}05x=500\\]</div></li><li><p class=\"facit-rubrik\">Dividera uttaget med 0,05</p><div class=\"facit-matte\">\\[x=\\frac{500}{0{,}05}=10\\,000\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[10\\,000\\cdot1{,}05-500=10\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 000 kr</p></div></div></div></div>",
     "familj": "Privatekonomi",
     "formaga": [
       "problemlösning",
@@ -128876,7 +128916,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Programmet halverar ett tal och lägger till 10, tre gånger i rad. Vilket tal skrivs ut?</p><p><code>x = 80</code><br><code>for i in range(3):</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;x = x/2 + 10</code><br><code>print(x)</code></p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\"><code>range(3)</code> ger tre varv</p></li><li><p class=\"facit-rubrik\">Halvera x och lägg till 10 varje varv</p><div class=\"facit-matte\">\\[\\begin{aligned}&80/2+10=50\\\\&50/2+10=35\\\\&35/2+10=27{,}5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Programmet skriver ut 27.5, alltså 27,5.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\"><code>range(3)</code> ger tre varv</p></li><li><p class=\"facit-rubrik\">Halvera x och lägg till 10 varje varv</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{80}{2}+10=50\\\\&\\frac{50}{2}+10=35\\\\&\\frac{35}{2}+10=27{,}5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Programmet skriver ut 27.5, alltså 27,5.</p></div>",
     "familj": "Programmering som matematiskt verktyg",
     "formaga": [
       "procedur"
@@ -130187,12 +130227,12 @@ window.BANKMA1 = [
       {
         "txt": "\\(\\frac{2x}{9}\\)",
         "ratt": false,
-        "kommentar": "Täljare och nämnare får inte adderas var för sig. Skriv om till sjättedelar: \\(2x/6+x/6\\)."
+        "kommentar": "Täljare och nämnare får inte adderas var för sig. Skriv om till sjättedelar: \\(\\dfrac{2x}{6}+\\dfrac{x}{6}\\)."
       },
       {
         "txt": "\\(\\frac{x}{9}\\)",
         "ratt": false,
-        "kommentar": "Nämnarna ska inte adderas. Skriv om till sjättedelar: \\(2x/6+x/6\\)."
+        "kommentar": "Nämnarna ska inte adderas. Skriv om till sjättedelar: \\(\\dfrac{2x}{6}+\\dfrac{x}{6}\\)."
       },
       {
         "txt": "\\(\\frac{x}{2}\\)",
@@ -130201,7 +130241,7 @@ window.BANKMA1 = [
       {
         "txt": "\\(\\frac{2x}{18}\\)",
         "ratt": false,
-        "kommentar": "\\(2x/18=x/9\\). Skriv om till sjättedelar: \\(2x/6+x/6=3x/6\\)."
+        "kommentar": "\\(\\dfrac{2x}{18}=\\dfrac{x}{9}\\). Skriv om till sjättedelar: \\(\\dfrac{2x}{6}+\\dfrac{x}{6}=\\dfrac{3x}{6}\\)."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -130237,17 +130277,17 @@ window.BANKMA1 = [
       {
         "txt": "\\(\\frac{x}{5}\\)",
         "ratt": false,
-        "kommentar": "Skriv om till tiondelar: \\(4x/10-x/10=3x/10\\)."
+        "kommentar": "Skriv om till tiondelar: \\(\\dfrac{4x}{10}-\\dfrac{x}{10}=\\dfrac{3x}{10}\\)."
       },
       {
         "txt": "\\(\\frac{x}{-5}\\)",
         "ratt": false,
-        "kommentar": "Nämnarna ska inte subtraheras. Skriv om till tiondelar: \\(4x/10-x/10\\)."
+        "kommentar": "Nämnarna ska inte subtraheras. Skriv om till tiondelar: \\(\\dfrac{4x}{10}-\\dfrac{x}{10}\\)."
       },
       {
         "txt": "\\(\\frac{2x}{50}\\)",
         "ratt": false,
-        "kommentar": "Skriv om till tiondelar: \\(4x/10-x/10=3x/10\\)."
+        "kommentar": "Skriv om till tiondelar: \\(\\dfrac{4x}{10}-\\dfrac{x}{10}=\\dfrac{3x}{10}\\)."
       },
       {
         "txt": "\\(\\frac{3x}{10}\\)",
@@ -130316,12 +130356,12 @@ window.BANKMA1 = [
       {
         "txt": "\\(\\frac{x}{7}\\)",
         "ratt": false,
-        "kommentar": "Nämnarna ska inte adderas. Skriv om till tiondelar: \\(5x/10-2x/10\\)."
+        "kommentar": "Nämnarna ska inte adderas. Skriv om till tiondelar: \\(\\dfrac{5x}{10}-\\dfrac{2x}{10}\\)."
       },
       {
         "txt": "\\(\\frac{x}{3}\\)",
         "ratt": false,
-        "kommentar": "Nämnarna ska inte subtraheras. Skriv om till tiondelar: \\(5x/10-2x/10\\)."
+        "kommentar": "Nämnarna ska inte subtraheras. Skriv om till tiondelar: \\(\\dfrac{5x}{10}-\\dfrac{2x}{10}\\)."
       },
       {
         "txt": "\\(\\frac{3x}{10}\\)",
@@ -130330,7 +130370,7 @@ window.BANKMA1 = [
       {
         "txt": "\\(\\frac{3x}{7}\\)",
         "ratt": false,
-        "kommentar": "Skriv om till tiondelar: \\(5x/10-2x/10=3x/10\\)."
+        "kommentar": "Skriv om till tiondelar: \\(\\dfrac{5x}{10}-\\dfrac{2x}{10}=\\dfrac{3x}{10}\\)."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -130893,12 +130933,12 @@ window.BANKMA1 = [
       {
         "txt": "1:4",
         "ratt": false,
-        "kommentar": "2,0 m = 200 cm. 200/5 = 40, inte 4."
+        "kommentar": "2,0 m = 200 cm. \\(\\frac{200}{5}=40\\), inte 4."
       },
       {
         "txt": "1:400",
         "ratt": false,
-        "kommentar": "2,0 m = 200 cm. 200/5 = 40, inte 400."
+        "kommentar": "2,0 m = 200 cm. \\(\\frac{200}{5}=40\\), inte 400."
       },
       {
         "txt": "40:1",
@@ -132040,7 +132080,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Till ett litet badrumsgolv behövs 6,5 m² plattor. Man räknar med 8 % spill.</p><p>a) Hur många m² bör beställas?<br>b) Plattorna säljs i hela paket med 1,2 m². Hur många paket behövs?<br>c) Plattorna säljs i hela paket med 1,2 m². Hur många m² blir över när paketen har köpts?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">8 % spill: multiplicera behovet med 1,08</p><div class=\"facit-matte\">\\[6{,}5\\cdot1{,}08=7{,}02\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,02 m²</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal paket med 1,2 m² i varje</p><div class=\"facit-matte\">\\[\\frac{7{,}02}{1{,}2}=5{,}85\\]</div></li><li><p class=\"facit-rubrik\">Man kan bara köpa hela paket</p><p>5 paket räcker inte, så det behövs 6 paket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 paket</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">6 paket innehåller</p><div class=\"facit-matte\">\\[6\\cdot1{,}2=7{,}2\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Det som blir över</p><div class=\"facit-matte\">\\[7{,}2-7{,}02=0{,}18\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,18 m²</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">8 % spill: multiplicera behovet med 1,08</p><div class=\"facit-matte\">\\[6{,}5\\cdot1{,}08=7{,}02\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,02 m²</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">8 % spill: multiplicera behovet med 1,08</p><div class=\"facit-matte\">\\[6{,}5\\cdot1{,}08=7{,}02\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Antal paket med 1,2 m² i varje</p><div class=\"facit-matte\">\\[\\frac{7{,}02}{1{,}2}=5{,}85\\]</div></li><li><p class=\"facit-rubrik\">Man kan bara köpa hela paket</p><p>5 paket räcker inte, så det behövs 6 paket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 paket</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">8 % spill: multiplicera behovet med 1,08</p><div class=\"facit-matte\">\\[6{,}5\\cdot1{,}08=7{,}02\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Antal paket med 1,2 m² i varje: avrunda uppåt till 6</p><div class=\"facit-matte\">\\[\\frac{7{,}02}{1{,}2}=5{,}85\\]</div></li><li><p class=\"facit-rubrik\">6 paket innehåller</p><div class=\"facit-matte\">\\[6\\cdot1{,}2=7{,}2\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Det som blir över</p><div class=\"facit-matte\">\\[7{,}2-7{,}02=0{,}18\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,18 m²</p></div></div></div></div>",
     "familj": "Materialbehov med spill",
     "geogebra": false,
     "miniräknare": true,
@@ -132073,7 +132113,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Till ett litet badrumsgolv behövs 6,5 m² plattor. Man räknar med 8 % spill.</p><p>Plattorna säljs i hela paket med 1,2 m². Hur många paket behövs?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal paket med 1,2 m² i varje</p><div class=\"facit-matte\">\\[\\frac{7{,}02}{1{,}2}=5{,}85\\]</div></li><li><p class=\"facit-rubrik\">Man kan bara köpa hela paket</p><p>5 paket räcker inte, så det behövs 6 paket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 paket</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">8 % spill: multiplicera behovet med 1,08</p><div class=\"facit-matte\">\\[6{,}5\\cdot1{,}08=7{,}02\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Antal paket med 1,2 m² i varje</p><div class=\"facit-matte\">\\[\\frac{7{,}02}{1{,}2}=5{,}85\\]</div></li><li><p class=\"facit-rubrik\">Man kan bara köpa hela paket</p><p>5 paket räcker inte, så det behövs 6 paket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 paket</p></div>",
         "ledtrad": "<p>Hur stor yta räcker 5 paket till? Behövs det fler?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -132081,7 +132121,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Till ett litet badrumsgolv behövs 6,5 m² plattor. Man räknar med 8 % spill.</p><p>Plattorna säljs i hela paket med 1,2 m². Hur många m² blir över när paketen har köpts?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">6 paket innehåller</p><div class=\"facit-matte\">\\[6\\cdot1{,}2=7{,}2\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Det som blir över</p><div class=\"facit-matte\">\\[7{,}2-7{,}02=0{,}18\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,18 m²</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">8 % spill: multiplicera behovet med 1,08</p><div class=\"facit-matte\">\\[6{,}5\\cdot1{,}08=7{,}02\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Antal paket med 1,2 m² i varje: avrunda uppåt till 6</p><div class=\"facit-matte\">\\[\\frac{7{,}02}{1{,}2}=5{,}85\\]</div></li><li><p class=\"facit-rubrik\">6 paket innehåller</p><div class=\"facit-matte\">\\[6\\cdot1{,}2=7{,}2\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Det som blir över</p><div class=\"facit-matte\">\\[7{,}2-7{,}02=0{,}18\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,18 m²</p></div>",
         "ledtrad": "<p>Hur många m² innehåller de paket som köps?</p>",
         "niva": "C",
         "poang": "0/1/0"
@@ -132258,7 +132298,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Längden 12,4 m och bredden 6,8 m är avrundade till närmaste tiondels meter. Vilket intervall måste rektangelns verkliga omkrets ligga i?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intervallen för de verkliga måtten</p><div class=\"facit-matte\">\\[12{,}35\\le L\\lt12{,}45\\]</div><div class=\"facit-matte\">\\[6{,}75\\le B\\lt6{,}85\\]</div></li><li><p class=\"facit-rubrik\">Omkretsen \\(P=2(L+B)\\) i båda ändarna</p><div class=\"facit-matte\">\\[2(12{,}35+6{,}75)=38{,}2\\]</div><div class=\"facit-matte\">\\[2(12{,}45+6{,}85)=38{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 38,2 m ≤ P &lt; 38,6 m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intervallen för de verkliga måtten</p><div class=\"facit-matte\">\\[12{,}35\\le L\\lt12{,}45\\]</div><div class=\"facit-matte\">\\[6{,}75\\le B\\lt6{,}85\\]</div></li><li><p class=\"facit-rubrik\">Omkretsen \\(P=2(L+B)\\) i båda ändarna</p><div class=\"facit-matte\">\\[2(12{,}35+6{,}75)=38{,}2\\]</div><div class=\"facit-matte\">\\[2(12{,}45+6{,}85)=38{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(38{,}2\\text{ m}\\le P\\lt38{,}6\\text{ m}\\).</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "geogebra": false,
     "miniräknare": false,
@@ -132278,21 +132318,21 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "38,2 m ≤ P &lt; 38,6 m",
+        "txt": "\\(38{,}2\\text{ m}\\le P\\lt38{,}6\\text{ m}\\)",
         "ratt": true
       },
       {
-        "txt": "38,2 m &lt; P ≤ 38,6 m",
+        "txt": "\\(38{,}2\\text{ m}\\lt P\\le 38{,}6\\text{ m}\\)",
         "ratt": false,
         "kommentar": "Det undre gränsvärdet ingår, eftersom 12,35 avrundas till 12,4. Det övre ingår inte."
       },
       {
-        "txt": "38,4 m ≤ P &lt; 38,8 m",
+        "txt": "\\(38{,}4\\text{ m}\\le P\\lt38{,}8\\text{ m}\\)",
         "ratt": false,
         "kommentar": "Omkretsen med de avrundade måtten är 38,4 m. Varje mått kan vara högst 0,05 m fel, så omkretsen ligger mellan 38,2 och 38,6 m."
       },
       {
-        "txt": "38,0 m ≤ P &lt; 38,4 m",
+        "txt": "\\(38{,}0\\text{ m}\\le P\\lt38{,}4\\text{ m}\\)",
         "ratt": false,
         "kommentar": "Omkretsen med de avrundade måtten är 38,4 m. Varje mått kan vara högst 0,05 m fel, så omkretsen ligger mellan 38,2 och 38,6 m."
       }
@@ -132587,7 +132627,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "2/1/0",
     "t": "<p>En lyftögla är märkt med brottgränsen 2 500 N. Enligt arbetsplatsens regler får man högst belasta den till 65 % av brottgränsen.</p><p>a) Hur stor kraft tillåter regeln?<br>b) En last väger 150 kg. Tyngdkraften är \\(F=mg\\), där \\(g=9{,}82\\) N/kg. Är lasten tillåten?<br>c) Hur tung last får lyftas som mest?</p><span class=\"fig\"><svg width=\"430\" height=\"175\" viewBox=\"0 0 430 175\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mätare där tillåten last 1625 N markeras av maxlasten 2500 N\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"173\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"62\" y=\"65\" width=\"326\" height=\"38\" rx=\"6\" fill=\"#F3EFEC\" stroke=\"#D9D3CE\"/><rect x=\"62\" y=\"65\" width=\"211.9\" height=\"38\" rx=\"6\" fill=\"#3F7A55\" opacity=\"0.28\"/><line x1=\"273.9\" y1=\"57\" x2=\"273.9\" y2=\"111\" stroke=\"#3F7A55\" stroke-width=\"3.5\"/><line x1=\"388\" y1=\"57\" x2=\"388\" y2=\"111\" stroke=\"#A6432F\" stroke-width=\"3.5\"/><text x=\"273.9\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#3F7A55\" font-weight=\"700\">tillåten gräns</text><text x=\"388\" y=\"131\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#A6432F\" font-weight=\"700\">max 2500 N</text><text x=\"62\" y=\"131\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#50494B\">0</text><text x=\"215\" y=\"158\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#50494B\">65 % av maxlasten</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">65 % av brottgränsen</p><div class=\"facit-matte\">\\[0{,}65\\cdot2\\,500=1\\,625\\text{ N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 625 N</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten kraft: 65 % av brottgränsen</p><div class=\"facit-matte\">\\[0{,}65\\cdot2\\,500=1\\,625\\text{ N}\\]</div></li><li><p class=\"facit-rubrik\">Lastens tyngd: \\(F=mg\\)</p><div class=\"facit-matte\">\\[150\\cdot9{,}82=1\\,473\\text{ N}\\]</div><p>1 473 N är mindre än 1 625 N, så lasten är tillåten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 1 473 N är mindre än 1 625 N.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten kraft: 65 % av brottgränsen</p><div class=\"facit-matte\">\\[0{,}65\\cdot2\\,500=1\\,625\\text{ N}\\]</div></li><li><p class=\"facit-rubrik\">Massan: \\(m=F/g\\)</p><div class=\"facit-matte\">\\[m=\\frac{1\\,625}{9{,}82}\\approx165{,}5\\text{ kg}\\]</div><p>En last på 165 kg ligger säkert under gränsen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 165 kg.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">65 % av brottgränsen</p><div class=\"facit-matte\">\\[0{,}65\\cdot2\\,500=1\\,625\\text{ N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 625 N</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten kraft: 65 % av brottgränsen</p><div class=\"facit-matte\">\\[0{,}65\\cdot2\\,500=1\\,625\\text{ N}\\]</div></li><li><p class=\"facit-rubrik\">Lastens tyngd: \\(F=mg\\)</p><div class=\"facit-matte\">\\[150\\cdot9{,}82=1\\,473\\text{ N}\\]</div><p>1 473 N är mindre än 1 625 N, så lasten är tillåten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 1 473 N är mindre än 1 625 N.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten kraft: 65 % av brottgränsen</p><div class=\"facit-matte\">\\[0{,}65\\cdot2\\,500=1\\,625\\text{ N}\\]</div></li><li><p class=\"facit-rubrik\">Massan: \\(m=\\dfrac{F}{g}\\)</p><div class=\"facit-matte\">\\[m=\\frac{1\\,625}{9{,}82}\\approx165{,}5\\text{ kg}\\]</div><p>En last på 165 kg ligger säkert under gränsen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 165 kg.</p></div></div></div></div>",
     "familj": "Säkerhetsfaktor",
     "geogebra": false,
     "miniräknare": true,
@@ -132633,7 +132673,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>En lyftögla är märkt med brottgränsen 2 500 N. Enligt arbetsplatsens regler får man högst belasta den till 65 % av brottgränsen.</p><p>Hur tung last får lyftas som mest?</p><span class=\"fig\"><svg width=\"430\" height=\"175\" viewBox=\"0 0 430 175\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mätare där tillåten last 1625 N markeras av maxlasten 2500 N\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"173\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"62\" y=\"65\" width=\"326\" height=\"38\" rx=\"6\" fill=\"#F3EFEC\" stroke=\"#D9D3CE\"/><rect x=\"62\" y=\"65\" width=\"211.9\" height=\"38\" rx=\"6\" fill=\"#3F7A55\" opacity=\"0.28\"/><line x1=\"273.9\" y1=\"57\" x2=\"273.9\" y2=\"111\" stroke=\"#3F7A55\" stroke-width=\"3.5\"/><line x1=\"388\" y1=\"57\" x2=\"388\" y2=\"111\" stroke=\"#A6432F\" stroke-width=\"3.5\"/><text x=\"273.9\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#3F7A55\" font-weight=\"700\">tillåten gräns</text><text x=\"388\" y=\"131\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#A6432F\" font-weight=\"700\">max 2500 N</text><text x=\"62\" y=\"131\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#50494B\">0</text><text x=\"215\" y=\"158\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#50494B\">65 % av maxlasten</text></svg></span>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten kraft: 65 % av brottgränsen</p><div class=\"facit-matte\">\\[0{,}65\\cdot2\\,500=1\\,625\\text{ N}\\]</div></li><li><p class=\"facit-rubrik\">Massan: \\(m=F/g\\)</p><div class=\"facit-matte\">\\[m=\\frac{1\\,625}{9{,}82}\\approx165{,}5\\text{ kg}\\]</div><p>En last på 165 kg ligger säkert under gränsen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 165 kg.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten kraft: 65 % av brottgränsen</p><div class=\"facit-matte\">\\[0{,}65\\cdot2\\,500=1\\,625\\text{ N}\\]</div></li><li><p class=\"facit-rubrik\">Massan: \\(m=\\dfrac{F}{g}\\)</p><div class=\"facit-matte\">\\[m=\\frac{1\\,625}{9{,}82}\\approx165{,}5\\text{ kg}\\]</div><p>En last på 165 kg ligger säkert under gränsen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 165 kg.</p></div>",
         "ledtrad": "<p>Vilken massa ger den tillåtna kraften? Dela med \\(g\\).</p>",
         "niva": "C",
         "poang": "0/1/0"
@@ -132662,8 +132702,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En volym V liter fylls på med konstant flöde \\(q\\) liter/minut under \\(t\\) minuter: \\(V=qt\\). Vilken enhet får \\(V/q\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela enheterna med varandra</p><div class=\"facit-matte\">\\[\\frac{\\text{liter}}{\\text{liter/minut}}\\]</div><div class=\"facit-matte\">\\[=\\text{liter}\\cdot\\frac{\\text{minut}}{\\text{liter}}=\\text{minut}\\]</div><p>Kvoten \\(V/q\\) är alltså tiden det tar att fylla volymen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> minuter</p></div>",
+    "t": "<p>En volym \\(V\\) liter fylls på med konstant flöde \\(q\\) liter/minut under \\(t\\) minuter: \\(V=qt\\). Vilken enhet får \\(\\dfrac{V}{q}\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela enheterna med varandra</p><div class=\"facit-matte\">\\[\\frac{\\text{liter}}{\\text{liter/minut}}\\]</div><div class=\"facit-matte\">\\[=\\text{liter}\\cdot\\frac{\\text{minut}}{\\text{liter}}=\\text{minut}\\]</div><p>Kvoten \\(\\dfrac{V}{q}\\) är alltså tiden det tar att fylla volymen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> minuter</p></div>",
     "ledtrad": "<p>Vilken storhet får du om du löser ut \\(t\\)?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -132690,7 +132730,7 @@ window.BANKMA1 = [
       {
         "txt": "liter/minut",
         "ratt": false,
-        "kommentar": "Det är enheten för flödet \\(q\\), inte för \\(V/q\\)."
+        "kommentar": "Det är enheten för flödet \\(q\\), inte för \\(\\dfrac{V}{q}\\)."
       },
       {
         "txt": "minuter",
@@ -132699,7 +132739,7 @@ window.BANKMA1 = [
       {
         "txt": "minuter/liter",
         "ratt": false,
-        "kommentar": "Det är enheten för \\(q/V\\) upp och ned, alltså \\(1/q\\) per liter. \\(V/q\\) blir minuter."
+        "kommentar": "Det är enheten för \\(\\dfrac{q}{V}\\) upp och ned, alltså \\(\\dfrac{1}{q}\\) per liter. \\(\\dfrac{V}{q}\\) blir minuter."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -133062,9 +133102,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Två modeller för förbrukad mängd är \\(A=(a/150)V\\) och \\(B=cV/(c+12)\\). Här är \\(V\\) en positiv referensmängd, \\(a\\) tiden i månader och \\(c\\) samma tid i år, så \\(a=12c\\). Bestäm vid vilken positiv tid modellerna ger samma mängd. Undersök också vilken modell som ger störst mängd före respektive efter denna tid. Motivera för alla positiva \\(c\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv A med tiden i år: \\(a=12c\\)</p><div class=\"facit-matte\">\\[A=\\frac{12c}{150}V=0{,}08cV\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(A=B\\) och dela med cV</p><div class=\"facit-matte\">\\[0{,}08cV=\\frac{cV}{c+12}\\]</div><div class=\"facit-matte\">\\[0{,}08=\\frac{1}{c+12}\\]</div><div class=\"facit-matte\">\\[c+12=12{,}5\\]</div><div class=\"facit-matte\">\\[c=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Jämför 0,08 med \\(1/(c+12)\\) före och efter \\(c=0{,}5\\)</p><div class=\"facit-matte\">\\[A-B=cV\\left(0{,}08-\\frac{1}{c+12}\\right)\\]</div><p>För \\(0\\lt c\\lt 0{,}5\\) är \\(c+12\\lt 12{,}5\\), så \\(\\frac{1}{c+12}\\gt 0{,}08\\) och \\(A-B\\lt 0\\). Då ger B störst mängd. För \\(c\\gt 0{,}5\\) är \\(\\frac{1}{c+12}\\lt 0{,}08\\), så A ger störst mängd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modellerna ger samma mängd vid \\(c=0{,}5\\) år (6 månader). Före dess ger B störst mängd och efter dess A.</p></div>",
-    "ledtrad": "<p>Skriv först båda formlerna med samma tidsenhet. Vad får du dividera med när \\(c\\) och V är positiva?</p>",
+    "t": "<p>Två modeller för förbrukad mängd är \\(A=\\dfrac{a}{150}V\\) och \\(B=\\dfrac{cV}{c+12}\\). Här är \\(V\\) en positiv referensmängd, \\(a\\) tiden i månader och \\(c\\) samma tid i år, så \\(a=12c\\). Bestäm vid vilken positiv tid modellerna ger samma mängd. Undersök också vilken modell som ger störst mängd före respektive efter denna tid. Motivera för alla positiva \\(c\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv A med tiden i år: \\(a=12c\\)</p><div class=\"facit-matte\">\\[A=\\frac{12c}{150}V=0{,}08cV\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(A=B\\) och dela med cV</p><div class=\"facit-matte\">\\[0{,}08cV=\\frac{cV}{c+12}\\]</div><div class=\"facit-matte\">\\[0{,}08=\\frac{1}{c+12}\\]</div><div class=\"facit-matte\">\\[c+12=12{,}5\\]</div><div class=\"facit-matte\">\\[c=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Jämför 0,08 med \\(\\dfrac{1}{c+12}\\) före och efter \\(c=0{,}5\\)</p><div class=\"facit-matte\">\\[A-B=cV\\left(0{,}08-\\frac{1}{c+12}\\right)\\]</div><p>För \\(0\\lt c\\lt 0{,}5\\) är \\(c+12\\lt 12{,}5\\), så \\(\\frac{1}{c+12}\\gt 0{,}08\\) och \\(A-B\\lt 0\\). Då ger B störst mängd. För \\(c\\gt 0{,}5\\) är \\(\\frac{1}{c+12}\\lt 0{,}08\\), så A ger störst mängd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modellerna ger samma mängd vid \\(c=0{,}5\\) år (6 månader). Före dess ger B störst mängd och efter dess A.</p></div>",
+    "ledtrad": "<p>Skriv först båda formlerna med samma tidsenhet. Vad får du dividera med när \\(c\\) och \\(V\\) är positiva?</p>",
     "niva": "A",
     "poang": "0/0/3",
     "arbetsinsats": 3,
@@ -133469,8 +133509,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Dropphastigheten för ett dropp ges av \\(D=dv/(60n)\\), där \\(d\\) är droppar per ml, \\(v\\) volymen i ml och \\(n\\) tiden i timmar. Alla storheter är positiva. Volymen multipliceras med faktorn \\(k_v\\) och tiden med \\(k_n\\). Härled villkoret för oförändrad dropphastighet när \\(d\\) är oförändrat. Generalisera sedan när även \\(d\\) multipliceras med en faktor \\(k_d\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Formeln: \\(D=dv/(60n)\\)</p><div class=\"facit-matte\">\\[D=\\frac{dv}{60n}\\]</div></li><li><p class=\"facit-rubrik\">Ny hastighet när volymen och tiden ändras</p><div class=\"facit-matte\">\\[D_{\\text{ny}}=\\frac{d\\cdot k_v v}{60\\cdot k_n n}\\]</div><div class=\"facit-matte\">\\[D_{\\text{ny}}=\\frac{k_v}{k_n}\\cdot D\\]</div></li><li><p class=\"facit-rubrik\">Oförändrad hastighet kräver att kvoten är 1</p><div class=\"facit-matte\">\\[\\frac{k_v}{k_n}=1\\;\\Leftrightarrow\\;k_v=k_n\\]</div><p>Om tiden till exempel tredubblas måste volymen också tredubblas.</p></li><li><p class=\"facit-rubrik\">Även \\(d\\) ändras med faktorn k_d</p><div class=\"facit-matte\">\\[D_{\\text{ny}}=\\frac{k_d k_v}{k_n}\\cdot D\\]</div><div class=\"facit-matte\">\\[k_d\\cdot k_v=k_n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k_v=k_n\\) när \\(d\\) är oförändrat. Allmänt gäller \\(k_d\\cdot k_v=k_n\\).</p></div>",
+    "t": "<p>Dropphastigheten för ett dropp ges av \\(D=\\dfrac{dv}{60n}\\), där \\(d\\) är droppar per ml, \\(v\\) volymen i ml och \\(n\\) tiden i timmar. Alla storheter är positiva. Volymen multipliceras med faktorn \\(k_v\\) och tiden med \\(k_n\\). Härled villkoret för oförändrad dropphastighet när \\(d\\) är oförändrat. Generalisera sedan när även \\(d\\) multipliceras med en faktor \\(k_d\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Formeln: \\(D=\\dfrac{dv}{60n}\\)</p><div class=\"facit-matte\">\\[D=\\frac{dv}{60n}\\]</div></li><li><p class=\"facit-rubrik\">Ny hastighet när volymen och tiden ändras</p><div class=\"facit-matte\">\\[D_{\\text{ny}}=\\frac{d\\cdot k_v v}{60\\cdot k_n n}\\]</div><div class=\"facit-matte\">\\[D_{\\text{ny}}=\\frac{k_v}{k_n}\\cdot D\\]</div></li><li><p class=\"facit-rubrik\">Oförändrad hastighet kräver att kvoten är 1</p><div class=\"facit-matte\">\\[\\frac{k_v}{k_n}=1\\;\\Leftrightarrow\\;k_v=k_n\\]</div><p>Om tiden till exempel tredubblas måste volymen också tredubblas.</p></li><li><p class=\"facit-rubrik\">Även \\(d\\) ändras med faktorn k_d</p><div class=\"facit-matte\">\\[D_{\\text{ny}}=\\frac{k_d k_v}{k_n}\\cdot D\\]</div><div class=\"facit-matte\">\\[k_d\\cdot k_v=k_n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k_v=k_n\\) när \\(d\\) är oförändrat. Allmänt gäller \\(k_d\\cdot k_v=k_n\\).</p></div>",
     "ledtrad": "<p>Vad händer med \\(D\\) när täljaren blir större? Vad händer när nämnaren blir det?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -134682,8 +134722,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En homogen lösning har volymen V ml och koncentrationen \\(c\\) mg/ml, där V och \\(c\\) är positiva. Man tillsätter \\(x\\) ml rent lösningsmedel. Antag att volymerna kan adderas och att inget ämne förloras. Härled hur mycket som ska tillsättas för att koncentrationen ska bli \\(k\\) gånger den ursprungliga, där \\(0\\lt k\\lt1\\). Tolka formeln när \\(k=1/2\\) respektive \\(k=1/10\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mängden ämne ändras inte</p><div class=\"facit-matte\">\\[m=cV\\]</div></li><li><p class=\"facit-rubrik\">Ny koncentration med totalvolymen \\(V+x\\)</p><div class=\"facit-matte\">\\[c_{\\text{ny}}=\\frac{cV}{V+x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt den nya koncentrationen till kc och lös ut \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{cV}{V+x}=kc\\]</div><div class=\"facit-matte\">\\[V=k(V+x)\\]</div><div class=\"facit-matte\">\\[x=\\frac{V-kV}{k}=V\\left(\\frac{1}{k}-1\\right)\\]</div><p>Eftersom \\(0\\lt k\\lt 1\\) är \\(1/k\\gt 1\\), så \\(x\\) blir positivt.</p></li><li><p class=\"facit-rubrik\">Tolka formeln för \\(k=1/2\\) och \\(k=1/10\\)</p><div class=\"facit-matte\">\\[k=\\tfrac12:\\quad x=V(2-1)=V\\]</div><div class=\"facit-matte\">\\[k=\\tfrac{1}{10}:\\quad x=V(10-1)=9V\\]</div><p>För halva koncentrationen tillsätter man lika mycket lösningsmedel som man har lösning. För en tiondel tillsätter man nio gånger så mycket, så att totalvolymen blir tio gånger så stor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=V\\left(\\frac{1}{k}-1\\right)\\). Halva koncentrationen kräver \\(x=V\\) och en tiondel kräver \\(x=9V\\).</p></div>",
+    "t": "<p>En homogen lösning har volymen \\(V\\) ml och koncentrationen \\(c\\) mg/ml, där \\(V\\) och \\(c\\) är positiva. Man tillsätter \\(x\\) ml rent lösningsmedel. Antag att volymerna kan adderas och att inget ämne förloras. Härled hur mycket som ska tillsättas för att koncentrationen ska bli \\(k\\) gånger den ursprungliga, där \\(0\\lt k\\lt1\\). Tolka formeln när \\(k=\\dfrac{1}{2}\\) respektive \\(k=\\dfrac{1}{10}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mängden ämne ändras inte</p><div class=\"facit-matte\">\\[m=cV\\]</div></li><li><p class=\"facit-rubrik\">Ny koncentration med totalvolymen \\(V+x\\)</p><div class=\"facit-matte\">\\[c_{\\text{ny}}=\\frac{cV}{V+x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt den nya koncentrationen till kc och lös ut \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{cV}{V+x}=kc\\]</div><div class=\"facit-matte\">\\[V=k(V+x)\\]</div><div class=\"facit-matte\">\\[x=\\frac{V-kV}{k}=V\\left(\\frac{1}{k}-1\\right)\\]</div><p>Eftersom \\(0\\lt k\\lt 1\\) är \\(\\dfrac{1}{k}\\gt 1\\), så \\(x\\) blir positivt.</p></li><li><p class=\"facit-rubrik\">Tolka formeln för \\(k=\\dfrac{1}{2}\\) och \\(k=\\dfrac{1}{10}\\)</p><div class=\"facit-matte\">\\[k=\\tfrac12:\\quad x=V(2-1)=V\\]</div><div class=\"facit-matte\">\\[k=\\tfrac{1}{10}:\\quad x=V(10-1)=9V\\]</div><p>För halva koncentrationen tillsätter man lika mycket lösningsmedel som man har lösning. För en tiondel tillsätter man nio gånger så mycket, så att totalvolymen blir tio gånger så stor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=V\\left(\\frac{1}{k}-1\\right)\\). Halva koncentrationen kräver \\(x=V\\) och en tiondel kräver \\(x=9V\\).</p></div>",
     "ledtrad": "<p>Vilken mängd är oförändrad under spädningen, och vad blir totalvolymen?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -134808,9 +134848,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Elektrisk effekt ges av \\(P=UI\\). Spänningen är 230 V och effekten 1 150 W. Bestäm strömmen I i ampere.</p>",
+    "t": "<p>Elektrisk effekt ges av \\(P=UI\\). Spänningen är 230 V och effekten 1 150 W. Bestäm strömmen \\(I\\) i ampere.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Formeln: \\(P=UI\\), lös ut \\(I\\)</p><div class=\"facit-matte\">\\[I=\\frac{P}{U}=\\frac{1\\,150}{230}=5\\text{ A}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[230\\cdot5=1\\,150\\text{ W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 A</p></div>",
-    "ledtrad": "<p>Vilken operation får I att stå ensamt?</p>",
+    "ledtrad": "<p>Vilken operation får \\(I\\) att stå ensamt?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "arbetsinsats": 1,
@@ -135021,7 +135061,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Två pumpar fyller lika stora tomma tankar. Pump A har flödet 18 liter/minut och B 12 liter/minut. Vilket påstående gäller oavsett tankarnas volym?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\text{Fylltid}=\\dfrac{\\text{volym}}{\\text{flöde}}\\)</p><div class=\"facit-matte\">\\[t_A=\\frac{V}{18}\\]</div><div class=\"facit-matte\">\\[t_B=\\frac{V}{12}\\]</div></li><li><p class=\"facit-rubrik\">Jämför tiderna med en kvot</p><div class=\"facit-matte\">\\[\\frac{t_A}{t_B}=\\frac{V/18}{V/12}=\\frac{12}{18}=\\frac{2}{3}\\]</div><p>Volymen tar ut sig, så påståendet gäller för alla tankar. En skillnad på 6 liter per minut ger ingen fast skillnad på 6 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A tar 2/3 av tiden som B behöver.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\text{Fylltid}=\\dfrac{\\text{volym}}{\\text{flöde}}\\)</p><div class=\"facit-matte\">\\[t_A=\\frac{V}{18}\\]</div><div class=\"facit-matte\">\\[t_B=\\frac{V}{12}\\]</div></li><li><p class=\"facit-rubrik\">Jämför tiderna med en kvot</p><div class=\"facit-matte\">\\[\\frac{t_A}{t_B}=\\frac{V/18}{V/12}=\\frac{12}{18}=\\frac{2}{3}\\]</div><p>Volymen tar ut sig, så påståendet gäller för alla tankar. En skillnad på 6 liter per minut ger ingen fast skillnad på 6 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A tar \\(\\frac{2}{3}\\) av tiden som B behöver.</p></div>",
     "ledtrad": "<p>Hur påverkar större flöde den tid som behövs?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -135041,7 +135081,7 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "A tar 2/3 av tiden som B behöver.",
+        "txt": "A tar \\(\\frac{2}{3}\\) av tiden som B behöver.",
         "ratt": true
       },
       {
@@ -135057,7 +135097,7 @@ window.BANKMA1 = [
       {
         "txt": "A tar 1,5 gånger så lång tid som B.",
         "ratt": false,
-        "kommentar": "Det är B som tar 1,5 gånger tiden för A, eftersom 18/12=1,5."
+        "kommentar": "Det är B som tar 1,5 gånger tiden för A, eftersom \\(\\frac{18}{12}=1{,}5\\)."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -136157,7 +136197,7 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En snabbtabell säger: ”1 liter färg per 8 m². Lägg på 10 % för spill.” En lärling ska måla 60 m² och räknar 60/8 = 7,5 och sedan 7,5 + 10 = 17,5 liter.</p><p>a) Vilket beskriver felet bäst?</p><p>A. 10 % har behandlats som 10 liter i stället för som 10 % av 7,5 liter.<br>B. 60 m² borde ha multiplicerats med 8 i stället för dividerats med 8.<br>C. 10 % spill betyder att man ska subtrahera 10 % från 7,5 liter.<br>D. Det enda felet är att 7,5 borde ha avrundats till 8 före påslaget.</p><p>b) Hur många liter ger tabellens beräkning inklusive 10 % spill?</p>",
+    "t": "<p>En snabbtabell säger: ”1 liter färg per 8 m². Lägg på 10 % för spill.” En lärling ska måla 60 m² och räknar \\(\\frac{60}{8}=7{,}5\\) och sedan 7,5 + 10 = 17,5 liter.</p><p>a) Vilket beskriver felet bäst?</p><p>A. 10 % har behandlats som 10 liter i stället för som 10 % av 7,5 liter.<br>B. 60 m² borde ha multiplicerats med 8 i stället för dividerats med 8.<br>C. 10 % spill betyder att man ska subtrahera 10 % från 7,5 liter.<br>D. Det enda felet är att 7,5 borde ha avrundats till 8 före påslaget.</p><p>b) Hur många liter ger tabellens beräkning inklusive 10 % spill?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">10 % är en andel, inte 10 liter</p><p>10 % av 7,5 liter är 0,75 liter. Lärlingen lade till 10 liter, så A beskriver felet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Färg utan spill: 60 m² / 8 m² per liter</p><div class=\"facit-matte\">\\[\\frac{60}{8}=7{,}5\\text{ liter}\\]</div></li><li><p class=\"facit-rubrik\">10 % påslag: förändringsfaktor 1,10</p><div class=\"facit-matte\">\\[7{,}5\\cdot1{,}10=8{,}25\\text{ liter}\\]</div><p>Ett påslag på 10 % ska ge en liten ökning, inte mer än en fördubbling.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,25 liter</p></div></div></div></div>",
     "familj": "Tabeller och kalkylblad",
     "geogebra": false,
@@ -136193,7 +136233,7 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En snabbtabell säger: ”1 liter färg per 8 m². Lägg på 10 % för spill.” En lärling ska måla 60 m² och räknar 60/8 = 7,5 och sedan 7,5 + 10 = 17,5 liter.</p><p>Vilket beskriver felet bäst?</p><p>A. 10 % har behandlats som 10 liter i stället för som 10 % av 7,5 liter.<br>B. 60 m² borde ha multiplicerats med 8 i stället för dividerats med 8.<br>C. 10 % spill betyder att man ska subtrahera 10 % från 7,5 liter.<br>D. Det enda felet är att 7,5 borde ha avrundats till 8 före påslaget.</p>",
+        "t": "<p>En snabbtabell säger: ”1 liter färg per 8 m². Lägg på 10 % för spill.” En lärling ska måla 60 m² och räknar \\(\\frac{60}{8}=7{,}5\\) och sedan 7,5 + 10 = 17,5 liter.</p><p>Vilket beskriver felet bäst?</p><p>A. 10 % har behandlats som 10 liter i stället för som 10 % av 7,5 liter.<br>B. 60 m² borde ha multiplicerats med 8 i stället för dividerats med 8.<br>C. 10 % spill betyder att man ska subtrahera 10 % från 7,5 liter.<br>D. Det enda felet är att 7,5 borde ha avrundats till 8 före påslaget.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">10 % är en andel, inte 10 liter</p><p>10 % av 7,5 liter är 0,75 liter. Lärlingen lade till 10 liter, så A beskriver felet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A</p></div>",
         "niva": "C",
         "poang": "0/1/0",
@@ -136203,7 +136243,7 @@ window.BANKMA1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>En snabbtabell säger: ”1 liter färg per 8 m². Lägg på 10 % för spill.” En lärling ska måla 60 m² och räknar 60/8 = 7,5 och sedan 7,5 + 10 = 17,5 liter.</p><p>Hur många liter ger tabellens beräkning inklusive 10 % spill?</p>",
+        "t": "<p>En snabbtabell säger: ”1 liter färg per 8 m². Lägg på 10 % för spill.” En lärling ska måla 60 m² och räknar \\(\\frac{60}{8}=7{,}5\\) och sedan 7,5 + 10 = 17,5 liter.</p><p>Hur många liter ger tabellens beräkning inklusive 10 % spill?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Färg utan spill: 60 m² / 8 m² per liter</p><div class=\"facit-matte\">\\[\\frac{60}{8}=7{,}5\\text{ liter}\\]</div></li><li><p class=\"facit-rubrik\">10 % påslag: förändringsfaktor 1,10</p><div class=\"facit-matte\">\\[7{,}5\\cdot1{,}10=8{,}25\\text{ liter}\\]</div><p>Ett påslag på 10 % ska ge en liten ökning, inte mer än en fördubbling.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,25 liter</p></div>",
         "niva": "C",
         "poang": "0/1/0",
@@ -136488,7 +136528,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>En pump i ett vattenverk är igång i 3 h 40 min men pumpar inte hela tiden. När den pumpar visar flödesmätaren 0,85 L/s. Totalt har 7,50 m³ vatten passerat.</p><p>a) Hur stor andel av tiden har pumpen pumpat, om mätaren visar rätt?<br>b) Enligt driftloggen pumpade den 72 % av tiden. Vilket flöde skulle pumpen då ha haft, för att totalvolymen ska stämma?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid och volym i samma enheter som flödet</p><div class=\"facit-matte\">\\[3\\text{ h }40\\text{ min}=220\\text{ min}=13\\,200\\text{ s}\\]</div><div class=\"facit-matte\">\\[7{,}50\\text{ m}^3=7\\,500\\text{ L}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\text{Aktiv tid}=\\dfrac{\\text{volym}}{\\text{flöde}}\\)</p><div class=\"facit-matte\">\\[\\frac{7\\,500}{0{,}85}\\approx8\\,824\\text{ s}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\text{Andel}=\\dfrac{\\text{aktiv tid}}{\\text{hela tiden}}\\)</p><div class=\"facit-matte\">\\[\\frac{8\\,824}{13\\,200}\\approx0{,}668=66{,}8\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pumpen har pumpat cirka 66,8 % av tiden.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">72 % av hela tiden</p><div class=\"facit-matte\">\\[0{,}72\\cdot13\\,200=9\\,504\\text{ s}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\text{Flöde}=\\dfrac{\\text{volym}}{\\text{aktiv tid}}\\)</p><div class=\"facit-matte\">\\[\\frac{7\\,500}{9\\,504}\\approx0{,}789\\text{ L/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödet skulle vara cirka 0,79 L/s.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid och volym i samma enheter som flödet</p><div class=\"facit-matte\">\\[3\\text{ h }40\\text{ min}=220\\text{ min}=13\\,200\\text{ s}\\]</div><div class=\"facit-matte\">\\[7{,}50\\text{ m}^3=7\\,500\\text{ L}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\text{Aktiv tid}=\\dfrac{\\text{volym}}{\\text{flöde}}\\)</p><div class=\"facit-matte\">\\[\\frac{7\\,500}{0{,}85}\\approx8\\,824\\text{ s}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\text{Andel}=\\dfrac{\\text{aktiv tid}}{\\text{hela tiden}}\\)</p><div class=\"facit-matte\">\\[\\frac{8\\,824}{13\\,200}\\approx0{,}668=66{,}8\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pumpen har pumpat cirka 66,8 % av tiden.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden i sekunder och volymen i liter</p><div class=\"facit-matte\">\\[3\\text{ h }40\\text{ min}=220\\text{ min}=13\\,200\\text{ s}\\]</div><div class=\"facit-matte\">\\[7{,}50\\text{ m}^3=7\\,500\\text{ L}\\]</div></li><li><p class=\"facit-rubrik\">72 % av hela tiden</p><div class=\"facit-matte\">\\[0{,}72\\cdot13\\,200=9\\,504\\text{ s}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\text{Flöde}=\\dfrac{\\text{volym}}{\\text{aktiv tid}}\\)</p><div class=\"facit-matte\">\\[\\frac{7\\,500}{9\\,504}\\approx0{,}789\\text{ L/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödet skulle vara cirka 0,79 L/s.</p></div></div></div></div>",
     "familj": "Mätning och enhetsomvandling",
     "geogebra": false,
     "miniräknare": true,
@@ -136525,7 +136565,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>En pump i ett vattenverk är igång i 3 h 40 min men pumpar inte hela tiden. När den pumpar visar flödesmätaren 0,85 L/s. Totalt har 7,50 m³ vatten passerat.</p><p>Enligt driftloggen pumpade den 72 % av tiden. Vilket flöde skulle pumpen då ha haft, för att totalvolymen ska stämma?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">72 % av hela tiden</p><div class=\"facit-matte\">\\[0{,}72\\cdot13\\,200=9\\,504\\text{ s}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\text{Flöde}=\\dfrac{\\text{volym}}{\\text{aktiv tid}}\\)</p><div class=\"facit-matte\">\\[\\frac{7\\,500}{9\\,504}\\approx0{,}789\\text{ L/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödet skulle vara cirka 0,79 L/s.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden i sekunder och volymen i liter</p><div class=\"facit-matte\">\\[3\\text{ h }40\\text{ min}=220\\text{ min}=13\\,200\\text{ s}\\]</div><div class=\"facit-matte\">\\[7{,}50\\text{ m}^3=7\\,500\\text{ L}\\]</div></li><li><p class=\"facit-rubrik\">72 % av hela tiden</p><div class=\"facit-matte\">\\[0{,}72\\cdot13\\,200=9\\,504\\text{ s}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\text{Flöde}=\\dfrac{\\text{volym}}{\\text{aktiv tid}}\\)</p><div class=\"facit-matte\">\\[\\frac{7\\,500}{9\\,504}\\approx0{,}789\\text{ L/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flödet skulle vara cirka 0,79 L/s.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "ledtrad": "<p>Hur många sekunder är 72 % av hela tiden? Dela volymen med den tiden.</p>",
@@ -138246,7 +138286,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>Ett värmesystem rymmer 300 liter och innehåller 25 % glykol. Halten ska höjas till 40 %. Montören tappar ur \\(x\\) liter av den väl blandade vätskan och fyller på med lika många liter ren glykol. Hur många liter ska tappas ur?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Glykol från början</p><div class=\"facit-matte\">\\[0{,}25\\cdot300=75\\text{ L}\\]</div></li><li><p class=\"facit-rubrik\">När \\(x\\) liter byts ut</p><p>Ut går \\(0{,}25x\\) liter glykol, och in kommer \\(x\\) liter ren glykol.</p><div class=\"facit-matte\">\\[75-0{,}25x+x=75+0{,}75x\\]</div></li><li><p class=\"facit-rubrik\">Målet: 40 % av 300 liter</p><div class=\"facit-matte\">\\[0{,}40\\cdot300=120\\text{ L}\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&75+0{,}75x=120\\\\&0{,}75x=45\\\\&x=60\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Montören ska tappa ur 60 liter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Glykol från början</p><div class=\"facit-matte\">\\[0{,}25\\cdot300=75\\text{ L}\\]</div></li><li><p class=\"facit-rubrik\">När \\(x\\) liter byts ut</p><p>Ut går \\(0{,}25x\\) liter glykol, och in kommer \\(x\\) liter ren glykol.</p><div class=\"facit-matte\">\\[75-0{,}25x+x=75+0{,}75x\\]</div></li><li><p class=\"facit-rubrik\">Målet: 40 % av 300 liter</p><div class=\"facit-matte\">\\[0{,}40\\cdot300=120\\text{ L}\\]</div></li><li><p class=\"facit-rubrik\">Glykolen efter bytet ska vara 120 liter</p><div class=\"facit-matte\">\\[\\begin{aligned}&75+0{,}75x=120\\\\&0{,}75x=45\\\\&x=60\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Montören ska tappa ur 60 liter.</p></div>",
     "familj": "Koncentration, spädning och blandningar",
     "geogebra": false,
     "miniräknare": true,
@@ -138602,7 +138642,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En kund får två offerter på samma badrumsrenovering. Materialet kostar firman \\(M\\) kr, där \\(M\\) ligger mellan 5 000 och 8 000 kr. Arbetet tar \\(t\\) timmar.</p><p>A: 1 200 kr i startavgift + 395 kr/h + \\(M\\)<br>B: 480 kr/h + \\(M\\) med 12 % påslag</p><p>a) Ställ upp en olikhet som visar när A är billigare.<br>b) Hur lång måste arbetstiden vara för att A säkert ska vara billigare, oavsett vad \\(M\\) är?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnad för varje offert</p><div class=\"facit-matte\">\\[A=1\\,200+395t+M\\]</div><div class=\"facit-matte\">\\[B=480t+1{,}12M\\]</div></li><li><p class=\"facit-rubrik\">a) A är billigare när \\(A\\lt B\\)</p><div class=\"facit-matte\">\\[1\\,200+395t+M\\lt480t+1{,}12M\\]</div><div class=\"facit-matte\">\\[1\\,200\\lt85t+0{,}12M\\]</div></li><li><p class=\"facit-rubrik\">b) Det svåraste fallet är det minsta M</p><p>Högerledet blir minst när \\(M=5\\,000\\). Klarar olikheten det fallet, klarar den alla M i intervallet.</p><div class=\"facit-matte\">\\[1\\,200\\lt85t+600\\]</div><div class=\"facit-matte\">\\[t\\gt\\frac{600}{85}\\approx7{,}06\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) A är billigare när \\(1\\,200\\lt85t+0{,}12M\\).  b) Arbetet måste ta mer än cirka 7,1 timmar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnad för varje offert</p><div class=\"facit-matte\">\\[A=1\\,200+395t+M\\]</div><div class=\"facit-matte\">\\[B=480t+1{,}12M\\]</div></li><li><p class=\"facit-rubrik\">a) A är billigare när \\(A\\lt B\\)</p><div class=\"facit-matte\">\\[1\\,200+395t+M\\lt480t+1{,}12M\\]</div><div class=\"facit-matte\">\\[1\\,200\\lt85t+0{,}12M\\]</div></li><li><p class=\"facit-rubrik\">b) Det svåraste fallet är det minsta \\(M\\)</p><p>Högerledet blir minst när \\(M=5\\,000\\). Klarar olikheten det fallet, klarar den alla \\(M\\) i intervallet.</p><div class=\"facit-matte\">\\[1\\,200\\lt85t+600\\]</div><div class=\"facit-matte\">\\[t\\gt\\frac{600}{85}\\approx7{,}06\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) A är billigare när \\(1\\,200\\lt85t+0{,}12M\\).  b) Arbetet måste ta mer än cirka 7,1 timmar.</p></div>",
     "familj": "Moms, rabatt och påslag",
     "geogebra": false,
     "miniräknare": true,
@@ -139582,12 +139622,12 @@ window.BANKMA1 = [
       {
         "txt": "Bordet, eftersom 2 cm är mindre än 10 cm.",
         "ratt": false,
-        "kommentar": "Felet ska jämföras med mätvärdet: 2/80 = 2,5 % och 10/400 = 2,5 %."
+        "kommentar": "Felet ska jämföras med mätvärdet: \\(\\frac{2}{80}=2{,}5\\,\\%\\) och \\(\\frac{10}{400}=2{,}5\\,\\%\\)."
       },
       {
         "txt": "Rummet, eftersom 400 cm är mer än 80 cm.",
         "ratt": false,
-        "kommentar": "Felet ska jämföras med mätvärdet: 2/80 = 2,5 % och 10/400 = 2,5 %."
+        "kommentar": "Felet ska jämföras med mätvärdet: \\(\\frac{2}{80}=2{,}5\\,\\%\\) och \\(\\frac{10}{400}=2{,}5\\,\\%\\)."
       },
       {
         "txt": "De har samma relativa felmarginal, 2,5 %.",
@@ -140853,8 +140893,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En utrustning är godkänd för 3 200 kg och belastas med 2 560 kg. En elev räknar 640/2 560 = 25 % och säger att säkerhetsmarginalen är 25 %. Vilken bedömning är korrekt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ledig kapacitet</p><div class=\"facit-matte\">\\[3\\,200-2\\,560=640\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">Marginalen jämförs med maxkapaciteten</p><div class=\"facit-matte\">\\[\\frac{640}{3\\,200}=0{,}20=20\\,\\%\\]</div><p>Eleven delade med lasten 2 560 kg i stället för med maxkapaciteten 3 200 kg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Eleven använder fel nämnare; marginalen ska jämföras med maxkapaciteten och är 640/3 200 = 20 %.</p></div>",
+    "t": "<p>En utrustning är godkänd för 3 200 kg och belastas med 2 560 kg. En elev räknar \\(\\frac{640}{2\\,560}=25\\,\\%\\) och säger att säkerhetsmarginalen är 25 %. Vilken bedömning är korrekt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ledig kapacitet</p><div class=\"facit-matte\">\\[3\\,200-2\\,560=640\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">Marginalen jämförs med maxkapaciteten</p><div class=\"facit-matte\">\\[\\frac{640}{3\\,200}=0{,}20=20\\,\\%\\]</div><p>Eleven delade med lasten 2 560 kg i stället för med maxkapaciteten 3 200 kg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Eleven använder fel nämnare; marginalen ska jämföras med maxkapaciteten och är \\(\\frac{640}{3\\,200}=20\\,\\%\\).</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "geogebra": false,
     "miniräknare": true,
@@ -140885,7 +140925,7 @@ window.BANKMA1 = [
         "kommentar": "Marginalen jämförs med maxkapaciteten, inte med lasten."
       },
       {
-        "txt": "Eleven använder fel nämnare; marginalen ska jämföras med maxkapaciteten och är 640/3 200 = 20 %.",
+        "txt": "Eleven använder fel nämnare; marginalen ska jämföras med maxkapaciteten och är \\(\\frac{640}{3\\,200}=20\\,\\%\\).",
         "ratt": true
       },
       {
@@ -141338,13 +141378,13 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett recept för 4 portioner kräver 300 g pasta. Hur mycket pasta behövs för 10 portioner?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pasta per portion</p><div class=\"facit-matte\">\\[\\frac{300}{4}=75\\text{ g}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 10 portioner</p><div class=\"facit-matte\">\\[10\\cdot75=750\\text{ g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 750 g pasta.</p></div>",
+    "t": "<p>Ett recept för 4 portioner kräver 320 g pasta. Hur mycket pasta behövs för 7 portioner?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pasta per portion</p><div class=\"facit-matte\">\\[\\frac{320}{4}=80\\text{ g}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 7 portioner</p><div class=\"facit-matte\">\\[7\\cdot80=560\\text{ g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 560 g pasta.</p></div>",
     "familj": "Proportionalitet i praktiska problem",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 750,
+    "rättSvar": 560,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
@@ -141762,8 +141802,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En altan är 3,6 m bred. På en bygglovsritning är den 4,5 cm bred. Ritningens skala är 1:N. Bestäm N.</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En altan ritad ovanifrån, 4,5 cm bred på ritningen.\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"70\" y=\"60\" width=\"280\" height=\"150\" fill=\"#f1e3cb\" stroke=\"#24262b\" stroke-width=\"2.5\"/><path d=\"M70 75 H350 M70 90 H350 M70 105 H350 M70 120 H350 M70 150 H350 M70 165 H350 M70 180 H350 M70 195 H350\" stroke=\"#c9b28a\" stroke-width=\"1\"/><text x=\"210\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">altan, 3,6 m bred</text><line x1=\"70\" y1=\"38\" x2=\"350\" y2=\"38\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">4,5 cm</text><rect x=\"324.0\" y=\"222\" width=\"92\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"370\" y=\"240\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:N</text></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Meter till centimeter</p><div class=\"facit-matte\">\\[3{,}6\\text{ m}=360\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">N är den verkliga längden delad med längden på ritningen</p><div class=\"facit-matte\">\\[N=\\frac{360}{4{,}5}=80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N=80\\), alltså skala 1:80.</p></div>",
+    "t": "<p>En altan är 3,6 m bred. På en bygglovsritning är den 4,5 cm bred. Ritningens skala är \\(1:N\\). Bestäm \\(N\\).</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En altan ritad ovanifrån, 4,5 cm bred på ritningen.\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"70\" y=\"60\" width=\"280\" height=\"150\" fill=\"#f1e3cb\" stroke=\"#24262b\" stroke-width=\"2.5\"/><path d=\"M70 75 H350 M70 90 H350 M70 105 H350 M70 120 H350 M70 150 H350 M70 165 H350 M70 180 H350 M70 195 H350\" stroke=\"#c9b28a\" stroke-width=\"1\"/><text x=\"210\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">altan, 3,6 m bred</text><line x1=\"70\" y1=\"38\" x2=\"350\" y2=\"38\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">4,5 cm</text><rect x=\"324.0\" y=\"222\" width=\"92\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"370\" y=\"240\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:N</text></svg></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Meter till centimeter</p><div class=\"facit-matte\">\\[3{,}6\\text{ m}=360\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">\\(N\\) är den verkliga längden delad med längden på ritningen</p><div class=\"facit-matte\">\\[N=\\frac{360}{4{,}5}=80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N=80\\), alltså skala 1:80.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "geogebra": false,
     "miniräknare": true,
@@ -145418,7 +145458,7 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ohms lag: \\(U=R\\cdot I\\). Beräkna spänningen U i volt när \\(R=46\\) Ω och \\(I=5\\) A.</p>",
+    "t": "<p>Ohms lag: \\(U=R\\cdot I\\). Beräkna spänningen \\(U\\) i volt när \\(R=46\\) Ω och \\(I=5\\) A.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(U=R\\cdot I\\)</p><div class=\"facit-matte\">\\[U=46\\cdot5=230\\text{ V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 230 V</p></div>",
     "familj": "Formler i yrkesarbete",
     "geogebra": false,
@@ -145450,7 +145490,7 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Effekt: \\(P=U\\cdot I\\). Beräkna effekten P i watt när \\(U=230\\) V och \\(I=8\\) A.</p>",
+    "t": "<p>Effekt: \\(P=U\\cdot I\\). Beräkna effekten \\(P\\) i watt när \\(U=230\\) V och \\(I=8\\) A.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekt: \\(P=U\\cdot I\\)</p><div class=\"facit-matte\">\\[P=230\\cdot8=1\\,840\\text{ W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 840 W</p></div>",
     "familj": "Formler i yrkesarbete",
     "geogebra": false,
@@ -145483,7 +145523,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Medelhastighet: \\(v=\\frac{s}{t}\\). En lastbil kör 270 km på 3,6 h. Beräkna medelhastigheten i km/h.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelhastighet: \\(v=s/t\\)</p><div class=\"facit-matte\">\\[v=\\frac{270}{3{,}6}=75\\text{ km/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75 km/h</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelhastighet: \\(v=\\dfrac{s}{t}\\)</p><div class=\"facit-matte\">\\[v=\\frac{270}{3{,}6}=75\\text{ km/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75 km/h</p></div>",
     "familj": "Formler i yrkesarbete",
     "geogebra": false,
     "miniräknare": true,
@@ -145547,7 +145587,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ohms lag: \\(I=\\frac{U}{R}\\). Beräkna strömmen när \\(U=12\\) V och \\(R=4{,}8\\) Ω.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(I=U/R\\)</p><div class=\"facit-matte\">\\[I=\\frac{12}{4{,}8}=2{,}5\\text{ A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5 A</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: \\(I=\\dfrac{U}{R}\\)</p><div class=\"facit-matte\">\\[I=\\frac{12}{4{,}8}=2{,}5\\text{ A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5 A</p></div>",
     "familj": "Formler i yrkesarbete",
     "geogebra": false,
     "miniräknare": true,
@@ -146812,8 +146852,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>Blandning A har förhållandet koncentrat : vatten = 2:7. Blandning B har förhållandet 3:11. Vilken blandning har störst andel koncentrat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel koncentrat i A: 2 av 9 delar</p><div class=\"facit-matte\">\\[\\frac{2}{2+7}=\\frac29\\approx22{,}2\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Andel koncentrat i B: 3 av 14 delar</p><div class=\"facit-matte\">\\[\\frac{3}{3+11}=\\frac3{14}\\approx21{,}4\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Blandning A</p></div>",
+    "t": "<p>Blandning A har förhållandet koncentrat : vatten = 2:5. Blandning B har förhållandet 3:7. Vilken blandning har störst andel koncentrat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel koncentrat i A: 2 av 7 delar</p><div class=\"facit-matte\">\\[\\frac{2}{2+5}=\\frac27\\approx28{,}6\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Andel koncentrat i B: 3 av 10 delar</p><div class=\"facit-matte\">\\[\\frac{3}{3+7}=\\frac3{10}=30\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Blandning B</p></div>",
     "familj": "Tolka och skala förhållanden",
     "geogebra": false,
     "miniräknare": true,
@@ -146838,12 +146878,12 @@ window.BANKMA1 = [
     "alternativ": [
       {
         "txt": "Blandning A",
-        "ratt": true
+        "ratt": false,
+        "kommentar": "A har andelen \\(\\frac{2}{7}\\approx29\\,\\%\\), och B har andelen \\(\\frac{3}{10}=30\\,\\%\\)."
       },
       {
         "txt": "Blandning B",
-        "ratt": false,
-        "kommentar": "A har andelen 2/9 ≈ 22 %, och B har andelen 3/14 ≈ 21 %."
+        "ratt": true
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -147121,7 +147161,7 @@ window.BANKMA1 = [
       {
         "txt": "\\((x,\\,y)=(2,\\,7)\\), (4,13), (7,22)",
         "ratt": false,
-        "kommentar": "Kvoten \\(y/x\\) är inte konstant: 7/2 = 3,5 men 13/4 = 3,25."
+        "kommentar": "Kvoten \\(\\dfrac{y}{x}\\) är inte konstant: \\(\\frac{7}{2}=3{,}5\\) men \\(\\frac{13}{4}=3{,}25\\)."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -147265,7 +147305,7 @@ window.BANKMA1 = [
       {
         "txt": "Butik A",
         "ratt": false,
-        "kommentar": "A kostar 84/3,5 = 24 kr/kg och B kostar 115/5 = 23 kr/kg."
+        "kommentar": "A kostar \\(\\frac{84}{3{,}5}=24\\) kr/kg och B kostar \\(\\frac{115}{5}=23\\) kr/kg."
       },
       {
         "txt": "Butik B",
@@ -148208,7 +148248,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/0/1",
     "t": "<p>Du ska sätta in exakt ett par parenteser runt två eller fler av talen i uttrycket</p><p>\\[24\\div4\\cdot2+1\\cdot3\\]</p><p>Hur många olika värden kan uttrycket få?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värdet utan parentes</p><div class=\"facit-matte\">\\[24\\div4\\cdot2+1\\cdot3=12+3=15\\]</div></li><li><p class=\"facit-rubrik\">Parenteser som ändrar värdet</p><div class=\"facit-matte\">\\[24\\div(4\\cdot2)+1\\cdot3=6\\]</div><div class=\"facit-matte\">\\[24\\div(4\\cdot2+1)\\cdot3=8\\]</div><div class=\"facit-matte\">\\[24\\div(4\\cdot2+1\\cdot3)=\\tfrac{24}{11}\\]</div><div class=\"facit-matte\">\\[(24\\div4\\cdot2+1)\\cdot3=39\\]</div><div class=\"facit-matte\">\\[24\\div4\\cdot(2+1\\cdot3)=30\\]</div><div class=\"facit-matte\">\\[24\\div4\\cdot(2+1)\\cdot3=54\\]</div></li><li><p class=\"facit-rubrik\">Övriga placeringar ger 15</p><p>Parenteser runt 24 ÷ 4, runt 24 ÷ 4 · 2 eller runt 1 · 3 ändrar inte räkneordningen.</p></li><li><p class=\"facit-rubrik\">Räkna de olika värdena</p><p>Värdena är 24/11, 6, 8, 15, 30, 39 och 54.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 olika värden.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värdet utan parentes</p><div class=\"facit-matte\">\\[24\\div4\\cdot2+1\\cdot3=12+3=15\\]</div></li><li><p class=\"facit-rubrik\">Parenteser som ändrar värdet</p><div class=\"facit-matte\">\\[24\\div(4\\cdot2)+1\\cdot3=6\\]</div><div class=\"facit-matte\">\\[24\\div(4\\cdot2+1)\\cdot3=8\\]</div><div class=\"facit-matte\">\\[24\\div(4\\cdot2+1\\cdot3)=\\tfrac{24}{11}\\]</div><div class=\"facit-matte\">\\[(24\\div4\\cdot2+1)\\cdot3=39\\]</div><div class=\"facit-matte\">\\[24\\div4\\cdot(2+1\\cdot3)=30\\]</div><div class=\"facit-matte\">\\[24\\div4\\cdot(2+1)\\cdot3=54\\]</div></li><li><p class=\"facit-rubrik\">Övriga placeringar ger 15</p><p>Parenteser runt 24 ÷ 4, runt 24 ÷ 4 · 2 eller runt 1 · 3 ändrar inte räkneordningen.</p></li><li><p class=\"facit-rubrik\">Räkna de olika värdena</p><p>Värdena är \\(\\frac{24}{11}\\), 6, 8, 15, 30, 39 och 54.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 olika värden.</p></div>",
     "familj": "Parenteser och räknetecken",
     "geogebra": false,
     "miniräknare": false,
@@ -149465,7 +149505,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En vara kostar 38,60 kr. Vid kontant betalning avrundas priset till hela kronor. Hur mycket betalar du?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,60 kr är mer än en halv krona, så det blir 39 kr</p><p>0,60 kr är mer än en halv krona.</p><div class=\"facit-matte\">\\[38{,}\\underline{6}0\\approx39\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 39 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,60 kr är mer än en halv krona, så det blir 39 kr</p><div class=\"facit-matte\">\\[38{,}\\underline{6}0\\approx39\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 39 kr</p></div>",
     "familj": "Avrundning i vardagen",
     "geogebra": false,
     "miniräknare": false,
@@ -150188,12 +150228,12 @@ window.BANKMA1 = [
       {
         "txt": "6",
         "ratt": false,
-        "kommentar": "Det är hundra gånger för litet. Överslaget blir 600 / 1 = 600."
+        "kommentar": "Det är hundra gånger för litet. Överslaget blir \\(\\frac{600}{1}=600\\)."
       },
       {
         "txt": "60",
         "ratt": false,
-        "kommentar": "Det är tio gånger för litet. Överslaget blir 600 / 1 = 600."
+        "kommentar": "Det är tio gånger för litet. Överslaget blir \\(\\frac{600}{1}=600\\)."
       },
       {
         "txt": "600",
@@ -150243,12 +150283,12 @@ window.BANKMA1 = [
       {
         "txt": "700 dagar",
         "ratt": false,
-        "kommentar": "Det är hundra gånger för stort. Överslaget blir 35 000 / 5 000 = 7."
+        "kommentar": "Det är hundra gånger för stort. Överslaget blir \\(\\frac{35\\,000}{5\\,000}=7\\)."
       },
       {
         "txt": "70 dagar",
         "ratt": false,
-        "kommentar": "Det är tio gånger för stort. Överslaget blir 35 000 / 5 000 = 7."
+        "kommentar": "Det är tio gånger för stort. Överslaget blir \\(\\frac{35\\,000}{5\\,000}=7\\)."
       },
       {
         "txt": "7 dagar",
@@ -150521,7 +150561,7 @@ window.BANKMA1 = [
       {
         "txt": "\\(8\\div0{,}4=2\\)",
         "ratt": false,
-        "kommentar": "8 / 0,4 = 20, inte 2. Den som delar med ett tal mindre än 1 får ett större svar."
+        "kommentar": "\\(\\frac{8}{0{,}4}=20\\), inte 2. Den som delar med ett tal mindre än 1 får ett större svar."
       },
       {
         "txt": "\\(8\\div0{,}4=20\\)",
@@ -150530,7 +150570,7 @@ window.BANKMA1 = [
       {
         "txt": "\\(7\\div0{,}3\\approx2\\)",
         "ratt": false,
-        "kommentar": "7 / 0,3 är ungefär 23, inte 2. Dessutom är 8 / 0,4 ett bättre överslag."
+        "kommentar": "\\(\\frac{7}{0{,}3}\\) är ungefär 23, inte 2. Dessutom är \\(\\frac{8}{0{,}4}\\) ett bättre överslag."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -150991,60 +151031,60 @@ window.BANKMA1 = [
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
-  "id": "0.941",
-  "kap": 0,
-  "omr": "brakform",
-  "kurs": [
-    "1a",
-    "1b",
-    "1c"
-  ],
-  "niva": "E",
-  "poang": "1/0/0",
-  "t": "<p>Vilket av talen är störst?</p>",
-  "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken som decimaltal: \\(\\frac ab=a\\div b\\)</p><p>Det går att jämföra när alla tal är skrivna i samma form.</p><div class=\"facit-matte\">\\[\\begin{aligned}\\frac58&=0{,}625\\\\[0.6em]\\frac23&=0{,}666\\ldots\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ordna talen efter storlek</p><p>Jämför först tiondelarna och sedan hundradelarna.</p><div class=\"facit-matte\">\\[0{,}600\\lt0{,}625\\lt0{,}650\\lt0{,}666\\ldots\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac23\\).</p></div>",
-  "familj": "Jämföra och ordna bråk",
-  "geogebra": false,
-  "miniräknare": false,
-  "svarstyp": "alternativ",
-  "rättSvar": null,
-  "tolerans": null,
-  "självrättning": true,
-  "formaga": [
-    "begrepp"
-  ],
-  "ledtrad": "<p>Vad blir varje tal i decimalform?</p>",
-  "traningsniva": 2,
-  "arbetsinsats": 1,
-  "spel": true,
-  "omrTidigare": "brakrakning",
-  "familjTidigare": [
-    "Jämföra bråk"
-  ],
-  "alternativ": [
-    {
-      "txt": "\\(\\frac58\\)",
-      "ratt": false,
-      "kommentar": "5/8 = 0,625 är mindre än 2/3 = 0,666…"
-    },
-    {
-      "txt": "0,6",
-      "ratt": false,
-      "kommentar": "0,6 är mindre än 2/3 = 0,666…"
-    },
-    {
-      "txt": "0,65",
-      "ratt": false,
-      "kommentar": "0,65 är mindre än 2/3 = 0,666…"
-    },
-    {
-      "txt": "\\(\\frac23\\)",
-      "ratt": true,
-      "kommentar": "2/3 = 0,666… är störst."
-    }
-  ]
-},
+    "id": "0.941",
+    "kap": 0,
+    "omr": "brakform",
+    "kurs": [
+      "1a",
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket av talen är störst?</p>",
+    "visaAlternativ": true,
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken som decimaltal: \\(\\frac ab=a\\div b\\)</p><p>Det går att jämföra när alla tal är skrivna i samma form.</p><div class=\"facit-matte\">\\[\\begin{aligned}\\frac58&=0{,}625\\\\[0.6em]\\frac23&=0{,}666\\ldots\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ordna talen efter storlek</p><p>Jämför först tiondelarna och sedan hundradelarna.</p><div class=\"facit-matte\">\\[0{,}600\\lt0{,}625\\lt0{,}650\\lt0{,}666\\ldots\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac23\\).</p></div>",
+    "familj": "Jämföra och ordna bråk",
+    "geogebra": false,
+    "miniräknare": false,
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": true,
+    "formaga": [
+      "begrepp"
+    ],
+    "ledtrad": "<p>Vad blir varje tal i decimalform?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "spel": true,
+    "omrTidigare": "brakrakning",
+    "familjTidigare": [
+      "Jämföra bråk"
+    ],
+    "alternativ": [
+      {
+        "txt": "\\(\\frac58\\)",
+        "ratt": false,
+        "kommentar": "\\(\\frac{5}{8}=0{,}625\\) är mindre än \\(\\frac{2}{3}=0{,}666\\ldots\\)"
+      },
+      {
+        "txt": "0,6",
+        "ratt": false,
+        "kommentar": "0,6 är mindre än \\(\\frac{2}{3}=0{,}666\\ldots\\)"
+      },
+      {
+        "txt": "0,65",
+        "ratt": false,
+        "kommentar": "0,65 är mindre än \\(\\frac{2}{3}=0{,}666\\ldots\\)"
+      },
+      {
+        "txt": "\\(\\frac23\\)",
+        "ratt": true,
+        "kommentar": "\\(\\frac{2}{3}=0{,}666\\ldots\\) är störst."
+      }
+    ]
+  },
   {
     "id": "0.942",
     "kap": 0,
@@ -151823,12 +151863,12 @@ window.BANKMA1 = [
       {
         "txt": "Lag B",
         "ratt": false,
-        "kommentar": "A vann 17/25 = 68 % och B vann 20/30 ≈ 67 %."
+        "kommentar": "A vann \\(\\frac{17}{25}=68\\,\\%\\) och B vann \\(\\frac{20}{30}\\approx67\\,\\%\\)."
       },
       {
         "txt": "Andelarna är lika stora",
         "ratt": false,
-        "kommentar": "A vann 17/25 = 68 % och B vann 20/30 ≈ 67 %."
+        "kommentar": "A vann \\(\\frac{17}{25}=68\\,\\%\\) och B vann \\(\\frac{20}{30}\\approx67\\,\\%\\)."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -152014,13 +152054,13 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Betong blandas av cement, sand och grus i förhållandet 1 : 2 : 3. Hur många kilogram sand finns i 90 kg torr betongblandning?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 1:2:3 har 6 delar</p><div class=\"facit-matte\">\\[1+2+3=6\\]</div></li><li><p class=\"facit-rubrik\">En del av 90 kg</p><div class=\"facit-matte\">\\[90\\div6=15\\,\\text{kg}\\]</div></li><li><p class=\"facit-rubrik\">Sanden är 2 delar</p><div class=\"facit-matte\">\\[2\\cdot15=30\\,\\text{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 kg</p></div>",
+    "t": "<p>Betong blandas av cement, sand och grus i förhållandet 1 : 3 : 4. Hur många kilogram sand finns i 120 kg torr betongblandning?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 1:3:4 har 8 delar</p><div class=\"facit-matte\">\\[1+3+4=8\\]</div></li><li><p class=\"facit-rubrik\">En del av 120 kg</p><div class=\"facit-matte\">\\[120\\div8=15\\,\\text{kg}\\]</div></li><li><p class=\"facit-rubrik\">Sanden är 3 delar</p><div class=\"facit-matte\">\\[3\\cdot15=45\\,\\text{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45 kg</p></div>",
     "familj": "Dela i ett givet förhållande",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 30,
+    "rättSvar": 45,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
@@ -153832,12 +153872,12 @@ window.BANKMA1 = [
       {
         "txt": "i klassrådet",
         "ratt": false,
-        "kommentar": "Elevrådet: 7/12 ≈ 58 %. Klassrådet: 10/18 ≈ 56 %."
+        "kommentar": "Elevrådet: \\(\\frac{7}{12}\\approx58\\,\\%\\). Klassrådet: \\(\\frac{10}{18}\\approx56\\,\\%\\)."
       },
       {
         "txt": "Andelarna är lika stora.",
         "ratt": false,
-        "kommentar": "Elevrådet: 7/12 ≈ 58 %. Klassrådet: 10/18 ≈ 56 %."
+        "kommentar": "Elevrådet: \\(\\frac{7}{12}\\approx58\\,\\%\\). Klassrådet: \\(\\frac{10}{18}\\approx56\\,\\%\\)."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -154370,17 +154410,17 @@ window.BANKMA1 = [
       {
         "txt": "(1, 4), (2, 7), (3, 10)",
         "ratt": false,
-        "kommentar": "Kvoten \\(y/x\\) är inte konstant: 4/1 = 4 men 7/2 = 3,5."
+        "kommentar": "Kvoten \\(\\dfrac{y}{x}\\) är inte konstant: \\(\\frac{4}{1}=4\\) men \\(\\frac{7}{2}=3{,}5\\)."
       },
       {
         "txt": "(2, 5), (4, 9), (6, 13)",
         "ratt": false,
-        "kommentar": "Kvoten \\(y/x\\) är inte konstant: 5/2 = 2,5 men 9/4 = 2,25."
+        "kommentar": "Kvoten \\(\\dfrac{y}{x}\\) är inte konstant: \\(\\frac{5}{2}=2{,}5\\) men \\(\\frac{9}{4}=2{,}25\\)."
       },
       {
         "txt": "(1, 2), (3, 9), (4, 16)",
         "ratt": false,
-        "kommentar": "Kvoten \\(y/x\\) är inte konstant: 2/1 = 2 men 9/3 = 3."
+        "kommentar": "Kvoten \\(\\dfrac{y}{x}\\) är inte konstant: \\(\\frac{2}{1}=2\\) men \\(\\frac{9}{3}=3\\)."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -154619,7 +154659,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/0/1",
     "t": "<p>Hur många av bråken \\(\\frac12,\\ \\frac13,\\ \\frac14,\\ \\ldots,\\ \\frac1{20}\\) blir ett decimaltal med ändligt många decimaler (som \\(\\frac14=0{,}25\\), men inte som \\(\\frac13=0{,}333\\ldots\\))?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ändligt många decimaler när nämnaren kan förlängas till 10, 100, 1 000 …</p><p>Till exempel är \\(\\frac14=\\frac{25}{100}=0{,}25\\).</p></li><li><p class=\"facit-rubrik\">Det går bara när nämnaren har primfaktorerna 2 och 5 och inga andra</p><p>10 = 2 · 5, så nämnaren måste gå jämnt upp i någon tiopotens.</p></li><li><p class=\"facit-rubrik\">Bland 2–20 gäller det 2, 4, 5, 8, 10, 16 och 20</p><p>Till exempel har 6 = 2 · 3 och 12 = 2² · 3 primfaktorn 3, så \\(\\frac16\\) och \\(\\frac1{12}\\) får oändligt många decimaler.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ändligt många decimaler när nämnaren kan förlängas till 10, 100, 1 000 …</p><p>Till exempel är</p><div class=\"facit-matte\">\\[\\frac14=\\frac{25}{100}=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Det går bara när nämnaren har primfaktorerna 2 och 5 och inga andra</p><p>10 = 2 · 5, så nämnaren måste gå jämnt upp i någon tiopotens.</p></li><li><p class=\"facit-rubrik\">Bland 2–20 gäller det 2, 4, 5, 8, 10, 16 och 20</p><p>Till exempel har 6 = 2 · 3 och 12 = 2² · 3 primfaktorn 3, så \\(\\frac16\\) och \\(\\frac1{12}\\) får oändligt många decimaler.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
     "familj": "Bråkform, blandad form och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -155388,7 +155428,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Beräkna \\(48\\cdot25\\) i huvudet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">25 är en fjärdedel av 100</p><p>Att multiplicera med 25 är samma sak som att dela med 4 och multiplicera med 100.</p></li><li><p class=\"facit-rubrik\">Räkna</p><div class=\"facit-matte\">\\[48\\cdot25=\\frac{48}{4}\\cdot100=12\\cdot100=1\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1200</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">25 är en fjärdedel av 100</p><p>Att multiplicera med 25 är samma sak som att dela med 4 och multiplicera med 100.</p></li><li><p class=\"facit-rubrik\">Dela 48 med 4 först</p><div class=\"facit-matte\">\\[48\\cdot25=\\frac{48}{4}\\cdot100=12\\cdot100=1\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1200</p></div>",
     "familj": "Räknelagar och uttryck i vardagen",
     "geogebra": false,
     "miniräknare": false,
@@ -159598,8 +159638,8 @@ window.BANKMA1 = [
   ],
   "niva": "C",
   "poang": "0/2/0",
-  "t": "<p>Första dagen målas \\(\\frac{2}{5}\\) av ett trapphus. Andra dagen målas \\(\\frac{1}{3}\\) av det som då är kvar. Hur stor del av trapphuset är fortfarande omålad?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar efter första dagen</p><div class=\"facit-matte\">\\[1-\\frac25=\\frac35\\]</div></li><li><p class=\"facit-rubrik\">Andra dagen målas en del av det som var kvar</p><div class=\"facit-matte\">\\[\\frac13\\cdot\\frac35=\\frac15\\]</div></li><li><p class=\"facit-rubrik\">Det som fortfarande är omålat</p><div class=\"facit-matte\">\\[\\frac35-\\frac15=\\frac25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac25\\) av trapphuset.</p></div>",
+  "t": "<p>Första dagen målas \\(\\frac{3}{8}\\) av ett trapphus. Andra dagen målas \\(\\frac{2}{5}\\) av det som då är kvar. Hur stor del av trapphuset är fortfarande omålad?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvar efter första dagen</p><div class=\"facit-matte\">\\[1-\\frac38=\\frac58\\]</div></li><li><p class=\"facit-rubrik\">Andra dagen målas en del av det som var kvar</p><div class=\"facit-matte\">\\[\\frac25\\cdot\\frac58=\\frac{10}{40}=\\frac14\\]</div></li><li><p class=\"facit-rubrik\">Det som fortfarande är omålat</p><div class=\"facit-matte\">\\[\\frac58-\\frac14=\\frac58-\\frac28=\\frac38\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac38\\) av trapphuset.</p></div>",
   "familj": "Beräkningar med bråk",
   "formaga": [
     "problemlösning",
@@ -159608,11 +159648,11 @@ window.BANKMA1 = [
   "miniräknare": true,
   "geogebra": false,
   "svarstyp": "numeriskt",
-  "rättSvar": "2/5",
+  "rättSvar": "3/8",
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "forkortat_brak",
-  "ledtrad": "<p>Hur stor del av hela trapphuset är omålad efter första dagen? Vad är en tredjedel av den delen?</p>",
+  "ledtrad": "<p>Hur stor del av hela trapphuset är omålad efter första dagen? Vad är två femtedelar av den delen?</p>",
   "traningsniva": 3,
   "arbetsinsats": 2,
   "spel": true,
@@ -161069,7 +161109,7 @@ window.BANKMA1 = [
   "geogebra": false,
   "miniräknare": false,
   "t": "<p>Förenkla \\(0{,}2(15n+40)\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(0{,}2\\) är en femtedel: dela båda termerna med 5</p><div class=\"facit-matte\">\\[0{,}2\\cdot15n+0{,}2\\cdot40\\]</div></li><li><p class=\"facit-rubrik\">\\(15n/5\\) och \\(40/5\\)</p><div class=\"facit-matte\">\\[=3n+8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3n+8\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(0{,}2\\) är en femtedel: dela båda termerna med 5</p><div class=\"facit-matte\">\\[0{,}2\\cdot15n+0{,}2\\cdot40\\]</div></li><li><p class=\"facit-rubrik\">\\(\\dfrac{15n}{5}\\) och \\(\\dfrac{40}{5}\\)</p><div class=\"facit-matte\">\\[=3n+8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3n+8\\)</p></div>",
   "ledtrad": "<p>Vad blir \\(0{,}2\\cdot15n\\) och \\(0{,}2\\cdot40\\)?</p>",
   "niva": "E",
   "poang": "1/0/0",
@@ -161350,7 +161390,7 @@ window.BANKMA1 = [
   "geogebra": false,
   "miniräknare": false,
   "t": "<p>Uttrycken \\(A=5(2c+3)\\) och \\(B=2(5c-1)\\) är givna.</p><p>Visa att \\(A\\) alltid är lika mycket större än \\(B\\), oavsett värdet på \\(c\\). Hur mycket större är \\(A\\)?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in i A och B</p><div class=\"facit-matte\">\\[A=10c+15\\]</div><div class=\"facit-matte\">\\[B=10c-2\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera hela B</p><div class=\"facit-matte\">\\[A-B=(10c+15)-(10c-2)\\]</div><div class=\"facit-matte\">\\[=10c+15-10c+2=17\\]</div></li><li><p class=\"facit-rubrik\">\\(c\\)-termerna tar ut varandra</p><p>Skillnaden är 17 vilket värde \\(c\\) än har.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in i \\(A\\) och \\(B\\)</p><div class=\"facit-matte\">\\[A=10c+15\\]</div><div class=\"facit-matte\">\\[B=10c-2\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera hela \\(B\\)</p><div class=\"facit-matte\">\\[A-B=(10c+15)-(10c-2)\\]</div><div class=\"facit-matte\">\\[=10c+15-10c+2=17\\]</div></li><li><p class=\"facit-rubrik\">\\(c\\)-termerna tar ut varandra</p><p>Skillnaden är 17 vilket värde \\(c\\) än har.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17</p></div>",
   "ledtrad": "<p>Hur skriver du \\(A\\) och \\(B\\) utan parenteser? Vad blir \\(A-B\\)?</p>",
   "niva": "C",
   "poang": "0/1/0",
@@ -161474,7 +161514,7 @@ window.BANKMA1 = [
   "geogebra": false,
   "miniräknare": false,
   "t": "<p>Det gäller att \\(A=2(x+5)\\) och \\(B=3(x-1)\\). Bestäm ett förenklat uttryck \\(C\\) så att \\(A+B+C=0\\) för alla \\(x\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 och 3 och lägg ihop A och B</p><div class=\"facit-matte\">\\[A+B=2x+10+3x-3\\]</div><div class=\"facit-matte\">\\[=5x+7\\]</div></li><li><p class=\"facit-rubrik\">C ska ta ut summan</p><div class=\"facit-matte\">\\[C=-(5x+7)=-5x-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C=-5x-7\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 2 och 3 och lägg ihop \\(A\\) och \\(B\\)</p><div class=\"facit-matte\">\\[A+B=2x+10+3x-3\\]</div><div class=\"facit-matte\">\\[=5x+7\\]</div></li><li><p class=\"facit-rubrik\">\\(C\\) ska ta ut summan</p><div class=\"facit-matte\">\\[C=-(5x+7)=-5x-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C=-5x-7\\)</p></div>",
   "ledtrad": "<p>Förenkla \\(A+B\\). Vilket uttryck ger 0 när det läggs till summan?</p>",
   "niva": "C",
   "poang": "0/1/0",
@@ -161968,7 +162008,7 @@ window.BANKMA1 = [
     {
       "txt": "Inget steg är fel",
       "ratt": false,
-      "kommentar": "Kontrollera: \\(x=14/3\\) ger 3(14/3 − 2) = 8, inte 12."
+      "kommentar": "Kontrollera: \\(x=\\dfrac{14}{3}\\) ger \\(3\\left(\\frac{14}{3}-2\\right)=8\\), inte 12."
     }
   ],
   "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -163433,7 +163473,7 @@ window.BANKMA1 = [
     {
       "txt": "Steg 3",
       "ratt": false,
-      "kommentar": "12/8 = 1,5 är rätt räknat."
+      "kommentar": "\\(\\frac{12}{8}=1{,}5\\) är rätt räknat."
     },
     {
       "txt": "Inget steg är fel",
@@ -164980,9 +165020,9 @@ window.BANKMA1 = [
       "kommentar": "Lova har dividerat med 4 i stället."
     },
     {
-      "txt": "Inget, \\(x=3/4\\) är rätt.",
+      "txt": "Inget, \\(x=\\dfrac{3}{4}\\) är rätt.",
       "ratt": false,
-      "kommentar": "Kontrollera: (3/4)/4 = 3/16, inte 3."
+      "kommentar": "Kontrollera: \\(\\frac{3}{4}\\div4=\\frac{3}{16}\\), inte 3."
     },
     {
       "txt": "Lova skulle ha subtraherat 4. Rätt svar är \\(x=-1\\).",
@@ -165103,7 +165143,7 @@ window.BANKMA1 = [
       "kommentar": "Det är att subtrahera 2."
     },
     {
-      "txt": "\\(x/0{,}5\\)",
+      "txt": "\\(\\dfrac{x}{0{,}5}\\)",
       "ratt": false,
       "kommentar": "Att dela med 0,5 ger dubbla \\(x\\)."
     }
@@ -165122,7 +165162,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "tänk på ett tal",
   "t": "<p>Lisa tänker på ett tal, multiplicerar det med 3 och adderar 5. Då får Lisa 26.</p><p>Vilket tal tänkte Lisa på?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv Lisas räkning som en ekvation</p><p>Kalla talet \\(x\\).</p><div class=\"facit-matte\">\\[3x+5=26\\]</div></li><li><p class=\"facit-rubrik\">Gör additionen baklänges: subtrahera 5</p><div class=\"facit-matte\">\\[3x=21\\]</div></li><li><p class=\"facit-rubrik\">Gör multiplikationen baklänges: dela med 3</p><div class=\"facit-matte\">\\[x=7\\]</div><p>Kontroll: \\(3\\cdot7+5=21+5=26\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv Lisas räkning som en ekvation</p><p>Kalla talet \\(x\\).</p><div class=\"facit-matte\">\\[3x+5=26\\]</div></li><li><p class=\"facit-rubrik\">Gör additionen baklänges: subtrahera 5</p><div class=\"facit-matte\">\\[3x=21\\]</div></li><li><p class=\"facit-rubrik\">Gör multiplikationen baklänges: dela med 3</p><div class=\"facit-matte\">\\[x=7\\]</div><p>Kontroll:</p><div class=\"facit-matte\">\\[3\\cdot7+5=21+5=26\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
   "familj": "Ställa upp och lösa ekvationer",
   "formaga": [
     "procedur"
@@ -165237,7 +165277,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "taxiresa",
   "t": "<p>En taxiresa kostar 45 kr i startavgift och 12 kr per kilometer. En resa kostade 189 kr.</p><p>Hur lång var resan?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startavgift plus 12 kr per kilometer</p><p>Kalla sträckan \\(x\\) km.</p><div class=\"facit-matte\">\\[45+12x=189\\]</div></li><li><p class=\"facit-rubrik\">Dra bort startavgiften</p><div class=\"facit-matte\">\\[12x=144\\]</div></li><li><p class=\"facit-rubrik\">Dela med kilometerpriset</p><div class=\"facit-matte\">\\[x=12\\]</div><p>Kontroll: \\(45+12\\cdot12=45+144=189\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 km.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startavgift plus 12 kr per kilometer</p><p>Kalla sträckan \\(x\\) km.</p><div class=\"facit-matte\">\\[45+12x=189\\]</div></li><li><p class=\"facit-rubrik\">Dra bort startavgiften</p><div class=\"facit-matte\">\\[12x=144\\]</div></li><li><p class=\"facit-rubrik\">Dela med kilometerpriset</p><div class=\"facit-matte\">\\[x=12\\]</div><p>Kontroll:</p><div class=\"facit-matte\">\\[45+12\\cdot12=45+144=189\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 km.</p></div>",
   "familj": "Ställa upp och lösa ekvationer",
   "formaga": [
     "modellering",
@@ -165465,7 +165505,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "timlön och bonus",
   "t": "<p>Amir har 130 kr i timmen och fick dessutom 200 kr i bonus. Totalt tjänade Amir 2 280 kr.</p><p>Hur många timmar arbetade Amir?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Timlön gånger timmar plus bonus</p><p>Kalla antalet timmar \\(x\\).</p><div class=\"facit-matte\">\\[130x+200=2\\,280\\]</div></li><li><p class=\"facit-rubrik\">Dra bort bonusen</p><div class=\"facit-matte\">\\[130x=2\\,080\\]</div></li><li><p class=\"facit-rubrik\">Dela med timlönen</p><div class=\"facit-matte\">\\[x=16\\]</div><p>Kontroll: \\(130\\cdot16+200=2\\,080+200=2\\,280\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 timmar.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Timlön gånger timmar plus bonus</p><p>Kalla antalet timmar \\(x\\).</p><div class=\"facit-matte\">\\[130x+200=2\\,280\\]</div></li><li><p class=\"facit-rubrik\">Dra bort bonusen</p><div class=\"facit-matte\">\\[130x=2\\,080\\]</div></li><li><p class=\"facit-rubrik\">Dela med timlönen</p><div class=\"facit-matte\">\\[x=16\\]</div><p>Kontroll:</p><div class=\"facit-matte\">\\[\\begin{aligned}130\\cdot16+200&=2\\,080+200\\\\&=2\\,280\\ \\text{kr}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 timmar.</p></div>",
   "familj": "Ställa upp och lösa ekvationer",
   "formaga": [
     "modellering",
@@ -169487,22 +169527,22 @@ window.BANKMA1 = [
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "5/8 vid röd efter röd",
+        "txt": "\\(\\frac{5}{8}\\) vid röd efter röd",
         "ratt": true,
-        "kommentar": "Den ska vara 4/7."
+        "kommentar": "Den ska vara \\(\\frac{4}{7}\\)."
       },
       {
-        "txt": "3/7 vid blå efter röd",
+        "txt": "\\(\\frac{3}{7}\\) vid blå efter röd",
         "ratt": false,
-        "kommentar": "Efter en röd finns 3 blå av 7 kvar, så 3/7 stämmer."
+        "kommentar": "Efter en röd finns 3 blå av 7 kvar, så \\(\\frac{3}{7}\\) stämmer."
       },
       {
-        "txt": "5/7 vid röd efter blå",
+        "txt": "\\(\\frac{5}{7}\\) vid röd efter blå",
         "ratt": false,
         "kommentar": "Efter en blå finns 5 röda av 7 kvar."
       },
       {
-        "txt": "3/8 vid blå i första dragningen",
+        "txt": "\\(\\frac{3}{8}\\) vid blå i första dragningen",
         "ratt": false,
         "kommentar": "3 av 8 kulor är blå."
       }
@@ -169706,7 +169746,7 @@ window.BANKMA1 = [
       {
         "txt": "Hur stor är sannolikheten att få en röd och en blå?",
         "ratt": false,
-        "kommentar": "Då används grenarna 4/6 och 3/6."
+        "kommentar": "Då används grenarna \\(\\frac{4}{6}\\) och \\(\\frac{3}{6}\\)."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -170532,13 +170572,13 @@ window.BANKMA1 = [
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "5/8",
+        "txt": "\\(\\frac{5}{8}\\)",
         "ratt": true
       },
       {
-        "txt": "3/5",
+        "txt": "\\(\\frac{3}{5}\\)",
         "ratt": false,
-        "kommentar": "Gör om till fyrtiondelar: 24/40 mot 25/40."
+        "kommentar": "Gör om till fyrtiondelar: \\(\\frac{24}{40}\\) mot \\(\\frac{25}{40}\\)."
       },
       {
         "txt": "De är lika stora",
@@ -170642,17 +170682,17 @@ window.BANKMA1 = [
       {
         "txt": "D",
         "ratt": false,
-        "kommentar": "D är 9/12 = 3/4."
+        "kommentar": "D är \\(\\frac{9}{12}=\\frac{3}{4}\\)."
       },
       {
         "txt": "B",
         "ratt": false,
-        "kommentar": "B är 6/12 = 1/2."
+        "kommentar": "B är \\(\\frac{6}{12}=\\frac{1}{2}\\)."
       },
       {
         "txt": "A",
         "ratt": false,
-        "kommentar": "A är 3/12 = 1/4."
+        "kommentar": "A är \\(\\frac{3}{12}=\\frac{1}{4}\\)."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -171399,12 +171439,12 @@ window.BANKMA1 = [
       {
         "txt": "B",
         "ratt": false,
-        "kommentar": "\\(y\\) ökar, men 5/1 ≠ 7/2."
+        "kommentar": "\\(y\\) ökar, men \\(\\frac{5}{1}\\ne\\frac{7}{2}\\)."
       },
       {
         "txt": "C",
         "ratt": false,
-        "kommentar": "4/1 = 4 men 12/4 = 3."
+        "kommentar": "\\(\\frac{4}{1}=4\\) men \\(\\frac{12}{4}=3\\)."
       },
       {
         "txt": "Alla tre",
@@ -172893,7 +172933,7 @@ window.BANKMA1 = [
       {
         "txt": "B",
         "ratt": false,
-        "kommentar": "0,70 är mer än 2/3."
+        "kommentar": "0,70 är mer än \\(\\frac{2}{3}\\)."
       },
       {
         "txt": "C",
@@ -174288,7 +174328,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Grafen visar en rät linje.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Rät linje genom punkterna (0, 1) och (2, 5).\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"30\" x2=\"60.0\" y2=\"255\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><line x1=\"114.0\" y1=\"30\" x2=\"114.0\" y2=\"255\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><line x1=\"168.0\" y1=\"30\" x2=\"168.0\" y2=\"255\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><line x1=\"222.0\" y1=\"30\" x2=\"222.0\" y2=\"255\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><line x1=\"276.0\" y1=\"30\" x2=\"276.0\" y2=\"255\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><line x1=\"330.0\" y1=\"30\" x2=\"330.0\" y2=\"255\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><line x1=\"60\" y1=\"255.0\" x2=\"330\" y2=\"255.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><line x1=\"60\" y1=\"234.5\" x2=\"330\" y2=\"234.5\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><line x1=\"60\" y1=\"214.1\" x2=\"330\" y2=\"214.1\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><line x1=\"60\" y1=\"193.6\" x2=\"330\" y2=\"193.6\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><line x1=\"60\" y1=\"173.2\" x2=\"330\" y2=\"173.2\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><line x1=\"60\" y1=\"152.7\" x2=\"330\" y2=\"152.7\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><line x1=\"60\" y1=\"132.3\" x2=\"330\" y2=\"132.3\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><line x1=\"60\" y1=\"111.8\" x2=\"330\" y2=\"111.8\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><line x1=\"60\" y1=\"91.4\" x2=\"330\" y2=\"91.4\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><line x1=\"60\" y1=\"70.9\" x2=\"330\" y2=\"70.9\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><line x1=\"60\" y1=\"50.5\" x2=\"330\" y2=\"50.5\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><line x1=\"60\" y1=\"30.0\" x2=\"330\" y2=\"30.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><line x1=\"60\" y1=\"214.1\" x2=\"338\" y2=\"214.1\" stroke=\"#34495e\" stroke-width=\"1.8\"/><line x1=\"114.0\" y1=\"255\" x2=\"114.0\" y2=\"22\" stroke=\"#34495e\" stroke-width=\"1.8\"/><text x=\"338.0\" y=\"202.1\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#172b3a\">x</text><text x=\"122.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#172b3a\">y</text><line x1=\"60.0\" y1=\"210.1\" x2=\"60.0\" y2=\"218.1\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text x=\"60.0\" y=\"234.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">−1</text><line x1=\"168.0\" y1=\"210.1\" x2=\"168.0\" y2=\"218.1\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text x=\"168.0\" y=\"234.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">1</text><line x1=\"222.0\" y1=\"210.1\" x2=\"222.0\" y2=\"218.1\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text x=\"222.0\" y=\"234.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">2</text><line x1=\"276.0\" y1=\"210.1\" x2=\"276.0\" y2=\"218.1\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text x=\"276.0\" y=\"234.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">3</text><line x1=\"330.0\" y1=\"210.1\" x2=\"330.0\" y2=\"218.1\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text x=\"330.0\" y=\"234.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">4</text><line x1=\"110.0\" y1=\"255.0\" x2=\"118.0\" y2=\"255.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text x=\"105.0\" y=\"260.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">−2</text><line x1=\"110.0\" y1=\"234.5\" x2=\"118.0\" y2=\"234.5\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text x=\"105.0\" y=\"239.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">−1</text><line x1=\"110.0\" y1=\"193.6\" x2=\"118.0\" y2=\"193.6\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text x=\"105.0\" y=\"198.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">1</text><line x1=\"110.0\" y1=\"173.2\" x2=\"118.0\" y2=\"173.2\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text x=\"105.0\" y=\"178.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">2</text><line x1=\"110.0\" y1=\"152.7\" x2=\"118.0\" y2=\"152.7\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text x=\"105.0\" y=\"157.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">3</text><line x1=\"110.0\" y1=\"132.3\" x2=\"118.0\" y2=\"132.3\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text x=\"105.0\" y=\"137.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">4</text><line x1=\"110.0\" y1=\"111.8\" x2=\"118.0\" y2=\"111.8\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text x=\"105.0\" y=\"116.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">5</text><line x1=\"110.0\" y1=\"91.4\" x2=\"118.0\" y2=\"91.4\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text x=\"105.0\" y=\"96.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">6</text><line x1=\"110.0\" y1=\"70.9\" x2=\"118.0\" y2=\"70.9\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text x=\"105.0\" y=\"75.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">7</text><line x1=\"110.0\" y1=\"50.5\" x2=\"118.0\" y2=\"50.5\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text x=\"105.0\" y=\"55.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">8</text><line x1=\"110.0\" y1=\"30.0\" x2=\"118.0\" y2=\"30.0\" stroke=\"#34495e\" stroke-width=\"1.5\"/><text x=\"105.0\" y=\"35.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#172b3a\">9</text><polyline points=\"84.3,216.1 85.0,215.6 85.7,215.1 86.3,214.6 87.0,214.1 87.7,213.6 88.3,213.1 89.0,212.6 89.7,212.0 90.4,211.5 91.0,211.0 91.7,210.5 92.4,210.0 93.1,209.5 93.8,209.0 94.4,208.5 95.1,208.0 95.8,207.4 96.5,206.9 97.1,206.4 97.8,205.9 98.5,205.4 99.2,204.9 99.8,204.4 100.5,203.9 101.2,203.4 101.8,202.8 102.5,202.3 103.2,201.8 103.9,201.3 104.5,200.8 105.2,200.3 105.9,199.8 106.6,199.3 107.2,198.8 107.9,198.2 108.6,197.7 109.3,197.2 110.0,196.7 110.6,196.2 111.3,195.7 112.0,195.2 112.7,194.7 113.3,194.1 114.0,193.6 114.7,193.1 115.3,192.6 116.0,192.1 116.7,191.6 117.4,191.1 118.0,190.6 118.7,190.1 119.4,189.5 120.1,189.0 120.8,188.5 121.4,188.0 122.1,187.5 122.8,187.0 123.5,186.5 124.1,186.0 124.8,185.5 125.5,184.9 126.2,184.4 126.8,183.9 127.5,183.4 128.2,182.9 128.8,182.4 129.5,181.9 130.2,181.4 130.9,180.9 131.6,180.3 132.2,179.8 132.9,179.3 133.6,178.8 134.2,178.3 134.9,177.8 135.6,177.3 136.3,176.8 136.9,176.2 137.6,175.7 138.3,175.2 139.0,174.7 139.7,174.2 140.3,173.7 141.0,173.2 141.7,172.7 142.3,172.2 143.0,171.6 143.7,171.1 144.4,170.6 145.1,170.1 145.7,169.6 146.4,169.1 147.1,168.6 147.8,168.1 148.4,167.6 149.1,167.0 149.8,166.5 150.4,166.0 151.1,165.5 151.8,165.0 152.5,164.5 153.2,164.0 153.8,163.5 154.5,163.0 155.2,162.4 155.8,161.9 156.5,161.4 157.2,160.9 157.9,160.4 158.6,159.9 159.2,159.4 159.9,158.9 160.6,158.4 161.2,157.8 161.9,157.3 162.6,156.8 163.3,156.3 163.9,155.8 164.6,155.3 165.3,154.8 166.0,154.3 166.7,153.8 167.3,153.2 168.0,152.7 168.7,152.2 169.3,151.7 170.0,151.2 170.7,150.7 171.4,150.2 172.1,149.7 172.7,149.1 173.4,148.6 174.1,148.1 174.8,147.6 175.4,147.1 176.1,146.6 176.8,146.1 177.4,145.6 178.1,145.1 178.8,144.5 179.5,144.0 180.2,143.5 180.8,143.0 181.5,142.5 182.2,142.0 182.8,141.5 183.5,141.0 184.2,140.5 184.9,139.9 185.6,139.4 186.2,138.9 186.9,138.4 187.6,137.9 188.2,137.4 188.9,136.9 189.6,136.4 190.3,135.9 190.9,135.3 191.6,134.8 192.3,134.3 193.0,133.8 193.7,133.3 194.3,132.8 195.0,132.3 195.7,131.8 196.3,131.2 197.0,130.7 197.7,130.2 198.4,129.7 199.1,129.2 199.7,128.7 200.4,128.2 201.1,127.7 201.8,127.2 202.4,126.6 203.1,126.1 203.8,125.6 204.4,125.1 205.1,124.6 205.8,124.1 206.5,123.6 207.2,123.1 207.8,122.6 208.5,122.0 209.2,121.5 209.8,121.0 210.5,120.5 211.2,120.0 211.9,119.5 212.6,119.0 213.2,118.5 213.9,118.0 214.6,117.4 215.2,116.9 215.9,116.4 216.6,115.9 217.3,115.4 217.9,114.9 218.6,114.4 219.3,113.9 220.0,113.4 220.7,112.8 221.3,112.3 222.0,111.8 222.7,111.3 223.3,110.8 224.0,110.3 224.7,109.8 225.4,109.3 226.1,108.8 226.7,108.2 227.4,107.7 228.1,107.2 228.8,106.7 229.4,106.2 230.1,105.7 230.8,105.2 231.4,104.7 232.1,104.1 232.8,103.6 233.5,103.1 234.2,102.6 234.8,102.1 235.5,101.6 236.2,101.1 236.8,100.6 237.5,100.1 238.2,99.5 238.9,99.0 239.6,98.5 240.2,98.0 240.9,97.5 241.6,97.0 242.2,96.5 242.9,96.0 243.6,95.5 244.3,94.9 244.9,94.4 245.6,93.9 246.3,93.4 247.0,92.9 247.7,92.4 248.3,91.9 249.0,91.4 249.7,90.9 250.3,90.3 251.0,89.8 251.7,89.3 252.4,88.8 253.1,88.3 253.7,87.8 254.4,87.3 255.1,86.8 255.8,86.2 256.4,85.7 257.1,85.2 257.8,84.7 258.4,84.2 259.1,83.7 259.8,83.2 260.5,82.7 261.1,82.2 261.8,81.6 262.5,81.1 263.2,80.6 263.9,80.1 264.5,79.6 265.2,79.1 265.9,78.6 266.6,78.1 267.2,77.6 267.9,77.0 268.6,76.5 269.2,76.0 269.9,75.5 270.6,75.0 271.3,74.5 271.9,74.0 272.6,73.5 273.3,73.0 274.0,72.4 274.6,71.9 275.3,71.4 276.0,70.9 276.7,70.4 277.4,69.9 278.0,69.4 278.7,68.9 279.4,68.4 280.1,67.8 280.7,67.3 281.4,66.8 282.1,66.3 282.8,65.8 283.4,65.3 284.1,64.8 284.8,64.3 285.4,63.8 286.1,63.2 286.8,62.7 287.5,62.2 288.1,61.7 288.8,61.2 289.5,60.7 290.2,60.2 290.9,59.7 291.5,59.1 292.2,58.6 292.9,58.1 293.6,57.6 294.2,57.1 294.9,56.6 295.6,56.1 296.2,55.6 296.9,55.1 297.6,54.5 298.3,54.0 298.9,53.5 299.6,53.0 300.3,52.5 301.0,52.0 301.6,51.5 302.3,51.0 303.0,50.5 303.7,49.9 304.4,49.4 305.0,48.9 305.7,48.4 306.4,47.9 307.1,47.4 307.7,46.9 308.4,46.4 309.1,45.9 309.8,45.3 310.4,44.8 311.1,44.3 311.8,43.8 312.4,43.3 313.1,42.8 313.8,42.3 314.5,41.8 315.1,41.2 315.8,40.7 316.5,40.2 317.2,39.7 317.9,39.2 318.5,38.7 319.2,38.2 319.9,37.7 320.6,37.2 321.2,36.6 321.9,36.1 322.6,35.6 323.2,35.1 323.9,34.6 324.6,34.1 325.3,33.6 325.9,33.1 326.6,32.6 327.3,32.0 328.0,31.5 328.6,31.0 329.3,30.5 330.0,30.0\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"2.6\"/><circle cx=\"114.0\" cy=\"193.6\" r=\"5\" fill=\"#c2410c\"/><circle cx=\"222.0\" cy=\"111.8\" r=\"5\" fill=\"#c2410c\"/></svg></span><p>Bestäm \\(m\\)-värdet i \\(y=kx+m\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(m\\) är \\(y\\)-värdet där linjen skär \\(y\\)-axeln</p><p>På \\(y\\)-axeln är \\(x=0\\), så \\(y=k\\cdot0+m=m\\).</p></li><li><p class=\"facit-rubrik\">Linjen skär \\(y\\)-axeln i \\((0,1)\\)</p><div class=\"facit-matte\">\\[m=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=1\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(m\\) är \\(y\\)-värdet där linjen skär \\(y\\)-axeln</p><p>På \\(y\\)-axeln är \\(x=0\\), så</p><div class=\"facit-matte\">\\[y=k\\cdot0+m=m\\]</div></li><li><p class=\"facit-rubrik\">Linjen skär \\(y\\)-axeln i \\((0,1)\\)</p><div class=\"facit-matte\">\\[m=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=1\\)</p></div>",
     "familj": "Linjär funktion från två punkter",
     "formaga": [
       "begrepp"
@@ -176351,18 +176391,18 @@ window.BANKMA1 = [
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "5/8",
+        "txt": "\\(\\frac{5}{8}\\)",
         "ratt": true
       },
       {
-        "txt": "3/5",
+        "txt": "\\(\\frac{3}{5}\\)",
         "ratt": false,
-        "kommentar": "3/5 = 24/40 och 5/8 = 25/40."
+        "kommentar": "\\(\\frac{3}{5}=\\frac{24}{40}\\) och \\(\\frac{5}{8}=\\frac{25}{40}\\)."
       },
       {
         "txt": "De är lika stora",
         "ratt": false,
-        "kommentar": "Skillnaden är 1/40."
+        "kommentar": "Skillnaden är \\(\\frac{1}{40}\\)."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -178799,7 +178839,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Vilka av vektorerna är ett positivt tal gånger \\((4{,}6)\\)? När är talet mindre än 1?</p>",
+    "ledtrad": "<p>Vilka av vektorerna är ett positivt tal gånger \\((4,\\,6)\\)? När är talet mindre än 1?</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -181763,7 +181803,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "typ": "hur många fler måste tillfrågas",
-    "t": "<p>En undersökning med 400 personer har felmarginalen ±5 procentenheter. Felmarginalen är ungefär proportionell mot \\(1/\\sqrt{n}\\), där \\(n\\) är antalet personer. Man vill få ner felmarginalen till ±2 procentenheter. Hur många personer till måste man fråga?</p>",
+    "t": "<p>En undersökning med 400 personer har felmarginalen ±5 procentenheter. Felmarginalen är ungefär proportionell mot \\(\\dfrac{1}{\\sqrt{n}}\\), där \\(n\\) är antalet personer. Man vill få ner felmarginalen till ±2 procentenheter. Hur många personer till måste man fråga?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Felmarginalen ska bli 2,5 gånger mindre</p><div class=\"facit-matte\">\\[\\frac52=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Då måste \\(\\sqrt n\\) bli 2,5 gånger större och \\(n\\) bli \\(2{,}5^2\\) gånger större</p><div class=\"facit-matte\">\\[400\\cdot2{,}5^2=400\\cdot6{,}25=2500\\]</div></li><li><p class=\"facit-rubrik\">Dra bort de 400 som redan har tillfrågats</p><div class=\"facit-matte\">\\[2500-400=2100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 100 personer till</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "formaga": [
@@ -182299,9 +182339,9 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "typ": "temperaturvillkor i Fahrenheit",
-    "t": "<p>I ett växthus ska temperaturen vara minst 5 °C och lägre än 25 °C. Termometern visar i stället grader Fahrenheit, där \\(F=1{,}8C+32\\). Vilka värden på F är tillåtna?</p>",
+    "t": "<p>I ett växthus ska temperaturen vara minst 5 °C och lägre än 25 °C. Termometern visar i stället grader Fahrenheit, där \\(F=1{,}8C+32\\). Vilka värden på \\(F\\) är tillåtna?</p>",
     "kgInstruktion": "Svara med en olikhet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv villkoret för temperaturen i Celsius</p><div class=\"facit-matte\">\\[5\\le C\\lt 25\\]</div></li><li><p class=\"facit-rubrik\">Räkna om båda gränserna till Fahrenheit; vilken gräns som ingår behålls</p><div class=\"facit-matte\">\\[1{,}8\\cdot5+32=41,\\quad1{,}8\\cdot25+32=77\\]</div><p>F växer när C växer, så olikhetstecknen behåller sin riktning. 41 °F är tillåtet, men inte 77 °F.</p><div class=\"facit-matte\">\\[41\\le F\\lt 77\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(41\\le F&lt;77\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv villkoret för temperaturen i Celsius</p><div class=\"facit-matte\">\\[5\\le C\\lt 25\\]</div></li><li><p class=\"facit-rubrik\">Räkna om båda gränserna till Fahrenheit; vilken gräns som ingår behålls</p><div class=\"facit-matte\">\\[1{,}8\\cdot5+32=41,\\quad1{,}8\\cdot25+32=77\\]</div><p>\\(F\\) växer när \\(C\\) växer, så olikhetstecknen behåller sin riktning. 41 °F är tillåtet, men inte 77 °F.</p><div class=\"facit-matte\">\\[41\\le F\\lt 77\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(41\\le F&lt;77\\)</p></div>",
     "familj": "Kombinera intervall och villkor",
     "formaga": [
       "problemlösning",
@@ -182360,7 +182400,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "typ": "tolerans före och efter kylning",
-    "t": "<p>En axel ska vara 80 mm lång med toleransen ±0,4 mm, och längder precis på gränserna godkänns. Axeln mäts när den är varm. När den svalnar krymper den 0,1 mm. Vilka längder L (i mm) får den varma axeln ha för att bli godkänd när den har svalnat?</p>",
+    "t": "<p>En axel ska vara 80 mm lång med toleransen ±0,4 mm, och längder precis på gränserna godkänns. Axeln mäts när den är varm. När den svalnar krymper den 0,1 mm. Vilka längder \\(L\\) (i mm) får den varma axeln ha för att bli godkänd när den har svalnat?</p>",
     "kgInstruktion": "Svara med en olikhet.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Godkända längder efter kylning</p><div class=\"facit-matte\">\\[\\begin{gathered}80-0{,}4\\le L_{\\text{kall}}\\le80+0{,}4\\\\\\Rightarrow 79{,}6\\le L_{\\text{kall}}\\le80{,}4\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Den varma axeln är 0,1 mm längre</p><div class=\"facit-matte\">\\[L=L_{\\text{kall}}+0{,}1\\]</div><div class=\"facit-matte\">\\[79{,}7\\le L\\le80{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(79{,}7\\le L\\le80{,}5\\)</p></div>",
     "familj": "Skriva intervall med olikhetstecken",
@@ -182702,7 +182742,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "typ": "felsök en olikhetslösning",
     "t": "<p>Oskar löser olikheten \\(-2x&gt;8\\) så här: ”Jag delar med −2 och får \\(x&gt;-4\\).” Vilket påstående stämmer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva ett tal som uppfyller Oskars svar</p><p>\\(x=0\\) uppfyller \\(x&gt;-4\\), men \\(-2\\cdot0=0\\) är inte större än 8. Oskars svar är alltså fel.</p></li><li><p class=\"facit-rubrik\">Vänd olikhetstecknet vid division med ett negativt tal</p><p>Vid division med ett negativt tal vänds olikhetstecknet:</p><div class=\"facit-matte\">\\[x\\lt -4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är fel: olikhetstecknet ska vändas, så \\(x&lt;-4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva ett tal som uppfyller Oskars svar</p><p>\\(x=0\\) uppfyller \\(x&gt;-4\\), men \\(-2\\cdot0=0\\) är inte större än 8. Oskars svar är alltså fel.</p></li><li><p class=\"facit-rubrik\">Vänd olikhetstecknet vid division med ett negativt tal</p><div class=\"facit-matte\">\\[x\\lt -4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är fel: olikhetstecknet ska vändas, så \\(x&lt;-4\\).</p></div>",
     "familj": "Resonemang om olikheter",
     "formaga": [
       "resonemang",
@@ -197072,8 +197112,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Formeln \\(F=1{,}8C+32\\) är given.</p><p>Beräkna \\(F\\) då \\(C=25\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(C=25\\)</p><div class=\"facit-matte\">\\[F=1{,}8\\cdot 25+32\\]</div></li><li><p class=\"facit-rubrik\">Multiplikation före addition: \\(1{,}8\\cdot 25=45\\)</p><div class=\"facit-matte\">\\[45+32\\]</div></li><li><p class=\"facit-rubrik\">Addera: \\(45+32=77\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F=77\\)</p></div>",
+    "t": "<p>Formeln \\(F=1{,}8C+32\\) är given.</p><p>Beräkna \\(F\\) då \\(C=15\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(C=15\\)</p><div class=\"facit-matte\">\\[F=1{,}8\\cdot 15+32\\]</div></li><li><p class=\"facit-rubrik\">Multiplikation före addition: \\(1{,}8\\cdot 15=27\\)</p><div class=\"facit-matte\">\\[27+32\\]</div></li><li><p class=\"facit-rubrik\">Addera: \\(27+32=59\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F=59\\)</p></div>",
     "familj": "Beräkningar med formler",
     "geogebra": false,
     "miniräknare": false,
@@ -197083,10 +197123,10 @@ window.BANKMA1 = [
     ],
     "spel": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 77,
+    "rättSvar": 59,
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur mycket är 1,8 gånger 25? Är du klar då?</p>",
+    "ledtrad": "<p>Hur mycket är 1,8 gånger 15? Är du klar då?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -201259,7 +201299,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ali har arbetat som VVS-montör i några år. Bea har arbetat 4 år längre än Ali och Calle dubbelt så länge som Ali. Lärlingen Dan har 2 års erfarenhet. Tillsammans har de fyra tre gånger så mycket erfarenhet som Bea. Hur många år har var och en arbetat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt Ali ha arbetat \\(x\\) år. Då har Bea \\(x+4\\), Calle \\(2x\\) och Dan 2 år</p><div class=\"facit-matte\">\\[x+(x+4)+2x+2=3(x+4)\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna i vänster led och multiplicera in 3 i höger led</p><div class=\"facit-matte\">\\[4x+6=3x+12\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(3x\\) och 6</p><div class=\"facit-matte\">\\[x=6\\]</div></li><li><p class=\"facit-rubrik\">Bea har \\(x+4\\) år och Calle \\(2x\\) år</p><div class=\"facit-matte\">\\[\\text{Bea: }6+4=10\\]</div><div class=\"facit-matte\">\\[\\text{Calle: }2\\cdot 6=12\\]</div><p>Kontroll: \\(6+10+12+2=30=3\\cdot 10\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ali 6 år, Bea 10 år, Calle 12 år och Dan 2 år.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt Ali ha arbetat \\(x\\) år. Då har Bea \\(x+4\\), Calle \\(2x\\) och Dan 2 år</p><div class=\"facit-matte\">\\[x+(x+4)+2x+2=3(x+4)\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna i vänster led och multiplicera in 3 i höger led</p><div class=\"facit-matte\">\\[4x+6=3x+12\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(3x\\) och 6</p><div class=\"facit-matte\">\\[x=6\\]</div></li><li><p class=\"facit-rubrik\">Bea har \\(x+4\\) år och Calle \\(2x\\) år</p><div class=\"facit-matte\">\\[\\text{Bea: }6+4=10\\]</div><div class=\"facit-matte\">\\[\\text{Calle: }2\\cdot 6=12\\]</div><p>Kontroll:</p><div class=\"facit-matte\">\\[6+10+12+2=30=3\\cdot 10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ali 6 år, Bea 10 år, Calle 12 år och Dan 2 år.</p></div>",
     "familj": "Problemlösning i flera steg",
     "geogebra": false,
     "miniräknare": false,
@@ -206399,8 +206439,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>Beräkna värdet av \\(2a^2-5a\\) då \\(a=-3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(a=-3\\) med parentes</p><div class=\"facit-matte\">\\[2\\cdot(-3)^2-5\\cdot(-3)\\]</div></li><li><p class=\"facit-rubrik\">\\((-3)^2=9\\) och \\(-5\\cdot(-3)=15\\)</p><div class=\"facit-matte\">\\[2\\cdot 9+15=18+15=33\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(33\\)</p></div>",
+    "t": "<p>Beräkna värdet av \\(3a^2-4a\\) då \\(a=-2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(a=-2\\) med parentes</p><div class=\"facit-matte\">\\[3\\cdot(-2)^2-4\\cdot(-2)\\]</div></li><li><p class=\"facit-rubrik\">\\((-2)^2=4\\) och \\(-4\\cdot(-2)=8\\)</p><div class=\"facit-matte\">\\[3\\cdot 4+8=12+8=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(20\\)</p></div>",
     "familj": "Värdet av ett uttryck",
     "geogebra": false,
     "miniräknare": false,
@@ -206410,10 +206450,10 @@ window.BANKMA1 = [
     ],
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 33,
+    "rättSvar": 20,
     "tolerans": 1e-09,
     "spel": true,
-    "ledtrad": "<p>Vad är \\((-3)^2\\)? Vilket tecken får \\(-5\\cdot(-3)\\)?</p>",
+    "ledtrad": "<p>Vad är \\((-2)^2\\)? Vilket tecken får \\(-4\\cdot(-2)\\)?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "kallaBlad": {
@@ -207275,17 +207315,17 @@ window.BANKMA1 = [
     {
       "txt": "Ek",
       "ratt": false,
-      "kommentar": "Priset ökar med 50 kr från 2 kg till 5 kg, men det räcker inte. Kilopriset är 30/2 = 15 kr/kg och 80/5 = 16 kr/kg, och vid proportionalitet ska kvoten vara densamma."
+      "kommentar": "Priset ökar med 50 kr från 2 kg till 5 kg, men det räcker inte. Kilopriset är \\(\\frac{30}{2}=15\\) kr/kg och \\(\\frac{80}{5}=16\\) kr/kg, och vid proportionalitet ska kvoten vara densamma."
     },
     {
       "txt": "Bok",
       "ratt": true,
-      "kommentar": "Proportionellt betyder samma pris per kilogram. Bok tar 34/2 = 17 kr/kg och 85/5 = 17 kr/kg, alltså samma kilopris för båda vikterna."
+      "kommentar": "Proportionellt betyder samma pris per kilogram. Bok tar \\(\\frac{34}{2}=17\\) kr/kg och \\(\\frac{85}{5}=17\\) kr/kg, alltså samma kilopris för båda vikterna."
     },
     {
       "txt": "Al",
       "ratt": false,
-      "kommentar": "Al ökar också priset med 50 kr, men proportionalitet handlar om kvoten, inte skillnaden. 40/2 = 20 kr/kg och 90/5 = 18 kr/kg är olika kilopriser."
+      "kommentar": "Al ökar också priset med 50 kr, men proportionalitet handlar om kvoten, inte skillnaden. \\(\\frac{40}{2}=20\\) kr/kg och \\(\\frac{90}{5}=18\\) kr/kg är olika kilopriser."
     }
   ]
 },
@@ -207500,22 +207540,22 @@ window.BANKMA1 = [
     {
       "txt": "Provbit B",
       "ratt": false,
-      "kommentar": "B har dubbla massan och dubbla volymen jämfört med A, så B följer sambandet. Räkna kvoten volym/massa för varje rad: 4/8 = 0,5, samma som för A."
+      "kommentar": "B har dubbla massan och dubbla volymen jämfört med A, så B följer sambandet. Räkna kvoten volym/massa för varje rad: \\(\\frac{4}{8}=0{,}5\\), samma som för A."
     },
     {
       "txt": "Provbit D",
       "ratt": false,
-      "kommentar": "D har samma volym som C, och det kan se ut som att D avviker. Men kvoten 8/16 = 0,5 cm³ per gram är densamma som för A och B. Det är C som inte passar."
+      "kommentar": "D har samma volym som C, och det kan se ut som att D avviker. Men kvoten \\(\\frac{8}{16}=0{,}5\\) cm³ per gram är densamma som för A och B. Det är C som inte passar."
     },
     {
       "txt": "Provbit C",
       "ratt": true,
-      "kommentar": "A, B och D har alla volymen 0,5 cm³ per gram. C har 8/12 cm³ per gram, ungefär 0,67, och följer inte samma samband."
+      "kommentar": "A, B och D har alla volymen 0,5 cm³ per gram. C har \\(\\frac{8}{12}\\) cm³ per gram, ungefär 0,67, och följer inte samma samband."
     },
     {
       "txt": "Provbit A",
       "ratt": false,
-      "kommentar": "A har volymen 2/4 = 0,5 cm³ per gram, samma kvot som B och D. Den provbit som avviker har en annan kvot."
+      "kommentar": "A har volymen \\(\\frac{2}{4}=0{,}5\\) cm³ per gram, samma kvot som B och D. Den provbit som avviker har en annan kvot."
     }
   ]
 },
@@ -207565,9 +207605,9 @@ window.BANKMA1 = [
   "miniräknare": false,
   "geogebra": false,
   "självrättning": true,
-  "t": "<p>Vid en föreställning räknas hur många platser som fortfarande är lediga. Tabellen visar tre avläsningar. Vilken modell passar alla tre? Här är \\(t\\) tiden i timmar efter att bokningen öppnat och L antalet lediga platser.</p><table class=\"data\"><thead><tr><th scope=\"col\">t (h)</th><th scope=\"col\">L</th></tr></thead><tbody><tr><td>0</td><td>160</td></tr><tr><td>2</td><td>80</td></tr><tr><td>4</td><td>40</td></tr></tbody></table>",
+  "t": "<p>Vid en föreställning räknas hur många platser som fortfarande är lediga. Tabellen visar tre avläsningar. Vilken modell passar alla tre? Här är \\(t\\) tiden i timmar efter att bokningen öppnat och \\(L\\) antalet lediga platser.</p><table class=\"data\"><thead><tr><th scope=\"col\">t (h)</th><th scope=\"col\">L</th></tr></thead><tbody><tr><td>0</td><td>160</td></tr><tr><td>2</td><td>80</td></tr><tr><td>4</td><td>40</td></tr></tbody></table>",
   "ledtrad": "<p>Minskar antalet lika mycket varje gång, eller halveras det?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringen på två timmar</p><p>Antalet lediga platser halveras från 160 till 80 och från 80 till 40.</p></li><li><p class=\"facit-rubrik\">Antalet halveringar</p><p>Efter \\(t\\) timmar har det gått \\(t/2\\) tvåtimmarsperioder.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(L=160\\cdot (1/2)^{t/2}\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringen på två timmar</p><p>Antalet lediga platser halveras från 160 till 80 och från 80 till 40.</p></li><li><p class=\"facit-rubrik\">Antalet halveringar</p><p>Efter \\(t\\) timmar har det gått \\(\\dfrac{t}{2}\\) tvåtimmarsperioder.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(L=160\\cdot \\left(\\dfrac{1}{2}\\right)^{t/2}\\).</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -207577,14 +207617,14 @@ window.BANKMA1 = [
   ],
   "alternativ": [
     {
-      "txt": "\\(L=80\\cdot(1/2)^{t/2}\\)",
+      "txt": "\\(L=80\\cdot\\left(\\dfrac{1}{2}\\right)^{t/2}\\)",
       "ratt": false,
       "kommentar": "Halveringen var annan timme stämmer, men startvärdet är fel. Sätt in \\(t=0\\): modellen ger 80, medan tabellen visar 160 lediga platser när bokningen öppnar."
     },
     {
-      "txt": "\\(L=160\\cdot(1/2)^{t/2}\\)",
+      "txt": "\\(L=160\\cdot\\left(\\dfrac{1}{2}\\right)^{t/2}\\)",
       "ratt": true,
-      "kommentar": "Antalet lediga platser halveras på varje tvåtimmarsperiod. Efter \\(t\\) timmar har det gått \\(t/2\\) perioder, och vid \\(t=0\\) är det 160 platser."
+      "kommentar": "Antalet lediga platser halveras på varje tvåtimmarsperiod. Efter \\(t\\) timmar har det gått \\(\\dfrac{t}{2}\\) perioder, och vid \\(t=0\\) är det 160 platser."
     },
     {
       "txt": "\\(L=160-40t\\)",
@@ -207592,7 +207632,7 @@ window.BANKMA1 = [
       "kommentar": "En linjär modell minskar lika mycket varje timme. Den passar de två första avläsningarna, men vid \\(t=4\\) ger den 0 platser i stället för 40. Här är det kvoten som är konstant, inte skillnaden."
     },
     {
-      "txt": "\\(L=160\\cdot(1/2)^t\\)",
+      "txt": "\\(L=160\\cdot\\left(\\dfrac{1}{2}\\right)^t\\)",
       "ratt": false,
       "kommentar": "Här halveras antalet varje timme. Då skulle det vara 40 platser kvar redan vid \\(t=2\\), men tabellen visar 80. Halveringen sker på två timmar."
     }
@@ -207798,17 +207838,17 @@ window.BANKMA1 = [
     {
       "txt": "1:200",
       "ratt": false,
-      "kommentar": "I skala 1:200 blir scenen 1 200/200 = 6 cm bred. Den får plats, men ritningen blir onödigt liten. En annan skala ger en större ritning som ändå får plats."
+      "kommentar": "I skala 1:200 blir scenen \\(\\frac{1\\,200}{200}=6\\) cm bred. Den får plats, men ritningen blir onödigt liten. En annan skala ger en större ritning som ändå får plats."
     },
     {
       "txt": "1:80",
       "ratt": true,
-      "kommentar": "I skala 1:80 blir scenen 1 200/80 = 15 cm bred, och det får plats på 16 cm. Det är den största ritningen bland de skalor som får plats."
+      "kommentar": "I skala 1:80 blir scenen \\(\\frac{1\\,200}{80}=15\\) cm bred, och det får plats på 16 cm. Det är den största ritningen bland de skalor som får plats."
     },
     {
       "txt": "1:50",
       "ratt": false,
-      "kommentar": "Skala 1:50 ger den största ritningen, men scenen blir då 1 200/50 = 24 cm bred. Det är mer än de 16 cm som finns på bladet."
+      "kommentar": "Skala 1:50 ger den största ritningen, men scenen blir då \\(\\frac{1\\,200}{50}=24\\) cm bred. Det är mer än de 16 cm som finns på bladet."
     },
     {
       "txt": "1:100",
@@ -207979,7 +208019,7 @@ window.BANKMA1 = [
     {
       "txt": "\\(s=6{,}0-0{,}8t\\)",
       "ratt": false,
-      "kommentar": "Här har decimalen hamnat fel. 2,4 km på 30 minuter blir 2,4/30 = 0,08 km per minut. Med 0,8 km per minut skulle hela sträckan vara gången på under 8 minuter."
+      "kommentar": "Här har decimalen hamnat fel. 2,4 km på 30 minuter blir \\(\\frac{2{,}4}{30}=0{,}08\\) km per minut. Med 0,8 km per minut skulle hela sträckan vara gången på under 8 minuter."
     },
     {
       "txt": "\\(s=6{,}0-0{,}08t\\)",
@@ -208373,7 +208413,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>På ett gym kostar det 240 kr i månaden och 35 kr per besök. Kostnaden \\(y\\) kr för \\(x\\) besök ges av \\(y=240+35x\\).</p><p>Vilka tal saknas i värdetabellen?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>?</td><td>8</td></tr><tr><th scope=\"row\">y</th><td>240</td><td>?</td><td>380</td><td>520</td></tr></tbody></table>",
     "ledtrad": "<p>Den första luckan: sätt in \\(x=2\\). Den andra: vilket \\(x\\) ger kostnaden 380 kr?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><p>\\(y=35\\cdot 2+240=310\\).</p></li><li><p class=\"facit-rubrik\">Sätt \\(y=380\\) i formeln</p><p>\\(380=35x+240\\). Det ger \\(35x=140\\), alltså \\(x=4\\).</p></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=240+35x\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>4</td><td>8</td></tr><tr><th scope=\"row\">y</th><td>240</td><td>310</td><td>380</td><td>520</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 310 och 4.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[y=35\\cdot 2+240=310\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(y=380\\) i formeln</p><p>\\(380=35x+240\\). Det ger \\(35x=140\\), alltså \\(x=4\\).</p></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=240+35x\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>4</td><td>8</td></tr><tr><th scope=\"row\">y</th><td>240</td><td>310</td><td>380</td><td>520</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 310 och 4.</p></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       310,
@@ -208491,7 +208531,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>Värdetabellen visar vad tre paket kostar att skicka. Vilket är det lägsta priset per kilogram?</p><table class=\"data\"><tbody><tr><th scope=\"row\">Vikt (kg)</th><td>2</td><td>3</td><td>5</td></tr><tr><th scope=\"row\">Pris (kr)</th><td>54</td><td>72</td><td>125</td></tr></tbody></table>",
     "ledtrad": "<p>Vad kostar 1 kg i vart och ett av paketen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför priserna per kilogram</p><p>Priserna i kr/kg är \\(54/2=27\\), \\(72/3=24\\) och \\(125/5=25\\).</p></li><li><p class=\"facit-rubrik\">Välj det lägsta priset</p><p>Paketet som väger 3 kg har lägst pris per kilogram.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 kr/kg.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför priserna per kilogram</p><p>Priserna i kr/kg är \\(\\dfrac{54}{2}=27\\), \\(\\dfrac{72}{3}=24\\) och \\(\\dfrac{125}{5}=25\\).</p></li><li><p class=\"facit-rubrik\">Välj det lägsta priset</p><p>Paketet som väger 3 kg har lägst pris per kilogram.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 kr/kg.</p></div>",
     "svarstyp": "numeriskt",
     "rättSvar": 24,
     "tolerans": 1e-09,
@@ -208519,7 +208559,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>Efter \\(x\\) timmar finns \\(y\\) Wh kvar i ett batteri. Under urladdningen gäller \\(y=1200-75x\\).</p><p>Fyll i de tal som saknas i värdetabellen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>4</td><td>?</td><td>?</td></tr><tr><th scope=\"row\">y</th><td>?</td><td>900</td><td>600</td><td>0</td></tr></tbody></table>",
     "ledtrad": "<p>Börja med \\(x=0\\). Vid 600 Wh och 0 Wh är \\(y\\) känt. Hur många timmar tar det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><p>\\(y=-75\\cdot 0+1200=1200\\).</p></li><li><p class=\"facit-rubrik\">Sätt \\(y=600\\) i formeln</p><p>\\(600=-75x+1200\\). Det ger \\(-75x=-600\\), alltså \\(x=8\\).</p></li><li><p class=\"facit-rubrik\">Sätt \\(y=0\\) i formeln</p><p>\\(0=-75x+1200\\). Det ger \\(-75x=-1200\\), alltså \\(x=16\\).</p></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=1200-75x\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>4</td><td>8</td><td>16</td></tr><tr><th scope=\"row\">y</th><td>1200</td><td>900</td><td>600</td><td>0</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 1200, 8 och 16.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[y=-75\\cdot 0+1200=1200\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(y=600\\) i formeln</p><p>\\(600=-75x+1200\\). Det ger \\(-75x=-600\\), alltså \\(x=8\\).</p></li><li><p class=\"facit-rubrik\">Sätt \\(y=0\\) i formeln</p><p>\\(0=-75x+1200\\). Det ger \\(-75x=-1200\\), alltså \\(x=16\\).</p></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=1200-75x\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>4</td><td>8</td><td>16</td></tr><tr><th scope=\"row\">y</th><td>1200</td><td>900</td><td>600</td><td>0</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 1200, 8 och 16.</p></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       1200,
@@ -208594,7 +208634,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>Gör klart värdetabellen för funktionen \\(y=2x-1\\).</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−1</td><td>0</td><td>2</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>−3</td><td>?</td><td>?</td><td>?</td></tr></tbody></table>",
     "ledtrad": "<p>Vad blir \\(2x\\) i varje kolumn? Vad ska du sedan dra bort?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><p>\\(y=2\\cdot 0-1=-1\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><p>\\(y=2\\cdot 2-1=3\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><p>\\(y=2\\cdot 4-1=7\\).</p></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=2x-1\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−1</td><td>0</td><td>2</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>−3</td><td>−1</td><td>3</td><td>7</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen −1, 3 och 7.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[y=2\\cdot 0-1=-1\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[y=2\\cdot 2-1=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><div class=\"facit-matte\">\\[y=2\\cdot 4-1=7\\]</div></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=2x-1\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−1</td><td>0</td><td>2</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>−3</td><td>−1</td><td>3</td><td>7</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen −1, 3 och 7.</p></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       -1,
@@ -208688,7 +208728,7 @@ window.BANKMA1 = [
     "självrättning": false,
     "t": "<p>En funktion beskrivs med orden ”Börja med 8 och dra ifrån det dubbla värdet av \\(x\\).”</p><p>a) Beskriv funktionen med en formel.</p><p>b) Gör en värdetabell för \\(x=0, 1, 3\\) och \\(4\\).</p><p>c) Rita grafen.</p>",
     "ledtrad": "<p>Hur skriver du det dubbla värdet av \\(x\\)? Vad är det som minskar, och från vilket tal?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) ”Det dubbla värdet av \\(x\\)” är \\(2x\\)</p><p>Det dubbla värdet av \\(x\\) är \\(2x\\). Formeln är \\(y=-2x+8\\).</p></li><li><p class=\"facit-rubrik\">b) Sätt in \\(x=0\\), 1, 3 och 4</p><p>Sätt in ett \\(x\\)-värde i taget. För \\(x=1\\) får vi \\(y=-2\\cdot 1+8=6\\).</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>3</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>8</td><td>6</td><td>2</td><td>0</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">c) Pricka in punkterna och dra linjen</p><p>Markera talparen i koordinatsystemet och dra en rät linje genom punkterna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 331\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (0,8) och (5,-2).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"329\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M93 30v264M115 30v264M137 30v264M159 30v264M181 30v264M203 30v264M225 30v264M247 30v264M93 294.0h154M93 272.0h154M93 250.0h154M93 228.0h154M93 206.0h154M93 184.0h154M93 162.0h154M93 140.0h154M93 118.0h154M93 96.0h154M93 74.0h154M93 52.0h154M93 30.0h154\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M93 228.0H261 M115 294V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M262 228.0l-9 -4v8Z M115 13l-4 9h8Z\"/><text x=\"268\" y=\"244.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"130\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M104.0 30.0L236.0 294.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><circle cx=\"115\" cy=\"52.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"137\" cy=\"96.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"181\" cy=\"184.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"203\" cy=\"228.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"93\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"115\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"137\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"159\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"181\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"203\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"225\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"247\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"77\" y=\"299.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"77\" y=\"277.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"77\" y=\"255.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"77\" y=\"233.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"77\" y=\"211.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"77\" y=\"189.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"77\" y=\"167.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"77\" y=\"145.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"77\" y=\"123.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"77\" y=\"101.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"77\" y=\"79.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"77\" y=\"57.0\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"77\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >9</text></g></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(y=-2x+8\\). b) och c) Se värdetabellen och grafen ovan.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) ”Det dubbla värdet av \\(x\\)” är \\(2x\\)</p><p>Det dubbla värdet av \\(x\\) är \\(2x\\). Formeln är \\(y=-2x+8\\).</p></li><li><p class=\"facit-rubrik\">b) Sätt in \\(x=0\\), 1, 3 och 4</p><p>Sätt in ett \\(x\\)-värde i taget. För \\(x=1\\) får vi</p><div class=\"facit-matte\">\\[y=-2\\cdot 1+8=6\\]</div><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>3</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>8</td><td>6</td><td>2</td><td>0</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">c) Pricka in punkterna och dra linjen</p><p>Markera talparen i koordinatsystemet och dra en rät linje genom punkterna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 331\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (0,8) och (5,-2).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"329\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M93 30v264M115 30v264M137 30v264M159 30v264M181 30v264M203 30v264M225 30v264M247 30v264M93 294.0h154M93 272.0h154M93 250.0h154M93 228.0h154M93 206.0h154M93 184.0h154M93 162.0h154M93 140.0h154M93 118.0h154M93 96.0h154M93 74.0h154M93 52.0h154M93 30.0h154\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M93 228.0H261 M115 294V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M262 228.0l-9 -4v8Z M115 13l-4 9h8Z\"/><text x=\"268\" y=\"244.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"130\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M104.0 30.0L236.0 294.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><circle cx=\"115\" cy=\"52.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"137\" cy=\"96.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"181\" cy=\"184.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"203\" cy=\"228.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"93\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"115\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"137\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"159\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"181\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"203\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"225\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"247\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"77\" y=\"299.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"77\" y=\"277.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"77\" y=\"255.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"77\" y=\"233.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"77\" y=\"211.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"77\" y=\"189.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"77\" y=\"167.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"77\" y=\"145.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"77\" y=\"123.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"77\" y=\"101.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"77\" y=\"79.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"77\" y=\"57.0\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"77\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >9</text></g></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(y=-2x+8\\). b) och c) Se värdetabellen och grafen ovan.</p></div>",
     "svarstyp": "figur",
     "rättSvar": null,
     "tolerans": null,
@@ -208765,7 +208805,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>Mira har gjort en värdetabell till funktionen \\(y=4x-3\\). Ett av \\(y\\)-värdena är fel. Vilket tal ska stå där i stället?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−1</td><td>0</td><td>2</td><td>5</td></tr><tr><th scope=\"row\">y</th><td>−7</td><td>−3</td><td>5</td><td>18</td></tr></tbody></table>",
     "ledtrad": "<p>Vad blir \\(4x-3\\) för vart och ett av \\(x\\)-värdena?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera de tre första kolumnerna</p><p>För \\(x=-1\\), \\(0\\) och \\(2\\) får vi \\(y=-7\\), \\(-3\\) och \\(5\\). Alla tre stämmer.</p></li><li><p class=\"facit-rubrik\">Kontrollera \\(x=5\\)</p><p>\\(y=4\\cdot5-3=17\\). Mira har skrivit 18.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera de tre första kolumnerna</p><p>För \\(x=-1\\), \\(0\\) och \\(2\\) får vi \\(y=-7\\), \\(-3\\) och \\(5\\). Alla tre stämmer.</p></li><li><p class=\"facit-rubrik\">Kontrollera \\(x=5\\)</p><div class=\"facit-matte\">\\[y=4\\cdot5-3=17\\]</div><p>Mira har skrivit 18.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17.</p></div>",
     "svarstyp": "numeriskt",
     "rättSvar": 17,
     "tolerans": 1e-09,
@@ -208793,7 +208833,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>Två kärl fylls med vatten. Graferna visar vattendjupet \\(y\\) cm efter \\(x\\) sekunder. Läs av den punkt som visar när vattnet står lika högt i båda kärlen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 359\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (0,4) och (6,10). Rät linje genom (0,0) och (5,10).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"357\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M66 30v260M92 30v260M118 30v260M144 30v260M170 30v260M196 30v260M222 30v260M248 30v260M274 30v260M66 290.0h208M66 264.0h208M66 238.0h208M66 212.0h208M66 186.0h208M66 160.0h208M66 134.0h208M66 108.0h208M66 82.0h208M66 56.0h208M66 30.0h208\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M66 290.0H288 M66 290V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M289 290.0l-9 -4v8Z M66 13l-4 9h8Z\"/><text x=\"295\" y=\"306.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"81\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M66 186.0L222.0 30.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><path d=\"M28 340h24\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.8\" /><text x=\"110\" y=\"345\" text-anchor=\"middle\" fill=\"#b2371a\" >y = x+4</text><path d=\"M66 290.0L196.0 30.0\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.9\"/><path d=\"M186 340h24\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.8\"/><text x=\"268\" y=\"345\" text-anchor=\"middle\" fill=\"#095e98\" >y = 2x</text><text x=\"66\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"92\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"118\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"144\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"170\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"196\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"222\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"248\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"274\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"50\" y=\"295.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"50\" y=\"269.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"50\" y=\"243.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"50\" y=\"217.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"50\" y=\"191.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"50\" y=\"165.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"50\" y=\"139.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"50\" y=\"113.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"50\" y=\"87.0\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"50\" y=\"61.0\" text-anchor=\"middle\" fill=\"#193447\" >9</text><text x=\"50\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >10</text></g></svg></span>",
     "ledtrad": "<p>Var korsar linjerna varandra? Läs av tiden och djupet där.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linjerna möts där \\(x=4\\) och \\(y=8\\)</p><p>Linjerna möts vid \\(x=4\\). Båda har då värdet \\(y=8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((4,8)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet står lika högt där linjerna möts</p><p>Linjerna möts vid \\(x=4\\) och \\(y=8\\). Efter 4 sekunder är djupet alltså 8 cm i båda kärlen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((4,8)\\).</p></div>",
     "svarstyp": "punkt",
     "rättSvar": "(4,8)",
     "tolerans": null,
@@ -208821,7 +208861,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>Fyll i värdetabellen för funktionen \\(y=3x+2\\).</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><th scope=\"row\">y</th><td>2</td><td>?</td><td>8</td><td>?</td></tr></tbody></table>",
     "ledtrad": "<p>Sätt in \\(x=1\\) och \\(x=3\\) i \\(3x+2\\). Ökar \\(y\\) lika mycket varje steg?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><p>\\(y=3\\cdot 1+2=5\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><p>\\(y=3\\cdot 3+2=11\\).</p></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=3x+2\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><th scope=\"row\">y</th><td>2</td><td>5</td><td>8</td><td>11</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 5 och 11.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><div class=\"facit-matte\">\\[y=3\\cdot 1+2=5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><div class=\"facit-matte\">\\[y=3\\cdot 3+2=11\\]</div></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=3x+2\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><th scope=\"row\">y</th><td>2</td><td>5</td><td>8</td><td>11</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 5 och 11.</p></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       5,
@@ -208941,7 +208981,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>Att hyra en cykel kostar \\(y\\) kr för \\(x\\) timmar. Priset ges av \\(y=80+45x\\).</p><p>Vilka tal fattas i värdetabellen?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>3</td><td>?</td></tr><tr><th scope=\"row\">y</th><td>80</td><td>125</td><td>?</td><td>350</td></tr></tbody></table>",
     "ledtrad": "<p>Vad kostar tre timmar? Hur många timmar kan man hyra för 350 kr?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><p>\\(y=45\\cdot 3+80=215\\).</p></li><li><p class=\"facit-rubrik\">Sätt \\(y=350\\) i formeln</p><p>\\(350=45x+80\\). Det ger \\(45x=270\\), alltså \\(x=6\\).</p></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=80+45x\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>3</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>80</td><td>125</td><td>215</td><td>350</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 215 och 6.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><div class=\"facit-matte\">\\[y=45\\cdot 3+80=215\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(y=350\\) i formeln</p><p>\\(350=45x+80\\). Det ger \\(45x=270\\), alltså \\(x=6\\).</p></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=80+45x\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>3</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>80</td><td>125</td><td>215</td><td>350</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 215 och 6.</p></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       215,
@@ -209010,7 +209050,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>Utgå från funktionen \\(y=12-2x\\).</p><p>a) Beräkna \\(y\\) då \\(x=3\\).</p><p>b) Bestäm \\(x\\) så att \\(y=2\\).</p>",
     "ledtrad": "<p><strong>a)</strong> Ersätt \\(x\\) med 3 i \\(12-2x\\).</p><p><strong>b)</strong> Vilket \\(x\\) gör att \\(12-2x\\) blir 2?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><p>\\(y=-2\\cdot 3+12=6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=6\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y=2\\)</p><p>\\(-2x+12=2\\).</p></li><li><p class=\"facit-rubrik\">Lös \\(12-2x=2\\)</p><p>\\(-2x=-10\\) ger \\(x=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\).</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><div class=\"facit-matte\">\\[y=-2\\cdot 3+12=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=6\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y=2\\)</p><p>\\(-2x+12=2\\).</p></li><li><p class=\"facit-rubrik\">Lös \\(12-2x=2\\)</p><p>\\(-2x=-10\\) ger \\(x=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\).</p></div></div></div></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       6,
@@ -209035,7 +209075,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Utgå från funktionen \\(y=12-2x\\).</p><p>Beräkna \\(y\\) då \\(x=3\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><p>\\(y=-2\\cdot 3+12=6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=6\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><div class=\"facit-matte\">\\[y=-2\\cdot 3+12=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=6\\).</p></div>",
         "ledtrad": "<p>Vad är \\(2\\cdot3\\)? Vad blir kvar av 12?</p>",
         "traningsniva": 1,
         "niva": "E",
@@ -209186,7 +209226,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>En tank töms på vatten. Efter \\(x\\) minuter finns \\(y\\) liter kvar.</p><p>Fyll i värdetabellen med hjälp av formeln \\(y=200-15x\\).</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>200</td><td>?</td><td>170</td><td>?</td></tr></tbody></table>",
     "ledtrad": "<p>Hur många liter rinner ut per minut? Räkna ut mängden efter 1 och 4 minuter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><p>\\(y=-15\\cdot 1+200=185\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><p>\\(y=-15\\cdot 4+200=140\\).</p></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=200-15x\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>200</td><td>185</td><td>170</td><td>140</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 185 och 140.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><div class=\"facit-matte\">\\[y=-15\\cdot 1+200=185\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><div class=\"facit-matte\">\\[y=-15\\cdot 4+200=140\\]</div></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=200-15x\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>200</td><td>185</td><td>170</td><td>140</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 185 och 140.</p></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       185,
@@ -209277,7 +209317,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>Funktionen \\(y=5-x\\) beskrivs också i värdetabellen. Vilka tal saknas?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>5</td></tr><tr><th scope=\"row\">y</th><td>?</td><td>?</td><td>3</td><td>?</td></tr></tbody></table>",
     "ledtrad": "<p>Vad blir kvar av 5 när du drar bort \\(x\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><p>\\(y=-0+5=5\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><p>\\(y=-1+5=4\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=5\\)</p><p>\\(y=-5+5=0\\).</p></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=5-x\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>5</td></tr><tr><th scope=\"row\">y</th><td>5</td><td>4</td><td>3</td><td>0</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 5, 4 och 0.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[y=-0+5=5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><div class=\"facit-matte\">\\[y=-1+5=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=5\\)</p><div class=\"facit-matte\">\\[y=-5+5=0\\]</div></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=5-x\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>5</td></tr><tr><th scope=\"row\">y</th><td>5</td><td>4</td><td>3</td><td>0</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 5, 4 och 0.</p></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       5,
@@ -209322,11 +209362,11 @@ window.BANKMA1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>En rät linje går genom punkterna i värdetabellen. Vilken formel beskriver linjen?</p><table class=\"data\"><tbody><tr><th scope=\"row\">\\(x\\)</th><td>−2</td><td>0</td><td>4</td></tr><tr><th scope=\"row\">\\(y\\)</th><td>1</td><td>4</td><td>10</td></tr></tbody></table>",
+    "t": "<p>En rät linje går genom punkterna i värdetabellen. Vilken formel beskriver linjen?</p><table class=\"data\"><tbody><tr><th scope=\"row\">\\(x\\)</th><td>−2</td><td>0</td><td>4</td></tr><tr><th scope=\"row\">\\(y\\)</th><td>−6</td><td>−1</td><td>9</td></tr></tbody></table>",
     "ledtrad": "<p>Vilket \\(y\\)-värde hör till \\(x=0\\)? Det ger \\(m\\) direkt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tabellen har kolumnen \\(x=0\\)</p><div class=\"facit-matte\">\\[m=4\\]</div></li><li><p class=\"facit-rubrik\">Från \\(x=-2\\) till \\(x=0\\) ökar \\(y\\) med 3</p><div class=\"facit-matte\">\\[k=\\dfrac{4-1}{0-(-2)}=\\dfrac32=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=4\\)</p><div class=\"facit-matte\">\\[1{,}5\\cdot4+4=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=1{,}5x+4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tabellen har kolumnen \\(x=0\\)</p><div class=\"facit-matte\">\\[m=-1\\]</div></li><li><p class=\"facit-rubrik\">Från \\(x=-2\\) till \\(x=0\\) ökar \\(y\\) med 5</p><div class=\"facit-matte\">\\[k=\\dfrac{-1-(-6)}{0-(-2)}=\\dfrac52=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=4\\)</p><div class=\"facit-matte\">\\[2{,}5\\cdot4-1=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2{,}5x-1\\)</p></div>",
     "svarstyp": "uttryck",
-    "rättSvar": "1.5*x+4",
+    "rättSvar": "2.5*x-1",
     "tolerans": null,
     "svarFormat": "uttryck",
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -209399,11 +209439,11 @@ window.BANKMA1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Vilket tal saknas i värdetabellen till funktionen \\(y=4x-1\\)?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><th scope=\"row\">y</th><td>−1</td><td>3</td><td>?</td><td>11</td></tr></tbody></table>",
-    "ledtrad": "<p>Vad är \\(4\\cdot2-1\\)? Hur mycket ökar \\(y\\) för varje steg?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><p>\\(y=4\\cdot 2-1=7\\).</p></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=4x-1\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><th scope=\"row\">y</th><td>−1</td><td>3</td><td>7</td><td>11</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
+    "t": "<p>Vilket tal saknas i värdetabellen till funktionen \\(y=5x-2\\)?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><th scope=\"row\">y</th><td>−2</td><td>3</td><td>?</td><td>13</td></tr></tbody></table>",
+    "ledtrad": "<p>Vad är \\(5\\cdot2-2\\)? Hur mycket ökar \\(y\\) för varje steg?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[y=5\\cdot 2-2=8\\]</div></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=5x-2\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><th scope=\"row\">y</th><td>−2</td><td>3</td><td>8</td><td>13</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8.</p></div>",
     "svarstyp": "numeriskt",
-    "rättSvar": 7,
+    "rättSvar": 8,
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -209458,7 +209498,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>Ali har gjort en värdetabell till funktionen \\(y=3x\\). I en kolumn har Ali lagt ihop \\(x\\) och 3 i stället för att multiplicera dem.</p><p>Vilket tal ska stå där i stället för det felaktiga värdet?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>3</td><td>6</td><td>6</td><td>12</td></tr></tbody></table>",
     "ledtrad": "<p>Vad är \\(3\\cdot1\\) och \\(3\\cdot2\\)? Vilken av kolumnerna stämmer inte?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök de båda sexorna</p><p>För \\(x=2\\) blir \\(y=3\\cdot2=6\\). För \\(x=3\\) har Ali räknat \\(3+3=6\\).</p></li><li><p class=\"facit-rubrik\">Använd formeln</p><p>När \\(x=3\\) ska det stå \\(3\\cdot3=9\\).</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>3</td><td>6</td><td>9</td><td>12</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök de båda sexorna</p><p>För \\(x=2\\) blir</p><div class=\"facit-matte\">\\[y=3\\cdot2=6\\]</div><p>För \\(x=3\\) har Ali räknat \\(3+3=6\\).</p></li><li><p class=\"facit-rubrik\">Använd formeln</p><p>När \\(x=3\\) ska det stå \\(3\\cdot3=9\\).</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>3</td><td>6</td><td>9</td><td>12</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9.</p></div>",
     "svarstyp": "numeriskt",
     "rättSvar": 9,
     "tolerans": 1e-09,
@@ -209486,7 +209526,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>En bil är 40 km hemifrån och kör vidare bort från hemmet. Efter \\(x\\) timmar är avståndet \\(y\\) km.</p><p>Fyll i värdetabellen för \\(y=40+70x\\).</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>?</td></tr><tr><th scope=\"row\">y</th><td>?</td><td>110</td><td>?</td><td>320</td></tr></tbody></table>",
     "ledtrad": "<p>Var är bilen vid start? Hur många timmar tar det att komma 320 km hemifrån?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><p>\\(y=70\\cdot 0+40=40\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><p>\\(y=70\\cdot 2+40=180\\).</p></li><li><p class=\"facit-rubrik\">Sätt \\(y=320\\) i formeln</p><p>\\(320=70x+40\\). Det ger \\(70x=280\\), alltså \\(x=4\\).</p></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=40+70x\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>40</td><td>110</td><td>180</td><td>320</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 40, 180 och 4.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[y=70\\cdot 0+40=40\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[y=70\\cdot 2+40=180\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(y=320\\) i formeln</p><p>\\(320=70x+40\\). Det ger \\(70x=280\\), alltså \\(x=4\\).</p></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=40+70x\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>40</td><td>110</td><td>180</td><td>320</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 40, 180 och 4.</p></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       40,
@@ -209532,7 +209572,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>En funktion beskrivs med formeln \\(y=4x-8\\). Bestäm följande värden utan att rita grafen.</p><p>a) Vilket är \\(y\\)-värdet där grafen skär \\(y\\)-axeln?</p><p>b) Vilket är \\(x\\)-värdet där grafen skär \\(x\\)-axeln?</p>",
     "ledtrad": "<p><strong>a)</strong> På \\(y\\)-axeln är \\(x=0\\). Vad blir \\(4\\cdot0-8\\)?</p><p><strong>b)</strong> På \\(x\\)-axeln är \\(y=0\\). När är \\(4x-8=0\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(x=0\\)</p><p>\\(y=4\\cdot 0-8=-8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-8\\). Skärningspunkten är \\((0,-8)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y=0\\)</p><p>\\(4x-8=0\\) ger \\(4x=8\\). Därför är \\(x=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\). Skärningspunkten är \\((2,0)\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(x=0\\)</p><div class=\"facit-matte\">\\[y=4\\cdot 0-8=-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-8\\). Skärningspunkten är \\((0,-8)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y=0\\)</p><p>\\(4x-8=0\\) ger \\(4x=8\\). Därför är \\(x=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\). Skärningspunkten är \\((2,0)\\).</p></div></div></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       -8,
@@ -209557,7 +209597,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En funktion beskrivs med formeln \\(y=4x-8\\). Bestäm följande värden utan att rita grafen.</p><p>Vilket är \\(y\\)-värdet där grafen skär \\(y\\)-axeln?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(x=0\\)</p><p>\\(y=4\\cdot 0-8=-8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-8\\). Skärningspunkten är \\((0,-8)\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(x=0\\)</p><div class=\"facit-matte\">\\[y=4\\cdot 0-8=-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-8\\). Skärningspunkten är \\((0,-8)\\).</p></div>",
         "ledtrad": "<p>På \\(y\\)-axeln är \\(x=0\\). Vad blir \\(4\\cdot0-8\\)?</p>",
         "traningsniva": 3,
         "niva": "E",
@@ -209749,7 +209789,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>Fyll i de båda luckorna i värdetabellen för \\(y=7x+5\\).</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>?</td><td>3</td><td>7</td></tr><tr><th scope=\"row\">y</th><td>12</td><td>19</td><td>26</td><td>?</td></tr></tbody></table>",
     "ledtrad": "<p>Vilket \\(x\\) ger \\(y=19\\)? Sätt sedan in \\(x=7\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y=19\\) i formeln</p><p>\\(19=7x+5\\). Det ger \\(7x=14\\), alltså \\(x=2\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=7\\)</p><p>\\(y=7\\cdot 7+5=54\\).</p></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=7x+5\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>3</td><td>7</td></tr><tr><th scope=\"row\">y</th><td>12</td><td>19</td><td>26</td><td>54</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 2 och 54.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y=19\\) i formeln</p><p>\\(19=7x+5\\). Det ger \\(7x=14\\), alltså \\(x=2\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=7\\)</p><div class=\"facit-matte\">\\[y=7\\cdot 7+5=54\\]</div></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=7x+5\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>3</td><td>7</td></tr><tr><th scope=\"row\">y</th><td>12</td><td>19</td><td>26</td><td>54</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 2 och 54.</p></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       2,
@@ -209834,7 +209874,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>En funktion har formeln \\(y=60-3x\\). Vilka tre tal saknas?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>?</td><td>10</td><td>15</td><td>20</td></tr><tr><th scope=\"row\">y</th><td>60</td><td>45</td><td>30</td><td>?</td><td>?</td></tr></tbody></table>",
     "ledtrad": "<p>\\(y\\) minskar med 3 för varje steg i \\(x\\). Vilket \\(x\\) ger 45? Vad blir \\(y\\) för 15 och 20?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y=45\\) i formeln</p><p>\\(45=-3x+60\\). Det ger \\(-3x=-15\\), alltså \\(x=5\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=15\\)</p><p>\\(y=-3\\cdot 15+60=15\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=20\\)</p><p>\\(y=-3\\cdot 20+60=0\\).</p></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=60-3x\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>5</td><td>10</td><td>15</td><td>20</td></tr><tr><th scope=\"row\">y</th><td>60</td><td>45</td><td>30</td><td>15</td><td>0</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 5, 15 och 0.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y=45\\) i formeln</p><p>\\(45=-3x+60\\). Det ger \\(-3x=-15\\), alltså \\(x=5\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=15\\)</p><div class=\"facit-matte\">\\[y=-3\\cdot 15+60=15\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=20\\)</p><div class=\"facit-matte\">\\[y=-3\\cdot 20+60=0\\]</div></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=60-3x\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>5</td><td>10</td><td>15</td><td>20</td></tr><tr><th scope=\"row\">y</th><td>60</td><td>45</td><td>30</td><td>15</td><td>0</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 5, 15 och 0.</p></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       5,
@@ -210121,7 +210161,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>Läs av skärningspunkten mellan graferna till \\(y=2x+1\\) och \\(y=-x+7\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 359\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-1,-1) och (3,7). Rät linje genom (-1,8) och (6,1).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"357\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M79 30v260M105 30v260M131 30v260M157 30v260M183 30v260M209 30v260M235 30v260M261 30v260M79 290.0h182M79 264.0h182M79 238.0h182M79 212.0h182M79 186.0h182M79 160.0h182M79 134.0h182M79 108.0h182M79 82.0h182M79 56.0h182M79 30.0h182\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M79 238.0H275 M105 290V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M276 238.0l-9 -4v8Z M105 13l-4 9h8Z\"/><text x=\"282\" y=\"254.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"120\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M79 264.0L196.0 30.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><path d=\"M28 340h24\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.8\" /><text x=\"110\" y=\"345\" text-anchor=\"middle\" fill=\"#b2371a\" >y = 2x+1</text><path d=\"M79 30.0L261 212.0\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.9\"/><path d=\"M186 340h24\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.8\"/><text x=\"268\" y=\"345\" text-anchor=\"middle\" fill=\"#095e98\" >y = −x+7</text><text x=\"79\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"105\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"131\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"157\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"183\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"209\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"235\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"261\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"63\" y=\"295.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"63\" y=\"269.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"63\" y=\"243.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"63\" y=\"217.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"63\" y=\"191.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"63\" y=\"165.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"63\" y=\"139.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"63\" y=\"113.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"63\" y=\"87.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"63\" y=\"61.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"63\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >8</text></g></svg></span>",
     "ledtrad": "<p>Var möts linjerna? Kontrollera punkten i båda formlerna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linjerna möts där \\(x=2\\) och \\(y=5\\)</p><p>Linjerna möts vid \\(x=2\\). Båda har då värdet \\(y=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2,5)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta punkten där linjerna möts</p><p>Linjerna möts vid \\(x=2\\). Båda har då värdet \\(y=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2,5)\\).</p></div>",
     "svarstyp": "punkt",
     "rättSvar": "(2,5)",
     "tolerans": null,
@@ -210205,7 +210245,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>I vilken punkt skär de två graferna varandra?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 363\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (0,10) och (5,0). Rät linje genom (0,1) och (7,8).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"361\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M86 30v264M110 30v264M134 30v264M158 30v264M182 30v264M206 30v264M230 30v264M254 30v264M86 294.0h168M86 270.0h168M86 246.0h168M86 222.0h168M86 198.0h168M86 174.0h168M86 150.0h168M86 126.0h168M86 102.0h168M86 78.0h168M86 54.0h168M86 30.0h168\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M86 270.0H268 M86 294V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M269 270.0l-9 -4v8Z M86 13l-4 9h8Z\"/><text x=\"275\" y=\"286.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"101\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M86 30.0L218.0 294.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><path d=\"M28 344h24\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.8\" /><text x=\"110\" y=\"349\" text-anchor=\"middle\" fill=\"#b2371a\" >y = −2x+10</text><path d=\"M86 246.0L254 78.0\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.9\"/><path d=\"M186 344h24\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.8\"/><text x=\"268\" y=\"349\" text-anchor=\"middle\" fill=\"#095e98\" >y = x+1</text><text x=\"86\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"110\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"134\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"158\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"182\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"206\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"230\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"254\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"70\" y=\"299.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"70\" y=\"275.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"70\" y=\"251.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"70\" y=\"227.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"70\" y=\"203.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"70\" y=\"179.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"70\" y=\"155.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"70\" y=\"131.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"70\" y=\"107.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"70\" y=\"83.0\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"70\" y=\"59.0\" text-anchor=\"middle\" fill=\"#193447\" >9</text><text x=\"70\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >10</text></g></svg></span>",
     "ledtrad": "<p>Var korsar linjerna varandra? Hur långt är det dit från varje axel?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linjerna möts där \\(x=3\\) och \\(y=4\\)</p><p>Linjerna möts vid \\(x=3\\). Båda har då värdet \\(y=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3,4)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta punkten där linjerna möts</p><p>Linjerna möts vid \\(x=3\\). Båda har då värdet \\(y=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3,4)\\).</p></div>",
     "svarstyp": "punkt",
     "rättSvar": "(3,4)",
     "tolerans": null,
@@ -210310,7 +210350,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>Det kostar \\(y\\) kr att hyra ett skåp i \\(x\\) hela timmar. Fyll i värdetabellen för \\(y=10+5x\\).</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>15</td><td>?</td><td>?</td><td>30</td></tr></tbody></table>",
     "ledtrad": "<p>Sätt in \\(x=2\\) och \\(x=3\\). Hur mycket dyrare blir det per timme?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><p>\\(y=5\\cdot 2+10=20\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><p>\\(y=5\\cdot 3+10=25\\).</p></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=10+5x\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>15</td><td>20</td><td>25</td><td>30</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 20 och 25.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[y=5\\cdot 2+10=20\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><div class=\"facit-matte\">\\[y=5\\cdot 3+10=25\\]</div></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=10+5x\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>15</td><td>20</td><td>25</td><td>30</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 20 och 25.</p></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       20,
@@ -210353,7 +210393,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>En träbit torkar. Efter \\(x\\) dygn är längden \\(y\\) mm enligt formeln \\(y=80-2x\\).</p><p>Ett värde i den undre raden har skrivits av fel. Vilket är det rätta värdet?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>4</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>80</td><td>76</td><td>73</td><td>68</td></tr></tbody></table>",
     "ledtrad": "<p>Vad blir \\(80-2x\\) för vart och ett av dygnen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna de rätta värdena</p><p>För \\(x=4\\) ger formeln \\(y=-2\\cdot 4+80=72\\).</p></li><li><p class=\"facit-rubrik\">De andra kolumnerna stämmer med \\(y=80-2x\\)</p><p>De andra talparen stämmer.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>4</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>80</td><td>76</td><td>72</td><td>68</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna de rätta värdena</p><p>För \\(x=4\\) ger formeln</p><div class=\"facit-matte\">\\[y=-2\\cdot 4+80=72\\]</div></li><li><p class=\"facit-rubrik\">De andra kolumnerna stämmer med \\(y=80-2x\\)</p><p>De andra talparen stämmer.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>4</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>80</td><td>76</td><td>72</td><td>68</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72.</p></div>",
     "svarstyp": "numeriskt",
     "rättSvar": 72,
     "tolerans": 1e-09,
@@ -210381,7 +210421,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>En färja tar 48 passagerare per tur. Om färjan är full varje gång har \\(y=48x\\) passagerare åkt med efter \\(x\\) turer.</p><p>Vilka tal saknas i värdetabellen?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>48</td><td>?</td><td>?</td><td>192</td></tr></tbody></table>",
     "ledtrad": "<p>Hur många passagerare åker på två fulla turer? På tre?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><p>\\(y=48\\cdot 2=96\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><p>\\(y=48\\cdot 3=144\\).</p></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=48x\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>48</td><td>96</td><td>144</td><td>192</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 96 och 144.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><div class=\"facit-matte\">\\[y=48\\cdot 2=96\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><div class=\"facit-matte\">\\[y=48\\cdot 3=144\\]</div></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=48x\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>48</td><td>96</td><td>144</td><td>192</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 96 och 144.</p></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       96,
@@ -210423,7 +210463,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>En funktion beskrivs med formeln \\(y=3x+1\\).</p><p>a) Beräkna \\(y\\) då \\(x=5\\).</p><p>b) Bestäm \\(x\\) så att \\(y=31\\).</p>",
     "ledtrad": "<p><strong>a)</strong> Ersätt \\(x\\) med 5 i \\(3x+1\\).</p><p><strong>b)</strong> Vilket \\(x\\) gör att \\(3x+1\\) blir 31?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=5\\)</p><p>\\(y=3\\cdot 5+1=16\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=16\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y=31\\)</p><p>\\(3x+1=31\\).</p></li><li><p class=\"facit-rubrik\">Lös \\(3x+1=31\\)</p><p>\\(3x=30\\) ger \\(x=10\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=10\\).</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=5\\)</p><div class=\"facit-matte\">\\[y=3\\cdot 5+1=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=16\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y=31\\)</p><p>\\(3x+1=31\\).</p></li><li><p class=\"facit-rubrik\">Lös \\(3x+1=31\\)</p><p>\\(3x=30\\) ger \\(x=10\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=10\\).</p></div></div></div></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       16,
@@ -210448,7 +210488,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En funktion beskrivs med formeln \\(y=3x+1\\).</p><p>Beräkna \\(y\\) då \\(x=5\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=5\\)</p><p>\\(y=3\\cdot 5+1=16\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=16\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=5\\)</p><div class=\"facit-matte\">\\[y=3\\cdot 5+1=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=16\\).</p></div>",
         "ledtrad": "<p>Vad är \\(3\\cdot5\\)? Vad ska läggas till?</p>",
         "traningsniva": 1,
         "niva": "E",
@@ -210494,7 +210534,7 @@ window.BANKMA1 = [
     "självrättning": false,
     "t": "<p>En funktion beskrivs med orden ”\\(y\\) är 10 minus \\(x\\).”</p><p>a) Beskriv funktionen med en formel.</p><p>b) Gör en värdetabell för \\(x=0, 2, 4\\) och \\(6\\).</p><p>c) Rita grafen för \\(0\\le x\\le 10\\).</p>",
     "ledtrad": "<p>Skriv ”10 minus \\(x\\)” med räknetecken. Vilka \\(y\\)-värden får du för \\(x=0\\), 2, 4 och 6?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) ”10 minus \\(x\\)” blir \\(10-x\\)</p><p>Utgå från 10 och subtrahera \\(x\\). Formeln är \\(y=-x+10\\).</p></li><li><p class=\"facit-rubrik\">b) Sätt in \\(x=0\\), 2, 4 och 6</p><p>Sätt in ett \\(x\\)-värde i taget. För \\(x=2\\) får vi \\(y=-2+10=8\\).</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>4</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>10</td><td>8</td><td>6</td><td>4</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">c) Rita linjen för \\(0\\le x\\le10\\)</p><p>Markera talparen i koordinatsystemet och dra en rät linje genom punkterna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 327\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (0,10) och (10,0).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"325\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M40 30v260M66 30v260M92 30v260M118 30v260M144 30v260M170 30v260M196 30v260M222 30v260M248 30v260M274 30v260M300 30v260M40 290.0h260M40 264.0h260M40 238.0h260M40 212.0h260M40 186.0h260M40 160.0h260M40 134.0h260M40 108.0h260M40 82.0h260M40 56.0h260M40 30.0h260\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M40 290.0H314 M40 290V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M315 290.0l-9 -4v8Z M40 13l-4 9h8Z\"/><text x=\"321\" y=\"306.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"55\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M40 30.0L300 290.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><circle cx=\"40\" cy=\"30.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"92\" cy=\"82.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"144\" cy=\"134.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"196\" cy=\"186.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"40\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"66\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"92\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"118\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"144\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"170\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"196\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"222\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"248\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"274\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >9</text><text x=\"300\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >10</text><text x=\"24\" y=\"295.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"24\" y=\"269.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"24\" y=\"243.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"24\" y=\"217.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"24\" y=\"191.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"24\" y=\"165.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"24\" y=\"139.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"24\" y=\"113.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"24\" y=\"87.0\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"24\" y=\"61.0\" text-anchor=\"middle\" fill=\"#193447\" >9</text><text x=\"24\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >10</text></g></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(y=-x+10\\). b) och c) Se värdetabellen och grafen ovan.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) ”10 minus \\(x\\)” blir \\(10-x\\)</p><p>Utgå från 10 och subtrahera \\(x\\). Formeln är \\(y=-x+10\\).</p></li><li><p class=\"facit-rubrik\">b) Sätt in \\(x=0\\), 2, 4 och 6</p><p>Sätt in ett \\(x\\)-värde i taget. För \\(x=2\\) får vi</p><div class=\"facit-matte\">\\[y=-2+10=8\\]</div><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>4</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>10</td><td>8</td><td>6</td><td>4</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">c) Rita linjen för \\(0\\le x\\le10\\)</p><p>Markera talparen i koordinatsystemet och dra en rät linje genom punkterna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 327\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (0,10) och (10,0).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"325\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M40 30v260M66 30v260M92 30v260M118 30v260M144 30v260M170 30v260M196 30v260M222 30v260M248 30v260M274 30v260M300 30v260M40 290.0h260M40 264.0h260M40 238.0h260M40 212.0h260M40 186.0h260M40 160.0h260M40 134.0h260M40 108.0h260M40 82.0h260M40 56.0h260M40 30.0h260\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M40 290.0H314 M40 290V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M315 290.0l-9 -4v8Z M40 13l-4 9h8Z\"/><text x=\"321\" y=\"306.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"55\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M40 30.0L300 290.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><circle cx=\"40\" cy=\"30.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"92\" cy=\"82.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"144\" cy=\"134.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"196\" cy=\"186.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"40\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"66\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"92\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"118\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"144\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"170\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"196\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"222\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"248\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"274\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >9</text><text x=\"300\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >10</text><text x=\"24\" y=\"295.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"24\" y=\"269.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"24\" y=\"243.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"24\" y=\"217.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"24\" y=\"191.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"24\" y=\"165.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"24\" y=\"139.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"24\" y=\"113.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"24\" y=\"87.0\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"24\" y=\"61.0\" text-anchor=\"middle\" fill=\"#193447\" >9</text><text x=\"24\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >10</text></g></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(y=-x+10\\). b) och c) Se värdetabellen och grafen ovan.</p></div>",
     "svarstyp": "figur",
     "rättSvar": null,
     "tolerans": null,
@@ -210521,7 +210561,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>En funktion beskrivs med formeln \\(y=20+35x\\).</p><p>Vilka tal saknas i värdetabellen?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>4</td><td>?</td></tr><tr><th scope=\"row\">y</th><td>55</td><td>90</td><td>?</td><td>300</td></tr></tbody></table>",
     "ledtrad": "<p>Sätt in \\(x=4\\). Vilket \\(x\\) ger \\(y=300\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><p>\\(y=35\\cdot 4+20=160\\).</p></li><li><p class=\"facit-rubrik\">Sätt \\(y=300\\) i formeln</p><p>\\(300=35x+20\\). Det ger \\(35x=280\\), alltså \\(x=8\\).</p></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=20+35x\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>4</td><td>8</td></tr><tr><th scope=\"row\">y</th><td>55</td><td>90</td><td>160</td><td>300</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 160 och 8.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><div class=\"facit-matte\">\\[y=35\\cdot 4+20=160\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(y=300\\) i formeln</p><p>\\(300=35x+20\\). Det ger \\(35x=280\\), alltså \\(x=8\\).</p></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=20+35x\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>4</td><td>8</td></tr><tr><th scope=\"row\">y</th><td>55</td><td>90</td><td>160</td><td>300</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 160 och 8.</p></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       160,
@@ -210745,7 +210785,7 @@ window.BANKMA1 = [
     "självrättning": false,
     "t": "<p>Utgå från funktionen \\(y=-3x-2\\). Visa utan att rita grafen hur du bestämmer skärningspunkten med</p><p>a) \\(y\\)-axeln</p><p>b) \\(x\\)-axeln.</p>",
     "ledtrad": "<p>Vad är \\(x\\) på \\(y\\)-axeln, och vad är \\(y\\) på \\(x\\)-axeln?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) På \\(y\\)-axeln är \\(x=0\\)</p><p>\\(y=-3\\cdot 0-2=-2\\). Punkten är \\((0,-2)\\).</p></li><li><p class=\"facit-rubrik\">b) På \\(x\\)-axeln är \\(y=0\\)</p><p>\\(-3x-2=0\\) ger \\(-3x=2\\). Dividera med \\(-3\\) för att få \\(x=-\\frac{2}{3}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\((0,-2)\\). b) \\((-\\frac{2}{3},0)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) På \\(y\\)-axeln är \\(x=0\\)</p><div class=\"facit-matte\">\\[y=-3\\cdot 0-2=-2\\]</div><p>Punkten är \\((0,-2)\\).</p></li><li><p class=\"facit-rubrik\">b) På \\(x\\)-axeln är \\(y=0\\)</p><p>\\(-3x-2=0\\) ger \\(-3x=2\\). Dividera med \\(-3\\) för att få \\(x=-\\frac{2}{3}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\((0,-2)\\). b) \\((-\\frac{2}{3},0)\\).</p></div>",
     "svarstyp": "resonemang",
     "rättSvar": null,
     "tolerans": null,
@@ -210773,7 +210813,7 @@ window.BANKMA1 = [
     "självrättning": false,
     "t": "<p>Om det tar \\(x\\) sekunder från blixten till åskknallen är avståndet till blixten ungefär \\(y\\) km, där \\(y=\\frac{x}{3}\\).</p><p>a) Hur långt bort är blixten om det tar 12 sekunder innan du hör åskan?</p><p>b) Gör en värdetabell för \\(x=0\\), \\(3\\), \\(6\\) och \\(9\\).</p><p>c) Rita grafen för \\(0\\le x\\le 12\\).</p>",
     "ledtrad": "<p>Hur många gånger går 3 i 12? Vilka värden får \\(y\\) i tabellen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Sätt \\(x=12\\)</p><p>Avståndet blir \\(12/3=4\\) km.</p></li><li><p class=\"facit-rubrik\">b) Dela varje tid med 3</p><p>För till exempel 6 s är avståndet \\(6/3=2\\) km.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x (s)</th><td>0</td><td>3</td><td>6</td><td>9</td></tr><tr><th scope=\"row\">y (km)</th><td>0</td><td>1</td><td>2</td><td>3</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">c) Tiden på den vågräta axeln, avståndet på den lodräta</p><p>Markera talparen och dra linjen från \\((0,0)\\) till \\((12,4)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 182\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (0,0) och (12,4).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"180\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M32 30v115M55 30v115M78 30v115M101 30v115M124 30v115M147 30v115M170 30v115M193 30v115M216 30v115M239 30v115M262 30v115M285 30v115M308 30v115M32 145.0h276M32 122.0h276M32 99.0h276M32 76.0h276M32 53.0h276M32 30.0h276\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M32 145.0H322 M32 145V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M323 145.0l-9 -4v8Z M32 13l-4 9h8Z\"/><text x=\"329\" y=\"161.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"47\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M32 145.0L308 53.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><circle cx=\"32\" cy=\"145.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"101\" cy=\"122.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"170\" cy=\"99.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"239\" cy=\"76.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"308\" cy=\"53.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"32\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"55\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"78\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"101\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"124\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"147\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"170\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"193\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"216\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"239\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >9</text><text x=\"262\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >10</text><text x=\"285\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >11</text><text x=\"308\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >12</text><text x=\"16\" y=\"150.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"16\" y=\"127.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"16\" y=\"104.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"16\" y=\"81.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"16\" y=\"58.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"16\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text></g></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) Cirka 4 km. b) och c) Se värdetabellen och grafen ovan.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Sätt \\(x=12\\)</p><p>Avståndet blir \\(\\dfrac{12}{3}=4\\) km.</p></li><li><p class=\"facit-rubrik\">b) Dela varje tid med 3</p><p>För till exempel 6 s är avståndet \\(\\dfrac{6}{3}=2\\) km.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x (s)</th><td>0</td><td>3</td><td>6</td><td>9</td></tr><tr><th scope=\"row\">y (km)</th><td>0</td><td>1</td><td>2</td><td>3</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">c) Tiden på den vågräta axeln, avståndet på den lodräta</p><p>Markera talparen och dra linjen från \\((0,0)\\) till \\((12,4)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 182\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (0,0) och (12,4).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"180\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M32 30v115M55 30v115M78 30v115M101 30v115M124 30v115M147 30v115M170 30v115M193 30v115M216 30v115M239 30v115M262 30v115M285 30v115M308 30v115M32 145.0h276M32 122.0h276M32 99.0h276M32 76.0h276M32 53.0h276M32 30.0h276\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M32 145.0H322 M32 145V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M323 145.0l-9 -4v8Z M32 13l-4 9h8Z\"/><text x=\"329\" y=\"161.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"47\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M32 145.0L308 53.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><circle cx=\"32\" cy=\"145.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"101\" cy=\"122.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"170\" cy=\"99.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"239\" cy=\"76.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"308\" cy=\"53.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"32\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"55\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"78\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"101\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"124\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"147\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"170\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"193\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"216\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"239\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >9</text><text x=\"262\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >10</text><text x=\"285\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >11</text><text x=\"308\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >12</text><text x=\"16\" y=\"150.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"16\" y=\"127.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"16\" y=\"104.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"16\" y=\"81.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"16\" y=\"58.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"16\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text></g></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) Cirka 4 km. b) och c) Se värdetabellen och grafen ovan.</p></div>",
     "svarstyp": "figur",
     "rättSvar": null,
     "tolerans": null,
@@ -210800,7 +210840,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>En funktion har formeln \\(y=2x+5\\).</p><p>a) Beräkna \\(y\\) då \\(x=0\\).</p><p>b) Bestäm \\(x\\) så att \\(y=13\\).</p>",
     "ledtrad": "<p><strong>a)</strong> Vad blir \\(2\\cdot0\\)?</p><p><strong>b)</strong> Dra först bort 5 från 13.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><p>\\(y=2\\cdot 0+5=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=5\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y=13\\)</p><p>\\(2x+5=13\\).</p></li><li><p class=\"facit-rubrik\">Lös \\(2x+5=13\\)</p><p>\\(2x=8\\) ger \\(x=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\).</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[y=2\\cdot 0+5=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=5\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y=13\\)</p><p>\\(2x+5=13\\).</p></li><li><p class=\"facit-rubrik\">Lös \\(2x+5=13\\)</p><p>\\(2x=8\\) ger \\(x=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\).</p></div></div></div></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       5,
@@ -210825,7 +210865,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En funktion har formeln \\(y=2x+5\\).</p><p>Beräkna \\(y\\) då \\(x=0\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><p>\\(y=2\\cdot 0+5=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=5\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[y=2\\cdot 0+5=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=5\\).</p></div>",
         "ledtrad": "<p>Vad blir \\(2\\cdot0\\)?</p>",
         "traningsniva": 1,
         "niva": "E",
@@ -211022,7 +211062,7 @@ window.BANKMA1 = [
     "självrättning": false,
     "t": "<p>”\\(y\\) är två mer än \\(x\\).”</p><p>a) Beskriv funktionen med en formel.</p><p>b) Gör en värdetabell för \\(x=-2, 0, 1\\) och \\(3\\).</p><p>c) Rita grafen.</p>",
     "ledtrad": "<p>Vad ska du göra med \\(x\\) för att få ett tal som är två mer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) ”Två mer än \\(x\\)” blir \\(x+2\\)</p><p>Addera 2 till \\(x\\). Formeln är \\(y=x+2\\).</p></li><li><p class=\"facit-rubrik\">b) Sätt in \\(x=-2\\), 0, 1 och 3</p><p>Sätt in ett \\(x\\)-värde i taget. För \\(x=0\\) får vi \\(y=0+2=2\\).</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−2</td><td>0</td><td>1</td><td>3</td></tr><tr><th scope=\"row\">y</th><td>0</td><td>2</td><td>3</td><td>5</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">c) Dra en rät linje genom punkterna</p><p>Markera talparen i koordinatsystemet och dra en rät linje genom punkterna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 327\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-4,-2) och (5,7).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"325\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M53 30v260M79 30v260M105 30v260M131 30v260M157 30v260M183 30v260M209 30v260M235 30v260M261 30v260M287 30v260M53 290.0h234M53 264.0h234M53 238.0h234M53 212.0h234M53 186.0h234M53 160.0h234M53 134.0h234M53 108.0h234M53 82.0h234M53 56.0h234M53 30.0h234\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M53 212.0H301 M157 290V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M302 212.0l-9 -4v8Z M157 13l-4 9h8Z\"/><text x=\"308\" y=\"228.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"172\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M53 264.0L287 30.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><circle cx=\"105\" cy=\"212.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"157\" cy=\"160.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"183\" cy=\"134.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"235\" cy=\"82.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"53\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"79\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"105\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"131\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"157\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"183\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"209\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"235\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"261\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"287\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"37\" y=\"295.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"37\" y=\"269.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"37\" y=\"243.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"37\" y=\"217.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"37\" y=\"191.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"37\" y=\"165.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"37\" y=\"139.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"37\" y=\"113.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"37\" y=\"87.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"37\" y=\"61.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"37\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text></g></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(y=x+2\\). b) och c) Se värdetabellen och grafen ovan.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) ”Två mer än \\(x\\)” blir \\(x+2\\)</p><p>Addera 2 till \\(x\\). Formeln är \\(y=x+2\\).</p></li><li><p class=\"facit-rubrik\">b) Sätt in \\(x=-2\\), 0, 1 och 3</p><p>Sätt in ett \\(x\\)-värde i taget. För \\(x=0\\) får vi</p><div class=\"facit-matte\">\\[y=0+2=2\\]</div><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−2</td><td>0</td><td>1</td><td>3</td></tr><tr><th scope=\"row\">y</th><td>0</td><td>2</td><td>3</td><td>5</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">c) Dra en rät linje genom punkterna</p><p>Markera talparen i koordinatsystemet och dra en rät linje genom punkterna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 327\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-4,-2) och (5,7).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"325\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M53 30v260M79 30v260M105 30v260M131 30v260M157 30v260M183 30v260M209 30v260M235 30v260M261 30v260M287 30v260M53 290.0h234M53 264.0h234M53 238.0h234M53 212.0h234M53 186.0h234M53 160.0h234M53 134.0h234M53 108.0h234M53 82.0h234M53 56.0h234M53 30.0h234\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M53 212.0H301 M157 290V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M302 212.0l-9 -4v8Z M157 13l-4 9h8Z\"/><text x=\"308\" y=\"228.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"172\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M53 264.0L287 30.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><circle cx=\"105\" cy=\"212.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"157\" cy=\"160.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"183\" cy=\"134.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"235\" cy=\"82.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"53\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"79\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"105\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"131\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"157\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"183\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"209\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"235\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"261\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"287\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"37\" y=\"295.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"37\" y=\"269.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"37\" y=\"243.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"37\" y=\"217.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"37\" y=\"191.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"37\" y=\"165.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"37\" y=\"139.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"37\" y=\"113.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"37\" y=\"87.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"37\" y=\"61.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"37\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text></g></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(y=x+2\\). b) och c) Se värdetabellen och grafen ovan.</p></div>",
     "svarstyp": "figur",
     "rättSvar": null,
     "tolerans": null,
@@ -211049,7 +211089,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>Vilka tal saknas i värdetabellen för funktionen \\(y=x-6\\)?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>4</td><td>?</td></tr><tr><th scope=\"row\">y</th><td>−6</td><td>−4</td><td>?</td><td>0</td></tr></tbody></table>",
     "ledtrad": "<p>Vad blir \\(4-6\\)? Vilket \\(x\\) ger \\(y=0\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><p>\\(y=4-6=-2\\).</p></li><li><p class=\"facit-rubrik\">Sätt \\(y=0\\) i formeln</p><p>\\(0=x-6\\). Det ger \\(x=6\\).</p></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=x-6\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>4</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>−6</td><td>−4</td><td>−2</td><td>0</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen −2 och 6.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><div class=\"facit-matte\">\\[y=4-6=-2\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(y=0\\) i formeln</p><p>\\(0=x-6\\). Det ger \\(x=6\\).</p></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=x-6\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>4</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>−6</td><td>−4</td><td>−2</td><td>0</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen −2 och 6.</p></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       -2,
@@ -211164,7 +211204,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>En värdetabell ska göras till funktionen \\(y=4-3x\\).</p><p>a) Beräkna \\(y\\) då \\(x=-2\\).</p><p>b) Bestäm \\(x\\) så att \\(y=-8\\).</p>",
     "ledtrad": "<p><strong>a)</strong> Sätt in \\(x=-2\\) med parentes. Vad är \\(-3\\cdot(-2)\\)?</p><p><strong>b)</strong> Vilket \\(x\\) gör att \\(4-3x\\) blir \\(-8\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-2\\)</p><p>\\(y=-3\\cdot (-2)+4=10\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=10\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y=-8\\)</p><p>\\(-3x+4=-8\\).</p></li><li><p class=\"facit-rubrik\">Lös \\(4-3x=-8\\)</p><p>\\(-3x=-12\\) ger \\(x=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\).</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-2\\)</p><div class=\"facit-matte\">\\[y=-3\\cdot (-2)+4=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=10\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y=-8\\)</p><p>\\(-3x+4=-8\\).</p></li><li><p class=\"facit-rubrik\">Lös \\(4-3x=-8\\)</p><p>\\(-3x=-12\\) ger \\(x=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\).</p></div></div></div></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       10,
@@ -211189,7 +211229,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En värdetabell ska göras till funktionen \\(y=4-3x\\).</p><p>Beräkna \\(y\\) då \\(x=-2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-2\\)</p><p>\\(y=-3\\cdot (-2)+4=10\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=10\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-2\\)</p><div class=\"facit-matte\">\\[y=-3\\cdot (-2)+4=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=10\\).</p></div>",
         "ledtrad": "<p>Sätt in \\(x=-2\\) med parentes. Vad är \\(-3\\cdot(-2)\\)?</p>",
         "traningsniva": 2,
         "niva": "E",
@@ -211359,7 +211399,7 @@ window.BANKMA1 = [
     "självrättning": false,
     "t": "<p>En funktion beskrivs med orden ”Dela \\(x\\) med två och dra sedan bort ett.”</p><p>a) Beskriv funktionen med en formel.</p><p>b) Gör en värdetabell för \\(x=-4, 0, 2\\) och \\(6\\).</p><p>c) Rita grafen.</p>",
     "ledtrad": "<p>Vad är hälften av vart och ett av \\(x\\)-värdena? Vad ska du sedan dra bort?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Dela \\(x\\) med två och dra bort ett</p><p>Först får vi \\(\\frac{x}{2}\\). Sedan drar vi bort 1. Formeln är \\(y=0{,}5x-1\\).</p></li><li><p class=\"facit-rubrik\">b) Sätt in \\(x=-4\\), 0, 2 och 6</p><p>Sätt in ett \\(x\\)-värde i taget. För \\(x=0\\) får vi \\(y=0{,}5\\cdot 0-1=-1\\).</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−4</td><td>0</td><td>2</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>−3</td><td>−1</td><td>0</td><td>2</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">c) Linjen genom punkterna i tabellen</p><p>Markera talparen i koordinatsystemet och dra en rät linje genom punkterna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 251\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-4,-3) och (6,2).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"249\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M32 30v184M55 30v184M78 30v184M101 30v184M124 30v184M147 30v184M170 30v184M193 30v184M216 30v184M239 30v184M262 30v184M285 30v184M308 30v184M32 214.0h276M32 191.0h276M32 168.0h276M32 145.0h276M32 122.0h276M32 99.0h276M32 76.0h276M32 53.0h276M32 30.0h276\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M32 122.0H322 M147 214V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M323 122.0l-9 -4v8Z M147 13l-4 9h8Z\"/><text x=\"329\" y=\"138.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"162\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M32 202.5L308 64.5\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><circle cx=\"55\" cy=\"191.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"147\" cy=\"145.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"193\" cy=\"122.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"285\" cy=\"76.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"32\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >−5</text><text x=\"55\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"78\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"101\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"124\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"147\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"170\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"193\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"216\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"239\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"262\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"285\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"308\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"16\" y=\"219.0\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"16\" y=\"196.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"16\" y=\"173.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"16\" y=\"150.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"16\" y=\"127.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"16\" y=\"104.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"16\" y=\"81.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"16\" y=\"58.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"16\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text></g></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(y=0{,}5x-1\\). b) och c) Se värdetabellen och grafen ovan.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Dela \\(x\\) med två och dra bort ett</p><p>Först får vi \\(\\frac{x}{2}\\). Sedan drar vi bort 1. Formeln är \\(y=0{,}5x-1\\).</p></li><li><p class=\"facit-rubrik\">b) Sätt in \\(x=-4\\), 0, 2 och 6</p><p>Sätt in ett \\(x\\)-värde i taget. För \\(x=0\\) får vi</p><div class=\"facit-matte\">\\[y=0{,}5\\cdot 0-1=-1\\]</div><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−4</td><td>0</td><td>2</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>−3</td><td>−1</td><td>0</td><td>2</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">c) Linjen genom punkterna i tabellen</p><p>Markera talparen i koordinatsystemet och dra en rät linje genom punkterna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 251\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-4,-3) och (6,2).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"249\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M32 30v184M55 30v184M78 30v184M101 30v184M124 30v184M147 30v184M170 30v184M193 30v184M216 30v184M239 30v184M262 30v184M285 30v184M308 30v184M32 214.0h276M32 191.0h276M32 168.0h276M32 145.0h276M32 122.0h276M32 99.0h276M32 76.0h276M32 53.0h276M32 30.0h276\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M32 122.0H322 M147 214V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M323 122.0l-9 -4v8Z M147 13l-4 9h8Z\"/><text x=\"329\" y=\"138.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"162\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M32 202.5L308 64.5\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><circle cx=\"55\" cy=\"191.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"147\" cy=\"145.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"193\" cy=\"122.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"285\" cy=\"76.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"32\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >−5</text><text x=\"55\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"78\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"101\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"124\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"147\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"170\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"193\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"216\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"239\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"262\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"285\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"308\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"16\" y=\"219.0\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"16\" y=\"196.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"16\" y=\"173.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"16\" y=\"150.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"16\" y=\"127.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"16\" y=\"104.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"16\" y=\"81.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"16\" y=\"58.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"16\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text></g></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(y=0{,}5x-1\\). b) och c) Se värdetabellen och grafen ovan.</p></div>",
     "svarstyp": "figur",
     "rättSvar": null,
     "tolerans": null,
@@ -211414,7 +211454,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>Båda koordinaterna i grafernas skärningspunkt är negativa. Vilka är koordinaterna?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 359\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-5,-6) och (3,2). Rät linje genom (-6,1) och (1,-6).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"357\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M53 30v260M79 30v260M105 30v260M131 30v260M157 30v260M183 30v260M209 30v260M235 30v260M261 30v260M287 30v260M53 290.0h234M53 264.0h234M53 238.0h234M53 212.0h234M53 186.0h234M53 160.0h234M53 134.0h234M53 108.0h234M53 82.0h234M53 56.0h234M53 30.0h234\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M53 134.0H301 M209 290V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M302 134.0l-9 -4v8Z M209 13l-4 9h8Z\"/><text x=\"308\" y=\"150.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"224\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M79.0 290.0L287 82.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><path d=\"M28 340h24\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.8\" /><text x=\"110\" y=\"345\" text-anchor=\"middle\" fill=\"#b2371a\" >y = x−1</text><path d=\"M53 108.0L235.0 290.0\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.9\"/><path d=\"M186 340h24\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.8\"/><text x=\"268\" y=\"345\" text-anchor=\"middle\" fill=\"#095e98\" >y = −x−5</text><text x=\"53\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−6</text><text x=\"79\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−5</text><text x=\"105\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"131\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"157\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"183\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"209\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"235\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"261\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"287\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"37\" y=\"295.0\" text-anchor=\"middle\" fill=\"#193447\" >−6</text><text x=\"37\" y=\"269.0\" text-anchor=\"middle\" fill=\"#193447\" >−5</text><text x=\"37\" y=\"243.0\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"37\" y=\"217.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"37\" y=\"191.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"37\" y=\"165.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"37\" y=\"139.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"37\" y=\"113.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"37\" y=\"87.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"37\" y=\"61.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"37\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text></g></svg></span>",
     "ledtrad": "<p>Hur många rutor åt vänster och hur många nedåt från origo ligger punkten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linjerna möts där \\(x=-2\\) och \\(y=-3\\)</p><p>Linjerna möts vid \\(x=-2\\). Båda har då värdet \\(y=-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-2,-3)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta punkten där linjerna möts</p><p>Linjerna möts vid \\(x=-2\\). Båda har då värdet \\(y=-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-2,-3)\\).</p></div>",
     "svarstyp": "punkt",
     "rättSvar": "(-2,-3)",
     "tolerans": null,
@@ -211471,7 +211511,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>En dunk innehåller 12 liter saft. Det går åt 1,5 liter till varje kanna. När \\(x\\) kannor har fyllts finns \\(y=12-1{,}5x\\) liter kvar.</p><p>Vilka tal saknas i värdetabellen?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>?</td><td>4</td><td>?</td></tr><tr><th scope=\"row\">y</th><td>12</td><td>9</td><td>?</td><td>0</td></tr></tbody></table>",
     "ledtrad": "<p>Hur många kannor har fyllts när 9 liter är kvar? Hur mycket finns kvar efter 4 kannor?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y=9\\) i formeln</p><p>\\(9=-1{,}5x+12\\). Det ger \\(-1{,}5x=-3\\), alltså \\(x=2\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><p>\\(y=-1{,}5\\cdot 4+12=6\\).</p></li><li><p class=\"facit-rubrik\">Sätt \\(y=0\\) i formeln</p><p>\\(0=-1{,}5x+12\\). Det ger \\(-1{,}5x=-12\\), alltså \\(x=8\\).</p></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=12-1{,}5x\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>4</td><td>8</td></tr><tr><th scope=\"row\">y</th><td>12</td><td>9</td><td>6</td><td>0</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 2, 6 och 8.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y=9\\) i formeln</p><p>\\(9=-1{,}5x+12\\). Det ger \\(-1{,}5x=-3\\), alltså \\(x=2\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><div class=\"facit-matte\">\\[y=-1{,}5\\cdot 4+12=6\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(y=0\\) i formeln</p><p>\\(0=-1{,}5x+12\\). Det ger \\(-1{,}5x=-12\\), alltså \\(x=8\\).</p></li><li><p class=\"facit-rubrik\">Alla kolumner stämmer med \\(y=12-1{,}5x\\)</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>4</td><td>8</td></tr><tr><th scope=\"row\">y</th><td>12</td><td>9</td><td>6</td><td>0</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 2, 6 och 8.</p></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       2,
@@ -211613,7 +211653,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>Beräkna de båda värdena med hjälp av formeln \\(y=-2x-6\\).</p><p>a) Vilket är \\(y\\)-värdet där grafen skär \\(y\\)-axeln?</p><p>b) Vilket är \\(x\\)-värdet där grafen skär \\(x\\)-axeln?</p>",
     "ledtrad": "<p><strong>a)</strong> Sätt in \\(x=0\\) i \\(-2x-6\\).</p><p><strong>b)</strong> Vilket \\(x\\) gör att \\(-2x-6\\) blir 0?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(x=0\\)</p><p>\\(y=-2\\cdot 0-6=-6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-6\\). Skärningspunkten är \\((0,-6)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y=0\\)</p><p>\\(-2x-6=0\\) ger \\(-2x=6\\). Därför är \\(x=-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\). Skärningspunkten är \\((-3,0)\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(x=0\\)</p><div class=\"facit-matte\">\\[y=-2\\cdot 0-6=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-6\\). Skärningspunkten är \\((0,-6)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y=0\\)</p><p>\\(-2x-6=0\\) ger \\(-2x=6\\). Därför är \\(x=-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\). Skärningspunkten är \\((-3,0)\\).</p></div></div></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       -6,
@@ -211638,7 +211678,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Beräkna de båda värdena med hjälp av formeln \\(y=-2x-6\\).</p><p>Vilket är \\(y\\)-värdet där grafen skär \\(y\\)-axeln?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(x=0\\)</p><p>\\(y=-2\\cdot 0-6=-6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-6\\). Skärningspunkten är \\((0,-6)\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(x=0\\)</p><div class=\"facit-matte\">\\[y=-2\\cdot 0-6=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-6\\). Skärningspunkten är \\((0,-6)\\).</p></div>",
         "ledtrad": "<p>Vilket värde har \\(x\\) på \\(y\\)-axeln? Vad blir termen \\(-2x\\) då?</p>",
         "traningsniva": 3,
         "niva": "E",
@@ -211898,7 +211938,7 @@ window.BANKMA1 = [
     "självrättning": false,
     "t": "<p>En funktion beskrivs med formeln \\(y=2x-5\\). Beräkna utan att rita var linjen skär</p><p>a) \\(y\\)-axeln</p><p>b) \\(x\\)-axeln. Visa hur du gör.</p>",
     "ledtrad": "<p>Vilken koordinat är noll på varje axel?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) På \\(y\\)-axeln är \\(x=0\\)</p><p>\\(y=2\\cdot 0-5=-5\\). Punkten är \\((0,-5)\\).</p></li><li><p class=\"facit-rubrik\">b) På \\(x\\)-axeln är \\(y=0\\)</p><p>\\(2x-5=0\\) ger \\(2x=5\\). Dividera med \\(2\\) för att få \\(x=\\frac{5}{2}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\((0,-5)\\). b) \\((\\frac{5}{2},0)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) På \\(y\\)-axeln är \\(x=0\\)</p><div class=\"facit-matte\">\\[y=2\\cdot 0-5=-5\\]</div><p>Punkten är \\((0,-5)\\).</p></li><li><p class=\"facit-rubrik\">b) På \\(x\\)-axeln är \\(y=0\\)</p><p>\\(2x-5=0\\) ger \\(2x=5\\). Dividera med \\(2\\) för att få \\(x=\\frac{5}{2}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\((0,-5)\\). b) \\((\\frac{5}{2},0)\\).</p></div>",
     "svarstyp": "resonemang",
     "rättSvar": null,
     "tolerans": null,
@@ -213380,7 +213420,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "t": "<p>Vilken formel hör till grafen?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" viewBox=\"0 0 220 310\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom origo och (2, 4).\"><rect x=\"1\" y=\"1\" width=\"218\" height=\"308\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M56 30v240M76 30v240M96 30v240M116 30v240M136 30v240M156 30v240M176 30v240M56 270h120M56 250h120M56 230h120M56 210h120M56 190h120M56 170h120M56 150h120M56 130h120M56 110h120M56 90h120M56 70h120M56 50h120M56 30h120\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M56 150H190 M116 270V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M191 150l-9 -4v8Z M116 13l-4 9h8Z\"/><text x=\"198\" y=\"155\" text-anchor=\"start\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"126\" y=\"16\" text-anchor=\"start\" fill=\"#193447\" font-style=\"italic\">y</text><text x=\"56\" y=\"290\" text-anchor=\"middle\" fill=\"#193447\">−3</text><text x=\"76\" y=\"290\" text-anchor=\"middle\" fill=\"#193447\">−2</text><text x=\"96\" y=\"290\" text-anchor=\"middle\" fill=\"#193447\">−1</text><text x=\"116\" y=\"290\" text-anchor=\"middle\" fill=\"#193447\">0</text><text x=\"136\" y=\"290\" text-anchor=\"middle\" fill=\"#193447\">1</text><text x=\"156\" y=\"290\" text-anchor=\"middle\" fill=\"#193447\">2</text><text x=\"176\" y=\"290\" text-anchor=\"middle\" fill=\"#193447\">3</text><text x=\"48\" y=\"275\" text-anchor=\"end\" fill=\"#193447\">−6</text><text x=\"48\" y=\"255\" text-anchor=\"end\" fill=\"#193447\">−5</text><text x=\"48\" y=\"235\" text-anchor=\"end\" fill=\"#193447\">−4</text><text x=\"48\" y=\"215\" text-anchor=\"end\" fill=\"#193447\">−3</text><text x=\"48\" y=\"195\" text-anchor=\"end\" fill=\"#193447\">−2</text><text x=\"48\" y=\"175\" text-anchor=\"end\" fill=\"#193447\">−1</text><text x=\"48\" y=\"155\" text-anchor=\"end\" fill=\"#193447\">0</text><text x=\"48\" y=\"135\" text-anchor=\"end\" fill=\"#193447\">1</text><text x=\"48\" y=\"115\" text-anchor=\"end\" fill=\"#193447\">2</text><text x=\"48\" y=\"95\" text-anchor=\"end\" fill=\"#193447\">3</text><text x=\"48\" y=\"75\" text-anchor=\"end\" fill=\"#193447\">4</text><text x=\"48\" y=\"55\" text-anchor=\"end\" fill=\"#193447\">5</text><text x=\"48\" y=\"35\" text-anchor=\"end\" fill=\"#193447\">6</text><path d=\"M56.0 270.0L56.3 269.4L56.6 268.8L56.9 268.2L57.2 267.6L57.5 267.0L57.8 266.4L58.1 265.8L58.4 265.2L58.7 264.6L59.0 264.0L59.3 263.4L59.6 262.8L59.9 262.2L60.2 261.6L60.5 261.0L60.8 260.4L61.1 259.8L61.4 259.2L61.7 258.6L62.0 258.0L62.3 257.4L62.6 256.8L62.9 256.2L63.2 255.6L63.5 255.0L63.8 254.4L64.1 253.8L64.4 253.2L64.7 252.6L65.0 252.0L65.3 251.4L65.6 250.8L65.9 250.2L66.2 249.6L66.5 249.0L66.8 248.4L67.1 247.8L67.4 247.2L67.7 246.6L68.0 246.0L68.3 245.4L68.6 244.8L68.9 244.2L69.2 243.6L69.5 243.0L69.8 242.4L70.1 241.8L70.4 241.2L70.7 240.6L71.0 240.0L71.3 239.4L71.6 238.8L71.9 238.2L72.2 237.6L72.5 237.0L72.8 236.4L73.1 235.8L73.4 235.2L73.7 234.6L74.0 234.0L74.3 233.4L74.6 232.8L74.9 232.2L75.2 231.6L75.5 231.0L75.8 230.4L76.1 229.8L76.4 229.2L76.7 228.6L77.0 228.0L77.3 227.4L77.6 226.8L77.9 226.2L78.2 225.6L78.5 225.0L78.8 224.4L79.1 223.8L79.4 223.2L79.7 222.6L80.0 222.0L80.3 221.4L80.6 220.8L80.9 220.2L81.2 219.6L81.5 219.0L81.8 218.4L82.1 217.8L82.4 217.2L82.7 216.6L83.0 216.0L83.3 215.4L83.6 214.8L83.9 214.2L84.2 213.6L84.5 213.0L84.8 212.4L85.1 211.8L85.4 211.2L85.7 210.6L86.0 210.0L86.3 209.4L86.6 208.8L86.9 208.2L87.2 207.6L87.5 207.0L87.8 206.4L88.1 205.8L88.4 205.2L88.7 204.6L89.0 204.0L89.3 203.4L89.6 202.8L89.9 202.2L90.2 201.6L90.5 201.0L90.8 200.4L91.1 199.8L91.4 199.2L91.7 198.6L92.0 198.0L92.3 197.4L92.6 196.8L92.9 196.2L93.2 195.6L93.5 195.0L93.8 194.4L94.1 193.8L94.4 193.2L94.7 192.6L95.0 192.0L95.3 191.4L95.6 190.8L95.9 190.2L96.2 189.6L96.5 189.0L96.8 188.4L97.1 187.8L97.4 187.2L97.7 186.6L98.0 186.0L98.3 185.4L98.6 184.8L98.9 184.2L99.2 183.6L99.5 183.0L99.8 182.4L100.1 181.8L100.4 181.2L100.7 180.6L101.0 180.0L101.3 179.4L101.6 178.8L101.9 178.2L102.2 177.6L102.5 177.0L102.8 176.4L103.1 175.8L103.4 175.2L103.7 174.6L104.0 174.0L104.3 173.4L104.6 172.8L104.9 172.2L105.2 171.6L105.5 171.0L105.8 170.4L106.1 169.8L106.4 169.2L106.7 168.6L107.0 168.0L107.3 167.4L107.6 166.8L107.9 166.2L108.2 165.6L108.5 165.0L108.8 164.4L109.1 163.8L109.4 163.2L109.7 162.6L110.0 162.0L110.3 161.4L110.6 160.8L110.9 160.2L111.2 159.6L111.5 159.0L111.8 158.4L112.1 157.8L112.4 157.2L112.7 156.6L113.0 156.0L113.3 155.4L113.6 154.8L113.9 154.2L114.2 153.6L114.5 153.0L114.8 152.4L115.1 151.8L115.4 151.2L115.7 150.6L116.0 150.0L116.3 149.4L116.6 148.8L116.9 148.2L117.2 147.6L117.5 147.0L117.8 146.4L118.1 145.8L118.4 145.2L118.7 144.6L119.0 144.0L119.3 143.4L119.6 142.8L119.9 142.2L120.2 141.6L120.5 141.0L120.8 140.4L121.1 139.8L121.4 139.2L121.7 138.6L122.0 138.0L122.3 137.4L122.6 136.8L122.9 136.2L123.2 135.6L123.5 135.0L123.8 134.4L124.1 133.8L124.4 133.2L124.7 132.6L125.0 132.0L125.3 131.4L125.6 130.8L125.9 130.2L126.2 129.6L126.5 129.0L126.8 128.4L127.1 127.8L127.4 127.2L127.7 126.6L128.0 126.0L128.3 125.4L128.6 124.8L128.9 124.2L129.2 123.6L129.5 123.0L129.8 122.4L130.1 121.8L130.4 121.2L130.7 120.6L131.0 120.0L131.3 119.4L131.6 118.8L131.9 118.2L132.2 117.6L132.5 117.0L132.8 116.4L133.1 115.8L133.4 115.2L133.7 114.6L134.0 114.0L134.3 113.4L134.6 112.8L134.9 112.2L135.2 111.6L135.5 111.0L135.8 110.4L136.1 109.8L136.4 109.2L136.7 108.6L137.0 108.0L137.3 107.4L137.6 106.8L137.9 106.2L138.2 105.6L138.5 105.0L138.8 104.4L139.1 103.8L139.4 103.2L139.7 102.6L140.0 102.0L140.3 101.4L140.6 100.8L140.9 100.2L141.2 99.6L141.5 99.0L141.8 98.4L142.1 97.8L142.4 97.2L142.7 96.6L143.0 96.0L143.3 95.4L143.6 94.8L143.9 94.2L144.2 93.6L144.5 93.0L144.8 92.4L145.1 91.8L145.4 91.2L145.7 90.6L146.0 90.0L146.3 89.4L146.6 88.8L146.9 88.2L147.2 87.6L147.5 87.0L147.8 86.4L148.1 85.8L148.4 85.2L148.7 84.6L149.0 84.0L149.3 83.4L149.6 82.8L149.9 82.2L150.2 81.6L150.5 81.0L150.8 80.4L151.1 79.8L151.4 79.2L151.7 78.6L152.0 78.0L152.3 77.4L152.6 76.8L152.9 76.2L153.2 75.6L153.5 75.0L153.8 74.4L154.1 73.8L154.4 73.2L154.7 72.6L155.0 72.0L155.3 71.4L155.6 70.8L155.9 70.2L156.2 69.6L156.5 69.0L156.8 68.4L157.1 67.8L157.4 67.2L157.7 66.6L158.0 66.0L158.3 65.4L158.6 64.8L158.9 64.2L159.2 63.6L159.5 63.0L159.8 62.4L160.1 61.8L160.4 61.2L160.7 60.6L161.0 60.0L161.3 59.4L161.6 58.8L161.9 58.2L162.2 57.6L162.5 57.0L162.8 56.4L163.1 55.8L163.4 55.2L163.7 54.6L164.0 54.0L164.3 53.4L164.6 52.8L164.9 52.2L165.2 51.6L165.5 51.0L165.8 50.4L166.1 49.8L166.4 49.2L166.7 48.6L167.0 48.0L167.3 47.4L167.6 46.8L167.9 46.2L168.2 45.6L168.5 45.0L168.8 44.4L169.1 43.8L169.4 43.2L169.7 42.6L170.0 42.0L170.3 41.4L170.6 40.8L170.9 40.2L171.2 39.6L171.5 39.0L171.8 38.4L172.1 37.8L172.4 37.2L172.7 36.6L173.0 36.0L173.3 35.4L173.6 34.8L173.9 34.2L174.2 33.6L174.5 33.0L174.8 32.4L175.1 31.8L175.4 31.2L175.7 30.6L176.0 30.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /></g></svg></span>",
     "ledtrad": "<p>Läs av en punkt på grafen, till exempel där \\(x=1\\) eller \\(x=2\\). Vilken formel ger samma \\(y\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grafen går genom \\((0,\\ 0)\\) och \\((2,\\ 4)\\)</p><p>Grafen går genom \\((0,0)\\) och \\((2,4)\\).</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=2x\\)</p><p>\\(2\\cdot0=0\\) och \\(2\\cdot2=4\\). Båda stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2x\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grafen går genom \\((0,\\ 0)\\) och \\((2,\\ 4)\\)</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=2x\\)</p><p>\\(2\\cdot0=0\\) och \\(2\\cdot2=4\\). Båda stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2x\\).</p></div>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -213968,7 +214008,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "ledtrad": "<p>Hur många procent är en ruta? Var når linjen tidsaxeln om du förlänger den?</p>",
     "t": "<p>Elias spelar på mobilen utan att ladda den. Tabellen visar hur mycket batteri som är kvar.</p><table class=\"data\"><tbody><tr><th scope=\"row\">tid (h)</th><td>0</td><td>2</td><td>4</td><td>6</td></tr><tr><th scope=\"row\">batteri (%)</th><td>100</td><td>80</td><td>60</td><td>40</td></tr></tbody></table><p>a) Rita grafen i koordinatsystemet.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"290\" viewBox=\"0 0 290 188\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Tomt koordinatsystem med tid i timmar från 0 till 10 och batteri i procent från 0 till 100.\"><rect x=\"1\" y=\"1\" width=\"288\" height=\"186\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M56 30v100M76 30v100M96 30v100M116 30v100M136 30v100M156 30v100M176 30v100M196 30v100M216 30v100M236 30v100M256 30v100M56 130h200M56 110h200M56 90h200M56 70h200M56 50h200M56 30h200\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M56 130H262 M56 130V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M263 130l-9 -4v8Z M56 13l-4 9h8Z\"/><text x=\"156\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\">tid (h)</text><text x=\"66\" y=\"16\" text-anchor=\"start\" fill=\"#193447\">batteri (%)</text><text x=\"56\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">0</text><text x=\"76\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">1</text><text x=\"96\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">2</text><text x=\"116\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">3</text><text x=\"136\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">4</text><text x=\"156\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">5</text><text x=\"176\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">6</text><text x=\"196\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">7</text><text x=\"216\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">8</text><text x=\"236\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">9</text><text x=\"256\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">10</text><text x=\"48\" y=\"135\" text-anchor=\"end\" fill=\"#193447\">0</text><text x=\"48\" y=\"115\" text-anchor=\"end\" fill=\"#193447\">20</text><text x=\"48\" y=\"95\" text-anchor=\"end\" fill=\"#193447\">40</text><text x=\"48\" y=\"75\" text-anchor=\"end\" fill=\"#193447\">60</text><text x=\"48\" y=\"55\" text-anchor=\"end\" fill=\"#193447\">80</text><text x=\"48\" y=\"35\" text-anchor=\"end\" fill=\"#193447\">100</text></g></svg></span><p>b) Hur mycket batteri är kvar efter 3 timmar?</p><p>c) Batteriet fortsätter att laddas ur lika fort. Efter hur många timmar är det tomt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyra punkter, en varannan timme</p><p>Läs kolumnerna uppifrån och ned. Punkterna är \\((0,100)\\), \\((2,80)\\), \\((4,60)\\) och \\((6,40)\\).</p></li><li><p class=\"facit-rubrik\">Pricka in \\((2,\\ 80)\\): fyra rutor upp</p><p>För \\((2,80)\\): gå till 2 på tidsaxeln och sedan till 80 på batteriaxeln. Varje ruta uppåt är 20 %, så 80 % är fyra rutor upp.</p></li><li><p class=\"facit-rubrik\">Linjen sjunker 20 procentenheter på 2 timmar</p><p>Använd linjal.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"290\" viewBox=\"0 0 290 188\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Punkterna (0, 100), (2, 80), (4, 60) och (6, 40) och en rät linje genom dem.\"><rect x=\"1\" y=\"1\" width=\"288\" height=\"186\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M56 30v100M76 30v100M96 30v100M116 30v100M136 30v100M156 30v100M176 30v100M196 30v100M216 30v100M236 30v100M256 30v100M56 130h200M56 110h200M56 90h200M56 70h200M56 50h200M56 30h200\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M56 130H262 M56 130V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M263 130l-9 -4v8Z M56 13l-4 9h8Z\"/><text x=\"156\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\">tid (h)</text><text x=\"66\" y=\"16\" text-anchor=\"start\" fill=\"#193447\">batteri (%)</text><text x=\"56\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">0</text><text x=\"76\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">1</text><text x=\"96\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">2</text><text x=\"116\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">3</text><text x=\"136\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">4</text><text x=\"156\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">5</text><text x=\"176\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">6</text><text x=\"196\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">7</text><text x=\"216\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">8</text><text x=\"236\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">9</text><text x=\"256\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">10</text><text x=\"48\" y=\"135\" text-anchor=\"end\" fill=\"#193447\">0</text><text x=\"48\" y=\"115\" text-anchor=\"end\" fill=\"#193447\">20</text><text x=\"48\" y=\"95\" text-anchor=\"end\" fill=\"#193447\">40</text><text x=\"48\" y=\"75\" text-anchor=\"end\" fill=\"#193447\">60</text><text x=\"48\" y=\"55\" text-anchor=\"end\" fill=\"#193447\">80</text><text x=\"48\" y=\"35\" text-anchor=\"end\" fill=\"#193447\">100</text><path d=\"M56.0 30.0L56.5 30.2L57.0 30.5L57.5 30.8L58.0 31.0L58.5 31.2L59.0 31.5L59.5 31.8L60.0 32.0L60.5 32.2L61.0 32.5L61.5 32.8L62.0 33.0L62.5 33.2L63.0 33.5L63.5 33.8L64.0 34.0L64.5 34.2L65.0 34.5L65.5 34.8L66.0 35.0L66.5 35.2L67.0 35.5L67.5 35.8L68.0 36.0L68.5 36.2L69.0 36.5L69.5 36.8L70.0 37.0L70.5 37.2L71.0 37.5L71.5 37.8L72.0 38.0L72.5 38.2L73.0 38.5L73.5 38.8L74.0 39.0L74.5 39.2L75.0 39.5L75.5 39.8L76.0 40.0L76.5 40.2L77.0 40.5L77.5 40.8L78.0 41.0L78.5 41.2L79.0 41.5L79.5 41.8L80.0 42.0L80.5 42.2L81.0 42.5L81.5 42.8L82.0 43.0L82.5 43.2L83.0 43.5L83.5 43.8L84.0 44.0L84.5 44.2L85.0 44.5L85.5 44.8L86.0 45.0L86.5 45.2L87.0 45.5L87.5 45.8L88.0 46.0L88.5 46.2L89.0 46.5L89.5 46.8L90.0 47.0L90.5 47.2L91.0 47.5L91.5 47.8L92.0 48.0L92.5 48.2L93.0 48.5L93.5 48.8L94.0 49.0L94.5 49.2L95.0 49.5L95.5 49.8L96.0 50.0L96.5 50.2L97.0 50.5L97.5 50.8L98.0 51.0L98.5 51.2L99.0 51.5L99.5 51.8L100.0 52.0L100.5 52.2L101.0 52.5L101.5 52.8L102.0 53.0L102.5 53.2L103.0 53.5L103.5 53.8L104.0 54.0L104.5 54.2L105.0 54.5L105.5 54.8L106.0 55.0L106.5 55.2L107.0 55.5L107.5 55.8L108.0 56.0L108.5 56.2L109.0 56.5L109.5 56.8L110.0 57.0L110.5 57.2L111.0 57.5L111.5 57.8L112.0 58.0L112.5 58.2L113.0 58.5L113.5 58.8L114.0 59.0L114.5 59.2L115.0 59.5L115.5 59.8L116.0 60.0L116.5 60.2L117.0 60.5L117.5 60.8L118.0 61.0L118.5 61.2L119.0 61.5L119.5 61.8L120.0 62.0L120.5 62.2L121.0 62.5L121.5 62.8L122.0 63.0L122.5 63.2L123.0 63.5L123.5 63.8L124.0 64.0L124.5 64.2L125.0 64.5L125.5 64.8L126.0 65.0L126.5 65.2L127.0 65.5L127.5 65.8L128.0 66.0L128.5 66.2L129.0 66.5L129.5 66.8L130.0 67.0L130.5 67.2L131.0 67.5L131.5 67.8L132.0 68.0L132.5 68.2L133.0 68.5L133.5 68.8L134.0 69.0L134.5 69.2L135.0 69.5L135.5 69.8L136.0 70.0L136.5 70.2L137.0 70.5L137.5 70.8L138.0 71.0L138.5 71.2L139.0 71.5L139.5 71.8L140.0 72.0L140.5 72.2L141.0 72.5L141.5 72.8L142.0 73.0L142.5 73.2L143.0 73.5L143.5 73.8L144.0 74.0L144.5 74.2L145.0 74.5L145.5 74.8L146.0 75.0L146.5 75.2L147.0 75.5L147.5 75.8L148.0 76.0L148.5 76.2L149.0 76.5L149.5 76.8L150.0 77.0L150.5 77.2L151.0 77.5L151.5 77.8L152.0 78.0L152.5 78.2L153.0 78.5L153.5 78.8L154.0 79.0L154.5 79.2L155.0 79.5L155.5 79.8L156.0 80.0L156.5 80.2L157.0 80.5L157.5 80.8L158.0 81.0L158.5 81.2L159.0 81.5L159.5 81.8L160.0 82.0L160.5 82.2L161.0 82.5L161.5 82.8L162.0 83.0L162.5 83.2L163.0 83.5L163.5 83.8L164.0 84.0L164.5 84.2L165.0 84.5L165.5 84.8L166.0 85.0L166.5 85.2L167.0 85.5L167.5 85.8L168.0 86.0L168.5 86.2L169.0 86.5L169.5 86.8L170.0 87.0L170.5 87.2L171.0 87.5L171.5 87.8L172.0 88.0L172.5 88.2L173.0 88.5L173.5 88.8L174.0 89.0L174.5 89.2L175.0 89.5L175.5 89.8L176.0 90.0L176.5 90.2L177.0 90.5L177.5 90.8L178.0 91.0L178.5 91.2L179.0 91.5L179.5 91.8L180.0 92.0L180.5 92.2L181.0 92.5L181.5 92.8L182.0 93.0L182.5 93.2L183.0 93.5L183.5 93.8L184.0 94.0L184.5 94.2L185.0 94.5L185.5 94.8L186.0 95.0L186.5 95.2L187.0 95.5L187.5 95.8L188.0 96.0L188.5 96.2L189.0 96.5L189.5 96.8L190.0 97.0L190.5 97.2L191.0 97.5L191.5 97.8L192.0 98.0L192.5 98.2L193.0 98.5L193.5 98.8L194.0 99.0L194.5 99.2L195.0 99.5L195.5 99.8L196.0 100.0L196.5 100.2L197.0 100.5L197.5 100.8L198.0 101.0L198.5 101.2L199.0 101.5L199.5 101.8L200.0 102.0L200.5 102.2L201.0 102.5L201.5 102.8L202.0 103.0L202.5 103.2L203.0 103.5L203.5 103.8L204.0 104.0L204.5 104.2L205.0 104.5L205.5 104.8L206.0 105.0L206.5 105.2L207.0 105.5L207.5 105.8L208.0 106.0L208.5 106.2L209.0 106.5L209.5 106.8L210.0 107.0L210.5 107.2L211.0 107.5L211.5 107.8L212.0 108.0L212.5 108.2L213.0 108.5L213.5 108.8L214.0 109.0L214.5 109.2L215.0 109.5L215.5 109.8L216.0 110.0L216.5 110.2L217.0 110.5L217.5 110.8L218.0 111.0L218.5 111.2L219.0 111.5L219.5 111.8L220.0 112.0L220.5 112.2L221.0 112.5L221.5 112.8L222.0 113.0L222.5 113.2L223.0 113.5L223.5 113.8L224.0 114.0L224.5 114.2L225.0 114.5L225.5 114.8L226.0 115.0L226.5 115.2L227.0 115.5L227.5 115.8L228.0 116.0L228.5 116.2L229.0 116.5L229.5 116.8L230.0 117.0L230.5 117.2L231.0 117.5L231.5 117.8L232.0 118.0L232.5 118.2L233.0 118.5L233.5 118.8L234.0 119.0L234.5 119.2L235.0 119.5L235.5 119.8L236.0 120.0L236.5 120.2L237.0 120.5L237.5 120.8L238.0 121.0L238.5 121.2L239.0 121.5L239.5 121.8L240.0 122.0L240.5 122.2L241.0 122.5L241.5 122.8L242.0 123.0L242.5 123.2L243.0 123.5L243.5 123.8L244.0 124.0L244.5 124.2L245.0 124.5L245.5 124.8L246.0 125.0L246.5 125.2L247.0 125.5L247.5 125.8L248.0 126.0L248.5 126.2L249.0 126.5L249.5 126.8L250.0 127.0L250.5 127.2L251.0 127.5L251.5 127.8L252.0 128.0L252.5 128.2L253.0 128.5L253.5 128.8L254.0 129.0L254.5 129.2L255.0 129.5L255.5 129.8L256.0 130.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><circle cx=\"56\" cy=\"30\" r=\"4.5\" fill=\"#922e15\" /><circle cx=\"96\" cy=\"50\" r=\"4.5\" fill=\"#922e15\" /><circle cx=\"136\" cy=\"70\" r=\"4.5\" fill=\"#922e15\" /><circle cx=\"176\" cy=\"90\" r=\"4.5\" fill=\"#922e15\" /></g></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen är den räta linjen genom punkterna i figuren.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gå från 3 h rakt upp till linjen och sedan vågrätt till batteriaxeln</p><p>70 % ligger mitt i rutan mellan 60 och 80. Där är linjen när tiden är 3 h.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"290\" viewBox=\"0 0 290 188\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Avläsning: från 3 timmar upp till linjen och vågrätt till 70 procent.\"><rect x=\"1\" y=\"1\" width=\"288\" height=\"186\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M56 30v100M76 30v100M96 30v100M116 30v100M136 30v100M156 30v100M176 30v100M196 30v100M216 30v100M236 30v100M256 30v100M56 130h200M56 110h200M56 90h200M56 70h200M56 50h200M56 30h200\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M56 130H262 M56 130V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M263 130l-9 -4v8Z M56 13l-4 9h8Z\"/><text x=\"156\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\">tid (h)</text><text x=\"66\" y=\"16\" text-anchor=\"start\" fill=\"#193447\">batteri (%)</text><text x=\"56\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">0</text><text x=\"76\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">1</text><text x=\"96\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">2</text><text x=\"116\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">3</text><text x=\"136\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">4</text><text x=\"156\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">5</text><text x=\"176\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">6</text><text x=\"196\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">7</text><text x=\"216\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">8</text><text x=\"236\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">9</text><text x=\"256\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">10</text><text x=\"48\" y=\"135\" text-anchor=\"end\" fill=\"#193447\">0</text><text x=\"48\" y=\"115\" text-anchor=\"end\" fill=\"#193447\">20</text><text x=\"48\" y=\"95\" text-anchor=\"end\" fill=\"#193447\">40</text><text x=\"48\" y=\"75\" text-anchor=\"end\" fill=\"#193447\">60</text><text x=\"48\" y=\"55\" text-anchor=\"end\" fill=\"#193447\">80</text><text x=\"48\" y=\"35\" text-anchor=\"end\" fill=\"#193447\">100</text><path d=\"M56.0 30.0L56.5 30.2L57.0 30.5L57.5 30.8L58.0 31.0L58.5 31.2L59.0 31.5L59.5 31.8L60.0 32.0L60.5 32.2L61.0 32.5L61.5 32.8L62.0 33.0L62.5 33.2L63.0 33.5L63.5 33.8L64.0 34.0L64.5 34.2L65.0 34.5L65.5 34.8L66.0 35.0L66.5 35.2L67.0 35.5L67.5 35.8L68.0 36.0L68.5 36.2L69.0 36.5L69.5 36.8L70.0 37.0L70.5 37.2L71.0 37.5L71.5 37.8L72.0 38.0L72.5 38.2L73.0 38.5L73.5 38.8L74.0 39.0L74.5 39.2L75.0 39.5L75.5 39.8L76.0 40.0L76.5 40.2L77.0 40.5L77.5 40.8L78.0 41.0L78.5 41.2L79.0 41.5L79.5 41.8L80.0 42.0L80.5 42.2L81.0 42.5L81.5 42.8L82.0 43.0L82.5 43.2L83.0 43.5L83.5 43.8L84.0 44.0L84.5 44.2L85.0 44.5L85.5 44.8L86.0 45.0L86.5 45.2L87.0 45.5L87.5 45.8L88.0 46.0L88.5 46.2L89.0 46.5L89.5 46.8L90.0 47.0L90.5 47.2L91.0 47.5L91.5 47.8L92.0 48.0L92.5 48.2L93.0 48.5L93.5 48.8L94.0 49.0L94.5 49.2L95.0 49.5L95.5 49.8L96.0 50.0L96.5 50.2L97.0 50.5L97.5 50.8L98.0 51.0L98.5 51.2L99.0 51.5L99.5 51.8L100.0 52.0L100.5 52.2L101.0 52.5L101.5 52.8L102.0 53.0L102.5 53.2L103.0 53.5L103.5 53.8L104.0 54.0L104.5 54.2L105.0 54.5L105.5 54.8L106.0 55.0L106.5 55.2L107.0 55.5L107.5 55.8L108.0 56.0L108.5 56.2L109.0 56.5L109.5 56.8L110.0 57.0L110.5 57.2L111.0 57.5L111.5 57.8L112.0 58.0L112.5 58.2L113.0 58.5L113.5 58.8L114.0 59.0L114.5 59.2L115.0 59.5L115.5 59.8L116.0 60.0L116.5 60.2L117.0 60.5L117.5 60.8L118.0 61.0L118.5 61.2L119.0 61.5L119.5 61.8L120.0 62.0L120.5 62.2L121.0 62.5L121.5 62.8L122.0 63.0L122.5 63.2L123.0 63.5L123.5 63.8L124.0 64.0L124.5 64.2L125.0 64.5L125.5 64.8L126.0 65.0L126.5 65.2L127.0 65.5L127.5 65.8L128.0 66.0L128.5 66.2L129.0 66.5L129.5 66.8L130.0 67.0L130.5 67.2L131.0 67.5L131.5 67.8L132.0 68.0L132.5 68.2L133.0 68.5L133.5 68.8L134.0 69.0L134.5 69.2L135.0 69.5L135.5 69.8L136.0 70.0L136.5 70.2L137.0 70.5L137.5 70.8L138.0 71.0L138.5 71.2L139.0 71.5L139.5 71.8L140.0 72.0L140.5 72.2L141.0 72.5L141.5 72.8L142.0 73.0L142.5 73.2L143.0 73.5L143.5 73.8L144.0 74.0L144.5 74.2L145.0 74.5L145.5 74.8L146.0 75.0L146.5 75.2L147.0 75.5L147.5 75.8L148.0 76.0L148.5 76.2L149.0 76.5L149.5 76.8L150.0 77.0L150.5 77.2L151.0 77.5L151.5 77.8L152.0 78.0L152.5 78.2L153.0 78.5L153.5 78.8L154.0 79.0L154.5 79.2L155.0 79.5L155.5 79.8L156.0 80.0L156.5 80.2L157.0 80.5L157.5 80.8L158.0 81.0L158.5 81.2L159.0 81.5L159.5 81.8L160.0 82.0L160.5 82.2L161.0 82.5L161.5 82.8L162.0 83.0L162.5 83.2L163.0 83.5L163.5 83.8L164.0 84.0L164.5 84.2L165.0 84.5L165.5 84.8L166.0 85.0L166.5 85.2L167.0 85.5L167.5 85.8L168.0 86.0L168.5 86.2L169.0 86.5L169.5 86.8L170.0 87.0L170.5 87.2L171.0 87.5L171.5 87.8L172.0 88.0L172.5 88.2L173.0 88.5L173.5 88.8L174.0 89.0L174.5 89.2L175.0 89.5L175.5 89.8L176.0 90.0L176.5 90.2L177.0 90.5L177.5 90.8L178.0 91.0L178.5 91.2L179.0 91.5L179.5 91.8L180.0 92.0L180.5 92.2L181.0 92.5L181.5 92.8L182.0 93.0L182.5 93.2L183.0 93.5L183.5 93.8L184.0 94.0L184.5 94.2L185.0 94.5L185.5 94.8L186.0 95.0L186.5 95.2L187.0 95.5L187.5 95.8L188.0 96.0L188.5 96.2L189.0 96.5L189.5 96.8L190.0 97.0L190.5 97.2L191.0 97.5L191.5 97.8L192.0 98.0L192.5 98.2L193.0 98.5L193.5 98.8L194.0 99.0L194.5 99.2L195.0 99.5L195.5 99.8L196.0 100.0L196.5 100.2L197.0 100.5L197.5 100.8L198.0 101.0L198.5 101.2L199.0 101.5L199.5 101.8L200.0 102.0L200.5 102.2L201.0 102.5L201.5 102.8L202.0 103.0L202.5 103.2L203.0 103.5L203.5 103.8L204.0 104.0L204.5 104.2L205.0 104.5L205.5 104.8L206.0 105.0L206.5 105.2L207.0 105.5L207.5 105.8L208.0 106.0L208.5 106.2L209.0 106.5L209.5 106.8L210.0 107.0L210.5 107.2L211.0 107.5L211.5 107.8L212.0 108.0L212.5 108.2L213.0 108.5L213.5 108.8L214.0 109.0L214.5 109.2L215.0 109.5L215.5 109.8L216.0 110.0L216.5 110.2L217.0 110.5L217.5 110.8L218.0 111.0L218.5 111.2L219.0 111.5L219.5 111.8L220.0 112.0L220.5 112.2L221.0 112.5L221.5 112.8L222.0 113.0L222.5 113.2L223.0 113.5L223.5 113.8L224.0 114.0L224.5 114.2L225.0 114.5L225.5 114.8L226.0 115.0L226.5 115.2L227.0 115.5L227.5 115.8L228.0 116.0L228.5 116.2L229.0 116.5L229.5 116.8L230.0 117.0L230.5 117.2L231.0 117.5L231.5 117.8L232.0 118.0L232.5 118.2L233.0 118.5L233.5 118.8L234.0 119.0L234.5 119.2L235.0 119.5L235.5 119.8L236.0 120.0L236.5 120.2L237.0 120.5L237.5 120.8L238.0 121.0L238.5 121.2L239.0 121.5L239.5 121.8L240.0 122.0L240.5 122.2L241.0 122.5L241.5 122.8L242.0 123.0L242.5 123.2L243.0 123.5L243.5 123.8L244.0 124.0L244.5 124.2L245.0 124.5L245.5 124.8L246.0 125.0L246.5 125.2L247.0 125.5L247.5 125.8L248.0 126.0L248.5 126.2L249.0 126.5L249.5 126.8L250.0 127.0L250.5 127.2L251.0 127.5L251.5 127.8L252.0 128.0L252.5 128.2L253.0 128.5L253.5 128.8L254.0 129.0L254.5 129.2L255.0 129.5L255.5 129.8L256.0 130.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><path d=\"M116 130V60H56\" fill=\"none\" stroke=\"#1f5f8b\" stroke-width=\"1.8\" /><circle cx=\"56\" cy=\"30\" r=\"4.5\" fill=\"#922e15\" /><circle cx=\"96\" cy=\"50\" r=\"4.5\" fill=\"#922e15\" /><circle cx=\"136\" cy=\"70\" r=\"4.5\" fill=\"#922e15\" /><circle cx=\"176\" cy=\"90\" r=\"4.5\" fill=\"#922e15\" /><circle cx=\"116\" cy=\"60\" r=\"4.5\" fill=\"#1f5f8b\" /></g></svg></span></li><li><p class=\"facit-rubrik\">Kontrollera med tabellen</p><p>Batteriet minskar 20 % på 2 h, alltså 10 % per timme. Efter 3 h: \\(100-3\\cdot10=70\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70 %</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng linjen tills den når tidsaxeln</p><p>Där är batteriet 0 %. Linjen når tidsaxeln vid 10 h.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"290\" viewBox=\"0 0 290 188\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Linjen förlängd till tidsaxeln vid 10 timmar.\"><rect x=\"1\" y=\"1\" width=\"288\" height=\"186\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M56 30v100M76 30v100M96 30v100M116 30v100M136 30v100M156 30v100M176 30v100M196 30v100M216 30v100M236 30v100M256 30v100M56 130h200M56 110h200M56 90h200M56 70h200M56 50h200M56 30h200\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M56 130H262 M56 130V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M263 130l-9 -4v8Z M56 13l-4 9h8Z\"/><text x=\"156\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\">tid (h)</text><text x=\"66\" y=\"16\" text-anchor=\"start\" fill=\"#193447\">batteri (%)</text><text x=\"56\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">0</text><text x=\"76\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">1</text><text x=\"96\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">2</text><text x=\"116\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">3</text><text x=\"136\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">4</text><text x=\"156\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">5</text><text x=\"176\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">6</text><text x=\"196\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">7</text><text x=\"216\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">8</text><text x=\"236\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">9</text><text x=\"256\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">10</text><text x=\"48\" y=\"135\" text-anchor=\"end\" fill=\"#193447\">0</text><text x=\"48\" y=\"115\" text-anchor=\"end\" fill=\"#193447\">20</text><text x=\"48\" y=\"95\" text-anchor=\"end\" fill=\"#193447\">40</text><text x=\"48\" y=\"75\" text-anchor=\"end\" fill=\"#193447\">60</text><text x=\"48\" y=\"55\" text-anchor=\"end\" fill=\"#193447\">80</text><text x=\"48\" y=\"35\" text-anchor=\"end\" fill=\"#193447\">100</text><path d=\"M56.0 30.0L56.5 30.2L57.0 30.5L57.5 30.8L58.0 31.0L58.5 31.2L59.0 31.5L59.5 31.8L60.0 32.0L60.5 32.2L61.0 32.5L61.5 32.8L62.0 33.0L62.5 33.2L63.0 33.5L63.5 33.8L64.0 34.0L64.5 34.2L65.0 34.5L65.5 34.8L66.0 35.0L66.5 35.2L67.0 35.5L67.5 35.8L68.0 36.0L68.5 36.2L69.0 36.5L69.5 36.8L70.0 37.0L70.5 37.2L71.0 37.5L71.5 37.8L72.0 38.0L72.5 38.2L73.0 38.5L73.5 38.8L74.0 39.0L74.5 39.2L75.0 39.5L75.5 39.8L76.0 40.0L76.5 40.2L77.0 40.5L77.5 40.8L78.0 41.0L78.5 41.2L79.0 41.5L79.5 41.8L80.0 42.0L80.5 42.2L81.0 42.5L81.5 42.8L82.0 43.0L82.5 43.2L83.0 43.5L83.5 43.8L84.0 44.0L84.5 44.2L85.0 44.5L85.5 44.8L86.0 45.0L86.5 45.2L87.0 45.5L87.5 45.8L88.0 46.0L88.5 46.2L89.0 46.5L89.5 46.8L90.0 47.0L90.5 47.2L91.0 47.5L91.5 47.8L92.0 48.0L92.5 48.2L93.0 48.5L93.5 48.8L94.0 49.0L94.5 49.2L95.0 49.5L95.5 49.8L96.0 50.0L96.5 50.2L97.0 50.5L97.5 50.8L98.0 51.0L98.5 51.2L99.0 51.5L99.5 51.8L100.0 52.0L100.5 52.2L101.0 52.5L101.5 52.8L102.0 53.0L102.5 53.2L103.0 53.5L103.5 53.8L104.0 54.0L104.5 54.2L105.0 54.5L105.5 54.8L106.0 55.0L106.5 55.2L107.0 55.5L107.5 55.8L108.0 56.0L108.5 56.2L109.0 56.5L109.5 56.8L110.0 57.0L110.5 57.2L111.0 57.5L111.5 57.8L112.0 58.0L112.5 58.2L113.0 58.5L113.5 58.8L114.0 59.0L114.5 59.2L115.0 59.5L115.5 59.8L116.0 60.0L116.5 60.2L117.0 60.5L117.5 60.8L118.0 61.0L118.5 61.2L119.0 61.5L119.5 61.8L120.0 62.0L120.5 62.2L121.0 62.5L121.5 62.8L122.0 63.0L122.5 63.2L123.0 63.5L123.5 63.8L124.0 64.0L124.5 64.2L125.0 64.5L125.5 64.8L126.0 65.0L126.5 65.2L127.0 65.5L127.5 65.8L128.0 66.0L128.5 66.2L129.0 66.5L129.5 66.8L130.0 67.0L130.5 67.2L131.0 67.5L131.5 67.8L132.0 68.0L132.5 68.2L133.0 68.5L133.5 68.8L134.0 69.0L134.5 69.2L135.0 69.5L135.5 69.8L136.0 70.0L136.5 70.2L137.0 70.5L137.5 70.8L138.0 71.0L138.5 71.2L139.0 71.5L139.5 71.8L140.0 72.0L140.5 72.2L141.0 72.5L141.5 72.8L142.0 73.0L142.5 73.2L143.0 73.5L143.5 73.8L144.0 74.0L144.5 74.2L145.0 74.5L145.5 74.8L146.0 75.0L146.5 75.2L147.0 75.5L147.5 75.8L148.0 76.0L148.5 76.2L149.0 76.5L149.5 76.8L150.0 77.0L150.5 77.2L151.0 77.5L151.5 77.8L152.0 78.0L152.5 78.2L153.0 78.5L153.5 78.8L154.0 79.0L154.5 79.2L155.0 79.5L155.5 79.8L156.0 80.0L156.5 80.2L157.0 80.5L157.5 80.8L158.0 81.0L158.5 81.2L159.0 81.5L159.5 81.8L160.0 82.0L160.5 82.2L161.0 82.5L161.5 82.8L162.0 83.0L162.5 83.2L163.0 83.5L163.5 83.8L164.0 84.0L164.5 84.2L165.0 84.5L165.5 84.8L166.0 85.0L166.5 85.2L167.0 85.5L167.5 85.8L168.0 86.0L168.5 86.2L169.0 86.5L169.5 86.8L170.0 87.0L170.5 87.2L171.0 87.5L171.5 87.8L172.0 88.0L172.5 88.2L173.0 88.5L173.5 88.8L174.0 89.0L174.5 89.2L175.0 89.5L175.5 89.8L176.0 90.0L176.5 90.2L177.0 90.5L177.5 90.8L178.0 91.0L178.5 91.2L179.0 91.5L179.5 91.8L180.0 92.0L180.5 92.2L181.0 92.5L181.5 92.8L182.0 93.0L182.5 93.2L183.0 93.5L183.5 93.8L184.0 94.0L184.5 94.2L185.0 94.5L185.5 94.8L186.0 95.0L186.5 95.2L187.0 95.5L187.5 95.8L188.0 96.0L188.5 96.2L189.0 96.5L189.5 96.8L190.0 97.0L190.5 97.2L191.0 97.5L191.5 97.8L192.0 98.0L192.5 98.2L193.0 98.5L193.5 98.8L194.0 99.0L194.5 99.2L195.0 99.5L195.5 99.8L196.0 100.0L196.5 100.2L197.0 100.5L197.5 100.8L198.0 101.0L198.5 101.2L199.0 101.5L199.5 101.8L200.0 102.0L200.5 102.2L201.0 102.5L201.5 102.8L202.0 103.0L202.5 103.2L203.0 103.5L203.5 103.8L204.0 104.0L204.5 104.2L205.0 104.5L205.5 104.8L206.0 105.0L206.5 105.2L207.0 105.5L207.5 105.8L208.0 106.0L208.5 106.2L209.0 106.5L209.5 106.8L210.0 107.0L210.5 107.2L211.0 107.5L211.5 107.8L212.0 108.0L212.5 108.2L213.0 108.5L213.5 108.8L214.0 109.0L214.5 109.2L215.0 109.5L215.5 109.8L216.0 110.0L216.5 110.2L217.0 110.5L217.5 110.8L218.0 111.0L218.5 111.2L219.0 111.5L219.5 111.8L220.0 112.0L220.5 112.2L221.0 112.5L221.5 112.8L222.0 113.0L222.5 113.2L223.0 113.5L223.5 113.8L224.0 114.0L224.5 114.2L225.0 114.5L225.5 114.8L226.0 115.0L226.5 115.2L227.0 115.5L227.5 115.8L228.0 116.0L228.5 116.2L229.0 116.5L229.5 116.8L230.0 117.0L230.5 117.2L231.0 117.5L231.5 117.8L232.0 118.0L232.5 118.2L233.0 118.5L233.5 118.8L234.0 119.0L234.5 119.2L235.0 119.5L235.5 119.8L236.0 120.0L236.5 120.2L237.0 120.5L237.5 120.8L238.0 121.0L238.5 121.2L239.0 121.5L239.5 121.8L240.0 122.0L240.5 122.2L241.0 122.5L241.5 122.8L242.0 123.0L242.5 123.2L243.0 123.5L243.5 123.8L244.0 124.0L244.5 124.2L245.0 124.5L245.5 124.8L246.0 125.0L246.5 125.2L247.0 125.5L247.5 125.8L248.0 126.0L248.5 126.2L249.0 126.5L249.5 126.8L250.0 127.0L250.5 127.2L251.0 127.5L251.5 127.8L252.0 128.0L252.5 128.2L253.0 128.5L253.5 128.8L254.0 129.0L254.5 129.2L255.0 129.5L255.5 129.8L256.0 130.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><path d=\"M256 130V130H56\" fill=\"none\" stroke=\"#1f5f8b\" stroke-width=\"1.8\" /><circle cx=\"56\" cy=\"30\" r=\"4.5\" fill=\"#922e15\" /><circle cx=\"96\" cy=\"50\" r=\"4.5\" fill=\"#922e15\" /><circle cx=\"136\" cy=\"70\" r=\"4.5\" fill=\"#922e15\" /><circle cx=\"176\" cy=\"90\" r=\"4.5\" fill=\"#922e15\" /><circle cx=\"256\" cy=\"130\" r=\"4.5\" fill=\"#1f5f8b\" /></g></svg></span></li><li><p class=\"facit-rubrik\">Kontrollera</p><p>10 % per timme räcker i \\(100/10=10\\) timmar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 10 timmar</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyra punkter, en varannan timme</p><p>Läs kolumnerna uppifrån och ned. Punkterna är \\((0,100)\\), \\((2,80)\\), \\((4,60)\\) och \\((6,40)\\).</p></li><li><p class=\"facit-rubrik\">Pricka in \\((2,\\ 80)\\): fyra rutor upp</p><p>För \\((2,80)\\): gå till 2 på tidsaxeln och sedan till 80 på batteriaxeln. Varje ruta uppåt är 20 %, så 80 % är fyra rutor upp.</p></li><li><p class=\"facit-rubrik\">Linjen sjunker 20 procentenheter på 2 timmar</p><p>Använd linjal.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"290\" viewBox=\"0 0 290 188\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Punkterna (0, 100), (2, 80), (4, 60) och (6, 40) och en rät linje genom dem.\"><rect x=\"1\" y=\"1\" width=\"288\" height=\"186\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M56 30v100M76 30v100M96 30v100M116 30v100M136 30v100M156 30v100M176 30v100M196 30v100M216 30v100M236 30v100M256 30v100M56 130h200M56 110h200M56 90h200M56 70h200M56 50h200M56 30h200\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M56 130H262 M56 130V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M263 130l-9 -4v8Z M56 13l-4 9h8Z\"/><text x=\"156\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\">tid (h)</text><text x=\"66\" y=\"16\" text-anchor=\"start\" fill=\"#193447\">batteri (%)</text><text x=\"56\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">0</text><text x=\"76\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">1</text><text x=\"96\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">2</text><text x=\"116\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">3</text><text x=\"136\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">4</text><text x=\"156\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">5</text><text x=\"176\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">6</text><text x=\"196\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">7</text><text x=\"216\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">8</text><text x=\"236\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">9</text><text x=\"256\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">10</text><text x=\"48\" y=\"135\" text-anchor=\"end\" fill=\"#193447\">0</text><text x=\"48\" y=\"115\" text-anchor=\"end\" fill=\"#193447\">20</text><text x=\"48\" y=\"95\" text-anchor=\"end\" fill=\"#193447\">40</text><text x=\"48\" y=\"75\" text-anchor=\"end\" fill=\"#193447\">60</text><text x=\"48\" y=\"55\" text-anchor=\"end\" fill=\"#193447\">80</text><text x=\"48\" y=\"35\" text-anchor=\"end\" fill=\"#193447\">100</text><path d=\"M56.0 30.0L56.5 30.2L57.0 30.5L57.5 30.8L58.0 31.0L58.5 31.2L59.0 31.5L59.5 31.8L60.0 32.0L60.5 32.2L61.0 32.5L61.5 32.8L62.0 33.0L62.5 33.2L63.0 33.5L63.5 33.8L64.0 34.0L64.5 34.2L65.0 34.5L65.5 34.8L66.0 35.0L66.5 35.2L67.0 35.5L67.5 35.8L68.0 36.0L68.5 36.2L69.0 36.5L69.5 36.8L70.0 37.0L70.5 37.2L71.0 37.5L71.5 37.8L72.0 38.0L72.5 38.2L73.0 38.5L73.5 38.8L74.0 39.0L74.5 39.2L75.0 39.5L75.5 39.8L76.0 40.0L76.5 40.2L77.0 40.5L77.5 40.8L78.0 41.0L78.5 41.2L79.0 41.5L79.5 41.8L80.0 42.0L80.5 42.2L81.0 42.5L81.5 42.8L82.0 43.0L82.5 43.2L83.0 43.5L83.5 43.8L84.0 44.0L84.5 44.2L85.0 44.5L85.5 44.8L86.0 45.0L86.5 45.2L87.0 45.5L87.5 45.8L88.0 46.0L88.5 46.2L89.0 46.5L89.5 46.8L90.0 47.0L90.5 47.2L91.0 47.5L91.5 47.8L92.0 48.0L92.5 48.2L93.0 48.5L93.5 48.8L94.0 49.0L94.5 49.2L95.0 49.5L95.5 49.8L96.0 50.0L96.5 50.2L97.0 50.5L97.5 50.8L98.0 51.0L98.5 51.2L99.0 51.5L99.5 51.8L100.0 52.0L100.5 52.2L101.0 52.5L101.5 52.8L102.0 53.0L102.5 53.2L103.0 53.5L103.5 53.8L104.0 54.0L104.5 54.2L105.0 54.5L105.5 54.8L106.0 55.0L106.5 55.2L107.0 55.5L107.5 55.8L108.0 56.0L108.5 56.2L109.0 56.5L109.5 56.8L110.0 57.0L110.5 57.2L111.0 57.5L111.5 57.8L112.0 58.0L112.5 58.2L113.0 58.5L113.5 58.8L114.0 59.0L114.5 59.2L115.0 59.5L115.5 59.8L116.0 60.0L116.5 60.2L117.0 60.5L117.5 60.8L118.0 61.0L118.5 61.2L119.0 61.5L119.5 61.8L120.0 62.0L120.5 62.2L121.0 62.5L121.5 62.8L122.0 63.0L122.5 63.2L123.0 63.5L123.5 63.8L124.0 64.0L124.5 64.2L125.0 64.5L125.5 64.8L126.0 65.0L126.5 65.2L127.0 65.5L127.5 65.8L128.0 66.0L128.5 66.2L129.0 66.5L129.5 66.8L130.0 67.0L130.5 67.2L131.0 67.5L131.5 67.8L132.0 68.0L132.5 68.2L133.0 68.5L133.5 68.8L134.0 69.0L134.5 69.2L135.0 69.5L135.5 69.8L136.0 70.0L136.5 70.2L137.0 70.5L137.5 70.8L138.0 71.0L138.5 71.2L139.0 71.5L139.5 71.8L140.0 72.0L140.5 72.2L141.0 72.5L141.5 72.8L142.0 73.0L142.5 73.2L143.0 73.5L143.5 73.8L144.0 74.0L144.5 74.2L145.0 74.5L145.5 74.8L146.0 75.0L146.5 75.2L147.0 75.5L147.5 75.8L148.0 76.0L148.5 76.2L149.0 76.5L149.5 76.8L150.0 77.0L150.5 77.2L151.0 77.5L151.5 77.8L152.0 78.0L152.5 78.2L153.0 78.5L153.5 78.8L154.0 79.0L154.5 79.2L155.0 79.5L155.5 79.8L156.0 80.0L156.5 80.2L157.0 80.5L157.5 80.8L158.0 81.0L158.5 81.2L159.0 81.5L159.5 81.8L160.0 82.0L160.5 82.2L161.0 82.5L161.5 82.8L162.0 83.0L162.5 83.2L163.0 83.5L163.5 83.8L164.0 84.0L164.5 84.2L165.0 84.5L165.5 84.8L166.0 85.0L166.5 85.2L167.0 85.5L167.5 85.8L168.0 86.0L168.5 86.2L169.0 86.5L169.5 86.8L170.0 87.0L170.5 87.2L171.0 87.5L171.5 87.8L172.0 88.0L172.5 88.2L173.0 88.5L173.5 88.8L174.0 89.0L174.5 89.2L175.0 89.5L175.5 89.8L176.0 90.0L176.5 90.2L177.0 90.5L177.5 90.8L178.0 91.0L178.5 91.2L179.0 91.5L179.5 91.8L180.0 92.0L180.5 92.2L181.0 92.5L181.5 92.8L182.0 93.0L182.5 93.2L183.0 93.5L183.5 93.8L184.0 94.0L184.5 94.2L185.0 94.5L185.5 94.8L186.0 95.0L186.5 95.2L187.0 95.5L187.5 95.8L188.0 96.0L188.5 96.2L189.0 96.5L189.5 96.8L190.0 97.0L190.5 97.2L191.0 97.5L191.5 97.8L192.0 98.0L192.5 98.2L193.0 98.5L193.5 98.8L194.0 99.0L194.5 99.2L195.0 99.5L195.5 99.8L196.0 100.0L196.5 100.2L197.0 100.5L197.5 100.8L198.0 101.0L198.5 101.2L199.0 101.5L199.5 101.8L200.0 102.0L200.5 102.2L201.0 102.5L201.5 102.8L202.0 103.0L202.5 103.2L203.0 103.5L203.5 103.8L204.0 104.0L204.5 104.2L205.0 104.5L205.5 104.8L206.0 105.0L206.5 105.2L207.0 105.5L207.5 105.8L208.0 106.0L208.5 106.2L209.0 106.5L209.5 106.8L210.0 107.0L210.5 107.2L211.0 107.5L211.5 107.8L212.0 108.0L212.5 108.2L213.0 108.5L213.5 108.8L214.0 109.0L214.5 109.2L215.0 109.5L215.5 109.8L216.0 110.0L216.5 110.2L217.0 110.5L217.5 110.8L218.0 111.0L218.5 111.2L219.0 111.5L219.5 111.8L220.0 112.0L220.5 112.2L221.0 112.5L221.5 112.8L222.0 113.0L222.5 113.2L223.0 113.5L223.5 113.8L224.0 114.0L224.5 114.2L225.0 114.5L225.5 114.8L226.0 115.0L226.5 115.2L227.0 115.5L227.5 115.8L228.0 116.0L228.5 116.2L229.0 116.5L229.5 116.8L230.0 117.0L230.5 117.2L231.0 117.5L231.5 117.8L232.0 118.0L232.5 118.2L233.0 118.5L233.5 118.8L234.0 119.0L234.5 119.2L235.0 119.5L235.5 119.8L236.0 120.0L236.5 120.2L237.0 120.5L237.5 120.8L238.0 121.0L238.5 121.2L239.0 121.5L239.5 121.8L240.0 122.0L240.5 122.2L241.0 122.5L241.5 122.8L242.0 123.0L242.5 123.2L243.0 123.5L243.5 123.8L244.0 124.0L244.5 124.2L245.0 124.5L245.5 124.8L246.0 125.0L246.5 125.2L247.0 125.5L247.5 125.8L248.0 126.0L248.5 126.2L249.0 126.5L249.5 126.8L250.0 127.0L250.5 127.2L251.0 127.5L251.5 127.8L252.0 128.0L252.5 128.2L253.0 128.5L253.5 128.8L254.0 129.0L254.5 129.2L255.0 129.5L255.5 129.8L256.0 130.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><circle cx=\"56\" cy=\"30\" r=\"4.5\" fill=\"#922e15\" /><circle cx=\"96\" cy=\"50\" r=\"4.5\" fill=\"#922e15\" /><circle cx=\"136\" cy=\"70\" r=\"4.5\" fill=\"#922e15\" /><circle cx=\"176\" cy=\"90\" r=\"4.5\" fill=\"#922e15\" /></g></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grafen är den räta linjen genom punkterna i figuren.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gå från 3 h rakt upp till linjen och sedan vågrätt till batteriaxeln</p><p>70 % ligger mitt i rutan mellan 60 och 80. Där är linjen när tiden är 3 h.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"290\" viewBox=\"0 0 290 188\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Avläsning: från 3 timmar upp till linjen och vågrätt till 70 procent.\"><rect x=\"1\" y=\"1\" width=\"288\" height=\"186\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M56 30v100M76 30v100M96 30v100M116 30v100M136 30v100M156 30v100M176 30v100M196 30v100M216 30v100M236 30v100M256 30v100M56 130h200M56 110h200M56 90h200M56 70h200M56 50h200M56 30h200\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M56 130H262 M56 130V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M263 130l-9 -4v8Z M56 13l-4 9h8Z\"/><text x=\"156\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\">tid (h)</text><text x=\"66\" y=\"16\" text-anchor=\"start\" fill=\"#193447\">batteri (%)</text><text x=\"56\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">0</text><text x=\"76\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">1</text><text x=\"96\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">2</text><text x=\"116\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">3</text><text x=\"136\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">4</text><text x=\"156\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">5</text><text x=\"176\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">6</text><text x=\"196\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">7</text><text x=\"216\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">8</text><text x=\"236\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">9</text><text x=\"256\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">10</text><text x=\"48\" y=\"135\" text-anchor=\"end\" fill=\"#193447\">0</text><text x=\"48\" y=\"115\" text-anchor=\"end\" fill=\"#193447\">20</text><text x=\"48\" y=\"95\" text-anchor=\"end\" fill=\"#193447\">40</text><text x=\"48\" y=\"75\" text-anchor=\"end\" fill=\"#193447\">60</text><text x=\"48\" y=\"55\" text-anchor=\"end\" fill=\"#193447\">80</text><text x=\"48\" y=\"35\" text-anchor=\"end\" fill=\"#193447\">100</text><path d=\"M56.0 30.0L56.5 30.2L57.0 30.5L57.5 30.8L58.0 31.0L58.5 31.2L59.0 31.5L59.5 31.8L60.0 32.0L60.5 32.2L61.0 32.5L61.5 32.8L62.0 33.0L62.5 33.2L63.0 33.5L63.5 33.8L64.0 34.0L64.5 34.2L65.0 34.5L65.5 34.8L66.0 35.0L66.5 35.2L67.0 35.5L67.5 35.8L68.0 36.0L68.5 36.2L69.0 36.5L69.5 36.8L70.0 37.0L70.5 37.2L71.0 37.5L71.5 37.8L72.0 38.0L72.5 38.2L73.0 38.5L73.5 38.8L74.0 39.0L74.5 39.2L75.0 39.5L75.5 39.8L76.0 40.0L76.5 40.2L77.0 40.5L77.5 40.8L78.0 41.0L78.5 41.2L79.0 41.5L79.5 41.8L80.0 42.0L80.5 42.2L81.0 42.5L81.5 42.8L82.0 43.0L82.5 43.2L83.0 43.5L83.5 43.8L84.0 44.0L84.5 44.2L85.0 44.5L85.5 44.8L86.0 45.0L86.5 45.2L87.0 45.5L87.5 45.8L88.0 46.0L88.5 46.2L89.0 46.5L89.5 46.8L90.0 47.0L90.5 47.2L91.0 47.5L91.5 47.8L92.0 48.0L92.5 48.2L93.0 48.5L93.5 48.8L94.0 49.0L94.5 49.2L95.0 49.5L95.5 49.8L96.0 50.0L96.5 50.2L97.0 50.5L97.5 50.8L98.0 51.0L98.5 51.2L99.0 51.5L99.5 51.8L100.0 52.0L100.5 52.2L101.0 52.5L101.5 52.8L102.0 53.0L102.5 53.2L103.0 53.5L103.5 53.8L104.0 54.0L104.5 54.2L105.0 54.5L105.5 54.8L106.0 55.0L106.5 55.2L107.0 55.5L107.5 55.8L108.0 56.0L108.5 56.2L109.0 56.5L109.5 56.8L110.0 57.0L110.5 57.2L111.0 57.5L111.5 57.8L112.0 58.0L112.5 58.2L113.0 58.5L113.5 58.8L114.0 59.0L114.5 59.2L115.0 59.5L115.5 59.8L116.0 60.0L116.5 60.2L117.0 60.5L117.5 60.8L118.0 61.0L118.5 61.2L119.0 61.5L119.5 61.8L120.0 62.0L120.5 62.2L121.0 62.5L121.5 62.8L122.0 63.0L122.5 63.2L123.0 63.5L123.5 63.8L124.0 64.0L124.5 64.2L125.0 64.5L125.5 64.8L126.0 65.0L126.5 65.2L127.0 65.5L127.5 65.8L128.0 66.0L128.5 66.2L129.0 66.5L129.5 66.8L130.0 67.0L130.5 67.2L131.0 67.5L131.5 67.8L132.0 68.0L132.5 68.2L133.0 68.5L133.5 68.8L134.0 69.0L134.5 69.2L135.0 69.5L135.5 69.8L136.0 70.0L136.5 70.2L137.0 70.5L137.5 70.8L138.0 71.0L138.5 71.2L139.0 71.5L139.5 71.8L140.0 72.0L140.5 72.2L141.0 72.5L141.5 72.8L142.0 73.0L142.5 73.2L143.0 73.5L143.5 73.8L144.0 74.0L144.5 74.2L145.0 74.5L145.5 74.8L146.0 75.0L146.5 75.2L147.0 75.5L147.5 75.8L148.0 76.0L148.5 76.2L149.0 76.5L149.5 76.8L150.0 77.0L150.5 77.2L151.0 77.5L151.5 77.8L152.0 78.0L152.5 78.2L153.0 78.5L153.5 78.8L154.0 79.0L154.5 79.2L155.0 79.5L155.5 79.8L156.0 80.0L156.5 80.2L157.0 80.5L157.5 80.8L158.0 81.0L158.5 81.2L159.0 81.5L159.5 81.8L160.0 82.0L160.5 82.2L161.0 82.5L161.5 82.8L162.0 83.0L162.5 83.2L163.0 83.5L163.5 83.8L164.0 84.0L164.5 84.2L165.0 84.5L165.5 84.8L166.0 85.0L166.5 85.2L167.0 85.5L167.5 85.8L168.0 86.0L168.5 86.2L169.0 86.5L169.5 86.8L170.0 87.0L170.5 87.2L171.0 87.5L171.5 87.8L172.0 88.0L172.5 88.2L173.0 88.5L173.5 88.8L174.0 89.0L174.5 89.2L175.0 89.5L175.5 89.8L176.0 90.0L176.5 90.2L177.0 90.5L177.5 90.8L178.0 91.0L178.5 91.2L179.0 91.5L179.5 91.8L180.0 92.0L180.5 92.2L181.0 92.5L181.5 92.8L182.0 93.0L182.5 93.2L183.0 93.5L183.5 93.8L184.0 94.0L184.5 94.2L185.0 94.5L185.5 94.8L186.0 95.0L186.5 95.2L187.0 95.5L187.5 95.8L188.0 96.0L188.5 96.2L189.0 96.5L189.5 96.8L190.0 97.0L190.5 97.2L191.0 97.5L191.5 97.8L192.0 98.0L192.5 98.2L193.0 98.5L193.5 98.8L194.0 99.0L194.5 99.2L195.0 99.5L195.5 99.8L196.0 100.0L196.5 100.2L197.0 100.5L197.5 100.8L198.0 101.0L198.5 101.2L199.0 101.5L199.5 101.8L200.0 102.0L200.5 102.2L201.0 102.5L201.5 102.8L202.0 103.0L202.5 103.2L203.0 103.5L203.5 103.8L204.0 104.0L204.5 104.2L205.0 104.5L205.5 104.8L206.0 105.0L206.5 105.2L207.0 105.5L207.5 105.8L208.0 106.0L208.5 106.2L209.0 106.5L209.5 106.8L210.0 107.0L210.5 107.2L211.0 107.5L211.5 107.8L212.0 108.0L212.5 108.2L213.0 108.5L213.5 108.8L214.0 109.0L214.5 109.2L215.0 109.5L215.5 109.8L216.0 110.0L216.5 110.2L217.0 110.5L217.5 110.8L218.0 111.0L218.5 111.2L219.0 111.5L219.5 111.8L220.0 112.0L220.5 112.2L221.0 112.5L221.5 112.8L222.0 113.0L222.5 113.2L223.0 113.5L223.5 113.8L224.0 114.0L224.5 114.2L225.0 114.5L225.5 114.8L226.0 115.0L226.5 115.2L227.0 115.5L227.5 115.8L228.0 116.0L228.5 116.2L229.0 116.5L229.5 116.8L230.0 117.0L230.5 117.2L231.0 117.5L231.5 117.8L232.0 118.0L232.5 118.2L233.0 118.5L233.5 118.8L234.0 119.0L234.5 119.2L235.0 119.5L235.5 119.8L236.0 120.0L236.5 120.2L237.0 120.5L237.5 120.8L238.0 121.0L238.5 121.2L239.0 121.5L239.5 121.8L240.0 122.0L240.5 122.2L241.0 122.5L241.5 122.8L242.0 123.0L242.5 123.2L243.0 123.5L243.5 123.8L244.0 124.0L244.5 124.2L245.0 124.5L245.5 124.8L246.0 125.0L246.5 125.2L247.0 125.5L247.5 125.8L248.0 126.0L248.5 126.2L249.0 126.5L249.5 126.8L250.0 127.0L250.5 127.2L251.0 127.5L251.5 127.8L252.0 128.0L252.5 128.2L253.0 128.5L253.5 128.8L254.0 129.0L254.5 129.2L255.0 129.5L255.5 129.8L256.0 130.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><path d=\"M116 130V60H56\" fill=\"none\" stroke=\"#1f5f8b\" stroke-width=\"1.8\" /><circle cx=\"56\" cy=\"30\" r=\"4.5\" fill=\"#922e15\" /><circle cx=\"96\" cy=\"50\" r=\"4.5\" fill=\"#922e15\" /><circle cx=\"136\" cy=\"70\" r=\"4.5\" fill=\"#922e15\" /><circle cx=\"176\" cy=\"90\" r=\"4.5\" fill=\"#922e15\" /><circle cx=\"116\" cy=\"60\" r=\"4.5\" fill=\"#1f5f8b\" /></g></svg></span></li><li><p class=\"facit-rubrik\">Kontrollera med tabellen</p><p>Batteriet minskar 20 % på 2 h, alltså 10 % per timme. Efter 3 h: \\(100-3\\cdot10=70\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70 %</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng linjen tills den når tidsaxeln</p><p>Där är batteriet 0 %. Linjen når tidsaxeln vid 10 h.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"290\" viewBox=\"0 0 290 188\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Linjen förlängd till tidsaxeln vid 10 timmar.\"><rect x=\"1\" y=\"1\" width=\"288\" height=\"186\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M56 30v100M76 30v100M96 30v100M116 30v100M136 30v100M156 30v100M176 30v100M196 30v100M216 30v100M236 30v100M256 30v100M56 130h200M56 110h200M56 90h200M56 70h200M56 50h200M56 30h200\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M56 130H262 M56 130V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M263 130l-9 -4v8Z M56 13l-4 9h8Z\"/><text x=\"156\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\">tid (h)</text><text x=\"66\" y=\"16\" text-anchor=\"start\" fill=\"#193447\">batteri (%)</text><text x=\"56\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">0</text><text x=\"76\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">1</text><text x=\"96\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">2</text><text x=\"116\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">3</text><text x=\"136\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">4</text><text x=\"156\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">5</text><text x=\"176\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">6</text><text x=\"196\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">7</text><text x=\"216\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">8</text><text x=\"236\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">9</text><text x=\"256\" y=\"150\" text-anchor=\"middle\" fill=\"#193447\">10</text><text x=\"48\" y=\"135\" text-anchor=\"end\" fill=\"#193447\">0</text><text x=\"48\" y=\"115\" text-anchor=\"end\" fill=\"#193447\">20</text><text x=\"48\" y=\"95\" text-anchor=\"end\" fill=\"#193447\">40</text><text x=\"48\" y=\"75\" text-anchor=\"end\" fill=\"#193447\">60</text><text x=\"48\" y=\"55\" text-anchor=\"end\" fill=\"#193447\">80</text><text x=\"48\" y=\"35\" text-anchor=\"end\" fill=\"#193447\">100</text><path d=\"M56.0 30.0L56.5 30.2L57.0 30.5L57.5 30.8L58.0 31.0L58.5 31.2L59.0 31.5L59.5 31.8L60.0 32.0L60.5 32.2L61.0 32.5L61.5 32.8L62.0 33.0L62.5 33.2L63.0 33.5L63.5 33.8L64.0 34.0L64.5 34.2L65.0 34.5L65.5 34.8L66.0 35.0L66.5 35.2L67.0 35.5L67.5 35.8L68.0 36.0L68.5 36.2L69.0 36.5L69.5 36.8L70.0 37.0L70.5 37.2L71.0 37.5L71.5 37.8L72.0 38.0L72.5 38.2L73.0 38.5L73.5 38.8L74.0 39.0L74.5 39.2L75.0 39.5L75.5 39.8L76.0 40.0L76.5 40.2L77.0 40.5L77.5 40.8L78.0 41.0L78.5 41.2L79.0 41.5L79.5 41.8L80.0 42.0L80.5 42.2L81.0 42.5L81.5 42.8L82.0 43.0L82.5 43.2L83.0 43.5L83.5 43.8L84.0 44.0L84.5 44.2L85.0 44.5L85.5 44.8L86.0 45.0L86.5 45.2L87.0 45.5L87.5 45.8L88.0 46.0L88.5 46.2L89.0 46.5L89.5 46.8L90.0 47.0L90.5 47.2L91.0 47.5L91.5 47.8L92.0 48.0L92.5 48.2L93.0 48.5L93.5 48.8L94.0 49.0L94.5 49.2L95.0 49.5L95.5 49.8L96.0 50.0L96.5 50.2L97.0 50.5L97.5 50.8L98.0 51.0L98.5 51.2L99.0 51.5L99.5 51.8L100.0 52.0L100.5 52.2L101.0 52.5L101.5 52.8L102.0 53.0L102.5 53.2L103.0 53.5L103.5 53.8L104.0 54.0L104.5 54.2L105.0 54.5L105.5 54.8L106.0 55.0L106.5 55.2L107.0 55.5L107.5 55.8L108.0 56.0L108.5 56.2L109.0 56.5L109.5 56.8L110.0 57.0L110.5 57.2L111.0 57.5L111.5 57.8L112.0 58.0L112.5 58.2L113.0 58.5L113.5 58.8L114.0 59.0L114.5 59.2L115.0 59.5L115.5 59.8L116.0 60.0L116.5 60.2L117.0 60.5L117.5 60.8L118.0 61.0L118.5 61.2L119.0 61.5L119.5 61.8L120.0 62.0L120.5 62.2L121.0 62.5L121.5 62.8L122.0 63.0L122.5 63.2L123.0 63.5L123.5 63.8L124.0 64.0L124.5 64.2L125.0 64.5L125.5 64.8L126.0 65.0L126.5 65.2L127.0 65.5L127.5 65.8L128.0 66.0L128.5 66.2L129.0 66.5L129.5 66.8L130.0 67.0L130.5 67.2L131.0 67.5L131.5 67.8L132.0 68.0L132.5 68.2L133.0 68.5L133.5 68.8L134.0 69.0L134.5 69.2L135.0 69.5L135.5 69.8L136.0 70.0L136.5 70.2L137.0 70.5L137.5 70.8L138.0 71.0L138.5 71.2L139.0 71.5L139.5 71.8L140.0 72.0L140.5 72.2L141.0 72.5L141.5 72.8L142.0 73.0L142.5 73.2L143.0 73.5L143.5 73.8L144.0 74.0L144.5 74.2L145.0 74.5L145.5 74.8L146.0 75.0L146.5 75.2L147.0 75.5L147.5 75.8L148.0 76.0L148.5 76.2L149.0 76.5L149.5 76.8L150.0 77.0L150.5 77.2L151.0 77.5L151.5 77.8L152.0 78.0L152.5 78.2L153.0 78.5L153.5 78.8L154.0 79.0L154.5 79.2L155.0 79.5L155.5 79.8L156.0 80.0L156.5 80.2L157.0 80.5L157.5 80.8L158.0 81.0L158.5 81.2L159.0 81.5L159.5 81.8L160.0 82.0L160.5 82.2L161.0 82.5L161.5 82.8L162.0 83.0L162.5 83.2L163.0 83.5L163.5 83.8L164.0 84.0L164.5 84.2L165.0 84.5L165.5 84.8L166.0 85.0L166.5 85.2L167.0 85.5L167.5 85.8L168.0 86.0L168.5 86.2L169.0 86.5L169.5 86.8L170.0 87.0L170.5 87.2L171.0 87.5L171.5 87.8L172.0 88.0L172.5 88.2L173.0 88.5L173.5 88.8L174.0 89.0L174.5 89.2L175.0 89.5L175.5 89.8L176.0 90.0L176.5 90.2L177.0 90.5L177.5 90.8L178.0 91.0L178.5 91.2L179.0 91.5L179.5 91.8L180.0 92.0L180.5 92.2L181.0 92.5L181.5 92.8L182.0 93.0L182.5 93.2L183.0 93.5L183.5 93.8L184.0 94.0L184.5 94.2L185.0 94.5L185.5 94.8L186.0 95.0L186.5 95.2L187.0 95.5L187.5 95.8L188.0 96.0L188.5 96.2L189.0 96.5L189.5 96.8L190.0 97.0L190.5 97.2L191.0 97.5L191.5 97.8L192.0 98.0L192.5 98.2L193.0 98.5L193.5 98.8L194.0 99.0L194.5 99.2L195.0 99.5L195.5 99.8L196.0 100.0L196.5 100.2L197.0 100.5L197.5 100.8L198.0 101.0L198.5 101.2L199.0 101.5L199.5 101.8L200.0 102.0L200.5 102.2L201.0 102.5L201.5 102.8L202.0 103.0L202.5 103.2L203.0 103.5L203.5 103.8L204.0 104.0L204.5 104.2L205.0 104.5L205.5 104.8L206.0 105.0L206.5 105.2L207.0 105.5L207.5 105.8L208.0 106.0L208.5 106.2L209.0 106.5L209.5 106.8L210.0 107.0L210.5 107.2L211.0 107.5L211.5 107.8L212.0 108.0L212.5 108.2L213.0 108.5L213.5 108.8L214.0 109.0L214.5 109.2L215.0 109.5L215.5 109.8L216.0 110.0L216.5 110.2L217.0 110.5L217.5 110.8L218.0 111.0L218.5 111.2L219.0 111.5L219.5 111.8L220.0 112.0L220.5 112.2L221.0 112.5L221.5 112.8L222.0 113.0L222.5 113.2L223.0 113.5L223.5 113.8L224.0 114.0L224.5 114.2L225.0 114.5L225.5 114.8L226.0 115.0L226.5 115.2L227.0 115.5L227.5 115.8L228.0 116.0L228.5 116.2L229.0 116.5L229.5 116.8L230.0 117.0L230.5 117.2L231.0 117.5L231.5 117.8L232.0 118.0L232.5 118.2L233.0 118.5L233.5 118.8L234.0 119.0L234.5 119.2L235.0 119.5L235.5 119.8L236.0 120.0L236.5 120.2L237.0 120.5L237.5 120.8L238.0 121.0L238.5 121.2L239.0 121.5L239.5 121.8L240.0 122.0L240.5 122.2L241.0 122.5L241.5 122.8L242.0 123.0L242.5 123.2L243.0 123.5L243.5 123.8L244.0 124.0L244.5 124.2L245.0 124.5L245.5 124.8L246.0 125.0L246.5 125.2L247.0 125.5L247.5 125.8L248.0 126.0L248.5 126.2L249.0 126.5L249.5 126.8L250.0 127.0L250.5 127.2L251.0 127.5L251.5 127.8L252.0 128.0L252.5 128.2L253.0 128.5L253.5 128.8L254.0 129.0L254.5 129.2L255.0 129.5L255.5 129.8L256.0 130.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><path d=\"M256 130V130H56\" fill=\"none\" stroke=\"#1f5f8b\" stroke-width=\"1.8\" /><circle cx=\"56\" cy=\"30\" r=\"4.5\" fill=\"#922e15\" /><circle cx=\"96\" cy=\"50\" r=\"4.5\" fill=\"#922e15\" /><circle cx=\"136\" cy=\"70\" r=\"4.5\" fill=\"#922e15\" /><circle cx=\"176\" cy=\"90\" r=\"4.5\" fill=\"#922e15\" /><circle cx=\"256\" cy=\"130\" r=\"4.5\" fill=\"#1f5f8b\" /></g></svg></span></li><li><p class=\"facit-rubrik\">Kontrollera</p><p>10 % per timme räcker i \\(\\dfrac{100}{10}=10\\) timmar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 10 timmar</p></div></div></div>",
     "svarEnhet": [
       "",
       "%",
@@ -214089,7 +214129,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>Värdetabellen hör till funktionen \\(y=10-3x\\). Två tal i den undre raden har bytt plats.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−2</td><td>0</td><td>1</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>16</td><td>−2</td><td>7</td><td>10</td></tr></tbody></table><p>Vilka två värden på \\(x\\) står ovanför de tal som har bytt plats?</p>",
     "ledtrad": "<p>Vad blir \\(10-3x\\) för vart och ett av \\(x\\)-värdena?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ut \\(y=10-3x\\) för varje \\(x\\)</p><p>För \\(x=-2\\) blir \\(y=10-3\\cdot(-2)=16\\). För \\(x=0\\) blir \\(y=10\\). Fortsätt med 1 och 4.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−2</td><td>0</td><td>1</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>16</td><td>10</td><td>7</td><td>−2</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Jämför raderna</p><p>Talen 10 och \\(-2\\) står på fel plats. I den övre raden står 0 och 4 ovanför dem.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) och \\(x=4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ut \\(y=10-3x\\) för varje \\(x\\)</p><p>För \\(x=-2\\) blir</p><div class=\"facit-matte\">\\[y=10-3\\cdot(-2)=16\\]</div><p>För \\(x=0\\) blir \\(y=10\\). Fortsätt med 1 och 4.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−2</td><td>0</td><td>1</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>16</td><td>10</td><td>7</td><td>−2</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Jämför raderna</p><p>Talen 10 och \\(-2\\) står på fel plats. I den övre raden står 0 och 4 ovanför dem.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) och \\(x=4\\).</p></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       0,
@@ -214219,7 +214259,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>Till funktionen \\(y=4x-1\\) har Saga gjort en värdetabell. Samma tal ska stå i båda rutorna med en stjärna.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>★</td><td>5</td></tr><tr><th scope=\"row\">y</th><td>3</td><td>?</td><td>★</td></tr></tbody></table><p>Vilket tal ska stå där det finns ett frågetecken?</p>",
     "ledtrad": "<p>Börja i den sista kolumnen. Var kan du sedan använda talet du får?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta reda på stjärnans värde</p><p>När \\(x=5\\) är \\(y=4\\cdot5-1=19\\). Båda stjärnorna står alltså för 19.</p></li><li><p class=\"facit-rubrik\">Använd 19 som värde på \\(x\\)</p><p>I mittenkolumnen är \\(y=4\\cdot19-1=75\\).</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>19</td><td>5</td></tr><tr><th scope=\"row\">y</th><td>3</td><td>75</td><td>19</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta reda på stjärnans värde</p><p>När \\(x=5\\) är</p><div class=\"facit-matte\">\\[y=4\\cdot5-1=19\\]</div><p>Båda stjärnorna står alltså för 19.</p></li><li><p class=\"facit-rubrik\">Använd 19 som värde på \\(x\\)</p><p>I mittenkolumnen är</p><div class=\"facit-matte\">\\[y=4\\cdot19-1=75\\]</div><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>19</td><td>5</td></tr><tr><th scope=\"row\">y</th><td>3</td><td>75</td><td>19</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75.</p></div>",
     "svarstyp": "numeriskt",
     "rättSvar": 75,
     "tolerans": 1e-09,
@@ -214277,7 +214317,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>Lo beskriver en funktion med orden ”Dubbla talet och lägg sedan till 6”. Max lägger i stället till 6 först och dubblar sedan resultatet.</p><p>När Max börjar med talet 4 får Max samma resultat som Lo. Vilket tal börjar Lo med?</p>",
     "ledtrad": "<p>Vad får Max när talet är 4? Vad hade Lo innan 6 lades till?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna som Max</p><p>Max får först \\(4+6=10\\) och sedan \\(2\\cdot10=20\\).</p></li><li><p class=\"facit-rubrik\">Räkna baklänges för Lo</p><p>Före den sista additionen hade Lo \\(20-6=14\\). Talet som dubblerades var alltså \\(14/2=7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna som Max</p><p>Max får först \\(4+6=10\\) och sedan \\(2\\cdot10=20\\).</p></li><li><p class=\"facit-rubrik\">Räkna baklänges för Lo</p><p>Före den sista additionen hade Lo \\(20-6=14\\). Talet som dubblerades var alltså \\(\\dfrac{14}{2}=7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
     "svarstyp": "numeriskt",
     "rättSvar": 7,
     "tolerans": 1e-09,
@@ -214379,7 +214419,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>Värdetabellen hör till funktionen \\(y=2x+1\\). De två talen som saknas är tillsammans 19.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>?</td><td>8</td></tr><tr><th scope=\"row\">y</th><td>3</td><td>?</td><td>17</td></tr></tbody></table><p>Vilka tal saknas i den mittersta kolumnen?</p>",
     "ledtrad": "<p>I samma kolumn är \\(y\\) ett mer än det dubbla värdet av \\(x\\). Hur kan du skriva summan med bara \\(x\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv summan med hjälp av formeln</p><p>Eftersom \\(x+y=19\\) och \\(y=2x+1\\) får vi \\(x+2x+1=19\\).</p></li><li><p class=\"facit-rubrik\">Bestäm de båda talen</p><p>\\(3x=18\\) ger \\(x=6\\). Då blir \\(y=19-6=13\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\) och \\(y=13\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv summan med hjälp av formeln</p><p>Eftersom \\(x+y=19\\) och \\(y=2x+1\\) får vi \\(x+2x+1=19\\).</p></li><li><p class=\"facit-rubrik\">Bestäm de båda talen</p><p>\\(3x=18\\) ger \\(x=6\\). Då blir</p><div class=\"facit-matte\">\\[y=19-6=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\) och \\(y=13\\).</p></div>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       6,
@@ -214580,7 +214620,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>Ett tryckeri tar \\(y\\) kr för \\(x\\) affischer enligt formeln \\(y=35+12x\\). En förening gör två beställningar och betalar totalt 310 kr. I den ena beställningen finns fyra fler affischer än i den andra.</p><p>Hur många affischer finns i den mindre beställningen?</p>",
     "ledtrad": "<p>Hur många gånger ingår den fasta kostnaden 35 kr i de 310 kronorna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna bort de två fasta avgifterna</p><p>Två beställningar ger \\(2\\cdot35=70\\) kr i fasta avgifter. Själva affischerna kostar \\(310-70=240\\) kr.</p></li><li><p class=\"facit-rubrik\">Bestäm det totala antalet</p><p>Varje affisch kostar 12 kr. De båda beställningarna innehåller tillsammans \\(240/12=20\\) affischer.</p></li><li><p class=\"facit-rubrik\">Fördela affischerna</p><p>Lägg undan de fyra extra affischerna från den större beställningen. Då återstår 16 att fördela lika. Det blir \\(16/2=8\\) i den mindre beställningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 affischer.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna bort de två fasta avgifterna</p><p>Två beställningar ger \\(2\\cdot35=70\\) kr i fasta avgifter. Själva affischerna kostar \\(310-70=240\\) kr.</p></li><li><p class=\"facit-rubrik\">Bestäm det totala antalet</p><p>Varje affisch kostar 12 kr. De båda beställningarna innehåller tillsammans \\(\\dfrac{240}{12}=20\\) affischer.</p></li><li><p class=\"facit-rubrik\">Fördela affischerna</p><p>Lägg undan de fyra extra affischerna från den större beställningen. Då återstår 16 att fördela lika. Det blir \\(\\dfrac{16}{2}=8\\) i den mindre beställningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 affischer.</p></div>",
     "svarstyp": "numeriskt",
     "rättSvar": 8,
     "tolerans": 1e-09,
@@ -214794,7 +214834,7 @@ window.BANKMA1 = [
       1e-09,
       1e-09
     ],
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det första minustecknet hör till talet framför \\(x\\)</p><div class=\"facit-matte\">\\[k=-4\\]</div></li><li><p class=\"facit-rubrik\">Det andra minustecknet hör till talet som står för sig</p><div class=\"facit-matte\">\\[m=-1\\]</div><p>Kontroll: när \\(x=0\\) är \\(y=-4\\cdot0-1=-1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-4\\) och \\(m=-1\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det första minustecknet hör till talet framför \\(x\\)</p><div class=\"facit-matte\">\\[k=-4\\]</div></li><li><p class=\"facit-rubrik\">Det andra minustecknet hör till talet som står för sig</p><div class=\"facit-matte\">\\[m=-1\\]</div><p>Kontroll: när \\(x=0\\) är</p><div class=\"facit-matte\">\\[y=-4\\cdot0-1=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-4\\) och \\(m=-1\\)</p></div>",
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {

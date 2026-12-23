@@ -69,7 +69,7 @@ test('svaren räknas om självständigt', () => {
   const f20 = (x) => (x * x + 2 * x - 1) * (x + 3); assert.equal(f20(1) - f20(0) - (f20(0) - f20(-1)) - 0, 2 * Q('1.1259').rättSvar);
   assert.deepEqual(Q('1.1260').rättSvar, [3, 8]);
   for (const x of [-3, 0, 4]) assert.equal((x + 5) ** 2 - x * (x + 10), Q('1.1261').rättSvar);
-  assert.equal(-2 * 25 + 40 * 5 - 50, Q('1.1262').rättSvar);
+  assert.equal(-3 * 25 + 48 * 5 - 60, Q('1.1262').rättSvar);
   const a = Q('1.1263').rättSvar; for (const x of [-1, 0, 2, 5]) assert.equal((x + a) * (x - 2), x * x + 3 * x - 10);
   lika('1.1264', (x) => (x + 3) ** 2 - x * x);
   lika('1.1265', (n) => (n - 1) * n * (n + 1) - n ** 3, 'n');

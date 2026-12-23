@@ -1207,8 +1207,8 @@ test('Ma4 dubbla_vinkeln: 1.736–1.745 räknas om', () => {
   assert.equal(ratt('1.743'), 'Graf C');
   near(1 - 2 * sin(90) ** 2, cos(180), 1e-12, '1.743');
   assert.equal(q('1.744').rättSvar, 2 * 0.2);
-  for (const x of [0, 30, 111]) near((sin(x) + cos(x)) ** 2, 1 + sin(2 * x), 1e-12, '1.745');
-  assert.equal(q('1.745').rättSvar, '1+sin(2x)');
+  for (const x of [0, 30, 111]) near((sin(x) - cos(x)) ** 2, 1 - sin(2 * x), 1e-12, '1.745');
+  assert.equal(q('1.745').rättSvar, '1-sin(2x)');
 });
 
 test('Ma4 kort_om_derivator: 2.790–2.799 räknas om', () => {

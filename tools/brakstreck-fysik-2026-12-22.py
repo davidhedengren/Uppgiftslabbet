@@ -106,7 +106,7 @@ def atom(x, i, d):
             return 'op', x[i:k], k
         if n in ETT:
             k = exponent(x, arg(x, j))
-            return 'term', x[i:k], k
+            return ('op' if re.search(r'[ :]\}$', x[i:k]) else 'term'), x[i:k], k
         if n in TVA:
             k = exponent(x, arg(x, arg(x, j)))
             return 'term', x[i:k], k
@@ -218,9 +218,10 @@ def konv(x, d):
         nt = d + '{' + nt.strip() + '}{' + skala(den[0], den[2]).strip() + '}'
         ut.append(('term', nt, nt))
         k += 1
-    r = ''
+    r, forra = '', 'op'
     for t, s, o in ut:
-        r = fog(r, (t == 'grupp' and ett_brak(s)) or s)
+        r = fog(r, (t == 'grupp' and forra != 'term' and ett_brak(s)) or s)   # f(\\pi/2) behåller parentesen
+        forra = t
     return r
 
 

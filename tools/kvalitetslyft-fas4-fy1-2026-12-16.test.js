@@ -120,8 +120,7 @@ const RATT = {
 const TVARTOM = {
   '2.345': ['Medelfarten är 5,0 m/s och medelhastigheten är 0.', ['Medelfarten är 0 och medelhastigheten är 5,0 m/s.']],
   '4.469': ['Massan är densamma, tyngden blir mindre.', ['Massan blir mindre, tyngden är densamma.']],
-  '4.1052': ['Massan är densamma men tyngden blir mindre',
-    ['Massan blir mindre men tyngden är densamma', 'Massan är densamma men tyngden blir mindre']],
+  '4.1052': ['80 kg och 130 N', ['80 kg och 130 N', '13 kg och 790 N']], // nya tal i omgång 53
   '5.725': ['Rörelsemängden bevaras men rörelseenergin minskar',
     ['Rörelsemängden bevaras men rörelseenergin minskar', 'Rörelseenergin bevaras men rörelsemängden minskar']],
   '9.548': ['Betastrålningen minskar kraftigt, men gammastrålningen nästan inte',

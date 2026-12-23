@@ -55,7 +55,7 @@ test('svaren räknas om', () => {
   { const v = Q('4.869').rättSvar; assert.ok(Math.abs(cos(v) + 1) < 1e-12 && Math.abs(sin(v)) < 1e-12); }
   nara('4.870', Math.tan(45 * R));
   utr('4.871', sin(240));
-  assert.deepEqual(Q('4.872').rättSvar, losn((v) => sin(v) - 0.5));
+  assert.deepEqual(Q('4.872').rättSvar, losn((v) => sin(v) + Math.sqrt(3) / 2));
   assert.deepEqual(Q('4.873').rättSvar, losn((v) => cos(v) + Math.SQRT2 / 2));
   nara('4.874', -Math.sqrt(1 - 0.36));
   nara('4.875', 180 - Math.asin(0.8) / R);

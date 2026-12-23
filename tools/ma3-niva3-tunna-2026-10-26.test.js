@@ -40,7 +40,7 @@ test('forkorta_rationella: förenklingarna prövas i flera punkter',()=>{
   lika(x=>(x*x+5*x)/(x*x+10*x+25),x=>x/(x+5),[],'1.965');assert.deepEqual(get('1.965').rättSvar,['x/(x+5)',[-5]]);
   lika(x=>(x**3-4*x*x+4*x)/(x*x-4),x=>x*(x-2)/(x+2),[],'1.966');assert.deepEqual(get('1.966').rättSvar[1],[-2,2]);
   const x7=get('1.967').rättSvar;nara((x7*x7-x7-6)/(x7*x7-9),0.5,'1.967');
-  assert.equal(get('1.968').alternativ.find(a=>a.ratt).txt,'\\((x-1)/(x^2-1)\\)');lika(x=>(x-1)/(x*x-1),x=>1/(x+1),[],'1.968');
+  assert.equal(get('1.968').alternativ.find(a=>a.ratt).txt,'\\(\\dfrac{x-1}{x^2-1}\\)');lika(x=>(x-1)/(x*x-1),x=>1/(x+1),[],'1.968');
   lika(x=>(x*x-6*x+9)/(9-x*x),x=>(3-x)/(x+3),[],'1.969');assert.deepEqual(get('1.969').rättSvar[1],[-3,3]);
   assert.deepEqual(get('1.970').rättSvar,[1,2]);assert.doesNotMatch(get('1.970').t,/<circle/);
 });
@@ -50,7 +50,7 @@ test('rationella_uttryck: svaren räknas om',()=>{
   const n=get('1.973').rättSvar;assert.equal((5000+40*n)/n,65);
   assert.equal(get('1.974').alternativ.find(a=>a.ratt).txt,'\\(a\\) måste vara större än 0');
   for(const x of get('1.975').rättSvar)assert.ok(x-1===0||x*x-4*x===0);
-  assert.equal(get('1.976').alternativ.find(a=>a.ratt).txt,'\\((x+3)/(x^2-3x)\\)');
+  assert.equal(get('1.976').alternativ.find(a=>a.ratt).txt,'\\(\\dfrac{x+3}{x^2-3x}\\)');
 });
 test('problemlosning_derivata: svaren räknas om',()=>{
   const v=t=>8*t-3*t*t,[t1,v1]=get('3.1246').rättSvar;assert.ok(Math.abs(t1-4/3)<0.005&&Math.abs(v1-16/3)<0.005);for(let t=0.01;t<=2.5;t+=0.01)assert.ok(v(t)>0&&v(t)<=16/3+1e-12);
@@ -139,7 +139,7 @@ test('polynomfunktioner och tangent_sekant: svaren räknas om',()=>{
   assert.equal(get('1.981').rättSvar,(16-1)/3/2);
   const g=x=>0.5*x*x;assert.deepEqual(get('1.982').rättSvar,[(g(3)-g(1))/2,3]);nara(d(g,3),3,'1.982');
   const s=t=>5*t*t,h=get('1.983').rättSvar;nara((s(2+h)-s(2))/h,21,'1.983');
-  assert.equal(get('1.984').alternativ.find(a=>a.ratt).txt,'gränsvärdet av \\((f(a+h)-f(a))/h\\) när \\(h\\) går mot 0');
+  assert.equal(get('1.984').alternativ.find(a=>a.ratt).txt,'gränsvärdet av \\(\\dfrac{f(a+h)-f(a)}{h}\\) när \\(h\\) går mot 0');
 });
 test('trig_tillampningar: svaren räknas om',()=>{
   const D=DEG(Math.acos((35**2+25**2-50**2)/(2*35*25)));inom(get('4.597'),0,600+0.5*35*25*SIN(D));

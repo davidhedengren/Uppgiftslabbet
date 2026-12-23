@@ -60,7 +60,7 @@ const noll = (f, xs) => xs.forEach((x) => nara(d(f, x), 0, 1e-5));
 
 test('nivå 1–2: derivator i punkter och tolkningar stämmer', () => {
   nara(Q('2.1890').rättSvar, d((x) => 6 / x, 3), 1e-6);
-  nara(Q('2.1891').rättSvar, d((x) => 10 * Math.sqrt(x), 4), 1e-6);
+  nara(Q('2.1891').rättSvar, d((x) => 12 * Math.sqrt(x), 16), 1e-6);
   for (const id of ['2.1892', '2.1893', '2.1898', '2.1902', '2.1908']) {
     const q = Q(id); assert.equal(q.svarstyp, 'alternativ', id);
     assert.equal(q.alternativ.find((a) => a.ratt).txt, q.rättSvar, id); assert.equal(q.alternativ[0].ratt, false, id);

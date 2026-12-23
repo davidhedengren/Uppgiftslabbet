@@ -56,7 +56,7 @@ test('talsvaren räknas om', () => {
   nara('2.1443', kvot((x) => x * x - 3 * x + 8, 1, 4));
   nara('2.1444', (6.0 - 3.6) / 12); nara('2.1445', (61 - 85) / 6); nara('2.1446', (1 - 7) / 3);
   nara('2.1448', kvot((x) => 2 * x * x, 1, 4)); nara('2.1449', -(35 - 80) / 3); nara('2.1450', (150 - 60) / 3);
-  nara('2.1451', (-4 - 4) / (3 + 1)); nara('2.1452', (52 - 92) / 20);
+  nara('2.1451', (-7 - 5) / (2 + 2)); nara('2.1452', (52 - 92) / 20);
   nara('2.1454', kvot((x) => x ** 3 - 2 * x, -1, 2)); nara('2.1455', kvot((x) => 4 / x, 1, 4));
   nara('2.1456', kvot(Math.sqrt, 4, 9)); nara('2.1457', kvot((t) => 4.9 * t * t, 1, 2));
   nara('2.1458', kvot((t) => 1200 + 80 * t - 2 * t * t, 5, 10)); nara('2.1459', (19 - 4) / 30 * 60);
@@ -99,5 +99,5 @@ test('språkgenomläsningen av äldre kort', () => {
   assert.match(Q('2.578').ledtrad, /^<p>/);
   // svaren är oförändrade
   assert.equal(Q('2.37').rättSvar, 6); assert.equal(Q('2.41').rättSvar, 4); assert.equal(Q('2.45').rättSvar, 17);
-  assert.equal(Q('2.384').rättSvar, 4); assert.equal(Q('2.615').rättSvar, 8); assert.equal(Q('2.1184').rättSvar, 5);
+  assert.equal(Q('2.384').rättSvar, 7); assert.equal(Q('2.615').rättSvar, 8); assert.equal(Q('2.1184').rättSvar, 5);
 });

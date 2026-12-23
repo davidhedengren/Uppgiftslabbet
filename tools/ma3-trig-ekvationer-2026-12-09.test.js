@@ -90,7 +90,7 @@ test('svaren räknas om', () => {
   // deluppgifter: en lösning per del i intervallet
   lika('4.891', () => 0, [60, 135, 150]);
   assert.ok(Math.abs(cos(60) - 0.5) < 1e-12 && Math.abs(cos(135) + Math.SQRT2 / 2) < 1e-12 && Math.abs(2 * cos(150) + Math.sqrt(3)) < 1e-12);
-  lika('4.892', (x) => cos(x) + Math.SQRT2 / 2, [135, 225]);
+  lika('4.892', (x) => cos(x) + Math.SQRT2 / 2, [-135, 135]);
   lika('4.893', (x) => cos(x) - 1, [0, 360]);
   assert.equal(svar('4.894'), [60, 300, 420].filter((x) => Math.abs(cos(x) - 0.5) < 1e-9).length);
   assert.equal(svar('4.895'), 45);

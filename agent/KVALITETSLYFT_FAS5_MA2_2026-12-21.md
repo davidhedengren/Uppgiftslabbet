@@ -4266,4 +4266,56 @@ Ma2 har nu 0 mallserier. Validatorn har 163 anmärkningar (tidigare 165). Kortse
 
 Kontroller: KG 0 fel och inga för breda rader. Ma2-sviten är oförändrad.
 
-Nästa: Ma2 är klar. Öppna beslut: dubbletterna 2.38/2.251 och 2.475/2.722 i `rotekvationer`.
+Nästa: egna ledtrådar (fas 4), se nedan.
+
+## Fas 4: egna ledtrådar, runda 1 (korrelation och regression)
+
+Efter fas 5 användes 32 ledtrådar på fler än två uppgifter i Ma2, sammanlagt 135 uppgifter. Ett exempel är ”Tecknet på r ger
+riktningen …”, som stod på 14 uppgifter. Regeln är att ledtråden ska vara specifik för uppgiften. Skriptet
+`tools/bygg-fas4-ma2-ledtradar-2026-12-22.py` har en rad per uppgift med en handskriven ledtråd. Det kontrollerar att den
+gamla ledtråden finns kvar innan den byts, och att bara ledtrådar ändras.
+
+Runda 1 gäller `korrelation_koefficient` och `linjar_regression` samt 2.903 och 2.1943: 42 ledtrådar. Delkorten i 4.131,
+4.136 och 4.138 ärvde huvudledtråden och har fått egna ledtrådar, en per del. Ledtrådarna pekar på nästa tanke, till
+exempel tecknet, hur tätt punkterna ligger eller var r står i GeoGebra, utan att ge svaret.
+
+Kontroller: KG 0 fel, Ma2-sviten oförändrad, validatorn 163.
+
+Nästa: egna ledtrådar i normalfördelningen och geometrin, se nedan.
+
+## Fas 4: egna ledtrådar, runda 2 (normalfördelning)
+
+Runda 2 omfattar 47 uppgifter i `normalfordelat_material`, `normalfordelning_digitala_verktyg` och programområdena, bland annat
+areauppgifterna och mittpunkterna i vård och omsorg. Den gamla ledtråden ”Markera först gränserna som antal standardavvikelser …”
+stod på sju uppgifter. Nu nämner varje ledtråd uppgiftens egna gränser och vilken area som söks (vänster, höger eller
+intervall), men inte svaret. 19 delkort i nio uppgifter ärvde huvudledtråden och har fått en egen ledtråd per del.
+
+Kontroller: KG 0 fel, Ma2-sviten oförändrad, validatorn 163.
+
+Nästa: egna ledtrådar i geometrin och ekvationssystemen, se nedan.
+
+## Fas 4: egna ledtrådar, runda 3 (geometri, ekvationssystem, koordinater)
+
+Runda 3 omfattar 44 uppgifter med delade ledtrådar: additionsmetoden, speciella ekvationssystem och tillämpningar, yttervinkelsatsen,
+avstånds- och mittpunktsformeln, randvinkelsatsen, kordasatsen, topptriangelsatsen, diagram och räta linjer genom två punkter.
+Ledtrådarna nämner uppgiftens egna tal och vad nästa steg är. Där modellen är det som tränas, till exempel i 3.02, 3.133, 3.155 och
+3.172, ger de inte den färdiga ekvationen.
+
+Nu delas ingen ledtråd i Ma2 av fler än två uppgifter. Ett test kontrollerar det. 52 par av uppgifter delar fortfarande
+ledtråd.
+
+Kontroller: KG 0 fel, Ma2-sviten oförändrad, validatorn 163.
+
+Nästa: paren med samma ledtråd, se nedan.
+
+## Fas 4: egna ledtrådar, runda 4 (par)
+
+I 51 par delade två uppgifter samma ledtråd. Den ena uppgiften i varje par har fått en egen ledtråd, och 3.129 har också fått en
+ny, eftersom ”Använd Pythagoras sats.” var för tunn. Det blir 52 ledtrådar. Nu har varje uppgift i Ma2 en egen ledtråd. Det enda
+undantaget är 2.38/2.251, som är samma uppgift och väntar på användarens beslut. Ett test kontrollerar detta.
+
+Sammanlagt i fas 4 (runda 1–4): 185 nya ledtrådar och 45 delkort med egen ledtråd.
+
+Kontroller: KG 0 fel, Ma2-sviten oförändrad, validatorn 163.
+
+Nästa: Ma2 är klar i fas 4 och 5. Öppna beslut: dubbletterna 2.38/2.251 och 2.475/2.722 i `rotekvationer`.

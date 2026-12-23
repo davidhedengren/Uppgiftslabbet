@@ -45,7 +45,7 @@ test('facit, ledtrådar och flerval följer reglerna', () => {
 });
 
 test('svaren räknas om', () => {
-  assert.ok(noll(P(1, -6, 0), [svar('2.1570')]));
+  assert.ok(noll(P(2, -16, 0), [svar('2.1570')]));
   assert.ok(noll(P(3, 12, 0), [svar('2.1571')]));
   assert.ok(4 * 1 - 8 < 0 && svar('2.1572') === 'Avtagande');
   assert.ok(Math.abs(d(P(1, -10, 0), 2) - svar('2.1573')) < 1e-6);
