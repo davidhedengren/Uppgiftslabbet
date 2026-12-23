@@ -7875,7 +7875,7 @@
 ? Vad blir ekvationen om du ersätter \(x^2\) med \(t\)? Hur många \(x\) ger varje positivt \(t\)?
 
 ## 1.283
-? Vad kan du bryta ut? Hur faktoriserar du sedan \(x^2-9\)?
+? Vad kan du bryta ut? Hur faktoriserar du sedan \(x^2-100\)?
 
 ## 3.33
 ? Vad blir \(p(1)\), uttryckt i \(a\)? Hur många gånger finns faktorn \(x-1\) i polynomet?
