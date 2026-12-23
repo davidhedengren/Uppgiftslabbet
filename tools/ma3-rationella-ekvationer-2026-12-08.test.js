@@ -74,7 +74,7 @@ test('talsvaren räknas om', () => {
 
 test('flervalen har rätt svar och figurerna finns', () => {
   const ratt = (id) => Q(id).alternativ.find((a) => a.ratt).txt;
-  assert.equal(ratt('1.1470'), '\\(x=2\\)'); assert.equal(ratt('1.1479'), 'Ekvationen saknar lösning.');
+  assert.equal(ratt('1.1470'), '\\(x=2\\)'); assert.equal(ratt('1.1479'), 'Ekvationen saknar lösning');
   assert.equal(ratt('1.1480'), '\\(3x=5(x-2)\\)');
   for (const id of ['1.1469', '1.1482']) assert.match(Q(id).t, /<svg/, id);
 });

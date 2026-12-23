@@ -29934,7 +29934,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>För \\(y'=y\\) ger varje steg i Eulers metod \\(y_{n+1}=y_n+h\\cdot y_n=(1+h)\\,y_n\\). Hur många steg behövs till \\(x=1\\) med respektive steglängd?</p>",
+    "ledtrad": "<p>För \\(y'=y\\) ger varje steg i Eulers metod \\(y_{n+1}=y_n+h\\cdot y_n=(1+h)\\,y_n\\). Hur många steg behövs till \\(x=1\\) med varje steglängd?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "modellering_digitalt"
@@ -59277,7 +59277,7 @@ window.BANKMATF1 = [
         "kommentar": "Den nya integralen innehåller fortfarande \\(\\ln x\\) och blir inte enklare."
       },
       {
-        "txt": "Partiell integration fungerar inte här.",
+        "txt": "Partiell integration fungerar inte här",
         "ratt": false,
         "kommentar": "Det fungerar, men \\(\\ln x\\) ska deriveras och inte integreras."
       }

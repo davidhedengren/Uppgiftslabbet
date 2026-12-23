@@ -26131,7 +26131,7 @@ window.BANK2 = [
   "niva": "A",
   "poang": "0/1/2",
   "typ": "jämföra två stjärnors luminositet, absoluta magnitud och avstånd, ur tabell, sökt flera storheter",
-  "t": "<p>Två stjärnor har följande egenskaper:</p><table class=\"data\" style=\"width:100%;text-align:center\"><tr><th>Stjärna</th><th>Radie<br>(solradier)</th><th>Temperatur<br>(K)</th><th>Skenbar<br>magnitud</th></tr><tr><td>A</td><td>2,8</td><td>10 300</td><td>+1,58</td></tr><tr><td>B</td><td>8,8</td><td>4 700</td><td>+1,14</td></tr></table><p>Magnituderna gäller all strålning från stjärnan.</p><ol type=\"a\"><li>Hur många gånger solens effekt strålar respektive stjärna ut?</li><li>Bestäm den absoluta magnituden för A och för B.</li><li>Hur långt bort ligger A och B?</li></ol>",
+  "t": "<p>Två stjärnor har följande egenskaper:</p><table class=\"data\" style=\"width:100%;text-align:center\"><tr><th>Stjärna</th><th>Radie<br>(solradier)</th><th>Temperatur<br>(K)</th><th>Skenbar<br>magnitud</th></tr><tr><td>A</td><td>2,8</td><td>10 300</td><td>+1,58</td></tr><tr><td>B</td><td>8,8</td><td>4 700</td><td>+1,14</td></tr></table><p>Magnituderna gäller all strålning från stjärnan.</p><ol type=\"a\"><li>Hur många gånger solens effekt strålar varje stjärna ut?</li><li>Bestäm den absoluta magnituden för A och för B.</li><li>Hur långt bort ligger A och B?</li></ol>",
   "kgInstruktion": "Solens yttemperatur är 5 772 K. Solens absoluta magnitud är +4,74. Ange faktorn för A och för B.",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L_A}{L_\\odot}=2{,}8^2\\cdot\\left(\\frac{10300}{5772}\\right)^4\\approx79{,}5\\]</div><div class=\"facit-matte\">\\[\\frac{L_B}{L_\\odot}=8{,}8^2\\cdot\\left(\\frac{4700}{5772}\\right)^4\\approx34{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A strålar ut 79,5 och B 34,0 gånger solens effekt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut magnitud jämfört med solen: \\(M=4{,}74-2{,}5\\lg\\dfrac{L}{L_\\odot}\\)</p><div class=\"facit-matte\">\\[M_A=4{,}74-2{,}5\\lg79{,}5\\approx-0{,}011\\]</div><div class=\"facit-matte\">\\[M_B=4{,}74-2{,}5\\lg34{,}0\\approx0{,}91\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den absoluta magnituden är −0,01 för A och +0,91 för B.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avstånd och magnitud: \\(m-M=5\\lg\\dfrac{d}{10}\\), lös ut \\(d\\)</p><div class=\"facit-matte\">\\[\\lg\\frac{d_A}{10}=\\frac{1{,}58-(-0{,}011)}{5}\\approx0{,}3182\\]</div><div class=\"facit-matte\">\\[d_A=10\\cdot10^{0{,}3182}\\approx20{,}8\\ \\mathrm{pc}\\]</div><div class=\"facit-matte\">\\[\\lg\\frac{d_B}{10}=\\frac{1{,}14-0{,}91}{5}=0{,}046\\]</div><div class=\"facit-matte\">\\[d_B=10\\cdot10^{0{,}046}\\approx11{,}1\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A ligger 20,8 pc bort och B 11,1 pc bort.</p></div></div></div>",
   "familj": "Magnitud och luminositet",
@@ -26180,7 +26180,7 @@ window.BANK2 = [
   "spelDelar": [
     {
       "etikett": "a",
-      "t": "<p>Två stjärnor har följande egenskaper:</p><table class=\"data\" style=\"width:100%;text-align:center\"><tr><th>Stjärna</th><th>Radie<br>(solradier)</th><th>Temperatur<br>(K)</th><th>Skenbar<br>magnitud</th></tr><tr><td>A</td><td>2,8</td><td>10 300</td><td>+1,58</td></tr><tr><td>B</td><td>8,8</td><td>4 700</td><td>+1,14</td></tr></table><p>Magnituderna gäller all strålning från stjärnan.</p><p>Hur många gånger solens effekt strålar respektive stjärna ut?</p>",
+      "t": "<p>Två stjärnor har följande egenskaper:</p><table class=\"data\" style=\"width:100%;text-align:center\"><tr><th>Stjärna</th><th>Radie<br>(solradier)</th><th>Temperatur<br>(K)</th><th>Skenbar<br>magnitud</th></tr><tr><td>A</td><td>2,8</td><td>10 300</td><td>+1,58</td></tr><tr><td>B</td><td>8,8</td><td>4 700</td><td>+1,14</td></tr></table><p>Magnituderna gäller all strålning från stjärnan.</p><p>Hur många gånger solens effekt strålar varje stjärna ut?</p>",
       "kgInstruktion": "Solens yttemperatur är 5 772 K. Ange faktorn för A och för B.",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag jämfört med solen: \\(\\dfrac{L}{L_\\odot}=\\left(\\dfrac{R}{R_\\odot}\\right)^2\\left(\\dfrac{T}{T_\\odot}\\right)^4\\)</p><div class=\"facit-matte\">\\[\\frac{L_A}{L_\\odot}=2{,}8^2\\cdot\\left(\\frac{10300}{5772}\\right)^4\\approx79{,}5\\]</div><div class=\"facit-matte\">\\[\\frac{L_B}{L_\\odot}=8{,}8^2\\cdot\\left(\\frac{4700}{5772}\\right)^4\\approx34{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A strålar ut 79,5 och B 34,0 gånger solens effekt.</p></div>",
       "ledtrad": "<p>Hur hör effekten ihop med radien och temperaturen? Jämför med solen.</p>",
@@ -27372,7 +27372,7 @@ window.BANK2 = [
     "typ": "bestämma farten ur längdkontraktion hos ett föremål",
     "poang": "(0/2/0)",
     "t": "<p>En linjal är 1,00 m lång i vila. Den rör sig i sin längdriktning förbi dig. Vid vilken fart mäter du längden till 0,90 m?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linjalens längdriktning kontraheras: \\(L=L_0\\sqrt{1-\\dfrac{v^2}{c^2}}\\)</p><p>Här är \\(L_0=1{,}00\\) m och \\(L=0{,}90\\) m. De är längder uppmätta samtidigt i respektive system, inte längder avlästa från ett fotografi.</p></li><li><p class=\"facit-rubrik\">Lös ut farten ur längdkvoten</p><div class=\"facit-matte\">\\[\\frac vc=\\sqrt{1-\\left(\\frac{0{,}90}{1{,}00}\\right)^2}\\approx0{,}436\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,44c.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linjalens längdriktning kontraheras: \\(L=L_0\\sqrt{1-\\dfrac{v^2}{c^2}}\\)</p><p>Här är \\(L_0=1{,}00\\) m och \\(L=0{,}90\\) m. De är längder uppmätta samtidigt i varje system, inte längder avlästa från ett fotografi.</p></li><li><p class=\"facit-rubrik\">Lös ut farten ur längdkvoten</p><div class=\"facit-matte\">\\[\\frac vc=\\sqrt{1-\\left(\\frac{0{,}90}{1{,}00}\\right)^2}\\approx0{,}436\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,44c.</p></div>",
     "familj": "Längdkontraktion och egenlängd",
     "formaga": [
       "procedur"
@@ -28525,14 +28525,14 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": false,
-    "ledtrad": "<p>Vilket föremål rör sig i respektive vilosystem? Hur ändras dess längd?</p>",
+    "ledtrad": "<p>Vilket föremål rör sig i varje vilosystem? Hur ändras dess längd?</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>En stång är 12,0 m lång när den ligger stilla. Stången far genom ett garage med farten 0,800<em>c</em>. Garaget är 8,00 m långt i sitt eget vilosystem och har en port i vardera änden.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"195\" viewBox=\"0 0 420 195\" role=\"img\" aria-label=\"Stången rör sig åt höger mot garaget. Måtten är vilolängder.\"><title>Stången rör sig åt höger mot garaget. Måtten är vilolängder.</title><path d=\"M254 122 V74 L326 36 L398 74 V122\" fill=\"#eef4fa\" stroke=\"#263748\" stroke-width=\"3\"/><line x1=\"254\" y1=\"120\" x2=\"396\" y2=\"120\" stroke=\"#263748\" stroke-width=\"3\"/><line x1=\"14\" y1=\"99\" x2=\"230\" y2=\"99\" stroke=\"#b63424\" stroke-width=\"8\"/><line x1=\"74\" y1=\"71\" x2=\"161.0\" y2=\"71.0\" stroke=\"#205c9d\" stroke-width=\"3\"/><polygon points=\"170,71 158.00,66.00 158.00,76.00\" fill=\"#205c9d\"/><text x=\"122\" y=\"58\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">0,800 c</text><text x=\"122\" y=\"133\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Stång 12,0 m</text><text x=\"326\" y=\"100\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Garage 8,00 m</text><text x=\"210\" y=\"178\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Måtten anger vilolängder.</text></svg></span><div class=\"spel-en-del\"><p>Visa att stången ryms helt inne i garaget i garagets vilosystem, men inte i stångens vilosystem.</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gammafaktorn vid 0,800c: \\(\\gamma=\\dfrac{1}{\\sqrt{1-v^2/c^2}}\\)</p><div class=\"facit-matte\">\\[\\gamma=\\frac{1}{\\sqrt{1-0{,}800^2}}=\\frac{5}{3}\\]</div></li><li><p class=\"facit-rubrik\">I garaget kontraheras stången: \\(L=\\dfrac{L_0}{\\gamma}\\)</p><div class=\"facit-matte\">\\[L=\\frac{12{,}0}{5/3}=7{,}20\\ \\mathrm m\\]</div><p>7,20 m är mindre än garagets 8,00 m: stången ryms.</p></li><li><p class=\"facit-rubrik\">I stångens system kontraheras garaget</p><div class=\"facit-matte\">\\[L=\\frac{8{,}00}{5/3}=4{,}80\\ \\mathrm m\\]</div><p>Stången är där 12,0 m lång och ryms inte i garaget.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Garagets system: stången är 7,20 m och ryms. Stångens system: garaget är 4,80 m och stången ryms inte.</p></div>",
-        "ledtrad": "<p>Vilket föremål rör sig i respektive vilosystem? Hur ändras dess längd?</p>",
+        "ledtrad": "<p>Vilket föremål rör sig i varje vilosystem? Hur ändras dess längd?</p>",
         "niva": "A",
         "poang": "0/0/1",
         "traningsniva": 4
@@ -60442,7 +60442,7 @@ window.BANK2 = [
       "kommentar": "Dit trycks elektronerna, så Q blir negativ."
     },
     {
-      "txt": "Ingen ände, eftersom staven inte är kopplad till något.",
+      "txt": "Ingen ände, eftersom staven inte är kopplad till något",
       "ratt": false,
       "kommentar": "Laddningarna förskjuts ändå, så att en spänning uppstår mellan ändarna."
     }
@@ -61056,7 +61056,7 @@ window.BANK2 = [
       "kommentar": "Då skulle den stöta bort kompassnålens nordände."
     },
     {
-      "txt": "Ingen pol, fältet är vågrätt där.",
+      "txt": "Ingen pol, fältet är vågrätt där",
       "ratt": false,
       "kommentar": "Nära polerna är fältet nästan lodrätt."
     },
@@ -61475,7 +61475,7 @@ window.BANK2 = [
       "kommentar": "Interferens ändrar inte frekvensen."
     },
     {
-      "txt": "Det beror bara på avståndet till högtalarna.",
+      "txt": "Det beror bara på avståndet till högtalarna",
       "ratt": false,
       "kommentar": "På mittlinjen är vägskillnaden alltid 0."
     }
@@ -74531,7 +74531,7 @@ window.BANK2 = [
         "kommentar": "C ligger längst bort. Där är fältlinjerna glesast och fältet svagast."
       },
       {
-        "txt": "Fältstyrkan är lika stor i alla tre punkterna.",
+        "txt": "Fältstyrkan är lika stor i alla tre punkterna",
         "ratt": false,
         "kommentar": "Det gäller i ett homogent fält mellan plattor, inte runt en punktladdning."
       }
@@ -75478,12 +75478,12 @@ window.BANK2 = [
         "kommentar": "Då skulle den negativa elektronen dras uppåt, mot den övre plattan, och banan böjas uppåt."
       },
       {
-        "txt": "Båda plattorna är positiva.",
+        "txt": "Båda plattorna är positiva",
         "ratt": false,
         "kommentar": "Då finns inget fält mellan plattorna som drar elektronen åt ena hållet, och banan skulle inte böjas av."
       },
       {
-        "txt": "Det går inte att avgöra utan elektronens fart.",
+        "txt": "Det går inte att avgöra utan elektronens fart",
         "ratt": false,
         "kommentar": "Farten påverkar hur mycket banan böjs, men inte åt vilket håll. Riktningen bestäms av laddningens tecken och plattornas laddning."
       }
@@ -75945,12 +75945,12 @@ window.BANK2 = [
         "kommentar": "Med växelspänning har spolen reaktans utöver resistansen, så strömmen blir mindre."
       },
       {
-        "txt": "Strömmen blir lika stor, eftersom spänningarna är lika stora.",
+        "txt": "Strömmen blir lika stor, eftersom spänningarna är lika stora",
         "ratt": false,
         "kommentar": "Spolen hindrar strömmen mer när strömmen hela tiden ändras, alltså vid växelspänning."
       },
       {
-        "txt": "Det går inte att avgöra utan spolens induktans.",
+        "txt": "Det går inte att avgöra utan spolens induktans",
         "ratt": false,
         "kommentar": "Induktansen påverkar hur mycket mindre strömmen blir, men med växelspänning blir den alltid mindre."
       }
@@ -76083,7 +76083,7 @@ window.BANK2 = [
         "kommentar": "Kraften på en strömförande ledare är vinkelrät mot strömmen, alltså vinkelrät mot staven."
       },
       {
-        "txt": "Det verkar ingen magnetisk kraft på staven.",
+        "txt": "Det verkar ingen magnetisk kraft på staven",
         "ratt": false,
         "kommentar": "Det går ström i staven, och en strömförande ledare i ett magnetfält påverkas av en kraft."
       }
@@ -76303,7 +76303,7 @@ window.BANK2 = [
         "kommentar": "C är snabbast, men den är kort. Produkten av längd och fart är 0,50 m²/s, mindre än för A."
       },
       {
-        "txt": "Alla får lika stor spänning, eftersom fältet är detsamma.",
+        "txt": "Alla får lika stor spänning, eftersom fältet är detsamma",
         "ratt": false,
         "kommentar": "Spänningen beror också på stavens längd och fart, och de är olika."
       }

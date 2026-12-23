@@ -6686,7 +6686,7 @@ window.BANKMATO2 = [
     ],
     "svarsstruktur": "mängd",
     "familjNyckel": "additionsformler__anvanda_additionsformler_for_sinus_och_cosinus",
-    "ledtrad": "<p>Vilka två värden saknas i additionsformeln? Vilka tecken har de i respektive kvadrant?</p>",
+    "ledtrad": "<p>Vilka två värden saknas i additionsformeln? Vilka tecken har de i varje kvadrant?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "omrTidigare": [
