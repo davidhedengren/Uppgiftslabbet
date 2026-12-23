@@ -4980,7 +4980,7 @@
 
 ## 1.1883
 ? Vad ska varje led multipliceras eller delas med för att variabeln ska bli ensam?
-?b Vad är \(a+b\) om dubbla det är \(P\)?
+?b Vad är \(a+b\) om tre gånger det är \(K\)?
 
 ## 1.1892
 ?a Vad är en fjärdedel av 120? Vad blir det gånger 20?

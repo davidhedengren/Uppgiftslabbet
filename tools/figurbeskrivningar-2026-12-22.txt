@@ -16,7 +16,7 @@ fy1 2.134 35a34a2f32 | Klot där radien r är okänd.
 fy1 2.139 4223fcd9a0 | Kub med yttermåttet 5,0 cm och ett hålrum inuti.
 fy1 2.143 935d740901 | Genomskärning av en kub. En kärna med sidan 4,0 cm ligger mitt i ett plastlager. Hela kuben har sidan 5,0 cm.
 fy1 3.1 2a8e5f8b25 | Jorden med en cirkelformad satellitbana runt. Banans omkrets är 4,25·10⁷ m.
-fy1 3.4 db56524e1e | Kula längst ned på ett lutande plan. En pil längs planet pekar uppåt, med begynnelsefarten 6,0 m/s.
+fy1 3.4 db56524e1e | Kula längst ned på ett lutande plan. En pil längs planet pekar uppåt, med startfarten 6,0 m/s.
 fy1 3.5 f9c59e26b9 | Diagram med t (s) från 0 till 7 på den vågräta axeln och v (m/s) från 0 till 14 på den lodräta. Grafen är en rät linje från (0; 14) till (7; 0).
 fy1 3.8 46b0ae6659 | Oval löparbana som är 400 m per varv. Start och mål ligger i samma punkt.
 fy1 3.10 be3a9845da | Motorcykel i två lägen på en rak väg. I det första är farten 8,0 m/s. I det andra, 6,0 s senare, är farten okänd. Sträckan s mellan lägena är också okänd.
@@ -73,8 +73,8 @@ fy1 3.77 57901d6aab | Diagram med t (s) från 0 till 5 på den vågräta axeln o
 fy1 3.78 6dda918433 | Diagram med t (s) från 0 till 12 på den vågräta axeln och v (m/s) från 0 till 10 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (5; 10), (9; 10) och (13; 0).
 fy1 3.80 5795934e30 | Vagn i början av en rak sträcka som är 24 m.
 fy1 3.84 b4734f0ec4 | Diagram med t (s) från 0 till 8 på den vågräta axeln och v (m/s) från 0 till 20 på den lodräta. Grafen är en rät linje från (0; 20) till (8; 0).
-fy1 3.87 6c676dea81 | Hus med en balkong 4,0 m över marken. Bollen kastas uppåt från balkongen med begynnelsefarten v₀.
-fy1 3.91 f6b19a07a6 | Tåg på ett rakt spår med loket längst fram till höger. En pil åt höger visar begynnelsefarten 30 m/s och en pil åt vänster visar bromsningen 0,50 m/s².
+fy1 3.87 6c676dea81 | Hus med en balkong 4,0 m över marken. Bollen kastas uppåt från balkongen med startfarten v₀.
+fy1 3.91 f6b19a07a6 | Tåg på ett rakt spår med loket längst fram till höger. En pil åt höger visar startfarten 30 m/s och en pil åt vänster visar bromsningen 0,50 m/s².
 fy1 3.106 b743b33f6f | Diagram med t (s) från 0 till 28 på den vågräta axeln och v (m/s) från −8 till 8 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (4; 8), (10; 8), (14; 0), (18; −6), (24; −6) och (28; 0).
 fy1 3.247 635a78019a | Diagram med t (s) från 0 till 9 på den vågräta axeln och v (m/s) från 0 till 7 på den lodräta. Grafen består av raka delar mellan punkterna (0; 5), (4; 5) och (9; 7).
 fy1 3.107 f300e8bb02 | Diagram med t (s) från 0 till 26 på den vågräta axeln och v (m/s) från −9 till 9 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (4; 6), (10; 6), (14; 0), (18; −9), (22; −9) och (26; 0).
@@ -89,7 +89,7 @@ fy1 3.116 b878dcb8fc | Diagram med t (s) från 0 till 7 på den vågräta axeln 
 fy1 3.117 ebe6edf904 | Kran med fyra droppar rakt under varandra. Droppe 4 är vid kranen och droppe 1 vid golvet, 1,2 m längre ned. Avståndet mellan dropparna ökar nedåt.
 fy1 3.120 e5d722d2e6 | Fallskärmshoppare med öppen skärm. En pil nedåt visar rörelsen. Farten är 55 m/s från början och 6,0 m/s efter 3,0 s.
 fy1 3.122 4c40e5d92e | Diagram med t (s) från 0 till 8 på den vågräta axeln och v (m/s) från 0 till 6 på den lodräta. Grafen är en rät linje från (0; 2,5) till (8; 5,7).
-fy1 3.123 29974ea228 | Boll vid marken med begynnelsefarten 25 m/s rakt uppåt. En streckad linje markerar höjden 20 m.
+fy1 3.123 29974ea228 | Boll vid marken med startfarten 25 m/s rakt uppåt. En streckad linje markerar höjden 20 m.
 fy1 3.131 bc3f9d34a0 | Älv sedd uppifrån, 240 m bred. Färjan vid den nedre stranden har farten 3,0 m/s rakt mot den andra stranden. Strömmen är 1,2 m/s åt höger. En streckad linje visar att färjan driver snett åt höger.
 fy1 3.135 c62100b344 | Diagram med t (s) från 0 till 80 på den vågräta axeln och v (m/s) från 0 till 8 på den lodräta. Grafen består av raka delar mellan punkterna (0; 2), (20; 2), (60; 6) och (80; 6).
 fy1 3.136 794a5438a4 | Diagram med t (s) från 0 till 3 på den vågräta axeln och fallsträcka (m) från 0 till 50 på den lodräta. Grafen är en kurva ungefär genom (0; 0), (0,5; 1,2), (1; 4,9), (1,5; 11), (2; 19,6), (2,5; 30,7) och (3; 44,2).
@@ -107,10 +107,10 @@ fy1 3.145 5ec326ad06 | Diagram med t (s) från 0 till 18 på den vågräta axeln
 fy1 3.147 d189938889 | Diagram med t (s) från 0 till 9 på den vågräta axeln och v (m/s) från 0 till 12 på den lodräta. Graf A är en rät linje från (0; 0) till (6; 12). Graf B är en rät linje från (0; 0) till (8; 12).
 fy1 3.148 f4dad2285b | Diagram med t (s) från 0 till 14 på den vågräta axeln och v (m/s) från −4 till 4 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (2; 4), (5; 4), (7; 0), (9; −4), (12; −4) och (14; 0).
 fy1 3.150 9ed334cb3b | Husvägg med ett fönster som är 2,0 m högt. En sten faller utmed väggen och passerar fönstret på 0,18 s. Höjden h från släppet till fönstrets överkant är okänd.
-fy1 3.152 62d91b68ab | Cyklist överst i en backe. En pil längs backen pekar nedåt, med begynnelsefarten v₀.
+fy1 3.152 62d91b68ab | Cyklist överst i en backe. En pil längs backen pekar nedåt, med startfarten v₀.
 fy1 3.160 25ffcc3bb1 | Diagram med t (s) från 0 till 4 på den vågräta axeln och s (m) från 0 till 40 på den lodräta. Grafen går genom punkterna (0; 0), (1; 6,8), (2; 15), (3; 24,8) och (4; 36).
 fy1 3.161 f4b61d836e | Sten vid kanten av en brunn. Djupet ned till vattenytan är okänt.
-fy1 3.163 1563bdab4d | Puck på is. En pil åt höger visar begynnelsefarten 12 m/s och en pil åt vänster visar friktionen.
+fy1 3.163 1563bdab4d | Puck på is. En pil åt höger visar startfarten 12 m/s och en pil åt vänster visar friktionen.
 fy1 3.166 b629687ce2 | Bilens läge efter 0 s, 1,0 s, 2,0 s, 3,0 s och 4,0 s under inbromsningen. Sträckan från 0 s till 1,0 s är 22 m och sträckan från 3,0 s till 4,0 s är 10 m.
 fy1 3.168 d465828106 | Diagram med t (s) från 0 till 10 på den vågräta axeln och a (m/s²) från 0 till 4 på den lodräta. Grafen består av raka delar mellan punkterna (0; 3), (4; 3), (4; 1) och (10; 1).
 fy1 3.169 d86c6ee457 | Diagram med t (s) från 0 till 12 på den vågräta axeln och v (m/s) från 0 till 48 på den lodräta. Graf A är en rät linje från (0; 20) till (12; 20). Graf B är en rät linje från (0; 0) till (12; 48).

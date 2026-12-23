@@ -101,7 +101,7 @@
 0.741|Båda talen ändras bara lite, och räkningen blir enkel.
 0.742|1 187 är nära 1 200, och \(1\,200\div6=200\).
 0.743|\(50\cdot40=2\,000\).
-0.744|Svaret är ungefär tio gånger mindre än överslaget.
+0.744|Omars svar är bara ungefär en tiondel av överslaget.
 0.745|Båda talen ändras bara lite, och räkningen blir enkel.
 0.768|A har andelen \(\frac29\approx22{,}2\ \%\) och B \(\frac3{14}\approx21{,}4\ \%\).
 0.800|\(12{,}5\div5=2{,}5\).

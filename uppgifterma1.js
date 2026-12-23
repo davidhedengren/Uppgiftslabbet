@@ -23963,12 +23963,12 @@ window.BANKMA1 = [
       {
         "txt": "Svaret är orimligt. Det borde vara större än 810.",
         "ratt": false,
-        "kommentar": "Eftersom 0,52 är mindre än 1 är produkten mindre än 810, men ungefär hälften av 810."
+        "kommentar": "Eftersom 0,52 är mindre än 1 är produkten mindre än 810. Den är ungefär hälften av 810."
       },
       {
         "txt": "Svaret är orimligt. Ungefär hälften av 800 är 400.",
         "ratt": true,
-        "kommentar": "Svaret är ungefär tio gånger mindre än överslaget."
+        "kommentar": "Omars svar är bara ungefär en tiondel av överslaget."
       },
       {
         "txt": "Svaret är rimligt eftersom 0,52 är mindre än 1.",
@@ -60766,7 +60766,7 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En linjär funktion \\(f\\) uppfyller</p><p>\\[f(x+1)-f(x)=3\\]</p><p>för alla \\(x\\), och dessutom är \\(f(0)=2\\).</p><p>Bestäm ett funktionsuttryck för \\(f\\) och förklara hur villkoret ovan visar funktionens förändringstakt.</p>",
+    "t": "<p>En linjär funktion \\(f\\) uppfyller</p><p>\\[f(x+1)-f(x)=3\\]</p><p>för alla \\(x\\), och dessutom är \\(f(0)=2\\).</p><p>Bestäm ett funktionsuttryck för \\(f\\) och förklara hur villkoret ovan visar funktionens förändringshastighet.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(x+1)-f(x)=3\\): värdet ökar med 3 när \\(x\\) ökar med 1</p><p>För en linjär funktion är det lutningen.</p><div class=\"facit-matte\">\\[k=3\\]</div></li><li><p class=\"facit-rubrik\">\\(f(0)=2\\) ger konstanttermen</p><div class=\"facit-matte\">\\[m=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=3x+2\\)</p></div>",
     "familj": "f(x) i grafer",
     "geogebra": false,
@@ -105385,7 +105385,7 @@ window.BANKMA1 = [
         "kommentar": "Med bara 20 deltagare kan slumpen ensam ge en lika stor skillnad. Fler deltagare ger säkrare underlag."
       },
       {
-        "txt": "Båda ger alltid exakt lika starkt underlag",
+        "txt": "Båda är lika bra, eftersom skillnaden är lika stor",
         "ratt": false,
         "kommentar": "Samma skillnad är inte lika säker i ett litet stickprov, eftersom slumpvariationen är större där."
       },
@@ -105395,9 +105395,9 @@ window.BANKMA1 = [
         "kommentar": "I en stor grupp betyder enstaka ovanliga personer mindre."
       },
       {
-        "txt": "Det mindre stickprovet ger alltid mindre slumpvariation",
+        "txt": "Det går inte att säga, eftersom slumpen påverkar båda",
         "ratt": false,
-        "kommentar": "Det är tvärtom: ju mindre stickprov, desto större slumpvariation."
+        "kommentar": "Slumpen påverkar båda, men den påverkar medelvärdet mindre när deltagarna är många."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -107416,14 +107416,14 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Problemet är bara att simhallen har för få omklädningsrum, inte vilka personer som väljs.",
+        "txt": "Simhallen har för få besökare för att det ska gå att göra en undersökning där.",
         "ratt": false,
-        "kommentar": "Problemet är vilka som tillfrågas. Simhallsbesökare motionerar troligen mer än andra."
+        "kommentar": "Antalet besökare är inte problemet. Problemet är vilka som tillfrågas."
       },
       {
-        "txt": "Simhallsbesökare är alltid exakt lika aktiva som övriga invånare, så urvalet blir slumpmässigt.",
+        "txt": "Simhallsbesökare kan vara mindre aktiva än andra invånare, så motion riskerar att underskattas.",
         "ratt": false,
-        "kommentar": "Simhallsbesökare motionerar troligen mer än andra invånare. Därför blir urvalet snedvridet."
+        "kommentar": "Den som besöker simhallen motionerar troligen mer än andra. Då överskattas motionen."
       },
       {
         "txt": "Simhallsbesökare kan vara mer fysiskt aktiva än invånare i genomsnitt, så motion riskerar att överskattas.",
@@ -107669,9 +107669,9 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Räknaren visar alltid ett konstant fel",
+        "txt": "De som bara tittar in en kort stund räknas inte",
         "ratt": false,
-        "kommentar": "Ingen räknare visar fel. Problemet är att samma person räknas flera gånger."
+        "kommentar": "Alla som går in räknas. Problemet är att samma person räknas flera gånger."
       },
       {
         "txt": "Antalet besökare blir för lågt",
@@ -110922,19 +110922,19 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Löparskorna tvingar alla ägare att springa lika mycket.",
+        "txt": "Personer som köper löparskor blir inspirerade att springa mer.",
         "ratt": false,
-        "kommentar": "Skorna kan inte tvinga någon att springa. Omvänd kausalitet betyder att löpningen leder till köpet."
+        "kommentar": "Då är det skorna som leder till löpningen. Omvänd kausalitet betyder att löpningen leder till köpet."
       },
       {
-        "txt": "Skornas färg bestämmer både köpbeslut och löpmängd.",
+        "txt": "Personer som är intresserade av hälsa både köper löparskor och springer mer.",
         "ratt": false,
         "kommentar": "Det beskriver en bakomliggande variabel, inte omvänd kausalitet."
       },
       {
-        "txt": "Sambandet måste bero på slumpen eftersom två variabler aldrig kan påverka varandra.",
+        "txt": "Det är en slump att personerna i undersökningen både äger löparskor och springer mycket.",
         "ratt": false,
-        "kommentar": "Två variabler kan mycket väl påverka varandra. Sambandet behöver inte bero på slumpen."
+        "kommentar": "Då finns inget orsakssamband åt något håll."
       },
       {
         "txt": "Personer som redan springer mycket är mer benägna att köpa löparskor.",
@@ -111088,7 +111088,7 @@ window.BANKMA1 = [
         "kommentar": "Observationen visar att de två variablerna samvarierar i studien."
       },
       {
-        "txt": "Högre provresultat orsakar alltid längre sömn.",
+        "txt": "Högre provresultat gör att eleverna sover längre.",
         "ratt": false,
         "kommentar": "Observationen fastslår inte orsak eller orsakens riktning."
       },
@@ -111329,7 +111329,7 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Korrelation bevisar alltid orsak",
+        "txt": "En stark korrelation bevisar orsak",
         "ratt": false,
         "kommentar": "Två variabler kan samvariera utan att den ena orsakar den andra."
       },
@@ -111723,7 +111723,7 @@ window.BANKMA1 = [
         "kommentar": "Riktningen beror inte på enheterna. Den förblir positiv."
       },
       {
-        "txt": "Den försvinner alltid.",
+        "txt": "Den försvinner.",
         "ratt": false,
         "kommentar": "Sambandet finns kvar när axlarna byter plats."
       },
@@ -111931,7 +111931,7 @@ window.BANKMA1 = [
         "kommentar": "En enda avvikande punkt tar inte bort den tydliga trenden hos de andra punkterna."
       },
       {
-        "txt": "Den avvikande punkten ska alltid tas bort utan vidare kontroll.",
+        "txt": "Den avvikande punkten ska tas bort, eftersom den måste vara ett mätfel.",
         "ratt": false,
         "kommentar": "En avvikande punkt kan vara ett riktigt värde. Den ska undersökas innan man tar bort den."
       },
@@ -112905,7 +112905,7 @@ window.BANKMA1 = [
         "kommentar": "Det går också snabbare."
       },
       {
-        "txt": "Det ger alltid exakt resultat",
+        "txt": "Det ger samma resultat som om alla hade svarat",
         "ratt": false,
         "kommentar": "Ett stickprov ger ett ungefärligt resultat, eftersom bara en del av populationen undersöks."
       }
@@ -115322,7 +115322,7 @@ window.BANKMA1 = [
         "kommentar": "Fler svar minskar slumpen, men det är fortfarande samma slags personer som svarar."
       },
       {
-        "txt": "Fler svar ökar alltid den systematiska snedvridningen lika mycket som stickprovet ökar.",
+        "txt": "Den systematiska snedvridningen blir 20 gånger så stor när antalet svar blir det.",
         "ratt": false,
         "kommentar": "Snedvridningen beror på vilka som svarar, inte på hur många svaren är."
       },
@@ -116589,7 +116589,7 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Att den ena alltid inträffar före den andra",
+        "txt": "Att den ena inträffar före den andra",
         "ratt": false,
         "kommentar": "Oberoende har inget med ordningen att göra."
       },
@@ -117206,9 +117206,9 @@ window.BANKMA1 = [
         "kommentar": "Antalet kulor spelar ingen roll om kulan läggs tillbaka."
       },
       {
-        "txt": "Aldrig",
+        "txt": "När alla kulor i påsen har olika färg",
         "ratt": false,
-        "kommentar": "Med återläggning är påsen likadan inför andra dragningen."
+        "kommentar": "Färgerna spelar ingen roll. Det avgörande är om påsen har samma innehåll vid andra dragningen."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -119191,9 +119191,9 @@ window.BANKMA1 = [
     "spel": true,
     "alternativ": [
       {
-        "txt": "Den ena variabeln är alltid noll",
+        "txt": "Den ena variabeln minskar när den andra ökar",
         "ratt": false,
-        "kommentar": "\\(r=0\\) säger inget om variablernas värden, bara att det saknas ett linjärt samband."
+        "kommentar": "Då är \\(r\\) negativt."
       },
       {
         "txt": "Det finns inget linjärt samband",
@@ -119691,9 +119691,9 @@ window.BANKMA1 = [
         "kommentar": "Eleverna som äter frukost har högre betyg i genomsnitt. Det är ett samband."
       },
       {
-        "txt": "Frukost ger alltid högre betyg",
+        "txt": "Frukost ger högre betyg",
         "ratt": false,
-        "kommentar": "En korrelation bevisar inte orsaken, och ”alltid” stämmer inte för alla elever."
+        "kommentar": "Det är en möjlig förklaring, men en korrelation bevisar inte orsaken."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -119903,9 +119903,9 @@ window.BANKMA1 = [
         "kommentar": "Korrelation är samvariation. Kausalitet handlar om orsak och verkan."
       },
       {
-        "txt": "Kausalitet kan aldrig undersökas",
+        "txt": "Om \\(r=0\\) är det bevisat att variablerna inte påverkar varandra",
         "ratt": false,
-        "kommentar": "Orsakssamband kan ibland undersökas genom välplanerade experiment."
+        "kommentar": "\\(r=0\\) visar bara att det inte finns något linjärt samband."
       },
       {
         "txt": "Om \\(r=0{,}9\\) är orsakssambandet bevisat",
@@ -119963,9 +119963,9 @@ window.BANKMA1 = [
         "kommentar": "Det är knappast mobilerna som förlänger livet. Både mobiler och livslängd hänger ihop med ländernas ekonomi."
       },
       {
-        "txt": "Sambandet är omöjligt",
+        "txt": "Sambandet beror på slumpen",
         "ratt": false,
-        "kommentar": "Sambandet är fullt möjligt. Det har en bakomliggande förklaring."
+        "kommentar": "Ett samband som syns i många länder beror knappast på slumpen. Det har en bakomliggande förklaring."
       },
       {
         "txt": "Långt liv gör att man köper mobiler",
@@ -120552,14 +120552,14 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Stickprovet är alltid för stort",
+        "txt": "För många läsare röstar",
         "ratt": false,
         "kommentar": "Problemet är vilka som svarar, inte hur många."
       },
       {
-        "txt": "Omröstningar på webben är alltid exakta",
+        "txt": "Rösterna räknas av en dator",
         "ratt": false,
-        "kommentar": "Webbomröstningar är inte exakta. De som röstar har själva valt att delta."
+        "kommentar": "En dator räknar rösterna rätt. Problemet är vilka som har röstat."
       },
       {
         "txt": "Alla i befolkningen har samma chans att delta",
@@ -120617,14 +120617,14 @@ window.BANKMA1 = [
         "kommentar": "Stickprov kräver också beräkningar."
       },
       {
-        "txt": "Totalundersökningar är förbjudna",
+        "txt": "Alla röstberättigade har inte bestämt sig",
         "ratt": false,
-        "kommentar": "Totalundersökningar är tillåtna, till exempel en folkräkning."
+        "kommentar": "Det gäller även personerna i stickprovet."
       },
       {
-        "txt": "Stickprov ger alltid exakt samma resultat som en totalundersökning",
+        "txt": "Ett stickprov ger säkrare resultat än att fråga alla",
         "ratt": false,
-        "kommentar": "Ett stickprov ger ungefär samma resultat, men inte alltid exakt samma."
+        "kommentar": "Att fråga alla ger ett säkrare resultat, men det kostar mycket mer."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -121209,9 +121209,9 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Bortfall påverkar aldrig resultatet",
+        "txt": "De som svarar är mindre ärliga",
         "ratt": false,
-        "kommentar": "Bortfall kan påverka resultatet om de som inte svarar tycker annorlunda."
+        "kommentar": "Bortfallet säger inget om hur ärliga svaren är. Problemet är att vissa grupper kan saknas."
       },
       {
         "txt": "De som inte svarar kan skilja sig från de andra",
@@ -121546,14 +121546,14 @@ window.BANKMA1 = [
         "kommentar": "Ett resultat är lättare att lita på när man vet vad som kan vara fel."
       },
       {
-        "txt": "Eftersom felkällor alltid gör resultatet oanvändbart",
+        "txt": "Eftersom felkällor gör resultatet oanvändbart",
         "ratt": false,
         "kommentar": "Felkällor gör inte resultatet oanvändbart. De visar hur försiktigt det ska tolkas."
       },
       {
-        "txt": "För att göra rapporten längre",
+        "txt": "För att visa att undersökningen saknar fel",
         "ratt": false,
-        "kommentar": "Syftet är inte en längre rapport, utan att läsaren ska kunna bedöma hur säkra slutsatserna är."
+        "kommentar": "De flesta undersökningar har felkällor. Att redovisa dem hjälper läsaren att bedöma resultatet."
       },
       {
         "txt": "För att dölja svaga resultat",
@@ -121816,9 +121816,9 @@ window.BANKMA1 = [
         "kommentar": "Skillnaden 7 procentenheter är mycket större än felmarginalerna, så den beror knappast på slumpen."
       },
       {
-        "txt": "Det går aldrig att jämföra undersökningar",
+        "txt": "Stödet är lika stort, eftersom felmarginalerna är lika stora",
         "ratt": false,
-        "kommentar": "Undersökningar med kända felmarginaler går att jämföra, och det är just det man gör här."
+        "kommentar": "Felmarginalen visar hur säkert värdet är. Intervallen 40–44 % och 47–51 % överlappar inte."
       },
       {
         "txt": "Båda resultaten är felaktiga",
@@ -121876,9 +121876,9 @@ window.BANKMA1 = [
         "kommentar": "En signifikant skillnad kan vara oviktig om den är mycket liten."
       },
       {
-        "txt": "Signifikanta skillnader är alltid stora",
+        "txt": "Undersökningen har för många deltagare",
         "ratt": false,
-        "kommentar": "Signifikans säger inte att skillnaden är stor. Med stort stickprov kan även små skillnader bli signifikanta."
+        "kommentar": "Många deltagare gör resultatet säkrare. Men då kan även mycket små skillnader bli signifikanta."
       },
       {
         "txt": "Signifikans betyder att resultatet är fel",
@@ -122753,9 +122753,9 @@ window.BANKMA1 = [
         "kommentar": "Fler svar minskar slumpen, men samma grupper saknas fortfarande."
       },
       {
-        "txt": "Ett större urval gör alltid resultatet sämre.",
+        "txt": "Resultatet blir osäkrare, eftersom fler svar ger mer slump.",
         "ratt": false,
-        "kommentar": "Fler svar kan minska den slumpmässiga osäkerheten, även om snedvridningen kan finnas kvar."
+        "kommentar": "Fler svar ger mindre slumpmässig osäkerhet, inte mer."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -123928,9 +123928,9 @@ window.BANKMA1 = [
         "kommentar": "Skillnaden är bara 4 enheter."
       },
       {
-        "txt": "Diagrammet är missvisande eftersom \\(y\\)-axlar alltid måste sluta vid 100.",
+        "txt": "Skillnaden ser mindre ut än den är, eftersom \\(y\\)-axeln inte börjar vid 0.",
         "ratt": false,
-        "kommentar": "Det finns ingen sådan regel. Problemet är att axeln inte börjar vid 0."
+        "kommentar": "Det är tvärtom. När axeln börjar vid 94 blir den ena stapeln tre gånger så hög som den andra."
       },
       {
         "txt": "Diagrammet visar ingen skillnad eftersom staplarna har samma bredd.",
@@ -124116,7 +124116,7 @@ window.BANKMA1 = [
         "kommentar": "Lutningen 0,35 är positiv, så modellen ger aldrig minskande höjd."
       },
       {
-        "txt": "Linjära modeller får aldrig användas för höjd.",
+        "txt": "Höjd går inte att beskriva med en linjär modell.",
         "ratt": false,
         "kommentar": "Linjära modeller kan fungera bra för höjd under en begränsad tid."
       },
@@ -124788,9 +124788,9 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "För att mätning gör positionssystem onödiga.",
+        "txt": "För att det inte fanns några tal innan man började mäta.",
         "ratt": false,
-        "kommentar": "Positionssystem handlar om hur tal skrivs, inte om mätning."
+        "kommentar": "Människor räknade föremål långt innan de hade gemensamma mått."
       },
       {
         "txt": "För att alla geometriska figurer måste ha heltalsmått.",
@@ -124803,9 +124803,9 @@ window.BANKMA1 = [
         "kommentar": "Köpare och säljare måste mena samma sak med ett mått."
       },
       {
-        "txt": "För att naturen alltid använder samma lokala måttenheter.",
+        "txt": "För att varje plats skulle kunna ha sina egna mått.",
         "ratt": false,
-        "kommentar": "Naturen har inga måttenheter. Det är människor som har bestämt dem."
+        "kommentar": "Då blir måtten svåra att jämföra. Standardiserade mått är lika överallt."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -125581,9 +125581,9 @@ window.BANKMA1 = [
         "kommentar": "\\(V(20)=180-300=-120\\) liter."
       },
       {
-        "txt": "Modellen går inte att beräkna när \\(t\\) är heltal.",
+        "txt": "Modellen säger att tanken fylls på igen när den blivit tom.",
         "ratt": false,
-        "kommentar": "Modellen går att räkna ut för \\(t=20\\)."
+        "kommentar": "I modellen minskar volymen med 15 liter varje minut. Den ökar aldrig."
       },
       {
         "txt": "Modellen ger för stor positiv volym.",
@@ -125591,9 +125591,9 @@ window.BANKMA1 = [
         "kommentar": "\\(V(20)=180-300=-120\\) liter, alltså negativ volym, inte för stor."
       },
       {
-        "txt": "Modellen är exponentiell och måste därför alltid vara positiv.",
+        "txt": "Modellen ger samma volym som vid start.",
         "ratt": false,
-        "kommentar": "Modellen är linjär, eftersom 15 liter dras av varje tidsenhet."
+        "kommentar": "\\(V(0)=180\\), men \\(V(20)=-120\\)."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -125686,14 +125686,14 @@ window.BANKMA1 = [
         "kommentar": "65 kr är startavgiften. Den har inget att göra med hur långt man åker."
       },
       {
-        "txt": "Negativa tal får aldrig användas i linjära funktioner.",
+        "txt": "Linjära funktioner är inte definierade för negativa tal.",
         "ratt": false,
         "kommentar": "Linjära funktioner kan ha negativa \\(x\\). Problemet är vad \\(x\\) betyder här."
       },
       {
-        "txt": "Taxikostnader måste alltid modelleras exponentiellt.",
+        "txt": "Priset per kilometer måste vara positivt.",
         "ratt": false,
-        "kommentar": "Kostnaden ökar lika mycket för varje kilometer, så en linjär modell passar."
+        "kommentar": "Priset är 18 kr per kilometer oavsett \\(x\\). Det är körsträckan som inte kan vara negativ."
       },
       {
         "txt": "\\(x\\) är en körsträcka och kan inte vara negativ.",
@@ -125815,14 +125815,14 @@ window.BANKMA1 = [
         "kommentar": "Modellen bygger bara på de tre timmar då temperaturen mättes."
       },
       {
-        "txt": "Modellen är ogiltig eftersom temperatur aldrig får vara positiv.",
+        "txt": "Modellen ger negativa temperaturer efter några timmar.",
         "ratt": false,
-        "kommentar": "Temperaturen kan mycket väl vara positiv."
+        "kommentar": "Temperaturen ökar i modellen, så den blir inte negativ."
       },
       {
-        "txt": "Tre mätningar gör att modellen automatiskt blir exponentiell.",
+        "txt": "Modellen gäller bara när temperaturen är över 8 °C.",
         "ratt": false,
-        "kommentar": "Antalet mätningar avgör inte vilken typ av modell som passar."
+        "kommentar": "8 °C är temperaturen vid starten. Det är tiden som begränsar modellen."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -125896,9 +125896,9 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Modellen kan inte användas alls, eftersom bilar aldrig minskar i värde.",
+        "txt": "Modellen säger att värdet minskar mer och mer för varje år.",
         "ratt": false,
-        "kommentar": "Bilar minskar i värde, så modellen kan användas under en tid."
+        "kommentar": "I modellen minskar värdet lika mycket varje år."
       },
       {
         "txt": "Modellen fungerar för alla år, eftersom minskningen är lika stor varje år.",
@@ -125906,7 +125906,7 @@ window.BANKMA1 = [
         "kommentar": "Efter några år ger en lika stor minskning varje år noll och sedan negativa värden."
       },
       {
-        "txt": "Modellen är fel eftersom en värdeminskning alltid måste anges i procent.",
+        "txt": "Modellen är fel, eftersom en värdeminskning måste anges i procent.",
         "ratt": false,
         "kommentar": "En värdeminskning kan anges i kronor per år."
       },
@@ -136091,12 +136091,12 @@ window.BANKMA1 = [
         "kommentar": "Samma formel används varje gång, så bara indata behöver kontrolleras."
       },
       {
-        "txt": "Den ersätter behovet av enheter eftersom kolumner alltid betyder samma sak.",
+        "txt": "Den gör att man inte behöver tänka på enheterna.",
         "ratt": false,
         "kommentar": "Enheterna behövs fortfarande."
       },
       {
-        "txt": "Den gör uppskattningar onödiga eftersom rimlighetskontroll aldrig behövs.",
+        "txt": "Den gör att man inte behöver bedöma om svaren är rimliga.",
         "ratt": false,
         "kommentar": "En rimlighetskontroll behövs fortfarande, till exempel om något är fel inmatat."
       }
@@ -146296,14 +146296,14 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Eftersom beräkningar alltid är fel",
+        "txt": "För att kunna använda svagare material",
         "ratt": false,
-        "kommentar": "Beräkningar är inte alltid fel, men det finns osäkerheter."
+        "kommentar": "Säkerhetsfaktorn gör att materialet måste tåla mer, inte mindre."
       },
       {
-        "txt": "För att göra byggnader dyrare",
+        "txt": "För att beräkningarna ska bli enklare",
         "ratt": false,
-        "kommentar": "Syftet är säkerhet, inte en högre kostnad."
+        "kommentar": "Beräkningen får ett steg till. Syftet är att byggnaden ska hålla även om lasten blir större än väntat."
       },
       {
         "txt": "För att slippa mäta",
@@ -147134,9 +147134,9 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Arean ska alltid vara större än 1 000 m²",
+        "txt": "Formeln är rätt, eftersom ett kalkylblad inte räknar fel",
         "ratt": false,
-        "kommentar": "Det finns ingen sådan regel, och ett sovrum är oftast runt 10 m²."
+        "kommentar": "Kalkylbladet räknar rätt med de tal det får, men talen eller formeln kan vara fel."
       },
       {
         "txt": "Formeln eller indata innehåller troligen ett enhetsfel",
@@ -167999,12 +167999,12 @@ window.BANKMA1 = [
         "kommentar": "Enkäten visar ett samband i genomsnitt, inte att cykling påverkar alla elevers sömn."
       },
       {
-        "txt": "Mer sömn gör alltid att elever börjar cykla.",
+        "txt": "Mer sömn gör att elever börjar cykla.",
         "ratt": false,
-        "kommentar": "Enkäten visar inte orsakens riktning, och ”alltid” stämmer inte för alla elever."
+        "kommentar": "Enkäten visar inte orsakens riktning."
       },
       {
-        "txt": "Resvanor och sömn kan aldrig hänga ihop.",
+        "txt": "Det finns inget samband mellan resvanor och sömn.",
         "ratt": false,
         "kommentar": "Enkäten visar just ett samband mellan resvanor och sömn."
       },
@@ -186873,11 +186873,11 @@ window.BANKMA1 = [
   "spelDelning": "deluppgifter",
   "spelDelar": [
     {
-      "t": "<p>Beräkna \\(\\frac{1}{3}+\\frac{1}{4}\\).</p>",
+      "t": "<p>Beräkna \\(\\frac{1}{4}+\\frac{1}{5}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 3 och 4 är 12</p><p>Båda talen kan skrivas som tolftedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot4}{3\\cdot4}=\\frac{4}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot3}{4\\cdot3}=\\frac{3}{12}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{4+3}{12}=\\frac{7}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{12}\\).</p></div>",
-      "ledtrad": "<p>Vilket är det minsta tal som både 3 och 4 går jämnt upp i? Räkna ut \\(\\frac{1}{3}+\\frac{1}{4}\\) med den nämnaren.</p>",
-      "rättSvar": "7/12",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 4 och 5 är 20</p><p>Båda talen kan skrivas som tjugondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot5}{4\\cdot5}=\\frac{5}{20}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{5}=\\frac{1\\cdot4}{5\\cdot4}=\\frac{4}{20}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{5+4}{20}=\\frac{9}{20}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{9}{20}\\).</p></div>",
+      "ledtrad": "<p>Vilket är det minsta tal som både 4 och 5 går jämnt upp i? Räkna ut \\(\\frac{1}{4}+\\frac{1}{5}\\) med den nämnaren.</p>",
+      "rättSvar": "9/20",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
       "traningsniva": 2,
@@ -186928,7 +186928,7 @@ window.BANKMA1 = [
     }
   ],
   "rättSvar": [
-    "7/12",
+    "9/20",
     "11/15",
     "11/12"
   ],
@@ -186949,10 +186949,10 @@ window.BANKMA1 = [
   ],
   "geogebra": false,
   "miniräknare": false,
-  "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(\\frac{1}{3}+\\frac{1}{4}\\)</p><p>b) \\(\\frac{2}{5}+\\frac{1}{3}\\)</p><p>c) \\(\\frac{3}{4}+\\frac{1}{6}\\)</p></div>",
+  "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(\\frac{1}{4}+\\frac{1}{5}\\)</p><p>b) \\(\\frac{2}{5}+\\frac{1}{3}\\)</p><p>c) \\(\\frac{3}{4}+\\frac{1}{6}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 3 och 4 är 12</p><p>Båda talen kan skrivas som tolftedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot4}{3\\cdot4}=\\frac{4}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot3}{4\\cdot3}=\\frac{3}{12}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{4+3}{12}=\\frac{7}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{12}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 5 och 3 är 15</p><p>Båda talen kan skrivas som femtondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{2}{5}=\\frac{2\\cdot3}{5\\cdot3}=\\frac{6}{15}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot5}{3\\cdot5}=\\frac{5}{15}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{6+5}{15}=\\frac{11}{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11}{15}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 4 och 6 är 12</p><p>Båda talen kan skrivas som tolftedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{3}{4}=\\frac{3\\cdot3}{4\\cdot3}=\\frac{9}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{6}=\\frac{1\\cdot2}{6\\cdot2}=\\frac{2}{12}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{9+2}{12}=\\frac{11}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11}{12}\\).</p></div></div></div></div>",
-  "ledtrad": "<p><strong>a)</strong> Vilket är det minsta tal som både 3 och 4 går jämnt upp i? Räkna ut \\(\\frac{1}{3}+\\frac{1}{4}\\) med den nämnaren.</p><p><strong>b)</strong> Vilket är det minsta tal som både 5 och 3 går jämnt upp i? Räkna ut \\(\\frac{2}{5}+\\frac{1}{3}\\) med den nämnaren.</p><p><strong>c)</strong> Vilket är det minsta tal som både 4 och 6 går jämnt upp i? Räkna ut \\(\\frac{3}{4}+\\frac{1}{6}\\) med den nämnaren.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 4 och 5 är 20</p><p>Båda talen kan skrivas som tjugondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{1}{4}=\\frac{1\\cdot5}{4\\cdot5}=\\frac{5}{20}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{5}=\\frac{1\\cdot4}{5\\cdot4}=\\frac{4}{20}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{5+4}{20}=\\frac{9}{20}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{9}{20}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 5 och 3 är 15</p><p>Båda talen kan skrivas som femtondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{2}{5}=\\frac{2\\cdot3}{5\\cdot3}=\\frac{6}{15}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{3}=\\frac{1\\cdot5}{3\\cdot5}=\\frac{5}{15}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{6+5}{15}=\\frac{11}{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11}{15}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den minsta gemensamma nämnaren för 4 och 6 är 12</p><p>Båda talen kan skrivas som tolftedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[\\frac{3}{4}=\\frac{3\\cdot3}{4\\cdot3}=\\frac{9}{12}\\]</div><div class=\"facit-matte\">\\[\\frac{1}{6}=\\frac{1\\cdot2}{6\\cdot2}=\\frac{2}{12}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna: \\(\\frac{a}{n}+\\frac{b}{n}=\\frac{a+b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{9+2}{12}=\\frac{11}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{11}{12}\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> Vilket är det minsta tal som både 4 och 5 går jämnt upp i? Räkna ut \\(\\frac{1}{4}+\\frac{1}{5}\\) med den nämnaren.</p><p><strong>b)</strong> Vilket är det minsta tal som både 5 och 3 går jämnt upp i? Räkna ut \\(\\frac{2}{5}+\\frac{1}{3}\\) med den nämnaren.</p><p><strong>c)</strong> Vilket är det minsta tal som både 4 och 6 går jämnt upp i? Räkna ut \\(\\frac{3}{4}+\\frac{1}{6}\\) med den nämnaren.</p>",
   "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
@@ -187403,11 +187403,11 @@ window.BANKMA1 = [
   "spelDelning": "deluppgifter",
   "spelDelar": [
     {
-      "t": "<p>Beräkna \\(1-\\frac{2}{5}\\).</p>",
+      "t": "<p>Beräkna \\(1-\\frac{2}{7}\\).</p>",
       "kgInstruktion": "Svara exakt.",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 1 som femtedelar</p><p>Båda talen kan skrivas som femtedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[1=\\frac{1\\cdot5}{1\\cdot5}=\\frac{5}{5}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{5-2}{5}=\\frac{3}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{5}\\).</p></div>",
-      "ledtrad": "<p>Hur många femtedelar är heltalet 1? Skriv om det och räkna sedan med täljarna.</p>",
-      "rättSvar": "3/5",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 1 som sjundedelar</p><p>Båda talen kan skrivas som sjundedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[1=\\frac{1\\cdot7}{1\\cdot7}=\\frac{7}{7}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{7-2}{7}=\\frac{5}{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{7}\\).</p></div>",
+      "ledtrad": "<p>Hur många sjundedelar är heltalet 1? Skriv om det och räkna sedan med täljarna.</p>",
+      "rättSvar": "5/7",
       "svarFormat": "bråk",
       "svarstyp": "bråk",
       "traningsniva": 2,
@@ -187458,7 +187458,7 @@ window.BANKMA1 = [
     }
   ],
   "rättSvar": [
-    "3/5",
+    "5/7",
     "5/4",
     "3/8"
   ],
@@ -187479,10 +187479,10 @@ window.BANKMA1 = [
   ],
   "geogebra": false,
   "miniräknare": false,
-  "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(1-\\frac{2}{5}\\)</p><p>b) \\(2-\\frac{3}{4}\\)</p><p>c) \\(1-\\frac{5}{8}\\)</p></div>",
+  "t": "<p>Beräkna.</p><div class=\"deluppgifter\"><p>a) \\(1-\\frac{2}{7}\\)</p><p>b) \\(2-\\frac{3}{4}\\)</p><p>c) \\(1-\\frac{5}{8}\\)</p></div>",
   "kgInstruktion": "Svara exakt.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 1 som femtedelar</p><p>Båda talen kan skrivas som femtedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[1=\\frac{1\\cdot5}{1\\cdot5}=\\frac{5}{5}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{5-2}{5}=\\frac{3}{5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{5}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 2 som fjärdedelar</p><p>Båda talen kan skrivas som fjärdedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[2=\\frac{2\\cdot4}{1\\cdot4}=\\frac{8}{4}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{8-3}{4}=\\frac{5}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{4}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 1 som åttondelar</p><p>Båda talen kan skrivas som åttondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[1=\\frac{1\\cdot8}{1\\cdot8}=\\frac{8}{8}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{8-5}{8}=\\frac{3}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{8}\\).</p></div></div></div></div>",
-  "ledtrad": "<p><strong>a)</strong> Hur många femtedelar är heltalet 1? Skriv om det och räkna sedan med täljarna.</p><p><strong>b)</strong> Hur många fjärdedelar är heltalet 2? Skriv om det och räkna sedan med täljarna.</p><p><strong>c)</strong> Hur många åttondelar är heltalet 1? Skriv om det och räkna sedan med täljarna.</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 1 som sjundedelar</p><p>Båda talen kan skrivas som sjundedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[1=\\frac{1\\cdot7}{1\\cdot7}=\\frac{7}{7}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{7-2}{7}=\\frac{5}{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{7}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 2 som fjärdedelar</p><p>Båda talen kan skrivas som fjärdedelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[2=\\frac{2\\cdot4}{1\\cdot4}=\\frac{8}{4}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{8-3}{4}=\\frac{5}{4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{4}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv heltalet 1 som åttondelar</p><p>Båda talen kan skrivas som åttondelar. Multiplicera täljare och nämnare med samma tal.</p><div class=\"facit-matte\">\\[1=\\frac{1\\cdot8}{1\\cdot8}=\\frac{8}{8}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera täljarna: \\(\\frac{a}{n}-\\frac{b}{n}=\\frac{a-b}{n}\\)</p><p>Delarnas storlek ändras inte, så nämnaren är kvar.</p><div class=\"facit-matte\">\\[\\frac{8-5}{8}=\\frac{3}{8}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{8}\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> Hur många sjundedelar är heltalet 1? Skriv om det och räkna sedan med täljarna.</p><p><strong>b)</strong> Hur många fjärdedelar är heltalet 2? Skriv om det och räkna sedan med täljarna.</p><p><strong>c)</strong> Hur många åttondelar är heltalet 1? Skriv om det och räkna sedan med täljarna.</p>",
   "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
@@ -207696,8 +207696,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Lös ut den variabel som anges.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(v=\\dfrac{s}{t}\\), lös ut \\(s\\).</div><div>b) \\(P=2(a+b)\\), lös ut \\(b\\).</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med \\(t\\)</p><div class=\"facit-matte\">\\[v\\cdot t=s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(s=v\\cdot t\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[\\frac{P}{2}=a+b\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(a\\)</p><div class=\"facit-matte\">\\[b=\\frac{P}{2}-a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\dfrac{P}{2}-a\\)</p></div></div></div></div>",
+    "t": "<p>Lös ut den variabel som anges.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(v=\\dfrac{s}{t}\\), lös ut \\(s\\).</div><div>b) \\(K=3(a+b)\\), lös ut \\(b\\).</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med \\(t\\)</p><div class=\"facit-matte\">\\[v\\cdot t=s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(s=v\\cdot t\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 3</p><div class=\"facit-matte\">\\[\\frac{K}{3}=a+b\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(a\\)</p><div class=\"facit-matte\">\\[b=\\frac{K}{3}-a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\dfrac{K}{3}-a\\)</p></div></div></div></div>",
     "familj": "Lösa ut ur formler",
     "geogebra": false,
     "miniräknare": false,
@@ -207712,7 +207712,7 @@ window.BANKMA1 = [
     "svarsstruktur": "ordnad",
     "rättSvar": [
       "v*t",
-      "P/2-a"
+      "K/3-a"
     ],
     "tolerans": [
       null,
@@ -207735,9 +207735,9 @@ window.BANKMA1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Lös ut den variabel som anges.</p><p>\\(P=2(a+b)\\), lös ut \\(b\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[\\frac{P}{2}=a+b\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(a\\)</p><div class=\"facit-matte\">\\[b=\\frac{P}{2}-a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\dfrac{P}{2}-a\\)</p></div>",
-        "ledtrad": "<p>Vad är \\(a+b\\) om dubbla det är \\(P\\)?</p>",
+        "t": "<p>Lös ut den variabel som anges.</p><p>\\(K=3(a+b)\\), lös ut \\(b\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 3</p><div class=\"facit-matte\">\\[\\frac{K}{3}=a+b\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(a\\)</p><div class=\"facit-matte\">\\[b=\\frac{K}{3}-a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=\\dfrac{K}{3}-a\\)</p></div>",
+        "ledtrad": "<p>Vad är \\(a+b\\) om tre gånger det är \\(K\\)?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3

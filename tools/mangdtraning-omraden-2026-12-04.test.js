@@ -140,7 +140,7 @@ test('Ma4 forandringshastigheter: 3.538–3.545 och svaren stämmer', () => {
   near(q2('3.543').rättSvar, (-1200 / 16) * -0.5, 1e-12, '3.543 cykelpump');
   near(q2('3.544').rättSvar, ((Math.PI * 30) / 2) * 2, 1e-12, '3.544 pizza');
   near(q2('3.545').rättSvar, ((2 * 10) / 20) * 0.5, 1e-12, '3.545 effekt');
-  assert.match(q2('3.539').kgInstruktion, /negativ ändringstakt/);
+  assert.match(q2('3.539').kgInstruktion, /negativ förändringshastighet/);
 });
 
 test('Enheter i Kunskapsgymmets svarsinstruktioner har rätt skiftläge (2026-12-04)', () => {

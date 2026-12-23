@@ -56,7 +56,7 @@ FEL = {
                   ('Det är en annan kraft.', 'Det är tyngdkraften på handen. Motkraften ska vara en kraft från mobilen på handen.')],
         '5.364': [('Det gäller inte i allmänhet.', 'Farterna kan bli olika. Det är summan av rörelseenergierna som inte ändras.')],
         '8.212': [('Den ger spänningsfallet Ir.', 'När det går ström blir det ett spänningsfall över den inre resistansen. Därför sjunker polspänningen.')],
-        '8.221': [('Det följer inte av batterimodellen.', 'Spänningsfallet inne i batteriet ökar, så polspänningen sjunker. Den byter inte tecken för det.')],
+
         '8.271': [('Detta är inte enheten volt.', 'A·s⁻¹ anger hur snabbt en ström ändras. Spänning är energi per laddning.')],
         '8.303': [('Det är motsatt förändring.', 'Kraften minskar när avståndet ökar. Den delas med 4 i stället för att multipliceras med 4.')],
         '8.374': [('Det förklarar inte laddningen.', 'Laddningen beror på hur många hela elektroner som har flyttats, inte på delade atomer.')],

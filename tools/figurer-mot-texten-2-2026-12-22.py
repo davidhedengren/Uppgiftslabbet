@@ -65,7 +65,7 @@ HELA = {
     + li(55, 205, 350, 205) + li(70, 218, 70, 24) + kurva(lambda x: 12 - x * x, 0, 3.5, X15, Y15, ROD)
     + f'<circle cx="175" cy="{Y15(9.75):g}" r="4" fill="{ROD}"/>' + t(184, 68, '(x, 12 − x²)', ank='start') + t(290, 130, 'y = 12 − x²', ROD, 'start')
     + t(122, 222, 'x') + t(358, 210, 'x') + t(58, 32, 'y') + '</svg>',
-    ('mato1', '3.448'): huvud(390, 230, 'Rännans tvärsnitt: en vågrät botten och två lodräta sidor med höjden x. Rännan är öppen upptill.')
+    ('mato1', '3.448'): huvud(390, 230, 'Rännans tvärsnitt: en horisontell botten och två vertikala sidor med höjden x. Rännan är öppen upptill.')
     + '<rect x="130" y="80" width="130" height="100" fill="#EAF2FB"/>' + f'<path d="M130 80 V180 H260 V80" fill="none" stroke="{BLA}" stroke-width="3"/>'
     + t(116, 134, 'x') + t(274, 134, 'x') + t(195, 203, 'botten') + t(195, 45, 'plåtens tvärsnitt efter vikning', GRA, st=13) + '</svg>',
     ('mato1', '3.451'): huvud(390, 235, 'Rektangel inskriven i en halvcirkel med radien 6 cm. Basen ligger på diametern och de övre hörnen ligger på cirkelbågen.')
@@ -94,7 +94,7 @@ def enhet(aria, linje, lapp):
 R2, R3 = 96 * math.sqrt(2) / 2, 96 * math.sqrt(3) / 2
 HELA.update({
     ('mato1', '4.159'): enhet('Enhetscirkel med den streckade linjen y = −1/2', (50, 193, 300, 193), t(304, 198, 'y = −½', ROD, 'start', 15)),
-    ('mato1', '4.162'): enhet('Enhetscirkel med en streckad lodrät linje genom roten ur två delat med två på den vågräta axeln', (round(175 + R2, 1), 262, round(175 + R2, 1), 30), t(250, 40, '√2/2', ROD, 'start', 15)),
+    ('mato1', '4.162'): enhet('Enhetscirkel med en streckad vertikal linje genom roten ur två delat med två på den horisontella axeln', (round(175 + R2, 1), 262, round(175 + R2, 1), 30), t(250, 40, '√2/2', ROD, 'start', 15)),
     ('mato1', '4.189'): enhet('Enhetscirkel med den streckade linjen y = x', (75, 245, 279, 41), t(284, 46, 'y = x', ROD, 'start', 15)),
     ('mato1', '4.409'): enhet('Enhetscirkel med den streckade linjen y = roten ur tre delat med två', (50, round(145 - R3, 1), 300, round(145 - R3, 1)), t(306, 66, '√3/2', ROD, 'start', 15)),
 })

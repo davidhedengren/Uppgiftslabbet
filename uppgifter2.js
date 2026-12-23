@@ -10030,8 +10030,8 @@ window.BANK2 = [
     "niva": "E",
     "typ": "beräkna våghastighet ur frekvens och våglängd, ur text, sökt hastighet",
     "poang": "(2/0/0)",
-    "t": "<p>En elev skakar ena änden av ett långt rep. Vågen i repet får frekvensen 6,0 Hz och våglängden 1,5 m. Bestäm vågens utbredningshastighet.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Sinusvåg med tydligt markerad period eller våglängd\" style=\"max-width:100%;height:auto\"><title>Sinusvåg med tydligt markerad period eller våglängd</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"45.000\" y1=\"140.000\" x2=\"435.700\" y2=\"140.000\" stroke=\"#7b8797\" stroke-width=\"2.4\"/><polygon points=\"442,140 433.0,136.0 433.0,144.0\" fill=\"#7b8797\"/><line x1=\"55.000\" y1=\"220.000\" x2=\"55.000\" y2=\"48.300\" stroke=\"#7b8797\" stroke-width=\"2.4\"/><polygon points=\"55,42 51.0,51.0 59.0,51.0\" fill=\"#7b8797\"/><polyline points=\"55.000,140.000 56.850,136.547 58.700,133.107 60.550,129.694 62.400,126.322 64.250,123.004 66.100,119.753 67.950,116.582 69.800,113.504 71.650,110.530 73.500,107.672 75.350,104.942 77.200,102.350 79.050,99.907 80.900,97.622 82.750,95.504 84.600,93.562 86.450,91.803 88.300,90.235 90.150,88.862 92.000,87.692 93.850,86.728 95.700,85.974 97.550,85.434 99.400,85.109 101.250,85.000 103.100,85.109 104.950,85.434 106.800,85.974 108.650,86.728 110.500,87.692 112.350,88.862 114.200,90.235 116.050,91.803 117.900,93.562 119.750,95.504 121.600,97.622 123.450,99.907 125.300,102.350 127.150,104.942 129.000,107.672 130.850,110.530 132.700,113.504 134.550,116.582 136.400,119.753 138.250,123.004 140.100,126.322 141.950,129.694 143.800,133.107 145.650,136.547 147.500,140.000 149.350,143.453 151.200,146.893 153.050,150.306 154.900,153.678 156.750,156.996 158.600,160.247 160.450,163.418 162.300,166.496 164.150,169.470 166.000,172.328 167.850,175.058 169.700,177.650 171.550,180.093 173.400,182.378 175.250,184.496 177.100,186.438 178.950,188.197 180.800,189.765 182.650,191.138 184.500,192.308 186.350,193.272 188.200,194.026 190.050,194.566 191.900,194.891 193.750,195.000 195.600,194.891 197.450,194.566 199.300,194.026 201.150,193.272 203.000,192.308 204.850,191.138 206.700,189.765 208.550,188.197 210.400,186.438 212.250,184.496 214.100,182.378 215.950,180.093 217.800,177.650 219.650,175.058 221.500,172.328 223.350,169.470 225.200,166.496 227.050,163.418 228.900,160.247 230.750,156.996 232.600,153.678 234.450,150.306 236.300,146.893 238.150,143.453 240.000,140.000 241.850,136.547 243.700,133.107 245.550,129.694 247.400,126.322 249.250,123.004 251.100,119.753 252.950,116.582 254.800,113.504 256.650,110.530 258.500,107.672 260.350,104.942 262.200,102.350 264.050,99.907 265.900,97.622 267.750,95.504 269.600,93.562 271.450,91.803 273.300,90.235 275.150,88.862 277.000,87.692 278.850,86.728 280.700,85.974 282.550,85.434 284.400,85.109 286.250,85.000 288.100,85.109 289.950,85.434 291.800,85.974 293.650,86.728 295.500,87.692 297.350,88.862 299.200,90.235 301.050,91.803 302.900,93.562 304.750,95.504 306.600,97.622 308.450,99.907 310.300,102.350 312.150,104.942 314.000,107.672 315.850,110.530 317.700,113.504 319.550,116.582 321.400,119.753 323.250,123.004 325.100,126.322 326.950,129.694 328.800,133.107 330.650,136.547 332.500,140.000 334.350,143.453 336.200,146.893 338.050,150.306 339.900,153.678 341.750,156.996 343.600,160.247 345.450,163.418 347.300,166.496 349.150,169.470 351.000,172.328 352.850,175.058 354.700,177.650 356.550,180.093 358.400,182.378 360.250,184.496 362.100,186.438 363.950,188.197 365.800,189.765 367.650,191.138 369.500,192.308 371.350,193.272 373.200,194.026 375.050,194.566 376.900,194.891 378.750,195.000 380.600,194.891 382.450,194.566 384.300,194.026 386.150,193.272 388.000,192.308 389.850,191.138 391.700,189.765 393.550,188.197 395.400,186.438 397.250,184.496 399.100,182.378 400.950,180.093 402.800,177.650 404.650,175.058 406.500,172.328 408.350,169.470 410.200,166.496 412.050,163.418 413.900,160.247 415.750,156.996 417.600,153.678 419.450,150.306 421.300,146.893 423.150,143.453 425.000,140.000\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"2.4\"/><text x=\"40.00\" y=\"45.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">y</text><text x=\"443.00\" y=\"166.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">x</text><line x1=\"101.250\" y1=\"57.000\" x2=\"286.250\" y2=\"57.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"101.250\" y1=\"62.000\" x2=\"101.250\" y2=\"52.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"286.250\" y1=\"62.000\" x2=\"286.250\" y2=\"52.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><text x=\"193.75\" y=\"47.00\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#223047\" text-anchor=\"middle\">λ</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågens hastighet: \\(v=f\\lambda\\)</p><div class=\"facit-matte\">\\[v=6{,}0\\cdot1{,}5=9{,}0\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utbredningshastigheten är 9,0 m/s.</p></div>",
+    "t": "<p>En elev skakar ena änden av ett långt rep. Vågen i repet får frekvensen 6,0 Hz och våglängden 1,5 m. Bestäm vågens hastighet.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 280\" width=\"480\" height=\"280\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"Sinusvåg med tydligt markerad period eller våglängd\" style=\"max-width:100%;height:auto\"><title>Sinusvåg med tydligt markerad period eller våglängd</title><rect width=\"480\" height=\"280\" fill=\"white\"/><line x1=\"45.000\" y1=\"140.000\" x2=\"435.700\" y2=\"140.000\" stroke=\"#7b8797\" stroke-width=\"2.4\"/><polygon points=\"442,140 433.0,136.0 433.0,144.0\" fill=\"#7b8797\"/><line x1=\"55.000\" y1=\"220.000\" x2=\"55.000\" y2=\"48.300\" stroke=\"#7b8797\" stroke-width=\"2.4\"/><polygon points=\"55,42 51.0,51.0 59.0,51.0\" fill=\"#7b8797\"/><polyline points=\"55.000,140.000 56.850,136.547 58.700,133.107 60.550,129.694 62.400,126.322 64.250,123.004 66.100,119.753 67.950,116.582 69.800,113.504 71.650,110.530 73.500,107.672 75.350,104.942 77.200,102.350 79.050,99.907 80.900,97.622 82.750,95.504 84.600,93.562 86.450,91.803 88.300,90.235 90.150,88.862 92.000,87.692 93.850,86.728 95.700,85.974 97.550,85.434 99.400,85.109 101.250,85.000 103.100,85.109 104.950,85.434 106.800,85.974 108.650,86.728 110.500,87.692 112.350,88.862 114.200,90.235 116.050,91.803 117.900,93.562 119.750,95.504 121.600,97.622 123.450,99.907 125.300,102.350 127.150,104.942 129.000,107.672 130.850,110.530 132.700,113.504 134.550,116.582 136.400,119.753 138.250,123.004 140.100,126.322 141.950,129.694 143.800,133.107 145.650,136.547 147.500,140.000 149.350,143.453 151.200,146.893 153.050,150.306 154.900,153.678 156.750,156.996 158.600,160.247 160.450,163.418 162.300,166.496 164.150,169.470 166.000,172.328 167.850,175.058 169.700,177.650 171.550,180.093 173.400,182.378 175.250,184.496 177.100,186.438 178.950,188.197 180.800,189.765 182.650,191.138 184.500,192.308 186.350,193.272 188.200,194.026 190.050,194.566 191.900,194.891 193.750,195.000 195.600,194.891 197.450,194.566 199.300,194.026 201.150,193.272 203.000,192.308 204.850,191.138 206.700,189.765 208.550,188.197 210.400,186.438 212.250,184.496 214.100,182.378 215.950,180.093 217.800,177.650 219.650,175.058 221.500,172.328 223.350,169.470 225.200,166.496 227.050,163.418 228.900,160.247 230.750,156.996 232.600,153.678 234.450,150.306 236.300,146.893 238.150,143.453 240.000,140.000 241.850,136.547 243.700,133.107 245.550,129.694 247.400,126.322 249.250,123.004 251.100,119.753 252.950,116.582 254.800,113.504 256.650,110.530 258.500,107.672 260.350,104.942 262.200,102.350 264.050,99.907 265.900,97.622 267.750,95.504 269.600,93.562 271.450,91.803 273.300,90.235 275.150,88.862 277.000,87.692 278.850,86.728 280.700,85.974 282.550,85.434 284.400,85.109 286.250,85.000 288.100,85.109 289.950,85.434 291.800,85.974 293.650,86.728 295.500,87.692 297.350,88.862 299.200,90.235 301.050,91.803 302.900,93.562 304.750,95.504 306.600,97.622 308.450,99.907 310.300,102.350 312.150,104.942 314.000,107.672 315.850,110.530 317.700,113.504 319.550,116.582 321.400,119.753 323.250,123.004 325.100,126.322 326.950,129.694 328.800,133.107 330.650,136.547 332.500,140.000 334.350,143.453 336.200,146.893 338.050,150.306 339.900,153.678 341.750,156.996 343.600,160.247 345.450,163.418 347.300,166.496 349.150,169.470 351.000,172.328 352.850,175.058 354.700,177.650 356.550,180.093 358.400,182.378 360.250,184.496 362.100,186.438 363.950,188.197 365.800,189.765 367.650,191.138 369.500,192.308 371.350,193.272 373.200,194.026 375.050,194.566 376.900,194.891 378.750,195.000 380.600,194.891 382.450,194.566 384.300,194.026 386.150,193.272 388.000,192.308 389.850,191.138 391.700,189.765 393.550,188.197 395.400,186.438 397.250,184.496 399.100,182.378 400.950,180.093 402.800,177.650 404.650,175.058 406.500,172.328 408.350,169.470 410.200,166.496 412.050,163.418 413.900,160.247 415.750,156.996 417.600,153.678 419.450,150.306 421.300,146.893 423.150,143.453 425.000,140.000\" fill=\"none\" stroke=\"#2867a8\" stroke-width=\"2.4\"/><text x=\"40.00\" y=\"45.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">y</text><text x=\"443.00\" y=\"166.00\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#223047\" text-anchor=\"middle\">x</text><line x1=\"101.250\" y1=\"57.000\" x2=\"286.250\" y2=\"57.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"101.250\" y1=\"62.000\" x2=\"101.250\" y2=\"52.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><line x1=\"286.250\" y1=\"62.000\" x2=\"286.250\" y2=\"52.000\" stroke=\"#7b8797\" stroke-width=\"1.2\"/><text x=\"193.75\" y=\"47.00\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#223047\" text-anchor=\"middle\">λ</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågens hastighet: \\(v=f\\lambda\\)</p><div class=\"facit-matte\">\\[v=6{,}0\\cdot1{,}5=9{,}0\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vågens hastighet är 9,0 m/s.</p></div>",
     "familj": "Våghastighet och vågens form",
     "formaga": [
       "procedur"
@@ -22263,8 +22263,8 @@ window.BANK2 = [
     "niva": "C",
     "typ": "beräkna fotonenergi och elektronernas rörelseenergi vid fotoelektrisk effekt, ur figur, sökt energi",
     "poang": "(1/2/0)",
-    "t": "<p>Ljus med våglängden 400 nm träffar en metall med utträdesarbetet 2,20 eV.</p><ol type=\"a\"><li>Bestäm fotonenergin i eV.</li><li>Bestäm fotoelektronernas största kinetiska energi.</li></ol><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"235\" viewBox=\"0 0 420 235\" role=\"img\" aria-label=\"Ljuset träffar metallen på höger sida. En elektron lämnar samma yta.\"><title>Ljuset träffar metallen på höger sida. En elektron lämnar samma yta.</title><rect x=\"46\" y=\"45\" width=\"36\" height=\"148\" rx=\"4\" fill=\"#dae6ef\" stroke=\"#263748\" stroke-width=\"2\"/><polyline points=\"239.00,16.00 236.70,15.12 234.48,14.40 232.42,13.99 230.58,13.99 229.01,14.50 227.71,15.51 226.67,17.03 225.85,18.96 225.20,21.20 224.63,23.60 224.06,26.00 223.40,28.24 222.58,30.17 221.54,31.68 220.24,32.70 218.67,33.20 216.83,33.21 214.78,32.80 212.56,32.08 210.25,31.20 207.95,30.32 205.73,29.60 203.67,29.19 201.84,29.19 200.26,29.69 198.96,30.71 197.92,32.23 197.10,34.16 196.45,36.40 195.88,38.80 195.31,41.20 194.65,43.43 193.83,45.37 192.80,46.88 191.50,47.90 189.92,48.40 188.09,48.41 186.03,47.99 183.81,47.28 181.50,46.40 179.20,45.52 176.98,44.80 174.92,44.38 173.09,44.39 171.51,44.89 170.21,45.91 169.17,47.42 168.36,49.36 167.70,51.60 167.13,53.99 166.56,56.39 165.90,58.63 165.09,60.57 164.05,62.08 162.75,63.10 161.17,63.60 159.34,63.61 157.28,63.19 155.06,62.47 152.76,61.59 150.45,60.71 148.23,60.00 146.18,59.58 144.34,59.59 142.77,60.09 141.47,61.11 140.43,62.62 139.61,64.55 138.95,66.79 138.38,69.19 137.81,71.59 137.16,73.83 136.34,75.76 135.30,77.28 134.00,78.30 132.43,78.80 130.59,78.80 128.53,78.39 126.31,77.67 124.01,76.79 121.70,75.91 119.49,75.19 117.43,74.78 115.59,74.79 114.02,75.29 112.72,76.31 111.68,77.82 110.86,79.75 110.21,81.99 109.63,84.39 109.06,86.79 108.41,89.03 107.59,90.96 106.55,92.47 105.25,93.49 103.68,93.99 101.84,94.00 99.78,93.59 97.56,92.87 95.26,91.99\" fill=\"none\" stroke=\"#7044a5\" stroke-width=\"3\"/><line x1=\"95.26\" y1=\"91.99\" x2=\"89.96\" y2=\"94.79\" stroke=\"#7044a5\" stroke-width=\"3\"/><polygon points=\"82,99 94.95,97.81 90.27,88.97\" fill=\"#7044a5\"/><text x=\"258\" y=\"46\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Ljus</text><line x1=\"82\" y1=\"99\" x2=\"261.27\" y2=\"143.82\" stroke=\"#205c9d\" stroke-width=\"3\"/><polygon points=\"270,146 259.57,138.24 257.15,147.94\" fill=\"#205c9d\"/><text x=\"323\" y=\"151\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Elektron</text><text x=\"64\" y=\"220\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Metall</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{400\\cdot10^{-9}}\\approx4{,}966\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{4{,}966\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx3{,}10\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonenergin är 3,10 eV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(E_k\\)</p><div class=\"facit-matte\">\\[E_k=3{,}10-2{,}20=0{,}90\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotoelektronernas största kinetiska energi är 0,90 eV.</p></div></div></div>",
+    "t": "<p>Ljus med våglängden 400 nm träffar en metall med utträdesarbetet 2,20 eV.</p><ol type=\"a\"><li>Bestäm fotonenergin i eV.</li><li>Bestäm fotoelektronernas största rörelseenergi.</li></ol><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"235\" viewBox=\"0 0 420 235\" role=\"img\" aria-label=\"Ljuset träffar metallen på höger sida. En elektron lämnar samma yta.\"><title>Ljuset träffar metallen på höger sida. En elektron lämnar samma yta.</title><rect x=\"46\" y=\"45\" width=\"36\" height=\"148\" rx=\"4\" fill=\"#dae6ef\" stroke=\"#263748\" stroke-width=\"2\"/><polyline points=\"239.00,16.00 236.70,15.12 234.48,14.40 232.42,13.99 230.58,13.99 229.01,14.50 227.71,15.51 226.67,17.03 225.85,18.96 225.20,21.20 224.63,23.60 224.06,26.00 223.40,28.24 222.58,30.17 221.54,31.68 220.24,32.70 218.67,33.20 216.83,33.21 214.78,32.80 212.56,32.08 210.25,31.20 207.95,30.32 205.73,29.60 203.67,29.19 201.84,29.19 200.26,29.69 198.96,30.71 197.92,32.23 197.10,34.16 196.45,36.40 195.88,38.80 195.31,41.20 194.65,43.43 193.83,45.37 192.80,46.88 191.50,47.90 189.92,48.40 188.09,48.41 186.03,47.99 183.81,47.28 181.50,46.40 179.20,45.52 176.98,44.80 174.92,44.38 173.09,44.39 171.51,44.89 170.21,45.91 169.17,47.42 168.36,49.36 167.70,51.60 167.13,53.99 166.56,56.39 165.90,58.63 165.09,60.57 164.05,62.08 162.75,63.10 161.17,63.60 159.34,63.61 157.28,63.19 155.06,62.47 152.76,61.59 150.45,60.71 148.23,60.00 146.18,59.58 144.34,59.59 142.77,60.09 141.47,61.11 140.43,62.62 139.61,64.55 138.95,66.79 138.38,69.19 137.81,71.59 137.16,73.83 136.34,75.76 135.30,77.28 134.00,78.30 132.43,78.80 130.59,78.80 128.53,78.39 126.31,77.67 124.01,76.79 121.70,75.91 119.49,75.19 117.43,74.78 115.59,74.79 114.02,75.29 112.72,76.31 111.68,77.82 110.86,79.75 110.21,81.99 109.63,84.39 109.06,86.79 108.41,89.03 107.59,90.96 106.55,92.47 105.25,93.49 103.68,93.99 101.84,94.00 99.78,93.59 97.56,92.87 95.26,91.99\" fill=\"none\" stroke=\"#7044a5\" stroke-width=\"3\"/><line x1=\"95.26\" y1=\"91.99\" x2=\"89.96\" y2=\"94.79\" stroke=\"#7044a5\" stroke-width=\"3\"/><polygon points=\"82,99 94.95,97.81 90.27,88.97\" fill=\"#7044a5\"/><text x=\"258\" y=\"46\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Ljus</text><line x1=\"82\" y1=\"99\" x2=\"261.27\" y2=\"143.82\" stroke=\"#205c9d\" stroke-width=\"3\"/><polygon points=\"270,146 259.57,138.24 257.15,147.94\" fill=\"#205c9d\"/><text x=\"323\" y=\"151\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Elektron</text><text x=\"64\" y=\"220\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Metall</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{400\\cdot10^{-9}}\\approx4{,}966\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{4{,}966\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx3{,}10\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotonenergin är 3,10 eV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(E_k\\)</p><div class=\"facit-matte\">\\[E_k=3{,}10-2{,}20=0{,}90\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotoelektronernas största rörelseenergi är 0,90 eV.</p></div></div></div>",
     "familj": "Fotoelektrisk effekt",
     "formaga": [
       "procedur"
@@ -22307,8 +22307,8 @@ window.BANK2 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Ljus med våglängden 400 nm träffar en metall med utträdesarbetet 2,20 eV.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"235\" viewBox=\"0 0 420 235\" role=\"img\" aria-label=\"Ljuset träffar metallen på höger sida. En elektron lämnar samma yta.\"><title>Ljuset träffar metallen på höger sida. En elektron lämnar samma yta.</title><rect x=\"46\" y=\"45\" width=\"36\" height=\"148\" rx=\"4\" fill=\"#dae6ef\" stroke=\"#263748\" stroke-width=\"2\"/><polyline points=\"239.00,16.00 236.70,15.12 234.48,14.40 232.42,13.99 230.58,13.99 229.01,14.50 227.71,15.51 226.67,17.03 225.85,18.96 225.20,21.20 224.63,23.60 224.06,26.00 223.40,28.24 222.58,30.17 221.54,31.68 220.24,32.70 218.67,33.20 216.83,33.21 214.78,32.80 212.56,32.08 210.25,31.20 207.95,30.32 205.73,29.60 203.67,29.19 201.84,29.19 200.26,29.69 198.96,30.71 197.92,32.23 197.10,34.16 196.45,36.40 195.88,38.80 195.31,41.20 194.65,43.43 193.83,45.37 192.80,46.88 191.50,47.90 189.92,48.40 188.09,48.41 186.03,47.99 183.81,47.28 181.50,46.40 179.20,45.52 176.98,44.80 174.92,44.38 173.09,44.39 171.51,44.89 170.21,45.91 169.17,47.42 168.36,49.36 167.70,51.60 167.13,53.99 166.56,56.39 165.90,58.63 165.09,60.57 164.05,62.08 162.75,63.10 161.17,63.60 159.34,63.61 157.28,63.19 155.06,62.47 152.76,61.59 150.45,60.71 148.23,60.00 146.18,59.58 144.34,59.59 142.77,60.09 141.47,61.11 140.43,62.62 139.61,64.55 138.95,66.79 138.38,69.19 137.81,71.59 137.16,73.83 136.34,75.76 135.30,77.28 134.00,78.30 132.43,78.80 130.59,78.80 128.53,78.39 126.31,77.67 124.01,76.79 121.70,75.91 119.49,75.19 117.43,74.78 115.59,74.79 114.02,75.29 112.72,76.31 111.68,77.82 110.86,79.75 110.21,81.99 109.63,84.39 109.06,86.79 108.41,89.03 107.59,90.96 106.55,92.47 105.25,93.49 103.68,93.99 101.84,94.00 99.78,93.59 97.56,92.87 95.26,91.99\" fill=\"none\" stroke=\"#7044a5\" stroke-width=\"3\"/><line x1=\"95.26\" y1=\"91.99\" x2=\"89.96\" y2=\"94.79\" stroke=\"#7044a5\" stroke-width=\"3\"/><polygon points=\"82,99 94.95,97.81 90.27,88.97\" fill=\"#7044a5\"/><text x=\"258\" y=\"46\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Ljus</text><line x1=\"82\" y1=\"99\" x2=\"261.27\" y2=\"143.82\" stroke=\"#205c9d\" stroke-width=\"3\"/><polygon points=\"270,146 259.57,138.24 257.15,147.94\" fill=\"#205c9d\"/><text x=\"323\" y=\"151\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Elektron</text><text x=\"64\" y=\"220\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Metall</text></svg></span><div class=\"spel-en-del\"><p>Bestäm fotoelektronernas största kinetiska energi.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{400\\cdot10^{-9}}\\approx4{,}966\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{4{,}966\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx3{,}10\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(E_k\\)</p><div class=\"facit-matte\">\\[E_k=3{,}10-2{,}20=0{,}90\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotoelektronernas största kinetiska energi är 0,90 eV.</p></div>",
+        "t": "<p>Ljus med våglängden 400 nm träffar en metall med utträdesarbetet 2,20 eV.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"235\" viewBox=\"0 0 420 235\" role=\"img\" aria-label=\"Ljuset träffar metallen på höger sida. En elektron lämnar samma yta.\"><title>Ljuset träffar metallen på höger sida. En elektron lämnar samma yta.</title><rect x=\"46\" y=\"45\" width=\"36\" height=\"148\" rx=\"4\" fill=\"#dae6ef\" stroke=\"#263748\" stroke-width=\"2\"/><polyline points=\"239.00,16.00 236.70,15.12 234.48,14.40 232.42,13.99 230.58,13.99 229.01,14.50 227.71,15.51 226.67,17.03 225.85,18.96 225.20,21.20 224.63,23.60 224.06,26.00 223.40,28.24 222.58,30.17 221.54,31.68 220.24,32.70 218.67,33.20 216.83,33.21 214.78,32.80 212.56,32.08 210.25,31.20 207.95,30.32 205.73,29.60 203.67,29.19 201.84,29.19 200.26,29.69 198.96,30.71 197.92,32.23 197.10,34.16 196.45,36.40 195.88,38.80 195.31,41.20 194.65,43.43 193.83,45.37 192.80,46.88 191.50,47.90 189.92,48.40 188.09,48.41 186.03,47.99 183.81,47.28 181.50,46.40 179.20,45.52 176.98,44.80 174.92,44.38 173.09,44.39 171.51,44.89 170.21,45.91 169.17,47.42 168.36,49.36 167.70,51.60 167.13,53.99 166.56,56.39 165.90,58.63 165.09,60.57 164.05,62.08 162.75,63.10 161.17,63.60 159.34,63.61 157.28,63.19 155.06,62.47 152.76,61.59 150.45,60.71 148.23,60.00 146.18,59.58 144.34,59.59 142.77,60.09 141.47,61.11 140.43,62.62 139.61,64.55 138.95,66.79 138.38,69.19 137.81,71.59 137.16,73.83 136.34,75.76 135.30,77.28 134.00,78.30 132.43,78.80 130.59,78.80 128.53,78.39 126.31,77.67 124.01,76.79 121.70,75.91 119.49,75.19 117.43,74.78 115.59,74.79 114.02,75.29 112.72,76.31 111.68,77.82 110.86,79.75 110.21,81.99 109.63,84.39 109.06,86.79 108.41,89.03 107.59,90.96 106.55,92.47 105.25,93.49 103.68,93.99 101.84,94.00 99.78,93.59 97.56,92.87 95.26,91.99\" fill=\"none\" stroke=\"#7044a5\" stroke-width=\"3\"/><line x1=\"95.26\" y1=\"91.99\" x2=\"89.96\" y2=\"94.79\" stroke=\"#7044a5\" stroke-width=\"3\"/><polygon points=\"82,99 94.95,97.81 90.27,88.97\" fill=\"#7044a5\"/><text x=\"258\" y=\"46\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Ljus</text><line x1=\"82\" y1=\"99\" x2=\"261.27\" y2=\"143.82\" stroke=\"#205c9d\" stroke-width=\"3\"/><polygon points=\"270,146 259.57,138.24 257.15,147.94\" fill=\"#205c9d\"/><text x=\"323\" y=\"151\" fill=\"#205c9d\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Elektron</text><text x=\"64\" y=\"220\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Metall</text></svg></span><div class=\"spel-en-del\"><p>Bestäm fotoelektronernas största rörelseenergi.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{400\\cdot10^{-9}}\\approx4{,}966\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{4{,}966\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx3{,}10\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(E_k\\)</p><div class=\"facit-matte\">\\[E_k=3{,}10-2{,}20=0{,}90\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fotoelektronernas största rörelseenergi är 0,90 eV.</p></div>",
         "ledtrad": "<p>Hur stor energi har en foton? Hur mycket av den går åt för att slå loss elektronen?</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -22425,8 +22425,8 @@ window.BANK2 = [
     "niva": "C",
     "typ": "beräkna rörelseenergi och fart efter acceleration, ur text, sökt energi och fart",
     "poang": "(1/2/0)",
-    "t": "<p>Elektroner accelereras från stillastående genom spänningen 5,0 kV. Bortse från relativistiska effekter.</p><ol type=\"a\"><li>Bestäm elektronens kinetiska energi.</li><li>Bestäm farten.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältets arbete blir kinetisk energi: \\(E_k=eU\\)</p><div class=\"facit-matte\">\\[E_k=1{,}602\\cdot10^{-19}\\cdot5{,}0\\cdot10^3\\approx8{,}01\\cdot10^{-16}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den kinetiska energin är 8,0·10⁻¹⁶ J, alltså 5,0 keV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kinetisk energi: \\(E_k=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot8{,}01\\cdot10^{-16}}{9{,}11\\cdot10^{-31}}}\\approx4{,}2\\cdot10^7\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är 4,2·10⁷ m/s.</p></div></div></div>",
+    "t": "<p>Elektroner accelereras från stillastående genom spänningen 5,0 kV. Bortse från relativistiska effekter.</p><ol type=\"a\"><li>Bestäm elektronens rörelseenergi.</li><li>Bestäm farten.</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältets arbete blir rörelseenergi: \\(E_k=eU\\)</p><div class=\"facit-matte\">\\[E_k=1{,}602\\cdot10^{-19}\\cdot5{,}0\\cdot10^3\\approx8{,}01\\cdot10^{-16}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den rörelseenergin är 8,0·10⁻¹⁶ J, alltså 5,0 keV.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot8{,}01\\cdot10^{-16}}{9{,}11\\cdot10^{-31}}}\\approx4{,}2\\cdot10^7\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är 4,2·10⁷ m/s.</p></div></div></div>",
     "familj": "Laddningar som accelereras och böjs av i elektriska fält",
     "formaga": [
       "procedur"
@@ -22442,8 +22442,8 @@ window.BANK2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Elektroner accelereras från stillastående genom spänningen 5,0 kV. Bortse från relativistiska effekter.</p><div class=\"spel-en-del\"><p>Bestäm elektronens kinetiska energi.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältets arbete blir kinetisk energi: \\(E_k=eU\\)</p><div class=\"facit-matte\">\\[E_k=1{,}602\\cdot10^{-19}\\cdot5{,}0\\cdot10^3\\approx8{,}01\\cdot10^{-16}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den kinetiska energin är 8,0·10⁻¹⁶ J, alltså 5,0 keV.</p></div>",
+        "t": "<p>Elektroner accelereras från stillastående genom spänningen 5,0 kV. Bortse från relativistiska effekter.</p><div class=\"spel-en-del\"><p>Bestäm elektronens rörelseenergi.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältets arbete blir rörelseenergi: \\(E_k=eU\\)</p><div class=\"facit-matte\">\\[E_k=1{,}602\\cdot10^{-19}\\cdot5{,}0\\cdot10^3\\approx8{,}01\\cdot10^{-16}\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den rörelseenergin är 8,0·10⁻¹⁶ J, alltså 5,0 keV.</p></div>",
         "ledtrad": "<p>Vilket arbete uträttar spänningen på elektronen?</p>",
         "niva": "C",
         "poang": "0/1/0",
@@ -22452,8 +22452,8 @@ window.BANK2 = [
       {
         "etikett": "b",
         "t": "<p>Elektroner accelereras från stillastående genom spänningen 5,0 kV. Bortse från relativistiska effekter.</p><div class=\"spel-en-del\"><p>Bestäm farten.</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältets arbete blir kinetisk energi: \\(E_k=eU\\)</p><div class=\"facit-matte\">\\[E_k=1{,}602\\cdot10^{-19}\\cdot5{,}0\\cdot10^3\\approx8{,}01\\cdot10^{-16}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Kinetisk energi: \\(E_k=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot8{,}01\\cdot10^{-16}}{9{,}11\\cdot10^{-31}}}\\approx4{,}2\\cdot10^7\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är 4,2·10⁷ m/s.</p></div>",
-        "ledtrad": "<p>Hur stor är elektronens kinetiska energi? Hur hör den ihop med farten?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältets arbete blir rörelseenergi: \\(E_k=eU\\)</p><div class=\"facit-matte\">\\[E_k=1{,}602\\cdot10^{-19}\\cdot5{,}0\\cdot10^3\\approx8{,}01\\cdot10^{-16}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\), lös ut \\(v\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot8{,}01\\cdot10^{-16}}{9{,}11\\cdot10^{-31}}}\\approx4{,}2\\cdot10^7\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Farten är 4,2·10⁷ m/s.</p></div>",
+        "ledtrad": "<p>Hur stor är elektronens rörelseenergi? Hur hör den ihop med farten?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 2
@@ -39365,8 +39365,8 @@ window.BANK2 = [
     "niva": "C",
     "typ": "fotoelektrisk effekt – maximal kinetisk energi",
     "poang": "(1/2/0)",
-    "t": "<p>En metall har utträdesarbetet \\(4{,}50\\,\\mathrm{eV}\\). Metallen belyses med fotoner med våglängden \\(250\\,\\mathrm{nm}\\).</p><p>Bestäm den största kinetiska energin hos de fotoelektroner som kan frigöras.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{250\\cdot10^{-9}}\\approx7{,}946\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{7{,}946\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx4{,}96\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(E_k\\)</p><div class=\"facit-matte\">\\[E_k=4{,}96-4{,}50=0{,}46\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största kinetiska energin är 0,46 eV.</p></div>",
+    "t": "<p>En metall har utträdesarbetet \\(4{,}50\\,\\mathrm{eV}\\). Metallen belyses med fotoner med våglängden \\(250\\,\\mathrm{nm}\\).</p><p>Bestäm den största rörelseenergin hos de fotoelektroner som kan frigöras.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotonens energi: \\(E=\\dfrac{hc}{\\lambda}\\)</p><div class=\"facit-matte\">\\[E=\\frac{6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^8}{250\\cdot10^{-9}}\\approx7{,}946\\cdot10^{-19}\\ \\mathrm{J}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till elektronvolt: \\(1~\\text{eV}=1{,}602\\cdot10^{-19}~\\text{J}\\)</p><div class=\"facit-matte\">\\[E=\\frac{7{,}946\\cdot10^{-19}}{1{,}602\\cdot10^{-19}}\\approx4{,}96\\ \\mathrm{eV}\\]</div></li><li><p class=\"facit-rubrik\">Fotonens energi blir utträdesarbete och rörelseenergi: \\(hf=W+E_k\\), lös ut \\(E_k\\)</p><div class=\"facit-matte\">\\[E_k=4{,}96-4{,}50=0{,}46\\ \\mathrm{eV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största rörelseenergin är 0,46 eV.</p></div>",
     "familj": "Fotoelektrisk effekt",
     "familjNyckel": "ljus_partikelstrom__fotonenergi",
     "formaga": [
@@ -44979,7 +44979,7 @@ window.BANK2 = [
     "typ": "beräkna relativistisk kinetisk energi för elektron",
     "poang": "(1/2/0)",
     "t": "<p>En elektron har farten 0,80<em>c</em>. Hur stor är elektronens relativistiska rörelseenergi?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gammafaktorn vid 0,80c: \\(\\gamma=\\dfrac{1}{\\sqrt{1-v^2/c^2}}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}\\gamma&=\\frac{1}{\\sqrt{1-0{,}80^2}}\\\\&=\\frac{5}{3}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kinetisk energi: \\(K=(\\gamma-1)E_0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}K&=\\left(\\frac{5}{3}-1\\right)\\cdot0{,}511\\\\&\\approx0{,}3407\\ \\mathrm{MeV}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronens rörelseenergi är cirka 0,341 MeV.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gammafaktorn vid 0,80c: \\(\\gamma=\\dfrac{1}{\\sqrt{1-v^2/c^2}}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}\\gamma&=\\frac{1}{\\sqrt{1-0{,}80^2}}\\\\&=\\frac{5}{3}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(K=(\\gamma-1)E_0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}K&=\\left(\\frac{5}{3}-1\\right)\\cdot0{,}511\\\\&\\approx0{,}3407\\ \\mathrm{MeV}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elektronens rörelseenergi är cirka 0,341 MeV.</p></div>",
     "familj": "Total energi och rörelseenergi",
     "familjNyckel": "relativistisk_energi__relativistisk_energi",
     "formaga": [
@@ -47923,9 +47923,9 @@ window.BANK2 = [
         "kommentar": "Tätheten ökar bara om massan pressas ihop. Här blir volymen större."
       },
       {
-        "txt": "Den blir alltid noll direkt",
+        "txt": "Den minskar först och ökar sedan igen",
         "ratt": false,
-        "kommentar": "Tätheten minskar gradvis, den blir inte noll direkt."
+        "kommentar": "Tätheten ökar bara om universum börjar dra ihop sig. Så länge det expanderar minskar den."
       }
     ]
   },
@@ -47973,9 +47973,9 @@ window.BANK2 = [
         "kommentar": "Big Bang beskriver universums början."
       },
       {
-        "txt": "Solvind",
+        "txt": "Supernova",
         "ratt": false,
-        "kommentar": "Solvind är partiklar som strömmar från solen."
+        "kommentar": "En supernova är en enda stjärna som exploderar."
       }
     ]
   },
@@ -48008,14 +48008,14 @@ window.BANK2 = [
     "traningsniva": 1,
     "alternativ": [
       {
-        "txt": "Att alla stjärnor blir blå",
+        "txt": "Att den mörka energin dominerar allt mer",
         "ratt": false,
-        "kommentar": "Stjärnornas färg avgör inte universums framtid."
+        "kommentar": "Då går expansionen allt fortare, alltså tvärtom."
       },
       {
-        "txt": "Att ljushastigheten minskar",
+        "txt": "Att materien i universum blir glesare",
         "ratt": false,
-        "kommentar": "Ljusets hastighet är konstant."
+        "kommentar": "Då blir gravitationen svagare och får svårare att bromsa expansionen."
       },
       {
         "txt": "Att expansionen någon gång vänder till kontraktion",
@@ -48023,9 +48023,9 @@ window.BANK2 = [
         "kommentar": "Bara om avstånden börjar minska kan allt falla ihop igen."
       },
       {
-        "txt": "Att Hubbles konstant blir exakt 70 för alltid",
+        "txt": "Att universum fortsätter att expandera med konstant fart",
         "ratt": false,
-        "kommentar": "Värdet på Hubbles konstant i dag avgör inte om expansionen vänder."
+        "kommentar": "Då fortsätter avstånden att växa, och ingen kollaps sker."
       }
     ]
   },
@@ -48058,9 +48058,9 @@ window.BANK2 = [
     "traningsniva": 1,
     "alternativ": [
       {
-        "txt": "Den bestämmer ljusets färg",
+        "txt": "Den bromsar expansionen med sin gravitation",
         "ratt": false,
-        "kommentar": "Mörk energi påverkar inte ljusets färg."
+        "kommentar": "Det är materien som bromsar. Den mörka energin gör att expansionen går fortare."
       },
       {
         "txt": "Den påverkar bara planetsystem",
@@ -48068,9 +48068,9 @@ window.BANK2 = [
         "kommentar": "Mörk energi märks på mycket stora avstånd, inte i planetsystem."
       },
       {
-        "txt": "Den finns endast inne i stjärnor",
+        "txt": "Den gör att stjärnorna lyser längre",
         "ratt": false,
-        "kommentar": "Mörk energi finns i hela rymden."
+        "kommentar": "Stjärnorna får sin energi från fusion, inte från mörk energi."
       },
       {
         "txt": "Den påverkar hur universum expanderar",
@@ -48113,14 +48113,14 @@ window.BANK2 = [
         "kommentar": "Utan gravitationell bindning följer grupperna med i expansionen."
       },
       {
-        "txt": "Det minskar alltid",
+        "txt": "Det minskar",
         "ratt": false,
         "kommentar": "Galaxgrupper som inte hålls ihop av gravitationen glider isär när universum expanderar."
       },
       {
-        "txt": "Det blir exakt noll",
+        "txt": "Det ökar först och blir sedan konstant",
         "ratt": false,
-        "kommentar": "Avståndet ökar när universum expanderar."
+        "kommentar": "Avståndet fortsätter att öka så länge universum expanderar."
       },
       {
         "txt": "Det påverkas inte av expansionen",
@@ -48168,14 +48168,14 @@ window.BANK2 = [
         "kommentar": "När allt har samma temperatur kan ingen energi längre utnyttjas."
       },
       {
-        "txt": "Att alla atomer omedelbart sönderfaller",
+        "txt": "Att universum kollapsar till en het punkt",
         "ratt": false,
-        "kommentar": "Det handlar om en mycket långsam utveckling."
+        "kommentar": "Det liknar Big Crunch. Vid värmedöden är universum i stället mycket stort och kallt."
       },
       {
-        "txt": "Att gravitation upphör",
+        "txt": "Att all energi försvinner",
         "ratt": false,
-        "kommentar": "Gravitationen finns kvar."
+        "kommentar": "Energin finns kvar, men den är så jämnt fördelad att den inte går att utnyttja."
       }
     ]
   },
@@ -48255,7 +48255,7 @@ window.BANK2 = [
     "traningsniva": 1,
     "alternativ": [
       {
-        "txt": "Pulsar direkt",
+        "txt": "Pulsar",
         "ratt": false,
         "kommentar": "Pulsarer bildas av mycket tyngre stjärnor."
       },
@@ -48285,7 +48285,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "(2/0/0)",
     "t": "<p>Vilken händelse är typisk i slutet av livet för en mycket massiv stjärna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mycket massiva stjärnor slutar i en supernova</p><p>Kärnan kollapsar och de yttre lagren slungas ut. Kvar blir en neutronstjärna eller ett svart hål.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Supernova</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mycket massiva stjärnor slutar i en supernova</p><p>Kärnan kollapsar och de yttre lagren slungas ut. Kvar blir en neutronstjärna eller ett svart hål.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den exploderar som en supernova.</p></div>",
     "familj": "Stjärnors livslängd och slutstadier",
     "formaga": [
       "begrepp"
@@ -48302,24 +48302,24 @@ window.BANK2 = [
     "traningsniva": 1,
     "alternativ": [
       {
-        "txt": "Den övergår direkt till en vit dvärg utan kraftig explosion",
+        "txt": "Den svalnar långsamt som en vit dvärg",
         "ratt": false,
-        "kommentar": "Mycket massiva stjärnor exploderar som supernovor."
+        "kommentar": "Så slutar lätta stjärnor som solen. Mycket massiva stjärnor exploderar."
       },
       {
-        "txt": "Den blir alltid en planet",
+        "txt": "Den krymper till en brun dvärg",
         "ratt": false,
-        "kommentar": "En stjärna blir aldrig en planet."
+        "kommentar": "En brun dvärg har aldrig haft tillräckligt stor massa för att fusionera vanligt väte."
       },
       {
-        "txt": "Supernova",
+        "txt": "Den exploderar som en supernova",
         "ratt": true,
         "kommentar": "Kärnan kollapsar när bränslet är slut, och de yttre lagren slungas ut."
       },
       {
-        "txt": "Den slutar fusionera efter en dag",
+        "txt": "Den kastar av sig de yttre lagren som en planetarisk nebulosa",
         "ratt": false,
-        "kommentar": "Fusionen pågår i miljoner år, inte en dag."
+        "kommentar": "Det gör stjärnor med ungefär solens massa."
       }
     ]
   },
@@ -48352,9 +48352,9 @@ window.BANK2 = [
     "traningsniva": 1,
     "alternativ": [
       {
-        "txt": "Den visas inte",
+        "txt": "Uppåt",
         "ratt": false,
-        "kommentar": "Temperaturen visas på den vågräta axeln."
+        "kommentar": "Uppåt ökar luminositeten."
       },
       {
         "txt": "Åt höger",
@@ -48412,14 +48412,14 @@ window.BANK2 = [
         "kommentar": "En sval och liten stjärna skulle vara ljussvag."
       },
       {
-        "txt": "Radien är alltid noll",
+        "txt": "Den måste vara ungefär lika stor som solens",
         "ratt": false,
-        "kommentar": "En stjärna har alltid en radie."
+        "kommentar": "Med solens radie skulle den svala ytan ge mindre ljus än solen."
       },
       {
-        "txt": "Luminositet säger inget alls",
+        "txt": "Radien går inte att uttala sig om",
         "ratt": false,
-        "kommentar": "Luminositeten beror på både temperatur och radie."
+        "kommentar": "Luminositeten beror på både temperatur och radie. Därför säger de två värdena något om radien."
       }
     ]
   },
@@ -48452,7 +48452,7 @@ window.BANK2 = [
     "traningsniva": 1,
     "alternativ": [
       {
-        "txt": "Den saknar all massa",
+        "txt": "Den har mycket liten massa",
         "ratt": false,
         "kommentar": "En vit dvärg har ungefär lika stor massa som solen."
       },
@@ -48462,14 +48462,14 @@ window.BANK2 = [
         "kommentar": "En het yta strålar mycket per kvadratmeter, så ytan måste vara mycket liten."
       },
       {
-        "txt": "Den ligger alltid bakom stoft",
+        "txt": "Den ligger mycket långt bort",
         "ratt": false,
-        "kommentar": "Vita dvärgar är ljussvaga även utan stoft."
+        "kommentar": "Avståndet påverkar hur ljusstark stjärnan ser ut från jorden, inte luminositeten."
       },
       {
-        "txt": "Den avger bara radiovågor",
+        "txt": "Den sänder nästan bara ut ultraviolett ljus",
         "ratt": false,
-        "kommentar": "Vita dvärgar sänder ut mycket synligt ljus och ultraviolett ljus."
+        "kommentar": "Luminositeten räknar med all strålning, även den ultravioletta."
       }
     ]
   },
@@ -48549,9 +48549,9 @@ window.BANK2 = [
     "traningsniva": 1,
     "alternativ": [
       {
-        "txt": "De har ingen fusion",
+        "txt": "Fusionen går långsammare i dem",
         "ratt": false,
-        "kommentar": "Massiva stjärnor har fusion, mycket kraftig sådan."
+        "kommentar": "Kärnan är hetare än solens, så fusionen går mycket snabbare."
       },
       {
         "txt": "De förbrukar bränslet mycket snabbare",
@@ -48559,12 +48559,12 @@ window.BANK2 = [
         "kommentar": "Deras luminositet är mycket större än solens."
       },
       {
-        "txt": "De innehåller inget väte",
+        "txt": "De innehåller mindre väte än solen",
         "ratt": false,
-        "kommentar": "Huvudseriestjärnor fusionerar väte."
+        "kommentar": "De har mer väte än solen, men det tar slut fortare."
       },
       {
-        "txt": "De är kallare än alla andra stjärnor",
+        "txt": "De är kallare än solen",
         "ratt": false,
         "kommentar": "Massiva huvudseriestjärnor är de hetaste."
       }
@@ -50493,7 +50493,7 @@ window.BANK2 = [
         "kommentar": "När expansionen går allt snabbare växer avstånden mellan galaxer som inte är bundna till varandra."
       },
       {
-        "txt": "Universums skala börjar oscillera regelbundet.",
+        "txt": "Universum växlar mellan att växa och krympa.",
         "ratt": false,
         "kommentar": "Inget tyder på att expansionen växlar mellan att öka och minska."
       }
@@ -64063,7 +64063,7 @@ window.BANK2 = [
   "niva": "E",
   "poang": "(1/0/0)",
   "t": "<p>Ett föremål med massan <em>m</em> ligger stilla på ett bord.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"155\" viewBox=\"0 0 420 155\" role=\"img\" aria-label=\"Ett föremål med massan m ligger stilla på ett bord.\"><title>Ett föremål med massan m ligger stilla på ett bord.</title><rect x=\"144\" y=\"25\" width=\"132\" height=\"76\" rx=\"3\" fill=\"#dceaf8\" stroke=\"#263748\" stroke-width=\"2\"/><text x=\"210\" y=\"72\" fill=\"#263748\" font-family=\"Arial,sans-serif\" font-size=\"25\" text-anchor=\"middle\">m</text><rect x=\"42\" y=\"102\" width=\"336\" height=\"13\" rx=\"3\" fill=\"#c29c72\" stroke=\"#263748\" stroke-width=\"2\"/><rect x=\"60\" y=\"115\" width=\"16\" height=\"35\" rx=\"3\" fill=\"#c29c72\" stroke=\"#263748\" stroke-width=\"2\"/><rect x=\"344\" y=\"115\" width=\"16\" height=\"35\" rx=\"3\" fill=\"#c29c72\" stroke=\"#263748\" stroke-width=\"2\"/></svg></div><p>Vad säger sambandet \\(E_0=mc^2\\) om föremålet?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Viloenergi och massa hör ihop: \\(E_0=mc^2\\)</p><p>Ett föremål har energi även när det är i vila. Om ett system förlorar energi och allt annat hålls oförändrat minskar dess massa med energin dividerad med \\(c^2\\).</p></li><li><p class=\"facit-rubrik\">Sambandet lovar ingen valfri fullständig omvandling</p><p>Formeln anger ekvivalensen mellan massa och energi. Den säger inte att alla material enkelt kan omvandlas helt till användbar energi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Massa motsvarar energi. Viloenergin är massan multiplicerad med ljusfarten i kvadrat.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Viloenergi och massa hör ihop: \\(E_0=mc^2\\)</p><p>Ett föremål har energi även när det är i vila. Om ett system förlorar energi och allt annat hålls oförändrat minskar dess massa med energin dividerad med \\(c^2\\).</p></li><li><p class=\"facit-rubrik\">All viloenergi går inte att utnyttja</p><p>Sambandet anger hur mycket energi som massan motsvarar. I en kärnreaktor frigörs mindre än en tusendel av bränslets viloenergi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Föremålet har energin \\(mc^2\\) även när det ligger stilla.</p></div>",
   "familj": "Viloenergi och E = mc²",
   "formaga": [
     "begrepp"
@@ -64080,24 +64080,24 @@ window.BANK2 = [
   "tolerans": null,
   "alternativ": [
     {
-      "txt": "Massa och energi är ekvivalenta: massa motsvarar energin \\(mc^2\\)",
+      "txt": "Det har energin \\(mc^2\\) även när det ligger stilla",
       "ratt": true,
-      "kommentar": "Energin finns även när föremålet ligger stilla och kallas viloenergi."
+      "kommentar": "Energin kallas viloenergi. Eftersom \\(c^2\\) är ett så stort tal motsvarar även en liten massa mycket energi."
     },
     {
-      "txt": "Energi kan bara finnas hos föremål som rör sig med farten c",
+      "txt": "Det får energin \\(mc^2\\) först när det rör sig med farten \\(c\\)",
       "ratt": false,
-      "kommentar": "Även vilande föremål har viloenergi."
+      "kommentar": "Viloenergin finns redan när föremålet ligger stilla. Ett föremål med massa kan inte nå farten \\(c\\)."
     },
     {
-      "txt": "Massan ökar alltid när ett föremål värms",
+      "txt": "Det har ingen energi eftersom det ligger stilla",
       "ratt": false,
-      "kommentar": "Sambandet handlar om ekvivalens, inte om uppvärmning i första hand."
+      "kommentar": "Rörelseenergin är noll, men viloenergin finns kvar."
     },
     {
-      "txt": "Formeln gäller bara för ljus",
+      "txt": "Inget, eftersom sambandet bara gäller ljus",
       "ratt": false,
-      "kommentar": "Formeln gäller all massa."
+      "kommentar": "Sambandet gäller föremål med massa. Ljus har ingen massa."
     }
   ],
   "typ": "tolka massa-energi-ekvivalens, begrepp",
@@ -66761,7 +66761,7 @@ window.BANK2 = [
   "omr": "interferens",
   "niva": "C",
   "poang": "(1/2/0)",
-  "t": "<p>I en vågbassäng svänger två vågkällor K₁ och K₂ i fas med frekvensen 6,0 Hz. Källorna ligger 4,0 cm från varandra. Punkten P ligger 3,0 cm rakt framför K₁ och på den andra nodlinjen räknat från mittpunktsnormalen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"393\" height=\"290\" viewBox=\"0 0 393 290\" role=\"img\" aria-label=\"Vågbassäng med K1 och K2 4,0 cm från varandra. P ligger 3,0 cm rakt framför K1 på den andra nodlinjen.\"><title>Vågbassäng med K1 och K2 4,0 cm från varandra. P ligger 3,0 cm rakt framför K1 på den andra nodlinjen.</title><rect x=\"1\" y=\"1\" width=\"391\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"22\" width=\"333.3\" height=\"246.0\" rx=\"8\" fill=\"#e6f1f7\" stroke=\"#7aa7c2\" stroke-width=\"1.4\"/><polyline points=\"186.9,216.0 186.9,214.5 186.9,212.9 186.9,211.4 186.8,209.8 186.8,208.3 186.8,206.7 186.7,205.1 186.7,203.6 186.6,202.0 186.5,200.4 186.5,198.8 186.4,197.2 186.3,195.5 186.2,193.9 186.1,192.2 186.0,190.6 185.9,188.9 185.7,187.2 185.6,185.4 185.5,183.7 185.3,181.9 185.2,180.1 185.0,178.3 184.8,176.4 184.6,174.5 184.4,172.6 184.2,170.7 184.0,168.7 183.8,166.7 183.6,164.6 183.4,162.5 183.1,160.4 182.9,158.3 182.6,156.1 182.3,153.8 182.0,151.5 181.7,149.2 181.4,146.8 181.1,144.4 180.8,141.9 180.4,139.4 180.1,136.8 179.7,134.1 179.3,131.4 179.0,128.7 178.6,125.9 178.1,123.0 177.7,120.0 177.3,117.0 176.8,113.9 176.4,110.7 175.9,107.5 175.4,104.2 174.9,100.8 174.3,97.3 173.8,93.7 173.2,90.1 172.7,86.3 172.1,82.5 171.5,78.6 170.8,74.6 170.2,70.4 169.5,66.2 168.8,61.9 168.1,57.4 167.4,52.9 166.7,48.2 165.9,43.4 165.1,38.5 164.3,33.4 163.5,28.3\" fill=\"none\" stroke=\"#7aa7c2\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><polyline points=\"167.3,216.0 167.3,214.6 167.3,213.3 167.2,211.9 167.2,210.6 167.1,209.2 167.0,207.8 166.8,206.5 166.7,205.1 166.5,203.7 166.3,202.3 166.1,200.9 165.8,199.5 165.6,198.0 165.3,196.6 165.0,195.1 164.6,193.7 164.3,192.2 163.9,190.7 163.5,189.1 163.1,187.6 162.6,186.0 162.1,184.5 161.6,182.8 161.1,181.2 160.6,179.6 160.0,177.9 159.4,176.2 158.8,174.4 158.1,172.7 157.4,170.9 156.7,169.0 156.0,167.2 155.2,165.3 154.4,163.4 153.6,161.4 152.7,159.4 151.9,157.3 150.9,155.2 150.0,153.1 149.0,150.9 148.0,148.7 146.9,146.4 145.8,144.1 144.7,141.7 143.6,139.3 142.4,136.8 141.1,134.3 139.8,131.7 138.5,129.0 137.2,126.3 135.8,123.5 134.3,120.7 132.8,117.8 131.3,114.8 129.7,111.7 128.1,108.6 126.4,105.4 124.7,102.1 122.9,98.8 121.1,95.3 119.2,91.8 117.2,88.1 115.2,84.4 113.2,80.6 111.1,76.7 108.9,72.7 106.7,68.6 104.4,64.4 102.0,60.1 99.6,55.7 97.1,51.1 94.5,46.4 91.8,41.7 89.1,36.8 86.3,31.7 83.4,26.6\" fill=\"none\" stroke=\"#7aa7c2\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><line x1=\"138.0\" y1=\"216.0\" x2=\"138.0\" y2=\"128.0\" stroke=\"#216d87\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><line x1=\"255.3\" y1=\"216.0\" x2=\"138.0\" y2=\"128.0\" stroke=\"#c2410c\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><line x1=\"138.0\" y1=\"242.4\" x2=\"255.3\" y2=\"242.4\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"165.6\" y=\"246.4\" width=\"62.1\" height=\"19.6\" rx=\"3\" fill=\"#fff\"/><text x=\"196.7\" y=\"260.4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">4,0 cm</text><rect x=\"70.9\" y=\"155.1\" width=\"62.1\" height=\"19.6\" rx=\"3\" fill=\"#fff\"/><text x=\"128.0\" y=\"169.1\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#5b6773\" font-weight=\"bold\">3,0 cm</text><circle cx=\"138.0\" cy=\"216.0\" r=\"6\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><rect x=\"123.7\" y=\"225.0\" width=\"28.6\" height=\"21.0\" rx=\"3\" fill=\"#fff\"/><text x=\"138.0\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">K₁</text><circle cx=\"255.3\" cy=\"216.0\" r=\"6\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><rect x=\"241.0\" y=\"225.0\" width=\"28.6\" height=\"21.0\" rx=\"3\" fill=\"#fff\"/><text x=\"255.3\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">K₂</text><circle cx=\"138.0\" cy=\"128.0\" r=\"5.5\" fill=\"#c2410c\"/><rect x=\"145.0\" y=\"104.0\" width=\"19.9\" height=\"22.4\" rx=\"3\" fill=\"#fff\"/><text x=\"150.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"bold\">P</text></svg></span><p>Bestäm vågornas utbredningshastighet.</p>",
+  "t": "<p>I en vågbassäng svänger två vågkällor K₁ och K₂ i fas med frekvensen 6,0 Hz. Källorna ligger 4,0 cm från varandra. Punkten P ligger 3,0 cm rakt framför K₁ och på den andra nodlinjen räknat från mittpunktsnormalen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"393\" height=\"290\" viewBox=\"0 0 393 290\" role=\"img\" aria-label=\"Vågbassäng med K1 och K2 4,0 cm från varandra. P ligger 3,0 cm rakt framför K1 på den andra nodlinjen.\"><title>Vågbassäng med K1 och K2 4,0 cm från varandra. P ligger 3,0 cm rakt framför K1 på den andra nodlinjen.</title><rect x=\"1\" y=\"1\" width=\"391\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"22\" width=\"333.3\" height=\"246.0\" rx=\"8\" fill=\"#e6f1f7\" stroke=\"#7aa7c2\" stroke-width=\"1.4\"/><polyline points=\"186.9,216.0 186.9,214.5 186.9,212.9 186.9,211.4 186.8,209.8 186.8,208.3 186.8,206.7 186.7,205.1 186.7,203.6 186.6,202.0 186.5,200.4 186.5,198.8 186.4,197.2 186.3,195.5 186.2,193.9 186.1,192.2 186.0,190.6 185.9,188.9 185.7,187.2 185.6,185.4 185.5,183.7 185.3,181.9 185.2,180.1 185.0,178.3 184.8,176.4 184.6,174.5 184.4,172.6 184.2,170.7 184.0,168.7 183.8,166.7 183.6,164.6 183.4,162.5 183.1,160.4 182.9,158.3 182.6,156.1 182.3,153.8 182.0,151.5 181.7,149.2 181.4,146.8 181.1,144.4 180.8,141.9 180.4,139.4 180.1,136.8 179.7,134.1 179.3,131.4 179.0,128.7 178.6,125.9 178.1,123.0 177.7,120.0 177.3,117.0 176.8,113.9 176.4,110.7 175.9,107.5 175.4,104.2 174.9,100.8 174.3,97.3 173.8,93.7 173.2,90.1 172.7,86.3 172.1,82.5 171.5,78.6 170.8,74.6 170.2,70.4 169.5,66.2 168.8,61.9 168.1,57.4 167.4,52.9 166.7,48.2 165.9,43.4 165.1,38.5 164.3,33.4 163.5,28.3\" fill=\"none\" stroke=\"#7aa7c2\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><polyline points=\"167.3,216.0 167.3,214.6 167.3,213.3 167.2,211.9 167.2,210.6 167.1,209.2 167.0,207.8 166.8,206.5 166.7,205.1 166.5,203.7 166.3,202.3 166.1,200.9 165.8,199.5 165.6,198.0 165.3,196.6 165.0,195.1 164.6,193.7 164.3,192.2 163.9,190.7 163.5,189.1 163.1,187.6 162.6,186.0 162.1,184.5 161.6,182.8 161.1,181.2 160.6,179.6 160.0,177.9 159.4,176.2 158.8,174.4 158.1,172.7 157.4,170.9 156.7,169.0 156.0,167.2 155.2,165.3 154.4,163.4 153.6,161.4 152.7,159.4 151.9,157.3 150.9,155.2 150.0,153.1 149.0,150.9 148.0,148.7 146.9,146.4 145.8,144.1 144.7,141.7 143.6,139.3 142.4,136.8 141.1,134.3 139.8,131.7 138.5,129.0 137.2,126.3 135.8,123.5 134.3,120.7 132.8,117.8 131.3,114.8 129.7,111.7 128.1,108.6 126.4,105.4 124.7,102.1 122.9,98.8 121.1,95.3 119.2,91.8 117.2,88.1 115.2,84.4 113.2,80.6 111.1,76.7 108.9,72.7 106.7,68.6 104.4,64.4 102.0,60.1 99.6,55.7 97.1,51.1 94.5,46.4 91.8,41.7 89.1,36.8 86.3,31.7 83.4,26.6\" fill=\"none\" stroke=\"#7aa7c2\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><line x1=\"138.0\" y1=\"216.0\" x2=\"138.0\" y2=\"128.0\" stroke=\"#216d87\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><line x1=\"255.3\" y1=\"216.0\" x2=\"138.0\" y2=\"128.0\" stroke=\"#c2410c\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><line x1=\"138.0\" y1=\"242.4\" x2=\"255.3\" y2=\"242.4\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"165.6\" y=\"246.4\" width=\"62.1\" height=\"19.6\" rx=\"3\" fill=\"#fff\"/><text x=\"196.7\" y=\"260.4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">4,0 cm</text><rect x=\"70.9\" y=\"155.1\" width=\"62.1\" height=\"19.6\" rx=\"3\" fill=\"#fff\"/><text x=\"128.0\" y=\"169.1\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#5b6773\" font-weight=\"bold\">3,0 cm</text><circle cx=\"138.0\" cy=\"216.0\" r=\"6\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><rect x=\"123.7\" y=\"225.0\" width=\"28.6\" height=\"21.0\" rx=\"3\" fill=\"#fff\"/><text x=\"138.0\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">K₁</text><circle cx=\"255.3\" cy=\"216.0\" r=\"6\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2.2\"/><rect x=\"241.0\" y=\"225.0\" width=\"28.6\" height=\"21.0\" rx=\"3\" fill=\"#fff\"/><text x=\"255.3\" y=\"240.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">K₂</text><circle cx=\"138.0\" cy=\"128.0\" r=\"5.5\" fill=\"#c2410c\"/><rect x=\"145.0\" y=\"104.0\" width=\"19.9\" height=\"22.4\" rx=\"3\" fill=\"#fff\"/><text x=\"150.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"bold\">P</text></svg></span><p>Bestäm vågornas hastighet.</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet till K₂ med Pythagoras sats: \\(c^2=a^2+b^2\\)</p><div class=\"facit-matte\">\\[r_2=\\sqrt{3{,}0^2+4{,}0^2}=5{,}0\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Den andra nodlinjen: \\(\\Delta s=1{,}5\\lambda\\)</p><div class=\"facit-matte\">\\[\\Delta s=5{,}0-3{,}0=2{,}0\\ \\mathrm{cm}\\]</div><div class=\"facit-matte\">\\[\\lambda=\\frac{2{,}0}{1{,}5}\\approx1{,}333\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Vågens hastighet: \\(v=f\\lambda\\)</p><div class=\"facit-matte\">\\[v=6{,}0\\cdot1{,}333\\approx8{,}0\\ \\mathrm{cm/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vågornas hastighet är 8,0 cm/s.</p></div>",
   "familj": "Bestämma våglängd och frekvens",
   "formaga": [
@@ -73022,7 +73022,7 @@ window.BANK2 = [
   "typ": "jämför krafter på tre delar av en böjd ledare",
   "poang": "(0/2/0)",
   "t": "<p>Ledaren PQRS ligger i papprets plan i ett homogent magnetfält åt höger. Strömmen går från P till S. Delarna PQ och RS är lika långa. Vilket påstående om den magnetiska kraften stämmer?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"165\" viewBox=\"0 0 400 165\" role=\"img\" aria-label=\"U-formad ledare. Strömmen går ned längs PQ, åt höger längs QR och upp längs RS. Fältet är riktat åt höger.\"><title>U-formad ledare. Strömmen går ned längs PQ, åt höger längs QR och upp längs RS. Fältet är riktat åt höger.</title><rect x=\"14\" y=\"13\" width=\"370\" height=\"145\" fill=\"#edf5f8\" stroke=\"none\"/><line x1=\"28.00\" y1=\"31.00\" x2=\"359.00\" y2=\"31.00\" stroke=\"#226585\" stroke-width=\"1.8\"/><polygon points=\"369.00,31.00 359.00,35.60 359.00,26.40\" fill=\"#226585\"/><line x1=\"28.00\" y1=\"76.00\" x2=\"359.00\" y2=\"76.00\" stroke=\"#226585\" stroke-width=\"1.8\"/><polygon points=\"369.00,76.00 359.00,80.60 359.00,71.40\" fill=\"#226585\"/><line x1=\"28.00\" y1=\"144.00\" x2=\"359.00\" y2=\"144.00\" stroke=\"#226585\" stroke-width=\"1.8\"/><polygon points=\"369.00,144.00 359.00,148.60 359.00,139.40\" fill=\"#226585\"/><line x1=\"87.00\" y1=\"41.00\" x2=\"87.00\" y2=\"112.00\" stroke=\"#973d22\" stroke-width=\"4\"/><line x1=\"87.00\" y1=\"112.00\" x2=\"301.00\" y2=\"112.00\" stroke=\"#973d22\" stroke-width=\"4\"/><line x1=\"301.00\" y1=\"112.00\" x2=\"301.00\" y2=\"41.00\" stroke=\"#973d22\" stroke-width=\"4\"/><line x1=\"87.00\" y1=\"49.00\" x2=\"87.00\" y2=\"76.00\" stroke=\"#973d22\" stroke-width=\"4\"/><polygon points=\"87.00,88.00 81.48,76.00 92.52,76.00\" fill=\"#973d22\"/><line x1=\"168.00\" y1=\"112.00\" x2=\"195.00\" y2=\"112.00\" stroke=\"#973d22\" stroke-width=\"4\"/><polygon points=\"207.00,112.00 195.00,117.52 195.00,106.48\" fill=\"#973d22\"/><line x1=\"301.00\" y1=\"98.00\" x2=\"301.00\" y2=\"72.00\" stroke=\"#973d22\" stroke-width=\"4\"/><polygon points=\"301.00,60.00 306.52,72.00 295.48,72.00\" fill=\"#973d22\"/><text x=\"70\" y=\"50\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">P</text><text x=\"71\" y=\"129\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">Q</text><text x=\"318\" y=\"128\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">R</text><text x=\"318\" y=\"50\" text-anchor=\"middle\" fill=\"#172c39\" font-family=\"Arial, sans-serif\" font-size=\"17\">S</text><text x=\"348\" y=\"56\" text-anchor=\"middle\" fill=\"#226585\" font-family=\"Arial, sans-serif\" font-size=\"17\">B</text></svg></span>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med fältriktningen</p><p>QR ligger längs fältet och har kraften noll. För PQ och RS gäller \\(F=BI\\ell\\). Längderna är lika och strömmen är densamma.</p></li><li><p class=\"facit-rubrik\">Bestäm riktningarna</p><p>Ström nedåt i PQ ger kraft ut ur pappret. Ström uppåt i RS ger kraft in i pappret. De två krafterna tar ut varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften på PQ går ut ur pappret och kraften på RS in i pappret. Nettokraften är noll.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med fältriktningen</p><p>QR ligger längs fältet och har kraften noll. För PQ och RS gäller \\(F=BI\\ell\\). Längderna är lika och strömmen är densamma.</p></li><li><p class=\"facit-rubrik\">Bestäm riktningarna</p><p>Ström nedåt i PQ ger kraft ut ur pappret. Ström uppåt i RS ger kraft in i pappret. De två krafterna tar ut varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften på PQ går ut ur pappret och kraften på RS in i pappret. Kraftresultanten är noll.</p></div>",
   "familj": "Riktningen på kraften på en ledare",
   "familjNyckel": "magnetism__riktningsfragor_kraft_pa_ledare_i_magnetfalt",
   "formaga": [
