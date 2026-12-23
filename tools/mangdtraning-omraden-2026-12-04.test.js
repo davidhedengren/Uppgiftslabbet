@@ -148,8 +148,8 @@ test('Enheter i Kunskapsgymmets svarsinstruktioner har rätt skiftläge (2026-12
   const alla = [...MATO1, ...MATO2, ...MA2];
   const kg = alla.map((q) => q.kgInstruktion || '').join('\n');
   for (const fel of ['Svara i °c', 'Svara i °f', 'Svara i kwh', 'Svara i n/s', 'Svara i k/s']) assert.ok(!kg.includes(fel), fel);
-  assert.match(q2('3.528').kgInstruktion, /N\/s/);
-  assert.match(q2('3.529').kgInstruktion, /K\/s/);
+  assert.equal(q2('3.528').svarEnhet, 'N/s');
+  assert.equal(q2('3.529').svarEnhet, 'K/s');
 });
 
 test('Ma3c deriverbarhet: 3.1280–3.1287 och svaren stämmer', () => {

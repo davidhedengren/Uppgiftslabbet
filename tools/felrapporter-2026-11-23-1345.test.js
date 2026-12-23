@@ -29,7 +29,7 @@ test('Ma2 2.453: nollställena 70 ± √1300 kräver räknare',()=>{
 
 test('Ma4: perioder och argument utan gradintervall säger att svaret ska vara i grader',()=>{
  for(const id of ['1.608','1.619','1.622','1.660','2.657','2.684','2.702','2.558','4.482','4.483','4.484','1.585'])
-  assert.equal(hit(mato2,id).kgInstruktion,'Svara i grader.',id);
+  assert.ok(hit(mato2,id).kgInstruktion==='Svara i grader.'||[].concat(hit(mato2,id).svarEnhet)[0]==='°',id); // enheten står vid svarsrutan sedan 2026-12-23
  for(const id of ['1.610','1.611','2.691'])
   assert.equal(hit(mato2,id).kgInstruktion,'Ange perioden i grader.',id);
  assert.equal(hit(mato2,'1.608').rättSvar,360/5); // sin(5x) sedan 2026-12-22

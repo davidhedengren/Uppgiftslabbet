@@ -46,7 +46,7 @@ test('Handskrivna svarsrader stämmer med egen räkning',()=>{
  const f=x=>x**3-3*x;assert.equal(f(-1),2);assert.equal(f(1),-2);assert.match(q('3.231').s,/facit-svar.*\(-1,\s*2\).*\(1,\s*-2\).*facit-svar.*y=-3x/s);
  assert.match(svar(q('3.235').s),/\(0,\s*0\).*-a\^2.*2\\sqrt a/);
  // 2.282: f'(x)=3(x-1)(x-3) byter tecken + → − vid 1 och − → + vid 3.
- const d=x=>3*(x-1)*(x-3);assert.ok(d(0.9)>0&&d(1.1)<0&&d(2.9)<0&&d(3.1)>0);assert.match(svar(q('2.282').s),/maximipunkt.*x=1.*minimipunkt.*x=3/);
+ const d=x=>3*(x-1)*(x-3);assert.ok(d(0.9)>0&&d(1.1)<0&&d(2.9)<0&&d(3.1)>0);assert.match(svar(q('2.282').s),/maximipunkt.*x=1.*minimipunkt.*x=3/i);
  for(const id of ['1.451','1.491','2.29','2.121','2.422','2.423','2.231','3.237','1.212'])assert.ok(svar(q(id).s),id);
 });
 

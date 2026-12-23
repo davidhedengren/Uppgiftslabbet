@@ -2022,7 +2022,8 @@ test('exponentialfunktioner (2.401–2.547): steglistor, egna ledtrådar och avr
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
   assert.equal(bank.find(x => x.id === '2.453').kgInstruktion, 'Avrunda till tre decimaler.');
   const k547 = bank.find(x => x.id === '2.547');
-  assert.equal(k547.kgInstruktion, 'Svara i timmar med en decimal.');
+  assert.equal(k547.kgInstruktion, 'Avrunda till en decimal.');
+  assert.equal(k547.svarEnhet, 'h');
   assert.doesNotMatch(k547.s, /2\^\{1\/3\}/);
   assert.doesNotMatch(bank.find(x => x.id === '2.453').s, /sqrt\[4\]/);
 });
