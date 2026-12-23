@@ -695,10 +695,10 @@ def t214():
     a = part(p('Bestäm f = g + h för varje nod.'),
              [step('Lägg ihop g och h', 'P: 2 + 9 = 11. Q: 5 + 3 = 8. R: 4 + 5 = 9. T: 8 + 1 = 9.')],
              'P: 11, Q: 8, R: 9, T: 9.', 'Lägg ihop kostnaden hittills och uppskattningen kvar.', 1)
-    b = part(p('Vilken nod tar girig bäst först ut först? Välj ett alternativ.'),
+    b = part(p('Vilken nod tar girig bäst först ut härnäst? Välj ett alternativ.'),
              [step('Girig bäst först jämför bara h', 'Den väljer den nod som verkar ligga närmast målet. h är 9, 3, 5 och 1.')],
              'T.', 'Vilket av värdena g och h tittar girig bäst först på?', 1, alts('T', 'Girig bäst först jämför bara h, och T har lägst h = 1.'))
-    c = part(p('Vilken nod tar A* ut först? Välj ett alternativ.'),
+    c = part(p('Vilken nod tar A* ut härnäst? Välj ett alternativ.'),
              [step('A* jämför f = g + h', 'P: 2 + 9 = 11. Q: 5 + 3 = 8. R: 4 + 5 = 9. T: 8 + 1 = 9.'),
               step('Lägst f vinner', 'Q har lägst f = 8. T ligger närmast målet men har redan kostat mycket, g = 8.')],
              'Q.', 'Räkna ut g + h för varje nod.', 2, alts('Q', 'A* jämför f = g + h, och Q har lägst f = 8.'))

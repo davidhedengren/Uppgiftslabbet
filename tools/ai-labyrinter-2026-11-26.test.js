@@ -52,7 +52,7 @@ function förväntat(u,d,L){const F=frågetext(d);let m;
  const fv=X=>billigast(L,L.M[X])+man(L.M[X],L.g),hv=X=>man(L.M[X],L.g),lägst=(xs,v)=>{const s=[...xs].sort((x,y)=>v(x)-v(y));a.notEqual(v(s[0]),v(s[1]),u.id+' oavgjort');return 'Rutan '+s[0];};
  if((m=F.match(/^Vilken av rutorna ([A-Z]) och ([A-Z]) har lägst f\(n\)\?$/)))return lägst([m[1],m[2]],fv);
  if(/^Vilken av rutorna tar girig bäst först ut (härnäst|först)\?$/.test(F))return lägst(Object.keys(L.M),hv);
- if(/^Vilken av rutorna tar A\* ut först\?$/.test(F))return lägst(Object.keys(L.M),fv);
+ if(/^Vilken av rutorna tar A\* ut (först|härnäst)\?$/.test(F))return lägst(Object.keys(L.M),fv);
  if(/^Hur mycket lägre blir vägkostnaden med A/.test(F))return vägkost(L,girig(L).väg)-billigast(L);
  if(/^Hur många extra steg går A/.test(F))return astar(L).path.length-girig(L).väg.length;
  if(/^Vad kostar den billigaste vägen/.test(F))return billigast(L);
@@ -68,8 +68,8 @@ function förväntat(u,d,L){const F=frågetext(d);let m;
  if(/^Vad kostar vägen som A\* hittar\?$/.test(F))return billigast(L);
  if(/^Vad kostar vägen som BFS hittar\?$/.test(F))return vägkost(L,bfs(L));
  if(/^Ange den billigaste vägen\.$/.test(F)){const v=d.rättSvar.split(', ').map(cell);giltig(L,v);a.equal(vägkost(L,v),billigast(L));return d.rättSvar;}
- if(/^Vilken granne till start tar girig bäst först ut först\?$/.test(F))return nm(girig(L).ut[1]);
- if(/^Vilken granne till start tar A\* ut först\?$/.test(F))return astar(L).ut[1];
+ if(/^Vilken granne till start tar girig bäst först ut härnäst\?$/.test(F))return nm(girig(L).ut[1]);
+ if(/^Vilken granne till start tar A\* ut härnäst\?$/.test(F))return astar(L).ut[1];
  if(/^Vilken av grannarna till start har lägst f\(n\)\?$/.test(F))return astar(L).ut[1];
  if((m=F.match(/^Vilket f\(n\)-värde har ([A-Z]\d+)\?$/))){const v=cell(m[1]);a.ok(nb(L,L.s).some(x=>eqc(x,v)));return kost(L,v)+man(v,L.g);}
  if(/^Ange i vilken ordning rutorna tas ut ur öppna listan\.$/.test(F))return astar(L).ut.join(', ');
@@ -127,7 +127,7 @@ test('enklare uppgifter 2.153–2.188: g(n), h(n) och f(n) i flera rutor, E och 
   const bokst=new Set(u.spelDelar.map(d=>(värdefråga(d)||[])[2]).filter(Boolean));
   if(FLERA_A.includes(id))a.ok(bokst.size>=2||/lägst f\(n\)/.test(u.t),id+' flera rutor');
   // Där g(n) behövs (A*) går vägen till rutan utan omväg: g(n) = Manhattanavståndet från start.
-  if(!FLERA_G.includes(id) || /Vilken av rutorna tar A\* ut först/.test(u.t))for(const X of Object.values(L.M))a.equal(billigast(L,X),man(L.s,X),id+' omväg till '+nm(X));
+  if(!FLERA_G.includes(id) || /Vilken av rutorna tar A\* ut (först|härnäst)/.test(u.t))for(const X of Object.values(L.M))a.equal(billigast(L,X),man(L.s,X),id+' omväg till '+nm(X));
   const t=ren(u.t);a.ok(!texter.has(t),id+' samma text som en annan uppgift');texter.add(t);}
  const mallar=FLERA.map(id=>q(id).spelDelar.map(d=>ren(d.fraga).replace(/[A-Z](?=[.?)]| och)/g,'#').slice(0,16)).join('|'));a.ok(new Set(mallar).size>=5,'varierade frågor');
  a.ok(FLERA_G.every(id=>/girig bäst först/.test(q(id).t)));});

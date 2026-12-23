@@ -118,6 +118,13 @@ i kapitlet håller sig under 240 tecken (`ai-speltrad-kortare-2026-12-01`).
 - 4.81: ”Ett mejl har 3 länkar och 2 ”gratis”” blir ”Ett mejl har 3 länkar, och ordet ”gratis” står 2 gånger”, också
   i `tools/ai_ml_modeller.py`.
 
+## Omgång 9: ”tar girig bäst först ut först” (klar)
+
+- Det dubbla ”först” i ”Vilken av rutorna tar girig bäst först ut först?” lät klumpigt. I 2.14, 2.27 och de jämna
+  2.174–2.188 frågar båda delarna nu med ”härnäst” (”… tar girig bäst först ut härnäst?”, ”… tar A* ut härnäst?”), som
+  2.173–2.187 redan gjorde. `tools/sprak/ai_girig_harnast_2026-12-23.py`; de gamla byggskripten och
+  `ai-labyrinter-2026-11-26.test.js` är uppdaterade. Övriga frågemallar i A*-områdena lästes utan anmärkning.
+
 ## Lägestabell
 
 | Område | Läst | Åtgärdat | Kvar |
