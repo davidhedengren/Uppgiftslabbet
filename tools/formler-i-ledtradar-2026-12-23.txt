@@ -1,0 +1,13 @@
+# fy1
+6.449 | (\(r+2\)) cm | \((r+2)\) cm
+# mato1
+1.1164 | (\(x-r\)) | \((x-r)\)
+1.1205 | uttryckt i a. | uttryckt i \(a\).
+1.1206 | ersätter det med \(t\)? | ersätter det med \(u\)?
+1.1207 | (\(x-2\)) | \((x-2)\)
+1.1212 | \[f(1)=1,\quad f(4)=16\] | \[1^2=1,\quad 4^2=16\]
+1.1265 | (\(n-1\)) och (\(n+1\)) | \((n-1)\) och \((n+1)\)
+1.1623 | faktorn (\(x-a\)) | faktorn \((x-a)\)
+1.1623 | med (\(x-a\)) | med \((x-a)\)
+1.1674 | faktorn (\(x-1\)) | faktorn \((x-1)\)
+1.1681 | med (\(x+4\)) | med \((x+4)\)

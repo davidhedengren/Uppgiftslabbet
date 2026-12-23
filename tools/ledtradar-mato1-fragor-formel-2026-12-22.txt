@@ -5793,7 +5793,7 @@
 ? Vilken funktion har derivatan \(12+0{,}5t^2\)? Vilken enhet får resultatet?
 
 ## 3.541
-? Vilka hastigheter har roboten där grafen byter riktning? Vilka figurer bildar området under den?
+? Vilka hastigheter har bilen där grafen byter riktning? Vilka figurer bildar området under den?
 
 ## 3.542
 ? Vad betyder arean under flödesgrafen? Vilka figurer kan du dela in den i?
@@ -7976,7 +7976,7 @@
 ? Vad blir vänsterledet när du prövar \(x=1\)? Vilken faktor får du då?
 
 ## 1.1206
-? Vilket uttryck finns på två ställen? Vad blir ekvationen om du ersätter det med \(t\)?
+? Vilket uttryck finns på två ställen? Vad blir ekvationen om du ersätter det med \(u\)?
 
 ## 1.06
 ? Vad kan du bryta ut ur båda termerna? Hur faktoriserar du sedan parentesen?
