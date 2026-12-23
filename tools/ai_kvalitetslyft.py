@@ -428,6 +428,12 @@ FACIT.update({
 '0.48b': ('Räkna möjligheterna', 'Tabellen har 8 rader och 5 kolumner'),
 })
 
+# Egna ledtrådar per delkort (fas 4, 2026-12-23): se tools/ai_egna_ledtradar.py.
+from ai_egna_ledtradar import LEDTRADAR  # noqa: E402
+assert not set(LEDTRADAR) & set(TIPS), set(LEDTRADAR) & set(TIPS)
+TIPS.update(LEDTRADAR)
+
+
 def svarsenheter(u):
     """Delkortets egna enheter går före huvuduppgiftens i expandGameTask."""
     for i, d in enumerate(u['spelDelar']):

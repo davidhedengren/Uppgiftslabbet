@@ -11,6 +11,26 @@ av banken behåller dem: `ai_kvalitetslyft.granska` läser tabellen, och byggked
 uppgiftens egna noder, rutor och tal och pekar mot nästa steg utan att ge svaret. Notationen följer AI-reglerna:
 f(n), g(n) och h(n), g(P) för en bestämd nod.
 
+## Hjälpmedel
+
+Labyrinternas start, mål, utmärkta rutor, kostnader och kortaste vägar läses ur SVG-figurerna med ett hjälpskript i
+sessionens arbetsmapp. Faktan används bara som underlag. Varje ledtråd är skriven för hand och kontrollerad mot kartan,
+till exempel vilken vägg som tvingar fram en omväg och i vilken riktning målet ligger.
+
+Kontroller i varje runda:
+- Bara ledtrådar ändras. Allt annat i banken är oförändrat, och en ny ombyggnad ger samma bank.
+- AI-testerna har inga nya fel, och validatorn är oförändrad.
+- Kunskapsgymmet visar alla berörda kort utan fel, och några kort skärmbildas på mobil.
+- `tools/ai-egna-ledtradar-2026-12-23.test.js` kontrollerar att tabellens ledtrådar står i delkorten och att inget delkort i ett
+  klart område delar ledtråd med ett annat.
+
+## Runda 1: `astar_varden` (2026-12-23)
+
+265 delkort i 83 uppgifter. Ledtrådarna säger vilken vägg eller dyr ruta som styr vägen till P, i vilken riktning målet ligger
+(utan antalet steg) och vad som jämförs när girig bäst först och A* väljer ruta. Uppgiftens sammanhang, som lagerroboten,
+musen och lastkajen, står med där det hjälper. Inget delkort i området delar längre ledtråd. I hela AI-banken delar
+fortfarande 528 delkort ledtråd.
+
 ## Läge
 
-Nästa: kapitel 2, `astar_varden`.
+Nästa: `alfa_beta` och `dfs`.
