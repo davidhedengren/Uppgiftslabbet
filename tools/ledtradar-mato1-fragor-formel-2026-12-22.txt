@@ -1083,7 +1083,7 @@
 ? Hur mycket ändras \(y\) när \(x\) går från 0 till 4? Är ändringen positiv eller negativ?
 
 ## 1.864
-? Hur mycket vatten finns i behållaren efter 2 minuter och efter 6 minuter?
+? Hur mycket vatten finns i badtunnan efter 2 minuter och efter 6 minuter?
 
 ## 1.982
 ? Vilka två punkter ligger sekanten på? Vilka två punkter kan du läsa av på tangenten?
@@ -2785,7 +2785,7 @@
 ? Hur hög är rektangeln när bredden är \(x\)? Vad blir arean?
 
 ## 3.38
-? Hur får du intäkten av antalet sålda enheter och priset? För vilket \(x\) är den störst?
+? Hur får du intäkten av antalet sålda termosar och priset? För vilket \(x\) är den störst?
 
 ## 3.68
 ? Vilken funktion beskriver skillnaden? Vad är den där derivatan är noll och i ändpunkterna?
@@ -3233,7 +3233,7 @@
 ## 3.1273
 ? Hur skriver du vinsten som en funktion av \(x\)? Hur påverkar skatten den?
 ?a Hur får du intäkten av priset och antalet? Hur får du sedan vinsten?
-?b Hur många enheter väljer företaget, uttryckt i \(t\)? Hur stor blir statens intäkt då?
+?b Hur många ryggsäckar väljer företaget, uttryckt i \(t\)? Hur stor blir statens intäkt då?
 
 ## 3.1435
 ? I vilka två punkter går tangenten genom rutnätets hörn? Vilken lutning får du?
@@ -3844,7 +3844,7 @@
 ? Vad är \(2^1\) och \(2^3\)? Vad ska skillnaden delas med?
 
 ## 2.821
-? Hur stor är populationen när \(t=0\) och \(t=10\)? Hur litet intervall kring \(t=5\) kan du välja för den momentana hastigheten?
+? Hur många storkar finns det när \(t=0\) och \(t=10\)? Hur litet intervall kring \(t=5\) kan du välja för den momentana hastigheten?
 
 ## 2.822
 ? Vad är \(f(1)\) och \(f(3)\)? Vad ska skillnaden delas med?
@@ -5725,7 +5725,7 @@
 ? Vilken funktion har varje term i hastigheten som derivata? Vilka gränser gäller?
 
 ## 3.433
-? Vilken faktor behövs framför \(e^{0{,}15t}\) när du går baklänges? Behövs startpopulationen?
+? Vilken faktor behövs framför \(e^{0{,}15t}\) när du går baklänges? Behöver du veta antalet från början?
 
 ## 3.434
 ? Vid vilka tidpunkter är hastigheten noll? Vilket tecken har den i varje intervall?
@@ -5829,7 +5829,7 @@
 ? Vilken funktion har derivatan \(2t+25\)? Vilken är den undre gränsen?
 
 ## 3.596
-? Hur mycket ökar populationen på 4 år? Hur stor var den från början?
+? Hur mycket ökar älgstammen på 4 år? Hur stor var den från början?
 
 ## 3.597
 ? Vad betyder arean under grafen? Vilken funktion har derivatan \(18-0{,}6t\)?

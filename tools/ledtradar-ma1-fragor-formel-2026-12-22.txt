@@ -3263,7 +3263,7 @@
 ? Hur länge räcker 120 liter om det rinner ut 8 liter per minut?
 
 ## 2.319
-? När är behållaren tom? Ska den tidpunkten räknas med?
+? När är tanken tom? Ska den tidpunkten räknas med?
 
 ## 2.507
 ? Vad är \(f(0)\) och \(f(4)\)? Vilket är störst?
@@ -4142,7 +4142,7 @@
 ? Hur skriver du \(x\) med hjälp av 18? Hur skriver du det med hjälp av 30?
 
 ## 3.175
-? Vad kostar en vara på 100 kr efter rabatten? Hur stor del av det priset måste läggas till?
+? Vad kostar en jacka på 100 kr efter rabatten? Hur stor del av det priset måste läggas till?
 
 ## 3.195
 ? Hur många procent av det gamla priset är 4 800 kr? Hur mycket är då 10 %?
@@ -5022,7 +5022,7 @@
 
 ## 5.136
 ? Vad är \(0{,}90\) gånger sig självt tre gånger? Vad händer i alla andra fall?
-?a Hur många komponenter måste fungera samtidigt?
+?a Hur många motorer måste fungera samtidigt?
 ?b Vad är sannolikheten att alla fungerar? Hur mycket fattas till 1?
 
 ## 5.137
@@ -5319,7 +5319,7 @@
 ? Hur mycket är kvar till 1 när du har räknat bort 0,96?
 
 ## 5.146
-? Vad är sannolikheten att alla fyra starter lyckas?
+? Vad är sannolikheten att alla fyra försök lyckas?
 
 ## 5.147
 ? Vad är sannolikheten att ingen av två är defekt? Vad är den för \(n\) detaljer?

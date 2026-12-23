@@ -1001,7 +1001,7 @@
 ## 3.214
 ? Vilken figur bildar området under hastighetsgrafen? Vad betyder dess area?
 ## 3.221
-? Hur många detaljer hinner maskinen göra under en mycket kort stund? Vad ger summan av alla dem?
+? Hur många muggar hinner fabriken göra under en mycket kort stund? Vad ger summan av alla dem?
 ## 3.225
 ? Hur räknar du ut ett medelvärde av ett flöde? Går modellen genom hela perioder under 6 minuter?
 ## 3.230

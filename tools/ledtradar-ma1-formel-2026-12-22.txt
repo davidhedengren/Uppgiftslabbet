@@ -157,7 +157,7 @@
 ## 2.309
 ? Vilka värden har funktionen i intervallets ändpunkter? Finns det värden däremellan som hoppas över?
 ## 2.318
-? Kan tiden vara negativ? När är behållaren tom?
+? Kan tiden vara negativ? När är tunnan tom?
 ## 2.320
 ? Vilket tal visar hur mycket funktionen ändras när \(x\) ökar med 1?
 ## 2.323

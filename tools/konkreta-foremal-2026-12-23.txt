@@ -1,0 +1,223 @@
+# ma1
+0.154 | En behållare är \(\frac23\) full. Efter att 12 liter fyllts på är den \(\frac56\) full. | En regntunna är \(\frac23\) full. När man har fyllt på 12 liter är den \(\frac56\) full.
+0.154 | behållaren | regntunnan
+0.522 | En maskin ska gå totalt 2,5 dygn. | En 3D-skrivare behöver totalt 2,5 dygn för ett jobb.
+0.589 | En maskin transporterar material med hastigheten | Ett transportband flyttar grus med hastigheten
+0.589 | En annan maskin går dubbelt så fort men arbetar hälften så många minuter. Avgör om den alltid transporterar materialet lika långt och förklara vilka antaganden slutsatsen kräver. | Ett annat band går dubbelt så fort men är igång hälften så många minuter. Flyttar det alltid gruset lika långt? Förklara vilka antaganden slutsatsen kräver.
+0.589 | Jämför med den andra maskinen | Jämför med det andra bandet
+0.589 | Varje maskin måste hålla samma hastighet hela tiden. Om maskinerna startar, | Varje band måste hålla samma hastighet hela tiden. Om banden startar,
+0.589 | Maskinerna förflyttar materialet lika långt | Banden flyttar gruset lika långt
+0.628 | En behållare rymmer | En droppflaska rymmer
+0.628 | behållaren | droppflaskan
+0.743 | En vara kostar 49,90 kr. Ungefär vad kostar 38 st? | En mugg kostar 49,90 kr. Ungefär vad kostar 38 muggar?
+0.743 | 38 st blir 40 st | 38 muggar blir 40 muggar
+0.773 | En vara kostar 37,50 kr för 1,5 kg. Priset är direkt proportionellt mot massan. | Äpplen säljs i lösvikt. Priset är direkt proportionellt mot massan, och 1,5 kg kostar 37,50 kr.
+1.473 | En vara säljs | En jacka säljs
+1.981 | En behållare innehåller 12 liter vatten. | En balja innehåller 12 liter vatten.
+1.981 | Behållaren ska | Baljan ska
+2.36 | En population beskrivs av | Antalet rådjur i ett skogsområde beskrivs av
+2.166 | En behållare innehåller 84 liter efter 3 minuter | En regntunna töms på vatten. Den innehåller 84 liter efter 3 minuter
+2.166 | behållaren | tunnan
+2.166 | Behållaren | Tunnan
+2.249 | En population är 500 individer vid start och 720 individer två år senare. | Antalet vildsvin i ett område är 500 vid start och 720 två år senare.
+2.259 | En behållare innehåller 72 liter från början | En badtunna innehåller 72 liter vatten från början
+2.271 | En behållare innehåller \(f(t)=120-15t\) liter vatten | En tank som töms innehåller \(f(t)=120-15t\) liter vatten
+2.271 | i behållaren | i tanken
+2.317 | En behållare med | En barnpool med
+2.317 | behållaren | poolen
+2.318 | En behållare med | En regntunna med
+2.318 | till tom behållare | till tom tunna
+2.318 | behållaren | tunnan
+2.318 | Behållaren | Tunnan
+2.319 | En behållare med 96 liter vatten töms med | Vattentanken i en husbil innehåller 96 liter och töms med
+2.319 | den tomma behållaren | den tomma tanken
+2.319 | behållaren | tanken
+2.319 | Behållaren | Tanken
+2.373 | En population är 500 när \(t=0\) och 550 när \(t=1\). Anta exponentiell utveckling. | Antalet bävrar i en älvdal är 500 när \(t=0\) och 550 när \(t=1\). Anta att antalet växer exponentiellt.
+2.372 | En maskin är värd | En husvagn är värd
+2.522 | En population beskrivs av | Antalet invånare i en by beskrivs av
+2.522 | Hur stor är populationen när | Hur många invånare har byn när
+2.522 | startvärdet, populationen från början | startvärdet, antalet invånare från början
+3.165 | En maskin är värd | En motorbåt är värd
+3.165 | maskinens | motorbåtens
+3.492 | En maskin värd 64 000 kr minskar i värde med 25 % per år. | En fyrhjuling är värd 64 000 kr. Värdet minskar med 25 % per år.
+3.492 | Vad är maskinen värd | Vad är den värd
+3.492 | maskinen | fyrhjulingen
+3.175 | En vara säljs | En vinterjacka säljs
+3.175 | varan | jackan
+3.175 | en vara på | en jacka på
+3.451 | En vara kostar | En verktygslåda kostar
+3.451 | varan | den
+3.57 | En behållare innehåller | En tank innehåller
+5.18 | Ett system har tre komponenter. Varje komponent | Ett inbrottslarm har tre sensorer. Varje sensor
+5.18 | minst en komponent | minst en sensor
+5.18 | tre komponenter | tre sensorer
+5.136 | Ett system består av tre komponenter. Varje komponent | Ett transportband drivs av tre motorer. Varje motor
+5.136 | Om någon komponent går sönder stannar systemet | Om någon motor går sönder stannar bandet
+5.136 | alla tre komponenterna | alla tre motorerna
+5.136 | Hur många komponenter | Hur många motorer
+5.136 | systemet | bandet
+5.136 | Systemet | Bandet
+5.146 | En maskin klarar en start med sannolikheten 0,80. Fyra starter antas oberoende. Bestäm sannolikheten att minst en start misslyckas. | En gammal moped startar med sannolikheten 0,80 vid varje försök. Försöken är oberoende. Hur stor är sannolikheten att minst ett av fyra startförsök misslyckas?
+5.146 | alla fyra starter lyckas | alla fyra försök lyckas
+5.146 | Minst en misslyckas | Minst ett misslyckas
+5.165 | En maskin startar | En gräsklippare startar
+5.165 | att maskinen startar | att den startar
+5.268 | En produkt klarar | En cykelhjälm klarar
+5.268 | produkten | hjälmen
+6.26 | En maskin är värd | En gräsklippare är värd
+6.26 | maskinens | gräsklipparens
+6.86 | En population är 500 vid \(t=0\) och 605 vid \(t=2\). Anta en exponentiell modell med samma procentuella förändring varje tidsenhet. | Antalet harar på en ö är 500 vid \(t=0\) och 605 vid \(t=2\), där \(t\) är tiden i år. Anta att antalet ökar med lika många procent varje år.
+6.86 | Beräkna populationen vid \(t=5\). | Hur många harar finns det vid \(t=5\)?
+7.405 | detaljer | skruvar
+7.405 | Detaljer | Skruvar
+7.82 | En behållare innehåller 10 liter 20-procentig lösning. | En dunk innehåller 10 liter 20-procentig saltlösning.
+0.900 | En vara kostar | En smörgås kostar
+0.108 | En behållare är fylld till | En vattentank är fylld till
+0.108 | hela behållarens | hela tankens
+0.108 | behållarens | tankens
+0.108 | behållaren | tanken
+1.275 | fyra likadana varor | fyra likadana glas
+1.275 | Vad kostade en vara före | Vad kostade ett glas före
+1.275 | Låt en vara kosta | Låt ett glas kosta
+1.275 | Fyra varor kostar | Fyra glas kostar
+1.275 | priset för fyra varor | priset för fyra glas
+1.1004 | kostar en vara 391 kr | kostar en ryggsäck 391 kr
+1.1004 | varan | ryggsäcken
+2.763 | En behållare fylls med vatten i jämn takt. | Ett akvarium fylls med vatten i jämn takt.
+2.763 | i behållaren | i akvariet
+3.198 | År 2025 kostade en vara 312 kr. | År 2025 kostade ett par hörlurar 312 kr.
+3.198 | Vad kostade varan | Vad kostade hörlurarna
+3.646 | priset på en vara | priset på ett cykelställ för bilen
+3.646 | Vad kostar varan | Vad kostar cykelstället
+5.458 | Sannolikheten att en produkt är felaktig är 0,1. Fem produkter kontrolleras. | Sannolikheten att en lampa är trasig när den packas upp är 0,1. Fem lampor packas upp.
+5.458 | Hur stor är sannolikheten att minst en är felaktig? | Hur stor är sannolikheten att minst en är trasig?
+5.458 | Ingen felaktig: alla fem är hela | Ingen trasig: alla fem är hela
+5.458 | att en produkt är hel | att en lampa är hel
+6.07 | En behållare innehåller 240 liter och töms. | Ett badkar innehåller 240 liter vatten och töms.
+# matf1
+2.104 | En maskin är värd | En traktor är värd
+2.104 | Maskinens värde | Traktorns värde
+2.627 | En behållare innehåller | En öppen tunna innehåller
+2.627 | en ny behållare | en ny tunna
+2.627 | behållarna | tunnorna
+2.627 | varje behållare | varje tunna
+2.627 | den behållare som | den tunna som
+2.627 | behållaren | tunnan
+2.627 | Behållaren | Tunnan
+4.324 | En population beskrivs av \(P'=0{,}08P\) och \(P(0)=250\). | Antalet kajor i en stad beskrivs av \(P'=0{,}08P\) och \(P(0)=250\), där \(t\) är tiden i år.
+4.324 | Bestäm \(P(10)\). | Hur många kajor finns det efter 10 år?
+4.309 | En population följer | Antalet sälar i en skärgård följer
+4.523 | En population växer enligt den logistiska ekvationen | En ny fågelart har kommit till en ö. Antalet fåglar växer enligt den logistiska ekvationen
+4.526 | En population växer enligt | Toffeldjur odlas i en skål. Antalet växer enligt
+4.527 | En population växer logistiskt med bärförmågan 3 600 individer. Från början finns 400 individer, och då växer populationen med 20 individer per vecka. | Antalet möss på en ö växer logistiskt med bärförmågan 3 600 möss. Från början finns 400 möss, och då ökar antalet med 20 möss per vecka.
+4.527 | Hur många individer finns | Hur många möss finns
+4.527 | 2 520 individer | 2 520 möss
+4.661 | En population beskrivs av | Antalet rådjur i en nationalpark beskrivs av
+4.661 | Hur stor är populationen vid | Hur många rådjur finns det vid
+4.674 | En mängd avtar enligt | Mängden av ett läkemedel i kroppen avtar enligt
+# mato1
+2.76 | En population följer modellen | Antalet harar på en ö följer modellen
+2.76 | finns 1200 individer och | finns 1200 harar och
+2.76 | finns 2100 individer. | finns 2100 harar.
+2.76 | Bestäm den tidpunkt då populationens tillväxthastighet första gången är 250 individer per år. | När ökar antalet med 250 harar per år?
+2.240 | En population beskrivs av | Antalet vildsvin i ett län beskrivs av
+2.240 | När ökar populationen med 300 individer per år? | När ökar antalet med 300 vildsvin per år?
+2.820 | En population växer så att tillväxthastigheten hela tiden är 4 % av populationens storlek per år. Från början finns 500 individer. | Antalet havsörnar i ett land växer så att tillväxthastigheten hela tiden är 4 % av antalet per år. Från början finns 500 örnar.
+2.820 | Hur snabbt växer populationen när den har 2 000 individer? | Hur snabbt växer antalet när det finns 2 000 örnar?
+2.820 | Efter hur många år har populationen 2 000 individer? | Efter hur många år finns det 2 000 örnar?
+2.821 | En population växer enligt | Antalet storkar i ett land växer enligt
+2.821 | Hur stor är populationen när | Hur många storkar finns det när
+2.733 | En population växer enligt modellen | Antalet bävrar i en kommun växer enligt modellen
+3.330 | En population växer med förändringshastigheten | Antalet myror i en ny koloni växer med hastigheten
+3.330 | individer per vecka | myror per vecka
+3.330 | Hur mycket ökar populationen under | Hur mycket ökar antalet under
+3.330 | 88 individer | 88 myror
+3.433 | En population ökar med hastigheten | Antalet vildsvin i ett område ökar med hastigheten
+3.433 | Behövs startpopulationen? | Behöver du veta antalet från början?
+3.596 | En population består från början av 500 individer | En älgstam består från början av 500 djur
+3.596 | individer/år | djur/år
+3.596 | populationen | älgstammen
+3.197 | En population består av | En fiskstam består av
+3.197 | tusen individer | tusen fiskar
+3.564 | En population modelleras under tio år av | Antalet sjöfåglar vid en sjö modelleras under tio år av
+3.564 | Bestäm populationens största och minsta värde enligt modellen. | Bestäm det största och det minsta antalet fåglar enligt modellen.
+3.564 | 660 individer | 660 fåglar
+3.564 | 500 individer | 500 fåglar
+3.656 | En modell för antalet individer i en population är | En modell för antalet rådjur i ett landskap är
+2.1329 | En population har 2400 djur | En vildrenstam har 2400 djur
+2.1329 | populationens storlek | stammens storlek
+2.1408 | En population växer med 6 % per år | Antalet gäss i ett område växer med 6 % per år
+2.1408 | ökar populationen med 900 individer per år | ökar antalet med 900 gäss per år
+2.1408 | individer | gäss
+3.595 | En maskin producerar detaljer | En maskin tillverkar skruvar
+3.595 | Hur många detaljer produceras | Hur många skruvar tillverkas
+3.595 | detaljer | skruvar
+3.495 | En maskin producerar med hastigheten | En maskin fyller burkar med hastigheten
+3.495 | Hur många enheter produceras? | Hur många burkar fylls?
+3.495 | enheter | burkar
+3.136 | En fabrik producerar med hastigheten | Ett bageri bakar bullar med hastigheten
+3.136 | Hur många enheter produceras? | Hur många bullar bakas?
+3.136 | enheter | bullar
+3.168 | En fabrik producerar enligt \(p(t)=200e^t\) enheter per dag. Hur många enheter produceras | En fabrik börjar tillverka en ny leksak och gör \(p(t)=200e^t\) leksaker per dag. Hur många leksaker tillverkas
+3.168 | enheter | leksaker
+3.600 | Ett ämne tillförs med hastigheten | Ett läkemedel ges som dropp med hastigheten
+3.600 | Hur mycket av ämnet tillförs från | Hur många milligram får patienten från
+4.173 | En maskin producerar 5000 detaljer första året. | En oljekälla ger 5000 ton olja första året.
+4.173 | Hur många detaljer produceras totalt | Hur många ton olja ger den totalt
+4.173 | detaljer | ton
+4.234 | En maskin producerar 800 detaljer första veckan. Produktionen ökar med 5 % per vecka. Hur många detaljer produceras totalt | Ett nytt bageri bakar 800 bröd första veckan. Antalet ökar med 5 % per vecka. Hur många bröd bakas totalt
+4.234 | detaljer | bröd
+4.235 | En maskin producerar 100 detaljer under den första timmen. Därefter producerar den 12 % färre detaljer för varje ny timme enligt en modell. Hur många detaljer producerar modellen totalt | Vera packar 100 paket under den första timmen. Hon blir trött och packar 12 % färre paket för varje ny timme. Hur många paket packar hon totalt
+4.235 | detaljer | paket
+4.222 | Ett företag tillverkar \(x\) enheter av en produkt och \(y\) enheter av en annan. | En konditor gör \(x\) kg praliner och \(y\) kg kola.
+4.259 | En fabrik tillverkar \(x\) ton av en vara och \(y\) ton av en annan varje vecka. | En kvarn maler \(x\) ton vetemjöl och \(y\) ton rågmjöl varje vecka.
+3.38 | enheter av en vara per vecka. Priset per enhet | termosar per vecka. Priset per termos
+3.38 | enheter | termosar
+3.444 | enheter av en vara | cyklar
+3.444 | enheter | cyklar
+3.1245 | Ett företag säljer sin produkt för | Ett företag säljer gödsel för
+3.1273 | enheter av en vara per vecka | ryggsäckar per vecka
+3.1273 | enheter | ryggsäckar
+3.1273 | Priset per enhet | Priset per ryggsäck
+3.1273 | per såld enhet | per såld ryggsäck
+3.1273 | kronor per enhet | kronor per ryggsäck
+3.1273 | kr per enhet | kr per ryggsäck
+3.1528 | Ett företag säljer \(x\) enheter per dag | En pizzeria säljer \(x\) pizzor per dag
+3.1528 | kr per enhet | kr per pizza
+3.1528 | Fabriken kan tillverka högst 60 enheter per dag. | Köket hinner baka högst 60 pizzor per dag.
+3.1340 | \(x\) enheter | \(x\) tält
+3.1487 | \(x\) enheter | \(x\) lampor
+3.1487 | 100 enheter | 100 lampor
+1.1156 | exemplar av en produkt | exemplar av ett sällskapsspel
+2.1388 | En mängd minskar med 5 % per år. Från början är mängden 100 g. | Mängden av ett radioaktivt ämne minskar med 5 % per år. Från början är den 100 g.
+1.864 | En behållare fylls med vatten. Figuren visar hur mycket vatten det finns i behållaren. | En badtunna fylls med vatten. Figuren visar hur mycket vatten det finns i den.
+1.864 | i behållaren | i badtunnan
+5.12 | En behållare innehåller från början 20 liter. Vatten strömmar in med \(4+2t\) l/min och ut med 1 l/min. | En regntunna innehåller 20 liter vatten från början. Vid ett skyfall rinner vatten in med \(4+2t\) l/min, och genom en kran rinner 1 l/min ut.
+5.12 | Behållare med | Regntunna med
+3.378 | Vinsten i tusentals kronor för en produkt modelleras av | Ett företag säljer solstolar. Vinsten i tusentals kronor modelleras av
+3.378 | sålda produkter | sålda solstolar
+3.452 | enheter av en vara | båtar
+3.453 | Vinsten från en produkt modelleras av | Ett företag säljer hängmattor. Vinsten i kronor modelleras av
+3.453 | sålda enheter | sålda hängmattor
+4.934 | enheter av en vara | mobilskal
+4.934 | enheter | mobilskal
+2.1233 | Efterfrågan på en vara är | Efterfrågan på en vattenflaska är
+# mato2
+2.489 | En population modelleras av | Antalet vildkaniner på en ö modelleras av
+2.489 | Populationen växer med cirka 544 individer per år. | Antalet växer med cirka 544 kaniner per år.
+3.106 | En behållare fylls med en hastighet | En badtunna fylls med hastigheten
+3.106 | Behållaren innehåller från början 50 liter. | Badtunnan innehåller 50 liter från början.
+3.221 | En maskin producerar detaljer med hastigheten | En fabrik tillverkar muggar med hastigheten
+3.221 | Hur många detaljer producerar maskinen | Hur många muggar tillverkar fabriken
+3.221 | hinner maskinen göra | hinner fabriken göra
+3.221 | detaljer | muggar
+4.630 | En population förändras med hastigheten | Antalet råttor i en hamn förändras med hastigheten
+4.630 | individer per månad | råttor per månad
+4.630 | Hur mycket förändras populationen totalt | Hur mycket förändras antalet totalt
+4.630 | Populationen ökar med 300 individer. | Antalet ökar med 300 råttor.
+4.632 | En behållare fylls med flödet | En fiskdamm fylls med flödet
+4.632 | vatten lämnar behållaren med det konstanta flödet | vatten rinner ut med det konstanta flödet
+4.632 | Behållaren innehåller 120 liter från början. | Dammen innehåller 120 liter från början.
+3.202 | Vattenvolymen i en behållare ökar | Vattenvolymen i ett akvarium ökar
+3.498 | Flödet in i en behållare är | Flödet in i en badbalja är
