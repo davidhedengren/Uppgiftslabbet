@@ -834,7 +834,7 @@ test('Ma4 imaginara_tal: 4.686–4.696 talmängder, realdel/imaginärdel och pot
   assert.deepEqual([...q2('4.692').rättSvar], [4, 2]);
   assert.equal(q2('4.694').rättSvar, '27*i'); // (−3i)³ = −27·i³ = 27i
   assert.equal(q2('4.695').alternativ.find((a) => a.ratt).txt, 'Punkten D'); // i^15 = i^3 = −i
-  assert.equal(q2('4.696').rättSvar, '-i');
+  assert.equal(q2('4.696').rättSvar, 'i'); // i^(−3) = 1/(−i) = i
 });
 
 test('Ma5 repetition_derivator: 3.371–3.380 räknas om med deriveringsreglerna', () => {
@@ -1375,7 +1375,7 @@ test('Ma4 trig_ekv_formler, andra omgången: 1.756–1.765 räknas om', () => {
   assert.deepEqual(svar('1.763'), los((x) => cos(2 * x) - 0.5));
   assert.ok(Math.abs(cos(60) + sin(30) - 1) < 1e-12);
   assert.ok(ratt('1.764')[0].startsWith('Ja'));
-  assert.deepEqual(svar('1.765'), los((x) => cos(x) ** 2 - sin(x) ** 2));
+  assert.deepEqual(svar('1.765'), los((x) => cos(x) ** 2 - sin(x) ** 2 - 0.5));
 });
 
 test('Ma4 forandringshastigheter, andra omgången: 3.554–3.563 räknas om', () => {

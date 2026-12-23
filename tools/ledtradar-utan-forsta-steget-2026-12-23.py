@@ -93,7 +93,7 @@ LED = {
     'mato2': {
         '1.19': r'Vilket samband gäller mellan sinus och cosinus för samma vinkel, och vilket tecken har cosinus här? Vad händer i b) och c) när vinkeln speglas i axlarna?',
         '1.125': r'Vilken vinkel får du om punkten speglas i \(y\)-axeln? Vilken av koordinaterna byter tecken då?',
-        '1.561': r'Hur hör tangens ihop med sinus och cosinus? Vad vet du om sinus och cosinus för \(45^\circ\)?',
+        '1.561': r'Hur hör tangens ihop med sinus och cosinus? Vad vet du om sinus och cosinus för \(60^\circ\)?',
         '1.566': r'Vilken vinkel i första kvadranten har samma cosinus fast med ombytt tecken? Vilket tecken har cosinus i andra kvadranten?',
         '1.202': r'Hur många värden kan \(\sin x\) ha när kvadraten är \(\frac34\)? I vilka kvadranter finns lösningarna?',
         '1.312': r'Hur kan \(-\sin x\) skrivas som sinus för en annan vinkel? När är två sinusvärden lika?',
