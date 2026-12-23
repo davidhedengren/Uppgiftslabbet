@@ -6358,7 +6358,7 @@
 ?b Hur många gånger fördubblas antalet från steg 1 till steg 6?
 
 ## 4.297
-? Vad är \(2^6\)? Vad ska \(2^6-1\) multipliceras och delas med?
+? Vilken kvot har talföljden? Vad är \(2^6\)?
 
 ## 4.298
 ? Hur många gånger multiplicerar du med kvoten från första till femte termen?

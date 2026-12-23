@@ -96,7 +96,7 @@ LED = {
         '1.561': r'Hur hör tangens ihop med sinus och cosinus? Vad vet du om sinus och cosinus för \(60^\circ\)?',
         '1.566': r'Vilken vinkel i första kvadranten har samma cosinus fast med ombytt tecken? Vilket tecken har cosinus i andra kvadranten?',
         '1.202': r'Hur många värden kan \(\sin x\) ha när kvadraten är \(\frac34\)? I vilka kvadranter finns lösningarna?',
-        '1.312': r'Hur kan \(-\sin x\) skrivas som sinus för en annan vinkel? När är två sinusvärden lika?',
+        '1.312': r'Hur kan \(3x\) och \(x\) skrivas med hjälp av \(2x\)? Vad blir kvar när de två additionsformlerna adderas?',
         '2.84': r'Hur långa blir lådans tre sidor när hörnen har klippts bort? Hur stort kan \(x\) vara?',
         '2.121': r'Hur mycket kortare blir varje sida när två hörn klipps bort? Vad blir då lådans tre mått?',
         '2.146': r'Vilken funktion får du om allt flyttas till samma led? Var har den sitt minsta värde, och hur stort är det?',

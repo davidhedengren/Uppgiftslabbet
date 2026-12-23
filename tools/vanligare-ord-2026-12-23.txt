@@ -1,0 +1,14 @@
+# fy1
+2.20 | Vilken av skalorna visar det större siffervärdet vid samma temperatur? | Vilken av skalorna visar det största talet vid samma temperatur?
+2.213 | Ska siffervärdet bli större eller mindre när en meter ersätts med millimeter? | Hur många millimeter går det på en meter? Blir talet större eller mindre?
+2.58 | Ska siffervärdet bli större eller mindre i den nya enheten? | Blir talet större eller mindre i den nya enheten?
+2.58 | Ska siffervärdet bli större eller mindre? | Blir talet större eller mindre?
+2.216 | Volymen anges per minut. Hur ändras siffervärdet när du i stället anger volymen per sekund? | Hur många kubikmeter är 12 liter? Hur många sekunder tar det för pumpen att flytta dem?
+2.62 | så att siffervärdet hamnar mellan 1 och 1000 | så att talet hamnar mellan 1 och 1000
+2.208 | Hur många meter tillryggaläggs på en timme, och hur många sekunder är det? | Hur många meter hinner cyklisten på en timme? Hur många sekunder är en timme?
+3.402 | Tillryggalagd sträcka</p> | Sträckan upp och sträckan ned</p>
+# matf1
+3.348 | så integralen ger tillryggalagd sträcka | så integralen ger hela sträckan
+# mato1
+3.965 | Den tillryggalagda sträckan är | Under 30 minuter cyklar Kim
+4.554 | Använd de tillryggalagda sträckorna i cosinussatsen</p> | Cosinussatsen med båtarnas sträckor 4 km och 6 km</p>

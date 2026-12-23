@@ -710,7 +710,7 @@
 ## 4.223
 ? Vilken formel ger summan av en geometrisk följd? Vilket av talen ska upphöjas till antalet termer?
 ## 4.224
-? Vilken formel ger summan av en geometrisk följd? Skulle du kunna kontrollera svaret genom att räkna ut termerna?
+? Vilken förändringsfaktor hör till en ökning med 8 %? Vad är den i summan?
 ## 4.241
 ? Vilken koordinat är sinus och vilken är cosinus? Var på enhetscirkeln är de lika stora?
 ## 4.242
