@@ -1270,13 +1270,360 @@ def u_dfs_ordning():
         ['procedur', 'resonemang'], omr='viktade_vagar')
 
 
+# ======================================================================================== Billigaste väg i grafer, nivå E (2026-12-23)
+
+def alla_vagar(g, a='S', b='M'):
+    ut = []
+
+    def rek(v):
+        if v[-1] == b:
+            ut.append((g.kostnad(v), v))
+            return
+        for m in g.grannar(v[-1]):
+            if m not in v:
+                rek(v + [m])
+    rek([a])
+    return sorted(ut)
+
+
+def billigast(g, vag, kost, a='S', b='M'):
+    v = alla_vagar(g, a, b)
+    assert v[0] == (kost, vag) and v[1][0] > kost, v[:3]
+
+
+def vag_kost(fraga, vag, kost, enhet, etikett, steg, led, niva='E', tn=2, papper=None):
+    x = vag_och_langd(fraga, vag, kost, enhet, steg, led, niva=niva, tn=tn, papper=papper)
+    x['d']['svarEtiketter'] = ['Vägen', f'{etikett} ({enhet})']
+    return x
+
+
+def kost_till(fraga, noder, varden, enhet, steg, led, niva='E', tn=2, papper=None):
+    n = len(noder)
+    d = {'fraga': p(fraga), 'ledtrad': p(led), 'alternativ': [], 'visaAlternativ': False, **bas(niva, tn),
+         'svarstyp': 'flera_delar', 'rättSvar': list(varden), 'tolerans': [0] * n, 'svarFormat': ['numeriskt'] * n,
+         'svarEnhet': [enhet] * n, 'svarEtiketter': [f'Till {x} ({enhet})' for x in noder], 'svarsstruktur': 'ordnad'}
+    svar = ', '.join(f'till {x} {v} {enhet}' for x, v in zip(noder, varden))
+    return dict(d=d, steg=steg, svar=svar[0].upper() + svar[1:] + '.', papper=papper or fraga)
+
+
+def graf_b(pos, kanter):
+    return Graf(pos, kanter, mal='M')
+
+
+P6 = {'S': (40, 140), 'A': (170, 50), 'B': (170, 230), 'C': (310, 60), 'D': (310, 220), 'M': (440, 140)}
+
+
+def u_vandring():
+    g = graf_b(P6, [('S', 'A', 25), ('S', 'B', 15), ('A', 'C', 20), ('B', 'D', 30), ('A', 'B', 12), ('C', 'M', 18),
+                    ('D', 'M', 10), ('C', 'D', 14)])
+    billigast(g, ['S', 'B', 'D', 'M'], 55)
+    g2 = graf_b(P6, [k for k in g.kanter if k[:2] != ('D', 'M')])
+    billigast(g2, ['S', 'A', 'C', 'M'], 63)
+    intro = figur(g, 'Vandringsleder') + p('Kartan visar vandringsleder mellan rastplatser. Talen är gångtiden i '
+                                            'minuter för varje led. Familjen Ek går från S till M.')
+    return uppgift('2.206', F_BILLIG, intro, [
+        tal('Hur lång tid tar vägen S → A → C → M?', 63,
+            [step('Lägg ihop ledernas tider', '25 + 20 + 18 = 63 minuter.')],
+            'Leta upp de tre lederna på kartan och lägg ihop deras tider.', tn=1, enhet='min'),
+        vag_kost('Vilken väg tar kortast tid, och hur lång tid tar den?', ['S', 'B', 'D', 'M'], 55, 'min', 'Tid',
+                 [step('Jämför vägarna', 'S → A → C → M tar 63 min, S → B → D → M tar 15 + 30 + 10 = 55 min och '
+                       'S → B → A → C → M tar 15 + 12 + 20 + 18 = 65 min.'),
+                  step('Den snabbaste', 'Vägar som går mellan A och B eller mellan C och D blir längre än 55 min. '
+                       'S → B → D → M är snabbast.')],
+                 'Räkna tiden för vägen över kartans övre del och för vägen över den nedre. Lönar det sig att byta '
+                 'sida på vägen?'),
+        vag_kost('Leden mellan D och M är avstängd. Vilken väg tar nu kortast tid, och hur lång tid tar den?',
+                 ['S', 'A', 'C', 'M'], 63, 'min', 'Tid',
+                 [step('Vägar utan D–M', 'Till M kommer man nu bara via C.'),
+                  step('Snabbast till C', 'S → A → C tar 45 min, S → B → A → C tar 47 min och S → B → D → C tar '
+                       '59 min.'),
+                  step('Hela vägen', 'S → A → C → M tar 45 + 18 = 63 min.')],
+                 'Utan leden D–M måste man gå in i M från C. Vilken väg till C är snabbast?', niva='C', tn=3),
+    ], 'Lägg ihop tiderna längs varje väg och jämför.', ['procedur'], omr='viktade_vagar')
+
+
+def u_elbil():
+    pos = {'S': (40, 140), 'A': (220, 40), 'B': (150, 230), 'C': (300, 180), 'M': (440, 120)}
+    g = graf_b(pos, [('S', 'A', 6), ('A', 'M', 9), ('S', 'B', 4), ('B', 'C', 3), ('C', 'M', 5), ('S', 'C', 9)])
+    billigast(g, ['S', 'B', 'C', 'M'], 12)
+    v = {1: ['S', 'A', 'M'], 2: ['S', 'B', 'C', 'M'], 3: ['S', 'C', 'M']}
+    assert [g.kostnad(v[i]) for i in (1, 2, 3)] == [15, 12, 14]
+    intro = figur(g, 'Vägar för en elbil') + p(
+        'Talen vid vägarna är hur många kWh en elbil förbrukar på varje sträcka. Tabellen visar tre vägar från S till '
+        'M.') + tabell(['Väg', 'Platser'], [[f'Väg {i}', ' → '.join(v[i])] for i in (1, 2, 3)])
+    return uppgift('2.207', F_BILLIG, intro, [
+        val('Vilken av de tre vägarna förbrukar minst energi?', [
+            alt('Väg 2', True, 'Väg 2 förbrukar 4 + 3 + 5 = 12 kWh, minst av de tre.'),
+            alt('Väg 1', False, 'Väg 1 förbrukar 6 + 9 = 15 kWh, mer än väg 2.'),
+            alt('Väg 3', False, 'Väg 3 förbrukar 9 + 5 = 14 kWh, mer än väg 2.'),
+            alt('Alla förbrukar lika mycket', False, 'Vägarna förbrukar 15, 12 och 14 kWh.')],
+            [step('Förbrukningen för varje väg', 'Väg 1: 6 + 9 = 15 kWh. Väg 2: 4 + 3 + 5 = 12 kWh. Väg 3: 9 + 5 = '
+                  '14 kWh.')],
+            'Lägg ihop talen längs varje väg i tabellen.', tn=1),
+        tal('Hur många kWh förbrukar bilen på den väg som förbrukar minst?', 12,
+            [step('Väg 2', '4 + 3 + 5 = 12 kWh.')],
+            'Det är summan för den väg du valde nyss.', tn=1, enhet='kWh'),
+        tal('Hur många kWh mindre förbrukar väg 2 än väg 1?', 3,
+            [step('Skillnaden', '15 − 12 = 3 kWh.')],
+            'Räkna ut förbrukningen för väg 1 och dra bort förbrukningen för väg 2.', tn=1, enhet='kWh'),
+    ], 'Summan längs en väg är vägens kostnad.', ['procedur'], omr='viktade_vagar')
+
+
+def u_routrar():
+    pos = {'S': (40, 140), 'A': (160, 50), 'C': (170, 220), 'B': (310, 40), 'D': (310, 200), 'M': (440, 120)}
+    g = graf_b(pos, [('S', 'A', 4), ('S', 'C', 10), ('A', 'B', 7), ('A', 'C', 3), ('B', 'M', 5), ('C', 'D', 2),
+                     ('D', 'M', 6), ('B', 'D', 4)])
+    billigast(g, ['S', 'A', 'C', 'D', 'M'], 15)
+    assert g.kostnad(['S', 'A', 'B', 'M']) == 16
+    intro = figur(g, 'Datornätverk') + p('Bilden visar routrar i ett datornätverk. Talen är fördröjningen i '
+                                         'millisekunder (ms) mellan två routrar. Ett meddelande skickas från S till M.')
+    return uppgift('2.208', F_BILLIG, intro, [
+        tal('Hur stor är fördröjningen längs S → A → B → M?', 16,
+            [step('Lägg ihop fördröjningarna', '4 + 7 + 5 = 16 ms.')],
+            'Följ vägen S → A → B → M och lägg ihop de tre talen.', tn=1, enhet='ms'),
+        tal('Hur stor är den minsta fördröjningen från S till M?', 15,
+            [step('Via C och D', 'S → A → C → D → M ger 4 + 3 + 2 + 6 = 15 ms.'),
+             step('Jämför', 'S → A → B → M ger 16 ms och S → C → D → M ger 10 + 2 + 6 = 18 ms. 15 ms är minst.')],
+            'En väg med fler routrar kan ändå gå fortare. Pröva vägen som går ned via C.', tn=2, enhet='ms'),
+        tal('Hur många routrar passerar meddelandet på den snabbaste vägen, utan S och M?', 3,
+            [step('Routrarna på vägen', 'S → A → C → D → M passerar A, C och D, alltså 3 routrar.')],
+            'Räkna bokstäverna mellan S och M på den snabbaste vägen.', tn=2),
+    ], 'Den snabbaste vägen är den med minst sammanlagd fördröjning, inte den med färst routrar.', ['procedur'],
+        omr='viktade_vagar')
+
+
+def u_broar():
+    pos = {'S': (40, 140), 'A': (240, 40), 'B': (140, 230), 'C': (270, 240), 'D': (380, 260), 'M': (450, 100)}
+    g = graf_b(pos, [('S', 'A', 30), ('S', 'B', 10), ('A', 'M', 25), ('B', 'C', 10), ('C', 'D', 10), ('D', 'M', 15),
+                     ('B', 'A', 40), ('C', 'M', 50)])
+    billigast(g, ['S', 'B', 'C', 'D', 'M'], 45)
+    assert [v for c, v in alla_vagar(g) if len(v) == 3] == [['S', 'A', 'M']]
+    intro = figur(g, 'Broar mellan öar') + p('Bilden visar öar i en skärgård och broarna mellan dem. Talen är '
+                                             'avgiften i kronor för att köra över bron. Lisa kör från ön S till ön M.')
+    return uppgift('2.209', F_BILLIG, intro, [
+        tal('Vad kostar den väg som har färst broar?', 55,
+            [step('Färst broar', 'S → A → M går över bara två broar.'),
+             step('Avgiften', '30 + 25 = 55 kr.')],
+            'Hitta en väg till M med bara två broar och lägg ihop avgifterna.', tn=1, enhet='kr'),
+        vag_kost('Vilken väg är billigast, och vad kostar den?', ['S', 'B', 'C', 'D', 'M'], 45, 'kr', 'Avgift',
+                 [step('Över de små öarna', 'S → B → C → D → M kostar 10 + 10 + 10 + 15 = 45 kr.'),
+                  step('Jämför', 'S → A → M kostar 55 kr och S → B → C → M kostar 70 kr. 45 kr är billigast.')],
+                 'Många billiga broar kan kosta mindre än få dyra. Pröva vägen längs de små öarna.'),
+        val('Är den billigaste vägen också vägen med färst broar?', [
+            alt('Nej, den billigaste vägen går över fyra broar', True,
+                'Den billigaste vägen S → B → C → D → M har fyra broar, men vägen med färst broar har två.'),
+            alt('Ja, de är alltid samma väg', False,
+                'Här kostar vägen med två broar 55 kr, men vägen med fyra broar bara 45 kr.'),
+            alt('Ja, eftersom varje bro kostar lika mycket', False, 'Broarna kostar olika mycket, från 10 till 50 kr.'),
+            alt('Nej, den billigaste vägen har tre broar', False, 'S → B → C → D → M har fyra broar.')],
+            [step('Jämför vägarna', 'Färst broar: S → A → M, 2 broar och 55 kr. Billigast: S → B → C → D → M, 4 '
+                  'broar och 45 kr.'),
+             step('Slutsats', 'När broarna kostar olika mycket behöver vägen med färst broar inte vara billigast.')],
+            'Jämför antalet broar och avgiften för de två vägarna du har hittat.', tn=2,
+            papper='Är den billigaste vägen också vägen med färst broar? Motivera.'),
+    ], 'Räkna avgiften för hela vägen, inte antalet broar.', ['procedur', 'resonemang'], omr='viktade_vagar')
+
+
+def u_skidspar():
+    g = graf_b(P6, [('S', 'A', 8), ('S', 'B', 5), ('A', 'C', 4), ('B', 'C', 9), ('B', 'D', 12), ('C', 'D', 3),
+                    ('C', 'M', 15), ('D', 'M', 6)])
+    billigast(g, ['S', 'A', 'C', 'D', 'M'], 21)
+    billigast(g, ['S', 'A', 'C'], 12, b='C')
+    intro = figur(g, 'Skidspår') + p('Kartan visar skidspår mellan stugor. Talen är hur många minuter det tar att åka '
+                                     'varje spår. Amir startar vid stugan S.')
+    return uppgift('2.210', F_BILLIG, intro, [
+        tal('Hur många minuter tar den snabbaste vägen från S till C?', 12,
+            [step('Två vägar till C', 'S → A → C tar 8 + 4 = 12 min och S → B → C tar 5 + 9 = 14 min.'),
+             step('Den snabbaste', '12 min via A.')],
+            'Det finns två vägar till C med två spår var. Jämför dem.', tn=1, enhet='min'),
+        vag_kost('Vilken väg från S till M är snabbast, och hur lång tid tar den?', ['S', 'A', 'C', 'D', 'M'], 21,
+                 'min', 'Tid',
+                 [step('Bygg vidare från C', 'Från C tar C → M 15 min, men C → D → M bara 3 + 6 = 9 min.'),
+                  step('Hela vägen', 'S → A → C → D → M tar 12 + 9 = 21 min.'),
+                  step('Jämför', 'S → B → D → M tar 5 + 12 + 6 = 23 min och S → A → C → M tar 27 min.')],
+                 'Använd den snabbaste vägen till C. Är det snabbare att åka C → M direkt eller via D?'),
+    ], 'Den snabbaste vägen till en stuga kan användas som en del av den snabbaste vägen längre fram.', ['procedur'],
+        omr='viktade_vagar')
+
+
+def u_dronare():
+    pos = {'S': (40, 150), 'A': (200, 40), 'B': (150, 250), 'C': (290, 170), 'M': (440, 110)}
+    g = graf_b(pos, [('S', 'A', 30), ('A', 'M', 35), ('S', 'B', 20), ('B', 'C', 15), ('C', 'M', 22), ('A', 'C', 10),
+                     ('S', 'C', 45)])
+    billigast(g, ['S', 'B', 'C', 'M'], 57)
+    intro = figur(g, 'Flygsträckor för en drönare') + p(
+        'En drönare ska leverera ett paket från S till M. Talen är hur många procent av batteriet den använder på varje '
+        'sträcka. Den startar med fulladdat batteri.')
+    return uppgift('2.211', F_BILLIG, intro, [
+        tal('Hur många procent av batteriet använder drönaren på vägen S → A → M?', 65,
+            [step('Lägg ihop', '30 + 35 = 65 %.')],
+            'Lägg ihop talen på sträckorna S–A och A–M.', tn=1, enhet='%'),
+        vag_kost('Vilken väg använder minst batteri, och hur många procent?', ['S', 'B', 'C', 'M'], 57, '%', 'Batteri',
+                 [step('Vägarna', 'S → A → M: 65 %. S → C → M: 45 + 22 = 67 %. S → A → C → M: 30 + 10 + 22 = 62 %. '
+                       'S → B → C → M: 20 + 15 + 22 = 57 %.'),
+                  step('Minst', 'S → B → C → M använder 57 %.')],
+                 'Alla vägar till M går in via A eller C. Vilken väg till C är billigast?'),
+        tal('Hur många procent av batteriet har drönaren kvar när den kommer fram den väg som använder minst?', 43,
+            [step('Kvar', 'Drönaren började på 100 %. 100 − 57 = 43 %.')],
+            'Fulladdat är 100 %. Dra bort det som vägen använder.', tn=2, enhet='%'),
+    ], 'Lägg ihop procenten längs varje väg och välj den minsta summan.', ['procedur'], omr='viktade_vagar')
+
+
+def u_falla():
+    pos = {'S': (40, 140), 'A': (170, 50), 'B': (170, 230), 'C': (300, 140), 'M': (440, 140)}
+    k = [('S', 'A', 3), ('S', 'B', 2), ('A', 'C', 4), ('B', 'M', 5), ('B', 'C', 2), ('C', 'M', 4), ('A', 'M', 9)]
+    g = graf_b(pos, k)
+    billigast(g, ['S', 'B', 'M'], 7)
+    g2 = graf_b(pos, [(u, v, c + 6 if (u, v) == ('B', 'M') else c) for u, v, c in k])
+    billigast(g2, ['S', 'B', 'C', 'M'], 8)
+    intro = figur(g, 'Rum i ett spel') + p('En spelfigur ska ta sig från rummet S till skatten i M. Talen är hur många '
+                                           'energipoäng det kostar att gå genom varje gång.')
+    return uppgift('2.212', F_BILLIG, intro, [
+        vag_kost('Vilken väg kostar minst energi, och hur många poäng kostar den?', ['S', 'B', 'M'], 7, 'poäng',
+                 'Energi',
+                 [step('Jämför vägarna', 'S → B → M: 2 + 5 = 7. S → B → C → M: 2 + 2 + 4 = 8. S → A → C → M: 3 + 4 + '
+                       '4 = 11. S → A → M: 3 + 9 = 12.'),
+                  step('Billigast', 'S → B → M kostar 7 poäng.')],
+                 'Räkna energin för de vägar som går via B och jämför med vägarna via A.'),
+        vag_kost('En fälla gör gången mellan B och M 6 poäng dyrare. Vilken väg kostar nu minst, och hur många poäng '
+                 'kostar den?', ['S', 'B', 'C', 'M'], 8, 'poäng', 'Energi',
+                 [step('Den nya kostnaden', 'B–M kostar nu 5 + 6 = 11, så S → B → M kostar 2 + 11 = 13.'),
+                  step('Andra vägar', 'S → B → C → M kostar fortfarande 8, och S → A → C → M kostar 11.'),
+                  step('Billigast nu', 'S → B → C → M med 8 poäng.')],
+                 'Bara vägar som använder gången B–M blir dyrare. Vilken väg var näst billigast förut?', niva='C', tn=3),
+    ], 'När en gång blir dyrare kan en annan väg bli billigast.', ['procedur'], omr='viktade_vagar')
+
+
+def u_flyg_pris():
+    pos = {'S': (40, 150), 'A': (180, 40), 'B': (330, 30), 'C': (160, 250), 'D': (320, 250), 'M': (450, 150)}
+    g = graf_b(pos, [('S', 'A', 900), ('S', 'C', 600), ('A', 'M', 1100), ('B', 'M', 500),
+                     ('C', 'A', 500), ('C', 'D', 700), ('D', 'M', 800), ('A', 'B', 300)])
+    billigast(g, ['S', 'A', 'B', 'M'], 1700)
+    assert g.kostnad(['S', 'C', 'D', 'M']) == 2100
+    intro = figur(g, 'Flyglinjer') + p('Kartan visar flyglinjer mellan städer. Talen är biljettpriset i kronor för '
+                                       'varje flygning. En resa med byten kostar summan av biljetterna.')
+    return uppgift('2.213', F_BILLIG, intro, [
+        tal('Vad kostar resan S → C → D → M?', 2100,
+            [step('Tre biljetter', '600 + 700 + 800 = 2 100 kr.')],
+            'Resan har tre flygningar. Lägg ihop deras priser.', tn=1, enhet='kr'),
+        tal('Vad kostar den billigaste resan från S till M?', 1700,
+            [step('Via A och B', 'S → A → B → M kostar 900 + 300 + 500 = 1 700 kr.'),
+             step('Jämför', 'S → A → M kostar 2 000 kr, S → C → A → B → M 1 900 kr och S → C → D → M 2 100 kr.')],
+            'Det kan löna sig att byta flyg en gång extra. Jämför resorna som går via A.', tn=2,
+            enhet='kr'),
+        tal('Hur många byten har den billigaste resan?', 2,
+            [step('Bytena', 'S → A → B → M byter flyg i A och i B, alltså 2 byten.')],
+            'Ett byte görs i varje stad mellan S och M.', tn=2),
+    ], 'Lägg ihop biljettpriserna längs varje resa.', ['procedur'], omr='viktade_vagar')
+
+
+def u_lastbil():
+    pos = {'S': (40, 140), 'A': (200, 50), 'B': (150, 230), 'C': (320, 200), 'M': (450, 90)}
+    g = graf_b(pos, [('S', 'A', 7), ('S', 'B', 3), ('A', 'B', 2), ('A', 'C', 5), ('B', 'C', 9), ('C', 'M', 4),
+                     ('A', 'M', 12)])
+    for n, c in (('A', 5), ('B', 3), ('C', 10)):
+        assert alla_vagar(g, 'S', n)[0][0] == c
+    billigast(g, ['S', 'B', 'A', 'C', 'M'], 14)
+    intro = figur(g, 'Vägar för en lastbil') + p('Talen vid vägarna är hur många liter diesel en lastbil gör av med '
+                                                 'på varje sträcka. Lastbilen startar i S.')
+    return uppgift('2.214', F_BILLIG, intro, [
+        kost_till('Hur många liter går det åt på den billigaste vägen till A, till B och till C?', ['A', 'B', 'C'],
+                  [5, 3, 10], 'liter',
+                  [step('Till B', 'Direkt S → B kostar 3 liter.'),
+                   step('Till A', 'Direkt S → A kostar 7 liter, men S → B → A kostar bara 3 + 2 = 5 liter.'),
+                   step('Till C', 'Via A: 5 + 5 = 10 liter. Via B: 3 + 9 = 12 liter. Den billigaste är 10 liter.')],
+                  'Börja med den plats som är billigast att nå. Kan den vägen göra en annan plats billigare?'),
+        tal('Hur många liter går det åt på den billigaste vägen till M?', 14,
+            [step('Två sätt att komma in i M', 'Via C: 10 + 4 = 14 liter. Via A: 5 + 12 = 17 liter.'),
+             step('Billigast', '14 liter, längs S → B → A → C → M.')],
+            'Använd kostnaderna till A och C och lägg till den sista sträckan in i M.', tn=2, enhet='liter'),
+    ], 'Den billigaste vägen till en plats kan gå via en annan plats, fast det finns en direkt väg.', ['procedur'],
+        omr='viktade_vagar')
+
+
+def u_orientering():
+    pos = {'S': (40, 160), 'A': (230, 40), 'B': (140, 250), 'C': (260, 250), 'D': (360, 280), 'M': (450, 120)}
+    k = [('S', 'A', 9), ('A', 'M', 14), ('S', 'B', 4), ('B', 'C', 5), ('C', 'D', 3), ('D', 'M', 4), ('B', 'A', 8),
+         ('C', 'M', 11)]
+    g = graf_b(pos, k)
+    billigast(g, ['S', 'B', 'C', 'D', 'M'], 16)
+    g2 = graf_b(pos, k + [('S', 'D', 10)])
+    billigast(g2, ['S', 'D', 'M'], 14)
+    intro = figur(g, 'Stigar mellan kontroller') + p('Kartan visar stigar i en orienteringsbana. Talen är hur många '
+                                                     'minuter det tar att springa varje stig.')
+    return uppgift('2.215', F_BILLIG, intro, [
+        tal('Hur lång tid tar vägen S → A → M?', 23,
+            [step('Lägg ihop', '9 + 14 = 23 min.')], 'Två stigar. Lägg ihop deras tider.', tn=1, enhet='min'),
+        vag_kost('Vilken väg från S till M är snabbast, och hur lång tid tar den?', ['S', 'B', 'C', 'D', 'M'], 16,
+                 'min', 'Tid',
+                 [step('Längs södra delen', 'S → B → C → D → M tar 4 + 5 + 3 + 4 = 16 min.'),
+                  step('Jämför', 'S → B → C → M tar 20 min och S → A → M tar 23 min.')],
+                 'Stigarna i kartans nedre del är korta. Hur lång tid tar det att springa hela vägen där?'),
+        tal('En ny stig mellan S och D tar 10 minuter. Hur lång tid tar den snabbaste vägen från S till M nu?', 14,
+            [step('Den nya vägen', 'S → D → M tar 10 + 4 = 14 min.'),
+             step('Jämför', 'Den gamla snabbaste vägen tog 16 min. 14 min är snabbare.')],
+            'Räkna tiden för en väg som använder den nya stigen och jämför med den snabbaste vägen förut.',
+            niva='C', tn=3, enhet='min'),
+    ], 'En ny väg kan ge en snabbare väg till målet.', ['procedur'], omr='viktade_vagar')
+
+
+def u_sjukhusrobot():
+    g = graf_b(P6, [('S', 'A', 5), ('S', 'B', 7), ('A', 'C', 6), ('B', 'C', 3), ('C', 'M', 8), ('B', 'D', 4),
+                    ('D', 'M', 6), ('A', 'B', 4)])
+    billigast(g, ['S', 'B', 'D', 'M'], 17)
+    assert g.kostnad(['S', 'A', 'C', 'M']) == 19 and g.kostnad(['S', 'B', 'C', 'M']) == 18
+    intro = figur(g, 'Korridorer på ett sjukhus') + p(
+        'En robot kör mediciner från förrådet S till avdelningen M. Talen är hur många minuter det tar att köra '
+        'genom varje korridor.')
+    return uppgift('2.216', F_BILLIG, intro, [
+        tal('Hur lång tid tar vägen S → A → C → M?', 19,
+            [step('Lägg ihop', '5 + 6 + 8 = 19 min.')], 'Lägg ihop tiderna för korridorerna S–A, A–C och C–M.',
+            tn=1, enhet='min'),
+        val('Vilken av vägarna S → A → C → M och S → B → C → M går fortast?', [
+            alt('S → B → C → M', True, 'Den tar 7 + 3 + 8 = 18 min, en minut mindre än vägen via A.'),
+            alt('S → A → C → M', False, 'Den tar 19 min, men S → B → C → M tar 18 min.'),
+            alt('De tar lika lång tid', False, 'Vägarna tar 19 och 18 min.'),
+            alt('Det går inte att avgöra', False, 'Lägg ihop tiderna längs vägarna: 19 och 18 min.')],
+            [step('Båda vägarna', 'S → A → C → M tar 19 min och S → B → C → M tar 7 + 3 + 8 = 18 min.')],
+            'Räkna ut tiden för vägen via B och jämför med vägen via A.', tn=1),
+        vag_kost('Vilken väg från S till M går allra fortast, och hur lång tid tar den?', ['S', 'B', 'D', 'M'], 17,
+                 'min', 'Tid',
+                 [step('Vägen via D', 'S → B → D → M tar 7 + 4 + 6 = 17 min.'),
+                  step('Jämför', 'Vägarna via C tar 18 och 19 min, och S → A → B → D → M tar 19 min.')],
+                 'Alla vägar till M går in via C eller via D. Pröva också vägen via D.'),
+    ], 'Jämför den sammanlagda tiden för alla vägar, även de som inte nämns i frågan.', ['procedur'],
+        omr='viktade_vagar')
+
+
+def u_paketpris():
+    k = [('S', 'A', 40), ('S', 'B', 25), ('A', 'M', 30), ('B', 'A', 10), ('B', 'M', 60)]
+    g = graf_b({'S': (0, 0), 'A': (1, 0), 'B': (0, 1), 'M': (1, 1)}, k)
+    billigast(g, ['S', 'B', 'A', 'M'], 65)
+    intro = p('Ett företag skickar paket mellan sina lager. Tabellen visar priset i kronor för att skicka ett paket '
+              'mellan två lager. Ett paket ska skickas från lagret S till lagret M, och det får gå via andra lager.'
+              ) + tabell(['Mellan', 'Pris (kr)'], [[f'{u} och {v}', c] for u, v, c in k])
+    return uppgift('2.217', F_BILLIG, intro, [
+        tal('Vad kostar det att skicka paketet S → A → M?', 70,
+            [step('Lägg ihop', '40 + 30 = 70 kr.')], 'Leta upp priserna för S och A och för A och M i tabellen.',
+            tn=1, enhet='kr'),
+        vag_kost('Vilken väg är billigast, och vad kostar den?', ['S', 'B', 'A', 'M'], 65, 'kr', 'Pris',
+                 [step('Rita gärna en graf', 'Lagren är noder och raderna i tabellen är kanter med priser.'),
+                  step('Jämför vägarna', 'S → A → M: 70 kr. S → B → M: 25 + 60 = 85 kr. S → B → A → M: 25 + 10 + 30 '
+                       '= 65 kr. S → A → B → M: 40 + 10 + 60 = 110 kr.'),
+                  step('Billigast', 'S → B → A → M kostar 65 kr.')],
+                 'Rita lagren som punkter och raderna i tabellen som linjer. Kan det löna sig att gå via två lager?'),
+    ], 'En tabell med priser mellan platser kan ritas som en graf.', ['procedur'], omr='viktade_vagar')
+
+
 def alla():
     U = [u_tunnelbana(), u_rykte(), u_flyg(), u_museum(), u_utan_kontroll(), u_byar(),
          u_grotta(), u_tre_versioner(), u_natverk(), u_park(), u_spel(),
          u_bil(), u_fjall(), u_tag(), u_stad(), u_skargard(), u_lager(), u_ambulans(), u_paketbud(), u_buss(), u_skog(),
-         u_tva_appar(), u_noll(), u_perfekt(), u_tre_heuristiker(), u_fyra_metoder(), u_bfs_lika(), u_dfs_ordning()]
+         u_tva_appar(), u_noll(), u_perfekt(), u_tre_heuristiker(), u_fyra_metoder(), u_bfs_lika(), u_dfs_ordning(),
+         u_vandring(), u_elbil(), u_routrar(), u_broar(), u_skidspar(), u_dronare(), u_falla(), u_flyg_pris(),
+         u_lastbil(), u_orientering(), u_sjukhusrobot(), u_paketpris()]
     ids = [u['id'] for u in U]
-    assert ids == [f'1.{i}' for i in range(109, 120)] + [f'2.{i}' for i in range(189, 206)], ids
+    assert ids == [f'1.{i}' for i in range(109, 120)] + [f'2.{i}' for i in range(189, 218)], ids
     leds = [d['ledtrad'] for u in U for d in u['spelDelar']] + [u['ledtrad'] for u in U]
     assert len(leds) == len(set(leds)), 'samma ledtråd två gånger'
     return U

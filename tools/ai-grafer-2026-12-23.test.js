@@ -128,3 +128,46 @@ test('när hittar metoden den kortaste vägen (2.203–2.205)',()=>{
   vk('2.205','a',dfs(g5,'M'));vk('2.205','b',dfs(omv,'M'));a.equal(del('2.205','c').rättSvar,dijkstra(g5).S);
   a.equal(g5.kost(dfs(omv,'M')),dijkstra(g5).S);a.ok(g5.kost(dfs(g5,'M'))>dijkstra(g5).S);
 });
+
+test('billigaste väg på nivå E (2.206–2.217): alla vägar räknas om ur figurerna och tabellen',()=>{
+  const ids=Array.from({length:12},(_,i)=>'2.'+(206+i)),U=ids.map(q);
+  a.equal(U.reduce((s,u)=>s+u.spelDelar.length,0),32);
+  a.equal(U.flatMap(u=>u.spelDelar).filter(d=>d.niva==='E').length,29,'nästan bara E');
+  for(const u of U){a.equal(u.omr,'viktade_vagar');a.equal(u.familj,'Billigaste väg i grafer');
+    for(const d of u.spelDelar){a.ok(['E','C'].includes(d.niva),u.id+d.etikett);a.equal(d.traningsniva<=2,d.niva==='E');}}
+  const vägar=(g,s='S',m='M')=>{const ut=[];const rek=v=>{const n=v.at(-1);if(n===m){ut.push([g.kost(v),v.join(', ')]);return;}
+    for(const x of g.gr_(n))if(!v.includes(x))rek([...v,x]);};rek([s]);return ut.sort((x,y)=>x[0]-y[0]);};
+  const bäst=(g,s,m)=>{const v=vägar(g,s,m);a.ok(v[0][0]<v[1][0],'entydig billigaste väg');return v[0];};
+  const vk=(id,et,g)=>a.deepEqual([...del(id,et).rättSvar].reverse(),bäst(g),id+et);
+  for(const [id,et] of [['2.206','b'],['2.209','b'],['2.210','b'],['2.211','b'],['2.212','a'],['2.215','b'],['2.216','c']])vk(id,et,graf(id));
+  a.equal(del('2.208','b').rättSvar,bäst(graf('2.208'))[0]);
+  a.equal(del('2.208','c').rättSvar,bäst(graf('2.208'))[1].split(', ').length-2);
+  a.equal(del('2.213','b').rättSvar,bäst(graf('2.213'))[0]);
+  a.equal(del('2.213','c').rättSvar,bäst(graf('2.213'))[1].split(', ').length-2);
+  a.equal(del('2.210','a').rättSvar,bäst(graf('2.210'),'S','C')[0]);
+  a.deepEqual([...del('2.214','a').rättSvar],['A','B','C'].map(n=>bäst(graf('2.214'),'S',n)[0]));
+  a.equal(del('2.214','b').rättSvar,bäst(graf('2.214'))[0]);
+  a.equal(del('2.211','c').rättSvar,100-bäst(graf('2.211'))[0]);
+  // ändrade grafer: stängd led, dyrare gång och ny stig
+  const ändra=(g,f)=>{const gr={};for(const n in g.gr)for(const m in g.gr[n]){const c=f(n,m,g.gr[n][m]);if(c!=null)(gr[n]??={})[m]=c;}
+    return {...g,gr,gr_:n=>Object.keys(gr[n]||{}).sort(),kost:v=>v.slice(1).reduce((s,n,i)=>s+gr[v[i]][n],0)};};
+  const dm=ändra(graf('2.206'),(n,m,c)=>[n,m].sort().join('')==='DM'?null:c);
+  a.deepEqual([...del('2.206','c').rättSvar].reverse(),bäst(dm));
+  const bm=ändra(graf('2.212'),(n,m,c)=>[n,m].sort().join('')==='BM'?c+6:c);
+  a.deepEqual([...del('2.212','b').rättSvar].reverse(),bäst(bm));
+  const g15=graf('2.215');g15.gr.S.D=10;g15.gr.D.S=10;a.equal(del('2.215','c').rättSvar,bäst(g15)[0]);
+  // vägar som frågan nämner
+  a.equal(del('2.206','a').rättSvar,graf('2.206').kost(['S','A','C','M']));
+  a.equal(del('2.208','a').rättSvar,graf('2.208').kost(['S','A','B','M']));
+  a.equal(del('2.211','a').rättSvar,graf('2.211').kost(['S','A','M']));
+  a.equal(del('2.213','a').rättSvar,graf('2.213').kost(['S','C','D','M']));
+  a.equal(del('2.215','a').rättSvar,graf('2.215').kost(['S','A','M']));
+  a.equal(del('2.216','a').rättSvar,graf('2.216').kost(['S','A','C','M']));
+  const g7=graf('2.207'),v7=[...q('2.207').t.matchAll(/<td[^>]*>Väg (\d)<\/td><td[^>]*>([^<]*)<\/td>/g)].map(m=>g7.kost(m[2].split(' → ')));
+  a.deepEqual(v7,[15,12,14]);a.equal(alt(del('2.207','a')),'Väg 2');a.equal(del('2.207','b').rättSvar,Math.min(...v7));
+  a.equal(del('2.207','c').rättSvar,v7[0]-v7[1]);a.equal(v7[1],bäst(g7)[0]);
+  // 2.217: grafen ur tabellen
+  const gr={};for(const m of q('2.217').t.matchAll(/<td[^>]*>(\w) och (\w)<\/td><td[^>]*>(\d+)<\/td>/g)){(gr[m[1]]??={})[m[2]]=+m[3];(gr[m[2]]??={})[m[1]]=+m[3];}
+  const g17={gr,gr_:n=>Object.keys(gr[n]).sort(),kost:v=>v.slice(1).reduce((s,n,i)=>s+gr[v[i]][n],0)};
+  a.equal(del('2.217','a').rättSvar,g17.kost(['S','A','M']));a.deepEqual([...del('2.217','b').rättSvar].reverse(),bäst(g17));
+});
