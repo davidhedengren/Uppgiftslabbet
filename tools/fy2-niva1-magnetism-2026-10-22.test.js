@@ -35,7 +35,7 @@ test('Riktningsfacit följer högerhandsregeln',()=>{
   const kors=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
   const namn={'1,0,0':'åt höger','-1,0,0':'åt vänster','0,1,0':'uppåt','0,-1,0':'nedåt','0,0,1':'ut ur pappret','0,0,-1':'in i pappret'};
   const r=(I,B)=>namn[kors(I,B).map(x=>x+0).join(',')];
-  assert.equal(ratt('3.464'),r([1,0,0],[0,0,-1]));   // ström höger, fält in
+  assert.equal(r([1,0,0],Object.keys(namn).find(k=>namn[k]===ratt('3.464')).split(',').map(Number)),'nedåt');   // ström höger, kraft nedåt: fältet söks
   assert.equal(ratt('3.467'),r([0,-1,0],[0,0,1]));   // ström ned, fält ut
   assert.equal(ratt('3.491'),r([0,1,0],[0,0,1]));    // positiv laddning uppåt, fält ut
 });

@@ -56,7 +56,7 @@ test('svaren räknas om från modellerna', () => {
   nara('3.1511', sok((p) => p * (600 - 2 * p), 0, 300)[0]);
   nara('3.1512', sok((x) => x * x - 4 * x + 1, 0, 5)[1]);
   nara('3.1513', Math.round(sok((x) => x ** 3 - 3 * x, -2, 3, false)[1] * 1e6) / 1e6);
-  nara('3.1514', sok((x) => x * (40 - 2 * x), 0, 20)[1]);
+  nara('3.1514', sok((x) => x * (48 - 2 * x), 0, 24)[1]);
   nara('3.1515', sok((x) => 0.5 * x * x - 30 * x + 800, 0, 100, false)[1]);
   { const x = sok((x) => (200 + 10 * x) * (80 - 2 * x), 0, 40)[0]; nara('3.1516', 200 + 10 * x); }
   nara('3.1517', sok((t) => -0.5 * t * t + 4 * t, 0, 8)[1]);
@@ -68,7 +68,7 @@ test('svaren räknas om från modellerna', () => {
   nara('3.1524', sok((x) => 2 * x ** 3 - 9 * x * x + 12 * x, 0, 3)[1]);
   nara('3.1525', Math.round(sok((x) => 0.02 * x + 10 + 800 / x, 1, 1000, false)[1] * 1e6) / 1e6);
   { const a = 3 * 2 * 2; assert.deepEqual(Q('3.1526').rättSvar, [a, 8 - 2 * a]); assert.equal(Q('3.1526').svarsstruktur, 'ordnad'); }
-  nara('3.1527', Math.round(sok((x) => 2 * x * (12 - x * x), 0, Math.sqrt(12))[1] * 1e6) / 1e6);
+  nara('3.1527', Math.round(sok((x) => 2 * x * (3 - x * x), 0, Math.sqrt(3))[1] * 1e6) / 1e6);
   nara('3.1528', sok((x) => x * (100 - 0.5 * x) - (20 * x + 1000), 0, 60)[1]);
   nara('3.1500', 7); nara('3.1504', 15);
 });

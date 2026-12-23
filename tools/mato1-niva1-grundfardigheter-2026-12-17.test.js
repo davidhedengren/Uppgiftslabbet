@@ -29,7 +29,7 @@ test('varje grundområde har minst tretton nivå 1-kort', () => {
 
 test('svaren är oförändrade', () => {
   const svar = { '3.857': 0, '3.1033': -6, '2.83': 'y=4x-4', '2.11': 'y=2x', '2.774': 4, '2.406': 2, '3.307': 'x^5-3x+C', '3.305': 'x^3-2x^2+x+C',
-    '3.846': 9, '3.764': 18, '3.839': 28, '3.847': 200, '3.886': 63, '3.942': 16, '3.964': 81, '3.286': 14 };
+    '3.846': 63, '3.764': 18, '3.839': 45, '3.847': 200, '3.886': 63, '3.942': 16, '3.964': 81, '3.286': 14 };
   for (const [id, v] of Object.entries(svar)) assert.deepEqual(Q(id).rättSvar, v, id);
-  assert.equal(3 ** 3 / 3, Q('3.846').rättSvar); assert.equal(4 ** 3 - 1, Q('3.886').rättSvar); assert.equal(3 ** 4, Q('3.964').rättSvar);
+  assert.equal((6 ** 3 - 3 ** 3) / 3, Q('3.846').rättSvar); assert.equal(4 ** 3 - 1, Q('3.886').rättSvar); assert.equal(3 ** 4, Q('3.964').rättSvar);
 });

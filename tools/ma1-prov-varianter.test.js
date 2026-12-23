@@ -26,7 +26,7 @@ test('Del B visar rätt jämförelsegrund, flöde och enhetsomvandling',()=>{
  close(q(20).rättSvar,3*2.4-5*.85);close(q(21).rättSvar,23/.355);close(q(22).rättSvar,(34750-25466)/34750*100);
  assert.deepEqual(q(23).rättSvar,['ja',180/(1.5/10)/60]);assert.deepEqual(q(23,2).rättSvar,['nej',(60-6)/((10-6)/20)/60]);
  close(q(24).rättSvar,84000-.3*22000);assert.deepEqual(q(25).rättSvar,[420/50,260/50]);close(q(26).rättSvar,14*3/(1+3));
- close(q(27).rättSvar,365*24*3600/2*.25/1000);assert.equal(q(28).rättSvar,'2/5');assert.deepEqual(q(29).rättSvar,[8,19]);close(q(30).rättSvar,1/(1/12+1/6));
+ close(q(27).rättSvar,365*24*3600/2*.25/1000);assert.equal(q(28).rättSvar,'3/8');assert.deepEqual(q(29).rättSvar,[8,19]);close(q(30).rättSvar,1/(1/12+1/6));
  close(q(30,1).rättSvar,1/(1/12+1/8));close(q(30,2).rättSvar,1/(1/10+1/15-1/30));
 });
 test('Variationerna prövar även nya enheter, jämförelser och situationer',()=>{

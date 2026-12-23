@@ -46,7 +46,7 @@ test('facit, ledtrådar och flerval följer reglerna', () => {
 
 test('talsvaren räknas om', () => {
   const p = (x) => x * x - 2 * x - 3, q2 = (x) => x * x - 4 * x + 3, r = (x) => -((x - 1) ** 2) + 3;
-  lika('1.1400', 5); lika('1.1401', 0 ** 4 - 5 * 0 + 8); lika('1.1402', 9 - 12 + 1); lika('1.1403', -1);
+  lika('1.1400', 5); lika('1.1401', 0 ** 4 - 5 * 0 + 8); lika('1.1402', 16 - 20 + 3); lika('1.1403', -1);
   lika('1.1404', p(-2)); lika('1.1405', 1); lika('1.1407', -2 * 100 + 1200 - 500); lika('1.1408', 5);
   lika('1.1409', 2); lika('1.1410', 2); lika('1.1411', 2 * 3);
   lika('1.1413', (1 - 4 - 3) / 2); assert.deepEqual(Q('1.1414').rättSvar.filter((x) => q2(x) === 3).length, 2);

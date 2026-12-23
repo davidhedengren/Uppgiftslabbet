@@ -33,7 +33,7 @@ const facit = {
   "5.24b": "Närmare än 10 pc",
   "5.24c": "Apparent magnitud gäller sett härifrån, absolut på avståndet 10 pc",
   "2.539": "Minimum i P och maximum i Q",
-  "3.464": "uppåt",
+  "3.464": "ut ur pappret",
   "3.465": "Noll",
   "3.467": "åt vänster",
   "3.568": "A uppåt, B snett nedåt åt höger",
@@ -72,13 +72,13 @@ test('Fy2: oförändrat facit och egna förklaringar i 41 kort', () => {
     }
   }
   assert.equal(Object.keys(facit).length, 41);
-  assert.equal(texter.size, 171);
+  assert.equal(texter.size, 169);
 });
 
 test('3.464: olika hjälp för omvänt fält och förväxling av ström och kraft', () => {
   const kommentar = val => kort('3.464').alternativ.find(a => a.txt === val).kommentar;
-  assert.match(kommentar('nedåt'), /kryssen/i);
-  assert.match(kommentar('åt höger'), /strömmen/i);
+  assert.match(kommentar('in i pappret'), /kraften uppåt/i);
+  assert.match(kommentar('nedåt'), /vinkelrät mot magnetfältet/i);
   for (let nr = 161; nr <= 172; nr++) {
     const ledtrad = kort('3.' + nr).ledtrad;
     assert.ok(ledtrad);

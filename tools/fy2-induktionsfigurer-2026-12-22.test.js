@@ -8,7 +8,7 @@ const q=id=>w.BANK2.find(t=>t.id===id);
 const fig=id=>q(id).t.match(/<svg\b.*?<\/svg>/s)[0];
 
 test('Örsted – strömsymbol och P ger rätt riktning med högerhandsregeln',()=>{
-  for(let n=145;n<=160;n++){
+  for(let n=145;n<=152;n++){ // 3.153–3.160 prövas i riktning-serier-2026-12-23.test.js
     const id='3.'+n, s=fig(id);
     const [,x,y]=s.match(/cx="(\d+)" cy="(\d+)" r="5"/).map(Number);
     const ut=s.includes('r="4"');
