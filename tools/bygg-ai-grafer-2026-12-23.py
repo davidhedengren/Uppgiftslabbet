@@ -895,12 +895,388 @@ def u_skog():
         ['procedur', 'begrepp'], omr='astar_sokning')
 
 
+# ======================================================================================== 3. Värdera en heuristik
+
+F_HEUR, F_BILLIG = 'Heuristiken h', 'Billigaste väg i grafer'
+
+
+def tabell(rubriker, rader):
+    td = '<td style="text-align:left">{}</td>'
+    return ('<table class="data"><thead><tr>' + ''.join(f'<th style="text-align:left">{r}</th>' for r in rubriker)
+            + '</tr></thead><tbody>' + ''.join('<tr>' + ''.join(td.format(x) for x in rad) + '</tr>' for rad in rader)
+            + '</tbody></table>')
+
+
+def u_tva_appar():
+    pos = {'S': (40, 150), 'A': (170, 50), 'B': (170, 250), 'C': (310, 60), 'D': (310, 240), 'M': (450, 150)}
+    kanter = [('S', 'A', 10), ('S', 'B', 9), ('A', 'C', 9), ('B', 'D', 8), ('C', 'M', 11), ('D', 'M', 9), ('A', 'D', 15)]
+    g = Graf(pos, kanter, mal='M', h='fagel', skala=20)
+    h1 = dict(g.h)
+    h2 = dict(h1, B=22)
+    from ai_grafsok import dijkstra
+    sann = dijkstra(g, 'M')
+    assert sann['B'] == 17 and h2['B'] > sann['B'] and all(h2[n] <= sann[n] for n in pos if n != 'B')
+    a1, a2 = astar(g), astar(g.med_h(h2))
+    assert a1[1] == ['S', 'B', 'D', 'M'] and a1[2] == 26 and a2[1] == ['S', 'A', 'C', 'M'] and a2[2] == 30
+    assert [x[0] for x in a2[0]] == ['S', 'A', 'C', 'M']
+    fig = svg(Graf(pos, kanter, mal='M'), titel(Graf(pos, kanter, mal='M'), 'Vägkarta'))
+    intro = fig + p('Två navigeringsappar söker den kortaste vägen från S till M med A*. Talen vid vägarna är längder '
+                    'i km. Appen 1 använder fågelvägen till M som h₁(n). Appen 2 använder h₂(n), som är samma som h₁(n) '
+                    'utom i en nod.') + tabell(
+        ['Nod'] + list(pos), [['h₁(n)'] + [h1[n] for n in pos], ['h₂(n)'] + [h2[n] for n in pos]])
+    return uppgift('2.199', F_HEUR, intro, [
+        tal('Hur lång är den kortaste vägen från B till M?', 17,
+            [step('Vägen via D', 'B → D → M är 8 + 9 = 17 km.'),
+             step('Vägen via S är längre', 'B:s andra väg går till S, bort från målet. Den blir längre än 17 km.')],
+            'B har bara två vägar. Vilken av dem leder närmast mot M?', tn=2, enhet='km'),
+        val('För vilken nod överskattar h₂(n) hur långt det är kvar till M?', [
+            alt('Noden B', True, 'h₂(B) = 22, men vägen från B till M är bara 17 km.'),
+            alt('Noden A', False, 'h₂(A) = 14, och den kortaste vägen från A till M är 20 km.'),
+            alt('Noden S', False, 'h₂(S) = 20, och den kortaste vägen från S till M är 26 km.'),
+            alt('Ingen nod', False, 'h₂(B) = 22 är större än de 17 km som faktiskt är kvar från B.')],
+            [step('Jämför h₂(n) med vägen kvar', 'Från B är det 17 km kvar, men h₂(B) = 22.'),
+             step('De andra noderna', 'För S, A, C och D är h₂(n) samma som fågelvägen, och den överskattar aldrig.')],
+            'Jämför h₂(n) med den verkliga kortaste vägen kvar, nod för nod. h₁(n) och h₂(n) skiljer sig bara på '
+            'ett ställe.', niva='C', tn=3),
+        vag_och_langd('Vilken väg hittar appen 2, och hur lång är den?', ['S', 'A', 'C', 'M'], 30, 'km',
+                      [step('Från S', 'f(A) = 10 + 14 = 24 och f(B) = 9 + 22 = 31. A tas ut.'),
+                       step('A tas ut', 'C får f(C) = 19 + 8 = 27 och D får f(D) = 25 + 8 = 33.'),
+                       step('C tas ut', 'M får f(M) = 30 + 0 = 30, lägre än f(B) = 31 och f(D) = 33.'),
+                       step('M tas ut', 'A* stoppar. Vägen är S → A → C → M, 10 + 9 + 11 = 30 km.')],
+                      'Kör A* med h₂(n). Vilket f(n) får B, och tas B någonsin ut?', niva='A', tn=4),
+        val('Appen 1 hittar en kortare väg via B. Varför missar appen 2 den?', [
+            alt('h₂(B) är för stort, så B ser sämre ut än den är och tas inte ut före M', True,
+                'f(B) = 9 + 22 = 31 är högre än f(M) = 30 via C. A* stoppar innan vägen via B har undersökts.'),
+            alt('Appen 2 använder inte g(n)', False, 'Båda apparna räknar f(n) = g(n) + h(n). Skillnaden ligger i h(B).'),
+            alt('Ett större h(n) gör alltid A* bättre', False,
+                'Ett större h(n) hjälper bara så länge det inte överskattar. h₂(B) gör det.'),
+            alt('Vägen via B är längre', False, 'Vägen via B är 9 + 8 + 9 = 26 km, kortare än 30 km.')],
+            [step('h₂(B) överskattar', 'h₂(B) = 22, fast det bara är 17 km kvar från B.'),
+             step('B kommer för sent', 'Med h₂(n) får B f(B) = 31. M tas ut med f(M) = 30 innan B, och då stoppar A*.'),
+             step('Slutsats', 'En heuristik som överskattar kan få A* att missa den kortaste vägen.')],
+            'Vad händer med f(B) när h(B) är större än vägen som faktiskt är kvar?', niva='A', tn=4,
+            papper='Appen 1 hittar en kortare väg via B. Varför missar appen 2 den? Motivera.'),
+    ], 'A* hittar den kortaste vägen bara om h(n) aldrig är större än vägen som faktiskt är kvar.',
+        ['begrepp', 'resonemang'], omr='astar_varden')
+
+
+def u_noll():
+    g = Graf({'S': (205, 140), 'A': (105, 45), 'B': (75, 215), 'C': (305, 65), 'D': (295, 240), 'E': (35, 130),
+              'M': (450, 160)},
+             [('S', 'A', 7), ('S', 'B', 9), ('S', 'C', 11), ('S', 'D', 10), ('A', 'E', 7), ('B', 'E', 7), ('C', 'M', 12),
+              ('D', 'M', 12)], mal='M', h='fagel', skala=20)
+    kontroll_astar(g, ['S', 'D', 'C', 'M'], ['S', 'D', 'M'], 22)
+    z = astar(g.med_h({n: 0 for n in g.pos}, tillaten=True))
+    assert [x[0] for x in z[0]] == ['S', 'A', 'B', 'D', 'C', 'E', 'M'] and z[1] == ['S', 'D', 'M'] and z[2] == 22
+    intro = figur(g, 'Vägar runt start', hpos={'B': (0, 38), 'D': (0, 38), 'E': (-46, 4)}) + p(
+        'Talen vid vägarna är längder i km, och vid platserna står fågelvägen till M i km. A* söker den kortaste vägen '
+        'från S till M två gånger: med fågelvägen som h(n) och med h(n) = 0 för alla platser.')
+    return uppgift('2.200', F_HEUR, intro, [
+        val('Med h(n) = 0 blir f(n) = g(n). Vilken plats tas ut direkt efter S?', [
+            alt('Platsen A', True, 'g(A) = 7 är lägst. Med h(n) = 0 spelar det ingen roll att A ligger åt fel håll.'),
+            alt('Platsen D', False, 'D ligger närmast målet, men med h(n) = 0 räknas bara g(n), och g(D) = 10.'),
+            alt('Platsen C', False, 'g(C) = 11 är högre än g(A) = 7.'),
+            alt('Platsen B', False, 'g(B) = 9 är högre än g(A) = 7.')],
+            [step('Bara vägen hittills räknas', 'g(A) = 7, g(B) = 9, g(D) = 10 och g(C) = 11. A har lägst f(n).')],
+            'Med h(n) = 0 är det bara g(n) som avgör. Vilken väg från S är kortast?', tn=2),
+        tal('Hur många platser tas ut med h(n) = 0, om man räknar med S och M?', 7,
+            [step('Kortast väg först', 'S, sedan A (7), B (9), D (10) och C (11).'),
+             step('Bakom start', 'E får g(E) = 7 + 7 = 14 och tas ut före M, fast E ligger åt fel håll.'),
+             step('M sist', 'M har g(M) = 10 + 12 = 22 via D och tas ut sist. Det blir 7 platser.')],
+            'Ta ut platserna i ordning efter g(n), tills M har lägst g(n) av allt som ligger kvar i kön.',
+            niva='C', tn=3),
+        tal('Hur många platser tas ut med fågelvägen som h(n), om man räknar med S och M?', 4,
+            [step('Från S', 'f(A) = 7 + 18 = 25, f(B) = 9 + 18 = 27, f(C) = 11 + 8 = 19 och f(D) = 10 + 8 = 18. D tas ut.'),
+             step('D och C', 'Via D får M f(M) = 22 + 0 = 22. C har f(C) = 19 och tas ut, men via C blir g(M) = 23.'),
+             step('M tas ut', 'f(M) = 22 är lägst. S, D, C och M är 4 platser.')],
+            'Räkna f(n) = g(n) + h(n) för S:s grannar. Platserna bakom start får stora f(n).', niva='C', tn=3),
+        val('Båda körningarna hittar samma väg. Vad visar jämförelsen om hur bra en heuristik är?', [
+            alt('Fågelvägen gör att A* slipper undersöka platser åt fel håll', True,
+                'Fågelvägen ligger närmare den verkliga vägen kvar än 0, utan att överskatta. Då behöver A* ta ut färre '
+                'platser.'),
+            alt('h(n) = 0 ger en längre väg', False,
+                'h(n) = 0 överskattar aldrig, så A* hittar den kortaste vägen även då. Den undersöker bara fler platser.'),
+            alt('Ju större h(n), desto bättre, vilket värde det än är', False,
+                'h(n) får inte överskatta. Då kan A* missa den kortaste vägen.'),
+            alt('Fågelvägen gör att A* behöver ta ut fler platser', False,
+                'Med fågelvägen tas 4 platser ut, med h(n) = 0 tas 7 ut.')],
+            [step('Samma väg', 'Båda heuristikerna överskattar aldrig, så båda körningarna hittar den kortaste vägen.'),
+             step('Olika mycket arbete', 'Med fågelvägen tas 4 platser ut, med h(n) = 0 tas 7. En heuristik som ligger '
+                  'nära den verkliga vägen kvar, men aldrig över, sparar arbete.')],
+            'Jämför antalet uttag. Vilken av heuristikerna ligger närmast den verkliga vägen kvar?', niva='A', tn=4,
+            papper='Båda körningarna hittar samma väg. Vad visar jämförelsen om hur bra en heuristik är? Motivera.'),
+    ], 'h(n) = 0 överskattar aldrig men hjälper inte heller. Fågelvägen visar åt vilket håll målet ligger.',
+        ['procedur', 'begrepp', 'resonemang'], omr='astar_varden')
+
+
+def u_perfekt():
+    pos = {'S': (30, 155), 'A': (155, 35), 'B': (155, 135), 'C': (155, 260), 'D': (305, 75), 'E': (300, 220),
+           'M': (435, 150)}
+    kanter = [('S', 'A', 9), ('S', 'B', 7), ('S', 'C', 11), ('A', 'D', 11), ('B', 'D', 9), ('B', 'E', 11),
+              ('C', 'E', 9), ('D', 'M', 11), ('E', 'M', 10)]
+    g = Graf(pos, kanter, mal='M', h='fagel', skala=20)
+    from ai_grafsok import dijkstra
+    exakt = dijkstra(g, 'M')
+    p_ = astar(g.med_h(exakt, tillaten=True))
+    assert exakt['B'] == 20 and [x[0] for x in p_[0]] == ['S', 'B', 'D', 'M']
+    kontroll_astar(g, ['S', 'B', 'D', 'A', 'E', 'C', 'M'], ['S', 'B', 'D', 'M'], 27)
+    g0 = Graf(pos, kanter, mal='M')
+    intro = svg(g0, titel(g0, 'Vägkarta')) + p(
+        'Talen vid vägarna är längder i km. A* söker den kortaste vägen från S till M. Med den perfekta heuristiken är '
+        'h(n) längden på den kortaste vägen kvar från n till M. Fågelvägen till M är S 20, A 15, B 14, C 15, D 7, E 7 '
+        'och M 0 km.')
+    return uppgift('2.201', F_HEUR, intro, [
+        tal('Vilket värde får h(B) med den perfekta heuristiken?', 20,
+            [step('Vägarna från B', 'B → D → M är 9 + 11 = 20 km och B → E → M är 11 + 10 = 21 km.'),
+             step('Den kortaste', 'Den perfekta heuristiken ger den kortaste av dem, h(B) = 20.')],
+            'Räkna längden på båda vägarna från B till M.', niva='C', tn=3, enhet='km'),
+        ordning('Vilka platser tas ut med den perfekta heuristiken, i ordning fram till och med M?', ['S', 'B', 'D', 'M'],
+                [step('f(n) är hela vägens längd', 'Med perfekt h(n) är f(n) = g(n) + h(n) längden på den kortaste '
+                      'vägen från S till M genom n.'),
+                 step('Från S', 'f(A) = 9 + 22 = 31, f(B) = 7 + 20 = 27 och f(C) = 11 + 19 = 30. B tas ut.'),
+                 step('Från B', 'f(D) = 16 + 11 = 27 och f(E) = 18 + 10 = 28. D tas ut, och sedan M med f(M) = 27.')],
+                'Med den perfekta heuristiken är f(n) längden på hela den kortaste vägen genom n. Vilka platser har '
+                'lägst f(n)?', niva='A', tn=4),
+        tal('Hur många platser tas ut med fågelvägen som h(n), om man räknar med S och M?', 7,
+            [step('Från S och B', 'f(B) = 7 + 14 = 21 är lägst. Via B får D f(D) = 16 + 7 = 23 och E f(E) = 18 + 7 = 25.'),
+             step('D tas ut', 'M får f(M) = 27 + 0 = 27.'),
+             step('A, E och C före M', 'f(A) = 9 + 15 = 24, f(E) = 25 och f(C) = 11 + 15 = 26 är lägre än 27. Alla tre '
+                  'tas ut innan M.'),
+             step('Räkna', 'S, B, D, A, E, C och M är 7 platser.')],
+            'Fågelvägen är mindre än den verkliga vägen kvar. Fler platser får då f(n) under 27.', niva='C', tn=3),
+        val('Varför används inte den perfekta heuristiken i en riktig navigator?', [
+            alt('För att räkna ut den måste man redan känna till den kortaste vägen från varje plats', True,
+                'Den perfekta heuristiken kräver att problemet redan är löst. Fågelvägen går däremot snabbt att räkna '
+                'ut.'),
+            alt('Den överskattar ibland', False, 'Den perfekta heuristiken är exakt rätt och överskattar aldrig.'),
+            alt('Den gör att A* tar ut fler platser', False,
+                'Den gör tvärtom att A* bara tar ut platserna på den kortaste vägen.'),
+            alt('Den ger fel väg', False, 'Med den perfekta heuristiken hittar A* den kortaste vägen direkt.')],
+            [step('Bäst men dyr', 'Med den perfekta heuristiken tas bara S, B, D och M ut. Men för att veta att '
+                  'h(B) = 20 måste man redan ha räknat ut den kortaste vägen från B.'),
+             step('En bra heuristik', 'En bra heuristik ligger nära den verkliga vägen kvar, överskattar aldrig och går '
+                  'snabbt att räkna ut, som fågelvägen.')],
+            'Vad måste man veta för att kunna räkna ut h(n) med den perfekta heuristiken?', niva='A', tn=4,
+            papper='Varför används inte den perfekta heuristiken i en riktig navigator? Motivera.'),
+    ], 'Ju närmare den verkliga vägen kvar h(n) ligger, utan att överskatta, desto färre platser behöver A* ta ut.',
+        ['procedur', 'begrepp', 'resonemang'], omr='astar_varden')
+
+
+def u_tre_heuristiker():
+    intro = p('En reseplanerare söker den snabbaste bussresan med A*, och kostnaden är restid i minuter. Bussarna kör '
+              'som fortast 90 km/h och i genomsnitt 50 km/h.') + bokstavslista_h([
+        ('Heuristik 1', 'fågelvägen till målet delad med 90 km/h'),
+        ('Heuristik 2', 'fågelvägen till målet delad med 50 km/h'),
+        ('Heuristik 3', 'h(n) = 0')])
+    assert 30 / 90 * 60 == 20
+    return uppgift('2.202', F_HEUR, intro, [
+        tal('Fågelvägen från en hållplats till målet är 30 km. Vilket värde ger heuristik 1?', 20,
+            [step('Tid = sträcka / fart', '30 km / 90 km/h = 1/3 h.'),
+             step('Till minuter', '1/3 · 60 = 20 minuter.')],
+            'Hur lång tid tar 30 km i 90 km/h? Räkna om timmar till minuter.', tn=2, enhet='min'),
+        val('Vilka heuristiker överskattar aldrig restiden kvar? Välj alla som stämmer.', [
+            alt('Heuristik 1', True, 'Ingen buss kommer fram snabbare än rakt fram i 90 km/h, så restiden kvar är minst '
+                'så lång.'),
+            alt('Heuristik 2', False, 'En buss som kör fortare än 50 km/h en del av vägen kan komma fram snabbare än '
+                'heuristik 2 säger. Då överskattar den.'),
+            alt('Heuristik 3', True, 'Restiden kvar är aldrig mindre än 0.')],
+            [step('Heuristik 1', 'Rakt fram i högsta fart är det snabbaste som går. Den överskattar aldrig.'),
+             step('Heuristik 2', 'Genomsnittsfarten är lägre än högsta farten. En snabb resa kan ta kortare tid än '
+                  'heuristiken säger.'),
+             step('Heuristik 3', '0 minuter är aldrig mer än den verkliga restiden.')],
+            'Kan en verklig resa någonsin gå snabbare än heuristiken säger?', niva='C', tn=3,
+            papper='Vilka heuristiker överskattar aldrig restiden kvar?'),
+        val('Vilken heuristik gör att A* hittar den snabbaste resan och samtidigt undersöker färst hållplatser?', [
+            alt('Heuristik 1', True, 'Den överskattar aldrig och ligger närmare den verkliga restiden än 0. Då slipper '
+                'A* undersöka hållplatser åt fel håll.'),
+            alt('Heuristik 2', False, 'Den ger större värden men kan överskatta. Då kan A* missa den snabbaste resan.'),
+            alt('Heuristik 3', False, 'Med h(n) = 0 hittar A* den snabbaste resan, men den undersöker många fler '
+                'hållplatser.')],
+            [step('Två krav', 'h(n) får inte överskatta, och den ska ligga så nära den verkliga restiden som möjligt.'),
+             step('Heuristik 1 uppfyller båda', 'Heuristik 2 kan överskatta, och heuristik 3 ger ingen ledning alls.')],
+            'En bra heuristik överskattar aldrig men ligger så nära den verkliga restiden som möjligt.', niva='A', tn=4,
+            papper='Med vilken heuristik hittar A* den snabbaste resan med minst arbete?'),
+        val('Vad kan hända om reseplaneraren använder heuristik 2?', [
+            alt('A* kan föreslå en resa som inte är den snabbaste', True,
+                'När h(n) överskattar kan en hållplats på den snabbaste resan se sämre ut än den är, och A* stoppar '
+                'innan den har undersökts.'),
+            alt('A* hittar ingen resa alls', False,
+                'A* hittar fortfarande en resa till målet, men den behöver inte vara den snabbaste.'),
+            alt('Ingenting, eftersom heuristiken bara påverkar ordningen', False,
+                'Ordningen avgör när A* stoppar. Ett för stort h(n) kan göra att den snabbaste resan aldrig undersöks.')],
+            [step('Heuristik 2 kan överskatta', 'En hållplats nära en snabb motorväg kan få ett för stort h(n).'),
+             step('Följden', 'Hållplatsen tas ut för sent, och A* kan stoppa vid en långsammare resa.')],
+            'Vad händer med f(n) för en hållplats där h(n) är större än den verkliga restiden kvar?', niva='A', tn=4,
+            papper='Vad kan hända med heuristik 2? Motivera dina svar.'),
+    ], 'En tillåten heuristik överskattar aldrig. Bland de tillåtna är den som ligger närmast den verkliga kostnaden bäst.',
+        ['begrepp', 'resonemang'], omr='astar_varden')
+
+
+def bokstavslista_h(par_):
+    return ''.join(f'<p><strong>{k}:</strong> {v}.</p>' for k, v in par_)
+
+
+# ======================================================================================== 4. När hittar metoden den bästa vägen?
+
+def u_fyra_metoder():
+    g = Graf({'S': (30, 150), 'A': (150, 40), 'B': (155, 170), 'C': (145, 260), 'D': (295, 50), 'E': (300, 170),
+              'F': (290, 270), 'M': (445, 160)},
+             [('S', 'A', 10), ('S', 'B', 10), ('S', 'C', 8), ('A', 'D', 11), ('A', 'M', 21), ('B', 'E', 10),
+              ('C', 'F', 11), ('D', 'M', 12), ('E', 'M', 12), ('F', 'M', 10), ('E', 'F', 9)],
+             mal='M', h='fagel', skala=20)
+    _, _, far, _ = bfs(g, 'M')
+    vb = bfs_vag(far, 'M')
+    vd = dfs(g, 'M')[1]
+    _, vg, kg_ = astar(g, girig=True)
+    logg = kontroll_astar(g, ['S', 'C', 'B', 'A', 'E', 'F', 'M'], ['S', 'C', 'F', 'M'], 29)
+    assert (vb, g.kostnad(vb)) == (['S', 'A', 'M'], 31) and (vd, g.kostnad(vd)) == (['S', 'A', 'D', 'M'], 33)
+    assert (vg, kg_) == (['S', 'B', 'E', 'M'], 32)
+    intro = figur(g, 'Vägkarta', hpos={'B': (0, 38), 'C': (0, 38), 'F': (0, 38), 'E': (24, -24)}) + p(
+        'Kartan visar vägar mellan platser. Talen vid vägarna är längder i km, och vid varje plats står fågelvägen till '
+        'målet M i km. Fyra program söker en väg från S till M: BFS, DFS, girig bäst först och A*. BFS och DFS tar '
+        'grannarna i bokstavsordning och bryr sig inte om längderna.')
+    return uppgift('2.203', F_BILLIG, intro, [
+        vag_och_langd('Vilken väg hittar BFS, och hur lång är den?', vb, 31, 'km',
+                      [step('Färst vägsträckor', 'När A tas ut läggs M in i kön med A som föregångare. När M senare '
+                            'tas ut är vägen S → A → M, med bara två vägsträckor.'),
+                       step('Längden', 'S → A → M är 10 + 21 = 31 km.')],
+                      'BFS letar efter vägen med färst vägsträckor. Finns det en väg till M med bara två?',
+                      niva='E', tn=2),
+        vag_och_langd('Vilken väg hittar DFS, och hur lång är den?', vd, 33, 'km',
+                      [step('Djupet först', 'S → A, A:s första granne D och sedan D:s granne M.'),
+                       step('Längden', '10 + 11 + 12 = 33 km.')],
+                      'Följ den första grannen i bokstavsordning från varje plats tills M nås.', niva='E', tn=2),
+        vag_och_langd('Vilken väg hittar girig bäst först, och hur lång är den?', vg, 32, 'km',
+                      [step('Från S', 'h(B) = 14 är lägst. A och C har h(n) = 15.'),
+                       step('Från B', 'E har h(E) = 7, lägst i kön.'),
+                       step('Från E', 'M har h(M) = 0. Vägen är S → B → E → M, 10 + 10 + 12 = 32 km.')],
+                      'Ta alltid ut platsen med lägst fågelväg kvar.', niva='E', tn=2),
+        vag_och_langd('Vilken väg hittar A*, och hur lång är den?', ['S', 'C', 'F', 'M'], 29, 'km',
+                      [step('Från S', 'f(A) = 10 + 15 = 25, f(B) = 10 + 14 = 24 och f(C) = 8 + 15 = 23. C tas ut, och '
+                            'F får f(F) = 19 + 9 = 28.'),
+                       step('B och A', 'B tas ut och E får f(E) = 20 + 7 = 27. A tas ut och M får f(M) = 31 + 0 = 31.'),
+                       step('E och F', 'E ger ingen kortare väg. F tas ut med f(F) = 28, och via F blir g(M) = 29.'),
+                       step('M tas ut', 'f(M) = 29 är lägst. Vägen är S → C → F → M, 8 + 11 + 10 = 29 km.')],
+                      'Räkna f(n) = g(n) + h(n) och ta alltid ut platsen med lägst f(n).', niva='C', tn=3),
+        val('Vad visar jämförelsen?', [
+            alt('Bara A* hittar säkert den kortaste vägen, eftersom den räknar med både vägen hittills och fågelvägen '
+                'kvar', True, 'A* hittar 29 km. De andra hittar 31, 33 och 32 km.'),
+            alt('BFS hittar alltid den kortaste vägen', False,
+                'BFS hittar vägen med färst vägsträckor, S → A → M, men den är 31 km.'),
+            alt('Girig bäst först hittar den kortaste vägen om fågelvägen är rätt uppmätt', False,
+                'Girig bäst först tittar bara på h(n). Den valde B, och vägen blev 32 km.'),
+            alt('DFS hittar den kortaste vägen om grannarna tas i bokstavsordning', False,
+                'Bokstavsordningen gav vägen S → A → D → M på 33 km.')],
+            [step('Resultaten', 'BFS 31 km, DFS 33 km, girig bäst först 32 km och A* 29 km.'),
+             step('Vad metoderna tar hänsyn till', 'BFS räknar vägsträckor, DFS följer en fast ordning och girig bäst '
+                  'först ser bara h(n). A* räknar f(n) = g(n) + h(n), och med en heuristik som aldrig överskattar '
+                  'hittar den säkert den kortaste vägen.')],
+            'Vad tar varje metod hänsyn till när den väljer nästa plats?', niva='A', tn=4,
+            papper='Vad visar jämförelsen om när metoderna hittar den kortaste vägen? Motivera.'),
+    ], 'BFS räknar vägsträckor, DFS följer en fast ordning, girig bäst först ser bara h(n) och A* räknar g(n) + h(n).',
+        ['procedur', 'resonemang'], omr='viktade_vagar')
+
+
+def u_bfs_lika():
+    pos = {'S': (40, 120), 'A': (240, 40), 'B': (150, 210), 'C': (330, 210), 'M': (440, 120)}
+    top = [('S', 'A'), ('A', 'M'), ('S', 'B'), ('B', 'C'), ('C', 'M')]
+    g1 = Graf(pos, [(u, v, 4) for u, v in top], mal='M')
+    g2 = Graf(pos, [(u, v, c) for (u, v), c in zip(top, [3, 12, 2, 3, 3])], mal='M')
+    from ai_grafsok import dijkstra
+    for g in (g1, g2):
+        assert bfs_vag(bfs(g, 'M')[2], 'M') == ['S', 'A', 'M']
+    assert g1.kostnad(['S', 'A', 'M']) == 8 == dijkstra(g1, 'S')['M']
+    assert g2.kostnad(['S', 'A', 'M']) == 15 and dijkstra(g2, 'S')['M'] == 8
+    intro = (p('<strong>Karta 1</strong>') + svg(g1, titel(g1, 'Karta 1'))
+             + p('<strong>Karta 2</strong>') + svg(g2, titel(g2, 'Karta 2'))
+             + p('Kartorna har samma vägar. Talen vid vägarna är längder i km. På karta 1 är alla vägar 4 km, och på karta '
+                 '2 är de olika långa. BFS (grannar i bokstavsordning) söker en väg från S till M på båda kartorna.'))
+    return uppgift('2.204', F_BILLIG, intro, [
+        tal('Hur lång är vägen som BFS hittar på karta 1?', 8,
+            [step('Färst vägsträckor', 'S → A → M har 2 vägsträckor och S → B → C → M har 3. BFS hittar S → A → M.'),
+             step('Längden', '2 · 4 = 8 km.')],
+            'BFS hittar vägen med färst vägsträckor. Hur många har vägen via A?', tn=1, enhet='km'),
+        tal('Hur lång är vägen som BFS hittar på karta 2?', 15,
+            [step('Samma väg', 'BFS bryr sig inte om längderna, så den hittar S → A → M även här.'),
+             step('Längden', '3 + 12 = 15 km.')],
+            'Ändrar längderna vilken väg BFS hittar?', tn=2, enhet='km'),
+        tal('Hur lång är den kortaste vägen från S till M på karta 2?', 8,
+            [step('Via B och C', 'S → B → C → M är 2 + 3 + 3 = 8 km.'),
+             step('Jämför', 'Vägen via A är 15 km. Vägen via B och C har fler vägsträckor men är kortare.')],
+            'Räkna längden på båda vägarna från S till M.', niva='C', tn=3, enhet='km'),
+        val('När hittar BFS säkert den kortaste vägen?', [
+            alt('När alla vägar är lika långa', True,
+                'Då är vägen med färst vägsträckor också den kortaste, som på karta 1.'),
+            alt('När grannarna tas i bokstavsordning', False,
+                'Bokstavsordningen gav vägen S → A → M på båda kartorna, men på karta 2 är den inte kortast.'),
+            alt('Alltid', False, 'På karta 2 hittar BFS en väg på 15 km, fast det finns en på 8 km.'),
+            alt('Aldrig', False, 'På karta 1 hittar BFS den kortaste vägen.')],
+            [step('Karta 1', 'Alla vägar är 4 km. Färst vägsträckor betyder då kortast väg.'),
+             step('Karta 2', 'Vägarna är olika långa. Vägen med färst vägsträckor är 15 km, men den kortaste är 8 km.'),
+             step('Slutsats', 'BFS hittar säkert den kortaste vägen bara när alla vägsträckor kostar lika mycket.')],
+            'Jämför karta 1 och karta 2. Vad skiljer dem åt?', niva='A', tn=4,
+            papper='När hittar BFS säkert den kortaste vägen? Motivera med hjälp av kartorna.'),
+    ], 'BFS räknar hur många vägsträckor en väg har, inte hur långa de är.', ['procedur', 'resonemang'],
+        omr='viktade_vagar')
+
+
+def u_dfs_ordning():
+    g = Graf({'S': (40, 150), 'A': (150, 50), 'B': (280, 40), 'C': (400, 80), 'D': (170, 250), 'E': (330, 240),
+              'M': (470, 170)},
+             [('S', 'A', 10), ('A', 'B', 9), ('B', 'C', 9), ('C', 'M', 8), ('S', 'D', 9), ('D', 'E', 9), ('E', 'M', 8),
+              ('A', 'D', 12)], mal='M')
+    from ai_grafsok import dijkstra
+    v1 = dfs(g, 'M')[1]
+    g.omvand = True
+    v2 = dfs(g, 'M')[1]
+    g.omvand = False
+    assert (v1, g.kostnad(v1)) == (['S', 'A', 'B', 'C', 'M'], 36) and (v2, g.kostnad(v2)) == (['S', 'D', 'E', 'M'], 26)
+    assert dijkstra(g, 'S')['M'] == 26
+    intro = figur(g, 'Vägkarta') + p(
+        'Kartan visar vägar mellan platser. Talen vid vägarna är längder i km. DFS söker en väg från S till M två '
+        'gånger: först med grannarna i bokstavsordning (A, B, C …) och sedan i omvänd bokstavsordning (M, E, D …). '
+        'DFS går aldrig till en plats den redan har besökt.')
+    return uppgift('2.205', F_BILLIG, intro, [
+        vag_och_langd('Vilken väg hittar DFS med bokstavsordning, och hur lång är den?', v1, 36, 'km',
+                      [step('Djupet först', 'S → A, eftersom A kommer före D. A:s första granne är B, B:s är C och C:s '
+                            'är M.'),
+                       step('Längden', '10 + 9 + 9 + 8 = 36 km.')],
+                      'Välj alltid grannen som kommer först i alfabetet.', niva='E', tn=2),
+        vag_och_langd('Vilken väg hittar DFS med omvänd bokstavsordning, och hur lång är den?', v2, 26, 'km',
+                      [step('Djupet först', 'S → D, eftersom D kommer före A i omvänd ordning. D:s grannar i omvänd '
+                            'ordning är S, E och A. S är besökt, så DFS går till E och sedan till M.'),
+                       step('Längden', '9 + 9 + 8 = 26 km.')],
+                      'Välj alltid grannen som kommer sist i alfabetet, och hoppa över platser som redan är besökta.',
+                      niva='E', tn=2),
+        tal('Hur lång är den kortaste vägen från S till M?', 26,
+            [step('Jämför vägarna', 'S → D → E → M är 26 km, S → A → B → C → M är 36 km och vägar via kanten A–D blir '
+                  'längre än 26 km.')],
+            'Räkna längden på vägen över kartans övre del och på vägen över den nedre.', niva='C', tn=3, enhet='km'),
+        val('Vad visar de två körningarna om DFS?', [
+            alt('Vilken väg DFS hittar beror på grannordningen, så DFS ger ingen garanti för den kortaste vägen', True,
+                'Samma karta gav 36 km med den ena ordningen och 26 km med den andra.'),
+            alt('DFS med omvänd bokstavsordning hittar alltid den kortaste vägen', False,
+                'Här hade den omvända ordningen tur. På en annan karta kan det bli tvärtom.'),
+            alt('DFS räknar med vägarnas längd', False,
+                'DFS tar grannarna i en bestämd ordning och bryr sig inte om längderna.'),
+            alt('Båda körningarna hittar den kortaste vägen', False,
+                'Med bokstavsordning blir vägen 36 km, längre än 26 km.')],
+            [step('Två ordningar, två vägar', 'Bokstavsordning gav 36 km och omvänd ordning 26 km.'),
+             step('Slutsats', 'DFS följer den första grannen så långt det går. Om den vägen blir kort är tur, så DFS '
+                  'ger ingen garanti för den kortaste vägen.')],
+            'Bryr sig DFS om längderna när den väljer granne? Vad avgör då vilken väg den hittar?', niva='A', tn=4,
+            papper='Vad visar de två körningarna om DFS? Motivera.'),
+    ], 'DFS följer en fast grannordning och bryr sig inte om längderna. Ordningen avgör vilken väg den hittar.',
+        ['procedur', 'resonemang'], omr='viktade_vagar')
+
+
 def alla():
     U = [u_tunnelbana(), u_rykte(), u_flyg(), u_museum(), u_utan_kontroll(), u_byar(),
          u_grotta(), u_tre_versioner(), u_natverk(), u_park(), u_spel(),
-         u_bil(), u_fjall(), u_tag(), u_stad(), u_skargard(), u_lager(), u_ambulans(), u_paketbud(), u_buss(), u_skog()]
+         u_bil(), u_fjall(), u_tag(), u_stad(), u_skargard(), u_lager(), u_ambulans(), u_paketbud(), u_buss(), u_skog(),
+         u_tva_appar(), u_noll(), u_perfekt(), u_tre_heuristiker(), u_fyra_metoder(), u_bfs_lika(), u_dfs_ordning()]
     ids = [u['id'] for u in U]
-    assert ids == [f'1.{i}' for i in range(109, 120)] + [f'2.{i}' for i in range(189, 199)], ids
+    assert ids == [f'1.{i}' for i in range(109, 120)] + [f'2.{i}' for i in range(189, 206)], ids
     leds = [d['ledtrad'] for u in U for d in u['spelDelar']] + [u['ledtrad'] for u in U]
     assert len(leds) == len(set(leds)), 'samma ledtråd två gånger'
     return U

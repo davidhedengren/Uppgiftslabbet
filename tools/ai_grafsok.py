@@ -11,7 +11,7 @@ import math
 
 
 class Graf:
-    def __init__(self, pos, kanter, start='S', mal=None, h=None, skala=None):
+    def __init__(self, pos, kanter, start='S', mal=None, h=None, skala=None, tillaten=True):
         """pos: nod -> (x, y) i figuren. kanter: lista med (u, v) eller (u, v, kostnad).
         h: nod -> h(n), eller 'fagel' för fågelvägen till målet (pixlar / skala, avrundat nedåt)."""
         self.pos, self.start, self.mal = pos, start, mal
@@ -30,7 +30,7 @@ class Graf:
             for u, v, c in self.kanter:  # vägen är aldrig kortare än fågelvägen
                 if skala:
                     assert c * skala >= math.hypot(pos[u][0] - pos[v][0], pos[u][1] - pos[v][1]) - 1e-9, (u, v)
-        if h:
+        if h and tillaten:
             billigast = dijkstra(self, mal)
             for n in pos:
                 assert h[n] <= billigast[n], ('h överskattar', n)
@@ -38,7 +38,14 @@ class Graf:
                     assert h[n] <= c + h[m], ('h inte konsistent', n, m)
 
     def grannar(self, n):
-        return sorted(self.gr[n])
+        return sorted(self.gr[n], reverse=getattr(self, 'omvand', False))
+
+    def med_h(self, h, tillaten=False):
+        """Samma graf med en annan heuristik (dict), som får överskatta om tillaten=False."""
+        return Graf(self.pos, self.kanter, self.start, self.mal, h=dict(h), tillaten=tillaten)
+
+    def kostnad(self, vag):
+        return sum(self.gr[a][b] for a, b in zip(vag, vag[1:]))
 
     def kantlista(self):
         return ', '.join(f'{u}–{v}' + (f' {c}' if self.viktad else '') for u, v, c in self.kanter)
@@ -159,8 +166,9 @@ def svg(g, titel, hpos=None, kpos=None, hetikett='h = {}'):
     kpos: (u, v) -> (dx, dy) för kostnadsetiketten. Figuren flyttas så att allt får plats."""
     hpos, kpos = hpos or {}, kpos or {}
     r = 20 if g.viktad or g.h else 18
-    topp, botten, hoger = [], [], []
+    topp, botten, hoger, vanster = [], [], [], []
     for n, (x, y) in g.pos.items():
+        vanster.append(x - r)
         topp.append(y - r)
         botten.append(y + r)
         hoger.append(x + r)
@@ -169,9 +177,11 @@ def svg(g, titel, hpos=None, kpos=None, hetikett='h = {}'):
             topp.append(y + dy - 14)
             botten.append(y + dy + 4)
             hoger.append(x + dx + 4 * len(hetikett.format(g.h[n])))
+            vanster.append(x + dx - 4 * len(hetikett.format(g.h[n])))
     fy = 8 - min(topp)
-    P = {n: (x, y + fy) for n, (x, y) in g.pos.items()}
-    bredd = max(max(hoger) + 12, 250)
+    fx = max(0, 4 - min(vanster))  # flytta bara när en etikett annars hamnar utanför vänsterkanten
+    P = {n: (x + fx, y + fy) for n, (x, y) in g.pos.items()}
+    bredd = max(max(hoger) + fx + 12, 250)
     ly = max(botten) + fy + 14
     hojd = ly + 24
     ut = []

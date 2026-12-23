@@ -1,6 +1,7 @@
 'use strict';
 // AI-banken 2026-12-23 (tools/bygg-ai-grafer-2026-12-23.py): BFS och DFS i grafer med slingor (1.109–1.119) och A* i
-// grafer med fågelvägen som h(n) (2.189–2.198). Graferna läses ur figurernas <title>, och sökningarna räknas om här.
+// grafer med fågelvägen som h(n) (2.189–2.198), att värdera en heuristik (2.199–2.202) och när metoderna hittar den
+// kortaste vägen (2.203–2.205). Graferna läses ur figurernas <title>, och sökningarna räknas om här.
 const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 const c={window:{}};vm.runInNewContext(fs.readFileSync('uppgifterai.js','utf8'),c);
 const bank=c.window.BANKAI,q=id=>bank.find(u=>u.id===id),del=(id,et)=>q(id).spelDelar.find(d=>d.etikett===et);
@@ -8,14 +9,14 @@ const BFS=['1.109','1.110','1.111','1.112','1.113','1.114'],DFS=['1.115','1.116'
 const ASTAR=['2.189','2.190','2.191','2.192','2.193','2.194','2.195','2.196','2.197','2.198'];
 const alt=d=>d.alternativ.filter(x=>x.ratt).map(x=>x.txt)[0];
 
-function graf(id){
-  const t=q(id).spelIntro.match(/<title>([^<]*)<\/title>/)[1];
+function graf(id,nr=0){
+  const t=[...q(id).spelIntro.matchAll(/<title>([^<]*)<\/title>/g)][nr][1];
   const gr={},h={};
   for(const k of t.match(/Kanter: ([^.]*)\./)[1].split(', ')){
     const m=k.match(/^(\w)–(\w)(?: (\d+))?$/);a.ok(m,k);const c=+(m[3]||1);
     (gr[m[1]]??={})[m[2]]=c;(gr[m[2]]??={})[m[1]]=c;}
   const hm=t.match(/ h: ([^.]*)\./);if(hm)for(const x of hm[1].split(', ')){const [n,v]=x.split(' ');h[n]=+v;}
-  return {gr,h,gr_:n=>Object.keys(gr[n]).sort()};
+  return {gr,h,gr_:n=>Object.keys(gr[n]).sort(),kost:v=>v.slice(1).reduce((s,n,i)=>s+gr[v[i]][n],0)};
 }
 function bfs(g,mål){const kö=['S'],far={S:null},ut=[];while(kö.length){const n=kö.shift();ut.push(n);if(n===mål)break;
   for(const m of g.gr_(n))if(!(m in far)){far[m]=n;kö.push(m);}}const v=[mål];while(far[v[0]])v.unshift(far[v[0]]);return {ut,v};}
@@ -81,4 +82,49 @@ test('A* och girig bäst först räknas om, och h(n) överskattar aldrig',()=>{
   a.equal(del('2.193','c').rättSvar,astar(graf('2.193')).kvar.join(', '));
   a.equal(del('2.198','b').rättSvar,astar(graf('2.198')).kvar.join(', '));
   a.equal(alt(del('2.195','b')),'Platsen '+astar(graf('2.195')).kvar.join(''));
+});
+
+test('värdera heuristiker (2.199–2.202): nivå A, ändrad h(n) och perfekt h(n) räknas om',()=>{
+  const nya=['2.199','2.200','2.201','2.202','2.203','2.204','2.205'].map(q);
+  a.equal(nya.reduce((s,u)=>s+u.spelDelar.length,0),29);
+  for(const u of nya){a.equal(u.omr,+u.id.slice(2)<=202?'astar_varden':'viktade_vagar',u.id);
+    a.ok(u.spelDelar.some(d=>d.niva==='A'&&d.traningsniva===4),u.id+' har A');
+    a.equal((u.t.match(/Motivera/g)||[]).length,1,u.id+' Motivera en gång');
+    for(const d of u.spelDelar){a.equal(d.traningsniva<=2,d.niva==='E',u.id+d.etikett);a.equal(d.niva==='A',d.traningsniva===4);
+      if(d.svarstyp==='alternativ')a.ok(d.alternativ.every(x=>x.txt.length>1&&x.kommentar.length>15),u.id+d.etikett);}}
+  // 2.199: h₁(n) = fågelvägen ur figurens koordinater ges i tabellen; h₂ överskattar bara i B och missar vägen via B
+  const g=graf('2.199'),d=dijkstra(g),rad=n=>[...q('2.199').t.matchAll(new RegExp('<td[^>]*>h'+n+'\\(n\\)</td>(.*?)</tr>','g'))][0][1].match(/>(\d+)</g).map(x=>+x.slice(1,-1));
+  const noder=['S','A','B','C','D','M'],h1=rad('₁'),h2=rad('₂');
+  a.deepEqual(noder.filter((n,i)=>h2[i]>d[n]),['B']);a.ok(noder.every((n,i)=>h1[i]<=d[n]));
+  a.equal(del('2.199','a').rättSvar,d.B);a.equal(alt(del('2.199','b')),'Noden B');
+  const med=hs=>astar({...g,h:Object.fromEntries(noder.map((n,i)=>[n,hs[i]]))});
+  a.deepEqual([...del('2.199','c').rättSvar],[med(h2).v.join(', '),med(h2).kost]);a.ok(med(h1).kost<med(h2).kost);
+  // 2.200: h(n) = 0 tar ut fler platser än fågelvägen men hittar samma väg
+  const g0=graf('2.200'),noll=astar({...g0,h:Object.fromEntries(Object.keys(g0.h).map(n=>[n,0]))}),fa=astar(g0);
+  a.equal(alt(del('2.200','a')),'Platsen '+noll.ut[1]);a.equal(del('2.200','b').rättSvar,noll.ut.length);
+  a.equal(del('2.200','c').rättSvar,fa.ut.length);a.deepEqual(noll.v,fa.v);
+  // 2.201: den perfekta heuristiken är kortaste vägen kvar; fågelvägen står i texten
+  const gp=graf('2.201'),dp=dijkstra(gp),perf=astar({...gp,h:dp});
+  a.equal(del('2.201','a').rättSvar,dp.B);a.equal(del('2.201','b').rättSvar,perf.ut.join(', '));
+  const fagel=Object.fromEntries([...q('2.201').t.match(/Fågelvägen till M är ([^.]*) km/)[1].matchAll(/(\w) (\d+)/g)].map(m=>[m[1],+m[2]]));
+  for(const n in fagel)a.ok(fagel[n]<=dp[n],n);
+  a.equal(del('2.201','c').rättSvar,astar({...gp,h:fagel}).ut.length);
+  // 2.202: 30 km i 90 km/h
+  a.equal(del('2.202','a').rättSvar,30/90*60);
+  a.deepEqual([...del('2.202','b').rättSvar].sort(),['Heuristik 1','Heuristik 3']);
+});
+
+test('när hittar metoden den kortaste vägen (2.203–2.205)',()=>{
+  const g=graf('2.203'),bv=bfs(g,'M').v,dv=dfs(g,'M');
+  const vk=(id,et,v)=>a.deepEqual([...del(id,et).rättSvar],[v.join(', '),graf(id).kost(v)],id+et);
+  vk('2.203','a',bv);vk('2.203','b',dv);vk('2.203','c',astar(g,true).v);vk('2.203','d',astar(g).v);
+  const kost=[bv,dv,astar(g,true).v].map(g.kost);a.ok(Math.min(...kost)>astar(g).kost);a.equal(new Set(kost).size,3);
+  a.equal(dijkstra(g).S,astar(g).kost);
+  const k1=graf('2.204',0),k2=graf('2.204',1);
+  a.deepEqual(bfs(k1,'M').v,bfs(k2,'M').v);
+  a.equal(del('2.204','a').rättSvar,k1.kost(bfs(k1,'M').v));a.equal(del('2.204','b').rättSvar,k2.kost(bfs(k2,'M').v));
+  a.equal(del('2.204','c').rättSvar,dijkstra(k2).S);a.equal(dijkstra(k1).S,k1.kost(bfs(k1,'M').v));
+  const g5=graf('2.205'),omv={...g5,gr_:n=>Object.keys(g5.gr[n]).sort().reverse()};
+  vk('2.205','a',dfs(g5,'M'));vk('2.205','b',dfs(omv,'M'));a.equal(del('2.205','c').rättSvar,dijkstra(g5).S);
+  a.equal(g5.kost(dfs(omv,'M')),dijkstra(g5).S);a.ok(g5.kost(dfs(g5,'M'))>dijkstra(g5).S);
 });
