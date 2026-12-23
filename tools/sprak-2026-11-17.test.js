@@ -56,7 +56,7 @@ test('pilotexempel: Fy1 rörelsemängd skrivet som lärarens prov',()=>{
  assert.equal(q('5.32').spelDelar[1].kgInstruktion,'Höger räknas som positiv riktning.');assert.ok(!q('5.32').spelDelar[0].kgInstruktion);
  // Formel ur frågan, svarsformen a·10⁻²¹ bara i Kunskapsgymmet och pappersfacit med hela svaret.
  assert.doesNotMatch(q('5.158').t,/p = mv/);
- assert.match(q('5.16').spelDelar[1].kgInstruktion,/a · 10⁻²¹/);assert.doesNotMatch(q('5.16').t,/talet a/);assert.match(q('5.16').s,/3,3 · 10⁻²¹ kg·m\/s/);
+ assert.match(q('5.16').spelDelar[1].kgInstruktion,/a · 10⁻²¹/);assert.doesNotMatch(q('5.16').t,/talet a/);assert.match(q('5.16').s,/3,35 · 10⁻²¹ kg·m\/s/);
  // Lösningen hör inte hemma i frågan.
  assert.doesNotMatch(q('5.392').t,/Kraft · stopptid/);
 });

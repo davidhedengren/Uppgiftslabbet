@@ -1,0 +1,55 @@
+# ma1
+2.23 | <p>\(f(x)=ax+5\) och | <p>För funktionen \(f\) gäller att \(f(x)=ax+5\) och
+2.26 | <p>\(f(x)=2{,}5x-4\). Bestäm \(f(-2)\). | <p>Bestäm \(f(-2)\) då \(f(x)=2{,}5x-4\).
+2.92 | <p>\(f(x)=3x-5\) och \(g(x)=2x+4\). Bestäm \(f(g(-1))\). | <p>Bestäm \(f(g(-1))\) då \(f(x)=3x-5\) och \(g(x)=2x+4\).
+2.231 | <p>\(g(t)=120-15t\). | <p>För funktionen \(g\) gäller att \(g(t)=120-15t\).
+2.250 | <p>\(h(x)=\frac{2x+5}{3}\). | <p>För funktionen \(h\) gäller att \(h(x)=\frac{2x+5}{3}\).
+4.07 | <p>\(\vec u=(4,1)\) och \(\vec v=(-1,3)\). Bestäm \(\vec u-\vec v\). | <p>Bestäm \(\vec u-\vec v\) då \(\vec u=(4,1)\) och \(\vec v=(-1,3)\).
+4.09 | <p>\(\vec v=(3,-2)\). Bestäm \(2\vec v\). | <p>Bestäm \(2\vec v\) då \(\vec v=(3,-2)\).
+4.21 | <p>\(A=(0,0)\) och \(B=(8,0)\). Punkten \(C=(4,y)\) ska ligga 5 längdenheter från både A och B. | <p>Punkten \(C=(4,y)\) ska ligga 5 längdenheter från både \(A=(0,0)\) och \(B=(8,0)\).
+4.24 | <p>\(\vec u=(a,2)\) och \(\vec v=(3,a)\). Summavektorn \(\vec u+\vec v\) har | <p>Summan av vektorerna \(\vec u=(a,2)\) och \(\vec v=(3,a)\) har
+4.25 | <p>\(\vec u=(3,-1)\) och \(\vec v=(-2,4)\). Bestäm \(\vec u+\vec v\). | <p>Bestäm \(\vec u+\vec v\) då \(\vec u=(3,-1)\) och \(\vec v=(-2,4)\).
+4.28 | <p>\(\vec u=(3,-2)\) och \(\vec w=(-12,8)\). | <p>Vektorerna \(\vec u=(3,-2)\) och \(\vec w=(-12,8)\) är parallella.
+4.29 | <p>\(\vec v=(6,-1)\). Vilken vektor har samma riktning som \(\vec v\) men | <p>Vilken vektor har samma riktning som \(\vec v=(6,-1)\) men
+4.94 | <p>\(\vec v=(4,-6)\). Skriv en vektor med samma längd men motsatt riktning. | <p>Skriv en vektor som är lika lång som \(\vec v=(4,-6)\) men har motsatt riktning.
+4.105 | <p>\(\vec u=(2,5)\), \(\vec v=(-3,1)\) och \(\vec w=2\vec u-\vec v\). | <p>Figuren visar vektorerna \(\vec u=(2,5)\) och \(\vec v=(-3,1)\). Vektorn \(\vec w\) är \(2\vec u-\vec v\).
+4.108 | <p>\(\vec u=(3,5)\) och | <p>Figuren visar vektorerna \(\vec u=(3,5)\) och
+4.109 | <p>\(\vec u=(3,2)\), \(\vec v=(-1,4)\) och \(\vec w=\vec u+\vec v\). | <p>Figuren visar vektorerna \(\vec u=(3,2)\) och \(\vec v=(-1,4)\). Vektorn \(\vec w\) är deras summa.
+4.113 | <p>\(\vec u=(-2,5)\). Bestäm \(-3\vec u\). | <p>Bestäm \(-3\vec u\) då \(\vec u=(-2,5)\).
+4.123 | <p>\(\vec u=(2,-3)\), | <p>Figuren visar vektorerna \(\vec u=(2,-3)\),
+4.124 | <p>\(\vec u=(4,-3)\) och \(\vec v=(-1,5)\). Vilken vektor får du om du drar \(\vec v\) från \(\vec u\)? | <p>Vilken vektor får du om du drar \(\vec v=(-1,5)\) från \(\vec u=(4,-3)\)?
+4.134 | <p>\(\vec u=(a,4)\) och \(\vec v=(1,-2)\). Det gäller att \(|\vec u|=5\). | <p>Vektorn \(\vec u=(a,4)\) har längden 5, och \(\vec v=(1,-2)\).
+4.142 | <p>\(\vec u=(6,8)\) och | <p>Figuren visar vektorerna \(\vec u=(6,8)\) och
+4.143 | <p>\(\vec v=(3,-4)\). | <p>Figuren visar vektorn \(\vec v=(3,-4)\).
+4.144 | <p>\(\vec u=(3,-5)\) och \(\vec v=(-12,20)\). | <p>Vektorerna \(\vec u=(3,-5)\) och \(\vec v=(-12,20)\) är parallella.
+4.150 | <p>\(\vec u=(2,-3)\). Du startar i \(A=(5,1)\) och går i motsatt riktning mot \(\vec u\). | <p>Du startar i \(A=(5,1)\) och går i motsatt riktning mot vektorn \(\vec u=(2,-3)\).
+4.163 | <p>\(\vec a=(-4,2)\) och | <p>Figuren visar vektorerna \(\vec a=(-4,2)\) och
+4.164 | <p>\(\vec u=(2,1)\) och \(\vec w=(6,-2)\). Bestäm \(\vec v\) om</p> | <p>Figuren visar vektorerna \(\vec u=(2,1)\) och \(\vec w=(6,-2)\).</p>
+4.164 | <p>\[3\vec u-2\vec v=\vec w\]</p> | <p>Bestäm vektorn \(\vec v\) så att \(3\vec u-2\vec v=\vec w\).</p>
+4.562 | <p>\(\vec u=(2,-1)\) och \(\vec v=(-3,4)\). Vilken vektor är \(2\vec u+\vec v\)? | <p>Vilken vektor är \(2\vec u+\vec v\) då \(\vec u=(2,-1)\) och \(\vec v=(-3,4)\)?
+4.781 | <p>\(\vec u=(-4,\ 7)\). Bestäm \(-\vec u\). | <p>Bestäm \(-\vec u\) då \(\vec u=(-4,\ 7)\).
+4.784 | <p>\(\vec u=(1,\ -2)\) och \(\vec v=(3,\ 5)\). Beräkna \(2\vec u+\vec v\). | <p>Beräkna \(2\vec u+\vec v\) då \(\vec u=(1,\ -2)\) och \(\vec v=(3,\ 5)\).
+4.785 | <p>\(\vec u=(4,\ 3)\) och \(\vec v=(1,\ -1)\). Beräkna \(\vec u-2\vec v\). | <p>Beräkna \(\vec u-2\vec v\) då \(\vec u=(4,\ 3)\) och \(\vec v=(1,\ -1)\).
+4.797 | <p>\(\vec u=(2,\ -1)\). Bestäm \(|3\vec u|\). | <p>Bestäm \(|3\vec u|\) då \(\vec u=(2,\ -1)\).
+1.1710 | <p>\(a=6\) och \(b=2\). Bestäm värdet av \(3a-b\). | <p>Bestäm värdet av \(3a-b\) då \(a=6\) och \(b=2\).
+# matf1
+1.337 | <p>\(|A|=37\), | <p>För mängderna \(A\) och \(B\) gäller att \(|A|=37\),
+1.349 | <p>\(|A|=37\), \(|B|=29\) och \(|A\cap B|=8\). | <p>I en årskurs är \(A\) mängden elever som spelar ett instrument och \(B\) mängden elever som idrottar. Det gäller att \(|A|=37\), \(|B|=29\) och \(|A\cap B|=8\).
+1.349 | Hur många element ligger i exakt en av mängderna? | Hur många elever ligger i exakt en av mängderna?
+1.349 | \(37-8=29\) element | \(37-8=29\) elever
+1.349 | \(29-8=21\) element | \(29-8=21\) elever
+1.349 | Inget element i snittet | Ingen elev i snittet
+1.349 | 50 element | 50 elever
+1.367 | <p>\(|A|=43\), \(|B|=41\) och \(|A\cap B|=12\). | <p>Under en dag på ett kafé är \(A\) mängden kunder som köper kaffe och \(B\) mängden kunder som köper en bulle. Det gäller att \(|A|=43\), \(|B|=41\) och \(|A\cap B|=12\).
+1.367 | Hur många element ligger i exakt en av mängderna? | Hur många kunder köper bara en av sakerna?
+1.367 | \(43-12=31\) element | \(43-12=31\) kunder
+1.367 | \(41-12=29\) element | \(41-12=29\) kunder
+1.367 | Inget element i snittet | Ingen kund i snittet
+1.367 | 60 element | 60 kunder
+# mato1
+3.1211 | <p>\(f(x)=x|x|\). Vilket påstående stämmer vid \(x=0\)? | <p>Vilket påstående om \(f(x)=x|x|\) stämmer vid \(x=0\)?
+# mato2
+4.53 | <p>\(z_1=3 | <p>Talen \(z_1=3
+4.53 | \left(\cos40^\circ+i\sin40^\circ\right)\).</p> | \left(\cos40^\circ+i\sin40^\circ\right)\) är skrivna i polär form.</p>
+4.524 | <p>\(z=2(\cos40^\circ | <p>Talen \(z=2(\cos40^\circ
+4.524 | i\sin70^\circ)\).</p> | i\sin70^\circ)\) är skrivna i polär form.</p>

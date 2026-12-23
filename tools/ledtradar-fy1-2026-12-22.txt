@@ -135,7 +135,7 @@
 ## 4.572
 ?a Vilken fart har systemet från början? Hur beror sträckan då på tiden?
 ## 4.630
-? Hur stor del av tyngdkraften på lådan verkar längs planet? Vad ska den vara lika stor som?
+? Hur stor del av tyngdkraften på vagnen verkar längs planet? Vad ska den vara lika stor som?
 ## 4.655
 ?a Tiden är inte känd. Vilket samband klarar sig utan den?
 ## 4.675
@@ -444,8 +444,8 @@
 ## 4.608
 ? Vilken acceleration får tvålen? Hur beror sträckan på tiden från stillastående?
 ## 4.612
-? Vilken acceleration får klossen i varje fall? Vilket samband klarar sig utan tiden?
-?a Vilken acceleration får klossen? Vilket samband klarar sig utan tiden?
+? Vilken acceleration får väskan i varje fall? Vilket samband klarar sig utan tiden?
+?a Vilken acceleration får väskan? Vilket samband klarar sig utan tiden?
 ## 4.618
 ? Hur stor är backens lutning? Vilka krafter bromsar Arnold?
 ## 4.624

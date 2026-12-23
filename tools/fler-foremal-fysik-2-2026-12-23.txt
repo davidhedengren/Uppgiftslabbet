@@ -1,0 +1,52 @@
+# fy1
+3.240 | ett föremåls läge | en joggares läge
+3.47 | hos ett föremål som | hos en boll som
+3.47 | når föremålet | når bollen
+3.47 | slutar föremålet | slutar bollen
+3.136 | tiden för ett föremål | tiden för en sten som släpps
+3.136 | rör sig föremålet | rör sig stenen
+3.264 | ett föremåls hastighet | en cyklists hastighet
+3.265 | ett föremåls läge | en bils läge
+3.265 | så föremålet står still | så bilen står still
+3.266 | ett föremåls acceleration | en bils acceleration
+3.267 | ett föremåls hastighet | en löpares hastighet
+3.269 | ett föremåls hastighet | en mopeds hastighet
+3.353 | ett föremåls acceleration | en spårvagns acceleration
+3.353 | har föremålet konstant | har spårvagnen konstant
+3.353 | har ett föremål som håller | har en spårvagn som håller
+4.347 | på ett föremål med | på en sten med
+4.350 | på ett föremål är | på en robot är
+4.350 | har föremålet | har roboten
+4.356 | Ett föremål har | Ett teleskop har
+4.356 | på föremålet | på teleskopet
+4.758 | på ett föremål är | på en sten är
+4.758 | har föremålet | har stenen
+4.212 | Ett föremål hänger | En ananas hänger
+4.212 | föremålets massa | ananasens massa
+4.89 | ger ett föremål accelerationen | ger en sprinter accelerationen
+4.89 | Bestäm massan. | Bestäm sprinterns massa.
+4.713 | på ett föremål med | på en släde med
+5.183 | skjuter ett föremål | skjuter en stol
+5.230 | när ett föremål flyttas 15 cm | när en byrålåda dras ut 15 cm
+5.520 | flyttar ett föremål | flyttar en kundvagn
+5.541 | Ett föremål glider | En kloss glider
+5.541 | Ett föremål släpps | En kloss släpps
+5.541 | hade föremålet | hade klossen
+5.541 | har föremålet | har klossen
+5.541 | Föremålet stannar | Klossen stannar
+6.319 | På ett föremål verkar | På en sten under vatten verkar
+8.490 | Två föremål har | Två små kulor har
+8.490 | på varje föremål | på varje kula
+8.490 | så föremålen dras | så kulorna dras
+8.485 | Två föremål med | Två metallkulor med
+8.485 | på varje föremål | på varje kula
+8.485 | får varje föremål | får varje kula
+# fy2
+2.314 | Ett föremål med massan 2,7 kg hänger i en fjäder med \(k=310\) N/m. När det är | En vikt med massan 2,7 kg hänger i en fjäder med \(k=310\) N/m. När den är
+2.314 | har föremålet | har vikten
+2.522 | Ett föremål med massan 1,8 kg | En blomkruka med massan 1,8 kg
+2.522 | När det är | När den är
+2.522 | har föremålet | har krukan
+2.473 | Ett föremål i en fjäder | En liten metallkula i en fjäder
+2.473 | föremålets massa | kulans massa
+2.473 | Föremålets massa | Kulans massa

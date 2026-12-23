@@ -10,7 +10,7 @@ const ren=h=>String(h||'').replace(/<svg[\s\S]*?<\/svg>/g,' ').replace(/<[^>]+>/
 const kgText=u=>[u.kgInstruktion,u.spelIntro,...(u.spelDelar||[]).flatMap(d=>[d.t,d.fraga,d.kgInstruktion])].map(ren).join(' | ');
 
 test('felrapporterna',()=>{
- a.equal(ren(q('2.110').t),'Hur stor volym har 206 g havsvatten?');a.equal(q('2.110').kgInstruktion,'Havsvatten har densiteten 1,03 g/cm³.');
+ a.equal(ren(q('2.110').t),'Hur stor volym har 206 g havsvatten?');a.equal(q('2.110').kgInstruktion,'Havsvattnets densitet är 1,03 g/cm³.');
  a.doesNotMatch(ren(q('2.110').ledtrad),/deras sammanlagda/);
  for(const id of ['2.84','2.52'])a.doesNotMatch([q(id).spelIntro,...q(id).spelDelar.flatMap(d=>[d.t,d.fraga])].map(ren).join(' '),/densitet/i,id);
  a.doesNotMatch(ren(q('2.84').ledtrad)+ren(del('2.84','a').ledtrad),/2,70/);

@@ -2481,7 +2481,7 @@
 ? Vilken kurva ligger högst efter 10 s? Vilken är brantast i slutet?
 
 ## 3.136
-? Vilka två punkter på din tangent är lätta att läsa av? Åt vilket håll rör sig föremålet?
+? Vilka två punkter på din tangent är lätta att läsa av? Åt vilket håll rör sig stenen?
 
 ## 3.137
 ? Var är isbrytaren vid \(t=0\)? Hur mycket ändras läget varje sekund?
@@ -2907,7 +2907,7 @@
 ?b Hur stor kraft gällde för lastbilen? Hur många kilogram ska den accelerera nu?
 
 ## 4.447
-? Hur stor del av dragkraften lyfter lådan? Vad händer då med normalkraften och friktionen?
+? Hur stor del av dragkraften lyfter släden? Vad händer då med normalkraften och friktionen?
 
 ## 4.53
 ? Vilka krafter verkar vid starten? Vilken är kvar när vattnet är slut?
@@ -2961,7 +2961,7 @@
 ?d Hur många sekunder är en timme? Vilken acceleration krävs?
 
 ## 4.448
-? Hur stor del av kraften lyfter lådan? Hur stor blir då normalkraften, och kan den vara negativ?
+? Hur stor del av kraften lyfter resväskan? Hur stor blir då normalkraften, och kan den vara negativ?
 
 ## 4.101
 ? Hur stor är hela kraften på bollen? Vilken sida är den i den rätvinkliga triangeln?
@@ -3075,7 +3075,7 @@
 ? Vilken kraft driver systemet, och vilken bromsar? Vad är den totala massan?
 ?a Hur stor är tyngdkraften på vikten? Hur mycket är kvar efter friktionen?
 ?b Vilka två krafter verkar på vikten som faller? Vilken är störst?
-?c Vilken tyngdkraft driver nu? Hur stor blir friktionen med den lättare lådan på bordet?
+?c Vilken tyngdkraft driver nu? Hur stor blir friktionen med den lättare stenplattan på bordet?
 
 ## 4.571
 ? Vilken vikt drar mest? Vilka krafter bromsar systemet?
@@ -3086,7 +3086,7 @@
 ## 4.572
 ? Vilken acceleration ger 0,75 m på 2,0 s? Vilka krafter verkar på varje föremål?
 ?b Hur stor är viktens tyngdkraft? Hur mycket av den går åt till accelerationen?
-?c Hur stor är snörkraften? Hur mycket av den går åt till lådans acceleration?
+?c Hur stor är snörkraften? Hur mycket av den går åt till hantelns acceleration?
 
 ## 4.573
 ? Hur stor kan friktionen bli? Hur mycket får vikterna skilja?
@@ -3106,12 +3106,12 @@
 ?c Hur stor är friktionen på A? Hur mycket mer krävs för A:s acceleration?
 
 ## 4.596
-? Hur stor del av lådans tyngdkraft verkar längs planet? Vad håller emot?
-?a Vilken kraft drar lådan nedför planet? Vilka två krafter bromsar?
+? Hur stor del av säckens tyngdkraft verkar längs planet? Vad håller emot?
+?a Vilken kraft drar säcken nedför planet? Vilka två krafter bromsar?
 ?b Hur stor är viktens tyngdkraft? Hur mycket mer krävs för att den ska accelerera uppåt?
 
 ## 4.597
-? Vilken kraft driver systemet? Vilka två bromsar lådan på planet?
+? Vilken kraft driver systemet? Vilka två bromsar träbiten på planet?
 ?a Hur stor är viktens tyngdkraft? Hur mycket av den går åt längs planet?
 ?b Vad blir krafterna tillsammans vid konstant fart? Hur stor får friktionen vara?
 
@@ -3121,14 +3121,14 @@
 ?b Hur mycket hjälper friktionen till att hålla emot? Vad är kvar åt B?
 
 ## 4.599
-? Vilken acceleration får systemet? Hur långt kommer lådan från stillastående på 2,0 s?
+? Vilken acceleration får systemet? Hur långt kommer stocken från stillastående på 2,0 s?
 
 ## 4.630
 ?a Hur stor är tyngdkraften på \(m_2\)? Hur stor del av tyngden på \(m_1\) verkar längs planet?
 ?b Hur stor del av tyngden på \(m_1\) ska verka längs planet? Vilken vinkel ger det?
 
 ## 4.632
-? Hur stor är viktens tyngdkraft? Hur stor är lådans tyngdkraft längs planet?
+? Hur stor är viktens tyngdkraft? Hur stor är vagnens tyngdkraft längs planet?
 ?a Vilken kraft driver, och vilken håller emot? Vad är den totala massan?
 ?b Hur stor är viktens tyngdkraft? Hur mycket av den går åt till accelerationen nedåt?
 ?c Hur stor är tyngdkraften på 3,0 kg jämfört med delen längs planet för 5,0 kg?
@@ -5010,7 +5010,7 @@
 ? Hur stor friktion krävs för att lådan ska ligga stilla? Hur stor kan den bli som mest?
 
 ## 4.392
-? Hur stor del av tyngdkraften drar klossen nedför? Hur mycket av den tar friktionen?
+? Hur stor del av tyngdkraften drar kartongen nedför? Hur mycket av den tar friktionen?
 
 ## 4.114
 ? Hur stor friktion krävs för att lådan ska ligga stilla? Är det mer eller mindre än vad som är möjligt?
@@ -5028,7 +5028,7 @@
 ?b Hur stor är friktionen när farten är konstant? Hur stor är normalkraften?
 
 ## 4.180
-? Hur stor del av tyngdkraften drar lådan nedför? Kan friktionen bli så stor?
+? Hur stor del av tyngdkraften drar resväskan nedför? Kan friktionen bli så stor?
 
 ## 4.209
 ? Vilka krafter är lika stora vid konstant fart? Vad ändras när planet blir brantare?
@@ -5037,7 +5037,7 @@
 ? Vilka föremål påverkar klossen? Hur stor behöver friktionen vara för att den ska ligga kvar?
 
 ## 4.320
-? Vilka krafter bromsar lådan? Vad ska de vara tillsammans vid konstant hastighet?
+? Vilka krafter bromsar kylväskan? Vad ska de vara tillsammans vid konstant hastighet?
 
 ## 4.321
 ? Hur stor friktion krävs på planet? Hur stor är den jämfört med normalkraften?
@@ -5074,14 +5074,14 @@
 ? Hur stor del av tyngdkraften drar bilen nedför? Hur stor är normalkraften?
 
 ## 4.582
-? Räcker friktionen för att hålla klossen stilla i varje fall? Hur stor behöver den vara?
-?a Hur mycket drar tyngdkraften klossen nedför? Hur stor kan friktionen bli som mest?
+? Räcker friktionen för att hålla stenplattan stilla i varje fall? Hur stor behöver den vara?
+?a Hur mycket drar tyngdkraften stenplattan nedför? Hur stor kan friktionen bli som mest?
 ?b Hur mycket drar tyngdkraften nedför vid 35°? Hur mycket tar friktionen?
 
 ## 4.583
-? Vilka krafter bromsar klossen på väg uppför? Åt vilket håll verkar friktionen på väg nedför?
-?a Hur stor del av tyngdkraften drar klossen nedför? Hur mycket är kvar av 18 N?
-?c Åt vilket håll verkar friktionen när klossen glider nedför? Vad blir kvar av tyngdkraftens del?
+? Vilka krafter bromsar släden på väg uppför? Åt vilket håll verkar friktionen på väg nedför?
+?a Hur stor del av tyngdkraften drar släden nedför? Hur mycket är kvar av 18 N?
+?c Åt vilket håll verkar friktionen när släden glider nedför? Vad blir kvar av tyngdkraftens del?
 
 ## 4.584
 ? Vad måste Peter övervinna i varje fall? Hur stor del av tyngdkraften drar lådan nedför?
@@ -5125,10 +5125,10 @@
 ? Hur stora delar har 250 N längs rampen och in mot den? Vad är kvar till friktionen?
 
 ## 4.602
-? Hur stor friktion krävs för att klossen ska ligga stilla? Vilken normalkraft ger den?
+? Hur stor friktion krävs för att träskivan ska ligga stilla? Vilken normalkraft ger den?
 
 ## 4.603
-? Hur mycket av repets kraft lyfter lådan? Vad händer då med friktionen?
+? Hur mycket av repets kraft lyfter stocken? Vad händer då med friktionen?
 
 ## 4.604
 ? Hur stora delar har 600 N längs planet och vinkelrätt mot det?
@@ -5136,9 +5136,9 @@
 ?b Hur stor del av 600 N är riktad uppför? Vilka två krafter drar ifrån?
 
 ## 4.605
-? Åt vilket håll är lådan på väg att glida i varje fall? Åt vilket håll hjälper friktionen?
-?a Vad hjälper kraften \(F\) att hålla emot när lådan är på väg nedför?
-?b Åt vilket håll verkar friktionen när lådan är på väg att glida uppför?
+? Åt vilket håll är ryggsäcken på väg att glida i varje fall? Åt vilket håll hjälper friktionen?
+?a Vad hjälper kraften \(F\) att hålla emot när ryggsäcken är på väg nedför?
+?b Åt vilket håll verkar friktionen när ryggsäcken är på väg att glida uppför?
 
 ## 4.606
 ? Hur stor del av tyngdaccelerationen blir kvar efter friktionen? Hur mycket ökar farten på 5,0 s?
@@ -5156,7 +5156,7 @@
 ?b Hur stor blir accelerationen när friktionen räknas bort? Hur lång är sträckan?
 
 ## 4.613
-? Vilka krafter bromsar klossen på väg uppför? Hur stor blir retardationen?
+? Vilka krafter bromsar pucken på väg uppför? Hur stor blir retardationen?
 
 ## 4.614
 ? Vad bromsar pulkan på väg uppför? Vad ändras när den glider tillbaka?
@@ -5205,7 +5205,7 @@
 ?a Hur stor del av skidåkarens tyngdkraft drar nedför backen?
 
 ## 4.626
-? Hur stor del av klossens tyngdkraft är 100 N? Vilken tyngdkraft ger det?
+? Hur stor del av vagnens tyngdkraft är 100 N? Vilken tyngdkraft ger det?
 
 ## 4.627
 ? Vad mäter kraftmätaren i de två fallen? Hur stor del av 3,95 N är 0,86 N?
@@ -5286,7 +5286,7 @@
 ? Vilka två krafter måste du övervinna? Hur stor är normalkraften?
 
 ## 4.1205
-? Hur stor del av tyngdkraften drar lådan nedför? Hur stor kan friktionen bli?
+? Hur stor del av tyngdkraften drar resväskan nedför? Hur stor kan friktionen bli?
 
 ## 4.1206
 ? Hur stor är accelerationen på rampen? Hur långt rullar bilen?
@@ -6648,7 +6648,7 @@
 ## 5.541
 ? Hur stor är friktionens arbete på 3,0 m? Hjälper eller bromsar tyngdkraften i varje fall?
 ?a Hur högt upp ligger B? Hur mycket energi har gått åt till friktionen?
-?b Hur mycket lägesenergi har föremålet i B? Hur mycket av den tar friktionen?
+?b Hur mycket lägesenergi har klossen i B? Hur mycket av den tar friktionen?
 
 ## 5.558
 ?a Hur mycket rörelseenergi får sprintern? Hur lång tid tar det?

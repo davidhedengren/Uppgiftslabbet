@@ -1,0 +1,35 @@
+# fy2
+3.148 | I vilken riktning verkar magnetfältet i punkten P? | I vilken riktning pekar magnetfältet i punkten P?
+# ma1
+3.677 | 310 kr mot 300 kr. | Konto A ger 310 kr efter ett år. Konto B ger 300 kr när avgiften är betald.
+3.677 | Räkna med avgiften. | Konto B har högre ränta men också en avgift. Efter avgiften skiljer det 10 kr.
+5.634 | 240 kr mot 300 kr. | Den förväntade förlusten är 2 % av 12 000 kr, alltså 240 kr per år. Försäkringen kostar 300 kr.
+5.634 | Räkna 2 % av 12 000 kr. | Den förväntade förlusten är 2 % av 12 000 kr. Det är 240 kr, inte 300 kr.
+5.634 | Förväntad förlust är 240 kr. | Den förväntade förlusten är 240 kr per år, och försäkringen kostar 300 kr.
+# matf1
+2.185 | \[q=\frac{54}{162}=\frac13\] | \[k=\frac{54}{162}=\frac13\]
+2.185 | \(q=\frac13\). | \(k=\frac13\).
+# mato1
+2.714 | Lutningen \(f'(2)=4a\)</p> | Tangentens lutning vid \(x=2\) är \(f'(2)\)</p>
+2.714 | \[f'(x)=2ax\] | \[f'(x)=2ax\quad\Rightarrow\quad f'(2)=4a\]
+2.714 | Parallell med \(y=12x-5\)</p> | Parallella linjer har samma lutning: \(f'(2)=12\)</p>
+2.715 | \(f'(1)=2+a\)</p> | Tangentens lutning vid \(x=1\) är \(f'(1)\)</p>
+2.715 | \[f'(x)=2x+a\] | \[f'(x)=2x+a\quad\Rightarrow\quad f'(1)=2+a\]
+2.715 | Lutningen ska vara 7</p> | Parallella linjer har samma lutning: \(f'(1)=7\)</p>
+2.725 | \(f'(x)=2ax\), alltså \(f'(2)=4a\)</p> | Tangentens lutning vid \(x=2\) är \(f'(2)\)</p>
+2.725 | \[4a=12\] | \[f'(x)=2ax\quad\Rightarrow\quad f'(2)=4a\]
+2.725 | Dela med 4</p> | Riktningskoefficienten är 12: \(f'(2)=12\)</p>
+2.725 | \[a=3\] | \[4a=12\quad\Rightarrow\quad a=3\]
+2.726 | \(f'(-1)=2a\cdot(-1)=-2a\)</p> | Tangentens lutning vid \(x=-1\) är \(f'(-1)\)</p>
+2.726 | \[-2a=-8\] | \[f'(x)=2ax\quad\Rightarrow\quad f'(-1)=-2a\]
+2.726 | Dela med \(-2\)</p> | Riktningskoefficienten är \(-8\): \(f'(-1)=-8\)</p>
+2.726 | \[a=4\] | \[-2a=-8\quad\Rightarrow\quad a=4\]
+4.428 | </strong> 120</p> | </strong> \(v=120^\circ\)</p>
+4.440 | \[q=\frac84=2\] | \[k=\frac84=2\]
+4.440 | </strong> \(2\)</p> | </strong> \(k=2\)</p>
+# mato2
+1.312 | Hur kan \(-\sin x\) skrivas som sinus för en annan vinkel? När är två sinusvärden lika? | Hur kan \(3x\) och \(x\) skrivas med hjälp av \(2x\)? Vad blir kvar när de två additionsformlerna adderas?
+3.101 | Rotationsaxeln är \(y=-1\), så radierna blir \(\sqrt x+1\) och \(\dfrac{x}{2}+1\). Vilken är ytterradien? | Hur långt är det från axeln \(y=-1\) upp till var och en av kurvorna? Vilket av avstånden är ytterradien?
+3.106 | När passerar vattenvolymen första gången 300 liter? | Efter hur lång tid är det 300 liter vatten i badtunnan?
+3.114 | Bestäm det största möjliga värdet på intervallets längd \(b-a\) när \(C\) antar sitt största möjliga värde. | Hur långt är intervallet, \(b-a\), när \(C\) har sitt största möjliga värde?
+3.114 | Bestäm den största möjliga längden \(b-a\) om \(C=0\). | Hur långt kan intervallet, \(b-a\), som mest vara om \(C=0\)?
