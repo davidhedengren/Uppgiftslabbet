@@ -60801,7 +60801,7 @@ window.BANK2 = [
       {
         "txt": "Stjärnan drar ihop sig och värms av gravitationen hela tiden.",
         "ratt": false,
-        "kommentar": "Stjärnans tyngd balanseras av fusionen. Den drar inte ihop sig hela tiden."
+        "kommentar": "Trycket från den heta gasen balanserar tyngdkraften inåt, så stjärnan drar inte ihop sig under huvudserien."
       },
       {
         "txt": "Järn fusioneras till tyngre grundämnen.",

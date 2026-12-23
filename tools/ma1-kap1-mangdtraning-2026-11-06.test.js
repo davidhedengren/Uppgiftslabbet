@@ -46,7 +46,7 @@ function raknaDel(t) {
     const varden = [...m[2].matchAll(/\\\(([a-z])=(-?[\d{},]+)\\\)/g)].map(x => [x[1], Number(x[2].replace('{,}', '.'))]);
     return {typ: 'tal', varde: Function(...varden.map(x => x[0]), `return ${js(m[1])};`)(...varden.map(x => x[1]))};
   }
-  if ((m = r.match(/^Formeln \\\((\w)=(.+?)\\\) är given\. Beräkna \\\((\w)\\\) då (.+)\.$/))) {
+  if ((m = r.match(/\\\((\w)=(.+?)\\\)[^\\]*(?:\\\(\w\\\)[^\\]*)*\. Beräkna \\\((\w)\\\) då (.+)\.$/))) {
     const [, subj, hl, okand, txt] = m;
     const givna = Object.fromEntries([...txt.matchAll(/\\\(([A-Za-z])=([\d{},]+)\\\)/g)].map(x => [x[1], Number(x[2].replace('{,}', '.'))]));
     const sattIn = (s) => s.replace(/[A-Za-z]/g, ch => ch in givna ? `(${givna[ch]})` : ch);
@@ -59,7 +59,7 @@ function raknaDel(t) {
 
 function delfragor(u) {
   if (u.spelDelar) return u.spelDelar.map(d => d.t);
-  return [u.t.replace(/^<p>(Formeln .*? är given\.)<\/p><p>/, '<p>$1 ')];
+  return [u.t];
 }
 
 test('52 nya uppgifter i kapitel 1 med 1–4 delar', () => {
@@ -79,7 +79,7 @@ test('svaren stämmer med frågan, räknat oberoende av byggaren', () => {
     const svar = Array.isArray(u.rättSvar) ? u.rättSvar : [u.rättSvar];
     delfragor(u).forEach((t, i) => {
       n++;
-      const r = raknaDel(t.replace(/^<p>(Formeln .*? är given\.)<\/p><p>/, '<p>$1 '));
+      const r = raknaDel(t);
       if (r.typ === 'tal') { assert.ok(nara(Number(svar[i]), r.varde), `${id} del ${i}: ${svar[i]} ≠ ${r.varde}`); return; }
       // Förenklat svar: samma värde som frågan för flera x, inga parenteser och högst en term per potens.
       const f = fn(r.fraga, r.v), g = fn(String(svar[i]), r.v);
