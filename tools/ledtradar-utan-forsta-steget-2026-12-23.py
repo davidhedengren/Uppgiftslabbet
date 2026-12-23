@@ -36,7 +36,7 @@ LED = {
         '3.206': r'Måste en graf vända där tangenten är horisontell? Kan du komma på en graf som planar ut och sedan fortsätter åt samma håll?',
         '3.313': r'Vad gäller för derivatan i ett lokalt minimum? Hur byter den tecken där?',
         '3.586': r'Vilken kurva är grafen till \(y=\sqrt{9-x^2}\)? Hur kan du se det om du får bort rottecknet?',
-        '3.725': r'Var skär graferna varandra? Vilken av dem ligger överst där emellan?',
+        '3.725': r'Var skär graferna varandra? Vilken av dem ligger överst däremellan?',
         '3.772': r'Vilket tecken har derivatan där \(f\) är avtagande? Hur byter den tecken i en minimipunkt?',
         '3.875': r'Vilken funktion har derivatan \(3t^2\)? Vad är \(V(0)\) när klassen börjar med ett underskott?',
         '3.1323': r'För vilka \(x\) är derivatan 0? Vilket tecken har den mellan och utanför nollställena?',

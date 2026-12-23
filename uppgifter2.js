@@ -41622,7 +41622,7 @@ window.BANK2 = [
     "typ": "jordbävningens avstånd",
     "poang": "(0/6/0)",
     "t": "<p>P-vågor från en jordbävning går snabbare än S-vågor. Anta att vågorna går raka vägen.</p><ol type=\"a\"><li>P-vågen har hastigheten 8 000 m/s och S-vågen 4 500 m/s. S-vågen kommer 2,0 minuter efter P-vågen. Hur långt bort var jordbävningen?</li><li>P-vågen har hastigheten 8,5 km/s och S-vågen 5,5 km/s. S-vågen kommer 1,5 minuter efter P-vågen. Hur långt bort var jordbävningen?</li><li>Vid en underjordisk explosion har P-vågen hastigheten 10,0 km/s och S-vågen 8,0 km/s. De registreras med 2,0 s mellanrum. Hur långt bort var explosionen?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma sträcka, olika tid: \\(t=\\dfrac{s}{v}\\)</p><p>S-vågen behöver 2,0 min = 120 s mer än P-vågen.</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{s}{4\\,500}-\\frac{s}{8\\,000}=120\\\\&s(\\frac{1}{4\\,500}-\\frac{1}{8\\,000})=120\\\\&s\\cdot9{,}722\\cdot10^{-5}=120\\\\&s\\approx1{,}23\\cdot10^6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jordbävningen var 1 200 km bort, alltså 1,2 · 10⁶ m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma sträcka, olika tid: \\(t=\\dfrac{s}{v}\\)</p><p>S-vågen behöver 1,5 min = 90 s mer än P-vågen.</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{s}{5\\,500}-\\frac{s}{8\\,500}=90\\\\&s(\\frac{1}{5\\,500}-\\frac{1}{8\\,500})=90\\\\&s\\cdot6{,}417\\cdot10^{-5}=90\\\\&s\\approx1{,}40\\cdot10^6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jordbävningen var 1 400 km bort, alltså 1,4 · 10⁶ m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma sträcka, olika tid: \\(t=\\dfrac{s}{v}\\)</p><p>S-vågen behöver 2,0 s mer än P-vågen.</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{s}{8\\,000}-\\frac{s}{10\\,000}=2{,}0\\\\&s(\\frac{1}{8\\,000}-\\frac{1}{10\\,000})=2{,}0\\\\&s\\cdot2{,}5\\cdot10^{-5}=2{,}0\\\\&s=80\\,000\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Explosionen var 80 km bort, alltså 80 000 m.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma sträcka, olika tid: \\(t=\\dfrac{s}{v}\\)</p><p>S-vågen behöver 2,0 min = 120 s mer än P-vågen.</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{s}{4\\,500}-\\frac{s}{8\\,000}=120\\\\&s\\left(\\frac{1}{4\\,500}-\\frac{1}{8\\,000}\\right)=120\\\\&s\\cdot9{,}722\\cdot10^{-5}=120\\\\&s\\approx1{,}23\\cdot10^6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jordbävningen var 1 200 km bort, alltså 1,2 · 10⁶ m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma sträcka, olika tid: \\(t=\\dfrac{s}{v}\\)</p><p>S-vågen behöver 1,5 min = 90 s mer än P-vågen.</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{s}{5\\,500}-\\frac{s}{8\\,500}=90\\\\&s\\left(\\frac{1}{5\\,500}-\\frac{1}{8\\,500}\\right)=90\\\\&s\\cdot6{,}417\\cdot10^{-5}=90\\\\&s\\approx1{,}40\\cdot10^6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jordbävningen var 1 400 km bort, alltså 1,4 · 10⁶ m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma sträcka, olika tid: \\(t=\\dfrac{s}{v}\\)</p><p>S-vågen behöver 2,0 s mer än P-vågen.</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{s}{8\\,000}-\\frac{s}{10\\,000}=2{,}0\\\\&s(\\frac{1}{8\\,000}-\\frac{1}{10\\,000})=2{,}0\\\\&s\\cdot2{,}5\\cdot10^{-5}=2{,}0\\\\&s=80\\,000\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Explosionen var 80 km bort, alltså 80 000 m.</p></div></div></div>",
     "id": "2.435",
     "miniräknare": true,
     "geogebra": false,
@@ -41666,7 +41666,7 @@ window.BANK2 = [
         "etikett": "a",
         "fraga": "P-vågen har hastigheten 8 000 m/s och S-vågen 4 500 m/s. S-vågen kommer 2,0 minuter efter P-vågen. Hur långt bort var jordbävningen?",
         "t": "<p>P-vågor från en jordbävning går snabbare än S-vågor. Anta att vågorna går raka vägen.</p><p>P-vågen har hastigheten 8 000 m/s och S-vågen 4 500 m/s. S-vågen kommer 2,0 minuter efter P-vågen. Hur långt bort var jordbävningen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma sträcka, olika tid: \\(t=\\dfrac{s}{v}\\)</p><p>S-vågen behöver 2,0 min = 120 s mer än P-vågen.</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{s}{4\\,500}-\\frac{s}{8\\,000}=120\\\\&s(\\frac{1}{4\\,500}-\\frac{1}{8\\,000})=120\\\\&s\\cdot9{,}722\\cdot10^{-5}=120\\\\&s\\approx1{,}23\\cdot10^6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jordbävningen var 1 200 km bort, alltså 1,2 · 10⁶ m.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma sträcka, olika tid: \\(t=\\dfrac{s}{v}\\)</p><p>S-vågen behöver 2,0 min = 120 s mer än P-vågen.</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{s}{4\\,500}-\\frac{s}{8\\,000}=120\\\\&s\\left(\\frac{1}{4\\,500}-\\frac{1}{8\\,000}\\right)=120\\\\&s\\cdot9{,}722\\cdot10^{-5}=120\\\\&s\\approx1{,}23\\cdot10^6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jordbävningen var 1 200 km bort, alltså 1,2 · 10⁶ m.</p></div>",
         "ledtrad": "<p>Hur kan du skriva tiden för varje våg med samma sträcka? Vilken enhet ska tidsskillnaden ha?</p>",
         "niva": "C",
         "poang": "(0/2/0)",
@@ -41676,7 +41676,7 @@ window.BANK2 = [
         "etikett": "b",
         "fraga": "P-vågen har hastigheten 8,5 km/s och S-vågen 5,5 km/s. S-vågen kommer 1,5 minuter efter P-vågen. Hur långt bort var jordbävningen?",
         "t": "<p>P-vågor från en jordbävning går snabbare än S-vågor. Anta att vågorna går raka vägen.</p><p>P-vågen har hastigheten 8,5 km/s och S-vågen 5,5 km/s. S-vågen kommer 1,5 minuter efter P-vågen. Hur långt bort var jordbävningen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma sträcka, olika tid: \\(t=\\dfrac{s}{v}\\)</p><p>S-vågen behöver 1,5 min = 90 s mer än P-vågen.</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{s}{5\\,500}-\\frac{s}{8\\,500}=90\\\\&s(\\frac{1}{5\\,500}-\\frac{1}{8\\,500})=90\\\\&s\\cdot6{,}417\\cdot10^{-5}=90\\\\&s\\approx1{,}40\\cdot10^6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jordbävningen var 1 400 km bort, alltså 1,4 · 10⁶ m.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma sträcka, olika tid: \\(t=\\dfrac{s}{v}\\)</p><p>S-vågen behöver 1,5 min = 90 s mer än P-vågen.</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{s}{5\\,500}-\\frac{s}{8\\,500}=90\\\\&s\\left(\\frac{1}{5\\,500}-\\frac{1}{8\\,500}\\right)=90\\\\&s\\cdot6{,}417\\cdot10^{-5}=90\\\\&s\\approx1{,}40\\cdot10^6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jordbävningen var 1 400 km bort, alltså 1,4 · 10⁶ m.</p></div>",
         "ledtrad": "<p>Hur kan du skriva tiden för varje våg med samma sträcka? Vilka enheter ska farterna och tiden ha?</p>",
         "niva": "C",
         "poang": "(0/2/0)",
@@ -58946,7 +58946,7 @@ window.BANK2 = [
     "typ": "pendelur som går för sakta",
     "poang": "(0/1/2)",
     "t": "<p>Ett pendelur flyttar visaren en sekund per hel svängning. Med pendellängden 0,9930 m går uret 21 s för sakta per dygn. Hur mycket ska pendeln kortas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden nu och perioden när uret går rätt</p><p>Uret visar en sekund per svängning och går 21 s för sakta. Pendeln gör alltså 86 379 svängningar på ett dygn, men ska göra 86 400.</p><div class=\"facit-matte\">\\[\\frac{T_\\text{rätt}}{T_\\text{nu}}=\\frac{86\\,379}{86\\,400}\\]</div></li><li><p class=\"facit-rubrik\">Längden är proportionell mot \\(T^2\\)</p><div class=\"facit-matte\">\\[l=0{,}9930\\cdot(\\frac{86\\,379}{86\\,400})^2\\approx0{,}992517\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Så mycket ska pendeln kortas</p><div class=\"facit-matte\">\\[0{,}9930-0{,}992517=0{,}000483\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pendeln ska kortas 0,48 mm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Perioden nu och perioden när uret går rätt</p><p>Uret visar en sekund per svängning och går 21 s för sakta. Pendeln gör alltså 86 379 svängningar på ett dygn, men ska göra 86 400.</p><div class=\"facit-matte\">\\[\\frac{T_\\text{rätt}}{T_\\text{nu}}=\\frac{86\\,379}{86\\,400}\\]</div></li><li><p class=\"facit-rubrik\">Längden är proportionell mot \\(T^2\\)</p><div class=\"facit-matte\">\\[l=0{,}9930\\cdot\\left(\\frac{86\\,379}{86\\,400}\\right)^2\\approx0{,}992517\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Så mycket ska pendeln kortas</p><div class=\"facit-matte\">\\[0{,}9930-0{,}992517=0{,}000483\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pendeln ska kortas 0,48 mm.</p></div>",
     "id": "2.501",
     "miniräknare": true,
     "geogebra": false,
@@ -65591,7 +65591,7 @@ window.BANK2 = [
     {
       "txt": "Den blir noll",
       "ratt": false,
-      "kommentar": "Flödet ändras fortfarande."
+      "kommentar": "Flödet genom spolen ändras när magneten rör sig, så det induceras en spänning."
     }
   ],
   "typ": "snabbare förändring ger större spänning, begrepp",
@@ -69177,12 +69177,12 @@ window.BANK2 = [
     {
       "txt": "Temperaturen sjunker och luminositeten minskar",
       "ratt": false,
-      "kommentar": "Pilen går uppåt."
+      "kommentar": "Pilen går uppåt, och det betyder att luminositeten ökar."
     },
     {
       "txt": "Båda är oförändrade",
       "ratt": false,
-      "kommentar": "Stjärnan flyttar sig i diagrammet."
+      "kommentar": "Pilen går både åt höger och uppåt, så både temperaturen och luminositeten ändras."
     }
   ]
 },

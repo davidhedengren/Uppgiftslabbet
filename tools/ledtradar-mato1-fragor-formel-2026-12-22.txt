@@ -5042,7 +5042,7 @@
 ? Vad blir integralen, uttryckt i \(k\)? Vad ska den vara lika med?
 
 ## 3.167
-? Var skär graferna varandra? Vilken av dem ligger överst där emellan?
+? Var skär graferna varandra? Vilken av dem ligger överst däremellan?
 
 ## 3.179
 ? Vilket av \(F\)-värdena hör till den övre gränsen? Kan integralen bli negativ?
@@ -5096,7 +5096,7 @@
 ? Hur stora är areorna ovanför och under axeln? Hur mycket ändras då \(f\) från \(x=0\) till \(x=4\)?
 
 ## 3.323
-? För vilka \(x\) är \(x^2=x+2\)? Vilken graf ligger överst där emellan?
+? För vilka \(x\) är \(x^2=x+2\)? Vilken graf ligger överst däremellan?
 
 ## 3.324
 ? Vad blir integralen om \(k\) får stå kvar? Vad ska den vara lika med?
@@ -5108,7 +5108,7 @@
 ? Hur skriver du in integranden och gränserna i verktyget? När ska du avrunda?
 
 ## 3.428
-? För vilka \(x\) är \(f(x)=g(x)\)? Vilken graf ligger överst där emellan?
+? För vilka \(x\) är \(f(x)=g(x)\)? Vilken graf ligger överst däremellan?
 
 ## 3.461
 ? Hur skriver du in exponenten \(-x^2\) i verktyget så att bara \(x\) kvadreras?
@@ -5149,7 +5149,7 @@
 ? Vad får du när du deriverar en integral med avseende på dess övre gräns?
 
 ## 3.501
-? Vilken funktion har derivatan \(2x+1\)? Vilka sidor och vilken höjd har parallelltrapetset i figuren?
+? Vilken funktion har derivatan \(2x+1\)? Vilka sidor och vilken höjd har parallelltrapetsen i figuren?
 
 ## 3.502
 ? Vilken funktion har derivatan \(x^2\)? Vad är \(4^3\) och \(1^3\)?
@@ -5164,7 +5164,7 @@
 ? Vad händer med integralens värde när \(b\) växer? Hur kan verktyget hitta det \(b\) som ger 1?
 
 ## 3.537
-? För vilka \(x\) är \(x^2=2x+3\)? Vilken graf ligger överst där emellan?
+? För vilka \(x\) är \(x^2=2x+3\)? Vilken graf ligger överst däremellan?
 
 ## 3.580
 ? Hur skriver du in \(e^{-x^2}\) och de två gränserna i verktyget?
@@ -5236,7 +5236,7 @@
 ? Vad säger huvudsatsen om \(G'(x)\)? Vad blir det när \(x=3\)?
 
 ## 3.725
-? För vilka \(x\) är \(4-x^2=x+2\)? Vilken graf ligger överst där emellan?
+? För vilka \(x\) är \(4-x^2=x+2\)? Vilken graf ligger överst däremellan?
 
 ## 3.750
 ? Vilken funktion har derivatan \(6x^2\)? Vad är den när \(x=2\) och när \(x=1\)?
@@ -5410,7 +5410,7 @@
 ? Var skär graferna varandra, uttryckt i \(k\)? Vad blir arean, uttryckt i \(k\)?
 
 ## 5.07
-? Vilken funktion har derivatan \(2x+1\)? Hur kan du kontrollera arean med ett parallelltrapets?
+? Vilken funktion har derivatan \(2x+1\)? Hur kan du kontrollera arean med en parallelltrapets?
 
 ## 5.11
 ? Hur mycket ändras \(f\) från \(x=0\) till \(x=2\)? Vad var den från början?
@@ -5606,7 +5606,7 @@
 ? Vilken enhet får effekten gånger tiden när tiden är i minuter? Hur gör du om den till kWh?
 
 ## 3.48
-? För vilka \(x\) är \(4-x^2=x\)? Vilken kurva ligger överst där emellan?
+? För vilka \(x\) är \(4-x^2=x\)? Vilken kurva ligger överst däremellan?
 
 ## 3.60
 ? Vad betyder arean under hastighetsgrafen? Vilken figur bildar den?

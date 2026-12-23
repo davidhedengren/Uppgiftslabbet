@@ -97,7 +97,7 @@ for(const[area,cases]of [['fjadrar',springs],['gravitation',gravity]])test(`Kapi
 });
 test('Avstånd kvadreras i gravitationsfacit och blykloten överlappar inte',()=>{
  assert.match(q('4.9').spelDelar[0].s,/\{\(5\{,\}0\\cdot10\^6\)\^2\}/);assert.match(q('4.348').s,/\\frac\{r\}\{4r\}/);assert.match(q('4.354').s,/\\frac\{R\}\{2R\}/);
- for(const id of ['4.379','4.385'])assert.match(q(id).s,/\\frac\{G M_\{2\}\}\{\(d-x\)\^2\}/);
+ for(const id of ['4.379','4.385'])assert.match(q(id).s,/\\d?frac\{G ?M_(?:2|\{2\})\}\{\(d-x\)\^2\}/);
  assert.match(q('4.746').t,/45,0 cm/);assert.match(q('4.746').t,/10\^\{-11\}/);
  assert.match(q('4.63').spelDelar[3].s,/\\frac\{29\{,\}46\}\{600\}/);
  assert.doesNotMatch(q('3.336').spelDelar[1].s,/komposanter från a/);
