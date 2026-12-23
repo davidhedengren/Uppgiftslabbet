@@ -77,7 +77,7 @@ def u_pannkakor():
         'Pappa steker pannkakor och lägger varje ny pannkaka överst på tallriken. Pannkakorna heter A, B, C och D i den '
         'ordning de stektes. Barnen tar alltid den översta pannkakan.')
     return uppgift('1.120', F_STEG, intro, [
-        val('Ali tar den första pannkakan. Vilken får han?', [
+        val('Ali tar den första pannkakan. Vilken pannkaka får Ali?', [
             alt('Pannkaka D', True, 'D stektes sist och ligger överst, så den tas först.'),
             alt('Pannkaka A', False, 'A stektes först och ligger längst ned. Den tas sist.'),
             alt('Pannkaka B', False, 'B ligger näst längst ned under C och D.'),

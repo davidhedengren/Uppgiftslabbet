@@ -60,6 +60,15 @@ i kapitlet håller sig under 240 tecken (`ai-speltrad-kortare-2026-12-01`).
   högst ett ”Motivera”. 0.63 ”Motivera dina svar.” gäller hela uppgiften och står kvar.
 - Några långa sammanhang från omgång 2 är kortade, så att snittet i kapitlet håller sig under 240 tecken.
 
+## Omgång 4: facitrader i alfa–beta, ord i köuppgifterna och pronomen (klar)
+
+- Delkortens och huvudfacits allmänna rad ”Om båda väljer så bra de kan slutar spelet i ett läge som är värt N för MAX.” i
+  alfa–beta 3.141–3.190 säger nu vad värdet betyder i uppgiftens sammanhang (`BET_AB2`, 50 uppgifter).
+- 1.77–1.82 hade sammanhang med kunder, utskrifter, lådor, meddelanden, webbsidor och ändringar, men stegen och frågorna
+  sa ”ta ut en nod” och ”Noden D”. Nu används uppgiftens eget ord överallt, även i alternativ och rättSvar
+  (`tools/sprak/ai_ko_sammanhang_2026-12-23.py`). Testet `ai-mangdtraning-2026-11-12` godtar uppgiftens ord.
+- Pronomen som gissas från ett namn är borttagna: 1.120 ”Vilken får han?”, 1.130 ”Har hon rätt?” och 2.82 (Lisa).
+
 ## Lägestabell
 
 | Område | Läst | Åtgärdat | Kvar |
@@ -68,4 +77,5 @@ i kapitlet håller sig under 240 tecken (`ai-speltrad-kortare-2026-12-01`).
 | Alfa–beta 3.141–3.215, 3.232–3.255 | papper, facit | sammanhang, facitrad i tillämpningarna | – |
 | Spelträd 3.01–3.80 | papper | 3.61–3.78 | 3.01–3.42 är rena träd utan sammanhang (avsiktligt för grundträning) |
 | Agenter och miljöer 0.01–0.44 | papper | 0.43, 0.44 | samma scenariomeningar återkommer i 0.11–0.37 (bedöm) |
+| Kö och stack | papper, delkort | 1.77–1.82, 1.120 | – |
 | Övriga områden | maskinell sökning | – | läsa papper, delkort, kommentarer och facit |

@@ -347,6 +347,62 @@ def andra_efter_figur(u):
 # 3.61 talade om A:s värde i inledningen och frågade sedan efter det i a).
 AVSLOJAR = {'3.61': '<p>A undersöks först och får värdet 4.</p>'}
 
+# Alfa–beta 3.141–3.190 hade en allmän facitrad: ”Om båda väljer så bra de kan slutar spelet i ett läge som är värt N för
+# MAX.” Den säger nu vad värdet betyder i sammanhanget (huvudfacit och delkort a). id: (rotvärde, ny mening)
+BET_ALLM = 'Om båda väljer så bra de kan slutar spelet i ett läge som är värt {} för MAX.'
+BET_AB2 = {
+    '3.141': (2, 'Om båda spelar så bra de kan når programmet en ställning som det bedömer till 2.'),
+    '3.142': (5, 'Om båda spelar så bra de kan får Clara 5 poäng.'),
+    '3.143': (9, 'Om båda spelar så bra de kan når programmet en ställning som det bedömer till 9.'),
+    '3.144': (8, 'Om båda spelar så bra de kan erövrar Leia 8 öar.'),
+    '3.145': (12, 'Om båda spelar så bra de kan får Majken 12 poäng.'),
+    '3.146': (11, 'Om båda spelar så bra de kan får Lukas 11 poäng.'),
+    '3.147': (3, 'Om båda spelar så bra de kan når programmet en ställning som det bedömer till 3.'),
+    '3.148': (8, 'Om båda spelar så bra de kan får Elin 8 poäng.'),
+    '3.149': (12, 'Om båda robotarna väljer så bra de kan målar den gula roboten 12 rutor.'),
+    '3.150': (11, 'Om båda spelar så bra de kan får Ellen 11 poäng.'),
+    '3.151': (5, 'Om båda spelar så bra de kan når datorn en ställning som den bedömer till 5.'),
+    '3.152': (6, 'Om båda spelar så bra de kan får AI:n 6 poäng.'),
+    '3.153': (6, 'Om båda spelar så bra de kan får Edvin 6 poäng.'),
+    '3.154': (6, 'Om båda väljer så bra de kan samlar AI:n 6 mynt.'),
+    '3.155': (10, 'Om båda spelar så bra de kan tar Stina 10 stick.'),
+    '3.156': (13, 'Om båda robotarna väljer så bra de kan tar den svarta roboten 13 flaggor.'),
+    '3.157': (11, 'Om båda spelar så bra de kan når programmet en ställning som det bedömer till 11.'),
+    '3.158': (12, 'Om båda spelar så bra de kan når programmet en ställning som det bedömer till 12.'),
+    '3.159': (5, 'Om båda spelar så bra de kan når programmet en ställning som det bedömer till 5.'),
+    '3.160': (4, 'Om båda spelar så bra de kan får Nova 4 poäng.'),
+    '3.161': (7, 'Om båda spelar så bra de kan får Olle 7 poäng.'),
+    '3.162': (12, 'Om båda spelar så bra de kan får Märta 12 poäng.'),
+    '3.163': (6, 'Om båda spelar så bra de kan når roboten en ställning som den bedömer till 6.'),
+    '3.164': (5, 'Om båda spelar så bra de kan får Linus 5 poäng.'),
+    '3.165': (5, 'Om båda spelar så bra de kan når appen en ställning som den bedömer till 5.'),
+    '3.166': (11, 'Om båda spelar så bra de kan vinner Ellie med 11 poäng.'),
+    '3.167': (1, 'Om båda spelar så bra de kan når programmet en ställning som det bedömer till 1, alltså lite till sin fördel.'),
+    '3.168': (0, 'Om båda spelar så bra de kan blir det oavgjort mellan mormor och Leon.'),
+    '3.169': (7, 'Om båda robotarna väljer så bra de kan samlar den röda roboten 7 fler bollar än den blå.'),
+    '3.170': (-4, 'Om båda spelar så bra de kan förlorar Liv med 4 poäng.'),
+    '3.171': (2, 'Om båda spelar så bra de kan når datorn en ställning som den bedömer till 2, alltså lite till sin fördel.'),
+    '3.172': (6, 'Om båda väljer så bra de kan kommer AI-föraren i mål 6 sekunder före den mänskliga föraren.'),
+    '3.173': (3, 'Om båda spelar så bra de kan når programmet en ställning som det bedömer till 3, alltså till sin fördel.'),
+    '3.174': (3, 'Om båda spelar så bra de kan vinner Nelly med 3 poäng.'),
+    '3.175': (7, 'Om båda spelar så bra de kan når programmet en ställning som det bedömer till 7, alltså till sin fördel.'),
+    '3.176': (-1, 'Om båda spelar så bra de kan får Kian ett område mer än Lea.'),
+    '3.177': (7, 'Om båda spelar så bra de kan vinner pappa Jonas med 7 poäng.'),
+    '3.178': (8, 'Om båda spelar så bra de kan vinner Nadia med 8 poäng.'),
+    '3.179': (3, 'Om båda spelar så bra de kan vinner AI:n med 3 poäng.'),
+    '3.180': (4, 'Om båda spelar så bra de kan når programmet en ställning som det bedömer till 4, alltså till sin fördel.'),
+    '3.181': (13, 'Om båda spelar så bra de kan når programmet en ställning som det bedömer till 13, alltså klart till sin fördel.'),
+    '3.182': (3, 'Om båda spelar så bra de kan når programmet en ställning som det bedömer till 3, alltså till sin fördel.'),
+    '3.183': (-1, 'Om båda spelar så bra de kan förlorar Alice med 1 poäng.'),
+    '3.184': (6, 'Om båda spelar så bra de kan vinner AI:n 6 i spelets valuta.'),
+    '3.185': (-4, 'Om båda spelar så bra de kan förlorar Love med 4 poäng.'),
+    '3.186': (8, 'Om båda spelar så bra de kan vinner Selin med 8 poäng.'),
+    '3.187': (14, 'Om båda spelar så bra de kan når programmet en ställning som det bedömer till 14, alltså klart till sin fördel.'),
+    '3.188': (-2, 'Om båda robotarna väljer så bra de kan blir läget värt −2 för den röda roboten, alltså lite till den grönas fördel.'),
+    '3.189': (1, 'Om båda spelar så bra de kan vinner Sixten med 1 poäng.'),
+    '3.190': (9, 'Om båda spelar så bra de kan vinner Yusuf 9 spelpengar.'),
+}
+
 # Spelarna i ledtrådarna där sammanhanget byts ut (”där väljer spararen”).
 LED = {
     '3.228': [('där väljer börsen', 'där väljer vädret'), ('där väljer spararen', 'där väljer odlaren')],
@@ -403,6 +459,13 @@ def main():
     for id_ in NY_FIG:
         andra_efter_figur(U[id_])
     assert len({v[2] for v in NY_FIG.values()} | {v[3] for v in NY.values()}) == len(NY) + len(NY_FIG)
+    for id_, (varde, ny_bet) in BET_AB2.items():
+        u = U[id_]
+        gammal_bet = BET_ALLM.format(str(varde).replace('-', '−'))
+        assert u['spelDelar'][0]['rättSvar'] in (varde,) or gammal_bet in u['s'] or ny_bet in u['s'], id_
+        for obj in [u] + u['spelDelar']:
+            obj['s'] = obj['s'].replace(gammal_bet, ny_bet)
+        assert ny_bet in u['s'] and 'slutar spelet i ett läge' not in u['s'], id_
     for id_, mening in AVSLOJAR.items():
         u = U[id_]
         u['spelIntro'] = u['spelIntro'].replace(mening, '')

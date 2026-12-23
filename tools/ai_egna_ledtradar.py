@@ -730,7 +730,7 @@ LEDTRADAR = {
 '1.77a': 'Q står först i skrivarkön. Nya utskrifter ställs sist. Skriv upp kön efter varje steg.',
 '1.77b': 'Efter alla steg är tre utskrifter borta. Vilka två är kvar, och vilken lades in först?',
 '1.78a': 'J läggs överst i ångrastacken och tas ut direkt. Fortsätt och skriv upp stacken efter varje steg.',
-'1.78b': 'C, Z och U ligger kvar under de nya stegen. Vilket steg lades in senast och togs inte ut?',
+'1.78b': 'C, Z och U ligger kvar under de nya ändringarna. Vilken ändring lades in senast och togs inte ut?',
 '1.79a': 'S står först vid kassan. Nya kunder ställer sig sist. Skriv upp kön efter varje steg.',
 '1.79b': 'Tre kunder har gått. Vilka står kvar, och vem kom först av dem?',
 '1.80a': 'U och P läggs överst i stapeln. Den låda som ligger överst tas ut först. Skriv upp stacken efter varje steg.',

@@ -185,7 +185,7 @@ def u_skattjakt():
                   'Upprepa tills målet tas ut eller kön är tom.'),
              step('Därför väntar BFS', 'M kontrolleras först när den tas ut. Det sker efter D och E.')],
             'Tänk på i vilken ordning stegen görs: ta ut, kontrollera, lägg in barnen.', tn=2,
-            papper='Ella säger att sökningen kan sluta redan när M läggs in i kön. Har hon rätt? Motivera.'),
+            papper='Ella säger att sökningen kan sluta redan när M läggs in i kön. Har Ella rätt? Motivera.'),
     ], 'Målet läggs in i kön före det tas ut. Sökningen är klar först vid uttaget.', ['procedur', 'begrepp'],
         omr='bfs')
 
