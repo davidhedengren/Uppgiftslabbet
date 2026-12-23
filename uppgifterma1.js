@@ -88275,7 +88275,7 @@ window.BANKMA1 = [
     "poang": "2/0/0",
     "t": "<p>En väg stiger 6 m på en horisontell sträcka av 100 m. Lutningen är alltså 6 %. Hur många grader lutar vägen?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den vågräta sträckan är kateter: \\(\\tan v=\\frac{6}{100}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}06\\approx3{,}4^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Jämför procent och grader</p><p>6 % lutning är bara 3,4°. Lutning i procent och vinkel i grader är olika mått.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,4°</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den horisontella sträckan är kateter: \\(\\tan v=\\frac{6}{100}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}06\\approx3{,}4^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Jämför procent och grader</p><p>6 % lutning är bara 3,4°. Lutning i procent och vinkel i grader är olika mått.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,4°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
@@ -88286,7 +88286,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Vilken kvot är 6 % mellan höjden och den vågräta sträckan? Vilken vinkel har den som tangens?</p>",
+    "ledtrad": "<p>Vilken kvot är 6 % mellan höjden och den horisontella sträckan? Vilken vinkel har den som tangens?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -88339,7 +88339,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>En vägskylt som visar 7 % betyder att höjdskillnaden är 7 m för varje 100 m i horisontell riktning.</p><p>a) En väg lutar 5 %. Hur många grader motsvarar det?<br>b) En mycket brant skidbacke lutar 47 grader. Hur många procents lutning motsvarar det?<br>c) En ramp lutar 12 %. Hur många grader är det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 % betyder 5 m upp på 100 m vågrätt: \\(\\tan v=0{,}05\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}05\\approx2{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,9°</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen i procent är tangens för vinkeln: \\(\\tan47^\\circ\\approx1{,}072\\)</p><p>Backen stiger 1,072 m för varje meter vågrätt, alltså 107 m på 100 m.</p><div class=\"facit-matte\">\\[1{,}072=107\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Mer än 100 %</p><p>100 % lutning är 45°. En backe som är brantare än 45° lutar mer än 100 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 107 %</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">12 % betyder 12 m upp på 100 m vågrätt: \\(\\tan v=0{,}12\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}12\\approx6{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 6,8°</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 % betyder 5 m upp på 100 m horisontellt: \\(\\tan v=0{,}05\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}05\\approx2{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,9°</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen i procent är tangens för vinkeln: \\(\\tan47^\\circ\\approx1{,}072\\)</p><p>Backen stiger 1,072 m för varje meter horisontellt, alltså 107 m på 100 m.</p><div class=\"facit-matte\">\\[1{,}072=107\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Mer än 100 %</p><p>100 % lutning är 45°. En backe som är brantare än 45° lutar mer än 100 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 107 %</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">12 % betyder 12 m upp på 100 m horisontellt: \\(\\tan v=0{,}12\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}12\\approx6{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 6,8°</p></div></div></div></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
@@ -88370,7 +88370,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>En vägskylt som visar 7 % betyder att höjdskillnaden är 7 m för varje 100 m i horisontell riktning.</p><div class=\"spel-en-del\">En väg lutar 5 %. Hur många grader motsvarar det?</div>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 % betyder 5 m upp på 100 m vågrätt: \\(\\tan v=0{,}05\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}05\\approx2{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,9°</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 % betyder 5 m upp på 100 m horisontellt: \\(\\tan v=0{,}05\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}05\\approx2{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,9°</p></div>",
         "ledtrad": "<p>Vad är 5 % i decimalform? Vilken vinkel har det tangensvärdet?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -88378,7 +88378,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>En vägskylt som visar 7 % betyder att höjdskillnaden är 7 m för varje 100 m i horisontell riktning.</p><div class=\"spel-en-del\">En mycket brant skidbacke lutar 47 grader. Hur många procents lutning motsvarar det?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen i procent är tangens för vinkeln: \\(\\tan47^\\circ\\approx1{,}072\\)</p><p>Backen stiger 1,072 m för varje meter vågrätt, alltså 107 m på 100 m.</p><div class=\"facit-matte\">\\[1{,}072=107\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Mer än 100 %</p><p>100 % lutning är 45°. En backe som är brantare än 45° lutar mer än 100 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 107 %</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen i procent är tangens för vinkeln: \\(\\tan47^\\circ\\approx1{,}072\\)</p><p>Backen stiger 1,072 m för varje meter horisontellt, alltså 107 m på 100 m.</p><div class=\"facit-matte\">\\[1{,}072=107\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Mer än 100 %</p><p>100 % lutning är 45°. En backe som är brantare än 45° lutar mer än 100 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 107 %</p></div>",
         "ledtrad": "<p>Vad är \\(\\tan47^\\circ\\)? Hur många procent är det?</p>",
         "niva": "C",
         "poang": "0/1/0"
@@ -88387,7 +88387,7 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>En vägskylt som visar 7 % betyder att höjdskillnaden är 7 m för varje 100 m i horisontell riktning.</p><div class=\"spel-en-del\">En ramp lutar 12 %. Hur många grader är det?</div>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">12 % betyder 12 m upp på 100 m vågrätt: \\(\\tan v=0{,}12\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}12\\approx6{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 6,8°</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">12 % betyder 12 m upp på 100 m horisontellt: \\(\\tan v=0{,}12\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}12\\approx6{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 6,8°</p></div>",
         "ledtrad": "<p>Vilken vinkel har tangensvärdet 0,12?</p>",
         "niva": "C",
         "poang": "0/1/0"
@@ -88812,7 +88812,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "2/2/0",
     "t": "<p>Ett tak har lutningen 1:2,5. Det stiger 1 m på 2,5 m horisontellt.</p><span class=\"fig\"><svg width=\"430\" height=\"230\" viewBox=\"0 0 430 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"taklutning som höjd genom horisontell sträcka\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"75\" y1=\"175\" x2=\"212.5\" y2=\"175\" stroke=\"#2B2527\" stroke-width=\"3\"/>\n<line x1=\"212.5\" y1=\"175\" x2=\"212.5\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"3\"/>\n<line x1=\"75\" y1=\"175\" x2=\"212.5\" y2=\"120\" stroke=\"#B43123\" stroke-width=\"3\"/>\n<text x=\"143.75\" y=\"200\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.11\">2,5</text>\n<text x=\"230.5\" y=\"147.5\" font-family=\"monospace\" font-size=\"14.11\">1</text>\n<text x=\"129\" y=\"171\" font-family=\"monospace\" font-size=\"14.11\" text-anchor=\"middle\">v</text>\n</svg></span><p>a) Bestäm takvinkeln.<br>b) Om förhållandet ändras till 1:1,25, blir vinkeln då dubbelt så stor? Motivera ditt svar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den vågräta sträckan är kateter: \\(\\tan v=\\frac{1}{2{,}5}=0{,}4\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}4\\approx21{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 21,8°</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den gamla lutningen: \\(\\tan v=\\dfrac{1}{2{,}5}=0{,}4\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}4\\approx21{,}8^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Den nya lutningen: \\(\\tan v=\\frac{1}{1{,}25}=0{,}8\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}8\\approx38{,}7^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>\\(2\\cdot21{,}8^\\circ=43{,}6^\\circ\\), men vinkeln blir bara 38,7°. Vinkeln växer inte i takt med kvoten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, vinkeln blir cirka 38,7°, inte 43,6°.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den horisontella sträckan är kateter: \\(\\tan v=\\frac{1}{2{,}5}=0{,}4\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}4\\approx21{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 21,8°</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den gamla lutningen: \\(\\tan v=\\dfrac{1}{2{,}5}=0{,}4\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}4\\approx21{,}8^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Den nya lutningen: \\(\\tan v=\\frac{1}{1{,}25}=0{,}8\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}8\\approx38{,}7^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>\\(2\\cdot21{,}8^\\circ=43{,}6^\\circ\\), men vinkeln blir bara 38,7°. Vinkeln växer inte i takt med kvoten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, vinkeln blir cirka 38,7°, inte 43,6°.</p></div></div></div></div>",
     "familj": "Trigonometri i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -88859,7 +88859,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Ett tak har lutningen 1:2,5. Det stiger 1 m på 2,5 m horisontellt.</p><span class=\"fig\"><svg width=\"430\" height=\"230\" viewBox=\"0 0 430 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"taklutning som höjd genom horisontell sträcka\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"75\" y1=\"175\" x2=\"212.5\" y2=\"175\" stroke=\"#2B2527\" stroke-width=\"3\"/>\n<line x1=\"212.5\" y1=\"175\" x2=\"212.5\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"3\"/>\n<line x1=\"75\" y1=\"175\" x2=\"212.5\" y2=\"120\" stroke=\"#B43123\" stroke-width=\"3\"/>\n<text x=\"143.75\" y=\"200\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.11\">2,5</text>\n<text x=\"230.5\" y=\"147.5\" font-family=\"monospace\" font-size=\"14.11\">1</text>\n<text x=\"129\" y=\"171\" font-family=\"monospace\" font-size=\"14.11\" text-anchor=\"middle\">v</text>\n</svg></span><p>Bestäm takvinkeln.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den vågräta sträckan är kateter: \\(\\tan v=\\frac{1}{2{,}5}=0{,}4\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}4\\approx21{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 21,8°</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den horisontella sträckan är kateter: \\(\\tan v=\\frac{1}{2{,}5}=0{,}4\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}4\\approx21{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 21,8°</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "ledtrad": "<p>Vad är 1 delat med 2,5? Vilken vinkel har det tangensvärdet?</p>",
@@ -90939,7 +90939,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En gångväg stiger 1,4 m på 9,0 m horisontellt. Bestäm lutningsvinkeln.</p><span class=\"fig smal\"><svg width=\"430\" height=\"136\" viewBox=\"0 0 430 136\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rätvinklig triangel med utsatta mått\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"134\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><polygon points=\"46.0,90.5 332.0,90.5 332.0,46.0\" fill=\"#F7F5F3\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"319.0,90.5 319.0,77.5 332.0,77.5\" fill=\"none\" stroke=\"#50494B\" stroke-width=\"1.6\"/><text x=\"189.0\" y=\"111.5\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">9,0 m</text><text x=\"342.0\" y=\"73.2\" font-family=\"sans-serif\" font-size=\"13\">1,4 m</text><path d=\"M 72.0 90.5 A 26 26 0 0 0 71.7 86.5\" fill=\"none\" stroke=\"#50494B\" stroke-width=\"1.6\"/><text x=\"79.0\" y=\"69.7\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"600\">v</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjdökningen och den vågräta sträckan är kateter: \\(\\tan v=\\frac{1{,}4}{9{,}0}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}\\frac{1{,}4}{9{,}0}\\approx8{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 8,8°</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjdökningen och den horisontella sträckan är kateter: \\(\\tan v=\\frac{1{,}4}{9{,}0}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}\\frac{1{,}4}{9{,}0}\\approx8{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 8,8°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
@@ -93847,7 +93847,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En skateramp lutar 18° mot marken. Det horisontella avståndet mellan rampens ändar är 7,5 m. Hur stor är höjdskillnaden?</p><span class=\"fig\"><svg width=\"380\" height=\"230\" viewBox=\"0 0 380 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"rätvinklig triangel med korrekt markerad vinkel\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><path d=\"M60 180 L305.0 180 L305.0 100.4 Z\" fill=\"#F7F5F2\" stroke=\"#2B2527\" stroke-width=\"2\"/><rect x=\"290.0\" y=\"165\" width=\"15\" height=\"15\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.4\"/><text x=\"182.5\" y=\"202\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12\">7,5 m</text><text x=\"316.0\" y=\"140.2\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12\">h</text><polyline points=\"87.0,180.0 87.0,179.5 87.0,179.1 87.0,178.6 86.9,178.1 86.9,177.6 86.9,177.2 86.8,176.7 86.7,176.2 86.7,175.8 86.6,175.3 86.5,174.8 86.4,174.4 86.3,173.9 86.2,173.5 86.1,173.0 86.0,172.6 85.8,172.1 85.7,171.7\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"103.5\" y=\"177.1\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12\" fill=\"#B43123\">18°</text></svg></span>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden ligger mitt emot 18° och den vågräta sträckan intill: \\(\\tan18^\\circ=\\frac{h}{7{,}5}\\)</p><div class=\"facit-matte\">\\[h=7{,}5\\tan18^\\circ\\approx2{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,4 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden ligger mitt emot 18° och den horisontella sträckan intill: \\(\\tan18^\\circ=\\frac{h}{7{,}5}\\)</p><div class=\"facit-matte\">\\[h=7{,}5\\tan18^\\circ\\approx2{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,4 m</p></div>",
     "familj": "Beräkna sidor med sinus, cosinus och tangens",
     "geogebra": false,
     "miniräknare": true,
@@ -98048,7 +98048,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En väg stiger 60 m på en horisontell sträcka av 800 m. Vilken vinkel bildar vägen med horisontalplanet?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den vågräta sträckan är kateter: \\(\\tan v=\\frac{60}{800}=0{,}075\\)</p></li><li><p class=\"facit-rubrik\">Vinkeln med inversen till tangens</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}075\\approx4{,}3^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4,3°</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den horisontella sträckan är kateter: \\(\\tan v=\\frac{60}{800}=0{,}075\\)</p></li><li><p class=\"facit-rubrik\">Vinkeln med inversen till tangens</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}075\\approx4{,}3^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4,3°</p></div>",
     "familj": "Vinklar i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
@@ -98080,7 +98080,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du ser en båt från en utsiktsplats 25 m över vattnet. Siktlinjen till båten lutar 12° nedåt från horisontalplanet. Hur långt är det horisontellt från utsiktsplatsen till båten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln vid båten är också 12°</p><p>Siktlinjen lutar lika mycket mot vattenytan som mot det vågräta planet vid utsiktsplatsen.</p></li><li><p class=\"facit-rubrik\">Höjden 25 m ligger mitt emot 12° och avståndet intill: \\(\\tan12^\\circ=\\frac{25}{x}\\)</p><p>Låt \\(x\\) vara det sökta avståndet i meter.</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[x=\\frac{25}{\\tan12^\\circ}\\approx118\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 118 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln vid båten är också 12°</p><p>Siktlinjen lutar lika mycket mot vattenytan som mot det horisontella planet vid utsiktsplatsen.</p></li><li><p class=\"facit-rubrik\">Höjden 25 m ligger mitt emot 12° och avståndet intill: \\(\\tan12^\\circ=\\frac{25}{x}\\)</p><p>Låt \\(x\\) vara det sökta avståndet i meter.</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[x=\\frac{25}{\\tan12^\\circ}\\approx118\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 118 m</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
@@ -106246,14 +106246,14 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Antalet bokstäver i barnets namn",
+        "txt": "Hur ofta barnet får nya skor",
         "ratt": false,
-        "kommentar": "Antalet bokstäver i namnet påverkar varken skostorlek eller läsförmåga."
+        "kommentar": "Det påverkar inte läsförmågan."
       },
       {
-        "txt": "Färgen på skorna",
+        "txt": "Hur många böcker som finns hemma",
         "ratt": false,
-        "kommentar": "Skornas färg påverkar varken fotens storlek eller läsförmågan."
+        "kommentar": "Böcker hemma kan påverka läsningen men inte fötternas storlek."
       },
       {
         "txt": "Barnets ålder",
@@ -106261,9 +106261,9 @@ window.BANKMA1 = [
         "kommentar": "Äldre barn har större fötter och har läst längre."
       },
       {
-        "txt": "Veckodagen då lästestet görs",
+        "txt": "Barnets längd",
         "ratt": false,
-        "kommentar": "Veckodagen påverkar inte barnets skostorlek."
+        "kommentar": "Längden hänger ihop med skostorleken men gör inte att barnet läser bättre."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -106423,14 +106423,14 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Antalet bussar",
+        "txt": "Blåst",
         "ratt": false,
-        "kommentar": "Antalet bussar gör inte att fler använder paraply eller att gatorna blir blöta."
+        "kommentar": "Blåst gör inte gatorna blöta."
       },
       {
-        "txt": "Paraplyernas färg",
+        "txt": "Kyla",
         "ratt": false,
-        "kommentar": "Paraplyernas färg påverkar inte om gatorna blir blöta."
+        "kommentar": "Kyla gör inte att fler använder paraply."
       },
       {
         "txt": "Regn",
@@ -106438,9 +106438,9 @@ window.BANKMA1 = [
         "kommentar": "Regn ger både fler paraplyer och blöta gator."
       },
       {
-        "txt": "Gatans längd",
+        "txt": "Mycket trafik",
         "ratt": false,
-        "kommentar": "Gatans längd påverkar inte om det används paraply."
+        "kommentar": "Trafiken gör varken att gatorna blir blöta eller att fler använder paraply."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -106559,7 +106559,7 @@ window.BANKMA1 = [
         "kommentar": "Skadornas storlek beror främst på hur stor branden är, inte bara på antalet brandmän."
       },
       {
-        "txt": "Sambandet visar att färre brandmän alltid minskar skadorna.",
+        "txt": "Sambandet visar att färre brandmän skulle ge mindre skador.",
         "ratt": false,
         "kommentar": "Sambandet säger inget om vad som händer om man skickar färre brandmän."
       }
@@ -106815,12 +106815,12 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Skillnader mellan små grupper är alltid statistiskt signifikanta.",
+        "txt": "Skillnaden är statistiskt signifikant, eftersom grupperna är lika stora.",
         "ratt": false,
-        "kommentar": "Det är tvärtom: i små grupper är det svårare att visa att en skillnad är signifikant."
+        "kommentar": "Lika stora grupper gör inte en skillnad signifikant. I små grupper är det svårt att visa det."
       },
       {
-        "txt": "Små grupper gör att medelvärden aldrig kan beräknas.",
+        "txt": "Medelvärdet går bara att beräkna för grupper med minst tio elever.",
         "ratt": false,
         "kommentar": "Medelvärden kan beräknas även för små grupper. Problemet är att de är osäkra."
       },
@@ -106830,9 +106830,9 @@ window.BANKMA1 = [
         "kommentar": "Skillnaden kan ändras mycket om några få observationer byts ut."
       },
       {
-        "txt": "Stickprovsstorleken påverkar bara enheter och avrundning.",
+        "txt": "Medelvärdena 14 och 11 ligger för nära varandra för att jämföras.",
         "ratt": false,
-        "kommentar": "Stickprovets storlek påverkar hur säker slutsatsen är, inte vilken enhet eller avrundning som används."
+        "kommentar": "De går att jämföra. Frågan är om skillnaden kan bero på slumpen."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -107564,19 +107564,19 @@ window.BANKMA1 = [
         "kommentar": "Ordet säger redan att kundservicen är bra."
       },
       {
-        "txt": "Frågan har ett kalibreringsfel i en mätapparat.",
+        "txt": "Frågan är för kort för att ge säkra svar.",
         "ratt": false,
-        "kommentar": "Ingen mätapparat används här. Felet ligger i hur frågan är formulerad."
+        "kommentar": "En kort fråga är ofta tydligare. Felet är att ordet ”utmärkta” styr svaren."
       },
       {
-        "txt": "Frågan skapar bortfall eftersom ingen får svara.",
+        "txt": "Frågan ger bortfall, eftersom bara nöjda kunder får svara.",
         "ratt": false,
         "kommentar": "Alla får svara. Problemet är att ordet ”utmärkta” styr svaren."
       },
       {
-        "txt": "Frågan använder fel fysisk enhet.",
+        "txt": "Frågan ger ett urvalsfel, eftersom den handlar om kundservice.",
         "ratt": false,
-        "kommentar": "Frågan innehåller ingen fysisk enhet. Felet är att formuleringen är ledande."
+        "kommentar": "Urvalsfel handlar om vilka som får frågan, inte om vad den handlar om."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -107624,9 +107624,9 @@ window.BANKMA1 = [
         "kommentar": "Ett stort stickprov är inget problem. Felet ligger i frågans formulering."
       },
       {
-        "txt": "Enhetsfel",
+        "txt": "Bortfallsfel",
         "ratt": false,
-        "kommentar": "Frågan innehåller ingen enhet. Felet är att formuleringen är ledande."
+        "kommentar": "Bortfall betyder att personer inte svarar. Här är det frågans formulering som styr svaren."
       },
       {
         "txt": "Ledande formulering",
@@ -110432,9 +110432,9 @@ window.BANKMA1 = [
         "kommentar": "Läsarna bestämmer själva om de svarar, och de som är emot har starkast skäl."
       },
       {
-        "txt": "Enhetsfel",
+        "txt": "Minnesfel",
         "ratt": false,
-        "kommentar": "Enhetsfel betyder att enheter blandas ihop. Här är problemet att de som är emot bygget svarar mest."
+        "kommentar": "Ingen behöver minnas något här. Problemet är att de som är emot bygget svarar mest."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -110622,9 +110622,9 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Enhetsfel",
+        "txt": "Urvalsfel",
         "ratt": false,
-        "kommentar": "Enhetsfel betyder att enheter blandas ihop. Här är problemet att det är svårt att minnas."
+        "kommentar": "Urvalsfel handlar om vilka som får svara. Här är problemet att det är svårt att minnas."
       },
       {
         "txt": "Kalibreringsfel",
@@ -110672,9 +110672,9 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Kausalitet",
+        "txt": "Bortfall",
         "ratt": false,
-        "kommentar": "Kausalitet betyder orsakssamband och har inget med avläsning av en skala att göra."
+        "kommentar": "Bortfall betyder att personer inte svarar. Här läser alla av skalan, men lite olika."
       },
       {
         "txt": "Urvalsfel",
@@ -110727,14 +110727,14 @@ window.BANKMA1 = [
         "kommentar": "De blev utvalda men lämnade inget svar."
       },
       {
-        "txt": "Skalfel",
+        "txt": "Självurval",
         "ratt": false,
-        "kommentar": "Skalfel gäller mätskalor. Här är problemet att personer inte svarar."
+        "kommentar": "Självurval betyder att personer själva anmäler sig. Här var medlemmarna slumpvis valda."
       },
       {
-        "txt": "Räknefel",
+        "txt": "Stickprov",
         "ratt": false,
-        "kommentar": "Ingen räknar fel. Problemet är att 100 av de utvalda inte svarar."
+        "kommentar": "Stickprovet är alla 250 som blev utvalda."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -110772,9 +110772,9 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Korrelation",
+        "txt": "Systematiskt mätfel",
         "ratt": false,
-        "kommentar": "Korrelation beskriver samband mellan två variabler, inte hur noggrant något mäts."
+        "kommentar": "Ett systematiskt fel går åt samma håll varje gång. Här är problemet att svaret har för många decimaler."
       },
       {
         "txt": "Orimlig precision",
@@ -110782,9 +110782,9 @@ window.BANKMA1 = [
         "kommentar": "Skalan har bara hela centimeter, så fyra decimaler går inte att läsa av."
       },
       {
-        "txt": "Slumpmässigt urval",
+        "txt": "Avrundningsfel",
         "ratt": false,
-        "kommentar": "Ingen urvalsmetod beskrivs. Problemet är att svaret anges noggrannare än mätstickan klarar."
+        "kommentar": "Avrundningsfel uppstår när man tar bort decimaler. Här har man angett fler än mätstickan kan visa."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -110827,9 +110827,9 @@ window.BANKMA1 = [
         "kommentar": "De som redan simmar där är troligen mer positiva än andra invånare."
       },
       {
-        "txt": "Potensfel",
+        "txt": "Minnesfel",
         "ratt": false,
-        "kommentar": "Potensfel har med räkning med potenser att göra, inte med vilka som tillfrågas."
+        "kommentar": "Ingen behöver minnas något här. Problemet är vilka som får frågan."
       },
       {
         "txt": "Avrundningsfel",
@@ -111032,14 +111032,14 @@ window.BANKMA1 = [
         "kommentar": "Fler gäster kräver mer personal och ger fler som kan klaga."
       },
       {
-        "txt": "Färgen på personalens förkläden",
+        "txt": "Personalens löner",
         "ratt": false,
-        "kommentar": "Förklädenas färg påverkar varken antalet anställda eller klagomålen."
+        "kommentar": "Lönerna förklarar inte varför både personalen och klagomålen blir fler."
       },
       {
-        "txt": "Veckodag",
+        "txt": "Hur god maten är",
         "ratt": false,
-        "kommentar": "Veckodagen förklarar inte varför vissa restauranger har fler anställda än andra."
+        "kommentar": "Dålig mat kan ge fler klagomål men inte fler anställda."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -111283,14 +111283,14 @@ window.BANKMA1 = [
         "kommentar": "Fler invånare ger både fler poliser och fler brott."
       },
       {
-        "txt": "Månfas",
+        "txt": "Polisernas utbildning",
         "ratt": false,
-        "kommentar": "Månfasen är densamma i stora och små städer."
+        "kommentar": "Utbildningen förklarar inte varför det finns både fler poliser och fler brott."
       },
       {
-        "txt": "Stadens postnummer",
+        "txt": "Stadens ålder",
         "ratt": false,
-        "kommentar": "Postnumret påverkar inte antalet poliser eller brott."
+        "kommentar": "En gammal stad behöver inte ha många invånare."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -119581,9 +119581,9 @@ window.BANKMA1 = [
         "kommentar": "Säsongen är densamma för alla skidorter, så den förklarar inte skillnaden mellan dem."
       },
       {
-        "txt": "Förarnas ålder",
+        "txt": "Priset på liftkort",
         "ratt": false,
-        "kommentar": "Pistmaskinförarnas ålder påverkar inte hur många som skadar sig i backarna."
+        "kommentar": "Ett högt pris ger inte fler olyckor."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -119731,14 +119731,14 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Fönstrens färg",
+        "txt": "Hur mycket solen skiner in",
         "ratt": false,
-        "kommentar": "Fönstrens färg påverkar varken antalet fönster eller elräkningen."
+        "kommentar": "Solen kan påverka elräkningen men inte antalet fönster."
       },
       {
-        "txt": "Gatans namn",
+        "txt": "Priset på el",
         "ratt": false,
-        "kommentar": "Gatans namn påverkar inte huset."
+        "kommentar": "Priset påverkar elräkningen men inte antalet fönster."
       },
       {
         "txt": "Husets storlek",
@@ -119746,9 +119746,9 @@ window.BANKMA1 = [
         "kommentar": "Ett stort hus har fler fönster och mer yta att värma."
       },
       {
-        "txt": "Antalet grannar",
+        "txt": "Fönstrens skick",
         "ratt": false,
-        "kommentar": "Grannarna påverkar inte hur många fönster huset har."
+        "kommentar": "Otäta fönster kan ge högre elräkning, men de förklarar inte varför huset har många fönster."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -119786,9 +119786,9 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Om kaffet var varmt",
+        "txt": "Om sambandet är starkt",
         "ratt": false,
-        "kommentar": "Kaffets temperatur förklarar inte varför kaffedrickarna lever längre."
+        "kommentar": "Ett starkt samband kan ändå ha en bakomliggande förklaring."
       },
       {
         "txt": "Om fler personer drack te",
@@ -119801,9 +119801,9 @@ window.BANKMA1 = [
         "kommentar": "En sådan skillnad kan förklara resultatet i stället för kaffet."
       },
       {
-        "txt": "Om resultatet publicerats i en tidning",
+        "txt": "Om kaffedrickarna själva tror att kaffe är nyttigt",
         "ratt": false,
-        "kommentar": "Att resultatet publicerats gör det inte mer säkert som orsakssamband."
+        "kommentar": "Vad deltagarna tror visar inte vad som är orsaken."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -120715,9 +120715,9 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Att alla svarade ja",
+        "txt": "Att alla som valdes ut har svarat",
         "ratt": false,
-        "kommentar": "Hur personerna svarar har inget med representativitet att göra."
+        "kommentar": "Ett stickprov utan bortfall kan ändå vara snedvridet om fel personer valdes."
       },
       {
         "txt": "Att det bara innehåller experter",
@@ -121043,14 +121043,14 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Korrelation",
+        "txt": "Självurval",
         "ratt": false,
-        "kommentar": "Korrelation beskriver samband mellan två variabler, inte personer som inte svarar."
+        "kommentar": "Självurval betyder att personer själva anmäler sig. Här valdes kunderna slumpvis."
       },
       {
-        "txt": "Kausalitet",
+        "txt": "Urvalsfel",
         "ratt": false,
-        "kommentar": "Kausalitet betyder orsakssamband och beskriver inte att personer låter bli att svara."
+        "kommentar": "Kunderna valdes slumpvis, så själva urvalet är rätt gjort. Problemet är att många inte svarar."
       },
       {
         "txt": "Mätfel",
@@ -121762,9 +121762,9 @@ window.BANKMA1 = [
         "kommentar": "Ledande frågor ger systematiska fel, och dem fångar felmarginalen inte."
       },
       {
-        "txt": "Hur gammal undersökningen är",
+        "txt": "Hur många som har räknat fel",
         "ratt": false,
-        "kommentar": "Felmarginalen har inget med undersökningens ålder att göra."
+        "kommentar": "Räknefel ingår inte i felmarginalen. Den beskriver slumpen i urvalet."
       },
       {
         "txt": "Osäkerheten när bara ett urval undersöks",
@@ -122588,9 +122588,9 @@ window.BANKMA1 = [
         "kommentar": "Lyssnarna väljer själva om de ringer."
       },
       {
-        "txt": "Telefonsamtal är dyra.",
+        "txt": "Lyssnarna kan inte svara slumpmässigt.",
         "ratt": false,
-        "kommentar": "Kostnaden påverkar inte om resultatet blir rättvisande."
+        "kommentar": "Det är valet av personer som ska vara slumpmässigt, inte svaren."
       },
       {
         "txt": "Det blir för många svar.",
@@ -133588,7 +133588,7 @@ window.BANKMA1 = [
       {
         "txt": "minuter/liter",
         "ratt": false,
-        "kommentar": "Det är enheten för \\(\\dfrac{q}{V}\\) upp och ned, alltså \\(\\dfrac{1}{q}\\) per liter. \\(\\dfrac{V}{q}\\) blir minuter."
+        "kommentar": "Det är enheten för \\(\\dfrac1q\\). När man multiplicerar med volymen i liter blir det minuter."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -140924,9 +140924,9 @@ window.BANKMA1 = [
         "kommentar": "Den kan mäta hundradels millimeter."
       },
       {
-        "txt": "Litermått",
+        "txt": "Tumstock",
         "ratt": false,
-        "kommentar": "Ett litermått mäter volym, inte längd."
+        "kommentar": "En tumstock mäter bara på millimetern när."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -140971,9 +140971,9 @@ window.BANKMA1 = [
         "kommentar": "Ett skjutmått används till små föremål."
       },
       {
-        "txt": "Termometer",
+        "txt": "Linjal på 30 cm",
         "ratt": false,
-        "kommentar": "En termometer mäter temperatur."
+        "kommentar": "Linjalen måste flyttas många gånger, och då blir felet stort."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -141065,9 +141065,9 @@ window.BANKMA1 = [
         "kommentar": "Det kan läsas av på tiondels millimeter när."
       },
       {
-        "txt": "Stoppur",
+        "txt": "Måttband",
         "ratt": false,
-        "kommentar": "Ett stoppur mäter tid."
+        "kommentar": "Ett måttband är svårt att läsa av noggrant på en så liten del."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -147803,7 +147803,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Dela en mängd i ett treledat förhållande"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "kr"
   },
   {
     "id": "0.823",
@@ -148163,7 +148164,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Proportionalitet och skala"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "km"
   },
   {
     "id": "0.833",
@@ -148312,7 +148314,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Proportionalitet med tid och antal"
     ],
-    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16",
+    "svarEnhet": "s"
   },
   {
     "id": "0.837",
@@ -180444,7 +180447,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En ramp får luta högst 1 : 12. Den får alltså stiga högst 1 m på en horisontell sträcka av 12 m. Vilken är den största tillåtna lutningsvinkeln för rampen?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den vågräta sträckan är kateter: \\(\\tan v=\\frac{1}{12}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}\\frac{1}{12}\\approx4{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4,8°</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den horisontella sträckan är kateter: \\(\\tan v=\\frac{1}{12}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}\\frac{1}{12}\\approx4{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4,8°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "formaga": [
       "procedur"
@@ -180455,7 +180458,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Rampen stiger 1 m på 12 m vågrätt. Vilka sidor i triangeln är det?</p>",
+    "ledtrad": "<p>Rampen stiger 1 m på 12 m horisontellt. Vilka sidor i triangeln är det?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 4.8,
@@ -180583,7 +180586,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>Höjdskillnaden i en backe är 120 m. Det horisontella avståndet mellan backens början och slut är 0,8 km. Vilken lutningsvinkel har backen?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma enhet för båda sträckorna</p><div class=\"facit-matte\">\\[0{,}8\\ \\text{km}=800\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Höjden och den vågräta sträckan är kateter: \\(\\tan v=\\frac{120}{800}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}15\\approx8{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 8,5°</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma enhet för båda sträckorna</p><div class=\"facit-matte\">\\[0{,}8\\ \\text{km}=800\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Höjden och den horisontella sträckan är kateter: \\(\\tan v=\\frac{120}{800}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}15\\approx8{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 8,5°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "formaga": [
       "procedur"

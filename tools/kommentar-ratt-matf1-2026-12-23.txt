@@ -17,14 +17,14 @@
 2.546|Av två heltal i följd är ett jämnt, och det ger produkten faktorn 2.
 2.547|Ett enda fall där påståendet inte stämmer räcker.
 2.548|Det finns bara tio entalssiffror men elva tal.
-2.569|Faktorn 2 kan sedan brytas ut ur summan.
+2.569|Faktorn 3 kan sedan brytas ut ur summan.
 2.570|Båda är udda, och olika bokstäver gör att talen kan vara olika.
 2.571|Resten vid division med 3 är 1 eller 2 när talet inte är delbart med 3.
 2.572|Slutsats och antagande har bytt plats, och båda är motsatta.
-2.573|Motsatsen till ”det finns inga” är ”det finns minst ett par”.
-2.574|Att 5 delar \(n\) betyder att \(n\) är 5 gånger ett heltal.
-2.575|En jämn faktor räcker för att hela produkten ska vara jämn.
-2.576|Påståendet gäller alla heltal, så ett undantag räcker för att det ska vara falskt.
+2.573|Då är \(N+1\) ett ännu större heltal, och det är en motsägelse.
+2.574|Talet \(5k\) är delbart med 5, och sedan är det 2 kvar.
+2.575|Vart tredje heltal är delbart med 3. En sådan faktor räcker för hela produkten.
+2.576|\(10^2+10+11=121=11\cdot11\), och det är inte ett primtal.
 2.577|Det är kontrapositionen, som är likvärdig med \(P\Rightarrow Q\).
 2.578|Det är omöjligt, så antagandet som ledde dit är falskt.
 4.513|Den ger \(v(0)=0\), och derivatan \(9{,}82e^{-0{,}50t}\) stämmer med ekvationen.

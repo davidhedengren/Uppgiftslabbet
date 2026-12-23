@@ -13011,7 +13011,8 @@ window.BANKMATF1 = [
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Beräkna intäkterna ett år i taget. Vilka värden har \\(n\\)?</p>",
-    "traningsniva": 3
+    "traningsniva": 3,
+    "svarEnhet": "Mkr"
   },
   {
     "kap": 2,
@@ -19735,19 +19736,19 @@ window.BANKMATF1 = [
     ],
     "alternativ": [
       {
-        "txt": "Anta att 3 är jämnt.",
+        "txt": "Anta att \\(\\sqrt3\\) är ett heltal.",
         "ratt": false,
-        "kommentar": "Att 3 är udda har inget med beviset att göra."
+        "kommentar": "Motsatsen till irrationellt är rationellt. Talet behöver inte vara ett heltal."
       },
       {
-        "txt": "Anta att \\(\\sqrt3=3\\).",
+        "txt": "Anta att \\(\\sqrt3=1{,}73\\).",
         "ratt": false,
-        "kommentar": "\\(\\sqrt{3}\\) är inte 3, och antagandet ska vara motsatsen till påståendet."
+        "kommentar": "Det är ett närmevärde. Antagandet ska gälla alla rationella tal."
       },
       {
-        "txt": "Anta att alla rationella tal är heltal.",
+        "txt": "Anta att \\(\\sqrt3\\) är ett irrationellt tal.",
         "ratt": false,
-        "kommentar": "Rationella tal behöver inte vara heltal."
+        "kommentar": "Det är påståendet som ska bevisas. Antagandet ska vara motsatsen."
       },
       {
         "txt": "Anta att \\(\\sqrt3\\) är ett rationellt tal.",
@@ -19788,19 +19789,19 @@ window.BANKMATF1 = [
         "kommentar": "Det är motsatsen till påståendet, och den ska leda till en motsägelse."
       },
       {
-        "txt": "Att alla heltal är primtal.",
+        "txt": "Att det finns oändligt många primtal.",
         "ratt": false,
-        "kommentar": "Antagandet ska vara motsatsen till påståendet: att det bara finns ändligt många primtal."
+        "kommentar": "Det är påståendet som ska bevisas. Antagandet ska vara motsatsen."
       },
       {
-        "txt": "Att 1 är ett primtal.",
+        "txt": "Att det inte finns några primtal.",
         "ratt": false,
-        "kommentar": "1 är inget primtal, och det är inte motsatsen till påståendet."
+        "kommentar": "Motsatsen till oändligt många är ändligt många, inte noll."
       },
       {
-        "txt": "Att varje primtal är jämnt.",
+        "txt": "Att alla primtal är udda.",
         "ratt": false,
-        "kommentar": "2 är ett jämnt primtal, men övriga är udda."
+        "kommentar": "Det stämmer inte för 2, och det är inte motsatsen till påståendet."
       }
     ]
   },
@@ -19879,9 +19880,9 @@ window.BANKMATF1 = [
     ],
     "alternativ": [
       {
-        "txt": "Anta att alla heltal är positiva.",
+        "txt": "Anta att varje heltal är antingen jämnt eller udda.",
         "ratt": false,
-        "kommentar": "Påståendet handlar inte om positiva tal."
+        "kommentar": "Det är sant, men antagandet ska vara motsatsen till påståendet."
       },
       {
         "txt": "Anta att \\(n=0\\).",
@@ -19894,9 +19895,9 @@ window.BANKMATF1 = [
         "kommentar": "Det är motsatsen till påståendet, och den leder till en motsägelse."
       },
       {
-        "txt": "Anta att jämna tal inte finns.",
+        "txt": "Anta att inget heltal är både jämnt och udda.",
         "ratt": false,
-        "kommentar": "Jämna tal finns, till exempel 2."
+        "kommentar": "Det är påståendet som ska bevisas. Antagandet ska vara motsatsen."
       }
     ]
   },
@@ -19931,9 +19932,9 @@ window.BANKMATF1 = [
     ],
     "alternativ": [
       {
-        "txt": "Induktion över reella tal: visa steget från \\(n\\) till \\(n+1\\).",
+        "txt": "Induktion: visa steget från \\(n\\) till \\(n+1\\).",
         "ratt": false,
-        "kommentar": "Induktion används för heltal, inte reella tal."
+        "kommentar": "Att påståendet gäller för \\(n\\) hjälper inte när man ska visa det för \\(n+1\\)."
       },
       {
         "txt": "Indirekt bevis: visa att om \\(n\\) är udda så är \\(n^2\\) udda.",
@@ -19941,14 +19942,14 @@ window.BANKMATF1 = [
         "kommentar": "Då får du börja med \\(n\\), som är lättare att skriva om än \\(n^2\\)."
       },
       {
-        "txt": "Numerisk approximation: testa många värden på \\(n\\).",
+        "txt": "Exempel: testa många värden på \\(n\\).",
         "ratt": false,
-        "kommentar": "En numerisk beräkning bevisar inget för alla heltal."
+        "kommentar": "Exempel bevisar inget för alla heltal."
       },
       {
-        "txt": "Rita en graf: läs av var \\(n^2\\) är jämnt.",
+        "txt": "Direkt bevis: börja med \\(n^2=2k\\) och dra roten ur.",
         "ratt": false,
-        "kommentar": "En graf bevisar inget för alla heltal."
+        "kommentar": "Då är \\(n=\\sqrt{2k}\\), och det är svårt att se om det är jämnt."
       }
     ]
   },
@@ -22953,7 +22954,7 @@ window.BANKMATF1 = [
     "typ": "relaterade förändringshastigheter helikopter",
     "poang": "0/3/0",
     "t": "<p>En helikopter flyger horisontellt på höjden 1,2 km. När den är 1,6 km horisontellt från en observatör på marken ökar avståndet mellan observatören och helikoptern med 150 km/h.</p><span class=\"fig smal\"><svg width=\"360\" height=\"225\" viewBox=\"0 0 420 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Helikopter och observatör på marken\">\n<rect x=\"12\" y=\"12\" width=\"396\" height=\"226\" rx=\"8\" fill=\"white\" stroke=\"#d0d0d0\"/>\n<line x1=\"40\" y1=\"195\" x2=\"390\" y2=\"195\" stroke=\"#666\" stroke-width=\"2.5\"/>\n<circle cx=\"90\" cy=\"195\" r=\"4\" fill=\"#333\"/><text x=\"64\" y=\"212\" font-size=\"13\">O</text>\n<line x1=\"250\" y1=\"85\" x2=\"282\" y2=\"85\" stroke=\"#333\" stroke-width=\"3\"/>\n<rect x=\"250\" y=\"90\" width=\"34\" height=\"13\" rx=\"5\" fill=\"#5fa8dd\" stroke=\"#0e5d9e\"/>\n<line x1=\"267\" y1=\"85\" x2=\"267\" y2=\"72\" stroke=\"#333\" stroke-width=\"2\"/>\n<line x1=\"245\" y1=\"72\" x2=\"289\" y2=\"72\" stroke=\"#333\" stroke-width=\"2\"/>\n<line x1=\"250\" y1=\"195\" x2=\"250\" y2=\"98\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<line x1=\"90\" y1=\"195\" x2=\"250\" y2=\"195\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<line x1=\"90\" y1=\"195\" x2=\"267\" y2=\"96\" stroke=\"#b48a18\" stroke-width=\"2.2\"/>\n<text x=\"171\" y=\"188\" font-size=\"14\">x</text>\n<text x=\"254\" y=\"151\" font-size=\"14\">1,2 km</text>\n<text x=\"178\" y=\"136\" font-size=\"14\">s</text>\n</svg></span><p>Bestäm helikopterns hastighet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats</p><p><svg width=\"360\" height=\"225\" viewBox=\"0 0 420 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till helikopter\">\n<rect x=\"12\" y=\"12\" width=\"396\" height=\"226\" rx=\"8\" fill=\"white\" stroke=\"#d0d0d0\"/>\n<line x1=\"40\" y1=\"195\" x2=\"390\" y2=\"195\" stroke=\"#666\" stroke-width=\"2.5\"/>\n<circle cx=\"90\" cy=\"195\" r=\"4\" fill=\"#333\"/><text x=\"64\" y=\"212\" font-size=\"13\">O</text>\n<line x1=\"250\" y1=\"85\" x2=\"282\" y2=\"85\" stroke=\"#333\" stroke-width=\"3\"/>\n<rect x=\"250\" y=\"90\" width=\"34\" height=\"13\" rx=\"5\" fill=\"#5fa8dd\" stroke=\"#0e5d9e\"/>\n<line x1=\"267\" y1=\"85\" x2=\"267\" y2=\"72\" stroke=\"#333\" stroke-width=\"2\"/>\n<line x1=\"245\" y1=\"72\" x2=\"289\" y2=\"72\" stroke=\"#333\" stroke-width=\"2\"/>\n<line x1=\"250\" y1=\"195\" x2=\"250\" y2=\"98\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<line x1=\"90\" y1=\"195\" x2=\"250\" y2=\"195\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<line x1=\"90\" y1=\"195\" x2=\"267\" y2=\"96\" stroke=\"#b48a18\" stroke-width=\"2.2\"/>\n<text x=\"171\" y=\"188\" font-size=\"14\">x</text>\n<text x=\"254\" y=\"151\" font-size=\"14\">1,2 km</text>\n<text x=\"178\" y=\"136\" font-size=\"14\">s</text>\n</svg></p><p>\\(x\\) är det vågräta avståndet och \\(s\\) är avståndet till helikoptern.</p><div class=\"facit-matte\">\\[s^2=x^2+1{,}2^2\\]</div><div class=\"facit-matte\">\\[s=\\sqrt{1{,}6^2+1{,}2^2}=2{,}0\\ \\mathrm{km}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[2s\\cdot\\frac{ds}{dt}=2x\\cdot\\frac{dx}{dt}\\]</div><div class=\"facit-matte\">\\[s\\cdot\\frac{ds}{dt}=x\\cdot\\frac{dx}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[2{,}0\\cdot150=1{,}6\\cdot\\frac{dx}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dx}{dt}=\\frac{300}{1{,}6}=187{,}5\\ \\mathrm{km/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Helikopterns hastighet är 187,5 km/h, alltså cirka 190 km/h.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats</p><p><svg width=\"360\" height=\"225\" viewBox=\"0 0 420 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Facitfigur till helikopter\">\n<rect x=\"12\" y=\"12\" width=\"396\" height=\"226\" rx=\"8\" fill=\"white\" stroke=\"#d0d0d0\"/>\n<line x1=\"40\" y1=\"195\" x2=\"390\" y2=\"195\" stroke=\"#666\" stroke-width=\"2.5\"/>\n<circle cx=\"90\" cy=\"195\" r=\"4\" fill=\"#333\"/><text x=\"64\" y=\"212\" font-size=\"13\">O</text>\n<line x1=\"250\" y1=\"85\" x2=\"282\" y2=\"85\" stroke=\"#333\" stroke-width=\"3\"/>\n<rect x=\"250\" y=\"90\" width=\"34\" height=\"13\" rx=\"5\" fill=\"#5fa8dd\" stroke=\"#0e5d9e\"/>\n<line x1=\"267\" y1=\"85\" x2=\"267\" y2=\"72\" stroke=\"#333\" stroke-width=\"2\"/>\n<line x1=\"245\" y1=\"72\" x2=\"289\" y2=\"72\" stroke=\"#333\" stroke-width=\"2\"/>\n<line x1=\"250\" y1=\"195\" x2=\"250\" y2=\"98\" stroke=\"#8b1e3f\" stroke-width=\"2\"/>\n<line x1=\"90\" y1=\"195\" x2=\"250\" y2=\"195\" stroke=\"#0e5d9e\" stroke-width=\"2\"/>\n<line x1=\"90\" y1=\"195\" x2=\"267\" y2=\"96\" stroke=\"#b48a18\" stroke-width=\"2.2\"/>\n<text x=\"171\" y=\"188\" font-size=\"14\">x</text>\n<text x=\"254\" y=\"151\" font-size=\"14\">1,2 km</text>\n<text x=\"178\" y=\"136\" font-size=\"14\">s</text>\n</svg></p><p>\\(x\\) är det horisontella avståndet och \\(s\\) är avståndet till helikoptern.</p><div class=\"facit-matte\">\\[s^2=x^2+1{,}2^2\\]</div><div class=\"facit-matte\">\\[s=\\sqrt{1{,}6^2+1{,}2^2}=2{,}0\\ \\mathrm{km}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[2s\\cdot\\frac{ds}{dt}=2x\\cdot\\frac{dx}{dt}\\]</div><div class=\"facit-matte\">\\[s\\cdot\\frac{ds}{dt}=x\\cdot\\frac{dx}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[2{,}0\\cdot150=1{,}6\\cdot\\frac{dx}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{dx}{dt}=\\frac{300}{1{,}6}=187{,}5\\ \\mathrm{km/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Helikopterns hastighet är 187,5 km/h, alltså cirka 190 km/h.</p></div>",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Relaterade förändringshastigheter",
@@ -29003,7 +29004,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Vad anger högerledet i en punkt? Vad är lutningen för ett vågrätt streck?</p>",
+    "ledtrad": "<p>Vad anger högerledet i en punkt? Vad är lutningen för ett horisontellt streck?</p>",
     "traningsniva": 3,
     "spel": false
   },
@@ -37539,14 +37540,14 @@ window.BANKMATF1 = [
         "kommentar": "\\(2a+1\\) är ett udda tal."
       },
       {
-        "txt": "Anta att de är primtal.",
+        "txt": "Skriv båda som \\(2a\\).",
         "ratt": false,
-        "kommentar": "Primtal har inget med saken att göra."
+        "kommentar": "Då är talen lika. Två jämna tal kan också vara olika."
       },
       {
-        "txt": "Rita en graf.",
+        "txt": "Pröva med \\(2+4\\) och \\(6+10\\).",
         "ratt": false,
-        "kommentar": "En graf bevisar inget för alla heltal."
+        "kommentar": "Exempel bevisar inget för alla jämna tal."
       }
     ],
     "visaAlternativ": true
@@ -37609,8 +37610,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "bevismetod – grundidé",
     "poang": "1/0/0",
-    "t": "<p>För heltal gäller att om \\(n^2\\) är jämnt så är \\(n\\) jämnt. Vilket av alternativen ger ett bevis som fungerar för alla heltal?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bevisa kontrapositionen</p><p>Det räcker att visa att ett udda \\(n\\) alltid ger ett udda \\(n^2\\).</p></li><li><p class=\"facit-rubrik\">Skriv \\(n=2k+1\\)</p><p>Då är \\(n^2=2(2k^2+2k)+1\\) udda. Om kvadraten är jämn kan \\(n\\) därför bara vara jämnt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Visa att ett udda tal har en udda kvadrat.</p></div>",
+    "t": "<p>För heltal gäller att om \\(3n+2\\) är udda så är \\(n\\) udda. Vilket av alternativen ger ett bevis som fungerar för alla heltal?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bevisa kontrapositionen</p><p>Påståendet är: om \\(3n+2\\) är udda, så är \\(n\\) udda. Kontrapositionen är: om \\(n\\) är jämnt, så är \\(3n+2\\) jämnt.</p></li><li><p class=\"facit-rubrik\">Skriv \\(n=2k\\)</p><div class=\"facit-matte\">\\[3n+2=6k+2=2(3k+1)\\]</div><p>Talet är jämnt. Kontrapositionen gäller, och då gäller även påståendet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Anta att \\(n\\) är jämnt och visa att \\(3n+2\\) är jämnt.</p></div>",
     "id": "2.541",
     "miniräknare": true,
     "geogebra": false,
@@ -37624,7 +37625,7 @@ window.BANKMATF1 = [
       "resonemang"
     ],
     "traningsniva": 2,
-    "ledtrad": "<p>Det är svårt att gå direkt från \\(n^2\\) till \\(n\\). Kan du gå åt andra hållet?</p>",
+    "ledtrad": "<p>Vad är motsatsen till att \\(n\\) är udda? Vad kan du då säga om \\(3n+2\\)?</p>",
     "omrTidigare": [
       "bevismetoder"
     ],
@@ -37633,24 +37634,24 @@ window.BANKMATF1 = [
     ],
     "alternativ": [
       {
-        "txt": "Indirekt bevis: anta att \\(n\\) är udda och visa att \\(n^2\\) är udda.",
+        "txt": "Indirekt bevis: anta att \\(n\\) är jämnt och visa att \\(3n+2\\) är jämnt.",
         "ratt": true,
         "kommentar": "Kontrapositionen är likvärdig med påståendet och gäller alla heltal, inte bara några exempel."
       },
       {
-        "txt": "Lådprincipen: dela in heltalen i jämna och udda lådor.",
+        "txt": "Direkt bevis: anta att \\(n\\) är udda och visa att \\(3n+2\\) är udda.",
         "ratt": false,
-        "kommentar": "Lådprincipen används för att visa att två objekt hamnar i samma grupp."
+        "kommentar": "Det är omvändningen. Den säger inget om påståendet är sant."
       },
       {
-        "txt": "Numerisk approximation: testa många värden på \\(n\\).",
+        "txt": "Indirekt bevis: anta att \\(3n+2\\) är jämnt och visa att \\(n\\) är jämnt.",
         "ratt": false,
-        "kommentar": "En numerisk beräkning bevisar inget för alla heltal."
+        "kommentar": "Båda delarna har fått sin motsats, men de har inte bytt plats. Det är likvärdigt med omvändningen."
       },
       {
-        "txt": "Partiell integration: integrera \\(n^2\\) i flera steg.",
+        "txt": "Exempel: visa att det stämmer för \\(n=1\\), \\(n=3\\) och \\(n=5\\).",
         "ratt": false,
-        "kommentar": "Partiell integration används för integraler."
+        "kommentar": "Tre exempel bevisar inget för alla heltal."
       }
     ],
     "visaAlternativ": true
@@ -37738,19 +37739,19 @@ window.BANKMATF1 = [
         "kommentar": "Motsatsen till att det inte finns några är att det finns minst ett par."
       },
       {
-        "txt": "Anta att alla reella tal är heltal.",
+        "txt": "Anta att inga heltal \\(a,b\\) har egenskap P.",
         "ratt": false,
-        "kommentar": "Påståendet handlar om heltal \\(a\\) och \\(b\\), inte om alla reella tal."
+        "kommentar": "Det är påståendet som ska bevisas. Antagandet ska vara motsatsen."
       },
       {
-        "txt": "Testa bara ett exempel.",
+        "txt": "Anta att alla heltal \\(a,b\\) har egenskap P.",
         "ratt": false,
-        "kommentar": "Ett exempel bevisar inget."
+        "kommentar": "Det är för starkt. Motsatsen kräver bara ett par."
       },
       {
-        "txt": "Derivera P.",
+        "txt": "Pröva om \\(a=b=0\\) har egenskap P.",
         "ratt": false,
-        "kommentar": "Att derivera hör inte hemma i ett sådant bevis."
+        "kommentar": "Ett enda par räcker inte för att bevisa något om alla heltal."
       }
     ]
   },
@@ -37791,14 +37792,14 @@ window.BANKMATF1 = [
         "kommentar": "Utan ett första fall som stämmer har induktionen ingenting att utgå från."
       },
       {
-        "txt": "Motsägelsen.",
+        "txt": "Slutsatsen för alla \\(n\\).",
         "ratt": false,
-        "kommentar": "Ett induktionsbevis innehåller ingen motsägelse."
+        "kommentar": "Den kommer sist, när både basfallet och induktionssteget är klara."
       },
       {
-        "txt": "Lådprincipen.",
+        "txt": "Induktionsantagandet.",
         "ratt": false,
-        "kommentar": "Lådprincipen är en annan bevismetod."
+        "kommentar": "Det hör till induktionssteget, som kommer efter basfallet."
       }
     ]
   },
@@ -37834,9 +37835,9 @@ window.BANKMATF1 = [
         "kommentar": "Man ska gå framåt, från \\(k\\) till \\(k+1\\)."
       },
       {
-        "txt": "Att det gäller för alla reella tal direkt.",
+        "txt": "Att det gäller för \\(n=1\\).",
         "ratt": false,
-        "kommentar": "Induktion visar steg för steg för heltal, inte för alla reella tal."
+        "kommentar": "Det är ofta basfallet, och det visas för sig."
       },
       {
         "txt": "Att det gäller för \\(n=k+1\\).",
@@ -37844,9 +37845,9 @@ window.BANKMATF1 = [
         "kommentar": "Då följer varje heltal av det föregående, ett steg i taget."
       },
       {
-        "txt": "Att \\(k\\) är primtal.",
+        "txt": "Att det gäller för \\(n=2k\\).",
         "ratt": false,
-        "kommentar": "\\(k\\) behöver inte vara ett primtal."
+        "kommentar": "Då hoppar man över heltalen mellan \\(k\\) och \\(2k\\)."
       }
     ]
   },
@@ -37908,7 +37909,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "bevismetod – grundidé",
     "poang": "1/0/0",
-    "t": "<p>För att visa att ett påstående är falskt räcker det ofta att hitta …</p>",
+    "t": "<p>Vad räcker för att visa att ett påstående om alla heltal är falskt?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett motexempel räcker</p><p>Ett påstående som gäller alla fall är falskt om det finns ett enda fall där det inte stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett motexempel.</p></div>",
     "id": "2.547",
     "miniräknare": true,
@@ -37932,24 +37933,24 @@ window.BANKMATF1 = [
     ],
     "alternativ": [
       {
-        "txt": "ett nytt bevis.",
+        "txt": "Ett nytt bevis.",
         "ratt": false,
         "kommentar": "Ett bevis visar att något är sant, inte falskt."
       },
       {
-        "txt": "ett motexempel.",
+        "txt": "Ett motexempel.",
         "ratt": true,
         "kommentar": "Ett enda fall där påståendet inte stämmer räcker."
       },
       {
-        "txt": "en derivata.",
+        "txt": "Ett exempel där det stämmer.",
         "ratt": false,
-        "kommentar": "En derivata visar inte att ett påstående är falskt."
+        "kommentar": "Ett sådant exempel visar inte att påståendet är falskt."
       },
       {
-        "txt": "en restklass.",
+        "txt": "Ett bevis av omvändningen.",
         "ratt": false,
-        "kommentar": "En restklass visar inte i sig att ett påstående är falskt."
+        "kommentar": "Omvändningen är ett annat påstående."
       }
     ]
   },
@@ -37990,9 +37991,9 @@ window.BANKMATF1 = [
         "kommentar": "Induktion används för påståenden om alla heltal \\(n\\)."
       },
       {
-        "txt": "Motsägelsebevis med kvadratrötter.",
+        "txt": "Motexempel.",
         "ratt": false,
-        "kommentar": "Kvadratrötter har inget med saken att göra."
+        "kommentar": "Ett motexempel visar att ett påstående är falskt. Det här påståendet är sant."
       },
       {
         "txt": "Lådprincipen.",
@@ -38000,9 +38001,9 @@ window.BANKMATF1 = [
         "kommentar": "Det finns bara tio entalssiffror men elva tal."
       },
       {
-        "txt": "Partiell integration.",
+        "txt": "Multiplikationsprincipen.",
         "ratt": false,
-        "kommentar": "Partiell integration används för integraler."
+        "kommentar": "Den räknar antalet möjligheter men visar inte att två tal måste ha samma entalssiffra."
       }
     ],
     "visaAlternativ": true
@@ -45322,7 +45323,6 @@ window.BANKMATF1 = [
     "typ": "SGD för lika långa bitar",
     "poang": "1/0/0",
     "t": "<p>Plankor som är 1,20 m och 2,10 m ska sågas i lika långa bitar, så få som möjligt och utan spill. Hur långa ska bitarna vara?</p>",
-    "kgInstruktion": "Svara i centimeter.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma delaren (SGD): den längsta bit som går jämnt upp i alla längder</p><p>Räkna i centimeter: \\(120=2^3\\cdot3\\cdot5\\) och \\(210=2\\cdot3\\cdot5\\cdot7\\) har \\(2\\cdot3\\cdot5=30\\) gemensamt.</p><div class=\"facit-matte\">\\[\\text{SGD}(120,210)=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 cm</p></div>",
     "id": "2.655",
     "miniräknare": false,
@@ -45337,7 +45337,8 @@ window.BANKMATF1 = [
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur många centimeter är plankorna? Vilken är den största längd som går jämnt upp i båda?</p>",
-    "traningsniva": 2
+    "traningsniva": 2,
+    "svarEnhet": "cm"
   },
   {
     "kap": 2,
@@ -47199,8 +47200,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "bevismetod – startsteg",
     "poang": "1/0/0",
-    "t": "<p>Du ska visa att summan av två jämna heltal är jämn. Vilket är bäst första steg?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv antagandet med variabler</p><p>Ett jämnt heltal är 2 gånger ett heltal. Talen kan därför skrivas \\(2a\\) och \\(2b\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera att det leder fram</p><div class=\"facit-matte\">\\[2a+2b=2(a+b)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skriv talen som \\(2a\\) och \\(2b\\).</p></div>",
+    "t": "<p>Du ska visa att summan av två heltal som båda är delbara med 3 också är delbar med 3. Vilket är bäst första steg?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv antagandet med variabler</p><p>Ett heltal som är delbart med 3 är 3 gånger ett heltal. Talen kan därför skrivas \\(3a\\) och \\(3b\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera att det leder fram</p><div class=\"facit-matte\">\\[3a+3b=3(a+b)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skriv talen som \\(3a\\) och \\(3b\\).</p></div>",
     "id": "2.569",
     "miniräknare": true,
     "geogebra": false,
@@ -47214,7 +47215,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 1,
-    "ledtrad": "<p>Hur skrivs ett jämnt heltal med en variabel?</p>",
+    "ledtrad": "<p>Hur skrivs ett heltal som är delbart med 3 med hjälp av en variabel? Behöver de två talen vara lika?</p>",
     "omrTidigare": [
       "bevismetoder"
     ],
@@ -47223,24 +47224,24 @@ window.BANKMATF1 = [
     ],
     "alternativ": [
       {
-        "txt": "Skriv talen som \\(2a\\) och \\(2b\\).",
+        "txt": "Skriv talen som \\(3a\\) och \\(3b\\).",
         "ratt": true,
-        "kommentar": "Faktorn 2 kan sedan brytas ut ur summan."
+        "kommentar": "Faktorn 3 kan sedan brytas ut ur summan."
       },
       {
-        "txt": "Skriv talen som \\(2a+1\\) och \\(2b+1\\).",
+        "txt": "Skriv båda talen som \\(3a\\).",
         "ratt": false,
-        "kommentar": "\\(2a+1\\) och \\(2b+1\\) är udda tal."
+        "kommentar": "Då är talen lika. Beviset ska gälla även när de är olika."
       },
       {
-        "txt": "Anta att båda är primtal.",
+        "txt": "Skriv talen som \\(a+3\\) och \\(b+3\\).",
         "ratt": false,
-        "kommentar": "Primtal har inget med saken att göra."
+        "kommentar": "\\(a+3\\) är delbart med 3 bara när \\(a\\) är det."
       },
       {
-        "txt": "Derivera summan.",
+        "txt": "Skriv talen som \\(a\\) och \\(b\\).",
         "ratt": false,
-        "kommentar": "Att derivera hör inte hemma i ett sådant bevis."
+        "kommentar": "Då syns det inte att talen är delbara med 3."
       }
     ]
   },
@@ -47403,8 +47404,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "bevismetod – startsteg",
     "poang": "1/0/0",
-    "t": "<p>Du ska göra ett motsägelsebevis av påståendet ”det finns inga heltal \\(a,b\\) som uppfyller P”. Vad antar du först?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsägelsebevis: anta motsatsen till det som ska visas</p><p>Motsatsen till ”det finns inga” är ”det finns minst ett par”.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att det finns heltal \\(a, b\\) som uppfyller P.</p></div>",
+    "t": "<p>Du ska göra ett motsägelsebevis av påståendet ”det finns inget största heltal”. Vad antar du först?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsägelsebevis: anta motsatsen till det som ska visas</p><p>Motsatsen till ”det finns inget största heltal” är ”det finns ett största heltal”. Kalla det \\(N\\).</p></li><li><p class=\"facit-rubrik\">Jämför \\(N\\) med \\(N+1\\)</p><p>\\(N+1\\) är också ett heltal, och det är större än \\(N\\). Det är en motsägelse.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att det finns ett största heltal \\(N\\).</p></div>",
     "id": "2.573",
     "miniräknare": true,
     "geogebra": false,
@@ -47418,30 +47419,30 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 2,
-    "ledtrad": "<p>Vad är motsatsen till att det inte finns några sådana heltal?</p>",
+    "ledtrad": "<p>Vad är motsatsen till att det inte finns något största heltal?</p>",
     "omrTidigare": [
       "bevismetoder"
     ],
     "alternativ": [
       {
-        "txt": "Att det finns heltal \\(a,b\\) som uppfyller P.",
+        "txt": "Att det finns ett största heltal \\(N\\).",
         "ratt": true,
-        "kommentar": "Motsatsen till ”det finns inga” är ”det finns minst ett par”."
+        "kommentar": "Då är \\(N+1\\) ett ännu större heltal, och det är en motsägelse."
       },
       {
-        "txt": "Att P alltid är falskt.",
+        "txt": "Att det inte finns något största heltal.",
         "ratt": false,
-        "kommentar": "Antagandet ska vara motsatsen till påståendet: att det finns sådana heltal."
+        "kommentar": "Det är påståendet som ska bevisas. Man får inte utgå från det."
       },
       {
-        "txt": "Att \\(a=b=0\\).",
+        "txt": "Att det finns ett minsta heltal.",
         "ratt": false,
-        "kommentar": "Antagandet ska gälla godtyckliga heltal, inte bara 0."
+        "kommentar": "Det är ett annat påstående. Antagandet ska vara motsatsen till det som ska bevisas."
       },
       {
-        "txt": "Att alla reella tal är heltal.",
+        "txt": "Att \\(N+1\\) är större än \\(N\\).",
         "ratt": false,
-        "kommentar": "Påståendet handlar om heltal, inte om alla reella tal."
+        "kommentar": "Det är sant och används senare i beviset, men det är inte antagandet."
       }
     ]
   },
@@ -47451,8 +47452,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "bevismetod – startsteg",
     "poang": "1/0/0",
-    "t": "<p>I ett direkt bevis vet du att \\(5\\mid n\\). Vilken skrivning följer direkt av definitionen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Definitionen av delbarhet</p><p>\\(5\\mid n\\) betyder att \\(n\\) är 5 gånger ett heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=5k\\) för något heltal \\(k\\).</p></div>",
+    "t": "<p>I ett direkt bevis vet du att heltalet \\(n\\) ger resten 2 när det divideras med 5. Vilken skrivning kan du använda? I alternativen är \\(k\\) ett heltal.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med rest: \\(n=5k+r\\)</p><p>\\(k\\) är kvoten och \\(r\\) är resten. Här är \\(r=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=5k+2\\)</p></div>",
     "id": "2.574",
     "miniräknare": true,
     "geogebra": false,
@@ -47466,7 +47467,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 1,
-    "ledtrad": "<p>Vad betyder det att 5 går jämnt upp i \\(n\\)?</p>",
+    "ledtrad": "<p>Hur skrivs ett heltal som är delbart med 5? Vad ändras när det blir en rest?</p>",
     "omrTidigare": [
       "bevismetoder"
     ],
@@ -47475,24 +47476,24 @@ window.BANKMATF1 = [
     ],
     "alternativ": [
       {
-        "txt": "\\(n=5+k\\)",
+        "txt": "\\(n=5k\\)",
         "ratt": false,
-        "kommentar": "\\(5\\mid n\\) betyder att \\(n\\) är en multipel av 5, inte 5 plus något."
+        "kommentar": "Då går divisionen jämnt upp och resten är 0."
       },
       {
-        "txt": "\\(n=\\dfrac{k}{5}\\)",
+        "txt": "\\(n=2k+5\\)",
         "ratt": false,
-        "kommentar": "\\(\\dfrac{k}{5}\\) behöver inte vara ett heltal."
+        "kommentar": "Talen 2 och 5 har bytt plats. Med \\(k=0\\) blir \\(n=5\\), som ger resten 0."
       },
       {
-        "txt": "\\(n=5k\\) för något heltal \\(k\\)",
+        "txt": "\\(n=5k+2\\)",
         "ratt": true,
-        "kommentar": "Att 5 delar \\(n\\) betyder att \\(n\\) är 5 gånger ett heltal."
+        "kommentar": "Talet \\(5k\\) är delbart med 5, och sedan är det 2 kvar."
       },
       {
-        "txt": "\\(n=5^k\\)",
+        "txt": "\\(n=5(k+2)\\)",
         "ratt": false,
-        "kommentar": "\\(5^k\\) är en potens av 5, men \\(n\\) kan vara till exempel 10."
+        "kommentar": "Talet är 5 gånger ett heltal, så resten är 0."
       }
     ]
   },
@@ -47502,8 +47503,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "bevismetod – startsteg",
     "poang": "1/0/0",
-    "t": "<p>Vilken observation visar direkt att \\(n(n+1)\\) är jämnt för varje heltal \\(n\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök faktorerna</p><p>\\(n\\) och \\(n+1\\) är två heltal i följd. Ett av dem är jämnt, så produkten innehåller faktorn 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Av två på varandra följande heltal är ett alltid jämnt.</p></div>",
+    "t": "<p>Vilken observation visar att produkten \\(n(n+1)(n+2)\\) är delbar med 3 för varje heltal \\(n\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Undersök faktorerna</p><p>När \\(n\\) divideras med 3 blir resten 0, 1 eller 2.</p><p>Om resten är 0 är \\(n\\) delbart med 3. Om resten är 1 är \\(n+2\\) delbart med 3. Om resten är 2 är \\(n+1\\) delbart med 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Av tre heltal i följd är ett alltid delbart med 3.</p></div>",
     "id": "2.575",
     "miniräknare": true,
     "geogebra": false,
@@ -47517,7 +47518,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 2,
-    "ledtrad": "<p>Vad vet du om två heltal som följer direkt på varandra?</p>",
+    "ledtrad": "<p>Hur långt är det mellan två heltal som är delbara med 3?</p>",
     "omrTidigare": [
       "bevismetoder"
     ],
@@ -47526,24 +47527,24 @@ window.BANKMATF1 = [
     ],
     "alternativ": [
       {
-        "txt": "Alla heltal är jämna.",
+        "txt": "Summan av de tre talen är alltid delbar med 3.",
         "ratt": false,
-        "kommentar": "Alla heltal är inte jämna, till exempel 3."
+        "kommentar": "Det är sant, eftersom summan är \\(3n+3\\). Men det säger inget om produkten."
       },
       {
-        "txt": "Ett av talen \\(n\\) och \\(n+1\\) är alltid jämnt.",
+        "txt": "Ett av talen \\(n\\), \\(n+1\\) och \\(n+2\\) är alltid delbart med 3.",
         "ratt": true,
-        "kommentar": "En jämn faktor räcker för att hela produkten ska vara jämn."
+        "kommentar": "Vart tredje heltal är delbart med 3. En sådan faktor räcker för hela produkten."
       },
       {
-        "txt": "\\(n^2\\) är alltid jämnt.",
+        "txt": "Talet \\(n\\) är alltid delbart med 3.",
         "ratt": false,
-        "kommentar": "\\(n^2\\) är udda när \\(n\\) är udda."
+        "kommentar": "Det stämmer inte för till exempel \\(n=4\\)."
       },
       {
-        "txt": "\\(n+1\\) är alltid jämnt.",
+        "txt": "Minst ett av de tre talen är alltid jämnt.",
         "ratt": false,
-        "kommentar": "\\(n+1\\) är udda när \\(n\\) är jämnt."
+        "kommentar": "Det är sant, men det visar att produkten är delbar med 2, inte med 3."
       }
     ]
   },
@@ -47601,8 +47602,8 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "bevismetod – startsteg",
     "poang": "1/0/0",
-    "t": "<p>Ett påstående sägs gälla för alla heltal. Vad räcker för att motbevisa det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva vad ordet ”alla” innebär</p><p>Påståendet kräver att varje heltal uppfyller villkoret. Om ett enda heltal bryter mot villkoret är påståendet falskt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett enda motexempel.</p></div>",
+    "t": "<p>Viggo påstår att \\(n^2+n+11\\) är ett primtal för alla positiva heltal \\(n\\). Vilket värde på \\(n\\) är ett motexempel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett motexempel är ett \\(n\\) där värdet inte är ett primtal</p><div class=\"facit-matte\">\\[10^2+10+11=121=11\\cdot11\\]</div><p>För \\(n=1\\), \\(n=4\\) och \\(n=9\\) blir värdet 13, 31 och 101. De är primtal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=10\\)</p></div>",
     "id": "2.576",
     "miniräknare": true,
     "geogebra": false,
@@ -47616,7 +47617,7 @@ window.BANKMATF1 = [
       "begrepp"
     ],
     "traningsniva": 2,
-    "ledtrad": "<p>Vad skulle ett exempel behöva visa för att avgöra frågan?</p>",
+    "ledtrad": "<p>Hur kan du se om ett tal inte är ett primtal?</p>",
     "omrTidigare": [
       "bevismetoder"
     ],
@@ -47625,24 +47626,24 @@ window.BANKMATF1 = [
     ],
     "alternativ": [
       {
-        "txt": "Ett långt bevis.",
+        "txt": "\\(n=1\\)",
         "ratt": false,
-        "kommentar": "Ett bevis visar att något är sant, inte falskt."
+        "kommentar": "\\(1^2+1+11=13\\) är ett primtal, så påståendet stämmer här."
       },
       {
-        "txt": "Ett enda motexempel.",
+        "txt": "\\(n=10\\)",
         "ratt": true,
-        "kommentar": "Påståendet gäller alla heltal, så ett undantag räcker för att det ska vara falskt."
+        "kommentar": "\\(10^2+10+11=121=11\\cdot11\\), och det är inte ett primtal."
       },
       {
-        "txt": "Två slumpmässiga exempel.",
+        "txt": "\\(n=4\\)",
         "ratt": false,
-        "kommentar": "Exempel som fungerar visar inte att påståendet är falskt."
+        "kommentar": "\\(4^2+4+11=31\\) är ett primtal, så påståendet stämmer här."
       },
       {
-        "txt": "En graf.",
+        "txt": "\\(n=9\\)",
         "ratt": false,
-        "kommentar": "En graf visar bara några fall."
+        "kommentar": "\\(9^2+9+11=101\\) är ett primtal, så påståendet stämmer här."
       }
     ],
     "visaAlternativ": true
@@ -47735,9 +47736,9 @@ window.BANKMATF1 = [
         "kommentar": "Talet 0 är jämnt men inte udda."
       },
       {
-        "txt": "Påståendet är bara ungefär sant.",
+        "txt": "Påståendet som skulle bevisas är falskt.",
         "ratt": false,
-        "kommentar": "Ett bevis visar att något är sant. Det finns inget ”ungefär”."
+        "kommentar": "Det är antagandet som är falskt. Antagandet var motsatsen, så påståendet är sant."
       },
       {
         "txt": "Antagandet har lett till en motsägelse.",

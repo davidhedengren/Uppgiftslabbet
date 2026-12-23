@@ -32497,7 +32497,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Tolka och använda integraler i tillämpningar"
-    ]
+    ],
+    "svarEnhet": "kWh"
   },
   {
     "id": "3.43",
@@ -33739,7 +33740,6 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Effekten från en liten solpanel under ett test beskrivs under 30 sekunder av \\(P(t)=120+4t\\) watt.</p><p>Hur mycket energi levererar panelen under testet?</p>",
-    "kgInstruktion": "Svara i joule.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi = integralen av effekten</p><div class=\"facit-matte\">\\[E=\\int_0^{30}(120+4t)\\,dt\\]</div></li><li><p class=\"facit-rubrik\">Primitiv funktion och gränserna</p><div class=\"facit-matte\">\\[\\left[120t+2t^2\\right]_0^{30}=3600+1800=5400\\ \\text{J}\\]</div><p>\\(W\\cdot s=J\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5400 J</p></div>",
     "familj": "Tolka integraler i tillämpningar",
     "geogebra": false,
@@ -33762,7 +33762,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Tolka och använda integraler i tillämpningar"
-    ]
+    ],
+    "svarEnhet": "J"
   },
   {
     "id": "3.79",
@@ -44679,7 +44680,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera tillämpade andragradsmodeller"
-    ]
+    ],
+    "svarEnhet": "tkr"
   },
   {
     "id": "3.379",
@@ -51690,7 +51692,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera sammansatta geometriska figurer med derivata"
-    ]
+    ],
+    "svarEnhet": "m"
   },
   {
     "id": "3.569",
@@ -66764,7 +66767,6 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bestäm arean av triangeln.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"270\" viewBox=\"0 0 390 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Triangel med markerade mått\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#e4e3e6\" /><polygon points=\"70.0,220.0 316.8,220.0 139.9,70.0\" fill=\"#f8f4e9\" stroke=\"#745637\" stroke-width=\"2\" /><text x=\"55.0\" y=\"238.0\" font-size=\"13\">A</text><text x=\"323.8\" y=\"238.0\" font-size=\"13\">B</text><text x=\"139.9\" y=\"60.0\" font-size=\"13\">C</text><text x=\"83.9\" y=\"139.7\" text-anchor=\"middle\" font-size=\"13\">5,5 cm</text><text x=\"198.7\" y=\"235.1\" text-anchor=\"middle\" font-size=\"13\">8,2 cm</text><path d=\"M 81.8 194.6 L 84.2 195.9 L 86.4 197.3 L 88.5 198.9 L 90.4 200.8 L 92.1 202.8 L 93.6 205.0 L 94.9 207.3 L 96.0 209.7 L 96.9 212.2 L 97.5 214.7 L 97.9 217.4 L 98.0 220.0\" fill=\"none\" stroke=\"#B63D38\" stroke-width=\"1.8\" /><text x=\"108.0\" y=\"199.8\" text-anchor=\"middle\" font-size=\"12\" fill=\"#8F302D\">65°</text></svg></span>",
-    "kgInstruktion": "Svara i kvadratenheter.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\) med vinkeln 65° mellan sidorna</p><div class=\"facit-matte\">\\[T=\\frac{5{,}5\\cdot8{,}2\\cdot\\sin65^\\circ}{2}\\approx20{,}4\\ \\text{cm}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(20{,}4\\) cm²</p></div>",
     "familj": "Areasatsen",
     "geogebra": false,
@@ -66786,7 +66788,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna triangelarea med två sidor och mellanliggande vinkel"
-    ]
+    ],
+    "svarEnhet": "cm²"
   },
   {
     "id": "4.294",
@@ -154072,7 +154075,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Antalet jästceller beskrivs av \\(N(t)=100e^{0{,}5t}\\) miljoner, där \\(t\\) är tiden i timmar.</p><p>Hur stor är den genomsnittliga ökningen per timme under de två första timmarna?</p>",
-    "kgInstruktion": "Svara med en decimal.",
+    "kgInstruktion": "Svara i miljoner celler per timme med en decimal.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringshastighet: \\(\\frac{\\Delta N}{\\Delta t}=\\frac{N(2)-N(0)}{2-0}\\)</p><div class=\"facit-matte\">\\[N(2)=100e^{1}\\approx271{,}8\\qquad N(0)=100\\]</div></li><li><p class=\"facit-rubrik\">Dela ökningen med tiden</p><div class=\"facit-matte\">\\[\\frac{271{,}8-100}{2}\\approx85{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antalet ökar i genomsnitt med 85,9 miljoner per timme.</p></div>",
     "familj": "Derivata i exponentialmodeller",
     "formaga": [
@@ -154135,7 +154138,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Värdet på en båt beskrivs av \\(V(t)=250\\,000e^{-0{,}2t}\\), där \\(V\\) är värdet i kronor och \\(t\\) tiden i år efter köpet.</p><p>Hur snabbt minskar värdet tre år efter köpet?</p>",
-    "kgInstruktion": "Svara i hela kronor per år.",
+    "kgInstruktion": "Avrunda till hela kronor.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av en exponentialfunktion: \\(D\\big(Ce^{kt}\\big)=kCe^{kt}\\)</p><div class=\"facit-matte\">\\[V'(t)=-0{,}2\\cdot250\\,000e^{-0{,}2t}=-50\\,000e^{-0{,}2t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=3\\)</p><div class=\"facit-matte\">\\[V'(3)=-50\\,000e^{-0{,}6}\\approx-27\\,441\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet minskar med cirka 27 441 kr per år.</p></div>",
     "familj": "Derivata i exponentialmodeller",
     "formaga": [
@@ -154153,7 +154156,8 @@ window.BANKMATO1 = [
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Vad blir derivatan av \\(V(t)\\) när \\(t=3\\)? Vad säger dess tecken?</p>",
-    "tillagd": "ma3 exp_tillampningar 2026-12-08"
+    "tillagd": "ma3 exp_tillampningar 2026-12-08",
+    "svarEnhet": "kr/år"
   },
   {
     "id": "2.1398",
@@ -171002,7 +171006,8 @@ window.BANKMATO1 = [
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>För vilket \\(x\\) är \\(V'(x)=0\\)? Hur stor är vinsten då?</p>",
-    "tillagd": "ma3 fler_extremvarde 2026-12-08"
+    "tillagd": "ma3 fler_extremvarde 2026-12-08",
+    "svarEnhet": "tkr"
   },
   {
     "id": "3.1510",
@@ -196432,7 +196437,8 @@ window.BANKMATO1 = [
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Skriv \\(\\dfrac{600}{V}\\) som \\(600V^{-1}\\). Vad betyder minustecknet?</p>",
-    "tillagd": "ma3 derivata potens 2 2026-12-11"
+    "tillagd": "ma3 derivata potens 2 2026-12-11",
+    "svarEnhet": "kPa/liter"
   },
   {
     "id": "2.1901",
@@ -196653,7 +196659,8 @@ window.BANKMATO1 = [
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Skriv om som \\(400r^{-2}\\). Vad betyder minustecknet här?</p>",
-    "tillagd": "ma3 derivata potens 2 2026-12-11"
+    "tillagd": "ma3 derivata potens 2 2026-12-11",
+    "svarEnhet": "lux/m"
   },
   {
     "id": "2.1908",

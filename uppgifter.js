@@ -109404,14 +109404,14 @@ window.BANK = [
         "kommentar": "Då vore de olika grundämnen."
       },
       {
-        "txt": "elementarladdningens storlek.",
+        "txt": "kemiska egenskaper.",
         "ratt": false,
-        "kommentar": "Elementarladdningen är en konstant."
+        "kommentar": "Isotoperna har lika många elektroner och därför nästan samma kemiska egenskaper."
       },
       {
-        "txt": "ljusets hastighet.",
+        "txt": "antal elektroner.",
         "ratt": false,
-        "kommentar": "Det har inget med isotopbegreppet att göra."
+        "kommentar": "Neutrala atomer av samma grundämne har lika många elektroner."
       }
     ],
     "traningsniva": 1,
@@ -187921,9 +187921,9 @@ window.BANK = [
         "kommentar": "Vid fusion slås kärnor samman."
       },
       {
-        "txt": "Elektronerna måste smälta.",
+        "txt": "Värmen tar bort kärnornas laddning.",
         "ratt": false,
-        "kommentar": "Elektroner smälter inte."
+        "kommentar": "Kärnorna är fortfarande positiva och stöter bort varandra. Därför behövs den höga farten."
       },
       {
         "txt": "Kärnorna blir tyngre vid hög temperatur.",
