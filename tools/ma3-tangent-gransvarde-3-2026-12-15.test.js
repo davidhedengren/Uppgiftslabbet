@@ -101,7 +101,7 @@ test('tangent och sekant: svaren stämmer', () => {
   nara(m, sek(V, 5, 22)); nara(tang(V, tt), m);
   const [p, q] = S('1.1659');
   nara(sek((x) => x * x, p, q), tang((x) => x * x, 1.5)); nara(p * p - 3 * p, 10); nara(q * q - 3 * q, 10);
-  for (const k of S('1.1660')) { const a = k / 2; nara(k * (1 - a) + a * a, -3); }
+  for (const k of S('1.1660')) { const a = k / 2; nara(k * (3 - a) + a * a, 5); }
   assert.match(S('1.1633'), /^Medelhastigheten/);
   assert.match(S('1.1655'), /k_A\\gt k_\{AB\}\\gt k_B/);
 });

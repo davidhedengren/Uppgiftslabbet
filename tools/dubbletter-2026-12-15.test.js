@@ -75,7 +75,7 @@ test('Ma4: de nya delkorten har rätt svar', () => {
   a.deepEqual(rs('1.71', 'c'), ['120', '300']); a.ok(nara(Math.tan(120 * r), -Math.sqrt(3)) && nara(Math.tan(300 * r), -Math.sqrt(3)));
   a.deepEqual(rs('1.92', 'c'), [30, 210]);
   a.equal(rs('3.213', 'c'), 6); a.equal(rs('3.226', 'a'), 16); a.equal(rs('3.226', 'd'), 4); a.equal(rs('3.34', 'a'), 12);
-  a.equal(rs('3.47', 'd'), 0.5); a.equal(rs('3.85', 'd'), 3); a.equal(rs('3.86', 'b'), 5); a.equal(rs('3.86', 'c'), 2);
+  a.equal(rs('3.47', 'd'), 0.5); a.equal(rs('3.85', 'd'), 4); a.equal(rs('3.86', 'b'), 5); a.equal(rs('3.86', 'c'), 2);
   a.equal(rs('4.47', 'c'), 17); a.equal(rs('4.47', 'a'), '14+5*i'); a.equal(rs('4.47', 'b'), '8-6*i'); a.equal(rs('4.119', 'a'), '-1+2*i');
   // polynomdivisionerna: kvot gånger nämnare ska ge täljaren
   const pol = (k, n, x) => k(x) * n(x);

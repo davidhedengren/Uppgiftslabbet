@@ -97,8 +97,8 @@ test('svaren räknas om', () => {
   assert.equal(svar('4.896'), r1(asin(0.3)));
   assert.ok(Math.abs(sin(40) - sin(svar('4.899'))) < 1e-12);
   assert.equal(svar('4.900'), r1(asin(0.5 / 0.9)));
-  lika('4.901', () => 0, [150, 240, 210]);
-  assert.ok(Math.abs(sin(150) - 0.5) < 1e-12 && Math.abs(sin(240) + Math.sqrt(3) / 2) < 1e-12 && Math.abs(2 * sin(210) + 1) < 1e-12);
+  lika('4.901', () => 0, [135, 240, 210]);
+  assert.ok(Math.abs(sin(135) - Math.SQRT1_2) < 1e-12 && Math.abs(sin(240) + Math.sqrt(3) / 2) < 1e-12 && Math.abs(2 * sin(210) + 1) < 1e-12);
   assert.deepEqual(svar('4.902'), [r1(asin(0.4)), r1(acos(0.15)), r1(atan(4 / 3))]);
   lika('4.903', (x) => tan(x) + 1, [135, 315]);
   lika('4.904', (x) => cos(x) - 0.4, [r1(acos(0.4)), r1(360 - acos(0.4))]);

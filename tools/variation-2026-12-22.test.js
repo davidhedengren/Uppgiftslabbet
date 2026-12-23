@@ -61,7 +61,7 @@ test('lösningarna stämmer', () => {
   const B = Q('uppgiftermato1.js');
   const F = {
     '1.425': x => x * x - 9, '1.426': x => x * x - 5 * x + 6, '1.427': x => x * x + x - 12, '1.428': x => x ** 3 - x,
-    '2.514': x => 3 * x * x - 3, '2.515': x => 4 * x ** 3 - 16 * x, '2.517': x => 4 * x ** 3 - 12 * x * x, '2.684': x => 3 * x * x - 6 * x - 9,
+    '2.514': x => 3 * x * x - 3, '2.515': x => 4 * x ** 3 - 64 * x, '2.517': x => 4 * x ** 3 - 12 * x * x, '2.684': x => 3 * x * x - 12 * x - 15,
     '1.475': x => Math.abs(x + 1) - 4, '1.534': x => Math.abs(x + 2) - 3, '1.476': x => (x - 2) * (x + 2),
   };
   for (const [id, f] of Object.entries(F)) {

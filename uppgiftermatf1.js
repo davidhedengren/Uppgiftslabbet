@@ -46261,18 +46261,18 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "räkneregler för kongruenser",
     "poang": "3/1/0",
-    "t": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv2\\pmod 7\\) och \\(b\\equiv3\\pmod 7\\). Bestäm resten vid division med 7.</p><ol type=\"a\"><li>\\(a+b\\)</li><li>\\(ab\\)</li><li>\\(3a+b^2\\)</li><li>\\(a^{10}\\)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera resterna</p><p>Summan har samma rest som \\(2+3\\) vid division med 7. Eftersom \\(5\\lt7\\) är 5 redan den sökta resten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera resterna</p><p>Produkten \\(ab\\) har samma rest som \\(2\\cdot3=6\\) vid division med 7. Talet 6 är mindre än 7 och är därför den sökta resten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt \\(a\\) och \\(b\\) mot resterna</p><div class=\"facit-matte\">\\[3a+b^2\\equiv3\\cdot2+3^2=15\\pmod 7\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut resten av 15</p><div class=\"facit-matte\">\\[15=2\\cdot7+1\\ \\Rightarrow\\ 15\\equiv1\\pmod 7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta en potens av 2 som har resten 1</p><div class=\"facit-matte\">\\[2^3=8\\equiv1\\pmod 7\\]</div></li><li><p class=\"facit-rubrik\">Dela upp exponenten: \\(10=3\\cdot3+1\\)</p><div class=\"facit-matte\">\\[2^{10}=\\left(2^3\\right)^3\\cdot2\\equiv1^3\\cdot2=2\\pmod 7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div></div></div></div>",
+    "t": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv4\\pmod{11}\\) och \\(b\\equiv6\\pmod{11}\\). Bestäm resten vid division med 11.</p><ol type=\"a\"><li>\\(a+b\\)</li><li>\\(ab\\)</li><li>\\(3a+b^2\\)</li><li>\\(a^{12}\\)</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera resterna</p><p>Summan har samma rest som \\(4+6\\) vid division med 11. Eftersom \\(10\\lt11\\) är 10 redan den sökta resten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera resterna</p><p>Produkten \\(ab\\) har samma rest som \\(4\\cdot6=24\\) vid division med 11. Eftersom \\(24=2\\cdot11+2\\) är resten 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt \\(a\\) och \\(b\\) mot resterna</p><div class=\"facit-matte\">\\[3a+b^2\\equiv3\\cdot4+6^2=48\\pmod{11}\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut resten av 48</p><div class=\"facit-matte\">\\[48=4\\cdot11+4\\ \\Rightarrow\\ 48\\equiv4\\pmod{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta en potens av 4 som har resten 1</p><div class=\"facit-matte\">\\[4^5=1\\,024=93\\cdot11+1\\equiv1\\pmod{11}\\]</div></li><li><p class=\"facit-rubrik\">Dela upp exponenten: \\(12=2\\cdot5+2\\)</p><div class=\"facit-matte\">\\[4^{12}=\\left(4^5\\right)^2\\cdot4^2\\equiv1^2\\cdot16\\equiv5\\pmod{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div></div></div></div>",
     "id": "2.682",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Räkna med modularitet och kongruenser",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      5,
-      6,
-      1,
-      2
+      10,
+      2,
+      4,
+      5
     ],
     "tolerans": [
       0,
@@ -46298,13 +46298,13 @@ window.BANKMATF1 = [
       "d"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv2\\pmod 7\\) och \\(b\\equiv3\\pmod 7\\). Bestäm resten vid division med 7.</p>",
+    "spelIntro": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv4\\pmod{11}\\) och \\(b\\equiv6\\pmod{11}\\). Bestäm resten vid division med 11.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "\\(a+b\\)",
-        "t": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv2\\pmod 7\\) och \\(b\\equiv3\\pmod 7\\). Bestäm resten vid division med 7.</p><p>\\(a+b\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera resterna</p><p>Summan har samma rest som \\(2+3\\) vid division med 7. Eftersom \\(5\\lt7\\) är 5 redan den sökta resten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
+        "t": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv4\\pmod{11}\\) och \\(b\\equiv6\\pmod{11}\\). Bestäm resten vid division med 11.</p><p>\\(a+b\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera resterna</p><p>Summan har samma rest som \\(4+6\\) vid division med 11. Eftersom \\(10\\lt11\\) är 10 redan den sökta resten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div>",
         "ledtrad": "<p>Vad blir summan av resterna?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -46313,9 +46313,9 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "fraga": "\\(ab\\)",
-        "t": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv2\\pmod 7\\) och \\(b\\equiv3\\pmod 7\\). Bestäm resten vid division med 7.</p><p>\\(ab\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera resterna</p><p>Produkten \\(ab\\) har samma rest som \\(2\\cdot3=6\\) vid division med 7. Talet 6 är mindre än 7 och är därför den sökta resten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
-        "ledtrad": "<p>Vad blir produkten av resterna? Är den mindre än 7?</p>",
+        "t": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv4\\pmod{11}\\) och \\(b\\equiv6\\pmod{11}\\). Bestäm resten vid division med 11.</p><p>\\(ab\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera resterna</p><p>Produkten \\(ab\\) har samma rest som \\(4\\cdot6=24\\) vid division med 11. Eftersom \\(24=2\\cdot11+2\\) är resten 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+        "ledtrad": "<p>Vad blir produkten av resterna? Är den mindre än 11?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -46323,8 +46323,8 @@ window.BANKMATF1 = [
       {
         "etikett": "c",
         "fraga": "\\(3a+b^2\\)",
-        "t": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv2\\pmod 7\\) och \\(b\\equiv3\\pmod 7\\). Bestäm resten vid division med 7.</p><p>\\(3a+b^2\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt \\(a\\) och \\(b\\) mot resterna</p><div class=\"facit-matte\">\\[3a+b^2\\equiv3\\cdot2+3^2=15\\pmod 7\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut resten av 15</p><div class=\"facit-matte\">\\[15=2\\cdot7+1\\ \\Rightarrow\\ 15\\equiv1\\pmod 7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
+        "t": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv4\\pmod{11}\\) och \\(b\\equiv6\\pmod{11}\\). Bestäm resten vid division med 11.</p><p>\\(3a+b^2\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt \\(a\\) och \\(b\\) mot resterna</p><div class=\"facit-matte\">\\[3a+b^2\\equiv3\\cdot4+6^2=48\\pmod{11}\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut resten av 48</p><div class=\"facit-matte\">\\[48=4\\cdot11+4\\ \\Rightarrow\\ 48\\equiv4\\pmod{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
         "ledtrad": "<p>Vad blir uttrycket när \\(a\\) och \\(b\\) byts mot sina rester?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -46332,10 +46332,10 @@ window.BANKMATF1 = [
       },
       {
         "etikett": "d",
-        "fraga": "\\(a^{10}\\)",
-        "t": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv2\\pmod 7\\) och \\(b\\equiv3\\pmod 7\\). Bestäm resten vid division med 7.</p><p>\\(a^{10}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta en potens av 2 som har resten 1</p><div class=\"facit-matte\">\\[2^3=8\\equiv1\\pmod 7\\]</div></li><li><p class=\"facit-rubrik\">Dela upp exponenten: \\(10=3\\cdot3+1\\)</p><div class=\"facit-matte\">\\[2^{10}=\\left(2^3\\right)^3\\cdot2\\equiv1^3\\cdot2=2\\pmod 7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
-        "ledtrad": "<p>Vilken potens av 2 ger resten 1 vid division med 7?</p>",
+        "fraga": "\\(a^{12}\\)",
+        "t": "<p>För heltalen \\(a\\) och \\(b\\) gäller \\(a\\equiv4\\pmod{11}\\) och \\(b\\equiv6\\pmod{11}\\). Bestäm resten vid division med 11.</p><p>\\(a^{12}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta en potens av 4 som har resten 1</p><div class=\"facit-matte\">\\[4^5=1\\,024=93\\cdot11+1\\equiv1\\pmod{11}\\]</div></li><li><p class=\"facit-rubrik\">Dela upp exponenten: \\(12=2\\cdot5+2\\)</p><div class=\"facit-matte\">\\[4^{12}=\\left(4^5\\right)^2\\cdot4^2\\equiv1^2\\cdot16\\equiv5\\pmod{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
+        "ledtrad": "<p>Vilken potens av 4 ger resten 1 vid division med 11?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3

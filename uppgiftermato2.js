@@ -33732,8 +33732,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Derivera.</p><p>a) \\(e^{3x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(e^{x^2}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(e^{2x-5}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(5e^{-2x}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[3e^{3x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3e^{3x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(e^u\\right)'=e^u\\cdot u'\\)</p><div class=\"facit-matte\">\\[e^{x^2}\\cdot2x=2xe^{x^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2xe^{x^2}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(e^u\\right)'=e^u\\cdot u'\\)</p><div class=\"facit-matte\">\\[e^{2x-5}\\cdot2=2e^{2x-5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2e^{2x-5}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[5\\cdot(-2)e^{-2x}=-10e^{-2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-10e^{-2x}\\).</p></div></div></div>",
+    "t": "<p>Derivera.</p><p>a) \\(e^{3x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(e^{x^4}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(e^{2x-5}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(5e^{-2x}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[3e^{3x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3e^{3x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(e^u\\right)'=e^u\\cdot u'\\)</p><div class=\"facit-matte\">\\[e^{x^4}\\cdot4x^3=4x^3e^{x^4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x^3e^{x^4}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(e^u\\right)'=e^u\\cdot u'\\)</p><div class=\"facit-matte\">\\[e^{2x-5}\\cdot2=2e^{2x-5}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2e^{2x-5}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[5\\cdot(-2)e^{-2x}=-10e^{-2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-10e^{-2x}\\).</p></div></div></div>",
     "familj": "Derivering med kedjeregeln",
     "formaga": [
       "procedur"
@@ -33741,7 +33741,7 @@ window.BANKMATO2 = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       "3*e^(3x)",
-      "2x*e^(x^2)",
+      "4x^3*e^(x^4)",
       "2*e^(2x-5)",
       "-10*e^(-2x)"
     ],
@@ -33783,8 +33783,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "b",
-        "fraga": "<p>\\(e^{x^2}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(e^u\\right)'=e^u\\cdot u'\\)</p><div class=\"facit-matte\">\\[e^{x^2}\\cdot2x=2xe^{x^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2xe^{x^2}\\).</p></div>",
+        "fraga": "<p>\\(e^{x^4}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(e^u\\right)'=e^u\\cdot u'\\)</p><div class=\"facit-matte\">\\[e^{x^4}\\cdot4x^3=4x^3e^{x^4}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x^3e^{x^4}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -34076,8 +34076,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Derivera och förenkla.</p><p>a) \\((1+e^x)^4\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(e^{\\sin x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin^3x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\((\\ln x)^5\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(u^n\\right)'=nu^{n-1}\\cdot u'\\)</p><div class=\"facit-matte\">\\[4(1+e^x)^3\\cdot e^x=4e^x(1+e^x)^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4e^x(1+e^x)^3\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(e^u\\right)'=e^u\\cdot u'\\)</p><div class=\"facit-matte\">\\[e^{\\sin x}\\cdot(\\sin x)'=e^{\\sin x}\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^{\\sin x}\\cos x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\sin^3x=(\\sin x)^3\\) och använd kedjeregeln</p><div class=\"facit-matte\">\\[3(\\sin x)^2\\cdot(\\sin x)'=3\\sin^2x\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\sin^2x\\cos x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den yttre funktionen är \\(u^5\\) och den inre \\(\\ln x\\)</p><div class=\"facit-matte\">\\[5(\\ln x)^4\\cdot(\\ln x)'=5(\\ln x)^4\\cdot\\frac1x=\\frac{5(\\ln x)^4}{x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5(\\ln x)^4}{x}\\).</p></div></div></div>",
+    "t": "<p>Derivera och förenkla.</p><p>a) \\((1+e^x)^4\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(e^{\\sin x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\cos^3x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\((\\ln x)^5\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(u^n\\right)'=nu^{n-1}\\cdot u'\\)</p><div class=\"facit-matte\">\\[4(1+e^x)^3\\cdot e^x=4e^x(1+e^x)^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4e^x(1+e^x)^3\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(e^u\\right)'=e^u\\cdot u'\\)</p><div class=\"facit-matte\">\\[e^{\\sin x}\\cdot(\\sin x)'=e^{\\sin x}\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^{\\sin x}\\cos x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\cos^3x=(\\cos x)^3\\) och använd kedjeregeln</p><div class=\"facit-matte\">\\[3(\\cos x)^2\\cdot(\\cos x)'=-3\\cos^2x\\sin x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3\\cos^2x\\sin x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den yttre funktionen är \\(u^5\\) och den inre \\(\\ln x\\)</p><div class=\"facit-matte\">\\[5(\\ln x)^4\\cdot(\\ln x)'=5(\\ln x)^4\\cdot\\frac1x=\\frac{5(\\ln x)^4}{x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5(\\ln x)^4}{x}\\).</p></div></div></div>",
     "familj": "Kedjeregeln med logaritmfunktioner",
     "formaga": [
       "procedur"
@@ -34086,7 +34086,7 @@ window.BANKMATO2 = [
     "rättSvar": [
       "4e^x(1+e^x)^3",
       "e^{\\sin x}\\cos x",
-      "3*sin(x)^2*cos(x)",
+      "-3*cos(x)^2*sin(x)",
       "\\frac{5(\\ln x)^4}{x}"
     ],
     "tolerans": [
@@ -34138,13 +34138,13 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(\\sin^3x\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\sin^3x=(\\sin x)^3\\) och använd kedjeregeln</p><div class=\"facit-matte\">\\[3(\\sin x)^2\\cdot(\\sin x)'=3\\sin^2x\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\sin^2x\\cos x\\).</p></div>",
+        "fraga": "<p>\\(\\cos^3x\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\cos^3x=(\\cos x)^3\\) och använd kedjeregeln</p><div class=\"facit-matte\">\\[3(\\cos x)^2\\cdot(\\cos x)'=-3\\cos^2x\\sin x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3\\cos^2x\\sin x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Hur kan \\(\\sin^3x\\) skrivas med en parentes? Vad är då den inre funktionen?</p>"
+        "ledtrad": "<p>Hur kan \\(\\cos^3x\\) skrivas med en parentes? Vad är då den inre funktionen?</p>"
       },
       {
         "etikett": "d",
@@ -34928,15 +34928,15 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Derivera \\(f(x)=e^{\\sin x}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(f'(x)=g'(h(x))\\cdot h'(x)\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}g(u)=e^u,\\ g'(u)=e^u\\\\h(x)=\\sin x,\\ h'(x)=\\cos x\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Derivera den yttre funktionen och multiplicera med den inre derivatan</p><div class=\"facit-matte\">\\[f'(x)=e^{\\sin x}\\cdot\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=e^{\\sin x}\\cos x\\)</p></div>",
+    "t": "<p>Derivera \\(f(x)=e^{\\cos x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(f'(x)=g'(h(x))\\cdot h'(x)\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}g(u)=e^u,\\ g'(u)=e^u\\\\h(x)=\\cos x,\\ h'(x)=-\\sin x\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Derivera den yttre funktionen och multiplicera med den inre derivatan</p><div class=\"facit-matte\">\\[f'(x)=e^{\\cos x}\\cdot(-\\sin x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=-e^{\\cos x}\\sin x\\)</p></div>",
     "familj": "Derivering med kedjeregeln",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "derivata_sammansatta__derivering_med_kedjeregeln",
     "svarstyp": "uttryck",
-    "rättSvar": "e^(sin(x))*cos(x)",
+    "rättSvar": "-e^(cos(x))*sin(x)",
     "tolerans": null,
     "självrättning": true,
     "ledtrad": "<p>Vad blir en exponentialfunktion när den deriveras? Vad är exponentens derivata?</p>",
@@ -37422,18 +37422,18 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Derivera \\(f(x)=5e^{2x}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\) är \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[\\frac{d}{dx}e^{2x}=2e^{2x}\\]</div></li><li><p class=\"facit-rubrik\">Konstanten 5 står kvar</p><div class=\"facit-matte\">\\[f'(x)=5\\cdot2e^{2x}=10e^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=10e^{2x}\\)</p></div>",
+    "t": "<p>Derivera \\(f(x)=4e^{3x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\) är \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[\\frac{d}{dx}e^{3x}=3e^{3x}\\]</div></li><li><p class=\"facit-rubrik\">Konstanten 4 står kvar</p><div class=\"facit-matte\">\\[f'(x)=4\\cdot3e^{3x}=12e^{3x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=12e^{3x}\\)</p></div>",
     "familj": "Derivering av specialfunktioner",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "exp_log_derivata__derivering_av_specialfunktioner",
     "svarstyp": "uttryck",
-    "rättSvar": "10*e^(2x)",
+    "rättSvar": "12*e^(3x)",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Vad är derivatan av \\(e^{kx}\\)? Konstanten 5 står kvar.</p>",
+    "ledtrad": "<p>Vad är derivatan av \\(e^{kx}\\)? Konstanten 4 står kvar.</p>",
     "svarFormat": "uttryck",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -38059,8 +38059,8 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Derivera \\(f(x)=\\ln(3x)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logaritmlagen: \\(\\ln(ab)=\\ln a+\\ln b\\)</p><div class=\"facit-matte\">\\[f(x)=\\ln3+\\ln x\\]</div></li><li><p class=\"facit-rubrik\">Derivera: \\(\\ln3\\) är en konstant</p><div class=\"facit-matte\">\\[f'(x)=0+\\frac1x=\\frac1x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=\\frac1x\\).</p></div>",
+    "t": "<p>Derivera \\(f(x)=\\ln\\dfrac{x}{3}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logaritmlagen: \\(\\ln\\frac{a}{b}=\\ln a-\\ln b\\)</p><div class=\"facit-matte\">\\[f(x)=\\ln x-\\ln3\\]</div></li><li><p class=\"facit-rubrik\">Derivera: \\(\\ln3\\) är en konstant</p><div class=\"facit-matte\">\\[f'(x)=\\frac1x-0=\\frac1x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=\\frac1x\\).</p></div>",
     "familj": "Derivering av specialfunktioner",
     "formaga": [
       "procedur"
@@ -38070,7 +38070,7 @@ window.BANKMATO2 = [
     "rättSvar": "1/x",
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>Vad händer med uttrycket om du använder logaritmlagen för en produkt?</p>",
+    "ledtrad": "<p>Vad händer med uttrycket om du använder logaritmlagen för en kvot?</p>",
     "svarFormat": "uttryck",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -38700,15 +38700,15 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Derivera \\(f(x)=e^{x}\\sin x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}u=e^x,\\ u'=e^x\\\\v=\\sin x,\\ v'=\\cos x\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i produktregeln</p><div class=\"facit-matte\">\\[f'(x)=e^x\\sin x+e^x\\cos x\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(e^x\\)</p><div class=\"facit-matte\">\\[f'(x)=e^x(\\sin x+\\cos x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=e^x(\\sin x+\\cos x)\\)</p></div>",
+    "t": "<p>Derivera \\(f(x)=e^{x}\\sin2x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produktregeln: \\((uv)'=u'v+uv'\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}u=e^x,\\ u'=e^x\\\\v=\\sin2x,\\ v'=2\\cos2x\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in i produktregeln</p><div class=\"facit-matte\">\\[f'(x)=e^x\\sin2x+e^x\\cdot2\\cos2x\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(e^x\\)</p><div class=\"facit-matte\">\\[f'(x)=e^x(\\sin2x+2\\cos2x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=e^x(\\sin2x+2\\cos2x)\\)</p></div>",
     "familj": "Derivering av specialfunktioner",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "exp_log_derivata__derivering_av_specialfunktioner",
     "svarstyp": "uttryck",
-    "rättSvar": "e^x*(sin(x)+cos(x))",
+    "rättSvar": "e^x*(sin(2x)+2*cos(2x))",
     "tolerans": null,
     "självrättning": true,
     "ledtrad": "<p>Funktionen är en produkt. Vilka är faktorerna, och vad är deras derivator?</p>",
@@ -39444,15 +39444,15 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Derivera \\(f(x)=\\ln(x^2+1)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(f'(x)=g'(h(x))\\cdot h'(x)\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}g(u)=\\ln u,\\ g'(u)=\\frac1u\\\\h(x)=x^2+1,\\ h'(x)=2x\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Derivera den yttre funktionen och multiplicera med den inre derivatan</p><div class=\"facit-matte\">\\[f'(x)=\\frac{1}{x^2+1}\\cdot2x=\\frac{2x}{x^2+1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=\\frac{2x}{x^2+1}\\)</p></div>",
+    "t": "<p>Derivera \\(f(x)=\\ln(x^3+2)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(f'(x)=g'(h(x))\\cdot h'(x)\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}g(u)=\\ln u,\\ g'(u)=\\frac1u\\\\h(x)=x^3+2,\\ h'(x)=3x^2\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Derivera den yttre funktionen och multiplicera med den inre derivatan</p><div class=\"facit-matte\">\\[f'(x)=\\frac{1}{x^3+2}\\cdot3x^2=\\frac{3x^2}{x^3+2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=\\frac{3x^2}{x^3+2}\\)</p></div>",
     "familj": "Derivering av specialfunktioner",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "exp_log_derivata__derivering_av_specialfunktioner",
     "svarstyp": "uttryck",
-    "rättSvar": "2*x/(x^2+1)",
+    "rättSvar": "3*x^2/(x^3+2)",
     "tolerans": null,
     "självrättning": true,
     "ledtrad": "<p>Vad är den inre funktionen? Hur deriveras en logaritm?</p>",
@@ -39979,18 +39979,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Derivera.</p><p>a) \\(\\sin(3x)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos(5x)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(e^{2x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\ln(4x)\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\sin u\\right)'=\\cos u\\cdot u'\\)</p><div class=\"facit-matte\">\\[\\cos(3x)\\cdot3=3\\cos(3x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\cos 3x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\cos u\\right)'=-\\sin u\\cdot u'\\)</p><div class=\"facit-matte\">\\[-\\sin(5x)\\cdot5=-5\\sin(5x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5\\sin 5x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[2e^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2e^{2x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\ln u\\right)'=\\frac{u'}{u}\\)</p><div class=\"facit-matte\">\\[\\frac{(4x)'}{4x}=\\frac{4}{4x}=\\frac1x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac1x\\).</p></div></div></div>",
+    "t": "<p>Derivera.</p><p>a) \\(\\sin(8x)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos(5x)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(e^{7x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\ln(5x+2)\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\sin u\\right)'=\\cos u\\cdot u'\\)</p><div class=\"facit-matte\">\\[\\cos(8x)\\cdot8=8\\cos(8x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\cos 8x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\cos u\\right)'=-\\sin u\\cdot u'\\)</p><div class=\"facit-matte\">\\[-\\sin(5x)\\cdot5=-5\\sin(5x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5\\sin 5x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[7e^{7x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7e^{7x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\ln u\\right)'=\\frac{u'}{u}\\)</p><div class=\"facit-matte\">\\[\\frac{(5x+2)'}{5x+2}=\\frac{5}{5x+2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{5x+2}\\).</p></div></div></div>",
     "familj": "Derivering av specialfunktioner",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "3*cos(3x)",
+      "8*cos(8x)",
       "-5*sin(5x)",
-      "2*e^(2x)",
-      "1/x"
+      "7*e^(7x)",
+      "5/(5x+2)"
     ],
     "tolerans": [
       null,
@@ -40021,8 +40021,8 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(\\sin(3x)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\sin u\\right)'=\\cos u\\cdot u'\\)</p><div class=\"facit-matte\">\\[\\cos(3x)\\cdot3=3\\cos(3x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\cos 3x\\).</p></div>",
+        "fraga": "<p>\\(\\sin(8x)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\sin u\\right)'=\\cos u\\cdot u'\\)</p><div class=\"facit-matte\">\\[\\cos(8x)\\cdot8=8\\cos(8x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\cos 8x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -40039,8 +40039,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(e^{2x}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[2e^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2e^{2x}\\).</p></div>",
+        "fraga": "<p>\\(e^{7x}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\): \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[7e^{7x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7e^{7x}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -40048,8 +40048,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(\\ln(4x)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\ln u\\right)'=\\frac{u'}{u}\\)</p><div class=\"facit-matte\">\\[\\frac{(4x)'}{4x}=\\frac{4}{4x}=\\frac1x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac1x\\).</p></div>",
+        "fraga": "<p>\\(\\ln(5x+2)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\ln u\\right)'=\\frac{u'}{u}\\)</p><div class=\"facit-matte\">\\[\\frac{(5x+2)'}{5x+2}=\\frac{5}{5x+2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{5x+2}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -40295,8 +40295,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Derivera.</p><p>a) \\(e^{4x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\ln(3x+1)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin5x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\cos2x\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\) är \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[D\\,e^{4x}=4e^{4x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4e^{4x}\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln med \\(D\\ln u=\\frac{u'}{u}\\)</p><div class=\"facit-matte\">\\[D\\ln(3x+1)=\\frac{3}{3x+1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{3x+1}\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(\\sin kx\\) är \\(k\\cos kx\\)</p><div class=\"facit-matte\">\\[D\\sin5x=5\\cos5x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\cos5x\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(\\cos kx\\) är \\(-k\\sin kx\\)</p><div class=\"facit-matte\">\\[D\\cos2x=-2\\sin2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2\\sin2x\\)</p></div></div></div>",
+    "t": "<p>Derivera.</p><p>a) \\(e^{4x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\ln(3x+1)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin7x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\cos2x\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(e^{kx}\\) är \\(ke^{kx}\\)</p><div class=\"facit-matte\">\\[D\\,e^{4x}=4e^{4x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4e^{4x}\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln med \\(D\\ln u=\\frac{u'}{u}\\)</p><div class=\"facit-matte\">\\[D\\ln(3x+1)=\\frac{3}{3x+1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{3}{3x+1}\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(\\sin kx\\) är \\(k\\cos kx\\)</p><div class=\"facit-matte\">\\[D\\sin7x=7\\cos7x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7\\cos7x\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(\\cos kx\\) är \\(-k\\sin kx\\)</p><div class=\"facit-matte\">\\[D\\cos2x=-2\\sin2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2\\sin2x\\)</p></div></div></div>",
     "familj": "Derivering av specialfunktioner",
     "formaga": [
       "procedur"
@@ -40305,7 +40305,7 @@ window.BANKMATO2 = [
     "rättSvar": [
       "4*e^(4x)",
       "3/(3x+1)",
-      "5*cos(5x)",
+      "7*cos(7x)",
       "-2*sin(2x)"
     ],
     "tolerans": [
@@ -40357,13 +40357,13 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(\\sin5x\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(\\sin kx\\) är \\(k\\cos kx\\)</p><div class=\"facit-matte\">\\[D\\sin5x=5\\cos5x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\cos5x\\)</p></div>",
+        "fraga": "<p>\\(\\sin7x\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(\\sin kx\\) är \\(k\\cos kx\\)</p><div class=\"facit-matte\">\\[D\\sin7x=7\\cos7x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7\\cos7x\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vad är derivatan av \\(5x\\)?</p>"
+        "ledtrad": "<p>Vad är derivatan av \\(7x\\)?</p>"
       },
       {
         "etikett": "d",
@@ -40976,16 +40976,16 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=e^{2x+1}\\).</p><p>Bestäm \\(f'(0)\\).</p>",
+    "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=e^{3x+1}\\).</p><p>Bestäm \\(f'(0)\\).</p>",
     "kgInstruktion": "Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(D\\,f(g(x))=f'(g(x))\\cdot g'(x)\\)</p><div class=\"facit-matte\">\\[f'(x)=e^{2x+1}\\cdot2=2e^{2x+1}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[f'(0)=2e^{1}=2e\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2e\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(D\\,f(g(x))=f'(g(x))\\cdot g'(x)\\)</p><div class=\"facit-matte\">\\[f'(x)=e^{3x+1}\\cdot3=3e^{3x+1}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[f'(0)=3e^{1}=3e\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3e\\)</p></div>",
     "familj": "Kedjeregeln för trigonometriska och exponentiella funktioner",
     "formaga": [
       "procedur",
       "begrepp"
     ],
     "svarstyp": "uttryck",
-    "rättSvar": "2*e",
+    "rättSvar": "3*e",
     "tolerans": null,
     "självrättning": true,
     "svarFormat": "uttryck",
@@ -50453,17 +50453,17 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna exakt.</p><p>a) \\(\\int_0^1 e^x\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\int_1^e\\frac{1}{x}\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\int_0^{\\pi/2}\\cos x\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\int_0^{\\pi}\\sin x\\,dx\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^1e^x\\,dx=\\left[e^x\\right]_0^1=e^1-e^0=e-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e-1\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^e\\frac1x\\,dx=\\left[\\ln x\\right]_1^e=\\ln e-\\ln1=1-0=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/2}\\cos x\\,dx=\\left[\\sin x\\right]_0^{\\pi/2}=1-0=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi}\\sin x\\,dx=\\left[-\\cos x\\right]_0^{\\pi}=1-(-1)=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div></div>",
+    "t": "<p>Beräkna exakt.</p><p>a) \\(\\int_1^3 e^x\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\int_1^{e^5}\\frac{1}{x}\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\int_0^{\\pi/6}\\cos x\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\int_0^{\\pi}\\sin x\\,dx\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^3e^x\\,dx=\\left[e^x\\right]_1^3=e^3-e^1=e^3-e\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^3-e\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^{e^5}\\frac1x\\,dx=\\left[\\ln x\\right]_1^{e^5}=\\ln e^5-\\ln1=5-0=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/6}\\cos x\\,dx=\\left[\\sin x\\right]_0^{\\pi/6}=\\frac12-0=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi}\\sin x\\,dx=\\left[-\\cos x\\right]_0^{\\pi}=1-(-1)=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div></div>",
     "familj": "Bestämda integraler med trigonometriska funktioner",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "e-1",
-      1,
-      1,
+      "e^3-e",
+      5,
+      "1/2",
       2
     ],
     "tolerans": [
@@ -50481,7 +50481,7 @@ window.BANKMATO2 = [
     "svarFormat": [
       "uttryck",
       "numeriskt",
-      "numeriskt",
+      "uttryck",
       "numeriskt"
     ],
     "svarsstruktur": "ordnad",
@@ -50495,28 +50495,28 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(\\int_0^1 e^x\\,dx\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^1e^x\\,dx=\\left[e^x\\right]_0^1=e^1-e^0=e-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e-1\\).</p></div>",
+        "fraga": "<p>\\(\\int_1^3 e^x\\,dx\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^3e^x\\,dx=\\left[e^x\\right]_1^3=e^3-e^1=e^3-e\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(e^3-e\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken funktion är sin egen derivata? Vad är \\(e^0\\)?</p>"
+        "ledtrad": "<p>Vilken funktion är sin egen derivata? Vad är \\(e^1\\)?</p>"
       },
       {
         "etikett": "b",
-        "fraga": "<p>\\(\\int_1^e\\frac{1}{x}\\,dx\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^e\\frac1x\\,dx=\\left[\\ln x\\right]_1^e=\\ln e-\\ln1=1-0=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
+        "fraga": "<p>\\(\\int_1^{e^5}\\frac{1}{x}\\,dx\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^{e^5}\\frac1x\\,dx=\\left[\\ln x\\right]_1^{e^5}=\\ln e^5-\\ln1=5-0=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken funktion har derivatan \\(\\dfrac1x\\)? Vad är \\(\\ln e\\) och \\(\\ln1\\)?</p>"
+        "ledtrad": "<p>Vilken funktion har derivatan \\(\\dfrac1x\\)? Vad är \\(\\ln e^5\\) och \\(\\ln1\\)?</p>"
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(\\int_0^{\\pi/2}\\cos x\\,dx\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/2}\\cos x\\,dx=\\left[\\sin x\\right]_0^{\\pi/2}=1-0=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
+        "fraga": "<p>\\(\\int_0^{\\pi/6}\\cos x\\,dx\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/6}\\cos x\\,dx=\\left[\\sin x\\right]_0^{\\pi/6}=\\frac12-0=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -50878,18 +50878,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Bestäm en primitiv funktion \\(F\\) till \\(f\\).</p>\n<p>a) \\(f(x)=6x^2-4x+3\\)<br>\nb) \\(f(x)=5e^{2x}\\)<br>\nc) \\(f(x)=4\\cos3x\\)<br>\nd) \\(f(x)=\\dfrac3x\\) för \\(x&gt;0\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{6x^3}{3}-\\frac{4x^2}{2}+3x=2x^3-2x^2+3x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=2x^3-2x^2+3x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[F(x)=5\\cdot\\frac{e^{2x}}{2}=\\frac52e^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac52e^{2x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos(kx)\\): \\(\\frac{\\sin(kx)}{k}\\)</p><div class=\"facit-matte\">\\[F(x)=4\\cdot\\frac{\\sin(3x)}{3}=\\frac43\\sin(3x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac43\\sin(3x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 3 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=3\\ln x\\).</p></div></div></div>",
+    "t": "<p>Bestäm en primitiv funktion \\(F\\) till \\(f\\).</p>\n<p>a) \\(f(x)=12x^2+2x-7\\)<br>\nb) \\(f(x)=5e^{2x}\\)<br>\nc) \\(f(x)=4\\cos3x\\)<br>\nd) \\(f(x)=\\dfrac{10}x\\) för \\(x&gt;0\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{12x^3}{3}+\\frac{2x^2}{2}-7x=4x^3+x^2-7x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=4x^3+x^2-7x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[F(x)=5\\cdot\\frac{e^{2x}}{2}=\\frac52e^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac52e^{2x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos(kx)\\): \\(\\frac{\\sin(kx)}{k}\\)</p><div class=\"facit-matte\">\\[F(x)=4\\cdot\\frac{\\sin(3x)}{3}=\\frac43\\sin(3x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac43\\sin(3x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 10 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=10\\ln x\\).</p></div></div></div>",
     "familj": "Bestäm primitiva funktioner",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "2x^3-2x^2+3x",
+      "4x^3+x^2-7x",
       "\\frac52e^{2x}",
       "\\frac43\\sin3x",
-      "3\\ln x"
+      "10\\ln x"
     ],
     "tolerans": [
       null,
@@ -50910,13 +50910,13 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(f(x)=6x^2-4x+3\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{6x^3}{3}-\\frac{4x^2}{2}+3x=2x^3-2x^2+3x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=2x^3-2x^2+3x\\).</p></div>",
+        "fraga": "<p>\\(f(x)=12x^2+2x-7\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{12x^3}{3}+\\frac{2x^2}{2}-7x=4x^3+x^2-7x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=4x^3+x^2-7x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilka funktioner har derivatorna \\(6x^2\\), \\(-4x\\) och 3?</p>"
+        "ledtrad": "<p>Vilka funktioner har derivatorna \\(12x^2\\), \\(2x\\) och \\(-7\\)?</p>"
       },
       {
         "etikett": "b",
@@ -50940,8 +50940,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(f(x)=\\dfrac3x\\) för \\(x&gt;0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 3 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=3\\ln x\\).</p></div>",
+        "fraga": "<p>\\(f(x)=\\dfrac{10}x\\) för \\(x&gt;0\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 10 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=10\\ln x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -51334,8 +51334,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Bestäm \\(F(x)\\) om \\(F'\\) och ett funktionsvärde är givna.</p><p>a) \\(F'(x)=2x\\), \\(F(0)=3\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(F'(x)=3x^2\\), \\(F(1)=5\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(F'(x)=e^x\\), \\(F(0)=0\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(F'(x)=\\cos x\\), \\(F\\left(\\dfrac{\\pi}{2}\\right)=4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(C\\)</p><div class=\"facit-matte\">\\[F(x)=x^2+C\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(F(0)=3\\) ger \\(C\\)</p><div class=\"facit-matte\">\\[0^2+C=3\\quad\\Leftrightarrow\\quad C=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^2+3\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(C\\)</p><div class=\"facit-matte\">\\[F(x)=x^3+C\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(F(1)=5\\) ger \\(C\\)</p><div class=\"facit-matte\">\\[1^3+C=5\\quad\\Leftrightarrow\\quad C=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^3+4\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(C\\)</p><div class=\"facit-matte\">\\[F(x)=e^x+C\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(F(0)=0\\) ger \\(C\\)</p><div class=\"facit-matte\">\\[e^0+C=0\\quad\\Leftrightarrow\\quad C=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=e^x-1\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(C\\)</p><div class=\"facit-matte\">\\[F(x)=\\sin x+C\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(F\\left(\\frac\\pi2\\right)=4\\) ger \\(C\\)</p><div class=\"facit-matte\">\\[\\sin\\frac\\pi2+C=4\\quad\\Leftrightarrow\\quad C=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\sin x+3\\).</p></div></div></div>",
+    "t": "<p>Bestäm \\(F(x)\\) om \\(F'\\) och ett funktionsvärde är givna.</p><p>a) \\(F'(x)=2x\\), \\(F(0)=3\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(F'(x)=3x^2\\), \\(F(1)=5\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(F'(x)=e^x\\), \\(F(0)=0\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(F'(x)=\\cos x\\), \\(F(\\pi)=2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(C\\)</p><div class=\"facit-matte\">\\[F(x)=x^2+C\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(F(0)=3\\) ger \\(C\\)</p><div class=\"facit-matte\">\\[0^2+C=3\\quad\\Leftrightarrow\\quad C=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^2+3\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(C\\)</p><div class=\"facit-matte\">\\[F(x)=x^3+C\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(F(1)=5\\) ger \\(C\\)</p><div class=\"facit-matte\">\\[1^3+C=5\\quad\\Leftrightarrow\\quad C=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^3+4\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(C\\)</p><div class=\"facit-matte\">\\[F(x)=e^x+C\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(F(0)=0\\) ger \\(C\\)</p><div class=\"facit-matte\">\\[e^0+C=0\\quad\\Leftrightarrow\\quad C=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=e^x-1\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(C\\)</p><div class=\"facit-matte\">\\[F(x)=\\sin x+C\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(F(\\pi)=2\\) ger \\(C\\)</p><div class=\"facit-matte\">\\[\\sin\\pi+C=2\\quad\\Leftrightarrow\\quad C=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\sin x+2\\).</p></div></div></div>",
     "familj": "Bestäm primitiva funktioner",
     "formaga": [
       "procedur"
@@ -51345,7 +51345,7 @@ window.BANKMATO2 = [
       "x^2+3",
       "x^3+4",
       "e^x-1",
-      "sin(x)+3"
+      "sin(x)+2"
     ],
     "tolerans": [
       null,
@@ -51406,13 +51406,13 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(F'(x)=\\cos x\\), \\(F\\left(\\dfrac{\\pi}{2}\\right)=4\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(C\\)</p><div class=\"facit-matte\">\\[F(x)=\\sin x+C\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(F\\left(\\frac\\pi2\\right)=4\\) ger \\(C\\)</p><div class=\"facit-matte\">\\[\\sin\\frac\\pi2+C=4\\quad\\Leftrightarrow\\quad C=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\sin x+3\\).</p></div>",
+        "fraga": "<p>\\(F'(x)=\\cos x\\), \\(F(\\pi)=2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(C\\)</p><div class=\"facit-matte\">\\[F(x)=\\sin x+C\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(F(\\pi)=2\\) ger \\(C\\)</p><div class=\"facit-matte\">\\[\\sin\\pi+C=2\\quad\\Leftrightarrow\\quad C=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\sin x+2\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilka funktioner har derivatan \\(\\cos x\\)? Vad är sinus för \\(\\frac\\pi2\\)?</p>"
+        "ledtrad": "<p>Vilka funktioner har derivatan \\(\\cos x\\)? Vad är sinus för \\(\\pi\\)?</p>"
       }
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
@@ -51567,15 +51567,15 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna exakt.</p><p>a) \\(\\int_0^1 e^{2x}\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\int_0^{\\pi/4}\\sin(2x)\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\int_0^{\\pi/6}\\cos(3x)\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\int_0^1(3x+1)^2\\,dx\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[\\int_0^1e^{2x}\\,dx=\\left[\\frac{e^{2x}}{2}\\right]_0^1=\\frac{e^2}{2}-\\frac12=\\frac{e^2-1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{e^2-1}{2}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\sin(kx)\\): \\(-\\frac{\\cos(kx)}{k}\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/4}\\sin(2x)\\,dx=\\left[-\\frac{\\cos(2x)}{2}\\right]_0^{\\pi/4}=0-\\left(-\\frac12\\right)=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos(kx)\\): \\(\\frac{\\sin(kx)}{k}\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/6}\\cos(3x)\\,dx=\\left[\\frac{\\sin(3x)}{3}\\right]_0^{\\pi/6}=\\frac13-0=\\frac13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac13\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\((kx+m)^n\\): \\(\\frac{(kx+m)^{n+1}}{k(n+1)}\\)</p><div class=\"facit-matte\">\\[\\int_0^1(3x+1)^2\\,dx=\\left[\\frac{(3x+1)^3}{9}\\right]_0^1=\\frac{64}{9}-\\frac19=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div></div></div>",
+    "t": "<p>Beräkna exakt.</p><p>a) \\(\\int_0^1 e^{3x}\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\int_0^{\\pi/4}\\sin(2x)\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\int_0^{\\pi/6}\\cos(3x)\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\int_0^1(3x+1)^2\\,dx\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[\\int_0^1e^{3x}\\,dx=\\left[\\frac{e^{3x}}{3}\\right]_0^1=\\frac{e^3}{3}-\\frac13=\\frac{e^3-1}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{e^3-1}{3}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\sin(kx)\\): \\(-\\frac{\\cos(kx)}{k}\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/4}\\sin(2x)\\,dx=\\left[-\\frac{\\cos(2x)}{2}\\right]_0^{\\pi/4}=0-\\left(-\\frac12\\right)=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos(kx)\\): \\(\\frac{\\sin(kx)}{k}\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/6}\\cos(3x)\\,dx=\\left[\\frac{\\sin(3x)}{3}\\right]_0^{\\pi/6}=\\frac13-0=\\frac13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac13\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\((kx+m)^n\\): \\(\\frac{(kx+m)^{n+1}}{k(n+1)}\\)</p><div class=\"facit-matte\">\\[\\int_0^1(3x+1)^2\\,dx=\\left[\\frac{(3x+1)^3}{9}\\right]_0^1=\\frac{64}{9}-\\frac19=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div></div></div>",
     "familj": "Bestämda integraler med trigonometriska funktioner",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "(e^2-1)/(2)",
+      "(e^3-1)/(3)",
       "1/2",
       "1/3",
       7
@@ -51609,13 +51609,13 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(\\int_0^1 e^{2x}\\,dx\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[\\int_0^1e^{2x}\\,dx=\\left[\\frac{e^{2x}}{2}\\right]_0^1=\\frac{e^2}{2}-\\frac12=\\frac{e^2-1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{e^2-1}{2}\\).</p></div>",
+        "fraga": "<p>\\(\\int_0^1 e^{3x}\\,dx\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[\\int_0^1e^{3x}\\,dx=\\left[\\frac{e^{3x}}{3}\\right]_0^1=\\frac{e^3}{3}-\\frac13=\\frac{e^3-1}{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{e^3-1}{3}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken faktor kommer fram när \\(e^{2x}\\) deriveras? Vad ska du alltså dela med?</p>"
+        "ledtrad": "<p>Vilken faktor kommer fram när \\(e^{3x}\\) deriveras? Vad ska du alltså dela med?</p>"
       },
       {
         "etikett": "b",
@@ -51800,8 +51800,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Bestäm en primitiv funktion.</p><p>a) \\(f(x)=4\\cos x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(g(x)=3\\sin x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(h(x)=2e^{2x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(p(x)=\\dfrac{5}{x}\\) för \\(x&gt;0\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos x\\): \\(\\sin x\\)</p><p>Faktorn 4 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=4\\sin x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\sin x\\): \\(-\\cos x\\)</p><p>Faktorn 3 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(G(x)=-3\\cos x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[H(x)=2\\cdot\\frac{e^{2x}}{2}=e^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(H(x)=e^{2x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 5 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x)=5\\ln x\\).</p></div></div></div>",
+    "t": "<p>Bestäm en primitiv funktion.</p><p>a) \\(f(x)=4\\cos x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(g(x)=3\\sin x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(h(x)=2e^{2x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(p(x)=\\dfrac{12}{x}\\) för \\(x&gt;0\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos x\\): \\(\\sin x\\)</p><p>Faktorn 4 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=4\\sin x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\sin x\\): \\(-\\cos x\\)</p><p>Faktorn 3 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(G(x)=-3\\cos x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[H(x)=2\\cdot\\frac{e^{2x}}{2}=e^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(H(x)=e^{2x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 12 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x)=12\\ln x\\).</p></div></div></div>",
     "familj": "Bestäm primitiva funktioner",
     "formaga": [
       "procedur"
@@ -51811,7 +51811,7 @@ window.BANKMATO2 = [
       "4\\sin x",
       "-3\\cos x",
       "e^{2x}",
-      "5\\ln x"
+      "12\\ln x"
     ],
     "tolerans": [
       null,
@@ -51872,8 +51872,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(p(x)=\\dfrac{5}{x}\\) för \\(x&gt;0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 5 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x)=5\\ln x\\).</p></div>",
+        "fraga": "<p>\\(p(x)=\\dfrac{12}{x}\\) för \\(x&gt;0\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 12 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x)=12\\ln x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -52153,8 +52153,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Bestäm en primitiv funktion.</p><p>a) \\(f(x)=12x^2-6x+1\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(g(x)=5e^x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(h(x)=4\\cos x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(p(x)=\\dfrac{3}{x}\\) för \\(x&gt;0\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{12x^3}{3}-\\frac{6x^2}{2}+x=4x^3-3x^2+x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=4x^3-3x^2+x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(e^x\\) är en primitiv funktion till sig själv</p><p>Faktorn 5 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(G(x)=5e^x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos x\\): \\(\\sin x\\)</p><p>Faktorn 4 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(H(x)=4\\sin x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 3 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x)=3\\ln x\\).</p></div></div></div>",
+    "t": "<p>Bestäm en primitiv funktion.</p><p>a) \\(f(x)=12x^2-6x+1\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(g(x)=5e^x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(h(x)=7\\cos x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(p(x)=\\dfrac{6}{x}\\) för \\(x&gt;0\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{12x^3}{3}-\\frac{6x^2}{2}+x=4x^3-3x^2+x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=4x^3-3x^2+x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(e^x\\) är en primitiv funktion till sig själv</p><p>Faktorn 5 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(G(x)=5e^x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos x\\): \\(\\sin x\\)</p><p>Faktorn 7 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(H(x)=7\\sin x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 6 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x)=6\\ln x\\).</p></div></div></div>",
     "familj": "Bestäm primitiva funktioner",
     "formaga": [
       "procedur"
@@ -52163,8 +52163,8 @@ window.BANKMATO2 = [
     "rättSvar": [
       "4x^3-3x^2+x",
       "5e^x",
-      "4\\sin x",
-      "3\\ln x"
+      "7\\sin x",
+      "6\\ln x"
     ],
     "tolerans": [
       null,
@@ -52205,8 +52205,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(h(x)=4\\cos x\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos x\\): \\(\\sin x\\)</p><p>Faktorn 4 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(H(x)=4\\sin x\\).</p></div>",
+        "fraga": "<p>\\(h(x)=7\\cos x\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos x\\): \\(\\sin x\\)</p><p>Faktorn 7 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(H(x)=7\\sin x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -52215,8 +52215,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(p(x)=\\dfrac{3}{x}\\) för \\(x&gt;0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 3 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x)=3\\ln x\\).</p></div>",
+        "fraga": "<p>\\(p(x)=\\dfrac{6}{x}\\) för \\(x&gt;0\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 6 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x)=6\\ln x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -52254,18 +52254,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna exakt.</p><p>a) \\(\\int_{-1}^{1}x^2\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\int_{-2}^{2}x^3\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\int_1^4\\frac1{\\sqrt{x}}\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\int_1^e\\frac{3}{x}\\,dx\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_{-1}^{1}x^2\\,dx=\\left[\\frac{x^3}{3}\\right]_{-1}^{1}=\\frac13-\\left(-\\frac13\\right)=\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac23\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x^3\\) är en udda funktion</p><p>Intervallet är symmetriskt kring 0. Arean under \\(x\\)-axeln är lika stor som arean över den, så integralen är 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\frac{1}{\\sqrt x}\\) som \\(x^{-1/2}\\)</p><div class=\"facit-matte\">\\[\\int_1^4x^{-1/2}\\,dx=\\left[2\\sqrt x\\right]_1^4=4-2=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^e\\frac3x\\,dx=\\left[3\\ln x\\right]_1^e=3-0=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div></div></div>",
+    "t": "<p>Beräkna exakt.</p><p>a) \\(\\int_{-2}^{2}x^2\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\int_{-2}^{2}x^3\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\int_1^4\\frac1{\\sqrt{x}}\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\int_e^{e^3}\\frac{2}{x}\\,dx\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_{-2}^{2}x^2\\,dx=\\left[\\frac{x^3}{3}\\right]_{-2}^{2}=\\frac83-\\left(-\\frac83\\right)=\\frac{16}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{16}3\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x^3\\) är en udda funktion</p><p>Intervallet är symmetriskt kring 0. Arean under \\(x\\)-axeln är lika stor som arean över den, så integralen är 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\frac{1}{\\sqrt x}\\) som \\(x^{-1/2}\\)</p><div class=\"facit-matte\">\\[\\int_1^4x^{-1/2}\\,dx=\\left[2\\sqrt x\\right]_1^4=4-2=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_e^{e^3}\\frac2x\\,dx=\\left[2\\ln x\\right]_e^{e^3}=2\\cdot3-2\\cdot1=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div></div></div>",
     "familj": "Beräkna bestämda integraler",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "2/3",
+      "16/3",
       0,
       2,
-      3
+      4
     ],
     "tolerans": [
       null,
@@ -52296,13 +52296,13 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(\\int_{-1}^{1}x^2\\,dx\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_{-1}^{1}x^2\\,dx=\\left[\\frac{x^3}{3}\\right]_{-1}^{1}=\\frac13-\\left(-\\frac13\\right)=\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac23\\).</p></div>",
+        "fraga": "<p>\\(\\int_{-2}^{2}x^2\\,dx\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_{-2}^{2}x^2\\,dx=\\left[\\frac{x^3}{3}\\right]_{-2}^{2}=\\frac83-\\left(-\\frac83\\right)=\\frac{16}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{16}3\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vad blir \\((-1)^3\\)? Hur ligger området på var sida om \\(y\\)-axeln?</p>"
+        "ledtrad": "<p>Vad blir \\((-2)^3\\)? Hur ligger området på var sida om \\(y\\)-axeln?</p>"
       },
       {
         "etikett": "b",
@@ -52326,13 +52326,13 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(\\int_1^e\\frac{3}{x}\\,dx\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^e\\frac3x\\,dx=\\left[3\\ln x\\right]_1^e=3-0=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div>",
+        "fraga": "<p>\\(\\int_e^{e^3}\\frac{2}{x}\\,dx\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_e^{e^3}\\frac2x\\,dx=\\left[2\\ln x\\right]_e^{e^3}=2\\cdot3-2\\cdot1=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken funktion har derivatan \\(\\frac1x\\)? Vad är \\(\\ln e\\) och \\(\\ln1\\)?</p>"
+        "ledtrad": "<p>Vilken funktion har derivatan \\(\\frac1x\\)? Vad är \\(\\ln e^3\\) och \\(\\ln e\\)?</p>"
       }
     ],
     "familjNyckel": "integraler_primitiva__berakna_bestamda_integraler",
@@ -52441,8 +52441,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Bestäm en primitiv funktion.</p><p>a) \\(3x^2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(e^{2x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\cos3x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\dfrac{1}{x}\\) för \\(x&gt;0\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{3x^3}{3}=x^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^3\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{e^{2x}}{2}=\\frac12e^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac12e^{2x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos(kx)\\): \\(\\frac{\\sin(kx)}{k}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{\\sin(3x)}{3}=\\frac13\\sin(3x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac13\\sin(3x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\ln x\\).</p></div></div></div>",
+    "t": "<p>Bestäm en primitiv funktion.</p><p>a) \\(3x^2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(e^{4x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\cos3x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\dfrac{2}{3x}\\) för \\(x&gt;0\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{3x^3}{3}=x^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^3\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{e^{4x}}{4}=\\frac14e^{4x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac14e^{4x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos(kx)\\): \\(\\frac{\\sin(kx)}{k}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{\\sin(3x)}{3}=\\frac13\\sin(3x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac13\\sin(3x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn \\(\\frac23\\) följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac23\\ln x\\).</p></div></div></div>",
     "familj": "Bestäm primitiva funktioner",
     "formaga": [
       "procedur"
@@ -52450,9 +52450,9 @@ window.BANKMATO2 = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       "x^3",
-      "\\frac12e^{2x}",
+      "\\frac14e^{4x}",
       "\\frac13\\sin3x",
-      "\\ln x"
+      "\\frac23\\ln x"
     ],
     "tolerans": [
       null,
@@ -52493,13 +52493,13 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "b",
-        "fraga": "<p>\\(e^{2x}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{e^{2x}}{2}=\\frac12e^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac12e^{2x}\\).</p></div>",
+        "fraga": "<p>\\(e^{4x}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{e^{4x}}{4}=\\frac14e^{4x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac14e^{4x}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vad får du om du deriverar \\(e^{2x}\\)? Vad måste du kompensera för?</p>"
+        "ledtrad": "<p>Vad får du om du deriverar \\(e^{4x}\\)? Vad måste du kompensera för?</p>"
       },
       {
         "etikett": "c",
@@ -52513,13 +52513,13 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(\\dfrac{1}{x}\\) för \\(x&gt;0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\ln x\\).</p></div>",
+        "fraga": "<p>\\(\\dfrac{2}{3x}\\) för \\(x&gt;0\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn \\(\\frac23\\) följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac23\\ln x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken funktion har derivatan \\(\\frac1x\\)?</p>"
+        "ledtrad": "<p>Vilken faktor kan du skriva framför \\(\\frac1x\\)? Vilken funktion har derivatan \\(\\frac1x\\)?</p>"
       }
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
@@ -53211,8 +53211,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Bestäm en primitiv funktion till varje funktion.</p><p>a) \\(3x^2+2x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(5e^x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(2\\cos x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\dfrac{4}{x}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{3x^3}{3}+\\frac{2x^2}{2}=x^3+x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^3+x^2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(e^x\\) är en primitiv funktion till sig själv</p><p>Faktorn 5 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=5e^x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos x\\): \\(\\sin x\\)</p><p>Faktorn 2 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=2\\sin x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 4 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=4\\ln x\\).</p></div></div></div>",
+    "t": "<p>Bestäm en primitiv funktion till varje funktion.</p><p>a) \\(3x^2+2x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(5e^x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(6\\cos x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\dfrac{4}{x}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{3x^3}{3}+\\frac{2x^2}{2}=x^3+x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^3+x^2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(e^x\\) är en primitiv funktion till sig själv</p><p>Faktorn 5 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=5e^x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos x\\): \\(\\sin x\\)</p><p>Faktorn 6 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=6\\sin x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 4 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=4\\ln x\\).</p></div></div></div>",
     "familj": "Bestäm primitiva funktioner",
     "formaga": [
       "procedur"
@@ -53221,7 +53221,7 @@ window.BANKMATO2 = [
     "rättSvar": [
       "x^3+x^2",
       "5e^x",
-      "2\\sin x",
+      "6\\sin x",
       "4\\ln x"
     ],
     "tolerans": [
@@ -53273,13 +53273,13 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(2\\cos x\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos x\\): \\(\\sin x\\)</p><p>Faktorn 2 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=2\\sin x\\).</p></div>",
+        "fraga": "<p>\\(6\\cos x\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos x\\): \\(\\sin x\\)</p><p>Faktorn 6 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=6\\sin x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken funktion har derivatan \\(\\cos x\\)? Vad händer med tvåan?</p>"
+        "ledtrad": "<p>Vilken funktion har derivatan \\(\\cos x\\)? Vad händer med sexan?</p>"
       },
       {
         "etikett": "d",
@@ -53514,8 +53514,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Bestäm en primitiv funktion till varje funktion.</p><p>a) \\(2\\sin x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(3\\cos x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(4e^x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\frac5x\\), \\(x&gt;0\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\sin x\\): \\(-\\cos x\\)</p><p>Faktorn 2 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-2\\cos x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos x\\): \\(\\sin x\\)</p><p>Faktorn 3 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=3\\sin x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(e^x\\) är en primitiv funktion till sig själv</p><p>Faktorn 4 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=4e^x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 5 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=5\\ln x\\).</p></div></div></div>",
+    "t": "<p>Bestäm en primitiv funktion till varje funktion.</p><p>a) \\(2\\sin x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(3\\cos x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(4e^x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\frac9x\\), \\(x&gt;0\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\sin x\\): \\(-\\cos x\\)</p><p>Faktorn 2 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-2\\cos x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\cos x\\): \\(\\sin x\\)</p><p>Faktorn 3 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=3\\sin x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(e^x\\) är en primitiv funktion till sig själv</p><p>Faktorn 4 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=4e^x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 9 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=9\\ln x\\).</p></div></div></div>",
     "familj": "Bestäm primitiva funktioner",
     "formaga": [
       "procedur"
@@ -53525,7 +53525,7 @@ window.BANKMATO2 = [
       "-2\\cos x",
       "3\\sin x",
       "4e^x",
-      "5\\ln x"
+      "9\\ln x"
     ],
     "tolerans": [
       null,
@@ -53586,8 +53586,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(\\frac5x\\), \\(x&gt;0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 5 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=5\\ln x\\).</p></div>",
+        "fraga": "<p>\\(\\frac9x\\), \\(x&gt;0\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 9 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=9\\ln x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -53716,8 +53716,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Bestäm en primitiv funktion till varje funktion.</p><p>a) \\((3x-2)^2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(e^{2x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin(4x)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\frac1{2x+3}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\((kx+m)^n\\): \\(\\frac{(kx+m)^{n+1}}{k(n+1)}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{(3x-2)^3}{3\\cdot3}=\\frac{(3x-2)^3}{9}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac{(3x-2)^3}{9}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><p>Här är \\(k=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac12e^{2x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\sin(kx)\\): \\(-\\frac{\\cos(kx)}{k}\\)</p><p>Här är \\(k=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-\\frac14\\cos(4x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac{1}{kx+m}\\): \\(\\frac{\\ln(kx+m)}{k}\\)</p><p>Här är \\(k=2\\) och \\(m=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac12\\ln(2x+3)\\).</p></div></div></div>",
+    "t": "<p>Bestäm en primitiv funktion till varje funktion.</p><p>a) \\((3x-2)^2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(e^{-5x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin(4x)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\frac1{2x+3}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\((kx+m)^n\\): \\(\\frac{(kx+m)^{n+1}}{k(n+1)}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{(3x-2)^3}{3\\cdot3}=\\frac{(3x-2)^3}{9}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac{(3x-2)^3}{9}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><p>Här är \\(k=-5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-\\frac15e^{-5x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\sin(kx)\\): \\(-\\frac{\\cos(kx)}{k}\\)</p><p>Här är \\(k=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-\\frac14\\cos(4x)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac{1}{kx+m}\\): \\(\\frac{\\ln(kx+m)}{k}\\)</p><p>Här är \\(k=2\\) och \\(m=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac12\\ln(2x+3)\\).</p></div></div></div>",
     "familj": "Bestäm primitiva funktioner",
     "formaga": [
       "procedur"
@@ -53725,7 +53725,7 @@ window.BANKMATO2 = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       "\\frac{(3x-2)^3}{9}",
-      "\\frac12e^{2x}",
+      "-\\frac15e^{-5x}",
       "-\\frac14\\cos(4x)",
       "\\frac12\\ln(2x+3)"
     ],
@@ -53768,13 +53768,13 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "b",
-        "fraga": "<p>\\(e^{2x}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><p>Här är \\(k=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac12e^{2x}\\).</p></div>",
+        "fraga": "<p>\\(e^{-5x}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><p>Här är \\(k=-5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=-\\frac15e^{-5x}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vad får du om du deriverar \\(e^{2x}\\)? Vad måste du kompensera för?</p>"
+        "ledtrad": "<p>Vad får du om du deriverar \\(e^{-5x}\\)? Vad måste du kompensera för?</p>"
       },
       {
         "etikett": "c",
@@ -54019,8 +54019,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Bestäm en primitiv funktion till varje funktion.</p><p>a) \\(4x^3+x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(6x^5-2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(2e^x+3\\cos x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\frac4x\\), \\(x&gt;0\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{4x^4}{4}+\\frac{x^2}{2}=x^4+\\frac12x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^4+\\frac12x^2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{6x^6}{6}-2x=x^6-2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^6-2x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta en term i taget</p><p>\\(e^x\\) är en primitiv funktion till sig själv, och \\(\\cos x\\) ger \\(\\sin x\\).</p><div class=\"facit-matte\">\\[F(x)=2e^x+3\\sin x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=2e^x+3\\sin x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 4 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=4\\ln x\\).</p></div></div></div>",
+    "t": "<p>Bestäm en primitiv funktion till varje funktion.</p><p>a) \\(4x^3+x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(6x^5-2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(2e^x+3\\cos x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\frac{1}{2x}\\), \\(x&gt;0\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{4x^4}{4}+\\frac{x^2}{2}=x^4+\\frac12x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^4+\\frac12x^2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{6x^6}{6}-2x=x^6-2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^6-2x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta en term i taget</p><p>\\(e^x\\) är en primitiv funktion till sig själv, och \\(\\cos x\\) ger \\(\\sin x\\).</p><div class=\"facit-matte\">\\[F(x)=2e^x+3\\sin x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=2e^x+3\\sin x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn \\(\\frac12\\) följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac12\\ln x\\).</p></div></div></div>",
     "familj": "Bestäm primitiva funktioner",
     "formaga": [
       "procedur"
@@ -54030,7 +54030,7 @@ window.BANKMATO2 = [
       "x^4+\\frac12x^2",
       "x^6-2x",
       "2e^x+3\\sin x",
-      "4\\ln x"
+      "\\frac12\\ln x"
     ],
     "tolerans": [
       null,
@@ -54091,8 +54091,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(\\frac4x\\), \\(x&gt;0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 4 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=4\\ln x\\).</p></div>",
+        "fraga": "<p>\\(\\frac{1}{2x}\\), \\(x&gt;0\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn \\(\\frac12\\) följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=\\frac12\\ln x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -54478,8 +54478,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>Bestäm en primitiv funktion.</p><p>a) \\(f(x)=6x^5-4x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(g(x)=\\dfrac{3}{x}\\), \\(x&gt;0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(h(x)=5e^{2x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(p(x)=4\\cos x-2\\sin x\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{6x^6}{6}-\\frac{4x^2}{2}=x^6-2x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^6-2x^2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 3 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(G(x)=3\\ln x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[H(x)=5\\cdot\\frac{e^{2x}}{2}=\\frac52e^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(H(x)=\\frac52e^{2x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin x\\) ger \\(-\\cos x\\) och \\(\\cos x\\) ger \\(\\sin x\\)</p><div class=\"facit-matte\">\\[P(x)=4\\sin x-2\\cdot(-\\cos x)=4\\sin x+2\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x)=4\\sin x+2\\cos x\\).</p></div></div></div>",
+    "t": "<p>Bestäm en primitiv funktion.</p><p>a) \\(f(x)=6x^5-4x\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(g(x)=\\dfrac{8}{x}\\), \\(x&gt;0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(h(x)=6e^{3x}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(p(x)=5\\cos x+3\\sin x\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\frac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=\\frac{6x^6}{6}-\\frac{4x^2}{2}=x^6-2x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^6-2x^2\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 8 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(G(x)=8\\ln x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[H(x)=6\\cdot\\frac{e^{3x}}{3}=2e^{3x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(H(x)=2e^{3x}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin x\\) ger \\(-\\cos x\\) och \\(\\cos x\\) ger \\(\\sin x\\)</p><div class=\"facit-matte\">\\[P(x)=5\\sin x+3\\cdot(-\\cos x)=5\\sin x-3\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x)=5\\sin x-3\\cos x\\).</p></div></div></div>",
     "familj": "Bestäm primitiva funktioner",
     "formaga": [
       "procedur"
@@ -54487,9 +54487,9 @@ window.BANKMATO2 = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       "x^6-2x^2",
-      "3\\ln x",
-      "\\frac52e^{2x}",
-      "4\\sin x+2\\cos x"
+      "8\\ln x",
+      "2e^{3x}",
+      "5\\sin x-3\\cos x"
     ],
     "tolerans": [
       null,
@@ -54530,8 +54530,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "b",
-        "fraga": "<p>\\(g(x)=\\dfrac{3}{x}\\), \\(x&gt;0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 3 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(G(x)=3\\ln x\\).</p></div>",
+        "fraga": "<p>\\(g(x)=\\dfrac{8}{x}\\), \\(x&gt;0\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\frac1x\\): \\(\\ln x\\)</p><p>Faktorn 8 följer med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(G(x)=8\\ln x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -54540,23 +54540,23 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(h(x)=5e^{2x}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[H(x)=5\\cdot\\frac{e^{2x}}{2}=\\frac52e^{2x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(H(x)=\\frac52e^{2x}\\).</p></div>",
+        "fraga": "<p>\\(h(x)=6e^{3x}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[H(x)=6\\cdot\\frac{e^{3x}}{3}=2e^{3x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(H(x)=2e^{3x}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken faktor kommer fram när \\(e^{2x}\\) deriveras? Hur tar du hänsyn till den?</p>"
+        "ledtrad": "<p>Vilken faktor kommer fram när \\(e^{3x}\\) deriveras? Hur tar du hänsyn till den?</p>"
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(p(x)=4\\cos x-2\\sin x\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin x\\) ger \\(-\\cos x\\) och \\(\\cos x\\) ger \\(\\sin x\\)</p><div class=\"facit-matte\">\\[P(x)=4\\sin x-2\\cdot(-\\cos x)=4\\sin x+2\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x)=4\\sin x+2\\cos x\\).</p></div>",
+        "fraga": "<p>\\(p(x)=5\\cos x+3\\sin x\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sin x\\) ger \\(-\\cos x\\) och \\(\\cos x\\) ger \\(\\sin x\\)</p><div class=\"facit-matte\">\\[P(x)=5\\sin x+3\\cdot(-\\cos x)=5\\sin x-3\\cos x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(x)=5\\sin x-3\\cos x\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken funktion har derivatan \\(\\cos x\\)? Vilken har derivatan \\(-\\sin x\\)?</p>"
+        "ledtrad": "<p>Vilken funktion har derivatan \\(\\cos x\\)? Vilken har derivatan \\(\\sin x\\)?</p>"
       }
     ],
     "familjNyckel": "integraler_primitiva__bestam_primitiva_funktioner",
@@ -54579,15 +54579,15 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna integralerna.</p><p>a) \\(\\int_0^2(3x^2+1)\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\int_1^e\\frac{2}{x}\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\int_0^{\\pi/2}3\\cos x\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\int_0^1 4e^{2x}\\,dx\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^2(3x^2+1)\\,dx=\\left[x^3+x\\right]_0^2=(8+2)-0=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^e\\frac2x\\,dx=\\left[2\\ln x\\right]_1^e=2-0=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/2}3\\cos x\\,dx=\\left[3\\sin x\\right]_0^{\\pi/2}=3-0=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[\\int_0^14e^{2x}\\,dx=\\left[2e^{2x}\\right]_0^1=2e^2-2=2(e^2-1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2(e^2-1)\\).</p></div></div></div>",
+    "t": "<p>Beräkna integralerna.</p><p>a) \\(\\int_0^3(x^2+2)\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\int_1^e\\frac{2}{x}\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\int_0^{\\pi/2}3\\cos x\\,dx\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\int_0^1 4e^{2x}\\,dx\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^3(x^2+2)\\,dx=\\left[\\frac{x^3}{3}+2x\\right]_0^3=(9+6)-0=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_1^e\\frac2x\\,dx=\\left[2\\ln x\\right]_1^e=2-0=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi/2}3\\cos x\\,dx=\\left[3\\sin x\\right]_0^{\\pi/2}=3-0=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(e^{kx}\\): \\(\\frac{e^{kx}}{k}\\)</p><div class=\"facit-matte\">\\[\\int_0^14e^{2x}\\,dx=\\left[2e^{2x}\\right]_0^1=2e^2-2=2(e^2-1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2(e^2-1)\\).</p></div></div></div>",
     "familj": "Bestämda integraler med trigonometriska funktioner",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      10,
+      15,
       2,
       3,
       "2*(e^2-1)"
@@ -54621,13 +54621,13 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(\\int_0^2(3x^2+1)\\,dx\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^2(3x^2+1)\\,dx=\\left[x^3+x\\right]_0^2=(8+2)-0=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div>",
+        "fraga": "<p>\\(\\int_0^3(x^2+2)\\,dx\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\int_0^3(x^2+2)\\,dx=\\left[\\frac{x^3}{3}+2x\\right]_0^3=(9+6)-0=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken funktion har derivatan \\(3x^2+1\\)?</p>"
+        "ledtrad": "<p>Vilken funktion har derivatan \\(x^2+2\\)?</p>"
       },
       {
         "etikett": "b",
@@ -59506,14 +59506,14 @@ window.BANKMATO2 = [
     "poang": "1/0/0",
     "miniräknare": true,
     "geogebra": false,
-    "t": "<p>En maskins effekt är \\(P(t)=200+50t\\) W under \\(0\\le t\\le4\\) s. Hur mycket energi tillförs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin är integralen av effekten</p><div class=\"facit-matte\">\\[E=\\int_0^4(200+50t)\\,dt=\\left[200t+25t^2\\right]_0^4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[E=800+400-0=1200\\]</div><p>Effekt i W och tid i s ger energin i J.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1200 J.</p></div>",
+    "t": "<p>En maskins effekt är \\(P(t)=300+20t\\) W under \\(0\\le t\\le5\\) s. Hur mycket energi tillförs?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin är integralen av effekten</p><div class=\"facit-matte\">\\[E=\\int_0^5(300+20t)\\,dt=\\left[300t+10t^2\\right]_0^5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[E=1\\,500+250-0=1\\,750\\]</div><p>Effekt i W och tid i s ger energin i J.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 750 J.</p></div>",
     "familj": "Energi som integral av effekt",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "numeriskt",
-    "rättSvar": 1200,
+    "rättSvar": 1750,
     "tolerans": 0,
     "självrättning": true,
     "familjNyckel": "integraler_storheter__energi_som_integral_av_effekt",
@@ -61899,13 +61899,13 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm medelvärdet av \\(f(x)=x^2\\) på intervallet \\(0\\le x\\le3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelvärdet: \\(\\frac{1}{b-a}\\int_a^bf(x)\\,dx\\)</p><div class=\"facit-matte\">\\[\\frac{1}{3}\\int_0^3x^2\\,dx\\]</div></li><li><p class=\"facit-rubrik\">Beräkna integralen</p><div class=\"facit-matte\">\\[\\frac13\\Big[\\frac{x^3}{3}\\Big]_0^3=\\frac13\\cdot9=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
+    "t": "<p>Bestäm medelvärdet av \\(f(x)=x^2\\) på intervallet \\(1\\le x\\le4\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelvärdet: \\(\\frac{1}{b-a}\\int_a^bf(x)\\,dx\\)</p><div class=\"facit-matte\">\\[\\frac{1}{3}\\int_1^4x^2\\,dx\\]</div></li><li><p class=\"facit-rubrik\">Beräkna integralen</p><div class=\"facit-matte\">\\[\\frac13\\Big[\\frac{x^3}{3}\\Big]_1^4=\\frac13\\cdot21=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
     "familj": "Tillämpa integraler i modeller",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 3,
+    "rättSvar": 7,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
@@ -70094,15 +70094,15 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna.</p><p>a) \\(i^{18}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(i^{35}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(i^{100}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(i^{1002}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenserna av \\(i\\) upprepas med perioden 4: \\(i\\), \\(-1\\), \\(-i\\), \\(1\\)</p><p>Resten när exponenten delas med 4 avgör värdet.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela exponenten med 4</p><div class=\"facit-matte\">\\[18=4\\cdot4+2\\]</div><div class=\"facit-matte\">\\[i^{18}=i^2=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela exponenten med 4</p><div class=\"facit-matte\">\\[35=4\\cdot8+3\\]</div><div class=\"facit-matte\">\\[i^{35}=i^3=-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela exponenten med 4</p><div class=\"facit-matte\">\\[100=4\\cdot25\\]</div><div class=\"facit-matte\">\\[i^{100}=\\left(i^4\\right)^{25}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela exponenten med 4</p><div class=\"facit-matte\">\\[1002=4\\cdot250+2\\]</div><div class=\"facit-matte\">\\[i^{1002}=i^2=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\).</p></div></div></div>",
+    "t": "<p>Beräkna.</p><p>a) \\(i^{29}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(i^{35}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(i^{100}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(i^{1002}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenserna av \\(i\\) upprepas med perioden 4: \\(i\\), \\(-1\\), \\(-i\\), \\(1\\)</p><p>Resten när exponenten delas med 4 avgör värdet.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela exponenten med 4</p><div class=\"facit-matte\">\\[29=4\\cdot7+1\\]</div><div class=\"facit-matte\">\\[i^{29}=i^1=i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela exponenten med 4</p><div class=\"facit-matte\">\\[35=4\\cdot8+3\\]</div><div class=\"facit-matte\">\\[i^{35}=i^3=-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela exponenten med 4</p><div class=\"facit-matte\">\\[100=4\\cdot25\\]</div><div class=\"facit-matte\">\\[i^{100}=\\left(i^4\\right)^{25}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela exponenten med 4</p><div class=\"facit-matte\">\\[1002=4\\cdot250+2\\]</div><div class=\"facit-matte\">\\[i^{1002}=i^2=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\).</p></div></div></div>",
     "familj": "Imaginära tal och potenser av i",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      -1,
+      "i",
       "-i",
       1,
       -1
@@ -70120,7 +70120,7 @@ window.BANKMATO2 = [
       true
     ],
     "svarFormat": [
-      "numeriskt",
+      "uttryck",
       "uttryck",
       "numeriskt",
       "numeriskt"
@@ -70136,8 +70136,8 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(i^{18}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenserna av \\(i\\) upprepas med perioden 4: \\(i\\), \\(-1\\), \\(-i\\), \\(1\\)</p><p>Resten när exponenten delas med 4 avgör värdet.</p></li><li><p class=\"facit-rubrik\">Dela exponenten med 4</p><div class=\"facit-matte\">\\[18=4\\cdot4+2\\]</div><div class=\"facit-matte\">\\[i^{18}=i^2=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\).</p></div>",
+        "fraga": "<p>\\(i^{29}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenserna av \\(i\\) upprepas med perioden 4: \\(i\\), \\(-1\\), \\(-i\\), \\(1\\)</p><p>Resten när exponenten delas med 4 avgör värdet.</p></li><li><p class=\"facit-rubrik\">Dela exponenten med 4</p><div class=\"facit-matte\">\\[29=4\\cdot7+1\\]</div><div class=\"facit-matte\">\\[i^{29}=i^1=i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(i\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -70523,18 +70523,18 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna och svara på formen \\(a+bi\\).</p><p>a) \\((3+2i)+(5-7i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\((4-i)(2+3i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(i(6-2i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\((1+i)^2\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+2i)+(5-7i)=(3+5)+(2-7)i=8-5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8-5i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(4-i)(2+3i)=8+12i-2i-3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8+10i+3=11+10i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11+10i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(i\\)</p><div class=\"facit-matte\">\\[i(6-2i)=6i-2i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[6i+2=2+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2+6i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med kvadreringsregeln</p><div class=\"facit-matte\">\\[(1+i)^2=1^2+2\\cdot 1\\cdot i+i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[1+2i-1=2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2i\\).</p></div></div></div>",
+    "t": "<p>Beräkna och svara på formen \\(a+bi\\).</p><p>a) \\((-1+6i)+(4-2i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\((4-i)(2+3i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(i(6-2i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\((3+i)^2\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-1+6i)+(4-2i)=(-1+4)+(6-2)i=3+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(4-i)(2+3i)=8+12i-2i-3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8+10i+3=11+10i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11+10i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(i\\)</p><div class=\"facit-matte\">\\[i(6-2i)=6i-2i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[6i+2=2+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2+6i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med kvadreringsregeln</p><div class=\"facit-matte\">\\[(3+i)^2=3^2+2\\cdot 3\\cdot i+i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[9+6i-1=8+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8+6i\\).</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "8-5*i",
+      "3+4*i",
       "11+10*i",
       "2+6*i",
-      "2*i"
+      "8+6*i"
     ],
     "tolerans": [
       null,
@@ -70565,8 +70565,8 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\((3+2i)+(5-7i)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+2i)+(5-7i)=(3+5)+(2-7)i=8-5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8-5i\\).</p></div>",
+        "fraga": "<p>\\((-1+6i)+(4-2i)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-1+6i)+(4-2i)=(-1+4)+(6-2)i=3+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+4i\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -70595,8 +70595,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\((1+i)^2\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med kvadreringsregeln</p><div class=\"facit-matte\">\\[(1+i)^2=1^2+2\\cdot 1\\cdot i+i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[1+2i-1=2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2i\\).</p></div>",
+        "fraga": "<p>\\((3+i)^2\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med kvadreringsregeln</p><div class=\"facit-matte\">\\[(3+i)^2=3^2+2\\cdot 3\\cdot i+i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[9+6i-1=8+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8+6i\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -70890,8 +70890,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Lös ekvationerna och skriv svaret på formen \\(a+bi\\).</p><p>a) \\(z+(2-i)=5+3i\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(2z=6-4i\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((1+i)z=4\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\frac{z}{2-i}=1+2i\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(2-i\\) från båda leden</p><div class=\"facit-matte\">\\[z=(5+3i)-(2-i)=(5-2)+(3+1)i=3+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=3+4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med \\(2\\)</p><div class=\"facit-matte\">\\[z=\\frac{6-4i}{2}=3-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=3-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med \\(1+i\\) och förläng med konjugatet \\(1-i\\)</p><div class=\"facit-matte\">\\[z=\\frac{4}{1+i}=\\frac{4(1-i)}{(1+i)(1-i)}=\\frac{4-4i}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Dividera realdelen och imaginärdelen var för sig</p><div class=\"facit-matte\">\\[z=\\frac{4-4i}{2}=2-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=2-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med \\(2-i\\)</p><div class=\"facit-matte\">\\[z=(2-i)(1+2i)=2+4i-i-2i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[z=2+3i+2=4+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=4+3i\\).</p></div></div></div>",
+    "t": "<p>Lös ekvationerna och skriv svaret på formen \\(a+bi\\).</p><p>a) \\(z+(2-i)=5+3i\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(2z=6-4i\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((1+i)z=6\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\frac{z}{2-i}=1+2i\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(2-i\\) från båda leden</p><div class=\"facit-matte\">\\[z=(5+3i)-(2-i)=(5-2)+(3+1)i=3+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=3+4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med \\(2\\)</p><div class=\"facit-matte\">\\[z=\\frac{6-4i}{2}=3-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=3-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med \\(1+i\\) och förläng med konjugatet \\(1-i\\)</p><div class=\"facit-matte\">\\[z=\\frac{6}{1+i}=\\frac{6(1-i)}{(1+i)(1-i)}=\\frac{6-6i}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Dividera realdelen och imaginärdelen var för sig</p><div class=\"facit-matte\">\\[z=\\frac{6-6i}{2}=3-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=3-3i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med \\(2-i\\)</p><div class=\"facit-matte\">\\[z=(2-i)(1+2i)=2+4i-i-2i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[z=2+3i+2=4+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=4+3i\\).</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
@@ -70900,7 +70900,7 @@ window.BANKMATO2 = [
     "rättSvar": [
       "3+4*i",
       "3-2*i",
-      "2-2*i",
+      "3-3*i",
       "4+3*i"
     ],
     "tolerans": [
@@ -70952,8 +70952,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\((1+i)z=4\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med \\(1+i\\) och förläng med konjugatet \\(1-i\\)</p><div class=\"facit-matte\">\\[z=\\frac{4}{1+i}=\\frac{4(1-i)}{(1+i)(1-i)}=\\frac{4-4i}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Dividera realdelen och imaginärdelen var för sig</p><div class=\"facit-matte\">\\[z=\\frac{4-4i}{2}=2-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=2-2i\\).</p></div>",
+        "fraga": "<p>\\((1+i)z=6\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med \\(1+i\\) och förläng med konjugatet \\(1-i\\)</p><div class=\"facit-matte\">\\[z=\\frac{6}{1+i}=\\frac{6(1-i)}{(1+i)(1-i)}=\\frac{6-6i}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Dividera realdelen och imaginärdelen var för sig</p><div class=\"facit-matte\">\\[z=\\frac{6-6i}{2}=3-3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=3-3i\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -71853,15 +71853,15 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna och skriv svaret på formen \\(a+bi\\).</p><p>a) \\((3+2i)+(5-7i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\((7-2i)-(3+6i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((-2+5i)+(7+i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\((6+i)-(9-4i)\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+2i)+(5-7i)=(3+5)+(2-7)i=8-5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8-5i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(7-2i)-(3+6i)=(7-3)+(-2-6)i=4-8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4-8i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-2+5i)+(7+i)=(-2+7)+(5+1)i=5+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5+6i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(6+i)-(9-4i)=(6-9)+(1+4)i=-3+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3+5i\\).</p></div></div></div>",
+    "t": "<p>Beräkna och skriv svaret på formen \\(a+bi\\).</p><p>a) \\((4-3i)+(2+5i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\((7-2i)-(3+6i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((-2+5i)+(7+i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\((6+i)-(9-4i)\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(4-3i)+(2+5i)=(4+2)+(-3+5)i=6+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6+2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(7-2i)-(3+6i)=(7-3)+(-2-6)i=4-8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4-8i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(-2+5i)+(7+i)=(-2+7)+(5+1)i=5+6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5+6i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(6+i)-(9-4i)=(6-9)+(1+4)i=-3+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3+5i\\).</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "8-5*i",
+      "6+2*i",
       "4-8*i",
       "5+6*i",
       "-3+5*i"
@@ -71895,8 +71895,8 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\((3+2i)+(5-7i)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3+2i)+(5-7i)=(3+5)+(2-7)i=8-5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8-5i\\).</p></div>",
+        "fraga": "<p>\\((4-3i)+(2+5i)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(4-3i)+(2+5i)=(4+2)+(-3+5)i=6+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6+2i\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -71954,15 +71954,15 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Multiplicera och skriv svaret på formen \\(a+bi\\).</p><p>a) \\((2+i)(3-2i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\((1+3i)(2+i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((4-i)(1-2i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\((2-3i)^2\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2+i)(3-2i)=6-4i+3i-2i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[6-i+2=8-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8-i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(1+3i)(2+i)=2+i+6i+3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[2+7i-3=-1+7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1+7i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(4-i)(1-2i)=4-8i-i+2i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[4-9i-2=2-9i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2-9i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med andra kvadreringsregeln</p><div class=\"facit-matte\">\\[(2-3i)^2=2^2-2\\cdot 2\\cdot 3i+(3i)^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[4-12i-9=-5-12i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5-12i\\).</p></div></div></div>",
+    "t": "<p>Multiplicera och skriv svaret på formen \\(a+bi\\).</p><p>a) \\((1+4i)(2-i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\((1+3i)(2+i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((4-i)(1-2i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\((2-3i)^2\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(1+4i)(2-i)=2-i+8i-4i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[2+7i+4=6+7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6+7i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(1+3i)(2+i)=2+i+6i+3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[2+7i-3=-1+7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1+7i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(4-i)(1-2i)=4-8i-i+2i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[4-9i-2=2-9i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2-9i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med andra kvadreringsregeln</p><div class=\"facit-matte\">\\[(2-3i)^2=2^2-2\\cdot 2\\cdot 3i+(3i)^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[4-12i-9=-5-12i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5-12i\\).</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "8-i",
+      "6+7*i",
       "-1+7*i",
       "2-9*i",
       "-5-12*i"
@@ -71996,8 +71996,8 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\((2+i)(3-2i)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2+i)(3-2i)=6-4i+3i-2i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[6-i+2=8-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8-i\\).</p></div>",
+        "fraga": "<p>\\((1+4i)(2-i)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(1+4i)(2-i)=2-i+8i-4i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[2+7i+4=6+7i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6+7i\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -72153,15 +72153,15 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna och skriv svaret på formen \\(a+bi\\).</p><p>a) \\(\\frac{3+i}{1-i}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\frac{5-3i}{2+i}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\frac{4+2i}{1+2i}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\frac{1-5i}{2-i}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(1+i\\)</p><div class=\"facit-matte\">\\[\\frac{3+i}{1-i}=\\frac{(3+i)(1+i)}{(1-i)(1+i)}=\\frac{3+3i+i+i^2}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{2+4i}{2}=1+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1+2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(2-i\\)</p><div class=\"facit-matte\">\\[\\frac{5-3i}{2+i}=\\frac{(5-3i)(2-i)}{(2+i)(2-i)}=\\frac{10-5i-6i+3i^2}{2^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{7-11i}{5}=\\frac{7}{5}-\\frac{11}{5}i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac75-\\frac{11}{5}i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(1-2i\\)</p><div class=\"facit-matte\">\\[\\frac{4+2i}{1+2i}=\\frac{(4+2i)(1-2i)}{(1+2i)(1-2i)}=\\frac{4-8i+2i-4i^2}{1^2+2^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{8-6i}{5}=\\frac{8}{5}-\\frac{6}{5}i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac85-\\frac65i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(2+i\\)</p><div class=\"facit-matte\">\\[\\frac{1-5i}{2-i}=\\frac{(1-5i)(2+i)}{(2-i)(2+i)}=\\frac{2+i-10i-5i^2}{2^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{7-9i}{5}=\\frac{7}{5}-\\frac{9}{5}i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac75-\\frac95i\\).</p></div></div></div>",
+    "t": "<p>Beräkna och skriv svaret på formen \\(a+bi\\).</p><p>a) \\(\\frac{1+5i}{1-i}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\frac{5-3i}{2+i}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\frac{4+2i}{1+2i}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\frac{1-5i}{2-i}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(1+i\\)</p><div class=\"facit-matte\">\\[\\frac{1+5i}{1-i}=\\frac{(1+5i)(1+i)}{(1-i)(1+i)}=\\frac{1+i+5i+5i^2}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{-4+6i}{2}=-2+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2+3i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(2-i\\)</p><div class=\"facit-matte\">\\[\\frac{5-3i}{2+i}=\\frac{(5-3i)(2-i)}{(2+i)(2-i)}=\\frac{10-5i-6i+3i^2}{2^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{7-11i}{5}=\\frac{7}{5}-\\frac{11}{5}i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac75-\\frac{11}{5}i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(1-2i\\)</p><div class=\"facit-matte\">\\[\\frac{4+2i}{1+2i}=\\frac{(4+2i)(1-2i)}{(1+2i)(1-2i)}=\\frac{4-8i+2i-4i^2}{1^2+2^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{8-6i}{5}=\\frac{8}{5}-\\frac{6}{5}i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac85-\\frac65i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(2+i\\)</p><div class=\"facit-matte\">\\[\\frac{1-5i}{2-i}=\\frac{(1-5i)(2+i)}{(2-i)(2+i)}=\\frac{2+i-10i-5i^2}{2^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{7-9i}{5}=\\frac{7}{5}-\\frac{9}{5}i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac75-\\frac95i\\).</p></div></div></div>",
     "familj": "Division av komplexa tal",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "1+2*i",
+      "-2+3*i",
       "(7)/(5)-(11)/(5)*i",
       "(8)/(5)-(6)/(5)i",
       "(7)/(5)-(9)/(5)i"
@@ -72195,8 +72195,8 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(\\frac{3+i}{1-i}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(1+i\\)</p><div class=\"facit-matte\">\\[\\frac{3+i}{1-i}=\\frac{(3+i)(1+i)}{(1-i)(1+i)}=\\frac{3+3i+i+i^2}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{2+4i}{2}=1+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1+2i\\).</p></div>",
+        "fraga": "<p>\\(\\frac{1+5i}{1-i}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(1+i\\)</p><div class=\"facit-matte\">\\[\\frac{1+5i}{1-i}=\\frac{(1+5i)(1+i)}{(1-i)(1+i)}=\\frac{1+i+5i+5i^2}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{-4+6i}{2}=-2+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2+3i\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -72282,8 +72282,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Förenkla.</p><p>a) \\(3i^2-2i+5\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(4-2i^3+i^2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((1+i)^2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\((1-i)(1+i)\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd att \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[3\\cdot(-1)-2i+5=2-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd att \\(i^3=-i\\) och \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[4-2\\cdot(-i)+(-1)=3+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(1+i)^2=1+2i+i^2=1+2i-1=2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a-b)(a+b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[(1-i)(1+i)=1-i^2=1+1=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div></div>",
+    "t": "<p>Förenkla.</p><p>a) \\(3i^2-2i+5\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(4-2i^3+i^2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((1+4i)^2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\((1-i)(1+i)\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd att \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[3\\cdot(-1)-2i+5=2-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd att \\(i^3=-i\\) och \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[4-2\\cdot(-i)+(-1)=3+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(1+4i)^2=1+8i+16i^2=1+8i-16=-15+8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-15+8i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a-b)(a+b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[(1-i)(1+i)=1-i^2=1+1=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div></div>",
     "familj": "Imaginära tal och potenser av i",
     "formaga": [
       "procedur"
@@ -72292,7 +72292,7 @@ window.BANKMATO2 = [
     "rättSvar": [
       "2-2*i",
       "3+2*i",
-      "2*i",
+      "-15+8*i",
       2
     ],
     "tolerans": [
@@ -72344,13 +72344,13 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\((1+i)^2\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(1+i)^2=1+2i+i^2=1+2i-1=2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2i\\).</p></div>",
+        "fraga": "<p>\\((1+4i)^2\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[(1+4i)^2=1+8i+16i^2=1+8i-16=-15+8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-15+8i\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilken kvadreringsregel kan du använda? Vilka termer tar ut varandra?</p>"
+        "ledtrad": "<p>Vilken kvadreringsregel kan du använda? Vad blir \\((4i)^2\\)?</p>"
       },
       {
         "etikett": "d",
@@ -72386,8 +72386,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Bestäm \\(z\\).</p><p>a) \\(z+(3-2i)=7+i\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(z-(1+4i)=-2+i\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(2z=6-8i\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(-3z=9+6i\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(3-2i\\) från båda leden</p><div class=\"facit-matte\">\\[z=(7+i)-(3-2i)=(7-3)+(1+2)i=4+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=4+3i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera \\(1+4i\\) till båda leden</p><div class=\"facit-matte\">\\[z=(-2+i)+(1+4i)=(-2+1)+(1+4)i=-1+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=-1+5i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med \\(2\\)</p><div class=\"facit-matte\">\\[z=\\frac{6-8i}{2}=3-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=3-4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med \\(-3\\)</p><div class=\"facit-matte\">\\[z=\\frac{9+6i}{-3}=-3-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=-3-2i\\).</p></div></div></div>",
+    "t": "<p>Bestäm \\(z\\).</p><p>a) \\(z+(3-2i)=7+i\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(z-(1+4i)=-2+i\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(3z=12-6i\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(-3z=9+6i\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(3-2i\\) från båda leden</p><div class=\"facit-matte\">\\[z=(7+i)-(3-2i)=(7-3)+(1+2)i=4+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=4+3i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera \\(1+4i\\) till båda leden</p><div class=\"facit-matte\">\\[z=(-2+i)+(1+4i)=(-2+1)+(1+4)i=-1+5i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=-1+5i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med \\(3\\)</p><div class=\"facit-matte\">\\[z=\\frac{12-6i}{3}=4-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=4-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med \\(-3\\)</p><div class=\"facit-matte\">\\[z=\\frac{9+6i}{-3}=-3-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=-3-2i\\).</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
@@ -72396,7 +72396,7 @@ window.BANKMATO2 = [
     "rättSvar": [
       "4+3*i",
       "-1+5*i",
-      "3-4*i",
+      "4-2*i",
       "-3-2*i"
     ],
     "tolerans": [
@@ -72448,8 +72448,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(2z=6-8i\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med \\(2\\)</p><div class=\"facit-matte\">\\[z=\\frac{6-8i}{2}=3-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=3-4i\\).</p></div>",
+        "fraga": "<p>\\(3z=12-6i\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med \\(3\\)</p><div class=\"facit-matte\">\\[z=\\frac{12-6i}{3}=4-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(z=4-2i\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -75166,8 +75166,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna och skriv svaret på formen \\(a+bi\\).</p><p>a) \\((3-2i)+(5+4i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\((2+i)(4-3i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((1+2i)^2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\frac{5+i}{1-i}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3-2i)+(5+4i)=(3+5)+(-2+4)i=8+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8+2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2+i)(4-3i)=8-6i+4i-3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8-2i+3=11-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med kvadreringsregeln</p><div class=\"facit-matte\">\\[(1+2i)^2=1^2+2\\cdot 1\\cdot 2i+(2i)^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[1+4i-4=-3+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3+4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(1+i\\)</p><div class=\"facit-matte\">\\[\\frac{5+i}{1-i}=\\frac{(5+i)(1+i)}{(1-i)(1+i)}=\\frac{5+5i+i+i^2}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{4+6i}{2}=2+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2+3i\\).</p></div></div></div>",
+    "t": "<p>Beräkna och skriv svaret på formen \\(a+bi\\).</p><p>a) \\((3-2i)+(5+4i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\((2+i)(4-3i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((1+2i)^2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\frac{9+i}{1+i}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3-2i)+(5+4i)=(3+5)+(-2+4)i=8+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8+2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2+i)(4-3i)=8-6i+4i-3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8-2i+3=11-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med kvadreringsregeln</p><div class=\"facit-matte\">\\[(1+2i)^2=1^2+2\\cdot 1\\cdot 2i+(2i)^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[1+4i-4=-3+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3+4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(1-i\\)</p><div class=\"facit-matte\">\\[\\frac{9+i}{1+i}=\\frac{(9+i)(1-i)}{(1+i)(1-i)}=\\frac{9-9i+i-i^2}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{10-8i}{2}=5-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5-4i\\).</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
@@ -75177,7 +75177,7 @@ window.BANKMATO2 = [
       "8+2*i",
       "11-2*i",
       "-3+4*i",
-      "2+3*i"
+      "5-4*i"
     ],
     "tolerans": [
       null,
@@ -75207,7 +75207,8 @@ window.BANKMATO2 = [
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "ledtrad": "<p>Vilka delar hör ihop, och vad är summan av var och en?</p>", "etikett": "a",
+        "ledtrad": "<p>Vilka delar hör ihop, och vad är summan av var och en?</p>",
+        "etikett": "a",
         "fraga": "<p>\\((3-2i)+(5+4i)\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(3-2i)+(5+4i)=(3+5)+(-2+4)i=8+2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8+2i\\).</p></div>",
         "niva": "E",
@@ -75216,7 +75217,8 @@ window.BANKMATO2 = [
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Hur många produkter blir det? Vad är \\(i^2\\)?</p>", "etikett": "b",
+        "ledtrad": "<p>Hur många produkter blir det? Vad är \\(i^2\\)?</p>",
+        "etikett": "b",
         "fraga": "<p>\\((2+i)(4-3i)\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(2+i)(4-3i)=8-6i+4i-3i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[8-2i+3=11-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11-2i\\).</p></div>",
         "niva": "E",
@@ -75225,7 +75227,8 @@ window.BANKMATO2 = [
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilka tre termer ger kvadraten? Vad är \\(i^2\\)?</p>", "etikett": "c",
+        "ledtrad": "<p>Vilka tre termer ger kvadraten? Vad är \\(i^2\\)?</p>",
+        "etikett": "c",
         "fraga": "<p>\\((1+2i)^2\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med kvadreringsregeln</p><div class=\"facit-matte\">\\[(1+2i)^2=1^2+2\\cdot 1\\cdot 2i+(2i)^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[1+4i-4=-3+4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3+4i\\).</p></div>",
         "niva": "E",
@@ -75234,9 +75237,10 @@ window.BANKMATO2 = [
         "arbetsinsats": 1
       },
       {
-        "ledtrad": "<p>Vilket tal har nämnaren som konjugat? Vad händer när du förlänger med det?</p>", "etikett": "d",
-        "fraga": "<p>\\(\\frac{5+i}{1-i}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(1+i\\)</p><div class=\"facit-matte\">\\[\\frac{5+i}{1-i}=\\frac{(5+i)(1+i)}{(1-i)(1+i)}=\\frac{5+5i+i+i^2}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{4+6i}{2}=2+3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2+3i\\).</p></div>",
+        "ledtrad": "<p>Vilket tal har nämnaren som konjugat? Vad händer när du förlänger med det?</p>",
+        "etikett": "d",
+        "fraga": "<p>\\(\\frac{9+i}{1+i}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(1-i\\)</p><div class=\"facit-matte\">\\[\\frac{9+i}{1+i}=\\frac{(9+i)(1-i)}{(1+i)(1-i)}=\\frac{9-9i+i-i^2}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{10-8i}{2}=5-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5-4i\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -75401,8 +75405,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna och skriv på formen \\(a+bi\\).</p><p>a) \\((4+3i)-(1-5i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\((3-2i)(1+4i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((2-i)^2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\dfrac{6+2i}{1+i}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(4+3i)-(1-5i)=(4-1)+(3+5)i=3+8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+8i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(3-2i)(1+4i)=3+12i-2i-8i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[3+10i+8=11+10i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11+10i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med andra kvadreringsregeln</p><div class=\"facit-matte\">\\[(2-i)^2=2^2-2\\cdot 2\\cdot i+i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[4-4i-1=3-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3-4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(1-i\\)</p><div class=\"facit-matte\">\\[\\frac{6+2i}{1+i}=\\frac{(6+2i)(1-i)}{(1+i)(1-i)}=\\frac{6-6i+2i-2i^2}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{8-4i}{2}=4-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4-2i\\).</p></div></div></div>",
+    "t": "<p>Beräkna och skriv på formen \\(a+bi\\).</p><p>a) \\((4+3i)-(1-5i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\((3-2i)(1+4i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((5-i)^2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\dfrac{6+2i}{1+i}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(4+3i)-(1-5i)=(4-1)+(3+5)i=3+8i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3+8i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[(3-2i)(1+4i)=3+12i-2i-8i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[3+10i+8=11+10i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11+10i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med andra kvadreringsregeln</p><div class=\"facit-matte\">\\[(5-i)^2=5^2-2\\cdot 5\\cdot i+i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[25-10i-1=24-10i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(24-10i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med nämnarens konjugat \\(1-i\\)</p><div class=\"facit-matte\">\\[\\frac{6+2i}{1+i}=\\frac{(6+2i)(1-i)}{(1+i)(1-i)}=\\frac{6-6i+2i-2i^2}{1^2+1^2}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\) och förenkla</p><div class=\"facit-matte\">\\[\\frac{8-4i}{2}=4-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4-2i\\).</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
@@ -75411,7 +75415,7 @@ window.BANKMATO2 = [
     "rättSvar": [
       "3+8*i",
       "11+10*i",
-      "3-4*i",
+      "24-10*i",
       "4-2*i"
     ],
     "tolerans": [
@@ -75464,8 +75468,8 @@ window.BANKMATO2 = [
       {
         "ledtrad": "<p>Vilka tre termer ger kvadraten? Vad är \\(i^2\\)?</p>",
         "etikett": "c",
-        "fraga": "<p>\\((2-i)^2\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med andra kvadreringsregeln</p><div class=\"facit-matte\">\\[(2-i)^2=2^2-2\\cdot 2\\cdot i+i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[4-4i-1=3-4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3-4i\\).</p></div>",
+        "fraga": "<p>\\((5-i)^2\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utveckla med andra kvadreringsregeln</p><div class=\"facit-matte\">\\[(5-i)^2=5^2-2\\cdot 5\\cdot i+i^2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[25-10i-1=24-10i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(24-10i\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -75502,8 +75506,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Beräkna.</p><p>a) \\((1+i)+(2-3i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\((4-i)-(2+5i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((1-i)(1+i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\dfrac{3+3i}{1+i}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(1+i)+(2-3i)=(1+2)+(1-3)i=3-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(4-i)-(2+5i)=(4-2)+(-1-5)i=2-6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2-6i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+bi)(a-bi)=a^2+b^2\\)</p><div class=\"facit-matte\">\\[(1-i)(1+i)=1^2+1^2=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 3 och förkorta med \\(1+i\\)</p><div class=\"facit-matte\">\\[\\frac{3+3i}{1+i}=\\frac{3(1+i)}{1+i}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div></div></div>",
+    "t": "<p>Beräkna.</p><p>a) \\((1+i)+(2-3i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\((4-i)-(2+5i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\((3-i)(3+i)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\dfrac{3+3i}{1+i}\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(1+i)+(2-3i)=(1+2)+(1-3)i=3-2i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3-2i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera realdelar och imaginärdelar var för sig</p><div class=\"facit-matte\">\\[(4-i)-(2+5i)=(4-2)+(-1-5)i=2-6i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2-6i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+bi)(a-bi)=a^2+b^2\\)</p><div class=\"facit-matte\">\\[(3-i)(3+i)=3^2+1^2=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 3 och förkorta med \\(1+i\\)</p><div class=\"facit-matte\">\\[\\frac{3+3i}{1+i}=\\frac{3(1+i)}{1+i}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div></div></div>",
     "familj": "Räkna med komplexa tal",
     "formaga": [
       "procedur"
@@ -75512,7 +75516,7 @@ window.BANKMATO2 = [
     "rättSvar": [
       "3-2*i",
       "2-6*i",
-      2,
+      10,
       3
     ],
     "tolerans": [
@@ -75564,8 +75568,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\((1-i)(1+i)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+bi)(a-bi)=a^2+b^2\\)</p><div class=\"facit-matte\">\\[(1-i)(1+i)=1^2+1^2=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+        "fraga": "<p>\\((3-i)(3+i)\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+bi)(a-bi)=a^2+b^2\\)</p><div class=\"facit-matte\">\\[(3-i)(3+i)=3^2+1^2=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -84472,20 +84476,20 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beräkna \\(e^{i\\pi}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers formel: \\(e^{iv}=\\cos v+i\\sin v\\)</p><div class=\"facit-matte\">\\[e^{i\\pi}=\\cos\\pi+i\\sin\\pi=-1+0i=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\)</p></div>",
+    "t": "<p>Beräkna \\(e^{i\\frac{3\\pi}{2}}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eulers formel: \\(e^{iv}=\\cos v+i\\sin v\\)</p><div class=\"facit-matte\">\\[e^{i\\frac{3\\pi}{2}}=\\cos\\frac{3\\pi}{2}+i\\sin\\frac{3\\pi}{2}=0+i\\cdot(-1)=-i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-i\\)</p></div>",
     "familj": "Eulers formel",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "uttryck",
-    "rättSvar": "-1",
+    "rättSvar": "-i",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Var på enhetscirkeln ligger talet när vinkeln är \\(\\pi\\)?</p>",
+    "ledtrad": "<p>Var på enhetscirkeln ligger talet när vinkeln är \\(\\frac{3\\pi}{2}\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -87787,7 +87791,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Utför polynomdivisionen</p><p>\\[\\frac{x^3+2x^2-5x-6}{x-2}.\\]</p><p>Kontrollera svaret genom multiplikation.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x-2)=x^3-2x^2\\quad\\Rightarrow\\quad\\text{kvar: }4x^2-5x-6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(4x\\)</p><div class=\"facit-matte\">\\[4x(x-2)=4x^2-8x\\quad\\Rightarrow\\quad\\text{kvar: }3x-6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(3\\)</p><div class=\"facit-matte\">\\[3(x-2)=3x-6\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att multiplicera</p><div class=\"facit-matte\">\\[(x-2)(x^2+4x+3)=x^3+4x^2+3x-2x^2-8x-6=x^3+2x^2-5x-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+4x+3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första termen i kvoten är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x-2)=x^3-2x^2\\quad\\Rightarrow\\quad\\text{kvar: }4x^2-5x-6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(4x\\)</p><div class=\"facit-matte\">\\[4x(x-2)=4x^2-8x\\quad\\Rightarrow\\quad\\text{kvar: }3x-6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(3\\)</p><div class=\"facit-matte\">\\[3(x-2)=3x-6\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att multiplicera</p><div class=\"facit-matte\">\\[(x-2)(x^2+4x+3)=x^3+4x^2+3x-2x^2-8x-6=x^3+2x^2-5x-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+4x+3\\)</p></div>",
     "familj": "Polynomdivision",
     "formaga": [
       "procedur"
@@ -89917,8 +89921,8 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Lös andragradsekvationen.</p><p>a) \\(x^2+16=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(x^2-4x+13=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(2x^2+8x+10=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(x^2+6x+25=0\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut \\(x^2\\) och använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[x^2=-16\\]</div><div class=\"facit-matte\">\\[x=\\pm\\sqrt{16}\\,i=\\pm4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\pm4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd pq-formeln</p><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4-13}\\]</div><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{-9}=2\\pm3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\pm3i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera båda leden med 2</p><div class=\"facit-matte\">\\[x^2+4x+5=0\\]</div></li><li><p class=\"facit-rubrik\">Använd pq-formeln</p><div class=\"facit-matte\">\\[x=-2\\pm\\sqrt{4-5}\\]</div><div class=\"facit-matte\">\\[x=-2\\pm\\sqrt{-1}=-2\\pm i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\pm i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd pq-formeln</p><div class=\"facit-matte\">\\[x=-3\\pm\\sqrt{9-25}\\]</div><div class=\"facit-matte\">\\[x=-3\\pm\\sqrt{-16}=-3\\pm4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\pm4i\\).</p></div></div></div>",
+    "t": "<p>Lös andragradsekvationen.</p><p>a) \\(x^2+16=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(x^2-4x+13=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(2x^2+8x+10=0\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(x^2+8x+25=0\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut \\(x^2\\) och använd \\(i^2=-1\\)</p><div class=\"facit-matte\">\\[x^2=-16\\]</div><div class=\"facit-matte\">\\[x=\\pm\\sqrt{16}\\,i=\\pm4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\pm4i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd pq-formeln</p><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4-13}\\]</div><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{-9}=2\\pm3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\pm3i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera båda leden med 2</p><div class=\"facit-matte\">\\[x^2+4x+5=0\\]</div></li><li><p class=\"facit-rubrik\">Använd pq-formeln</p><div class=\"facit-matte\">\\[x=-2\\pm\\sqrt{4-5}\\]</div><div class=\"facit-matte\">\\[x=-2\\pm\\sqrt{-1}=-2\\pm i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\pm i\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd pq-formeln</p><div class=\"facit-matte\">\\[x=-4\\pm\\sqrt{16-25}\\]</div><div class=\"facit-matte\">\\[x=-4\\pm\\sqrt{-9}=-4\\pm3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\pm3i\\).</p></div></div></div>",
     "familj": "Polynomekvationer och komplexa rötter",
     "formaga": [
       "procedur"
@@ -89938,8 +89942,8 @@ window.BANKMATO2 = [
         "-2-i"
       ],
       [
-        "-3+4*i",
-        "-3-4*i"
+        "-4+3*i",
+        "-4-3*i"
       ]
     ],
     "tolerans": [
@@ -90003,8 +90007,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(x^2+6x+25=0\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd pq-formeln</p><div class=\"facit-matte\">\\[x=-3\\pm\\sqrt{9-25}\\]</div><div class=\"facit-matte\">\\[x=-3\\pm\\sqrt{-16}=-3\\pm4i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\pm4i\\).</p></div>",
+        "fraga": "<p>\\(x^2+8x+25=0\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd pq-formeln</p><div class=\"facit-matte\">\\[x=-4\\pm\\sqrt{16-25}\\]</div><div class=\"facit-matte\">\\[x=-4\\pm\\sqrt{-9}=-4\\pm3i\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\pm3i\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
@@ -90583,7 +90587,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Fyll i de tre tomma rutorna i polynomdivisionen.</p><span class=\"fig\"><svg preserveAspectRatio=\"xMidYMid meet\" width=\"660\" height=\"385\" viewBox=\"0 0 660 385\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Polynomdivision med tydligt uppradade termer\">\n<rect x=\"1\" y=\"1\" width=\"658\" height=\"383\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<!-- kvot -->\n<g font-family=\"serif\" font-size=\"21.66\">\n  <text x=\"76\" y=\"60\">x² +</text>\n  <text x=\"138\" y=\"37\" font-family=\"sans-serif\" font-size=\"11.97\" fill=\"#5C575E\">A</text><rect x=\"126\" y=\"43\" width=\"50\" height=\"30\" rx=\"4\" fill=\"#fff\" stroke=\"#268FA3\" stroke-width=\"1.5\"/>\n  <text x=\"186\" y=\"60\">x +</text>\n  <text x=\"236\" y=\"37\" font-family=\"sans-serif\" font-size=\"11.97\" fill=\"#5C575E\">B</text><rect x=\"224\" y=\"43\" width=\"50\" height=\"30\" rx=\"4\" fill=\"#fff\" stroke=\"#268FA3\" stroke-width=\"1.5\"/>\n</g>\n<!-- divisionsstreck -->\n<line x1=\"58\" y1=\"82\" x2=\"350\" y2=\"82\" stroke=\"#2B2527\" stroke-width=\"1.8\"/>\n<line x1=\"350\" y1=\"82\" x2=\"350\" y2=\"124\" stroke=\"#2B2527\" stroke-width=\"1.8\"/>\n<line x1=\"350\" y1=\"124\" x2=\"438\" y2=\"124\" stroke=\"#2B2527\" stroke-width=\"1.8\"/>\n<text x=\"372\" y=\"109\" font-family=\"serif\" font-size=\"21.66\">x − 2</text>\n<!-- arbetsuppställning med tydliga kolumner -->\n<g font-family=\"serif\" font-size=\"21.66\">\n  <text x=\"78\" y=\"109\">x³</text>\n  <text x=\"152\" y=\"109\">+ 2x²</text>\n  <text x=\"240\" y=\"109\">− 5x</text>\n  <text x=\"308\" y=\"109\">+ 1</text>\n\n  <text x=\"60\" y=\"152\">−</text>\n  <text x=\"78\" y=\"152\">x³</text>\n  <text x=\"152\" y=\"152\">− 2x²</text>\n  <line x1=\"72\" y1=\"162\" x2=\"286\" y2=\"162\" stroke=\"#5C575E\" stroke-width=\"1\"/>\n\n  <text x=\"152\" y=\"191\">4x²</text>\n  <text x=\"240\" y=\"191\">− 5x</text>\n\n  <text x=\"134\" y=\"234\">−</text>\n  <text x=\"152\" y=\"234\">4x²</text>\n  <text x=\"240\" y=\"234\">− 8x</text>\n  <line x1=\"146\" y1=\"244\" x2=\"286\" y2=\"244\" stroke=\"#5C575E\" stroke-width=\"1\"/>\n\n  <text x=\"240\" y=\"273\">3x</text>\n  <text x=\"308\" y=\"273\">+ 1</text>\n\n  <text x=\"222\" y=\"316\">−</text>\n  <text x=\"240\" y=\"316\">3x</text>\n  <text x=\"308\" y=\"316\">− 6</text>\n  <line x1=\"234\" y1=\"326\" x2=\"350\" y2=\"326\" stroke=\"#5C575E\" stroke-width=\"1\"/>\n\n  <text x=\"241\" y=\"358\">rest =</text>\n  <text x=\"311\" y=\"353\" font-family=\"sans-serif\" font-size=\"11.97\" fill=\"#5C575E\">C</text><rect x=\"300\" y=\"341\" width=\"50\" height=\"30\" rx=\"4\" fill=\"#fff\" stroke=\"#268FA3\" stroke-width=\"1.5\"/>\n</g>\n</svg></span><p>Ange sedan kvot och rest.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(\\frac{4x^2}{x}=4x\\)</p><p>Efter den första subtraktionen är \\(4x^2-5x\\) kvar. I ruta A står alltså 4.</p><div class=\"facit-matte\">\\[4x(x-2)=4x^2-8x\\]</div><div class=\"facit-matte\">\\[\\text{Kvar: }3x+1\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(\\frac{3x}{x}=3\\)</p><p>I ruta B står 3.</p><div class=\"facit-matte\">\\[3(x-2)=3x-6\\]</div><div class=\"facit-matte\">\\[\\text{Kvar: }7\\]</div><p>Resten är 7, och det står i ruta C.</p><p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 348 244\" role=\"img\" aria-label=\"Uppställd polynomdivision: x³ + 2x² − 5x + 1 delat med x − 2\" style=\"width:100%;max-width:348px;height:auto\"><rect x=\"1\" y=\"1\" width=\"346\" height=\"242\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><text x=\"58\" y=\"62\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">x³</text><text x=\"116\" y=\"62\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">+ 2x²</text><text x=\"174\" y=\"62\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">− 5x</text><text x=\"232\" y=\"62\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">+ 1</text><path d=\"M 24 41 H 264 V 70 H 334\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.5\"/><text x=\"300\" y=\"62\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">x − 2</text><text x=\"58\" y=\"89\" text-anchor=\"middle\" font-size=\"16\" fill=\"#C74440\">x³</text><text x=\"116\" y=\"89\" text-anchor=\"middle\" font-size=\"16\" fill=\"#C74440\">− 2x²</text><text x=\"31\" y=\"89\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">−(</text><text x=\"139\" y=\"89\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">)</text><line x1=\"24\" y1=\"97\" x2=\"146\" y2=\"97\" stroke=\"#8E8993\"/><text x=\"116\" y=\"116\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">4x²</text><text x=\"174\" y=\"116\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">− 5x</text><text x=\"116\" y=\"143\" text-anchor=\"middle\" font-size=\"16\" fill=\"#C74440\">4x²</text><text x=\"174\" y=\"143\" text-anchor=\"middle\" font-size=\"16\" fill=\"#C74440\">− 8x</text><text x=\"89\" y=\"143\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">−(</text><text x=\"197\" y=\"143\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">)</text><line x1=\"82\" y1=\"151\" x2=\"204\" y2=\"151\" stroke=\"#8E8993\"/><text x=\"174\" y=\"170\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">3x</text><text x=\"232\" y=\"170\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">+ 1</text><text x=\"174\" y=\"197\" text-anchor=\"middle\" font-size=\"16\" fill=\"#C74440\">3x</text><text x=\"232\" y=\"197\" text-anchor=\"middle\" font-size=\"16\" fill=\"#C74440\">− 6</text><text x=\"147\" y=\"197\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">−(</text><text x=\"255\" y=\"197\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">)</text><line x1=\"140\" y1=\"205\" x2=\"262\" y2=\"205\" stroke=\"#8E8993\"/><text x=\"232\" y=\"224\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">7</text><text x=\"116\" y=\"34\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2D70B3\">x²</text><text x=\"174\" y=\"34\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2D70B3\">+ 4x</text><text x=\"232\" y=\"34\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2D70B3\">+ 3</text></svg></span></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> I rutorna står \\(A=4\\), \\(B=3\\) och \\(C=7\\). Kvoten är \\(x^2+4x+3\\) och resten är 7.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första termen i kvoten är \\(\\frac{4x^2}{x}=4x\\)</p><p>Efter den första subtraktionen är \\(4x^2-5x\\) kvar. I ruta A står alltså 4.</p><div class=\"facit-matte\">\\[4x(x-2)=4x^2-8x\\]</div><div class=\"facit-matte\">\\[\\text{Kvar: }3x+1\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(\\frac{3x}{x}=3\\)</p><p>I ruta B står 3.</p><div class=\"facit-matte\">\\[3(x-2)=3x-6\\]</div><div class=\"facit-matte\">\\[\\text{Kvar: }7\\]</div><p>Resten är 7, och det står i ruta C.</p><p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 348 244\" role=\"img\" aria-label=\"Uppställd polynomdivision: x³ + 2x² − 5x + 1 delat med x − 2\" style=\"width:100%;max-width:348px;height:auto\"><rect x=\"1\" y=\"1\" width=\"346\" height=\"242\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><text x=\"58\" y=\"62\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">x³</text><text x=\"116\" y=\"62\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">+ 2x²</text><text x=\"174\" y=\"62\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">− 5x</text><text x=\"232\" y=\"62\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">+ 1</text><path d=\"M 24 41 H 264 V 70 H 334\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.5\"/><text x=\"300\" y=\"62\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">x − 2</text><text x=\"58\" y=\"89\" text-anchor=\"middle\" font-size=\"16\" fill=\"#C74440\">x³</text><text x=\"116\" y=\"89\" text-anchor=\"middle\" font-size=\"16\" fill=\"#C74440\">− 2x²</text><text x=\"31\" y=\"89\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">−(</text><text x=\"139\" y=\"89\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">)</text><line x1=\"24\" y1=\"97\" x2=\"146\" y2=\"97\" stroke=\"#8E8993\"/><text x=\"116\" y=\"116\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">4x²</text><text x=\"174\" y=\"116\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">− 5x</text><text x=\"116\" y=\"143\" text-anchor=\"middle\" font-size=\"16\" fill=\"#C74440\">4x²</text><text x=\"174\" y=\"143\" text-anchor=\"middle\" font-size=\"16\" fill=\"#C74440\">− 8x</text><text x=\"89\" y=\"143\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">−(</text><text x=\"197\" y=\"143\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">)</text><line x1=\"82\" y1=\"151\" x2=\"204\" y2=\"151\" stroke=\"#8E8993\"/><text x=\"174\" y=\"170\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">3x</text><text x=\"232\" y=\"170\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">+ 1</text><text x=\"174\" y=\"197\" text-anchor=\"middle\" font-size=\"16\" fill=\"#C74440\">3x</text><text x=\"232\" y=\"197\" text-anchor=\"middle\" font-size=\"16\" fill=\"#C74440\">− 6</text><text x=\"147\" y=\"197\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">−(</text><text x=\"255\" y=\"197\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">)</text><line x1=\"140\" y1=\"205\" x2=\"262\" y2=\"205\" stroke=\"#8E8993\"/><text x=\"232\" y=\"224\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2B2527\">7</text><text x=\"116\" y=\"34\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2D70B3\">x²</text><text x=\"174\" y=\"34\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2D70B3\">+ 4x</text><text x=\"232\" y=\"34\" text-anchor=\"middle\" font-size=\"16\" fill=\"#2D70B3\">+ 3</text></svg></span></p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> I rutorna står \\(A=4\\), \\(B=3\\) och \\(C=7\\). Kvoten är \\(x^2+4x+3\\) och resten är 7.</p></div>",
     "familj": "Polynomdivision",
     "formaga": [
       "procedur"
@@ -91489,7 +91493,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Utför polynomdivision.</p><p>a) \\(\\dfrac{x^2-9}{x-3}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\dfrac{x^3+1}{x+1}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\dfrac{x^3-3x^2-4x+12}{x-3}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[\\frac{x^2-9}{x-3}=\\frac{(x+3)(x-3)}{x-3}=x+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+3\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x+1)=x^3+x^2\\quad\\Rightarrow\\quad\\text{kvar: }-x^2+1\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-x\\)</p><div class=\"facit-matte\">\\[-x(x+1)=-x^2-x\\quad\\Rightarrow\\quad\\text{kvar: }x+1\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(1\\)</p><div class=\"facit-matte\">\\[1\\cdot(x+1)=x+1\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-x+1\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera genom att gruppera termerna</p><div class=\"facit-matte\">\\[x^3-3x^2-4x+12=x^2(x-3)-4(x-3)=(x^2-4)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(x-3\\)</p><div class=\"facit-matte\">\\[\\frac{(x^2-4)(x-3)}{x-3}=x^2-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-4\\)</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[\\frac{x^2-9}{x-3}=\\frac{(x+3)(x-3)}{x-3}=x+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+3\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första termen i kvoten är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x+1)=x^3+x^2\\quad\\Rightarrow\\quad\\text{kvar: }-x^2+1\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-x\\)</p><div class=\"facit-matte\">\\[-x(x+1)=-x^2-x\\quad\\Rightarrow\\quad\\text{kvar: }x+1\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(1\\)</p><div class=\"facit-matte\">\\[1\\cdot(x+1)=x+1\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-x+1\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera genom att gruppera termerna</p><div class=\"facit-matte\">\\[x^3-3x^2-4x+12=x^2(x-3)-4(x-3)=(x^2-4)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(x-3\\)</p><div class=\"facit-matte\">\\[\\frac{(x^2-4)(x-3)}{x-3}=x^2-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-4\\)</p></div></div></div>",
     "familj": "Polynomdivision",
     "formaga": [
       "procedur"
@@ -91536,7 +91540,7 @@ window.BANKMATO2 = [
       {
         "etikett": "b",
         "fraga": "<p>\\(\\dfrac{x^3+1}{x+1}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x+1)=x^3+x^2\\quad\\Rightarrow\\quad\\text{kvar: }-x^2+1\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-x\\)</p><div class=\"facit-matte\">\\[-x(x+1)=-x^2-x\\quad\\Rightarrow\\quad\\text{kvar: }x+1\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(1\\)</p><div class=\"facit-matte\">\\[1\\cdot(x+1)=x+1\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-x+1\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första termen i kvoten är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x+1)=x^3+x^2\\quad\\Rightarrow\\quad\\text{kvar: }-x^2+1\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-x\\)</p><div class=\"facit-matte\">\\[-x(x+1)=-x^2-x\\quad\\Rightarrow\\quad\\text{kvar: }x+1\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(1\\)</p><div class=\"facit-matte\">\\[1\\cdot(x+1)=x+1\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-x+1\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -92067,7 +92071,7 @@ window.BANKMATO2 = [
     "miniräknare": true,
     "geogebra": false,
     "t": "<p>Utför polynomdivision.</p><p>a) \\(\\dfrac{x^3-4x^2+x+6}{x-2}\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\dfrac{2x^3+x^2-13x+6}{x+3}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x-2)=x^3-2x^2\\quad\\Rightarrow\\quad\\text{kvar: }-2x^2+x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-2x\\)</p><div class=\"facit-matte\">\\[-2x(x-2)=-2x^2+4x\\quad\\Rightarrow\\quad\\text{kvar: }-3x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-3\\)</p><div class=\"facit-matte\">\\[-3(x-2)=-3x+6\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kvoten \\(x^2-2x-3\\), rest 0</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(2x^2\\)</p><div class=\"facit-matte\">\\[2x^2(x+3)=2x^3+6x^2\\quad\\Rightarrow\\quad\\text{kvar: }-5x^2-13x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-5x\\)</p><div class=\"facit-matte\">\\[-5x(x+3)=-5x^2-15x\\quad\\Rightarrow\\quad\\text{kvar: }2x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(2\\)</p><div class=\"facit-matte\">\\[2(x+3)=2x+6\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kvoten \\(2x^2-5x+2\\), rest 0</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första termen i kvoten är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x-2)=x^3-2x^2\\quad\\Rightarrow\\quad\\text{kvar: }-2x^2+x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-2x\\)</p><div class=\"facit-matte\">\\[-2x(x-2)=-2x^2+4x\\quad\\Rightarrow\\quad\\text{kvar: }-3x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-3\\)</p><div class=\"facit-matte\">\\[-3(x-2)=-3x+6\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kvoten \\(x^2-2x-3\\), rest 0</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första termen i kvoten är \\(2x^2\\)</p><div class=\"facit-matte\">\\[2x^2(x+3)=2x^3+6x^2\\quad\\Rightarrow\\quad\\text{kvar: }-5x^2-13x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-5x\\)</p><div class=\"facit-matte\">\\[-5x(x+3)=-5x^2-15x\\quad\\Rightarrow\\quad\\text{kvar: }2x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(2\\)</p><div class=\"facit-matte\">\\[2(x+3)=2x+6\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kvoten \\(2x^2-5x+2\\), rest 0</p></div></div></div>",
     "familj": "Polynomdivision",
     "formaga": [
       "procedur"
@@ -92117,7 +92121,7 @@ window.BANKMATO2 = [
       {
         "etikett": "a",
         "fraga": "<p>\\(\\dfrac{x^3-4x^2+x+6}{x-2}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x-2)=x^3-2x^2\\quad\\Rightarrow\\quad\\text{kvar: }-2x^2+x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-2x\\)</p><div class=\"facit-matte\">\\[-2x(x-2)=-2x^2+4x\\quad\\Rightarrow\\quad\\text{kvar: }-3x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-3\\)</p><div class=\"facit-matte\">\\[-3(x-2)=-3x+6\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> kvoten \\(x^2-2x-3\\), rest 0</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första termen i kvoten är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x-2)=x^3-2x^2\\quad\\Rightarrow\\quad\\text{kvar: }-2x^2+x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-2x\\)</p><div class=\"facit-matte\">\\[-2x(x-2)=-2x^2+4x\\quad\\Rightarrow\\quad\\text{kvar: }-3x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-3\\)</p><div class=\"facit-matte\">\\[-3(x-2)=-3x+6\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> kvoten \\(x^2-2x-3\\), rest 0</p></div>",
         "svarsstruktur": "ordnad",
         "svarEtiketter": [
           "kvot",
@@ -92131,7 +92135,7 @@ window.BANKMATO2 = [
       {
         "etikett": "b",
         "fraga": "<p>\\(\\dfrac{2x^3+x^2-13x+6}{x+3}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(2x^2\\)</p><div class=\"facit-matte\">\\[2x^2(x+3)=2x^3+6x^2\\quad\\Rightarrow\\quad\\text{kvar: }-5x^2-13x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-5x\\)</p><div class=\"facit-matte\">\\[-5x(x+3)=-5x^2-15x\\quad\\Rightarrow\\quad\\text{kvar: }2x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(2\\)</p><div class=\"facit-matte\">\\[2(x+3)=2x+6\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> kvoten \\(2x^2-5x+2\\), rest 0</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första termen i kvoten är \\(2x^2\\)</p><div class=\"facit-matte\">\\[2x^2(x+3)=2x^3+6x^2\\quad\\Rightarrow\\quad\\text{kvar: }-5x^2-13x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-5x\\)</p><div class=\"facit-matte\">\\[-5x(x+3)=-5x^2-15x\\quad\\Rightarrow\\quad\\text{kvar: }2x+6\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(2\\)</p><div class=\"facit-matte\">\\[2(x+3)=2x+6\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> kvoten \\(2x^2-5x+2\\), rest 0</p></div>",
         "svarsstruktur": "ordnad",
         "svarEtiketter": [
           "kvot",
@@ -93190,13 +93194,13 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Förenkla \\(\\frac{x^2-1}{x-1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[\\frac{x^2-1}{x-1}=\\frac{(x+1)(x-1)}{x-1}=x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+1\\)</p></div>",
+    "t": "<p>Förenkla \\(\\frac{x^2-9}{x+3}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[\\frac{x^2-9}{x+3}=\\frac{(x+3)(x-3)}{x+3}=x-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x-3\\)</p></div>",
     "familj": "Polynomdivision",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "uttryck",
-    "rättSvar": "x+1",
+    "rättSvar": "x-3",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -93221,13 +93225,13 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Utför divisionen \\(\\frac{x^3-8}{x-2}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x-2)=x^3-2x^2\\quad\\Rightarrow\\quad\\text{kvar: }2x^2-8\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(2x\\)</p><div class=\"facit-matte\">\\[2x(x-2)=2x^2-4x\\quad\\Rightarrow\\quad\\text{kvar: }4x-8\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(4\\)</p><div class=\"facit-matte\">\\[4(x-2)=4x-8\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2+2x+4\\)</p></div>",
+    "t": "<p>Utför divisionen \\(\\frac{x^3+64}{x+4}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första termen i kvoten är \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x+4)=x^3+4x^2\\quad\\Rightarrow\\quad\\text{kvar: }-4x^2+64\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(-4x\\)</p><div class=\"facit-matte\">\\[-4x(x+4)=-4x^2-16x\\quad\\Rightarrow\\quad\\text{kvar: }16x+64\\]</div></li><li><p class=\"facit-rubrik\">Nästa term i kvoten är \\(16\\)</p><div class=\"facit-matte\">\\[16(x+4)=16x+64\\quad\\Rightarrow\\quad\\text{kvar: }0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-4x+16\\)</p></div>",
     "familj": "Polynomdivision",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "uttryck",
-    "rättSvar": "x^2+2x+4",
+    "rättSvar": "x^2-4x+16",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -93235,7 +93239,7 @@ window.BANKMATO2 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Vilka termer saknas i täljaren? Vad får du om du multiplicerar \\(x-2\\) med din kvot?</p>",
+    "ledtrad": "<p>Vilka termer saknas i täljaren? Vad får du om du multiplicerar \\(x+4\\) med din kvot?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -97561,15 +97565,15 @@ window.BANKMATO2 = [
     "niva": "C",
     "typ": "derivera med kvotregeln",
     "poang": "2/2/0",
-    "t": "<p>Derivera funktionen med kvotregeln. Förenkla så långt som möjligt.</p><ol type=\"a\"><li>\\(f(x)=\\dfrac{x+1}{x-1}\\)</li><li>\\(f(x)=\\dfrac{x^2}{2x+1}\\)</li><li>\\(f(x)=\\dfrac{x+1}{x^2+1}\\)</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac{1\\cdot(x-1)-(x+1)\\cdot1}{(x-1)^2}\\]</div></li><li><p class=\"facit-rubrik\">Byt tecken i den andra parentesen</p><div class=\"facit-matte\">\\[x-1-x-1=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=-\\dfrac{2}{(x-1)^2}\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac{2x(2x+1)-x^2\\cdot2}{(2x+1)^2}\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna i täljaren</p><div class=\"facit-matte\">\\[4x^2+2x-2x^2=2x^2+2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=\\dfrac{2x^2+2x}{(2x+1)^2}\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac{1\\cdot(x^2+1)-(x+1)\\cdot2x}{(x^2+1)^2}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in \\(-2x\\) i täljaren</p><div class=\"facit-matte\">\\[x^2+1-2x^2-2x=1-2x-x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=\\dfrac{1-2x-x^2}{(x^2+1)^2}\\)</p></div></div></div>",
+    "t": "<p>Derivera funktionen med kvotregeln. Förenkla så långt som möjligt.</p><ol type=\"a\"><li>\\(f(x)=\\dfrac{3x+2}{x-4}\\)</li><li>\\(f(x)=\\dfrac{x^2}{2x+1}\\)</li><li>\\(f(x)=\\dfrac{x+1}{x^2+1}\\)</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac{3\\cdot(x-4)-(3x+2)\\cdot1}{(x-4)^2}\\]</div></li><li><p class=\"facit-rubrik\">Byt tecken i den andra parentesen</p><div class=\"facit-matte\">\\[3x-12-3x-2=-14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=-\\dfrac{14}{(x-4)^2}\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac{2x(2x+1)-x^2\\cdot2}{(2x+1)^2}\\]</div></li><li><p class=\"facit-rubrik\">Samla termerna i täljaren</p><div class=\"facit-matte\">\\[4x^2+2x-2x^2=2x^2+2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=\\dfrac{2x^2+2x}{(2x+1)^2}\\)</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac{1\\cdot(x^2+1)-(x+1)\\cdot2x}{(x^2+1)^2}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in \\(-2x\\) i täljaren</p><div class=\"facit-matte\">\\[x^2+1-2x^2-2x=1-2x-x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=\\dfrac{1-2x-x^2}{(x^2+1)^2}\\)</p></div></div></div>",
     "id": "2.586",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Derivering med kvotregeln",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "-2/(x-1)^2",
+      "-14/(x-4)^2",
       "(2x^2+2x)/(2x+1)^2",
       "(1-2x-x^2)/(x^2+1)^2"
     ],
@@ -97598,9 +97602,9 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "\\(f(x)=\\dfrac{x+1}{x-1}\\)",
-        "t": "<p>Derivera funktionen med kvotregeln. Förenkla så långt som möjligt.</p><p>\\(f(x)=\\dfrac{x+1}{x-1}\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac{1\\cdot(x-1)-(x+1)\\cdot1}{(x-1)^2}\\]</div></li><li><p class=\"facit-rubrik\">Byt tecken i den andra parentesen</p><div class=\"facit-matte\">\\[x-1-x-1=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=-\\dfrac{2}{(x-1)^2}\\)</p></div>",
+        "fraga": "\\(f(x)=\\dfrac{3x+2}{x-4}\\)",
+        "t": "<p>Derivera funktionen med kvotregeln. Förenkla så långt som möjligt.</p><p>\\(f(x)=\\dfrac{3x+2}{x-4}\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvotregeln \\(\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac{3\\cdot(x-4)-(3x+2)\\cdot1}{(x-4)^2}\\]</div></li><li><p class=\"facit-rubrik\">Byt tecken i den andra parentesen</p><div class=\"facit-matte\">\\[3x-12-3x-2=-14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(x)=-\\dfrac{14}{(x-4)^2}\\)</p></div>",
         "ledtrad": "<p>Vad blir derivatan av täljaren och av nämnaren?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -102638,8 +102642,8 @@ window.BANKMATO2 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "minsta värde för x + 9/x",
-  "t": "<p>Bestäm det minsta värdet av \\(f(x)=x+\\dfrac9x\\) för \\(x\\gt0\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera och sätt derivatan lika med 0</p><div class=\"facit-matte\">\\[f'(x)=1-\\frac{9}{x^2}=0\\]</div><div class=\"facit-matte\">\\[x^2=9\\]</div><p>Eftersom \\(x\\gt0\\) är \\(x=3\\).</p></li><li><p class=\"facit-rubrik\">Teckentabell för \\(x\\gt0\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}x &  & 3 & \\\\ \\hline f'(x) & - & 0 & +\\\\ f(x) & \\searrow & \\text{min} & \\nearrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det minsta värdet</p><div class=\"facit-matte\">\\[f(3)=3+\\frac93=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är 6.</p></div>",
+  "t": "<p>Bestäm det minsta värdet av \\(f(x)=x+\\dfrac{16}x\\) för \\(x\\gt0\\).</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera och sätt derivatan lika med 0</p><div class=\"facit-matte\">\\[f'(x)=1-\\frac{16}{x^2}=0\\]</div><div class=\"facit-matte\">\\[x^2=16\\]</div><p>Eftersom \\(x\\gt0\\) är \\(x=4\\).</p></li><li><p class=\"facit-rubrik\">Teckentabell för \\(x\\gt0\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccc}x &  & 4 & \\\\ \\hline f'(x) & - & 0 & +\\\\ f(x) & \\searrow & \\text{min} & \\nearrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det minsta värdet</p><div class=\"facit-matte\">\\[f(4)=4+\\frac{16}4=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är 8.</p></div>",
   "familj": "Extrempunkter, terrasspunkter och inflexion",
   "formaga": [
     "procedur"
@@ -102652,7 +102656,7 @@ window.BANKMATO2 = [
   "arbetsinsats": 1,
   "ledtrad": "<p>Vad är derivatan där funktionen är som minst? Vilka lösningar tillåter definitionsmängden?</p>",
   "svarstyp": "numeriskt",
-  "rättSvar": 6,
+  "rättSvar": 8,
   "tolerans": 0,
   "svarFormat": "numeriskt"
 },
@@ -107767,13 +107771,13 @@ window.BANKMATO2 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm</p><p>\\[\\int_0^{\\pi}\\sin x\\,dx.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\sin x\\): \\(-\\cos x\\)</p><div class=\"facit-matte\">\\[\\int_0^{\\pi}\\sin x\\,dx=\\left[-\\cos x\\right]_0^{\\pi}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[-\\cos\\pi-(-\\cos0)=1-(-1)=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "t": "<p>Bestäm</p><p>\\[\\int_{\\pi/3}^{\\pi}\\sin x\\,dx.\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(\\sin x\\): \\(-\\cos x\\)</p><div class=\"facit-matte\">\\[\\int_{\\pi/3}^{\\pi}\\sin x\\,dx=\\left[-\\cos x\\right]_{\\pi/3}^{\\pi}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in gränserna: \\(F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[-\\cos\\pi-\\left(-\\cos\\frac\\pi3\\right)=1+\\frac12=\\frac32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac32\\).</p></div>",
     "familj": "Bestämda integraler med trigonometriska funktioner",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 2,
+    "rättSvar": 1.5,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [

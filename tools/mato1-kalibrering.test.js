@@ -30,7 +30,7 @@ test('Exponentialkortets numeriska derivata hör till funktionen i frågan',()=>
  assert.equal(q.rättSvar.length,2);assert.equal(q.svarFormat.length,2);
 });
 test('Tangentens båda svar har egna fält och ekvationen går genom rätt punkt',()=>{
- const q=task('2.309'),x=2,f=x=>x**3-3*x,k=3*x*x-3;
+ const q=task('2.309'),x=2,f=x=>x**3-5*x,k=3*x*x-5;
  assert.equal(q.rättSvar[0],k);
  const m=q.rättSvar[1].match(/^y=([\d.-]+)x([+-][\d.]+)$/);
  assert.ok(m);assert.equal(+m[1],k);assert.equal(+m[1]*x+(+m[2]),f(x));
