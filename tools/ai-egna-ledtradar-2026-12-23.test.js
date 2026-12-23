@@ -16,7 +16,7 @@ const py = fs.readFileSync(path.join(rot, 'tools', 'ai_egna_ledtradar.py'), 'utf
 const tabell = [...py.matchAll(/^'(\d\.\d+[a-z])': '(.*)',$/gm)].map((m) => [m[1], m[2]]);
 
 test('tabellens ledtrådar står i delkorten', () => {
-  assert.ok(tabell.length >= 690);
+  assert.ok(tabell.length >= 785);
   for (const [k, l] of tabell) {
     assert.ok(delkort.has(k), k);
     assert.equal(delkort.get(k).d.ledtrad, '<p>' + l + '</p>', k);

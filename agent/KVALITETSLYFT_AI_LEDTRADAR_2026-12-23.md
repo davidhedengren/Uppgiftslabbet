@@ -63,6 +63,6 @@ rutor som är rätt klassade, utan summan.
 
 ## Läge
 
-Klart. Alla 1 718 delkort i AI-banken har en egen ledtråd, sammanlagt 690 handskrivna i `tools/ai_egna_ledtradar.py`.
+Klart. Alla 1 718 delkort i AI-banken har en egen ledtråd, sammanlagt 785 handskrivna (690 som delade med minst två andra och 95 av de 102 i par; de övriga sju blev ensamma när deras par fick ny text) i `tools/ai_egna_ledtradar.py`.
 `tools/ai-egna-ledtradar-2026-12-23.test.js` stoppar en ledtråd som delas mellan två delkort, och kontrollerar att varje
 delkort har en ledtråd och att tabellen står i banken.
