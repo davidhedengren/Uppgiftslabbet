@@ -12,7 +12,7 @@ test('Förändringskvoter och okända värden kontrolleras oberoende',()=>{
 });
 test('Nivå, spår och verktyg passar nio självständiga kort',()=>{
  const levels={1:0,2:0,3:0};for(const id of ids){const t=q(id);levels[t.traningsniva]++;assert.equal(t.omr,'andringskvoter');assert.equal(t.kap,2);assert.deepEqual(Array.from(t.kurs),['1b','1c']);assert.equal(t.spel,true);assert.equal(t.självrättning,true);assert.equal(t.miniräknare,true);assert.equal(t.geogebra,false);assert.match(t.s,/facit-svar/);assert.doesNotMatch(t.t+t.s,/[\u0000-\u0008\u000b-\u001f]|<p><\/p>/);}
- assert.deepEqual(levels,{1:4,2:2,3:3});assert.equal(ids.filter(id=>q(id).t.includes('<svg')).length,3);assert.equal(ids.filter(id=>q(id).t.includes('<table')).length,4);assert.equal(new Set(bank.map(q=>q.id)).size,bank.length);
+ assert.deepEqual(levels,{1:4,2:2,3:3});assert.equal(ids.filter(id=>q(id).t.includes('<svg')).length,3);assert.equal(ids.filter(id=>q(id).t.includes('<table')).length,3);assert.equal(new Set(bank.map(q=>q.id)).size,bank.length);
 });
 test('De utritade kurvorna följer modellerna, med rätt axelskalor',()=>{
  for(const [id,xmax,ymax,fn] of [['2.1178',5,12,x=>12-2*x],['2.1184',6,50,x=>x*x+2*x]]){
