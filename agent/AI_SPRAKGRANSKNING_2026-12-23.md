@@ -109,6 +109,15 @@ i kapitlet håller sig under 240 tecken (`ai-speltrad-kortare-2026-12-01`).
   sökproblem, maskininlärningens grunder, klassificeringsmatris, regression, kNN och k-means, neurala nätverk och
   beslutsträd (”bits” och ”facit” är lärarens ord från presentationen med apkorten).
 
+## Omgång 8: sökning efter maskinfraser och enstaka formuleringar (klar)
+
+- Hela banken söktes efter typiska maskinfraser (”notera”, ”observera”, ”det är viktigt”, ”med andra ord”, ”optimal” …),
+  upprepade alternativkommentarer och ledtrådar samt tunna facit. Inget mönster hittades, bara enstaka formuleringar.
+- 1.23b: alternativet ”Både A och B” heter ”Både noden A och noden B”, som de andra alternativen (”Noden A”), också i
+  delkortets facit och i `bygg-ai-pafyllnad2-2026-11-11.py`.
+- 4.81: ”Ett mejl har 3 länkar och 2 ”gratis”” blir ”Ett mejl har 3 länkar, och ordet ”gratis” står 2 gånger”, också
+  i `tools/ai_ml_modeller.py`.
+
 ## Lägestabell
 
 | Område | Läst | Åtgärdat | Kvar |
