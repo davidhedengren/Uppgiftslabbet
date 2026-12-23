@@ -21,7 +21,7 @@ test('Gamma går att läsa av vid de efterfrågade värdena',()=>{
 });
 
 test('Vilosystemet visar rätt föremål och riktning',()=>{
-  assert.match(fig('6.331'),/Mätstav med vilolängden 2,0 m/);
+  assert.match(fig('6.331'),/Mätstav med egenlängden 2,0 m/);
   assert.match(fig('6.333'),/width="120" height="120"/);
   assert.match(fig('6.334'),/Station/);
   assert.match(fig('6.325'),/Lampa/);

@@ -115,7 +115,7 @@ fy1 3.166 b629687ce2 | Bilens läge efter 0 s, 1,0 s, 2,0 s, 3,0 s och 4,0 s und
 fy1 3.168 d465828106 | Diagram med t (s) från 0 till 10 på den vågräta axeln och a (m/s²) från 0 till 4 på den lodräta. Grafen består av raka delar mellan punkterna (0; 3), (4; 3), (4; 1) och (10; 1).
 fy1 3.169 d86c6ee457 | Diagram med t (s) från 0 till 12 på den vågräta axeln och v (m/s) från 0 till 48 på den lodräta. Graf A är en rät linje från (0; 20) till (12; 20). Graf B är en rät linje från (0; 0) till (12; 48).
 fy1 4.4 880fcf58be | Kitesurfare på en bräda. Draken drar med 500 N snett uppåt åt höger, 35° över vattenytan. Vattnet bromsar med 220 N åt vänster.
-fy1 4.12 8a31524f0d | Trampa som pekar snett uppåt åt vänster från axeln, 60° mot vågrät riktning. Trampan är 0,17 m lång. Kraften 320 N pekar rakt nedåt från trampans ände. Hävarmen l är det vågräta avståndet från axeln till kraftens linje.
+fy1 4.12 8a31524f0d | Trampa som pekar snett uppåt åt vänster från axeln, 60° mot vågrät riktning. Trampan är 0,17 m lång. Kraften 320 N pekar rakt nedåt från trampans ände. Momentarmen l är det vågräta avståndet från axeln till kraftens linje.
 fy1 4.14 7eb6d83ba9 | Stång som hänger i en tråd. En figur på 30 g hänger 12 cm till vänster om tråden. En figur med okänd massa hänger 28 cm till höger.
 fy1 4.15 3eeec047db | Kran med vågrät balk. Motvikten hänger 5,0 m till vänster om tornet. Lasten hänger på högra sidan och kan flyttas mellan 8,0 och 20 m från tornet.
 fy1 4.15 2a2a5c7e71 | Diagram med Lastens avstånd r (m) från 8 till 20 på den vågräta axeln och Jämviktsmassa (kg) från 500 till 2500 på den lodräta. Grafen är en kurva ungefär genom (8; 2188), (10; 1750), (12; 1458), (14; 1250), (16; 1094), (18; 972) och (20; 875).

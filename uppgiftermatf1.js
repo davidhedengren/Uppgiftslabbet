@@ -23948,7 +23948,7 @@ window.BANKMATF1 = [
     "typ": "numerisk lösning av logaritmisk ekvation",
     "poang": "2/0/0",
     "t": "<p>Lös \\(x+\\ln x=6\\) numeriskt för \\(x>0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ange definitionsmängden och välj grafer</p><p>Logaritmen kräver x &gt; 0. Skriv in följande i GeoGebra och använd skärningsverktyget:</p><div class=\"facit-matte\">\\[f(x)=x+\\ln x,\\qquad g(x)=6\\]</div></li><li><p class=\"facit-rubrik\">Läs av lösningen och kontrollera den</p><div class=\"facit-matte\">\\[x\\approx4{,}496664173\\ldots\\]</div><div class=\"facit-matte\">\\[f(4{,}496664173)\\approx6\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att det inte finns fler lösningar</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=1+\\frac1x\\gt0\\quad(x\\gt0)\\]</div><p>Funktionen är strängt växande i hela definitionsmängden och kan därför skära den vågräta linjen högst en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx4{,}49666\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ange definitionsmängden och välj grafer</p><p>Logaritmen kräver \\(x\\gt0\\). Skriv in följande i GeoGebra och använd skärningsverktyget:</p><div class=\"facit-matte\">\\[f(x)=x+\\ln x,\\qquad g(x)=6\\]</div></li><li><p class=\"facit-rubrik\">Läs av lösningen och kontrollera den</p><div class=\"facit-matte\">\\[x\\approx4{,}496664173\\ldots\\]</div><div class=\"facit-matte\">\\[f(4{,}496664173)\\approx6\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att det inte finns fler lösningar</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=1+\\frac1x\\gt0\\quad(x\\gt0)\\]</div><p>Funktionen är strängt växande i hela definitionsmängden och kan därför skära den vågräta linjen högst en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx4{,}49666\\).</p></div>",
     "id": "3.227",
     "miniräknare": true,
     "geogebra": true,
@@ -24006,7 +24006,7 @@ window.BANKMATF1 = [
     "typ": "granska CAS-antagande",
     "poang": "0/2/0",
     "t": "<p>Ett CAS ger lösningarna \\(x=\\pm2\\) till ekvationen \\(\\sqrt{x^2}=2\\). Hugo påstår därför att \\(\\sqrt{x^2}=x\\) för alla reella \\(x\\). Förklara felet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skilj en kvadratrot från lösningarna till en ekvation</p><p>Symbolen \\(\\sqrt{\\phantom{x}}\\) anger den icke-negativa kvadratroten. Därför gäller</p><div class=\"facit-matte\">\\[\\sqrt{x^2}=|x|\\]</div></li><li><p class=\"facit-rubrik\">Visa ett motexempel till Hugos påstående</p><div class=\"facit-matte\">\\[\\sqrt{(-2)^2}=\\sqrt4=2\\ne-2\\]</div><p>Påståendet \\(\\sqrt{x^2}=x\\) stämmer alltså inte för negativa \\(x\\).</p></li><li><p class=\"facit-rubrik\">Förklara varför CAS ändå ger två lösningar</p><div class=\"facit-matte\">\\[|x|=2\\]</div><div class=\"facit-matte\">\\[x=-2\\quad\\text{eller}\\quad x=2\\]</div><p>Båda x-värdena ger kvadratroten 2. CAS-resultatet innebär inte att kvadratroten själv kan vara −2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hugo blandar ihop \\(\\sqrt{x^2}=|x|\\) med \\(\\sqrt{x^2}=x\\). Det senare gäller bara för \\(x\\ge0\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skilj en kvadratrot från lösningarna till en ekvation</p><p>Symbolen \\(\\sqrt{\\phantom{x}}\\) anger den icke-negativa kvadratroten. Därför gäller</p><div class=\"facit-matte\">\\[\\sqrt{x^2}=|x|\\]</div></li><li><p class=\"facit-rubrik\">Visa ett motexempel till Hugos påstående</p><div class=\"facit-matte\">\\[\\sqrt{(-2)^2}=\\sqrt4=2\\ne-2\\]</div><p>Påståendet \\(\\sqrt{x^2}=x\\) stämmer alltså inte för negativa \\(x\\).</p></li><li><p class=\"facit-rubrik\">Förklara varför CAS ändå ger två lösningar</p><div class=\"facit-matte\">\\[|x|=2\\]</div><div class=\"facit-matte\">\\[x=-2\\quad\\text{eller}\\quad x=2\\]</div><p>Båda \\(x\\)-värdena ger kvadratroten 2. CAS-resultatet innebär inte att kvadratroten själv kan vara −2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hugo blandar ihop \\(\\sqrt{x^2}=|x|\\) med \\(\\sqrt{x^2}=x\\). Det senare gäller bara för \\(x\\ge0\\).</p></div>",
     "id": "3.54",
     "miniräknare": true,
     "geogebra": false,
@@ -24019,7 +24019,7 @@ window.BANKMATF1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Pröva elevens påstående med ett negativt tal. Kan en kvadratrot bli negativ?</p>",
+    "ledtrad": "<p>Pröva Hugos påstående med ett negativt tal. Kan en kvadratrot bli negativ?</p>",
     "traningsniva": 3,
     "spel": false,
     "omrTidigare": [

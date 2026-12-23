@@ -3,7 +3,7 @@ const{test}=require('node:test'),assert=require('node:assert/strict'),fs=require
 const root=path.join(__dirname,'..'),ctx={window:{}};for(const f of['uppgifter.js','uppgifter2.js'])vm.runInNewContext(fs.readFileSync(path.join(root,f),'utf8'),ctx);
 const q=(bank,id)=>ctx.window[bank].find(q=>q.id===id),fy=id=>q('BANK2',id),near=(x,y,tol=1e-9)=>assert.ok(Math.abs(x-y)<tol*Math.max(1,Math.abs(y)),`${x} != ${y}`);
 test('Fiskens avstånd utgår från ögats lodlinje och innehåller båda sträckorna',()=>{
- const t=fy('4.403'),angle=Math.asin(Math.sin(Math.PI/4)/1.33);near(t.rättSvar,.52+.65*Math.tan(angle));assert.match(t.t,/lodlinjen genom dina ögon/);assert.match(t.t,/markerat x/);assert.match(t.t,/Vattenyta/);assert.match(t.s,/x=x_l\+x_v/);assert.doesNotMatch(t.t,/vattenkant/);
+ const t=fy('4.403'),angle=Math.asin(Math.sin(Math.PI/4)/1.33);near(t.rättSvar,.52+.65*Math.tan(angle));assert.match(t.t,/lodlinjen genom dina ögon/);assert.match(t.t,/markerat \\\(x\\\)/);assert.match(t.t,/Vattenyta/);assert.match(t.s,/x=x_l\+x_v/);assert.doesNotMatch(t.t,/vattenkant/);
 });
 test('Nickeltrådens nettostrålning använder den givna omgivningstemperaturen',()=>{
  const t=fy('4.456'),area=Math.PI*.000445*.955,T=t.rättSvar+273.15;assert.match(t.t,/20 °C/);near(5.67e-8*area*(T**4-293.15**4),56.5*12);assert.match(t.s,/T_0=20/);near(t.rättSvar,1457.1556835628662);assert.match(fy('4.454').t,/Bortse från inkommande strålning/);

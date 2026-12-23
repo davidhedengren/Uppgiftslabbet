@@ -99,7 +99,7 @@ DELAR = {
                           {'2.699': ('b', 'Svara i procent. Avrunda till två värdesiffror.')}],
     'uppgiftermato1.js': [{'2.25': ('a', 'Svara med f, a och h.')}],
     'uppgiftermato2.js': [{'1.487': ('b', 'Svara exakt.'), '2.282': (['negativ', 'positiv'], 'Avrunda till tre decimaler.'),
-                           '2.109': ('abcd', 'Skriv den vågräta asymptotens y-värde.')}],
+                           '2.109': ('abcd', 'Skriv den vågräta asymptotens \\\\(y\\\\)-värde.')}],
 }
 TOL = {
     'uppgifter.js': {'2.11': [6e7, 0.24, 0.02], '2.255': 0, '2.222': 0.005},
