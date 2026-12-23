@@ -5823,7 +5823,7 @@
 ? Vad betyder arean under grafen? Vilken funktion har derivatan \(12-0{,}5t\)?
 
 ## 3.594
-? Hur långt kör cyklisten på 6 sekunder? Var var cyklisten från början?
+? Hur långt kör cyklisten på 6 sekunder? Vilket läge hade cyklisten från början?
 
 ## 3.595
 ? Vilken funktion har derivatan \(2t+25\)? Vilken är den undre gränsen?

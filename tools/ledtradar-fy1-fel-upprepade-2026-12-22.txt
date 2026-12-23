@@ -409,7 +409,7 @@
 
 ## 8.124
 ?b Hur stort motstånd möter strömmen på hela vägen genom kretsen?
-?c Vilken lag kopplar ihop 9,0 V, 300 Ω och strömmen?
+?c Hur många volt behövs för strömmen 1 A genom 300 Ω?
 
 ## 8.125
 ?a Finns det mer än en väg för strömmen? Vad betyder det för resistansen?

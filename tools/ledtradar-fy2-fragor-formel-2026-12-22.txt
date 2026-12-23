@@ -234,7 +234,7 @@
 ## 2.490
 ? Vad motsvarar pendelns längd här? Hur blir du av med rottecknet i sambandet för perioden?
 ## 2.493
-? Vilket samband finns mellan pendelns period och längd? Vilken storhet är okänd?
+? Hur ändras perioden om pendeln blir fyra gånger så lång? Hur blir du av med rottecknet?
 ## 2.496
 ? Vilket samband för pendeln innehåller tyngdaccelerationen? Ska svaret bli större eller mindre än på jorden?
 ## 4.480
@@ -294,7 +294,7 @@
 ## 6.349
 ? Hur stor är elektronens viloenergi i MeV? Hur många gånger viloenergin är den totala energin?
 ## 3.462
-? Vilket samband gäller för kraften på en ledare i ett magnetfält? Vilken storhet är okänd?
+? Hur stor kraft verkar på varje meter av ledaren? Hur stor del av den ger varje ampere?
 ## 3.463
 ? Vilken storhet i sambandet för kraften är okänd? Vilken enhet ska längden ha?
 ## 3.475
@@ -451,7 +451,7 @@
 ## 3.646
 ? Hur stor är drosselns reaktans vid 50 Hz? Vilken roll spelar reaktansen när du räknar ut strömmen?
 ## 3.647
-? Hur hör spolens reaktans ihop med frekvensen? Vilken storhet är okänd?
+? Hur hör spolens reaktans ihop med frekvensen? Vad är induktansen i henry?
 ## 3.649
 ? Hur hör spänning, ström och reaktans ihop? I vilken enhet ska strömmen stå?
 ## 3.655

@@ -6054,7 +6054,7 @@
 ## 5.535
 ?a Var hamnar arbetet när fjädern dras ut? Vad är 0,380 i kvadrat?
 ?b Hur mycket energi har fjädern vid 10 cm? Hur mycket har den vid 30 cm?
-?c Hur många meter är 2,37 cm? Vilken storhet är okänd i formeln för fjäderenergi?
+?c Hur många meter är 2,37 cm? Hur beror fjäderenergin på hoptryckningen?
 
 ## 5.619
 ? Vilket tecken har kraften i figuren? Hur stor är arean mellan grafen och axeln?

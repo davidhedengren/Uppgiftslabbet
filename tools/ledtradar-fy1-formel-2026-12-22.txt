@@ -40,7 +40,7 @@
 ?,a Hur stor effekt ger laddaren? Hur länge gör den det?
 ?b Vad är 4 000 mAh i Ah? Hur hör laddning och spänning ihop med energi?
 ## 8.38
-? Vilken lag gäller i båda fallen? Vilken storhet saknas i vart och ett?
+? Vad säger resistansen 400 Ω om hur många volt som behövs för varje ampere?
 ?a Spänningen och resistansen är kända. Vilken lag ger strömmen?
 ?b Hur många volt ska det gå på varje ampere?
 ## 8.192
@@ -80,7 +80,7 @@
 ## 8.66
 ?,a Hur stort blir spänningsfallet inne i batteriet? Vilken spänning ligger då över den yttre resistorn?
 ## 8.75
-?,a Vilken storhet saknas i Ohms lag?
+?,a Hur många volt behövs för strömmen 1 A genom resistorn? Vad beror effekten på?
 ## 8.76
 ?,a Hur många ohm är 100 kΩ? Vilken lag ger strömmen i vart och ett av fallen?
 ## 8.80

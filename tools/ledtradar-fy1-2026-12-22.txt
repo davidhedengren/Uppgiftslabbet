@@ -96,7 +96,7 @@
 ? Hur stor är tyngdaccelerationen? Hur beror fallsträckan på tiden?
 ?a Hur stor är tyngdaccelerationen på månen? Hur beror fallsträckan på tiden?
 ?b Hur stor är tyngdaccelerationen på månen? Hur hör farten ihop med höjden?
-?c Hur beror fallsträckan på tiden? Vilken storhet är okänd?
+?c Hur beror fallsträckan på tiden? Hur långt hade stenen fallit om accelerationen var 1 m/s²?
 ## 3.394
 ? Hur beror fallsträckan på tiden? Hur beror farten på tiden?
 ?a Hur beror fallsträckan på tiden?
@@ -139,20 +139,20 @@
 ## 4.655
 ?a Tiden är inte känd. Vilket samband klarar sig utan den?
 ## 4.675
-?a Vilken lag kopplar ihop kraft, massa och acceleration?
-?b Vilken lag kopplar ihop kraft, massa och acceleration?
+?a Hur många newton behövs per kilogram för accelerationen 20,5 m/s²?
+?b Hur många newton behövs per kilogram för accelerationen 20,5 m/s²?
 ## 4.676
 ?a Hur stor acceleration ger kraften varje kilogram av föremålet?
 ?c Hur skriver du kraften i grundpotensform? Vad ska den delas med?
 ## 4.677
-?a Hur många newton är 34,0 kN? Vilken storhet är okänd?
-?b Vilken lag kopplar ihop kraft, massa och acceleration? Vilken storhet är okänd?
-?d Vilken lag kopplar ihop kraft, massa och acceleration? Vilken storhet är okänd?
+?a Hur många newton är 34,0 kN? Hur stor kraft krävs för att ge 1 kg den accelerationen?
+?b Hur stor kraft krävs för att ge 1 kg den accelerationen?
+?d Hur stor kraft krävs för att ge 1 kg den accelerationen?
 ## 4.678
-?a Vilken lag kopplar ihop kraft, massa och acceleration?
+?a Hur många newton blir det på varje kilogram av Pelle?
 ?b Vilken acceleration har Pelle? Vilken fart hade han från början?
 ## 4.679
-?a Vilken lag kopplar ihop kraft, massa och acceleration?
+?a Hur stor massa ska kraften 32 N accelerera?
 ?b Vilken acceleration har cyklisten? Vilken fart hade cyklisten från början?
 ## 4.680
 ?a Vilken kraft bromsar slalomåkaren? Hur hör den ihop med accelerationen?
@@ -245,7 +245,7 @@
 ## 4.727
 ? Vad är farten i m/s? Vilken acceleration har planet och piloten?
 ## 4.729
-?b Hur stor är retardationen? Vilken storhet är okänd när kraften är given?
+?b Hur stor är retardationen? Hur stor kraft behövs för varje kilogram?
 ## 4.732
 ?a Hur stor är retardationen? Vilket samband klarar sig utan tiden?
 ## 4.733
@@ -302,12 +302,12 @@
 ?c Vad är farten i m/s? Hur beror rörelseenergin på den?
 ## 5.504
 ? Hur beror rörelseenergin på massan och på farten? Vilken storhet är okänd?
-?a Vad är massan i kilogram? Vilken storhet är okänd i rörelseenergin?
-?b Vilken storhet är okänd i rörelseenergin?
+?a Vad är massan i kilogram? Får du först fram farten eller farten i kvadrat?
+?b Får du först fram farten eller farten i kvadrat?
 ?c Hur många gånger lättare är bilen? Vad betyder det för fartens kvadrat?
 ## 5.505
 ? Hur beror rörelseenergin på farten?
-?a Vilken storhet är okänd i rörelseenergin?
+?a Hur stor rörelseenergi har 1 kg vid farten 12,4 m/s?
 ?b Vad händer med fartens kvadrat när farten fördubblas?
 ?c Vad händer med fartens kvadrat när farten halveras?
 ## 5.507
@@ -434,7 +434,7 @@
 ?a Hur stor del av tyngdkraften verkar längs backen?
 ?c Vilka krafter längs backen ska vara lika stora vid konstant fart?
 ## 4.586
-?a Hur stor del av tyngdkraften verkar längs backen? Vilken storhet är okänd?
+?a Hur stor del av tyngdkraften verkar längs backen? Hur stor är den delen för ett kilogram?
 ## 4.589
 ? Vilka krafter verkar längs planet? Hur stor är normalkraften?
 ## 4.592
@@ -467,7 +467,7 @@
 ?a Hur beror gravitationskraften på massorna och på avståndet?
 ?b Vilka massor har protonen och elektronen?
 ## 4.737
-? Hur beror gravitationskraften på avståndet? Vilken storhet är okänd?
+? Hur beror gravitationskraften på avståndet? Får du först fram avståndet eller dess kvadrat?
 ## 4.742
 ? Vad är radien i meter? Hur beror tyngdaccelerationen på massan och på radien?
 ## 4.743
@@ -476,7 +476,7 @@
 ?a Hur beror gravitationskraften på massorna?
 ?b Hur beror gravitationskraften på avståndet?
 ## 4.749
-?b Hur beror fallsträckan på tiden? Vilken storhet är okänd?
+?b Hur beror fallsträckan på tiden? Får du först fram tiden eller tiden i kvadrat?
 ?c Hur stor är tyngdaccelerationen på asteroiden? Hur beror fallsträckan på tiden?
 ## 4.751
 ? Hur ändras tyngden när massan ändras? Hur ändras den när radien ändras?
@@ -488,7 +488,7 @@
 ## 4.752
 ? Hur stor är tyngdaccelerationen på Mars? Vad är lika för de två hoppen?
 ## 4.518
-? Hur stor är normalkraften på ett horisontellt underlag? Vilken storhet är okänd?
+? Hur stor är normalkraften på ett horisontellt underlag? Hur stor del av den är 3,21 N?
 ## 4.519
 ? Hur stor är friktionskraften när farten är konstant? Hur beror den på normalkraften?
 ?b Hur ändras normalkraften när massan fördubblas?
@@ -501,7 +501,7 @@
 ## 4.526
 ?a Hur stor är friktionskraften när farten är konstant? Hur stor är normalkraften?
 ?b Hur stor är normalkraften? Hur stor ska dragkraften vara när farten är konstant?
-?c Hur stor är friktionskraften när farten är konstant? Vilken storhet är okänd?
+?c Hur stor är friktionskraften när farten är konstant? Hur stor del av normalkraften är den?
 ## 4.530
 ?b Hur stor är friktionskraften jämfört med normalkraften?
 ## 4.532
@@ -520,7 +520,7 @@
 ## 5.368
 ? Hur hör impulsen ihop med kraften och tiden?
 ?a Hur hör impulsen ihop med kraften och tiden?
-?b Hur hör impulsen ihop med kraften och tiden? Vilken storhet är okänd?
+?b Hur stor impuls ger motorn varje sekund?
 ## 5.370
 ? Hur stor impuls får bilen? Vad blir den till?
 ## 5.371
@@ -540,7 +540,7 @@
 ? Hur beror lägesenergin på massan och på höjden?
 ?a Hur beror lägesenergin på massan och på höjden?
 ?b Hur stor massa har faten tillsammans?
-?c Vad är lägesenergin i joule? Vilken storhet är okänd?
+?c Vad är lägesenergin i joule? Hur stor är den för varje kilogram på höjden 2,45 m?
 ?d Hur många meter högre upp kommer cyklisten?
 ## 5.498
 ? Hur många joule är en kalori? Hur beror lyftarbetet på höjden?
@@ -589,7 +589,7 @@
 ## 3.700
 ? Är den horisontella komposanten motstående eller närliggande till vinkeln?
 ## 7.144
-? Hur hör energin ihop med massan och temperaturökningen? Vilken storhet är okänd?
+? Hur många joule behövs för att värma 20 g kvicksilver en grad?
 ## 5.447
 ?b Hur många sekunder är 100 ms? Hur hör impulsen ihop med kraften?
 ## 6.713
