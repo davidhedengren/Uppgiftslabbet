@@ -16,7 +16,7 @@ const py = fs.readFileSync(path.join(rot, 'tools', 'ai_egna_ledtradar.py'), 'utf
 const tabell = [...py.matchAll(/^'(\d\.\d+[a-z])': '(.*)',$/gm)].map((m) => [m[1], m[2]]);
 
 // Områden där varje delkort har en egen ledtråd.
-const KLARA = ['astar_varden'];
+const KLARA = ['astar_varden', 'alfa_beta', 'minimax'];
 
 test('tabellens ledtrådar står i delkorten', () => {
   assert.ok(tabell.length >= 265);

@@ -31,6 +31,14 @@ Kontroller i varje runda:
 musen och lastkajen, står med där det hjälper. Inget delkort i området delar längre ledtråd. I hela AI-banken delar
 fortfarande 528 delkort ledtråd.
 
+## Runda 2: `alfa_beta` och `minimax` (2026-12-23)
+
+142 delkort i 63 uppgifter: 87 i alfa–beta och 55 i minimax. Träden lästes ur figurerna, och rotvärden och beskärningar räknades om
+och jämfördes med `rättSvar`. Ledtrådarna säger vilka noder som är MAX och MIN, i vilken ordning värdena bestäms och var
+eleven ska jämföra α och β (”Efter A vet roten vad den minst får. Kan B efter L3 bli bättre för roten än A?”). De anger inga
+beskurna löv eller värden som är svaret. I uppgifter med sammanhang (schackdatorn, kortspelet, robotarna) står vem som väljer.
+Den breda figuren i 3.05 (16 löv, rullbar på mobil) fanns redan före rundan.
+
 ## Läge
 
-Nästa: `alfa_beta` och `dfs`.
+Nästa: `dfs`, `bfs` och `agenter_miljoer`.
