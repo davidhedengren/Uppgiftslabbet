@@ -297,8 +297,8 @@ FEL = {
         'Rutan D6': 'Roboten börjar i B1. D6 är målet, men det är bara A1 och C1 som har upptäckts efter första uttaget.',
     },
     '2.97b': {
-        'Rutan B1': 'B1 ligger en rad längre från stationen. Det kostar lika mycket att gå till C2, som ligger närmare stationen.',
-        'Rutan C6': 'Stationen är i C6. Från C1 kommer roboten bara ett steg i taget, så C6 ligger ännu inte i listan.',
+        'Rutan B1': 'B1 ligger en rad längre från klubbhuset. Det kostar lika mycket att gå till C2, som ligger närmare klubbhuset.',
+        'Rutan C6': 'Klubbhuset är i C6. Från C1 kommer golfbilen bara ett steg i taget, så C6 ligger ännu inte i listan.',
     },
     '2.98b': {
         'Rutan B1': 'Via B1 tillkommer ett steg tillbaka till rad C. Då blir f(B1) = 7.',
@@ -306,8 +306,8 @@ FEL = {
         'Rutan C6': 'Drönaren kan se målets position utan att ha upptäckt en väg dit. Hittills har bara B1, C2 och D1 lagts in.',
     },
     '2.99b': {
-        'Rutan D1': 'D1 ligger på rad D medan skatten finns på rad A. Steget nedåt ökar därför radskillnaden.',
-        'Rutan A6': 'A6 anger var skatten finns. Det första valet görs mellan C2 och D1 som båda gränsar till C1.',
+        'Rutan D1': 'D1 ligger på rad D medan kristallen finns på rad A. Steget nedåt ökar därför radskillnaden.',
+        'Rutan A6': 'A6 anger var kristallen finns. Det första valet görs mellan C2 och D1 som båda gränsar till C1.',
     },
     '3.36c': {
         'Noden A': 'När A undersöks finns ännu inget tidigare drag vid roten att jämföra med. Alla löv under A behöver därför läsas.',

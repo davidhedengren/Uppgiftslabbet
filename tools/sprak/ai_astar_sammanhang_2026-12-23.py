@@ -29,7 +29,8 @@ NY = {
               'En ambulans ska fram till sjukhusets entré. Vägen söks med A*.',
               [('Parkeringsplatsen', 'Entrén'), ('parkeringsplatsen', 'entrén')]),
     '2.153': ('En spelfigur letar efter en skattkista. Vägen söks med A*.',
-              'En dykare letar efter ett skeppsvrak. Vägen söks med A*.', [('Skattkistan', 'Vraket'), ('skattkistan', 'vraket')]),
+              'En geolog letar efter en sällsynt sten i ett stenbrott. Vägen söks med A*.',
+              [('Skattkistan', 'Stenen'), ('skattkistan', 'stenen')]),
     '2.154': ('En servitörsrobot kör till ett bord. Vägen söks med A*.',
               'En leveransrobot kör en pizza till en ytterdörr. Vägen söks med A*.',
               [('Servitörsroboten', 'Leveransroboten'), ('bordet', 'dörren')]),
@@ -73,6 +74,77 @@ NY = {
     '2.172': ('En hund springer genom en hinderbana. Vägen söks med A*.',
               'En räv smyger genom en trädgård till ett hönshus. Vägen söks med A*.', [('Hunden', 'Räven')]),
 }
+# Omgång 7: samma sak för labyrinter som delade första mening med en BFS- eller DFS-uppgift (1.83–1.90, 1.108) eller
+# med en annan A*-uppgift (girig bäst först 2.173–2.188). Bara den första meningen byts; resten av inledningen står kvar.
+NY.update({
+    '1.87': ('En räddningsrobot letar efter överlevande i ett rasat hus.',
+             'En sökrobot letar efter en borttappad mobil i en stor kontorsbyggnad.', []),
+    '2.92': ('En mus letar efter osten i en labyrint.', 'En hamster letar efter ett solrosfrö i en labyrint av rör.',
+             [('Musen', 'Hamstern'), ('musens', 'hamsterns'), ('Osten', 'Fröet'), ('osten', 'fröet')]),
+    '2.93': ('En leveransrobot ska hitta fram till en hylla i ett lager.',
+             'En robot på ett apotek ska hämta en förpackning på en hylla.', []),
+    # 2.94: ”figuren” med liten bokstav är bilden och står kvar.
+    '2.94': ('En figur i ett datorspel ska ta sig till utgången.', 'I ett plattformsspel ska en hjälte ta sig till en portal.',
+             [('Figuren', 'Hjälten'), ('Utgången', 'Portalen'), ('utgången', 'portalen')]),
+    '2.95': ('En räddningsrobot söker igenom ett rasat hus.', 'En robot letar efter en gasläcka i en fabrik.', []),
+    '2.97': ('En gräsklipparrobot ska tillbaka till sin station.', 'En självkörande golfbil ska tillbaka till klubbhuset.',
+             [('Gräsklipparen', 'Golfbilen'), ('roboten', 'golfbilen'), ('Stationen', 'Klubbhuset'),
+              ('stationen', 'klubbhuset')]),
+    '2.98': ('En drönare flyger mellan hyllorna i ett lager.', 'En drönare inspekterar solpaneler på ett stort tak.', []),
+    '2.99': ('En spelfigur letar efter en skattkista.', 'I ett mobilspel ska en robot nå en energikristall.',
+             [('skattkistan', 'kristallen'), ('skatten', 'kristallen')]),
+    '2.100': ('En leveransrobot ska hitta fram till en hylla i ett lager.',
+              'En snöskoter ska över ett fält där djup snö drar mer bränsle.', []),
+    '2.101': ('En figur i ett datorspel ska ta sig till utgången.',
+              'I ett strategispel flyttas en armé över en karta där skog och träsk tar längre tid.', []),
+    '2.102': ('En räddningsrobot söker igenom ett rasat hus.',
+              'En rullstolsanvändare väljer väg genom en stadsdel där backar och kullersten är jobbiga.', []),
+    '2.103': ('En gräsklipparrobot ska tillbaka till sin station.',
+              'En robot på en byggarbetsplats ska tillbaka till förrådet.', []),
+    '2.112': ('En robotdammsugare letar efter sin laddstation.',
+              'En självkörande elbil letar efter en ledig laddstation i ett parkeringshus.', []),
+    '2.113': ('En drönare flyger mellan hyllorna i ett lager.',
+              'En kajakpaddlare väljer väg mellan öar, där strömt vatten kräver mer kraft.', []),
+    '2.114': ('En spelfigur letar efter en skattkista.', 'En budbil kör genom en stad där vissa gator har kö.', []),
+    '2.115': ('En robotdammsugare letar efter sin laddstation.',
+              'En terrängcyklist väljer väg genom en skog med lera och stenar.', []),
+    '2.116': ('En mus letar efter osten i en labyrint.',
+              'En orienterare väljer väg genom en skog där tät granskog tar längre tid.', []),
+    '2.123': ('En lagerrobot ska hämta en låda.', 'En robot på ett kafé ska hämta en kaffekopp.',
+              [('Lådan', 'Koppen'), ('lådan', 'koppen')]),
+    '2.126': ('En spelfigur letar efter en skattkista.', 'En arkeolog letar efter en gammal grav på en utgrävningsplats.',
+              [('Skattkistan', 'Graven'), ('skattkistan', 'graven')]),
+    '2.173': ('En robotbil letar efter en parkeringsplats.', 'En självkörande buss kör till sin hållplats.',
+              [('Parkeringsplatsen', 'Hållplatsen'), ('parkeringsplatsen', 'hållplatsen'), ('bilen', 'bussen')]),
+    '2.174': ('En drönare flyger till lagrets utgång.', 'En drönare ska landa på ett sjukhustak.',
+              [('utgången', 'landningsplatsen')]),
+    '2.175': ('En brandrobot kör genom en rökfylld byggnad.', 'En robot letar efter läckor i ett stort vattenrör.',
+              [('Brandroboten', 'Roboten')]),
+    '2.176': ('En gräsklipparrobot kör till ett hörn av gräsmattan.', 'En skurmaskin kör till ett hörn av en idrottshall.', []),
+    '2.177': ('En tävlingsrobot kör mot mållinjen.', 'En självkörande gokart kör mot mållinjen på en bana med hinder.',
+              [('Tävlingsroboten', 'Gokarten')]),
+    '2.178': ('En mus letar efter en ostbit.', 'En myra letar efter en sockerbit på ett köksgolv.',
+              [('Musen', 'Myran'), ('Osten', 'Sockerbiten'), ('osten', 'sockerbiten')]),
+    '2.179': ('En truck flyttar en pall till lastkajen.', 'En robot på ett bageri kör en plåt bullar till ugnen.',
+              [('Trucken', 'Roboten'), ('Lastkajen', 'Ugnen'), ('lastkajen', 'ugnen')]),
+    '2.180': ('En lagerrobot ska hämta en låda.', 'En kranbil ska hämta en container i en hamn.', [('lådan', 'containern')]),
+    '2.181': ('En räddningsrobot letar efter en instängd person.', 'En räddningsdrönare letar efter en skadad skidåkare på ett fjäll.',
+              [('Räddningsroboten', 'Drönaren'), ('Personen', 'Skidåkaren'), ('personen', 'skidåkaren')]),
+    '2.182': ('En robot ska vattna en planta i ett växthus.', 'En robot ska plocka jordgubbar på en åker.',
+              [('plantan', 'jordgubbarna')]),
+    '2.183': ('En sjukhusrobot kör mediciner till en avdelning.', 'En robot på ett äldreboende kör ut posten till ett rum.',
+              [('Sjukhusroboten', 'Roboten'), ('avdelningen', 'rummet')]),
+    '2.184': ('En bagagevagn kör till ett flygplan.', 'En robot på en tågstation kör bagage till ett tåg.',
+              [('flygplanet', 'tåget')]),
+    '2.185': ('En spelfigur letar efter en skattkista.', 'En sjöräddningsbåt letar efter en kapsejsad segelbåt.',
+              [('Spelfiguren', 'Båten'), ('skattkistan', 'segelbåten')]),
+    '2.186': ('En servitörsrobot kör till ett bord.', 'En robot i en sporthall kör ut bollar till en plan.',
+              [('bordet', 'planen')]),
+    '2.187': ('En robotdammsugare ska städa hallen.', 'En poolrobot rengör botten av en simbassäng.',
+              [('Dammsugaren', 'Poolroboten')]),
+    '2.188': ('En hund springer genom en hinderbana.', 'En kanin letar efter en morot i en kaninhage.',
+              [('hunden', 'kaninen')]),
+})
 FALT = ('t', 'spelIntro', 'fraga', 's', 'ledtrad', 'kgInstruktion')
 
 
@@ -117,7 +189,7 @@ def main():
             for m in dict.fromkeys(visa):
                 print(id_, '|', m)
     ut = src[:i] + json.dumps(bank, ensure_ascii=False, indent=2) + src[j:]
-    print(f'{len(NY)} uppgifter. Ändrad: {ut != src}')
+    print(f'{len(NY)} labyrinter. Ändrad: {ut != src}')
     if '--skriv' in sys.argv and ut != src:
         open(BANK, 'w', encoding='utf-8', newline='').write(ut)
 

@@ -92,6 +92,23 @@ i kapitlet håller sig under 240 tecken (`ai-speltrad-kortare-2026-12-01`).
 - 0.64 ”om h aldrig överskattar” är ”om h(n) aldrig överskattar” i fråga, facit och ledtråd.
 - Lämnat: hinkproblemen 0.45–0.48 har samma regeltext. Reglerna måste stå i varje uppgift, och hinkstorlekarna skiljer sig.
 
+## Omgång 7: fler kopierade labyrintsammanhang, sannolikhet till klass (klar)
+
+- 35 labyrinter till delade första mening med en BFS- eller DFS-uppgift (1.83–1.90, 1.108) eller med en annan
+  A*-uppgift (girig bäst först 2.173–2.188). De har fått egna sammanhang i samma skript som omgång 6
+  (`tools/sprak/ai_astar_sammanhang_2026-12-23.py`, nu 61 labyrinter). 1.87 och 2.153, som omgång 5 och 6 gjorde för
+  lika 1.108 och 1.103, har bytts igen. Ord i ledtrådar (`ai_egna_ledtradar.py`) och alternativkommentarer
+  (`ai_kvalitetslyft.py`, 2.97b och 2.99b) följer med. Ingen första mening delas längre mellan två labyrinter.
+- Logistisk regression 4.132–4.139 och 4.142–4.149 var byggda på två mallar (”Modellen väljer klass 1 om …”,
+  ”Sannolikheter för 3 mejl i ordning: … Facit i samma ordning: …”). Varje uppgift har nu en egen avsändare. Klasserna
+  har namn som i lärarens presentation (”spam” (1), annars ”inte spam” (0)), och jämförelsen står i en tabell med en rad
+  per mejl eller bild. Facit och ledtrådar är omskrivna, svaren är oförändrade. ”Svara med 1 eller 0.” och ”Svara i
+  procent.” står i `kgInstruktion`. Tabellens ”Nr” har `white-space:nowrap`, eftersom Kunskapsgymmet annars bryter ordet
+  på mobil. `tools/sprak/ai_sannolikhet_klass_2026-12-23.py`; `ai-scen-2026-12-23.test.js` läser tabellen.
+- Granskat utan ändring: agenter och miljöer (scenarierna återkommer med flit i jämförelseuppgifterna 0.27–0.37),
+  sökproblem, maskininlärningens grunder, klassificeringsmatris, regression, kNN och k-means, neurala nätverk och
+  beslutsträd (”bits” och ”facit” är lärarens ord från presentationen med apkorten).
+
 ## Lägestabell
 
 | Område | Läst | Åtgärdat | Kvar |
@@ -103,6 +120,9 @@ i kapitlet håller sig under 240 tecken (`ai-speltrad-kortare-2026-12-01`).
 | Kö och stack | papper, delkort | 1.77–1.82, 1.120 | – |
 | BFS och DFS | papper | 1.49, 1.87, 1.100–1.103, 1.133 | – |
 | Prioritetsköer | papper | 2.72, 2.82, 2.88–2.91 | – |
-| A* (värden och sökning) | inledningar | 26 kopierade sammanhang | läsa frågor, facit och alternativ |
+| A* (värden och sökning) | inledningar | 61 kopierade sammanhang (omgång 6–7) | – |
+| Viktade vägar | inledningar | 2.100–2.116 | – |
+| Maskininlärning | papper och facit | 4.132–4.149 | – |
+| Agenter och miljöer | papper | – (granskat) | – |
 | Sökproblem | papper | 0.64 | – |
 | Övriga områden | maskinell sökning | – | läsa papper, delkort, kommentarer och facit |
