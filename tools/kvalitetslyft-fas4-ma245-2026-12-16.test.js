@@ -10,9 +10,9 @@ const facit = {
   },
   "mato2": {
     "4.635": "\\(z^2-2z+2=0\\)",
-    "4.647": "Produkten är −6. De två faktorerna i ger tillsammans −1.",
-    "2.738": "\\(-41\\pi/36\\)",
-    "2.741": "\\(\\pi/6+\\pi t/12\\)",
+    "4.647": "Produkten är −6. De två faktorerna \\(i\\) ger tillsammans −1.",
+    "2.738": "\\(-\\dfrac{41\\pi}{36}\\)",
+    "2.741": "\\(\\dfrac{\\pi}{6}+\\dfrac{\\pi t}{12}\\)",
     "2.743": "Formeln kräver radianer. Bågen är en femtedel av omkretsen och är \\(8\\pi\\) cm."
   },
   "matf1": {

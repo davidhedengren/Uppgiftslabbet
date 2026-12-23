@@ -95523,7 +95523,7 @@ window.BANKMA1 = [
     "spel": true,
     "alternativ": [
       {
-        "txt": "Elevens lösning är korrekt.",
+        "txt": "Alex uträkning är rätt.",
         "ratt": false,
         "kommentar": "Sinus kräver hypotenusan, men 9 och 12 är båda kateter."
       },
@@ -95540,7 +95540,7 @@ window.BANKMA1 = [
       {
         "txt": "Använd \\(v=\\tan^{-1}\\left(\\dfrac{9}{12}\\right)\\), eftersom båda kända sidorna är kateter.",
         "ratt": true,
-        "kommentar": "De kända sidorna är båda kateter."
+        "kommentar": "Motstående katet delat med närliggande katet är tangens för vinkeln."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -175330,7 +175330,7 @@ window.BANKMA1 = [
       {
         "txt": "C",
         "ratt": false,
-        "kommentar": "C skär \\(y\\)-axeln \\(i-3\\)."
+        "kommentar": "C skär \\(y\\)-axeln i −3."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"

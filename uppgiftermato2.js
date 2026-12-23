@@ -103668,7 +103668,7 @@ window.BANKMATO2 = [
     {
       "txt": "\\((x-1)^2(x+2)\\)",
       "ratt": true,
-      "kommentar": "Dubbelrot i 1 och enkel rot \\(i-2\\)."
+      "kommentar": "Dubbelrot i 1 och enkel rot i −2."
     },
     {
       "txt": "\\((x+1)^2(x-2)\\)",
@@ -104713,7 +104713,7 @@ window.BANKMATO2 = [
       {
         "txt": "\\(y=-\\cos x\\)",
         "ratt": false,
-        "kommentar": "Den kurvan börjar \\(i-1\\)."
+        "kommentar": "Den kurvan börjar i −1."
       },
       {
         "txt": "\\(y=\\cos x\\)",
@@ -110286,7 +110286,7 @@ window.BANKMATO2 = [
       "kommentar": "Ekvationen \\(z^2=-4\\) har två lösningar, men huvudvärdet av roten är redan bestämt till \\(2i\\). Samma princip gäller för roten ur −9."
     },
     {
-      "txt": "Produkten är −6. De två faktorerna i ger tillsammans −1.",
+      "txt": "Produkten är −6. De två faktorerna \\(i\\) ger tillsammans −1.",
       "ratt": true,
       "kommentar": "Huvudvärdena är \\(2i\\) och \\(3i\\). Produkten blir \\(6i^2\\), och \\(i^2\\) är −1."
     },
@@ -110296,9 +110296,9 @@ window.BANKMATO2 = [
       "kommentar": "Regeln för att samla två kvadratrötter under ett rottecken ger fel tecken här eftersom båda talen under rottecknen är negativa."
     },
     {
-      "txt": "Produkten är \\(6i\\). Vid multiplikationen behålls bara ett i.",
+      "txt": "Produkten är \\(6i\\). Vid multiplikationen behålls bara ett \\(i\\).",
       "ratt": false,
-      "kommentar": "Varje rot bidrar med en faktor i. När rötterna multipliceras måste båda faktorerna vara med."
+      "kommentar": "Varje rot bidrar med en faktor \\(i\\). När rötterna multipliceras måste båda faktorerna vara med."
     }
   ],
   "visaAlternativ": true

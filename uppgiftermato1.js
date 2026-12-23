@@ -7896,7 +7896,7 @@ window.BANKMATO1 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Markera vad som är givet och vad som ska bestämmas. Vilket känt samband eller vilken regel passar direkt?</p>",
+    "ledtrad": "<p>Skriv \\(f(x)=ax^2+bx+c\\). Vad händer med \\(b\\)-termen i summan \\(f(-1)+f(1)\\)?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
@@ -8746,7 +8746,7 @@ window.BANKMATO1 = [
       "begrepp"
     ],
     "svarFormat": "uttryck",
-    "ledtrad": "<p>Markera vad som är givet och vad som ska bestämmas. Vilket känt samband eller vilken regel passar direkt?</p>",
+    "ledtrad": "<p>Skriv \\(f(x)=ax^2+bx+c\\). Vilka termer försvinner i \\(f(-2)+f(2)\\), och vilka i \\(f(1)-f(-1)\\)?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
@@ -52046,7 +52046,7 @@ window.BANKMATO1 = [
     "poang": "1/0/0",
     "t": "<p>Bestäm</p><p>\\[\\int_0^2 \\sqrt{1+x^4}\\,dx.\\]</p>",
     "kgInstruktion": "Avrunda till tre decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela \\(1+x^4\\) under roten</p><p>Skriv Integral(sqrt(1+x^4), 0, 2).</p></li><li><p class=\"facit-rubrik\">Avrunda till tre decimaler</p><div class=\"facit-matte\">\\[\\int_0^2\\sqrt{1+x^4}\\,dx\\approx3{,}6535\\approx3{,}653\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,653</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela \\(1+x^4\\) under roten</p><p>Skriv Integral(sqrt(1+x^4), 0, 2).</p></li><li><p class=\"facit-rubrik\">Avrunda till tre decimaler</p><div class=\"facit-matte\">\\[\\int_0^2\\sqrt{1+x^4}\\,dx\\approx3{,}65348\\approx3{,}653\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,653</p></div>",
     "familj": "Integraler med digitalt verktyg",
     "geogebra": true,
     "miniräknare": true,
@@ -116535,7 +116535,7 @@ window.BANKMATO1 = [
       {
         "txt": "\\(f(3)\\) är större än 4 eftersom \\(f\\) växer på båda sidor om 2.",
         "ratt": true,
-        "kommentar": "<p>Rätt: \\(f\\) fortsätter att växa även förbi den vågräta tangenten.</p>"
+        "kommentar": "<p>Funktionen \\(f\\) fortsätter att växa även förbi den vågräta tangenten.</p>"
       },
       {
         "txt": "\\(f(3)=0\\) eftersom derivatan är noll.",
@@ -116659,7 +116659,7 @@ window.BANKMATO1 = [
       {
         "txt": "Temperaturen sjunker allt långsammare.",
         "ratt": true,
-        "kommentar": "<p>Rätt: temperaturen minskar, men minskningen per minut blir mindre.</p>"
+        "kommentar": "<p>Temperaturen minskar, men minskningen per minut blir mindre.</p>"
       },
       {
         "txt": "Temperaturen är konstant eftersom grafen är rät.",
@@ -116778,7 +116778,7 @@ window.BANKMATO1 = [
       {
         "txt": "Maximum nås vid \\(x=2\\), men dess höjd är okänd.",
         "ratt": true,
-        "kommentar": "<p>Rätt: teckenbytet bestämmer läget. Ett givet funktionsvärde behövs för höjden.</p>"
+        "kommentar": "<p>Teckenbytet hos derivatan bestämmer läget. Ett givet funktionsvärde behövs för höjden.</p>"
       },
       {
         "txt": "Största värdet är 0, eftersom \\(f^{\\prime}(2)=0\\).",
@@ -117153,7 +117153,7 @@ window.BANKMATO1 = [
   "typ": "ökningstakt för en befolkning",
   "t": "<p>Antalet invånare i en ort beskrivs av \\(P(t)=2\\,400\\cdot1{,}035^t\\), där \\(t\\) är antalet år efter 2020. Hur snabbt ökar antalet invånare år 2030?</p>",
   "kgInstruktion": "Avrunda till heltal.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(a^t\\) är \\(a^t\\ln a\\)</p><p>Ökningstakten är derivatan.</p><div class=\"facit-matte\">\\[P'(t)=2\\,400\\cdot1{,}035^t\\cdot\\ln1{,}035\\]</div></li><li><p class=\"facit-rubrik\">År 2030 motsvarar \\(t=10\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}P'(10) =2\\,400\\cdot1{,}035^{10}\\cdot\\ln1{,}035\\\\\\approx116{,}5\\end{gathered}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 116 invånare per år.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(a^t\\) är \\(a^t\\ln a\\)</p><p>Ökningstakten är derivatan.</p><div class=\"facit-matte\">\\[P'(t)=2\\,400\\cdot1{,}035^t\\cdot\\ln1{,}035\\]</div></li><li><p class=\"facit-rubrik\">År 2030 motsvarar \\(t=10\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}P'(10) =2\\,400\\cdot1{,}035^{10}\\cdot\\ln1{,}035\\\\\\approx116{,}46\\end{gathered}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 116 invånare per år.</p></div>",
   "familj": "Derivera a^x",
   "formaga": [
     "procedur"
@@ -140267,7 +140267,7 @@ window.BANKMATO1 = [
       {
         "txt": "\\(f(x)=x^3\\)",
         "ratt": false,
-        "kommentar": "Grafen är jämn. I origo är tangenten horisontell, \\(f^{\\prime}(0)=0\\)."
+        "kommentar": "Grafen böjer mjukt överallt. I origo är tangenten horisontell, \\(f^{\\prime}(0)=0\\)."
       }
     ],
     "självrättning": true,
@@ -162012,7 +162012,7 @@ window.BANKMATO1 = [
     "poang": "2/0/0",
     "t": "<p>Mängden av ett läkemedel i blodet är \\(M(t)=40e^{-0{,}25t}\\) mg, där \\(t\\) är tiden i timmar efter att det togs.</p><p>Hur lång tid tar det tills 10 mg är kvar?</p>",
     "kgInstruktion": "Svara med en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(M(t)=10\\) och dividera med 40</p><div class=\"facit-matte\">\\[40e^{-0{,}25t}=10\\quad\\Rightarrow\\quad e^{-0{,}25t}=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Ta \\(\\ln\\) av båda leden</p><div class=\"facit-matte\">\\[-0{,}25t=\\ln0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{\\ln0{,}25}{-0{,}25}\\approx5{,}55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar cirka 5,5 timmar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(M(t)=10\\) och dividera med 40</p><div class=\"facit-matte\">\\[40e^{-0{,}25t}=10\\quad\\Rightarrow\\quad e^{-0{,}25t}=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Ta \\(\\ln\\) av båda leden</p><div class=\"facit-matte\">\\[-0{,}25t=\\ln0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{\\ln0{,}25}{-0{,}25}\\approx5{,}545\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar cirka 5,5 timmar.</p></div>",
     "familj": "Naturliga logaritmer och ekvationer",
     "formaga": [
       "procedur",
@@ -168838,7 +168838,7 @@ window.BANKMATO1 = [
     "poang": "1/1/0",
     "t": "<p>En triangel har sidorna 7 cm, 8 cm och 13 cm.</p><p>Bestäm triangelns area.</p>",
     "kgInstruktion": "Svara med en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\) med vinkeln mitt emot 13 cm</p><div class=\"facit-matte\">\\[13^2=7^2+8^2-2\\cdot7\\cdot8\\cdot\\cos C\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\cos C\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&169&=113-112\\cos C\\\\&\\cos C&=-0{,}5\\quad\\Rightarrow\\quad C=120^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><div class=\"facit-matte\">\\[T=\\frac{7\\cdot8\\cdot\\sin120^\\circ}{2}=14\\sqrt3\\approx24{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är 24,2 cm².</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\) med vinkeln mitt emot 13 cm</p><div class=\"facit-matte\">\\[13^2=7^2+8^2-2\\cdot7\\cdot8\\cdot\\cos C\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(\\cos C\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&169&=113-112\\cos C\\\\&\\cos C&=-0{,}5\\quad\\Rightarrow\\quad C=120^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Areasatsen: \\(T=\\dfrac{ab\\sin C}{2}\\)</p><div class=\"facit-matte\">\\[T=\\frac{7\\cdot8\\cdot\\sin120^\\circ}{2}=14\\sqrt3\\approx24{,}249\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är 24,2 cm².</p></div>",
     "familj": "Cosinussatsen – samband och problemlösning",
     "formaga": [
       "problemlösning",
@@ -184067,7 +184067,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ett sparbelopp är \\(K(t)=20\\,000\\cdot1{,}03^t\\) kr efter \\(t\\) år.</p><p>Hur snabbt ökar beloppet efter 10 år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(C\\cdot a^x\\): \\(D(C\\cdot a^x)=C\\cdot a^x\\ln a\\)</p><div class=\"facit-matte\">\\[K^{\\prime}(t)=20\\,000\\cdot1{,}03^t\\ln1{,}03\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=10\\)</p><div class=\"facit-matte\">\\[K^{\\prime}(10)=20\\,000\\cdot1{,}03^{10}\\ln1{,}03\\approx794{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Beloppet ökar med cirka 794 kr per år.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(C\\cdot a^x\\): \\(D(C\\cdot a^x)=C\\cdot a^x\\ln a\\)</p><div class=\"facit-matte\">\\[K^{\\prime}(t)=20\\,000\\cdot1{,}03^t\\ln1{,}03\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=10\\)</p><div class=\"facit-matte\">\\[K^{\\prime}(10)=20\\,000\\cdot1{,}03^{10}\\ln1{,}03\\approx794{,}49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Beloppet ökar med cirka 794 kr per år.</p></div>",
     "familj": "Derivera a^x",
     "formaga": [
       "procedur",

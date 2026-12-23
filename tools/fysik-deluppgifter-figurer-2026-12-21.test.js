@@ -39,7 +39,7 @@ test('Ett gemensamt underlag, sedan bara frågan och eventuella nya data',()=>{
   assert.match(part(fy1,'8.127',2).fraga,/45 Ω/);
   assert.match(part(fy1,'9.61',2).fraga,/0,042132 u/);
   assert.match(part(fy2,'3.104',2).fraga,/kopplas bort.*fördubblas/);
-  assert.match(part(fy2,'6.55',1).fraga,/7,2 μs/);
+  assert.match(part(fy2,'6.55',1).fraga,/7,2 [µμ]s/);
   assert.match(part(fy2,'5.361',1).fraga,/1 040/);
 });
 
@@ -50,7 +50,7 @@ test('Delarna i samma serie kan skiljas åt även utan svarsfältet',()=>{
     assert.equal(new Set(cards).size,cards.length,course+' '+t.id);
   }
   for(const [id,names,units] of [
-    ['5.16',['meter','kilometer','kilometer'],['m','km','km']],
+    ['5.16',['2,0°','bågminuter','bågsekunder'],['m','km','km']],
     ['5.19',['meter','ljusår'],['m','ljusår']],
     ['5.20',['parsec','meter'],['pc','m']],
     ['5.25',['parsec','bågsekunder'],['pc','″']]
