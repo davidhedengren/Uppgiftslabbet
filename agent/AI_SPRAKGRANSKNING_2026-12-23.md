@@ -1,0 +1,46 @@
+# AI-banken: språkgranskning för en autentisk kurs (2026-12-23, pågår)
+
+Användaren bad om en genomgång av hela AI-banken: ”känns något ai-genererat eller krystat eller känns det professionellt och
+pedagogiskt? … Fortsätt att gå igenom om och om igen så du hittar alla konstigheter.” Det här dokumentet är arbetsloggen.
+Uppdatera lägestabellen sist i varje session.
+
+## Arbetssätt
+
+- Maskinella sökningar först (upprepade meningar per fält, n-gram, typiska maskinfraser), sedan läsning område för område.
+  Hjälpskripten ligger i sessionens arbetsmapp. Klassiska maskinfraser (”Det är viktigt att”, ”Notera att”, ”returnerar”,
+  ”baserat på” …) fanns inte längre, eftersom språkgranskningen 2026-12-02 tog bort dem.
+- Det som kändes maskinellt var i stället falsk variation, alltså samma mallmening med utbytta substantiv, sammanhang som
+  inte passar talen (negativa poäng i ett kortspel) och mallsyntax (”X är MAX och Y är MIN. Först väljer X.”).
+- Varje ändring skrivs för hand per uppgift. Inga heuristiska massändringar. Svar, alternativ och id:n ändras inte.
+- Tidigare beslut gäller och ändras inte: Manhattan-notisen efter frågan och sist på arbetsbladet (felrapport 2.92 a),
+  ”Spelträdet söks igenom med minimax.” som egen mening, ”Motivera.” på ja/nej-frågorna i 3.57 och 3.73–3.75.
+- Texter som byggs av byggkedjan (1.109–1.135, 2.189–2.218) ändras i byggskripten. Ledtrådar i
+  `tools/ai_egna_ledtradar.py` ändras där, eftersom nivåskriptet skriver dem till delkorten.
+
+## Omgång 1: sammanhangen i minimaxträden (klar)
+
+`tools/sprak/ai_speltrad_sammanhang_2026-12-23.py`, 76 uppgifter: 3.81–3.140 och tillämpningarna 3.216–3.231.
+
+- Före: ett femtontal mallmeningar där bara substantivet byttes (”Två kusiner/grannar/syskon spelar ett kortspel”, ”En dator
+  spelar fyra i rad mot en elev/lärare/världsmästare”), ofta utan att det framgick vem som var MAX. I 3.111–3.140 stod ”MAX:s
+  poäng” fast löven är negativa. 3.226, 3.228 och 3.231 var samma uppgift med ”sparare”, ”pensionssparare” och ”nybliven
+  sparare”, 3.225 och 3.230 med ”butik” och ”skobutik”, och 3.224 och 3.229 var samma robotfotboll. I 3.218 kostade en
+  begagnad bil 5 000 kronor.
+- Efter: varje uppgift har ett eget sammanhang med namn eller roller, (MAX) och (MIN) efter spelarna, vem som börjar och vad
+  talen betyder. Negativa tal förklaras bara där trädet har negativa löv (poäng minus poäng, vinst eller förlust,
+  bedömning där negativt är bra för motspelaren). 3.228–3.231 har nya situationer (odlare och väder, tennis på datorn,
+  två elbolag, e-sport), och 3.218 räknar i tiotusentals kronor.
+- Facitraden ”Vad värdet betyder” säger vad rotens värde betyder i sammanhanget (”Om båda spelar så bra de kan vinner Agnes
+  med 6 poäng.”). I tillämpningarna har ledtrådarnas spelare bytts med sammanhanget (”där väljer vädret”).
+- Ledtrådarna i 45 delkort slutade med ”och välj sedan som roten”, som nu är ”och låt sedan roten välja”.
+- Skriptet kontrollerar rot, tecken och rotvärde mot figuren. Testet `ai-speltrad-nivaer-2026-11-23` låste mallsyntaxen och
+  kontrollerar nu innehållet: vem som är MAX och MIN, vem som börjar och vad talen i löven betyder.
+
+## Lägestabell
+
+| Område | Läst | Åtgärdat | Kvar |
+|---|---|---|---|
+| Minimax 3.81–3.140, 3.216–3.231 | papper, facit, ledtrådar | sammanhang, facitrad, ledtrådar | – |
+| Alfa–beta 3.141–3.215, 3.232–3.255 | papper | – | samma mallsammanhang som minimax före omgång 1 |
+| Agenter och miljöer 0.01–0.44 | papper | – | ”Varför? Motivera.” i 0.43 och 0.44; samma scenariomeningar återkommer i 0.11–0.37 (bedöm) |
+| Övriga områden | maskinell sökning | – | läsa papper, delkort, kommentarer och facit |
