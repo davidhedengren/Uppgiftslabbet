@@ -910,3 +910,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 2026-12-22, Codex. Fas 5, [Fy1 och Fy2 – språk på nivå 1–3](FYSIK_SPRAK_NIVA123_2026-12-22.md). Enklare frågor inom sju områden.
 
 2026-12-22, Codex. Fas 5, [Språk i hela Fy1 och Fy2](FYSIK_HELA_BANKER_SPRAK_2026-12-22.md). Genomsökning av hela bankerna och manuell bearbetning i alla områden.
+
+- 2026-12-23. [AI jämfört med åtta SCEN-presentationer](AI_SCEN_2026-12-23.md). 50 nya fristående uppgifter på nivå 1–3, 4.112–4.161. Beslutsträd och logistisk regression har fått egna områden. Även datakvalitet och huspriser med två egenskaper.

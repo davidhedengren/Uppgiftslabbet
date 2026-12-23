@@ -4169,3 +4169,5 @@ Fy2, spolar från sidan (2026-12-21). Rita lindningen som spole 1 i 3.97: främr
 2026-12-22. [Fy1 och Fy2 – språk på nivå 1–3](FYSIK_SPRAK_NIVA123_2026-12-22.md). Fråga direkt efter det eleven ska ta reda på. Ange om en fjäders förlängning är total eller tillkommer. Fråga efter att nå gränsen när beräkningen använder likhet. Ange rörelseriktningen när den påverkar tecknet på arbetet.
 
 2026-12-22. [Språk i hela Fy1 och Fy2](FYSIK_HELA_BANKER_SPRAK_2026-12-22.md). Håll ihop varje tal med rätt föremål och riktning. Ange referenssystem när flera farter jämförs. Kontrollera om samma ekvation ger fler än en möjlig vinkel. Behåll de villkor som avgör svaret på varje delkort.
+
+2026-12-23. [AI och SCEN](AI_SCEN_2026-12-23.md). Ange alltid klassgränsen. I genomgångens exempel ger exakt 50 % klass 0. Ange även vilken gren som besöks först vid DFS. Skilj sneda urval i data från bias som parameter i en modell.

@@ -32,7 +32,9 @@ OMRADEN = {
           'prioritetsko': 'Prioritetsköer', 'astar_varden': 'Heuristik och f-värden',
           'astar_sokning': 'Girig bäst först och A*', 'viktade_vagar': 'Viktade vägar',
           'minimax': 'Minimax', 'alfa_beta': 'Alfa–beta-beskärning'},
-    '3': {'ml_grunder': 'Grunder i maskininlärning', 'klassmatris': 'Klassificeringsmatris och utvärdering',
+    '3': {'ml_grunder': 'Grunder i maskininlärning',
+          'beslutstrad': 'Beslutsträd', 'logistisk_regression': 'Logistisk regression',
+          'klassmatris': 'Klassificeringsmatris och utvärdering',
           'regression': 'Linjär regression och gradientnedstigning', 'knn_kmeans': 'kNN och k-means', 'neurala': 'Fördjupning: neurala nätverk'},
 }
 
@@ -84,16 +86,20 @@ def _ids(a, b):
 
 # Kapitel 4 Maskininlärning (bygg-ai-maskininlarning-2026-11-12.py), lärarens planering v. 2–12
 DELMOMENT.update({
-    'Typer av inlärning': ('ml_grunder', _ids(1, 8)),
-    'Träning, test och överanpassning': ('ml_grunder', _ids(9, 16)),
+    'Typer av inlärning': ('ml_grunder', _ids(1, 8) + ' 4.96 4.99'),
+    'Träning, test och överanpassning': ('ml_grunder', _ids(9, 16) + ' 4.97 4.98 ' + _ids(152, 157)),
+    'Följ ett beslutsträd': ('beslutstrad', _ids(112, 121)),
+    'Bygg och testa beslutsträd': ('beslutstrad', _ids(122, 131)),
+    'Från sannolikhet till klass': ('logistisk_regression', _ids(132, 141)),
+    'Jämför med facit': ('logistisk_regression', _ids(142, 151)),
     'Beräkna utvärderingsmått': ('klassmatris', _ids(20, 29)),
     'Tolka klassificeringsmatrisen': ('klassmatris', _ids(30, 39)),
-    'Linjär regression': ('regression', _ids(40, 47)),
-    'Gradientnedstigning': ('regression', _ids(48, 55)),
-    'Klassificera med kNN': ('knn_kmeans', _ids(60, 67)),
-    'Klustring med k-means': ('knn_kmeans', _ids(68, 75)),
-    'Viktad summa och bias': ('neurala', _ids(80, 87)),
-    'Aktiveringsfunktioner': ('neurala', _ids(88, 95)),
+    'Linjär regression': ('regression', _ids(40, 47) + ' 4.100 4.101 ' + _ids(158, 161)),
+    'Gradientnedstigning': ('regression', _ids(48, 55) + ' 4.102 4.103'),
+    'Klassificera med kNN': ('knn_kmeans', _ids(60, 67) + ' 4.104 4.105'),
+    'Klustring med k-means': ('knn_kmeans', _ids(68, 75) + ' 4.106 4.107'),
+    'Viktad summa och bias': ('neurala', _ids(80, 87) + ' 4.108 4.111'),
+    'Aktiveringsfunktioner': ('neurala', _ids(88, 95) + ' 4.109 4.110'),
 })
 
 # Agenter och miljöer (bygg-ai-agenter-miljoer-2026-12-01.py), först i kapitel 2.
