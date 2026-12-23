@@ -76,7 +76,7 @@ test('svaren räknas om', () => {
 test('flervalens rätta svar', () => {
   assert.equal(Q('4.859').alternativ.find((a) => a.ratt).txt, '\\(\\cos v\\)');
   assert.equal(Q('4.867').alternativ.find((a) => a.ratt).txt, '\\(\\sin v\\)');
-  assert.match(Q('4.868').alternativ.find((a) => a.ratt).txt, /Mittemot/);
+  assert.match(Q('4.868').alternativ.find((a) => a.ratt).txt, /Mitt emot/);
   assert.equal(Q('4.877').alternativ.find((a) => a.ratt).txt, '\\(320^\\circ\\)');
 });
 

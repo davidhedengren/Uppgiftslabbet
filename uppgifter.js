@@ -195284,7 +195284,7 @@ window.BANK = [
       {
         "txt": "Kammen ger pappret negativ laddning innan de rör vid varandra.",
         "ratt": false,
-        "kommentar": "Papperet dras till kammen innan någon kontakt sker."
+        "kommentar": "Pappret dras till kammen innan någon kontakt sker."
       },
       {
         "txt": "Pappret är egentligen positivt laddat.",
@@ -199171,12 +199171,12 @@ window.BANK = [
       {
         "txt": "De måste vara positivt laddade.",
         "ratt": false,
-        "kommentar": "Attraktion till den negativa staven bevisar inte att papperet har positiv laddning."
+        "kommentar": "Attraktion till den negativa staven bevisar inte att pappret har positiv laddning."
       },
       {
         "txt": "De måste vara negativt laddade.",
         "ratt": false,
-        "kommentar": "Attraktion till den positiva staven bevisar inte att papperet har negativ laddning."
+        "kommentar": "Attraktion till den positiva staven bevisar inte att pappret har negativ laddning."
       },
       {
         "txt": "De måste skapa nya elektroner varje gång en stav närmar sig.",
@@ -221935,7 +221935,7 @@ window.BANK = [
     {
       "txt": "Betastrålning",
       "ratt": true,
-      "kommentar": "Betapartiklarna tar sig igenom papperet. I den tätare aluminiumplåten förlorar de resten av sin rörelseenergi."
+      "kommentar": "Betapartiklarna tar sig igenom pappret. I den tätare aluminiumplåten förlorar de resten av sin rörelseenergi."
     },
     {
       "txt": "Gammastrålning",
@@ -261242,7 +261242,7 @@ window.BANK = [
       {
         "txt": "Alfastrålning",
         "ratt": false,
-        "kommentar": "Alfastrålningen stoppas helt av papperet. Detektorn skulle inte märka någon skillnad mellan tunt och tjockt papper."
+        "kommentar": "Alfastrålningen stoppas helt av pappret. Detektorn skulle inte märka någon skillnad mellan tunt och tjockt papper."
       },
       {
         "txt": "Gammastrålning",
@@ -261252,7 +261252,7 @@ window.BANK = [
       {
         "txt": "Betastrålning",
         "ratt": true,
-        "kommentar": "En del av betastrålningen stoppas av papperet. Hur stor del beror på tjockleken."
+        "kommentar": "En del av betastrålningen stoppas av pappret. Hur stor del beror på tjockleken."
       },
       {
         "txt": "Alla tre fungerar lika bra",
@@ -261292,7 +261292,7 @@ window.BANK = [
       {
         "txt": "Alfastrålning",
         "ratt": false,
-        "kommentar": "Alfastrålning stoppas av papper. Då hade antalet pulser sjunkit kraftigt med papperet."
+        "kommentar": "Alfastrålning stoppas av papper. Då hade antalet pulser sjunkit kraftigt med pappret."
       },
       {
         "txt": "Betastrålning",
@@ -261302,7 +261302,7 @@ window.BANK = [
       {
         "txt": "Alfa- och betastrålning",
         "ratt": false,
-        "kommentar": "Varken papperet eller aluminiet minskar antalet pulser märkbart."
+        "kommentar": "Varken pappret eller aluminiet minskar antalet pulser märkbart."
       },
       {
         "txt": "Gammastrålning",
@@ -261341,12 +261341,12 @@ window.BANK = [
       {
         "txt": "Pil 1",
         "ratt": false,
-        "kommentar": "Pil 1 stoppas redan av papperet. Det är alfastrålning."
+        "kommentar": "Pil 1 stoppas redan av pappret. Det är alfastrålning."
       },
       {
         "txt": "Pil 2",
         "ratt": true,
-        "kommentar": "Pil 2 går igenom papperet men stoppas av aluminiet."
+        "kommentar": "Pil 2 går igenom pappret men stoppas av aluminiet."
       },
       {
         "txt": "Pil 3",
