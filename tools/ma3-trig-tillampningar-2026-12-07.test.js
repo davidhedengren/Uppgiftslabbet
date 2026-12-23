@@ -83,7 +83,7 @@ test('svaren räknas om självständigt', () => {
 test('språkgenomläsningen av äldre kort', () => {
   const omr = B.filter((q) => q.omr === 'trig_tillampningar');
   for (const q of omr) assert.doesNotMatch(q.t, /observationspunkt|till objektet|mellanliggande vinkel|Konstruera situationen|Välj själv lämplig|Dessutom|triangulär|avrunda till närmaste/, q.id);
-  assert.deepEqual(Q('4.03').svarEtiketter, ['A till masten (m)', 'B till masten (m)']);
+  assert.deepEqual(Q('4.03').svarEtiketter, ['A till masten', 'B till masten']);
   assert.notEqual(Q('4.73').t, Q('4.106').t);
   assert.notEqual(Q('4.23').t.replace(/<svg[\s\S]*<\/svg>/, ''), Q('4.108').t.replace(/<svg[\s\S]*<\/svg>/, ''));
 });

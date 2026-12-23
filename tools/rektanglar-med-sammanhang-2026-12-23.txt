@@ -1,0 +1,25 @@
+# mato1
+3.341 | En rektangel har omkretsen 28 cm. | En 28 cm lång ståltråd böjs till en rektangel.
+3.341 | den största möjliga arean | rektangelns största möjliga area
+3.341 | Omkretsen 28 ger | Tråden runt om är 28 cm, vilket ger
+3.787 | En rektangel har omkretsen 60 cm. | Ett 60 cm långt band ska precis räcka runt kanten på en rektangulär tavla.
+3.787 | Bestäm den ena sidlängden \(x\) som ger största möjliga area. | Bestäm den ena sidlängden \(x\) så att tavlans area blir så stor som möjligt.
+2.689 | En rektangel har omkretsen 48 cm. | En rektangulär spegel ska få en ram av totalt 48 cm list.
+2.689 | ger störst area | ger spegeln störst area
+3.897 | En rektangel har omkretsen 24 cm. Hur stor kan arean högst bli? | Ett snöre som är knutet till en ögla mäter 24 cm runt om. Öglan spänns ut till en rektangel. Hur stor kan rektangelns area högst bli?
+3.918 | En rektangel har omkretsen 48 cm. Hur stor kan arean högst bli? | Ett rektangulärt kort ska få en kant av tejp. Det finns 48 cm tejp. Hur stor kan kortets area högst bli?
+3.935 | En rektangel har omkretsen \(56\) cm. | Ett rektangulärt fotoalbum ska få en guldkant som är totalt \(56\) cm lång.
+3.935 | Hur stor är den största möjliga arean? | Hur stor kan albumets area högst bli?
+3.342 | En rektangel ska ha arean 64 cm². | Ett rektangulärt tygmärke ska ha arean 64 cm² och sys fast längs hela kanten.
+3.342 | den minsta möjliga omkretsen | hur lång sömmen minst måste vara
+3.450 | En rektangel ska ha arean 72 cm². Bestäm den minsta möjliga omkretsen. | Ett rektangulärt smycke av silverplåt ska ha arean 72 cm² och få en kant av guldtråd. Hur lång måste tråden minst vara?
+3.904 | Ett flöde beskrivs av \(q(t)=t+1\) liter/minut för \(0\le t\le 2\). Hur många liter passerar under tiden? | En kran öppnas långsamt. Efter \(t\) minuter rinner vattnet med \(q(t)=t+1\) liter/minut, där \(0\le t\le 2\). Hur många liter vatten rinner ut under de två minuterna?
+3.1024 | Ett flöde beskrivs av \(q(t)=2t+2\) liter/minut för \(0\le t\le 2\). Hur många liter passerar under tiden? | En pump fyller en balja allt snabbare. Efter \(t\) minuter pumpar den \(q(t)=2t+2\) liter/minut, där \(0\le t\le 2\). Hur många liter pumpas in under de två minuterna?
+3.1037 | Ett flöde beskrivs av \(q(t)=2t+1\) liter/minut för \(0\le t\le 2\). Hur många liter passerar under tiden? | Det regnar allt kraftigare. Efter \(t\) minuter rinner \(q(t)=2t+1\) liter/minut från stupröret ner i en tunna, där \(0\le t\le 2\). Hur många liter rinner ner i tunnan under de två minuterna?
+3.1014 | En leksaksbil kör rakt bort från en startlinje med hastigheten \(v(t)=4t\) m/s, där \(t\) är tiden i sekunder från start. Vid \(t=0\) är bilen 2 m från linjen. Hur långt från startlinjen är den efter 2 sekunder? | En cyklist rullar rakt bort från ett trafikljus med hastigheten \(v(t)=4t\) m/s, där \(t\) är tiden i sekunder från start. Vid \(t=0\) är cyklisten 2 m från trafikljuset. Hur långt från trafikljuset är cyklisten efter 2 sekunder?
+3.1014 | Var är bilen när | Var är cyklisten när
+3.1100 | En leksaksbil kör rakt bort från en startlinje med hastigheten \(v(t)=6t\) m/s, där \(t\) är tiden i sekunder från start. Vid \(t=0\) är bilen 2 m från linjen. Hur långt från startlinjen är den efter 2 sekunder? | En drönare flyger rakt uppåt från ett tak som är 2 m över marken. Hastigheten är \(v(t)=6t\) m/s, där \(t\) är tiden i sekunder från start. På vilken höjd över marken är drönaren efter 2 sekunder?
+3.1100 | Var är bilen när | På vilken höjd är drönaren när
+3.1100 | Avståndet är en primitiv funktion | Höjden är en primitiv funktion
+3.1100 | Startavståndet \(s(0)=2\) | Höjden vid starten: \(s(0)=2\)
+3.1100 | Avståndet efter 2 s | Höjden efter 2 s

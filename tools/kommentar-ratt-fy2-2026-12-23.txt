@@ -1,0 +1,154 @@
+3.145|Fältet går moturs runt ledaren, alltså åt vänster ovanför den.
+3.146|Fältet går medurs runt ledaren, alltså åt vänster under den.
+3.147|Fältet går moturs runt ledaren, alltså nedåt till vänster om den.
+3.148|Fältet går medurs runt ledaren, alltså nedåt till höger om den.
+3.149|Fältet går moturs runt ledaren, alltså åt höger under den.
+3.150|Fältet går medurs runt ledaren, alltså uppåt till vänster om den.
+3.151|Fältet går moturs runt ledaren, alltså uppåt till höger om den.
+3.152|Fältet går medurs runt ledaren, alltså åt höger ovanför den.
+3.153|Fältet går moturs runt ledaren. Då pekar högertummen mot dig.
+3.154|Fältet går medurs runt ledaren. D ligger till vänster, där fältet går uppåt.
+3.155|Fältet går moturs runt ledaren: nedåt på vänster sida och uppåt på höger sida.
+3.156|Fältet går medurs runt ledaren. Då pekar högertummen bort från dig.
+3.157|Fältet går moturs runt ledaren. C ligger under den, där fältet går åt höger.
+3.158|Fältet går medurs runt ledaren: åt höger ovanför och åt vänster under.
+3.159|Nedåt till vänster om ledaren betyder ett moturs fält. Då går strömmen mot dig.
+3.160|När strömmen vänds byter fältet från medurs till moturs.
+3.185|Låt höger hands fingrar följa strömmen moturs. Då pekar tummen mot dig.
+3.186|Låt höger hands fingrar följa strömmen medurs. Då pekar tummen bort från dig.
+3.187|Fingrarna följer strömmen moturs, och tummen visar fältet mot dig.
+3.188|Fingrarna följer strömmen medurs, och tummen visar fältet bort från dig.
+3.189|Moturs ström ger ett fält mot dig genom spolens mitt.
+3.190|Medurs ström ger ett fält bort från dig genom öppningen.
+3.191|Moturs ström ger ett fält som kommer ut mot dig i slingans mitt.
+3.192|Medurs ström ger ett fält som går bort från dig i slingans mitt.
+5.1|Högre temperatur ger kortare våglängd enligt Wiens lag.
+5.7|Kvar blir stjärnans lilla heta kärna, där fusionen har upphört.
+5.10|Alla linjer har flyttats mot längre våglängder, alltså rödförskjutning.
+5.13|Den driver på expansionen, medan materia bromsar den.
+5.43|Flödet beror på radie, temperatur och avstånd, och Canopus stora radie väger tyngst.
+5.47/a|De flesta stjärnor ligger där, eftersom vätefusionen är den längsta delen av livet.
+3.197|Flödet ut ur bilden ökar. Strömmen ger ett fält in i bilden, och det kräver medurs ström.
+3.199|Flödet ändras hela tiden i riktning ut ur bilden, och strömmens fält motverkar det.
+3.200|Lenz lag gäller ändringen. När fältet minskar försöker strömmen hålla kvar det.
+3.201|Flödet ökar först, är sedan konstant och minskar till sist.
+3.202|Strömmens riktning beror på om flödet ökar eller minskar.
+3.229|Fältet går ut från nordpolen, som ligger närmast kompassen.
+3.230|Fältet går in mot sydpolen, som ligger till vänster om kompassen.
+3.231|Fältet går från nordpolen till vänster mot sydpolen till höger.
+3.232|Även nedanför magneten går fältet från vänster nordpol till höger sydpol.
+3.233|Fältet går in mot sydpolen, som ligger till höger om kompassen.
+3.234|Fältet går ut från nordpolen och fortsätter åt höger.
+3.235|Fältet går från nordpolen till höger mot sydpolen till vänster.
+3.236|Även nedanför magneten går fältet från höger nordpol till vänster sydpol.
+3.237|Fältet går ut från nordpolen och fortsätter uppåt i bilden.
+3.238|Fältet går in mot sydpolen, som ligger ovanför kompassen.
+3.239|Vid sidan av magneten går fältet från nordpolen överst till sydpolen nederst.
+3.240|Fältet går nedåt på båda sidor om magneten, från N till S.
+3.173|Högerhandens tumme pekar åt höger och fingrarna mot dig. Handflatan vänds nedåt.
+3.174|Högerhandens tumme pekar uppåt och fingrarna mot dig. Handflatan vänds åt höger.
+3.175|Alfapartikeln är positiv. Med tummen åt vänster och fingrarna inåt vänds handflatan nedåt.
+3.176|Högerhandens tumme pekar nedåt och fingrarna inåt. Handflatan vänds åt höger.
+3.177|En proton skulle få en kraft nedåt. Elektronen är negativ och får motsatt kraft.
+3.178|En positiv jon skulle böjas åt höger. Den negativa böjs åt andra hållet.
+3.179|För en positiv laddning blir kraften nedåt, så för elektronen blir den uppåt.
+3.180|β⁻-partikeln är en elektron. En positiv laddning hade fått en kraft åt höger.
+3.181|Tummen pekar mot dig och fingrarna åt höger. Handflatan vänds uppåt.
+3.182|En positiv laddning får en kraft åt höger, så den negativa får en åt vänster.
+3.183|Tummen pekar åt höger och fingrarna uppåt. Handflatan vänds mot dig.
+3.184|En positiv laddning får en kraft in i pappret, så elektronen får en ut ur pappret.
+5.52/c|Rummet blir större medan ljuset är på väg, och våglängden sträcks lika mycket.
+4.305|Glaset har högre brytningsindex, så vinkeln mot normalen blir mindre.
+4.307|Över gränsvinkeln finns ingen bruten stråle, så allt ljus reflekteras.
+4.313|Avståndet mellan nivåerna är 10,2 eV, störst av alternativen.
+4.316|Våglängden minskar i den ordningen, så frekvensen ökar.
+4.317|De skiljer sig bara i frekvens och våglängd.
+3.302|Dubbelt så många varv och halva strömmen ger samma produkt \(NI\).
+2.301|15 Hz ligger under hörselns nedre gräns, cirka 20 Hz.
+5.301|Avstånden växer allt snabbare, så ljuset från dem får allt svårare att nå oss.
+5.302|Samma massa fördelas på en allt större volym.
+5.303|Namnet betyder ungefär den stora nedfrysningen.
+5.304|Bara om avstånden börjar minska kan allt falla ihop igen.
+5.305|Mörk energi driver på expansionen, och därför avgör den mycket av framtiden.
+5.306|Utan gravitationell bindning följer grupperna med i expansionen.
+5.307|När allt har samma temperatur kan ingen energi längre utnyttjas.
+5.308|Materia bromsar expansionen och mörk energi driver på den.
+5.309|Solen har för liten massa för en supernova, så den heta kärnan blir kvar.
+5.310|Kärnan kollapsar när bränslet är slut, och de yttre lagren slungas ut.
+5.311|Temperaturaxeln är omvänd, med de hetaste stjärnorna längst till vänster.
+5.312|En sval yta strålar lite per kvadratmeter, så ytan måste vara mycket stor.
+5.313|En het yta strålar mycket per kvadratmeter, så ytan måste vara mycket liten.
+5.314|Solen fusionerar väte till helium, och det gör alla stjärnor på huvudserien.
+5.324|Uppåt ökar luminositeten och åt vänster ökar temperaturen.
+5.325|När expansionen går allt snabbare växer avstånden mellan galaxer som inte är bundna till varandra.
+3.419|Flödet in i pappret ökar, så strömmen går moturs. I staven, till höger, är det uppåt.
+5.369|Heliumkärnan har mindre massa än de fyra vätekärnorna, och skillnaden blir energi.
+5.370|Vita dvärgar är heta men ljussvaga, så de ligger nere till vänster.
+5.373|2,0 solmassor är mer än 1,4 men mindre än 3 solmassor.
+6.325|Lampan är i vila i skeppet, så båda blinkningarna sker på samma plats där.
+6.326|Nämnaren \(\sqrt{1-v^2/c^2}\) går mot noll när \(v\) går mot \(c\).
+6.333|Mått vinkelrätt mot rörelsen ändras inte.
+6.334|Egenlängden mäts av den som är i vila i förhållande till skeppet.
+6.345|Gammafaktorn växer utan gräns, så det skulle krävas oändligt mycket energi.
+6.347|Energin finns även när föremålet ligger stilla och kallas viloenergi.
+3.470|Flödestätheten är omvänt proportionell mot avståndet.
+3.471|Tummen pekar mot dig, och då böjer sig fingrarna moturs.
+3.474|Fältet är lika starkt på samma avstånd från ledaren och går runt den.
+3.475|Tummen pekar bort från dig, och då böjer sig fingrarna medurs.
+3.478|Flödestätheten är proportionell mot antalet varv när längd och ström är oförändrade.
+3.479|Järnet blir magnetiskt, och dess fält läggs till spolens.
+3.482|Fältlinjerna är raka och ligger lika tätt överallt inne i spolen.
+3.483|Fältet pekar ut mot dig, och fältlinjerna går ut från en nordpol.
+3.488|Vinkeln mellan hastighet och fält är 0°, och \(\sin0^\circ=0\).
+3.489|Kraften är vinkelrät mot hastigheten och uträttar inget arbete.
+3.491|Tummen pekar uppåt och fingrarna mot dig, så handflatan vänds åt höger.
+3.496|Spolen motverkar rörelsen genom att stöta bort magnetens nordpol.
+3.497|Utan flödesändring induceras ingen spänning, och då går ingen ström.
+3.498|Samma flödesändring sker på halva tiden.
+3.504|Den magnetiska kraften på laddningarna är noll när rörelsen är parallell med fältet.
+3.507|Magnetens rotation ändrar flödet genom spolen, och då induceras en spänning.
+3.512|Nålens nordände dras mot en sydpol, eftersom olika poler dras till varandra.
+3.513|Där är fältet nästan parallellt med markytan.
+3.514|Partiklarna följer fältlinjerna, som går ned i atmosfären nära polerna.
+3.515|Olika poler dras till varandra, och sydpolen ligger till höger om kompassen.
+3.518|Spänningen är \(e=Blv\). Motståndet påverkar bara strömmen.
+3.521|Laddningarna skiljs åt i staven, men den öppna brytaren stoppar strömmen.
+3.522|Fältet, arean och vinkeln är oförändrade, så flödet är konstant.
+3.526|Kraften på laddningarna vänds två gånger och får samma riktning som från början.
+3.527|Laddningarna trycks mot stavens sidor, inte mot ändarna P och Q.
+3.530|Springan i den andra ringen bryter strömmen, så det blir nästan inget motriktat fält.
+5.402|Stjärnan ligger längst till vänster, vid 20 000 K.
+5.403|Stjärnan är het men ljussvag och ligger nere till vänster.
+5.404|Stjärnan är både sval och ljusstark, och det kräver en enorm yta.
+5.405|Stjärnorna är lika ljusstarka, men D är hetare och behöver mindre yta.
+5.406|Stjärnan ligger vid 4 000 K, och där står bokstaven K.
+5.407|Svala stjärnor strålar mest vid långa våglängder, i rött och infrarött.
+5.408|Stjärnan är sval men ligger högt ovanför huvudserien.
+5.413|Den ligger nere till vänster, där stjärnorna är heta men ljussvaga.
+5.415|Den är sval men mycket ljusstark, så ytan måste vara enorm.
+5.417|Varje kvadratmeter strålar mer, men stjärnan lyser ändå svagare. Ytan måste vara liten.
+5.418|Den ligger längst ned till höger på huvudserien, sval och ljussvag.
+5.419|Lägst magnitud betyder ljusast, och −1,46 är lägst i tabellen.
+5.423|Båda är lika ljusstarka i verkligheten, men B ser svagare ut.
+5.424|Ju större magnitud, desto svagare ljus, och +8 är svagare än gränsen +6.
+5.433|Parallaxen är vinkeln vid stjärnan mellan riktningarna till solen och jorden.
+5.434|Avståndet är \(d=\dfrac1p\), så halva vinkeln ger dubbla avståndet.
+5.437|Ju längre bort något ligger, desto mindre är parallaxen.
+5.443|Pilen går åt höger mot lägre temperatur och uppåt mot högre luminositet.
+5.444|Då är bara den lilla heta kärnan kvar, het men ljussvag.
+5.445|De har mest bränsle men gör av med det mycket snabbare än andra stjärnor.
+5.452|Lägst absolut magnitud betyder störst luminositet, och −3,5 är lägst.
+5.463|Radar räcker i solsystemet, parallax till stjärnor i Vintergatan och cepheider till närliggande galaxer.
+3.550|Spolens och kondensatorns spänningar tar då ut varandra.
+3.551|Reaktansen \(2\pi fL\) växer med frekvensen, så höga toner dämpas.
+3.558|Elektronen är negativ och dras till den positiva plattan.
+3.562|Elektronen är negativ, så kraften är riktad mot fältet.
+4.520|Våglängden är \(\dfrac{h}{mv}\), så dubbla massan ger halva våglängden.
+4.525|Ringarna är ett interferensmönster, och interferens uppstår bara med vågor.
+4.529|Energin är precis skillnaden mellan \(n=1\) och \(n=2\).
+4.535|Mobilnäten använder frekvenser på ungefär 0,7–3,5 GHz.
+3.582|De två fälten i varje figur är lika stora och läggs ihop som vektorer.
+3.583|Fälten från A och C tar ut varandra, så bara fältet från B blir kvar.
+3.587|Reaktansen fördubblas när frekvensen fördubblas, precis som \(2\pi fL\).
+3.600|Resonansfrekvensen kan ställas in mellan 0,80 och 1,60 MHz.
+5.489|Ökningarna är 8 och 6 Mpc i modell A men 6 och 8 Mpc i modell B.

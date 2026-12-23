@@ -74,5 +74,6 @@ test('språkgenomläsningen av äldre kort', () => {
   for (const q of B.filter((x) => x.omr === 'exp_tillampningar' && !/mängdträning/.test(x.tillagd || ''))) {
     assert.doesNotMatch(q.t, /sammanlagd|dessutom|kontinuerlig variabel|Ett sönderfall beskrivs|Välj ett alternativ|med en decimal\.|En modell är/, q.id);
   }
-  assert.equal(Q('3.656').kgInstruktion, 'Svara i individer per år med en decimal.');
+  assert.equal(Q('3.656').kgInstruktion, 'Avrunda till en decimal.');
+  assert.ok(Q('3.656').svarEnhet);
 });

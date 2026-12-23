@@ -94,7 +94,7 @@ test('nivå 3–5 stämmer', () => {
   const [a, b, c] = Q('2.1885').rättSvar; noll((x) => x ** 3 + a * x * x + b * x + c, [1, 3]); assert.equal(c, 2);
   for (const m of Q('2.1886').rättSvar) assert.equal(m * m / 4 - 9, 0);
   const A = Q('2.1887').rättSvar; assert.equal((2 * A) ** 2 - 4 * 3 * 12, 0);
-  for (const m of Q('2.1888').rättSvar) { const t = m / 2; nara(t * t + m * (1 - t), -3); }
+  for (const m of Q('2.1888').rättSvar) { const t = m / 2; nara(t * t + m * (2 - t), -5); }
   const g = (x, kk) => x ** 3 - 3 * x * x + kk; const [u, o] = Q('2.1889').rättSvar;
   assert.equal(g(0, u), 0); assert.equal(g(2, o), 0);
 });

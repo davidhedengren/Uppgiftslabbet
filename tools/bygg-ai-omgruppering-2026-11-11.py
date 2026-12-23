@@ -32,29 +32,31 @@ OMRADEN = {
           'prioritetsko': 'Prioritetsköer', 'astar_varden': 'Heuristik och f-värden',
           'astar_sokning': 'Girig bäst först och A*', 'viktade_vagar': 'Viktade vägar',
           'minimax': 'Minimax', 'alfa_beta': 'Alfa–beta-beskärning'},
-    '3': {'ml_grunder': 'Grunder i maskininlärning', 'klassmatris': 'Klassificeringsmatris och utvärdering',
+    '3': {'ml_grunder': 'Grunder i maskininlärning',
+          'beslutstrad': 'Beslutsträd', 'logistisk_regression': 'Logistisk regression',
+          'klassmatris': 'Klassificeringsmatris och utvärdering',
           'regression': 'Linjär regression och gradientnedstigning', 'knn_kmeans': 'kNN och k-means', 'neurala': 'Fördjupning: neurala nätverk'},
 }
 
 # delmoment: (område, uppgifter)
 DELMOMENT = {
-    'Kö och stack steg för steg': ('ko_stack', '1.77 1.78 1.79 1.80 1.81 1.82 1.03 1.10 1.11 1.12 1.21 1.28 1.32 1.33 1.34'),
-    'Kö, stack och sökning i teorin': ('ko_stack', '1.97 1.98 1.20 1.44 1.45 1.55 1.56 1.58 1.59 1.60'),
+    'Kö och stack steg för steg': ('ko_stack', '1.120 1.122 1.123 1.125 1.127 1.129 1.77 1.78 1.79 1.80 1.81 1.82 1.03 1.10 1.11 1.12 1.21 1.28 1.32 1.33 1.34'),
+    'Kö, stack och sökning i teorin': ('ko_stack', '1.121 1.124 1.126 1.128 1.97 1.98 1.20 1.44 1.45 1.55 1.56 1.58 1.59 1.60'),
     'BFS i labyrinter': ('bfs', '1.104 1.105 1.106 1.83 1.84 1.85 1.86 1.01 1.06 1.08 1.13 1.15 1.16 1.24 1.25 1.30 1.37 1.38 1.39 1.40 '
                                 '1.48 1.49 1.50 1.51 1.57 1.61'),
-    'BFS i träd och grafer': ('bfs', '1.107 1.91 1.92 1.93 1.04 1.09 1.14 1.22 1.23 1.35 1.46 1.64 1.65 1.66 1.67 1.68 1.69 1.70'),
+    'BFS i träd och grafer': ('bfs', '1.109 1.110 1.111 1.112 1.113 1.114 1.107 1.91 1.92 1.93 1.04 1.09 1.14 1.22 1.23 1.35 1.46 1.64 1.65 1.66 1.67 1.68 1.69 1.70'),
     'DFS i labyrinter': ('dfs', '1.100 1.101 1.102 1.103 1.99 1.87 1.88 1.89 1.90 1.02 1.07 1.17 1.18 1.19 1.27 1.31 1.41 1.43 1.52 1.53 1.62 1.63'),
-    'DFS i träd och grafer': ('dfs', '1.108 1.94 1.95 1.96 1.05 1.26 1.29 1.36 1.42 1.47 1.54 1.71 1.72 1.73 1.74 1.75 1.76'),
+    'DFS i träd och grafer': ('dfs', '1.115 1.116 1.117 1.118 1.119 1.108 1.94 1.95 1.96 1.05 1.26 1.29 1.36 1.42 1.47 1.54 1.71 1.72 1.73 1.74 1.75 1.76'),
     'Uttag ur en prioritetskö': ('prioritetsko', '2.122 2.88 2.89 2.90 2.91 2.04 2.12 2.23 2.24 2.31 2.35 2.65 2.82 2.83 2.84'),
     'Prioritetskön i girig bäst först och A*': ('prioritetsko', '2.104 2.105 2.05 2.13 2.14 2.36 2.37 2.66 2.72 2.85 2.86 2.87'),
-    'Heuristiken h': ('astar_varden', '2.121 2.106 2.15 2.16 2.49 2.60 2.68 2.71 2.78 2.79 2.80 2.81'),
+    'Heuristiken h': ('astar_varden', '2.199 2.200 2.201 2.202 2.121 2.106 2.15 2.16 2.49 2.60 2.68 2.71 2.78 2.79 2.80 2.81'),
     'g, h och f för en ruta': ('astar_varden', '2.119 2.92 2.93 2.94 2.95 2.01 2.06 2.07 2.08 2.25 2.26 2.32 2.38 2.39 2.40 '
                                                '2.50 2.51 2.59 2.61 2.67'),
-    'A* steg för steg': ('astar_sokning', '2.117 2.118 2.109 2.110 2.111 2.112 2.96 2.97 2.98 2.99 2.02 2.17 2.18 2.28 2.33 2.41 2.43 2.47 2.54 2.55 2.57 '
+    'A* steg för steg': ('astar_sokning', '2.189 2.190 2.191 2.193 2.194 2.195 2.197 2.198 2.117 2.118 2.109 2.110 2.111 2.112 2.96 2.97 2.98 2.99 2.02 2.17 2.18 2.28 2.33 2.41 2.43 2.47 2.54 2.55 2.57 '
                                           '2.58 2.74 2.76'),
-    'Girig bäst först jämfört med A*': ('astar_sokning', '2.108 2.09 2.19 2.27 2.42 2.48 2.56 2.69 2.70 2.75'),
+    'Girig bäst först jämfört med A*': ('astar_sokning', '2.192 2.196 2.108 2.09 2.19 2.27 2.42 2.48 2.56 2.69 2.70 2.75'),
     'Vägkostnad i labyrinter': ('viktade_vagar', '2.113 2.114 2.115 2.116 2.100 2.101 2.102 2.103 2.03 2.10 2.11 2.22 2.29 2.34 2.44 2.53 2.63 2.64'),
-    'Billigaste väg i grafer': ('viktade_vagar', '2.120 2.107 2.20 2.21 2.30 2.45 2.46 2.52 2.62 2.73 2.77'),
+    'Billigaste väg i grafer': ('viktade_vagar', '2.203 2.204 2.205 2.206 2.207 2.208 2.209 2.210 2.211 2.212 2.213 2.214 2.215 2.216 2.217 2.120 2.107 2.20 2.21 2.30 2.45 2.46 2.52 2.62 2.73 2.77'),
     # Kapitel 3 (fortsättning 2026-11-11): två delmoment per kort i stället för ett per uppgift.
     'Minimaxvärden och bästa drag': ('minimax', '3.62 3.63 3.64 3.65 3.01 3.02 3.06 3.08 3.27 3.28 3.29 3.30 3.31 3.32 3.33 3.37 '
                                                 '3.38 3.39 3.47 3.48 3.49 3.51 3.53 3.55'),
@@ -84,16 +86,20 @@ def _ids(a, b):
 
 # Kapitel 4 Maskininlärning (bygg-ai-maskininlarning-2026-11-12.py), lärarens planering v. 2–12
 DELMOMENT.update({
-    'Typer av inlärning': ('ml_grunder', _ids(1, 8)),
-    'Träning, test och överanpassning': ('ml_grunder', _ids(9, 16)),
+    'Typer av inlärning': ('ml_grunder', _ids(1, 8) + ' 4.96 4.99'),
+    'Träning, test och överanpassning': ('ml_grunder', _ids(9, 16) + ' 4.97 4.98 ' + _ids(152, 157)),
+    'Följ ett beslutsträd': ('beslutstrad', _ids(112, 121)),
+    'Bygg och testa beslutsträd': ('beslutstrad', _ids(122, 131)),
+    'Från sannolikhet till klass': ('logistisk_regression', _ids(132, 141)),
+    'Jämför med facit': ('logistisk_regression', _ids(142, 151)),
     'Beräkna utvärderingsmått': ('klassmatris', _ids(20, 29)),
     'Tolka klassificeringsmatrisen': ('klassmatris', _ids(30, 39)),
-    'Linjär regression': ('regression', _ids(40, 47)),
-    'Gradientnedstigning': ('regression', _ids(48, 55)),
-    'Klassificera med kNN': ('knn_kmeans', _ids(60, 67)),
-    'Klustring med k-means': ('knn_kmeans', _ids(68, 75)),
-    'Viktad summa och bias': ('neurala', _ids(80, 87)),
-    'Aktiveringsfunktioner': ('neurala', _ids(88, 95)),
+    'Linjär regression': ('regression', _ids(40, 47) + ' 4.100 4.101 ' + _ids(158, 161)),
+    'Gradientnedstigning': ('regression', _ids(48, 55) + ' 4.102 4.103'),
+    'Klassificera med kNN': ('knn_kmeans', _ids(60, 67) + ' 4.104 4.105'),
+    'Klustring med k-means': ('knn_kmeans', _ids(68, 75) + ' 4.106 4.107'),
+    'Viktad summa och bias': ('neurala', _ids(80, 87) + ' 4.108 4.111'),
+    'Aktiveringsfunktioner': ('neurala', _ids(88, 95) + ' 4.109 4.110'),
 })
 
 # Agenter och miljöer (bygg-ai-agenter-miljoer-2026-12-01.py), först i kapitel 2.

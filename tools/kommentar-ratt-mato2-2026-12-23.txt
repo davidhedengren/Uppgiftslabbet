@@ -1,0 +1,24 @@
+1.410|\(\cos210^\circ=-\cos30^\circ\), eftersom punkten ligger till vänster om \(y\)-axeln.
+1.401|Då skär linjen \(y=a\) sinuskurvan två gånger under ett varv.
+1.405|\(\tan45^\circ=1\), och tangens har perioden \(180^\circ\).
+1.406|Cosinus är noll vid \(90^\circ\) och \(270^\circ\), ett halvt varv ifrån varandra.
+1.407|Båda vinklarna i första varvet är med, och perioden är \(360^\circ\).
+1.408|\(2x=180^\circ n\), och även perioden delas med 2.
+1.149|Amplituden är 5, och minustecknet framför cosinus ger en negativ fasvinkel.
+2.407|\(\ln x\) går mot \(-\infty\) när \(x\) närmar sig 0 från höger.
+2.408|\(e^{-x}=\dfrac1{e^x}\) går mot 0 när \(x\) växer.
+2.537|Funktionen växer före \(x=2\) och avtar efter.
+3.518|Alla punkter på linjen har avståndet 3 till axeln, så radien är lika stor överallt.
+4.406|Punkten ligger i tredje kvadranten, och vinkeln blir \(180^\circ+60^\circ\).
+4.401|\((2i)^2=-4\), och imaginärdelen 2 är positiv.
+4.460|Enligt faktorsatsen hör nollstället 2 ihop med faktorn \(x-2\).
+1.634|Vinkeln \(x-40^\circ\) är 0 först när \(x=40^\circ\).
+1.653|Vinkeln \(x-\dfrac\pi3\) är 0 först när \(x=\dfrac\pi3\).
+1.654|Toppen i \(x=0\) hamnar då i \(x=\dfrac\pi4\).
+1.657|Vinkeln \(x+20^\circ\) är 0 redan när \(x=-20^\circ\).
+1.658|Vinkeln \(x-45^\circ\) är 0 när \(x=45^\circ\), så grafen börjar där.
+2.548|Produktregeln ger en term för varje faktor som deriveras.
+2.549|Termen med \(u'\) kommer först i täljaren, och nämnaren är \(v\) i kvadrat.
+2.589|26 är större än amplituden 25, så värdet nås aldrig.
+2.595|\(\sqrt{4^2+3^2}=5\), och amplituden är funktionens största värde.
+1.701|Det blir två lösningar per varv, och intervallet är två varv.

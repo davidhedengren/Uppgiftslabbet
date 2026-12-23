@@ -5,7 +5,7 @@
 ## 1.349
 ? Hur många av elementen i A ligger också i B? Hur många blir då kvar som bara ligger i en av mängderna?
 ## 1.367
-? Vilka fält i ett Venndiagram hör till exakt en av mängderna? Vilket fält ska inte räknas med?
+? Vilka fält i ett venndiagram hör till exakt en av mängderna? Vilket fält ska inte räknas med?
 ## 1.148
 ? Hur många val finns det för varje fält? Påverkar färgen på ett fält valen för nästa?
 ## 1.122
@@ -368,7 +368,7 @@
 ## 4.321
 ? Vad är \(y\) när \(x=0\)? Vad säger differentialekvationen om \(y'\) där?
 ## 4.319
-? Vad är derivatan när tangenten är horisontell? Vilken av lösningarna efterfrågas?
+? Vad är derivatan när tangenten är horisontell? Vilken av lösningarna är positiv?
 ## 4.518
 ? När är \(y'\) noll? För vilket \(y\) är högerledet som störst?
 ## 4.50

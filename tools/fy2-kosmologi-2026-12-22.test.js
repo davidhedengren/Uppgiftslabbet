@@ -19,7 +19,7 @@ test('5.10 har samma relativa förskjutning för alla tre linjer',()=>{
 test('5.11 b använder avståndet utan att upprepa stegen i a',()=>{
   const t=q('5.11'),[a,b]=t.spelDelar;
   for(const item of [t,a,b,q('5.12')]) assert.doesNotMatch(item.t,/<div class="fig"><\/div>/);
-  assert.match(a.s,/8400/);
+  assert.match(a.s,/8(?:\\,)?400/);
   assert.match(b.t,/120 Mpc/);
   assert.doesNotMatch(b.t+b.s,/8 ?400|Hubbles lag/);
   assert.deepEqual(t.rättSvar,[8400/70,120*3.26]);

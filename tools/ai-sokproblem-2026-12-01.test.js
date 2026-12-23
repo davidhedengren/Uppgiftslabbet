@@ -15,7 +15,7 @@ test('struktur: 23 uppgifter i två delmoment, efter Agenter och miljöer',()=>{
  const fam={};for(const u of sp){a.equal(u.kap,2);(fam[u.familj]??=[]).push(u.id);}
  same(Object.keys(fam),['Formulera ett sökproblem','Välj och jämför sökalgoritmer']);a.equal(fam['Formulera ett sökproblem'].length,12);
  // Inte med (användaren 2026-12-01): agenttyper, spelträd i praktiken och att konstruera heuristiker.
- a.ok(!q('2.189'),'inga heuristikuppgifter 2.189–2.193');a.doesNotMatch(JSON.stringify(sp),/reflexagent|nyttobaserad|utvärderingsfunktion|felplacerade/);
+ a.ok(!bank.some(u=>/(konstruera|hitta på|föreslå|skapa) (en )?(egen |bättre )?heuristik/i.test(ren(u.t))),'ingen uppgift om att konstruera en heuristik');a.doesNotMatch(JSON.stringify(sp),/reflexagent|nyttobaserad|utvärderingsfunktion|felplacerade/);
  for(const u of sp){same(u.rättSvar,u.spelDelar.map(d=>d.rättSvar),u.id);a.doesNotMatch(u.t,/ul-alt|Välj alla/,u.id);a.equal(u.visaSomDelkort===true,u.spelDelar.length===1,u.id);
   for(const d of u.spelDelar){a.match(d.s,/facit-svar/);if(d.svarstyp==='alternativ'){a.equal(d.alternativ.filter(x=>x.ratt).length,1,u.id);a.ok(d.alternativ.every(x=>x.kommentar.length>15),u.id);}
    else if(d.svarFormat==='numeriskt'){a.ok(Number.isInteger(d.rättSvar));a.equal(d.tolerans,0);}}}

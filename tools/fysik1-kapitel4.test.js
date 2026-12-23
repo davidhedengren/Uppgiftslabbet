@@ -1,6 +1,6 @@
 'use strict';
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
-const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../uppgifter.js'),'utf8'),c);const q=id=>c.window.BANK.find(x=>x.id===id),g=9.82;
+const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../uppgifter.js'),'utf8'),c);require('./grundenheter.js')(c.window.BANK,'fy1');const q=id=>c.window.BANK.find(x=>x.id===id),g=9.82;
 // Givens independently transcribed during manual review. Do not extract numbers from the solution HTML.
 const tyngdkraft=[
  ['4.347',15*4.2],['4.350',136.8/5.7],['4.24',[588/g,588/g*8.87]],['4.356',18*(7.4-3.7)],
@@ -97,7 +97,7 @@ for(const[area,cases]of [['fjadrar',springs],['gravitation',gravity]])test(`Kapi
 });
 test('Avstånd kvadreras i gravitationsfacit och blykloten överlappar inte',()=>{
  assert.match(q('4.9').spelDelar[0].s,/\{\(5\{,\}0\\cdot10\^6\)\^2\}/);assert.match(q('4.348').s,/\\frac\{r\}\{4r\}/);assert.match(q('4.354').s,/\\frac\{R\}\{2R\}/);
- for(const id of ['4.379','4.385'])assert.match(q(id).s,/\\frac\{G M_\{2\}\}\{\(d-x\)\^2\}/);
+ for(const id of ['4.379','4.385'])assert.match(q(id).s,/\\d?frac\{G ?M_(?:2|\{2\})\}\{\(d-x\)\^2\}/);
  assert.match(q('4.746').t,/45,0 cm/);assert.match(q('4.746').t,/10\^\{-11\}/);
  assert.match(q('4.63').spelDelar[3].s,/\\frac\{29\{,\}46\}\{600\}/);
  assert.doesNotMatch(q('3.336').spelDelar[1].s,/komposanter från a/);

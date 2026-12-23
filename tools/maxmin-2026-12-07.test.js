@@ -61,8 +61,8 @@ test('största och minsta värde räknas om', () => {
 });
 
 test('tillämpningar räknas om', () => {
-  nara(extrem((x) => -2 * x * x + 80 * x - 300, 0, 40).xmax, R('3.1337'), 1e-3);
-  nara(extrem((t) => 20 * t - 5 * t * t, 0, 4).xmax, R('3.1338'), 1e-3);
+  nara(extrem((x) => -2 * x * x + 100 * x - 400, 0, 40).xmax, R('3.1337'), 1e-3);
+  nara(extrem((t) => 15 * t - 5 * t * t, 0, 4).xmax, R('3.1338'), 1e-3);
   nara(extrem((t) => -0.5 * t * t + 6 * t + 4, 0, 12).max, R('3.1339'));
   nara(extrem((x) => 200 * x - 0.5 * x * x - (40 * x + 3000), 0, 400).max, R('3.1340'));
   nara(extrem((t) => t ** 3 - 12 * t * t + 36 * t, 0, 7).max, R('3.1341'));

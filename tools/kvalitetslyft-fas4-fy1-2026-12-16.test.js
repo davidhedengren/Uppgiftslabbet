@@ -237,7 +237,7 @@ test('kommentarerna utgår från tankefelet i just det svaret (stickprov)', () =
   assert.match(k('9.65c', 'Alla reaktioner frigör energi oavsett produkter.'), /järnkärnor/);
   assert.match(k('9.10a', 'Radon-226, atomnummer 86.'), /masstalet måste också ändras/);
   assert.match(k('9.2c', 'Andelen blir exakt noll efter tre skikt.'), /tre tredjedelar/);
-  assert.match(k('9.26b', 'Elektroner har ingen massa.'), /0,00055 u/);
+  assert.match(k('9.26b', 'Elektronens massa är så liten att den kan försummas.'), /0,00055 u/);
   assert.match(k('9.47d', 'Beta-minus.'), /9 protoner och 6 neutroner/);
   assert.match(k('9.91c', 'Endast att byta dosenhet från mSv till µSv.'), /1 000 µSv/);
   assert.match(k('9.56c', 'Transporten blir svårare och aktiviteten minskar snabbare i patienten.'), /vänt på/);

@@ -140,7 +140,7 @@ test('Ma4 forandringshastigheter: 3.538–3.545 och svaren stämmer', () => {
   near(q2('3.543').rättSvar, (-1200 / 16) * -0.5, 1e-12, '3.543 cykelpump');
   near(q2('3.544').rättSvar, ((Math.PI * 30) / 2) * 2, 1e-12, '3.544 pizza');
   near(q2('3.545').rättSvar, ((2 * 10) / 20) * 0.5, 1e-12, '3.545 effekt');
-  assert.match(q2('3.539').kgInstruktion, /negativ ändringstakt/);
+  assert.match(q2('3.539').kgInstruktion, /negativ förändringshastighet/);
 });
 
 test('Enheter i Kunskapsgymmets svarsinstruktioner har rätt skiftläge (2026-12-04)', () => {
@@ -148,8 +148,8 @@ test('Enheter i Kunskapsgymmets svarsinstruktioner har rätt skiftläge (2026-12
   const alla = [...MATO1, ...MATO2, ...MA2];
   const kg = alla.map((q) => q.kgInstruktion || '').join('\n');
   for (const fel of ['Svara i °c', 'Svara i °f', 'Svara i kwh', 'Svara i n/s', 'Svara i k/s']) assert.ok(!kg.includes(fel), fel);
-  assert.match(q2('3.528').kgInstruktion, /N\/s/);
-  assert.match(q2('3.529').kgInstruktion, /K\/s/);
+  assert.equal(q2('3.528').svarEnhet, 'N/s');
+  assert.equal(q2('3.529').svarEnhet, 'K/s');
 });
 
 test('Ma3c deriverbarhet: 3.1280–3.1287 och svaren stämmer', () => {
@@ -280,9 +280,9 @@ test('Fy2 relativistisk_energi: 6.358–6.365, svaren godtas med vanliga tabellv
   ok('6.365', 2);
 });
 
-const FY1 = bank('uppgifter.js', 'BANK');
+const FY1 = require('./grundenheter.js')(bank('uppgifter.js', 'BANK'), 'fy1');
 const qn = (id) => FY1.find((x) => x.id === id);
-const FY2V = bank('uppgifter2.js', 'BANK2');
+const FY2V = require('./grundenheter.js')(bank('uppgifter2.js', 'BANK2'), 'fy2');
 
 test('Fy1 newton1: 4.1150–4.1159 räknas om från kraftjämvikten med g = 9,82 och tål g = 9,81', () => {
   for (let n = 1150; n <= 1159; n++) {
@@ -834,7 +834,7 @@ test('Ma4 imaginara_tal: 4.686–4.696 talmängder, realdel/imaginärdel och pot
   assert.deepEqual([...q2('4.692').rättSvar], [4, 2]);
   assert.equal(q2('4.694').rättSvar, '27*i'); // (−3i)³ = −27·i³ = 27i
   assert.equal(q2('4.695').alternativ.find((a) => a.ratt).txt, 'Punkten D'); // i^15 = i^3 = −i
-  assert.equal(q2('4.696').rättSvar, '-i');
+  assert.equal(q2('4.696').rättSvar, 'i'); // i^(−3) = 1/(−i) = i
 });
 
 test('Ma5 repetition_derivator: 3.371–3.380 räknas om med deriveringsreglerna', () => {
@@ -1375,7 +1375,7 @@ test('Ma4 trig_ekv_formler, andra omgången: 1.756–1.765 räknas om', () => {
   assert.deepEqual(svar('1.763'), los((x) => cos(2 * x) - 0.5));
   assert.ok(Math.abs(cos(60) + sin(30) - 1) < 1e-12);
   assert.ok(ratt('1.764')[0].startsWith('Ja'));
-  assert.deepEqual(svar('1.765'), los((x) => cos(x) ** 2 - sin(x) ** 2));
+  assert.deepEqual(svar('1.765'), los((x) => cos(x) ** 2 - sin(x) ** 2 - 0.5));
 });
 
 test('Ma4 forandringshastigheter, andra omgången: 3.554–3.563 räknas om', () => {
@@ -2125,7 +2125,7 @@ test('Fy1 acceleration: 3.889–3.898, sju på nivå 1 och tre på nivå 2 (2026
   assert.equal(qa('3.889').rättSvar, 2.5);
   assert.equal(qa('3.897').svarEnhet, 'km/h');
   // Tecknet tränas i 3.896, så riktningen står kvar men utan mallfrasen ”positiv riktning”.
-  assert.match(qa('3.896').t, /Hastigheter åt höger räknas positiva/);
+  assert.match(qa('3.896').t, /Hastigheter åt höger räknas som positiva/);
   assert.doesNotMatch(qa('3.896').t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /[Pp]ositiva? riktning/);
   const ratt = (id) => qa(id).alternativ.find((a) => a.ratt).txt;
   assert.equal(ratt('3.891'), 'Bilen');
@@ -2758,7 +2758,7 @@ test('Fy1 acceleration: 3.919–3.927, sju på nivå 1 och två på nivå 2 (202
   for (const id of ['3.919', '3.924', '3.926', '3.927']) assert.match(qa(id).t, /<svg/, id);
   // Negativt svar: frågan säger vilket håll som räknas positivt och frågar inte ”Hur stor”.
   assert.equal(qa('3.927').rättSvar, -2);
-  assert.match(qa('3.927').t, /Hastigheter uppför backen räknas positiva/);
+  assert.match(qa('3.927').t, /Hastigheter uppför backen räknas som positiva/);
   assert.doesNotMatch(qa('3.927').t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /Hur stor/);
   // Stenen lagras med tre värdesiffror så att både g = 9,82 och 9,81 godtas.
   assert.equal(qa('3.926').rättSvar, 1.53);

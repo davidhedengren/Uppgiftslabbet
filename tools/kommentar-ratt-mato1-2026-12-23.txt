@@ -1,0 +1,306 @@
+1.570|Linjen går genom den markerade punkten och har samma lutning som kurvan där.
+1.401|\(x\) ligger mindre än 2 steg från 5.
+1.402|\(-5\le2x+1\le5\) ger \(-6\le2x\le4\).
+1.403|\(x\) ligger mer än 4 steg från \(-2\), åt något av hållen.
+1.404|\(|3-x|=|x-3|\), så \(x\) ligger mindre än 1 steg från 3.
+1.405|\(x^2-9=(x-3)(x+3)\) är noll för båda värdena.
+1.406|Nämnaren före förkortningen är noll för båda värdena.
+1.407|\(x^2+4\) är alltid minst 4, så nämnaren blir aldrig noll.
+1.413|Ett absolutbelopp kan aldrig vara negativt.
+1.449|Alla exponenter är positiva heltal.
+2.800|Det är sekantens lutning när avståndet \(h\) går mot noll.
+2.501|Båda faktorerna har samma tecken där, så derivatan är positiv.
+2.502|\(-(x-2)^2\) är negativ på båda sidor om 2.
+2.516|\(f'(x)=3x(x+2)\) har nollställena 0 och \(-2\).
+3.303|Två sidor tar \(2x\) av stängslet, så sidan längs väggen är \(80-2x\).
+3.343|Fyra delar har längden \(x\) och två har längden \(y\).
+3.361|Derivatan går från plus till minus vid \(-1\) och från minus till plus vid 3.
+3.362|Derivatan byter tecken vid 1 men inte vid \(-2\), där faktorn är en kvadrat.
+3.385|Två sidor tar \(2x\) av räcket, så sidan längs väggen är \(60-2x\).
+3.395|Den andra sidan är \(\dfrac{144}{x}\), och omkretsen har två sidor av varje slag.
+3.466/a|\(1{,}2^x\) är större än 1 på hela intervallet, som har längden 5.
+3.468|Intervallen är lika långa, och funktionsvärdena är störst i det första.
+3.470/a|Integralen av \(x\) från 0 till 3 är 4,5, och \(\sqrt{x^2+1}\) är större än \(x\).
+3.474|Linjen ligger över parabeln, och integralen räknar övre minus undre.
+3.599|kW gånger timmar är kWh, som är en energi.
+3.636|Där har \(x+1\) och \(x-2\) olika tecken, och minustecknet gör derivatan positiv.
+3.638|Derivatan är noll i punkten men negativ på båda sidor.
+3.709|Delar under axeln räknas som negativa och kan väga tyngst.
+3.710|\((x-1)^2\) är positiv på båda sidor om 1, så derivatan är det också.
+4.24|Den ger 30, som är högst 40, och 40, som är högst 45.
+4.72|\(B=57^\circ\), och störst vinkel står mitt emot längst sida.
+4.82|Den använder två sidor och vinkeln mellan dem.
+4.151|Den ger 5, som är högst 7, och 7, som är högst 10.
+4.156|Till vänster är \(x\) negativt och nedåt är \(y\) negativt.
+4.160|”Högst 60” ger \(\le60\), och antal kan inte vara mindre än noll.
+4.161|Varje term är en tredjedel av den föregående.
+4.181|Punkten är skärningen mellan linjerna, och 808 är större än 640 och 500.
+4.303|Alla punkter på nivålinjen har samma värde på \(Z\), här 40.
+4.404|Den kräver just två sidor och vinkeln mellan dem.
+4.405|Den behöver en sida och vinkeln mitt emot den.
+4.406|Tangens är motstående katet delad med närliggande katet.
+1.453|Antalet stolar är alltid ett heltal, men sträcka, sidlängd och vikt kan ha decimaler.
+1.468|Nämnaren före förkortningen är \(3(x-5)(x+5)\).
+1.484|Båda delarna ger värdet 3 vid \(x=1\), så grafen hänger ihop.
+1.508|Den enda kandidaten är \(x=2\), och den gör nämnaren noll.
+1.526|Då är \(x^2=-a\) negativt, och det är omöjligt för reella tal.
+1.536|Den enda kandidaten är \(x=3\), och den gör nämnaren noll.
+2.681|\((x-5)^2\) är positiv på båda sidor om 5, så \(f\) växer hela vägen.
+2.690|Där har faktorerna olika tecken, så derivatan är negativ.
+2.691|\((x-2)^2\) är aldrig negativ, så \(f\) växer både före och efter.
+2.694|Funktionen växer före \(x=-8\) och avtar efter.
+2.695|Där ligger derivatans graf under \(x\)-axeln.
+2.696|Derivatan är negativ före \(x=\dfrac23\) och positiv efter.
+2.698|Minustecknet betyder att volymen minskar, och enheten är liter per minut.
+2.700|Där har faktorerna samma tecken, så derivatan är positiv.
+2.710|Derivatan går från positiv till negativ vid \(x=2\).
+2.711|Derivatan går från negativ till positiv vid \(x=8\).
+2.718|Derivatan är noll där men positiv på båda sidor.
+2.722|Konstanten försvinner när man deriverar, så \(f'(2)=3\cdot2^2\) alltid.
+2.729|Derivatan av \(3e^x\) är \(3e^x\).
+2.730|\(Ce^x\) är lika med sin derivata, och \(f(0)=7\) ger \(C=7\).
+2.738|\(f'(x)=-e^{-0{,}5x}\), och en potens av \(e\) är alltid positiv.
+3.802|Där har faktorerna olika tecken, så derivatan är negativ.
+3.813|Derivatan är \(3x^2\), och \(1^3-1=0\).
+3.817|Funktionen är kontinuerlig bara om gränsvärdet och funktionsvärdet är lika.
+3.823|Funktionen växer före \(x=2\) och avtar efter.
+3.853|Derivatan är noll där men positiv på båda sidor, så funktionen växer hela vägen.
+3.872|Där är den ena faktorn positiv och den andra negativ.
+3.880|Derivatan är negativ före \(x=-4\) och positiv efter.
+3.894|En kvadrat med minustecken är högst noll, så värdet är högst 7.
+3.916|En kvadrat är minst noll, så värdet är minst 3.
+3.926|Derivatan är noll där utan att byta tecken.
+3.927|Där är \(x+4\) positiv och \(x-2\) negativ.
+3.930|Där har faktorerna samma tecken, och minustecknet gör derivatan negativ.
+3.970|Derivatan är positiv före \(x=-2\) och negativ efter.
+3.974|Derivatan är negativ före \(x=-3\) och positiv efter.
+3.978|Derivatan är noll där men negativ på båda sidor, så funktionen avtar hela vägen.
+3.979|\((x+4)^3\) är negativ före \(x=-4\) och positiv efter.
+3.999|Där är \(x+3\) positiv och \(x-2\) negativ.
+3.1000|Där har faktorerna samma tecken, så derivatan är positiv.
+3.1025|\(-(x-2)^2\) är högst noll, så värdet är högst 8.
+1.539|Nämnaren är noll när \(x=2\), och förenklingen gäller bara för andra \(x\).
+2.771|Derivatan är \(2e^{0{,}5x}\), och \(4e^{0{,}5x}\) är \(f(x)-7\).
+3.1086|Derivatan är positiv före \(x=-6\) och negativ efter.
+3.1111|Där är båda faktorerna negativa, och produkten blir positiv.
+3.1112|Minustecknet gör derivatan positiv före \(x=-2\) och negativ efter.
+3.1113|\((x-6)^2\) är minst noll, så värdet är minst 8.
+3.1127|Grafen ligger aldrig under \(x\)-axeln, så ingen del bidrar negativt.
+3.1137|Grafen ligger över \(x\)-axeln mellan linjerna, så integralen är arean.
+1.820|En rät linje har varken hål eller hopp.
+1.821|Grafen hoppar från höjden 2 till höjden 3.
+2.1108|\(x^{1/2}\cdot x^{1/2}=x\), precis som \(\sqrt x\cdot\sqrt x=x\).
+2.1110|En horisontell tangent har lutningen 0, och lutningen är derivatan.
+3.1154|Derivatan är positiv på hela intervallet, så funktionen växer.
+4.494|I sinussatsen står varje sida över sinus för vinkeln mitt emot.
+2.1121|Derivatan är \(6e^{2x}\), som är 2 gånger \(3e^{2x}\).
+1.894|Talet 3 får stå i nämnaren, men \(x\) får inte det.
+1.898|Tillägget \(x(x-1)(x-2)\) är noll för alla \(x\) i tabellen.
+1.901|\((-2)\cdot(-3)=6\) och \(-2-3=-5\).
+1.903|Den blå kvadraten har sidan \(2x-3\), och \((2x-3)^2\) ger tre termer.
+1.918|Den ursprungliga nämnaren \(x-4\) är noll när \(x=4\).
+1.925|Grafen har ett hörn vid \(t=2\) men inget hopp.
+1.928|Ett enda värde kan inte vara lika med både 2 och 4.
+1.935|Ekvationen leder till \(5=-10\), som aldrig är sant.
+1.936|\(6x\cdot\dfrac1x=6\), \(6x\cdot\dfrac13=2x\) och \(6x\cdot\dfrac12=3x\).
+1.947|Saltmängden är alltid 20 g, men den delas på en allt större volym.
+2.1263|Derivatan är \(3x^2-12\), och den är noll när \(x=2\).
+2.1269|Funktionen avtar, så derivatan ska vara negativ.
+1.968|Nämnaren är \((x-1)(x+1)\), så \(x-1\) kan förkortas bort.
+1.974|\(x^2\) är minst noll, så nämnaren är då alltid större än noll.
+1.976|Nämnaren är \(x(x-3)\), som är noll just för 0 och 3.
+3.1251|Tangenten och grafen har samma höjd och samma lutning i punkten.
+3.1257|Den lägsta grafen ger den minsta arean på intervallet.
+4.571|Arean är 22,5, mot 12, 12 och cirka 21,2 för de andra.
+4.577|Punkterna för 50° och 130° ligger på samma höjd men på var sin sida om \(y\)-axeln.
+4.593|\(A\) är trubbig, så \(B\) kan bara vara den spetsiga av de två vinklarna.
+3.1262|Skillnaden mellan två primitiva funktioner är en konstant, här \(2-(-1)=3\).
+3.1266|Funktionen kan växa ända fram till en ändpunkt utan att derivatan blir noll där.
+1.984|När \(h\) går mot noll närmar sig sekanten tangenten.
+1.989|Grafen har tre nollställen, och en andragradsfunktion har högst två.
+1.1000|\(|x-4|\) skulle vara \(-2\), men ett avstånd kan inte vara negativt.
+4.608|Bara vid \(90^\circ\) är sinus 1. Mindre positiva värden ger två vinklar.
+4.627|\(180^\circ-25^\circ\) ger en punkt på samma höjd i enhetscirkeln.
+4.630|Den andra vinkeln, 128,5°, ger en vinkelsumma som är större än 180°.
+2.1308|Exponenten är negativ, så värdet minskar när \(t\) ökar.
+2.1310|Derivatan är ökningen per timme just vid \(t=4\).
+3.1288|Grafen stiger fram till toppen vid \(x=2\).
+3.1289|Derivatan är negativ, så tangenten lutar nedåt.
+3.1293|\(f'(x)=3(x-1)(x+1)\) är negativ mellan nollställena.
+3.1294|Derivatan är noll vid \(x=2\) men positiv på båda sidor.
+3.1296|Derivatan går från positiv till negativ vid \(x=-1\).
+2.1324|Derivatan är positiv och växer när funktionsvärdet växer.
+2.1335|\(g'(x)=5f'(x)=5k\cdot f(x)\), och \(5f(x)\) är \(g(x)\).
+3.1410|Grafen böjer nedåt överallt, så lutningen minskar hela tiden.
+3.1418|\(f''(0)=4\) är positiv, så grafen böjer uppåt i origo.
+3.1420|Där sjunker grafen till \(f'\), så dess lutning är negativ.
+3.1427|Grafen böjer nedåt överallt, så parabeln har en högsta punkt.
+3.1430|Derivatan är negativ både före och efter \(x=0\).
+1.1149|Koefficienten framför \(x^2\) är negativ, så parabeln öppnar sig nedåt.
+1.1153|Termen \(-2x^3\) bestämmer när \(x\) är långt från 0.
+1.1155|\(1-2-1+2=0\), och ett nollställe är ett \(x\) som ger värdet 0.
+1.1166|Faktorerna ger nollställena \(-1\), 1 och 3, och \(f(0)=3\) stämmer.
+1.1181|Den första faktorn är noll för \(-2\) och den andra för 3.
+1.1185|Grafen till \(g\) nuddar \(x\)-axeln i en enda punkt.
+1.1195|Grafen skär \(x\)-axeln minst en gång och högst tre gånger.
+4.637|Den kopplar ihop tre sidor med en vinkel.
+4.642|Vinkeln ligger mellan sidorna, och areasatsen använder sinus.
+4.644|Både \(a\) och \(b\) har sin motstående vinkel känd.
+4.651|Vinklarna ger bara formen. Triangeln kan vara hur stor eller liten som helst.
+4.657|Areasatsen använder sinus för vinkeln mellan sidorna.
+1.1210|Linjen skär kurvan i två punkter.
+1.1216|Grafen sjunker i punkten, så tangenten lutar nedåt.
+1.1223|Det är den enda av sekanterna som stiger.
+1.1228|Temperaturen ökar 8 °C på två timmar, mest av alla intervall.
+1.1235|Lutningen är noll bara om ändpunkterna ligger på samma höjd.
+1.1242|\(\dfrac2x=2x^{-1}\) har en negativ exponent.
+1.1256|Kvadreringsregeln ger också mittentermen \(2\cdot x\cdot4\).
+1.1274|\(x^2+1\) är alltid minst 1, så nämnaren blir aldrig noll.
+1.1281|Det går inte att dividera med noll.
+1.1292|\((-2)^2-4=0\), så nämnaren är noll.
+2.1348|När \(h\) går mot noll glider \(Q\) mot \(P\), och sekanten blir tangent.
+2.1354|\((3+h)^2=9+6h+h^2\), och 9 tar ut \(f(3)\).
+2.1355|Ju mindre \(h\) är, desto närmare tangenten ligger sekanten, men \(h\) får inte vara noll.
+2.1356|Gränsvärdet är derivatan \(N'(2)\), som mäts i bakterier per timme.
+2.1360|Differensen ska delas med \(h\) innan \(h\) går mot noll.
+2.1369|Grafen blir brantare åt höger, så sekanten är brantare än tangenten.
+4.673|Båda vinklarna ger en punkt på höjden 0,5 i enhetscirkeln.
+4.684|Två punkter på enhetscirkeln har höjden 0,5, och Elsa har bara med den ena.
+4.706|I en halv liksidig triangel med hypotenusan 2 är den långa kateten \(\sqrt3\).
+4.707|Både den kända och den sökta sidan är kateter.
+4.734|Den tredje vinkeln blir också känd, så sidan har alltid sin motstående vinkel.
+4.738|Sidan 7 cm ligger mitt emot \(v\), och 9 cm ligger mitt emot 50°.
+2.1379|Startvärdet spelar ingen roll för procenten. Här är \(k\) störst.
+2.1382|\(60e^{-0{,}1t}\) går mot noll, och kvar blir 20.
+2.1383|\(t\) är tiden i år och \(V\) är värdet i kronor.
+2.1388|Varje år är 95 % av mängden kvar, så förändringsfaktorn är 0,95.
+2.1399|\(N'(t)=0{,}3\cdot N(t)\), och 0,3 är 30 %.
+1.1319|\(x^2-9\) kan delas upp i \((x+3)(x-3)\).
+1.1340|\(x^2\) innehåller redan faktorn \(x\).
+1.1342|Division med ett bråk är multiplikation med det inverterade bråket.
+1.1355|Med nämnaren \(3x\) blir täljarna 3 och \(x\).
+1.1371|\(3x+6=3(x+2)\), så \(x+2\) är en gemensam faktor.
+1.1374|När \(x=0\) är det ursprungliga uttrycket \(\dfrac00\).
+1.1390|Täljaren är \(x(x-1)\) och nämnaren \((x+1)(x-1)\), så \(x-1\) kan förkortas bort.
+2.1412|\(x\) står i exponenten, så derivatan får faktorn \(\ln5\).
+2.1418|Derivatan är \(a^x\ln a\), och \(\ln e=1\).
+2.1420|\(2=e^{\ln2}\), och exponenterna multipliceras.
+2.1447|Kvoten är noll bara när täljaren \(f(3)-f(1)\) är noll.
+2.1453|Bara där är grafen lägre i slutet av intervallet än i början.
+2.1461|Kvoten är \(\dfrac{5-(-4)}{3}=3\), större än i de andra intervallen.
+2.1477|Faktorn 5 kommer från exponenten, som inte ändras.
+2.1482|\(D(e^{-x})=-e^{-x}\), och \(e^{-x}\) är positivt för alla \(x\).
+2.1494|\(f'(0)=k\cdot e^0=k\).
+2.1496|Derivatan i punkten är \(e^0=1\), och linjen stiger 1 enhet per steg.
+4.764|Formeln innehåller just de två sidorna och sinus för vinkeln mellan dem.
+4.801|5 cm är precis höjden från \(C\), så sidan når strålen i en enda punkt.
+4.803|Vinklarna 40° och 140° ger punkter på samma höjd i enhetscirkeln.
+4.804|Sinus för en vinkel kan inte vara större än 1.
+4.817|Avståndet från \(C\) till strålen är höjden \(b\sin A\).
+3.1433|Derivatan är volymens ökning per minut just vid \(t=20\).
+3.1439|Där sjunker grafen när man går åt höger.
+3.1444|Derivatan mäts i liter per mil och gäller när \(x=30\).
+3.1452|Lutningen är \(2\cdot1=2\), och linjen går genom \((1,\,1)\).
+1.1434|Precis över gränsen är priset 44 kr, så grafen får ett hopp.
+1.1436|\(3\cdot2=6\) och \(2+4=6\), så delarna möts.
+1.1443|Grafen har varken hopp eller hål vid \(x=1\).
+1.1449|Utan hopp måste grafen passera höjden 0 på väg från 4 till \(-2\).
+1.1461|Båda delarna ger \(a+b\) när \(x=1\).
+1.1470|\(\dfrac{2+6}{2}=4\).
+1.1479|Den enda kandidaten är \(x=-2\), och den gör nämnaren noll.
+1.1480|I varje led förkortas den egna nämnaren bort.
+4.828|Då är vinkeln den enda obekanta i formeln.
+4.834|\(\cos C\) är negativ, så \(c^2\) blir större än i en rätvinklig triangel med samma \(a\) och \(b\).
+4.846|\(10^2\) är större än \(6^2+7^2=85\), så den största vinkeln är trubbig.
+3.1467|Derivatan är \(4x\), och värdet är 0 när \(x=0\).
+3.1469|Funktionsvärdet 4 för \(x=1\) är en punkt på grafen.
+3.1473|\(1+C=5\) har bara en lösning, \(C=4\).
+3.1485|Derivatan är 5 i \(x=1\) för alla värden på \(C\).
+3.1499|Funktionen växer före \(x=3\) och avtar efter.
+3.1503|Andraderivatan är negativ, så grafen böjer nedåt.
+3.1508|Det största värdet kan ligga i en topp eller i en ändpunkt.
+3.1518|Derivatan \(3x^2\) är positiv på båda sidor om 0.
+2.1538|En negativ exponent betyder ett delat med potensen.
+2.1539|Tre faktorer \(x^{1/3}\) ger produkten \(x\).
+2.1544|Exponenten flyttas ned och minskar med 1: \(\dfrac13-1=-\dfrac23\).
+2.1546|\(x^{-1}\) har derivatan \(-x^{-2}\).
+2.1557|\(\dfrac{1}{2\sqrt x}\) blir mindre när \(x\) växer men aldrig noll.
+4.859|Punkten har koordinaterna \((\cos v,\,\sin v)\).
+4.867|Punkterna är spegelbilder i \(y\)-axeln och har samma \(y\)-koordinat.
+4.868|\(180^\circ\) är ett halvt varv, och båda koordinaterna byter tecken.
+4.877|\(360^\circ-40^\circ\) ger en punkt med samma \(x\)-koordinat.
+2.1572|\(f'(1)=4-8=-4\), som är negativt.
+2.1577|\(x^2\) har derivatan \(2x\), och \(-4x\) har derivatan \(-4\).
+2.1581|\(f'(1)=3-3=0\), så tangenten är horisontell.
+2.1585|\(x^2-4\) är negativ mellan nollställena.
+2.1586|\(f'(3)=2\cdot(-2)=-4\), som är negativt.
+2.1591|Där ligger grafen till \(f'\) ovanför \(x\)-axeln.
+1.1498|5 delat med ett allt större tal närmar sig 0.
+1.1503|Både täljaren och nämnaren blir noll, så man måste förkorta först.
+2.1605|Derivatan av en exponentialfunktion är alltid ett tal gånger funktionen själv.
+2.1607|Grafen avtar, så derivatan är negativ medan \(f(x)\) är positiv.
+2.1611|Derivatan är negativ, och den närmar sig noll när funktionsvärdet minskar.
+2.1621|\(0{,}02=2\ \%\), och derivatan är ökningstakten.
+2.1626|Funktionen kan skrivas \((1+e)e^{3x}\), och derivatan får faktorn 3.
+4.897|Båda vinklarna ger punkter med \(x\)-koordinaten 0,5.
+4.898|I tredje kvadranten är både \(x\)- och \(y\)-koordinaten negativa.
+4.909|\(360^\circ-126{,}9^\circ=233{,}1^\circ\) ger samma \(x\)-koordinat. Lisas 53,1° har positivt cosinusvärde.
+4.917|Linjen \(x=-1\) nuddar cirkeln i en enda punkt.
+3.1565|Dalen ligger på höjden \(-3\), och högra ändpunkten på höjden 6.
+3.1569|\(f(0)=0\) är minst och \(f(2)=4\) är störst.
+3.1578|\(x=0\) ligger utanför intervallet, och ändpunkten ger \(f(4)=16\).
+3.1584|Funktionen avtar hela vägen, så värdet är störst längst till vänster.
+2.1637|Derivatan i en punkt är tangentens lutning där.
+2.1641|Nivån mäts i cm och tiden i timmar.
+2.1650|Gränsvärdet är \(f'(2)\), och lutningen 0 betyder en horisontell linje.
+2.1652|Varje \(x\) byts mot \(x+h\), och \((x+h)^2=x^2+2xh+h^2\).
+4.925|Varje term är 3 gånger den föregående.
+4.931|Första termen är 3, kvoten är 2 och antalet termer är 6.
+4.948|Bidrag A ger cirka 343 900 kr och bidrag B 345 000 kr.
+2.1668|\(D(a^x)=a^x\ln a\) med \(a=2\).
+2.1673|\(\ln0{,}5\) är negativ, eftersom basen är mindre än 1.
+2.1690|\(e^{0{,}3}\approx1{,}35\), som är större än 1,3.
+4.958|\(b\) är kateten intill \(v\), och \(c\) är hypotenusan.
+4.980|Kateten i täljaren är kortare än hypotenusan i nämnaren.
+2.1705|\(3x^2\) har derivatan \(6x\), och konstanten 7 försvinner.
+2.1718|\(x^{-2}\) har derivatan \(-2x^{-3}\).
+2.1739|\(x^2\) har derivatan \(2x\), och konstanten 5 försvinner.
+2.1750|\(6\cdot\dfrac12x^{-1/2}=3x^{-1/2}\), och den negativa exponenten hör till nämnaren.
+1.1533|Där stiger grafen brantast.
+1.1534|Den går genom två punkter, medan en tangent nuddar kurvan i en punkt.
+1.1566|Gränsvärdet säger vad funktionen närmar sig, inte vad \(f(3)\) är.
+1.1593|För att vara kontinuerlig måste gränsvärdet och funktionsvärdet vara lika.
+1.1599|Då kan grafen varken ha hål eller hopp i punkten.
+1.1610|Funktionen är inte definierad för \(x=0\).
+1.1618|Grafen passerar höjden 0 en gång på väg ned till \(-1\) och en gång på väg upp.
+2.1772|Nämnaren \(b-a\) är positiv, så täljaren måste också vara det.
+2.1783|\(80\cdot3=240\), oavsett hur farten har ändrats på vägen.
+2.1796|Derivatan är ökningen per dag just vid \(t=10\).
+2.1797|Lutningen är noll, så linjen varken stiger eller sjunker.
+2.1799|Volymen mäts i liter och tiden i minuter.
+2.1803|Derivatan är negativ och mäts i kronor per vara.
+2.1804|Det är den enda punkten där grafen sjunker.
+2.1811|Grafen sjunker i \(A\) och stiger i \(B\).
+2.1813|Grafen sjunker från toppen vid \(-1\) till botten vid 3.
+2.1815|Mätaren visar farten just då, inte ett medelvärde över en tid.
+2.1816|Tecknet visar riktningen, och talet 2 är farten.
+2.1820|Farten börjar på 0, så den måste till slut vara större än medelvärdet 8.
+2.1837|Det går inte att dividera med noll.
+2.1860|\(f'(2)=5-2=3\), som är positivt.
+2.1863|Där ligger grafen till \(f'\) ovanför \(x\)-axeln.
+2.1872|\(f'(x)=(x+2)(x-4)\) är negativ mellan nollställena.
+2.1892|Exponenten flyttas ned och minskar med 1, från \(-5\) till \(-6\).
+2.1893|\(x^{1/2}\) har derivatan \(\dfrac12x^{-1/2}\).
+2.1898|\(\sqrt x=x^{1/2}\), och i nämnaren blir exponenten negativ.
+2.1902|\(f'(x)=-\dfrac1{x^2}\) är alltid negativ.
+2.1908|Exponenten \(-3\) flyttas ned, så derivatan är \(-12x^{-4}\).
+1.1633|Lutningen är sträckan delad med tiden, och det är en medelhastighet.
+1.1649|\(\dfrac{f(3)-f(1)}{2}=4\) ger skillnaden 8.
+1.1655|Grafen blir flackare åt höger, och sekantens lutning ligger mellan tangenternas.
+1.1671|\(\dfrac3x\) går mot noll men är alltid positivt.
+1.1700|5 delat med ett allt större tal blir allt mindre.
+2.1510|\(e^2\approx7{,}4\) är mindre än 10, och \(e^3\approx20\) är större.
+2.1512|\(\ln6\) är just den exponent som ger \(e^x=6\).
+2.1516|Logaritmen av en produkt är summan av logaritmerna.
+2.1528|Speglingen byter plats på \(x\) och \(y\), och \(x=e^y\) ger \(y=\ln x\).
+1.1419|Faktorerna ger nollställena \(-2\), 1 och 3, och \(p(0)=6\) stämmer.

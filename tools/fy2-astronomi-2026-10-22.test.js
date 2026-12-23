@@ -18,7 +18,7 @@ test('Teleskopets fotonantal följer effekt dividerad med fotonenergi',()=>{
 test('Kalibrering, språk och hjälpmedel fungerar även på fristående delkort',()=>{
  for(const id of ids)for(const d of [q(id),...(q(id).spelDelar||[])]){assert.equal(d.miniräknare,true,id);assert.equal(d.geogebra,false,id);assert.ok(d.traningsniva>=1&&d.traningsniva<=5,id);assert.doesNotMatch(d.t+d.s,/bolometr|enfärgsmodell/i);assert.match(d.s,/facit-svar/);}
  assert.equal(q('5.30').spelDelar[1].traningsniva,5);assert.equal(q('5.35').spelDelar[1].traningsniva,5);assert.equal(q('5.42').spelDelar[5].traningsniva,5);assert.equal(q('5.42').spelDelar[0].traningsniva,2);assert.equal(q('5.42').spelDelar[2].traningsniva,2);
- for(const id of ['5.32','5.39'])assert.match(q(id).spelDelar[1].s,/5772/);
+ for(const id of ['5.32','5.39'])assert.match(q(id).spelDelar[1].s,/5(?:\\,)?772/);
  for(const d of q('5.35').spelDelar){assert.deepEqual(Array.from(d.svarEtiketter),['A','B']);assert.equal(d.svarsstruktur,'ordnad');}
 });
 test('Två omgjorda begreppskort skiljer absolut från skenbar magnitud',()=>{

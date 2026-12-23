@@ -88,7 +88,7 @@ KG = {
         '0.1200': BRÅK, '0.1210': BRÅK, '0.1212': BRÅK, '0.1201': BRÅK_ENKLAST, '0.1203': BRÅK_ENKLAST, '2.678': 'Svara med en formel.',
     },
     'uppgiftermatf1.js': {'2.701': 'Svara med sex decimaler.', '4.469': 'Svara med kvoten mellan felen.', '1.820': 'Svara med en mängd.', '1.821': 'Svara med en mängd.'},
-    'uppgiftermato1.js': {'2.648': r'Svara med ett uttryck i a.', '2.712': 'Svara med två decimaler.', '2.821': 'Svara i individer per år.',
+    'uppgiftermato1.js': {'2.648': r'Svara med ett uttryck i a.', '2.712': 'Svara med två decimaler.',
                           '3.1600': 'Svara i areaenheter.'},
 }
 # Delkort som saknade kortets instruktion i Kunskapsgymmet: fil → [{id: (etiketter, text)}]
@@ -96,10 +96,10 @@ DELAR = {
     'uppgiftermatf1.js': [{'1.35': ('ab', 'Du kan svara med exakt bråk, decimaltal eller procent.'), '2.699': ('a', 'Avrunda till fyra decimaler.')},
                           {'1.696': ('c', 'Svara med ett heltal.'), '1.708': ('cd', 'Svara med ett heltal.'), '1.725': ('b', 'Svara med ett heltal.'),
                            '1.728': ('c', 'Svara med ett heltal.')},
-                          {'2.699': ('b', 'Svara i procent. Avrunda till två värdesiffror.')}],
+                          {'2.699': ('b', 'Avrunda till två värdesiffror.')}],
     'uppgiftermato1.js': [{'2.25': ('a', 'Svara med f, a och h.')}],
     'uppgiftermato2.js': [{'1.487': ('b', 'Svara exakt.'), '2.282': (['negativ', 'positiv'], 'Avrunda till tre decimaler.'),
-                           '2.109': ('abcd', 'Skriv den vågräta asymptotens y-värde.')}],
+                           '2.109': ('abcd', 'Skriv den vågräta asymptotens \\\\(y\\\\)-värde.')}],
 }
 TOL = {
     'uppgifter.js': {'2.11': [6e7, 0.24, 0.02], '2.255': 0, '2.222': 0.005},

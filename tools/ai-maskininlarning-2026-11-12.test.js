@@ -11,17 +11,17 @@ const del=k=>{const u=q(k.slice(0,-1)),d=u.spelDelar.find(x=>x.etikett===k.slice
 const ml=bank.filter(u=>u.id.startsWith('4.')); // kap 3 sedan 2026-12-01; id-prefixet är oförändrat
 const r3=x=>Math.round(x*1000)/1000;
 
-test('struktur: fem områden med två delmoment och minst tio uppgifter per delmoment',()=>{
+test('struktur: sju områden med två delmoment och minst tio uppgifter per delmoment',()=>{
  // Maskininlärning är kapitel 3 sedan 2026-12-01 (lärarens kursindelning); id:na börjar fortfarande med 4.
  a.equal(c.window.KAPNAMNAI[3],'Maskininlärning');
- a.equal(JSON.stringify(Object.keys(c.window.OMRAI[3])),JSON.stringify(['ml_grunder','klassmatris','regression','knn_kmeans','neurala']));
+ a.equal(JSON.stringify(Object.keys(c.window.OMRAI[3])),JSON.stringify(['ml_grunder','beslutstrad','logistisk_regression','klassmatris','regression','knn_kmeans','neurala']));
  a.equal(c.window.OMRAI[3].neurala,'Fördjupning: neurala nätverk');
- // Fyra områden fick fyra fristående uppgifter var den 4 december.
+ // Fyra områden fick fyra fristående uppgifter var den 4 december. Ytterligare 50 tillkom 23 december.
  a.equal(ml.filter(u=>u.spelDelning==='deluppgifter').length,84);
  const egna=Array.from(ml.filter(u=>!u.spelDelning),u=>u.id);
- a.deepEqual(egna.sort(),Array.from({length:16},(_,i)=>'4.'+(96+i)).sort());
+ a.deepEqual(egna.sort(),Array.from({length:66},(_,i)=>'4.'+(96+i)).sort());
  const fam={};for(const u of ml){a.ok(c.window.OMRAI[u.kap][u.omr],u.id);a.equal(u.kap,3,u.id);((fam[u.omr]??={})[u.familj]??=[]).push(u.id);}
- a.equal(Object.keys(fam).length,5);
+ a.equal(Object.keys(fam).length,7);
  for(const [omr,f] of Object.entries(fam)){a.equal(Object.keys(f).length,2,omr);for(const [n,ids] of Object.entries(f))a.ok(ids.length>=10,omr+' '+n);}
  a.ok(fam.klassmatris['Beräkna utvärderingsmått'].length>=10,'många klassificeringsmatriser');
 });

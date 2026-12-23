@@ -1083,7 +1083,7 @@
 ? Hur mycket ändras \(y\) när \(x\) går från 0 till 4? Är ändringen positiv eller negativ?
 
 ## 1.864
-? Hur mycket vatten finns i behållaren efter 2 minuter och efter 6 minuter?
+? Hur mycket vatten finns i badtunnan efter 2 minuter och efter 6 minuter?
 
 ## 1.982
 ? Vilka två punkter ligger sekanten på? Vilka två punkter kan du läsa av på tangenten?
@@ -2578,10 +2578,10 @@
 ? Hur lång är den andra sidan om den ena är \(x\)? Var är omkretsens derivata noll?
 
 ## 3.343
-? Hur många stängselsträckor har längden \(x\), och hur många har längden \(y\)?
+? Hur många av listens delar har längden \(x\), och hur många har längden \(y\)?
 
 ## 3.345
-? Hur mycket stängsel blir kvar till sidan längs väggen om de korta sidorna är \(x\)?
+? Hur mycket staket blir kvar till sidan längs väggen om de korta sidorna är \(x\)?
 
 ## 3.346
 ? Hur många stängselsträckor går ut från väggen? Hur mycket stängsel blir kvar?
@@ -2713,7 +2713,7 @@
 ? Hur skriver du arean som en funktion av \(x\)? För vilket \(x\) är den störst?
 
 ## 3.885
-? Hur mycket stängsel blir kvar till sidan längs väggen om de andra två är \(x\)?
+? Hur mycket sarg blir kvar till sidan längs väggen om de andra två är \(x\)?
 
 ## 3.911
 ? Hur mycket stängsel blir kvar till sidan längs väggen om de andra två är \(x\)?
@@ -2743,7 +2743,7 @@
 ? Hur stor är intäkten för \(x\) kilo? Hur får du vinsten av den och kostnaden?
 
 ## 3.1065
-? Hur lång är sidan längs väggen om de andra två är \(x\)? Vad är arean när \(A'(x)=0\)?
+? Hur lång är sidan längs stranden om de andra två är \(x\)? Vad är arean när \(A'(x)=0\)?
 
 ## 3.1076
 ? Vad blir kostnaden per affisch för var och en av de fyra storlekarna?
@@ -2785,7 +2785,7 @@
 ? Hur hög är rektangeln när bredden är \(x\)? Vad blir arean?
 
 ## 3.38
-? Hur får du intäkten av antalet sålda enheter och priset? För vilket \(x\) är den störst?
+? Hur får du intäkten av antalet sålda termosar och priset? För vilket \(x\) är den störst?
 
 ## 3.68
 ? Vilken funktion beskriver skillnaden? Vad är den där derivatan är noll och i ändpunkterna?
@@ -3233,7 +3233,7 @@
 ## 3.1273
 ? Hur skriver du vinsten som en funktion av \(x\)? Hur påverkar skatten den?
 ?a Hur får du intäkten av priset och antalet? Hur får du sedan vinsten?
-?b Hur många enheter väljer företaget, uttryckt i \(t\)? Hur stor blir statens intäkt då?
+?b Hur många ryggsäckar väljer företaget, uttryckt i \(t\)? Hur stor blir statens intäkt då?
 
 ## 3.1435
 ? I vilka två punkter går tangenten genom rutnätets hörn? Vilken lutning får du?
@@ -3844,7 +3844,7 @@
 ? Vad är \(2^1\) och \(2^3\)? Vad ska skillnaden delas med?
 
 ## 2.821
-? Hur stor är populationen när \(t=0\) och \(t=10\)? Hur litet intervall kring \(t=5\) kan du välja för den momentana hastigheten?
+? Hur många storkar finns det när \(t=0\) och \(t=10\)? Hur litet intervall kring \(t=5\) kan du välja för den momentana hastigheten?
 
 ## 2.822
 ? Vad är \(f(1)\) och \(f(3)\)? Vad ska skillnaden delas med?
@@ -4769,13 +4769,13 @@
 ? Vilka funktioner har derivatan \(12x^3\)? Vad blir \(C\) när \(F(0)=-1\)?
 
 ## 3.1014
-? Vilken funktion har hastigheten som derivata? Var är bilen när \(t=0\)?
+? Vilken funktion har hastigheten som derivata? Var är cyklisten när \(t=0\)?
 
 ## 3.898
 ? Vilken funktion har hastigheten som derivata? Var är bilen när \(t=0\)?
 
 ## 3.1100
-? Vilken funktion har hastigheten som derivata? Var är bilen när \(t=0\)?
+? Vilken funktion har hastigheten som derivata? På vilken höjd är drönaren när \(t=0\)?
 
 ## 3.1052
 ? Hur skriver du \(F(1)\) med konstanten \(C\) kvar? Vad är \(e^0\)?
@@ -5042,7 +5042,7 @@
 ? Vad blir integralen, uttryckt i \(k\)? Vad ska den vara lika med?
 
 ## 3.167
-? Var skär graferna varandra? Vilken av dem ligger överst där emellan?
+? Var skär graferna varandra? Vilken av dem ligger överst däremellan?
 
 ## 3.179
 ? Vilket av \(F\)-värdena hör till den övre gränsen? Kan integralen bli negativ?
@@ -5096,7 +5096,7 @@
 ? Hur stora är areorna ovanför och under axeln? Hur mycket ändras då \(f\) från \(x=0\) till \(x=4\)?
 
 ## 3.323
-? För vilka \(x\) är \(x^2=x+2\)? Vilken graf ligger överst där emellan?
+? För vilka \(x\) är \(x^2=x+2\)? Vilken graf ligger överst däremellan?
 
 ## 3.324
 ? Vad blir integralen om \(k\) får stå kvar? Vad ska den vara lika med?
@@ -5108,7 +5108,7 @@
 ? Hur skriver du in integranden och gränserna i verktyget? När ska du avrunda?
 
 ## 3.428
-? För vilka \(x\) är \(f(x)=g(x)\)? Vilken graf ligger överst där emellan?
+? För vilka \(x\) är \(f(x)=g(x)\)? Vilken graf ligger överst däremellan?
 
 ## 3.461
 ? Hur skriver du in exponenten \(-x^2\) i verktyget så att bara \(x\) kvadreras?
@@ -5149,7 +5149,7 @@
 ? Vad får du när du deriverar en integral med avseende på dess övre gräns?
 
 ## 3.501
-? Vilken funktion har derivatan \(2x+1\)? Vilka sidor och vilken höjd har parallelltrapetset i figuren?
+? Vilken funktion har derivatan \(2x+1\)? Vilka sidor och vilken höjd har parallelltrapetsen i figuren?
 
 ## 3.502
 ? Vilken funktion har derivatan \(x^2\)? Vad är \(4^3\) och \(1^3\)?
@@ -5164,7 +5164,7 @@
 ? Vad händer med integralens värde när \(b\) växer? Hur kan verktyget hitta det \(b\) som ger 1?
 
 ## 3.537
-? För vilka \(x\) är \(x^2=2x+3\)? Vilken graf ligger överst där emellan?
+? För vilka \(x\) är \(x^2=2x+3\)? Vilken graf ligger överst däremellan?
 
 ## 3.580
 ? Hur skriver du in \(e^{-x^2}\) och de två gränserna i verktyget?
@@ -5236,7 +5236,7 @@
 ? Vad säger huvudsatsen om \(G'(x)\)? Vad blir det när \(x=3\)?
 
 ## 3.725
-? För vilka \(x\) är \(4-x^2=x+2\)? Vilken graf ligger överst där emellan?
+? För vilka \(x\) är \(4-x^2=x+2\)? Vilken graf ligger överst däremellan?
 
 ## 3.750
 ? Vilken funktion har derivatan \(6x^2\)? Vad är den när \(x=2\) och när \(x=1\)?
@@ -5410,7 +5410,7 @@
 ? Var skär graferna varandra, uttryckt i \(k\)? Vad blir arean, uttryckt i \(k\)?
 
 ## 5.07
-? Vilken funktion har derivatan \(2x+1\)? Hur kan du kontrollera arean med ett parallelltrapets?
+? Vilken funktion har derivatan \(2x+1\)? Hur kan du kontrollera arean med en parallelltrapets?
 
 ## 5.11
 ? Hur mycket ändras \(f\) från \(x=0\) till \(x=2\)? Vad var den från början?
@@ -5606,7 +5606,7 @@
 ? Vilken enhet får effekten gånger tiden när tiden är i minuter? Hur gör du om den till kWh?
 
 ## 3.48
-? För vilka \(x\) är \(4-x^2=x\)? Vilken kurva ligger överst där emellan?
+? För vilka \(x\) är \(4-x^2=x\)? Vilken kurva ligger överst däremellan?
 
 ## 3.60
 ? Vad betyder arean under hastighetsgrafen? Vilken figur bildar den?
@@ -5725,7 +5725,7 @@
 ? Vilken funktion har varje term i hastigheten som derivata? Vilka gränser gäller?
 
 ## 3.433
-? Vilken faktor behövs framför \(e^{0{,}15t}\) när du går baklänges? Behövs startpopulationen?
+? Vilken faktor behövs framför \(e^{0{,}15t}\) när du går baklänges? Behöver du veta antalet från början?
 
 ## 3.434
 ? Vid vilka tidpunkter är hastigheten noll? Vilket tecken har den i varje intervall?
@@ -5823,13 +5823,13 @@
 ? Vad betyder arean under grafen? Vilken funktion har derivatan \(12-0{,}5t\)?
 
 ## 3.594
-? Hur långt kör cyklisten på 6 sekunder? Var var cyklisten från början?
+? Hur långt kör cyklisten på 6 sekunder? Vilket läge hade cyklisten från början?
 
 ## 3.595
 ? Vilken funktion har derivatan \(2t+25\)? Vilken är den undre gränsen?
 
 ## 3.596
-? Hur mycket ökar populationen på 4 år? Hur stor var den från början?
+? Hur mycket ökar älgstammen på 4 år? Hur stor var den från början?
 
 ## 3.597
 ? Vad betyder arean under grafen? Vilken funktion har derivatan \(18-0{,}6t\)?
@@ -7875,7 +7875,7 @@
 ? Vad blir ekvationen om du ersätter \(x^2\) med \(t\)? Hur många \(x\) ger varje positivt \(t\)?
 
 ## 1.283
-? Vad kan du bryta ut? Hur faktoriserar du sedan \(x^2-9\)?
+? Vad kan du bryta ut? Hur faktoriserar du sedan \(x^2-100\)?
 
 ## 3.33
 ? Vad blir \(p(1)\), uttryckt i \(a\)? Hur många gånger finns faktorn \(x-1\) i polynomet?

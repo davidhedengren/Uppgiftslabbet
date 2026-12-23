@@ -128,7 +128,7 @@ test('primitiva_villkor och storsta_minsta: svaren räknas om',()=>{
   assert.equal(get('3.1262').alternativ.find(a=>a.ratt).txt,'\\(F(5)-G(5)=3\\)');
   const L=x=>x*(30-2*x)**2,[x1,v1]=get('3.1263').rättSvar;assert.equal(L(x1),v1);for(let x=0.1;x<15;x+=0.1)assert.ok(L(x)<=v1+1e-9);
   const g=x=>x**3-6*x*x+9*x,xs=[];for(let x=0;x<=5.0001;x+=0.001)xs.push(g(x));assert.deepEqual(get('3.1264').rättSvar,[Math.round(Math.max(...xs)),Math.round(Math.min(...xs))+0]);
-  const A=x=>x*(40-2*x);let m=0;for(let x=0;x<=20;x+=0.01)m=Math.max(m,A(x));nara(m,get('3.1265').rättSvar,'3.1265');
+  const A=x=>x*(36-2*x);let m=0;for(let x=0;x<=18;x+=0.01)m=Math.max(m,A(x));nara(m,get('3.1265').rättSvar,'3.1265');
   assert.match(get('3.1266').alternativ.find(a=>a.ratt).txt,/eller i en ändpunkt/);
 });
 test('polynomfunktioner och tangent_sekant: svaren räknas om',()=>{

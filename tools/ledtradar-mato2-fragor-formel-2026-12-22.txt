@@ -814,7 +814,7 @@
 ## 3.86
 ? Vilken funktion har derivatan \(\frac1x\)? Vad är \(\ln(e^2)\)?
 ## 3.88
-? Vad får du om du deriverar \(e^{2x}\) och \(\sin3x\)? Vad måste du då kompensera för?
+? Vad får du om du deriverar \(e^{4x}\) och \(\sin3x\)? Vad måste du då kompensera för?
 ## 3.90
 ? Hur hög är en rektangel som har samma area och samma bredd som området under grafen?
 ## 3.112
@@ -1001,7 +1001,7 @@
 ## 3.214
 ? Vilken figur bildar området under hastighetsgrafen? Vad betyder dess area?
 ## 3.221
-? Hur många detaljer hinner maskinen göra under en mycket kort stund? Vad ger summan av alla dem?
+? Hur många muggar hinner fabriken göra under en mycket kort stund? Vad ger summan av alla dem?
 ## 3.225
 ? Hur räknar du ut ett medelvärde av ett flöde? Går modellen genom hela perioder under 6 minuter?
 ## 3.230

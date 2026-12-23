@@ -1,0 +1,163 @@
+# fy1
+4.324 Hur många meter är 3,0 cm? Hur stor kraft skulle behövas för en hel meter?
+4.350 Hur stor är tyngdkraften på varje kilogram på den planeten?
+4.389 Hur stor del av normalkraften är friktionen?
+4.64 Vad säger fjäderkonstanten om kraften för varje meter? Vad är givet i varje del?
+4.64a Hur stor kraft behövs för varje meter? Hur stor del av en meter är 0,15 m?
+4.64c Hur stor kraft behövs för en hel meter? Hur stor del av den är 28 N?
+4.190a Hur stor är tyngdkraften på varje kilogram på Mars?
+4.467 Hur stor är tyngdkraften på ett kilogram?
+4.677a Hur många newton är 34,0 kN? Hur stor kraft krävs för att ge 1 kg den accelerationen?
+4.677b Hur stor kraft krävs för att ge 1 kg den accelerationen?
+4.677d Är massan större eller mindre än ett kilogram? Hur stor kraft skulle 1 kg kräva?
+4.675a Hur många newton behövs per kilogram för accelerationen 20,5 m/s²?
+4.675b Hur många newton behövs per kilogram för accelerationen 0,045 m/s²?
+4.678a Hur många newton blir det på varje kilogram av Pelle?
+4.679a Hur stor massa ska kraften 32 N accelerera?
+4.737 Hur beror gravitationskraften på avståndet? Får du först fram avståndet eller dess kvadrat?
+4.749b Hur beror fallsträckan på tiden? Får du först fram tiden eller tiden i kvadrat?
+4.518 Hur stor är normalkraften på ett horisontellt underlag? Hur stor del av den är 3,21 N?
+4.526c Hur stor är friktionskraften när farten är konstant? Hur stor del av normalkraften är den?
+4.729b Hur stor är retardationen? Hur stor kraft behövs för varje kilogram?
+4.586a Hur stor del av tyngdkraften verkar längs backen? Hur stor är den delen för ett kilogram?
+4.1370 Hur mycket ökar accelerationen när kraften ökar med 0,20 N?
+5.322 Hur många joule uträttar motorn varje sekund?
+5.16 Hur stor rörelsemängd har 30 kg vid farten 1 m/s? Vilken massa har en proton?
+5.16a Hur stor rörelsemängd har 30 kg vid farten 1 m/s?
+5.301 Hur stor rörelsemängd skulle lådan ha vid farten 1 m/s?
+5.312 Hur stor rörelsemängd skulle bollen ha vid farten 1 m/s?
+5.280 Hur stor rörelsemängd har varje kilogram av bollen?
+5.20b Hur många joule är 5,4 kJ? Hur många joule uträttar kraften på varje meter?
+5.21c Hur många joule uträttar maskinen varje sekund?
+5.23c Hur mycket ökar datorns lägesenergi för varje meter den lyfts?
+5.142 Hur många joule är 1,9 kJ? Hur stor rörelseenergi har varje kilogram av löparen?
+5.326 Hur många procent av den mottagna effekten är 400 W?
+5.306 Hur stor impuls ger kraften varje sekund?
+5.133b Hur stor är drivkraften jämfört med motståndskraften när farten är konstant? Hur många meter kör bilen varje sekund?
+5.368b Hur stor impuls ger motorn varje sekund?
+5.197 Hur många joule krävs för att lyfta 1 kg lika högt?
+5.207 Hur stort hade arbetet varit om kraften var riktad längs golvet? Hur stor del av det är 212,5 J?
+5.346 Hur många joule uträttas på varje meter?
+5.352 Hur stor rörelseenergi har 1 kg vid farten 4,0 m/s?
+5.504a Vad är massan i kilogram? Får du först fram farten eller farten i kvadrat?
+5.504b Får du först fram farten eller farten i kvadrat?
+5.505a Hur stor rörelseenergi har 1 kg vid farten 12,4 m/s?
+5.497c Vad är lägesenergin i joule? Hur stor är den för varje kilogram på höjden 2,45 m?
+5.535c Hur många meter är 2,37 cm? Hur beror fjäderenergin på hoptryckningen?
+5.703 Hur stor rörelseenergi har 1 kg vid farten 400 m/s?
+5.884 Lyftarbetet är lika med ökningen av lägesenergin. Hur många joule krävs för varje meter?
+6.2a Hur stor är tyngdkraften på varje kilogram?
+6.17c Hur stor massa ska kraften 12,74 N accelerera?
+6.51c Hur stor är tyngdkraften på ett kilogram?
+6.55a Hur stor är tyngdkraften på varje kilogram av elefanten?
+6.98b Hur stor är tyngdkraften på ett kilogram? Är 24 N mer eller mindre än så?
+6.422b Hur många newton är 0,30 MN? Hur stor är tyngdkraften på ett kilogram?
+7.144 Hur många joule behövs för att värma 20 g kvicksilver en grad?
+8.3a Hur många volt behövs för strömmen 1 A genom resistorn?
+8.38 Vad säger resistansen 400 Ω om hur många volt som behövs för varje ampere?
+8.45a Hur många joule ger batteriet varje coulomb? Hur många coulomb passerar varje sekund?
+8.69 Hur stor kraft verkar på varje coulomb i fältet? Vilka två krafter är lika stora när droppen svävar?
+8.69a Hur stor kraft verkar på varje coulomb i fältet?
+8.70 Hur många newton är 4,5 mN? Får du först fram avståndet eller dess kvadrat?
+8.75 Hur många volt behövs för strömmen 1 A genom resistorn? Vad beror effekten på?
+8.75a Hur många volt behövs för strömmen 1 A genom resistorn?
+8.78 Hur stor laddning passerar varje sekund? Hur stor laddning har en elektron?
+8.83 Hur många coulomb passerar varje sekund? Hur många elektroner behövs för en coulomb?
+8.110 Hur stor laddning passerar lampan varje sekund? Hur stor laddning har en elektron?
+8.104d Hur stor massa ska den resulterande kraften accelerera?
+8.124c Hur många volt behövs för strömmen 1 A genom 300 Ω?
+8.140b Hur många ampere är 24,3 mA? Hur många volt behövs för varje ampere genom R₁?
+8.152a Hur många coulomb är 5,0 nC? Hur många joule krävs för varje coulomb?
+8.194 Hur många joule använder lampan varje sekund?
+8.306 Hur beror kraften på avståndet? Får du först fram avståndet eller dess kvadrat?
+8.311 Hur många coulomb är 2,0 µC? Får du först fram avståndet eller dess kvadrat?
+8.329 Hur många volt är det per meter längs fältet? Hur många meter är 8,0 cm?
+8.402b Hur många volt behövs för varje ampere genom resistorn?
+8.462a Hur många volt behövs för varje ampere i värmaren?
+8.485b Hur stor massa ska kraften 0,0090 N accelerera?
+8.487 Hur många coulomb är 5,0 nC? Får du först fram avståndet eller dess kvadrat?
+8.580 Hur många volt behövs för strömmen 1 A genom resistorn?
+8.860 Vad säger resistansen om hur många volt som behövs för varje ampere?
+9.409b Hur stor energi motsvarar ett helt kilogram?
+3.393c Hur beror fallsträckan på tiden? Hur långt hade stenen fallit om accelerationen var 1 m/s²?
+5.374 Vilken kraft bromsar släden? Hur mycket minskar farten varje sekund?
+5.79c Hur många joule tar tvättmaskinen emot varje sekund?
+5.82b Vad säger impulsen om rörelsemängden?
+8.638 Hur stor laddning passerar på en minut? Hur stor laddning har en elektron?
+8.671 Hur många volt behövs för varje ampere som strömmen ökar?
+# fy2
+2.47 Hur långt rör sig vågen på en sekund? Hur många våglängder ryms på den sträckan?
+2.71 Hur långt når ljudet på en sekund? Hur många våglängder ryms på den sträckan?
+2.106 Hur många hertz är 50 kHz? Hur långt hinner ljudet under en svängning?
+2.109 Hur långt hinner ljudet under en hel svängning?
+2.351a Hur långt rör sig vågorna på en sekund? Hur många våglängder ryms på den sträckan?
+2.429a Hur långt rör sig vågen på en sekund? Hur många våglängder är det?
+2.493 Hur ändras perioden om pendeln blir fyra gånger så lång? Hur blir du av med rottecknet?
+3.4 Hur stor laddning lagras för varje volt?
+3.104a Hur stor laddning lagras på plattorna för varje volt?
+3.115 Hur stor laddning lagras för varje volt?
+3.116 Hur stor laddning tar kondensatorn emot för varje volt?
+3.117 Hur många coulomb lagras för varje volt?
+3.118 Vad säger kapacitansen om laddningen för varje volt?
+3.119 Hur stor laddning lagras för varje volt? Hur många volt behövs då för 150 µC?
+3.5a Hur många farad är 220 µF? Vad händer med energin om spänningen fördubblas?
+3.105 Hur många farad är 100 µF? Vad händer med energin om spänningen fördubblas?
+3.120 Hur ändras energin om spänningen fördubblas? Hur stor är kapacitansen i farad?
+3.121 Hur många farad är 47 µF? Hur beror energin på spänningen?
+3.122 Hur många joule är 20 mJ? Får du först fram spänningen eller dess kvadrat?
+3.23b Hur stor är reaktansen? Hur många volt behövs för varje ampere?
+3.307 Hur många volt behövs för varje ampere genom resistorn?
+3.503 Hur många volt behövs för strömmen 1 A genom motståndet?
+3.544 Hur många volt behövs för strömmen 1 A genom spolen?
+3.566 Hur många volt är det per meter längs fältlinjen? Hur många meter är 8,0 cm?
+3.564 Hur beror kraften på avståndet? Får du först fram avståndet eller dess kvadrat?
+3.462 Hur stor kraft verkar på varje meter av ledaren? Hur stor del av den ger varje ampere?
+3.549 Vad gäller för de två reaktanserna vid resonans? Hur stor är spolens reaktans?
+3.647 Hur hör spolens reaktans ihop med frekvensen? Vad är induktansen i henry?
+3.321 Vilken kraft håller kvar protonen i cirkelbanan? Hur många meter är 5,5 cm?
+4.304 Vilket brytningsindex har luft? Bryts strålen mot eller från normalen?
+4.391 Vilket brytningsindex har luft? Är mediet optiskt tätare än luft?
+4.398a Vilket brytningsindex har luft? Vad säger den mindre vinkeln om sirapen?
+4.387 Vilken vinkel och vilket brytningsindex hör till oljan? Vad hör till den okända vätskan?
+4.308 Vilket tal ska 13,6 divideras med i nivån \(n=4\)?
+4.324 Vilket tal ska 13,6 divideras med i nivån \(n=2\)?
+4.325 Vilket tal ska 13,6 divideras med i nivån \(n=5\)?
+4.531 Vilket tal ska 13,6 divideras med i nivån \(n=6\)?
+4.312 Vad ska 13,6 divideras med för att ge 0,85? Är det \(n\) eller \(n^2\)?
+4.422 Vilken ordning har maximumet? Hur stor är vägskillnaden mellan två spalter intill varandra där?
+4.440a Hur stor är vägskillnaden mellan två spalter intill varandra i första ordningen?
+4.440b Hur stor är gitterkonstanten? Hur många våglängder är vägskillnaden i tredje ordningen?
+4.478 Har en foton med hög energi lång eller kort våglängd? Hur hör energin och våglängden ihop?
+5.58 Hur mycket ökar farten för varje megaparsec? Hur många sådana steg ger 3 500 km/s?
+5.59 Hur mycket ökar farten för varje megaparsec? Hur många sådana steg ger 14 000 km/s?
+5.317 Hur mycket ökar farten för varje megaparsec? Hur många sådana steg ger 7 000 km/s?
+5.335 Hur mycket ökar farten för varje megaparsec? Hur många sådana steg ger 9 100 km/s?
+5.336 Hur mycket ökar farten för varje megaparsec? Hur många sådana steg ger 21 000 km/s?
+6.358 All energi har massa. Hur stor energi motsvarar ett helt kilogram?
+5.50 Vilken massa har stjärnan? Får du först fram banradien eller banradien upphöjd till 3?
+5.50a Får du först fram banradien eller banradien upphöjd till 3?
+5.50b Vilken massa har stjärnan? Får du först fram omloppstiden eller dess kvadrat?
+6.31 Hur stor är elektronens vilomassa? Hur omvandlar du joule till MeV?
+6.40 Elenergin är 30 % av den frigjorda energin. Vilken av dem hör ihop med massminskningen?
+# ma1
+1.172 Hur många gram färgämne går åt till varje kilogram textil?
+0.1392 Hur många gram går åt till varje kvadratmeter?
+2.421 Vad gäller för produkten av riktningskoefficienterna när två linjer är vinkelräta?
+3.172 Vad betyder en negativ exponent? I vilken deluppgift behöver du komma ihåg två rötter?
+# matf1
+4.494 Vad blir parentesen när \(P=40\)?
+4.498 Vad blir parentesen när \(P=250\)?
+4.526a Hur många individer finns det från början? Vad blir parentesen då?
+4.536b Vad blir exponenten efter 10 dygn?
+# mato1
+3.1155 Vad säger derivatan om tangentens lutning?
+1.992 Vad måste gälla för täljarna när nämnarna är lika? Vilken av lösningarna gör nämnaren 0?
+2.1394 Vilken förändringsfaktor motsvarar 3 % per år? Vad ska den vara lika med i \(K_0e^{kt}\)?
+# mato2
+1.423 Vilken vinkel är \(2v\)? Har sinus ett exakt värde för den?
+3.72 Vilken funktion har derivatan \(\sin x\)? Vad får du om du deriverar \(e^{2x}\)?
+3.74 Varje tvärsnitt är en cirkelskiva. Vilken radie har den? Vilken kropp får du när en rät linje genom origo roteras?
+3.88 Vad får du om du deriverar \(e^{4x}\) och \(\sin3x\)? Vad måste du då kompensera för?
+3.186 Varje tvärsnitt är en cirkelskiva. Vilken radie har den? Vilken kropp bildas?
+3.219 Varje tvärsnitt är en cirkelskiva. Vilken radie har den? Vilken kropp bildas?
+4.401 Vad måste \(x^2\) vara? Vilket imaginärt tal ger det i kvadrat?

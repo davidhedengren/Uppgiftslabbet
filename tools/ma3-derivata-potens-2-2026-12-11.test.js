@@ -68,7 +68,7 @@ test('nivå 1–2: derivator i punkter och tolkningar stämmer', () => {
   nara(Q('2.1894').rättSvar, d((t) => 9 * Math.sqrt(t), 4), 1e-6);
   nara(Q('2.1895').rättSvar, d((x) => 1 / x, 3), 1e-6);
   const n = Q('2.1896').rättSvar; assert.equal(n, -4); assert.equal(n - 1, -5);
-  nara(Q('2.1897').rättSvar, d((x) => x ** -2, 0.5), 1e-4);
+  nara(Q('2.1897').rättSvar, d((x) => x ** -2, 5), 1e-6);
   nara(Q('2.1899').rättSvar, d((x) => 6 / x, 2), 1e-6); nara(Q('2.1899').rättSvar, (0 - 6) / (4 - 0));
   nara(Q('2.1900').rättSvar, d((v) => 600 / v, 10), 1e-6);
   nara(Q('2.1901').rättSvar, d((x) => x ** 1.5, 9), 1e-6);
@@ -87,7 +87,7 @@ test('nivå 3–5 stämmer', () => {
   const f = (x) => 5 * x + 20 / x, xs = Array.from({ length: 9000 }, (_, i) => 0.1 + i / 1000).map(f);
   nara(Q('2.1913').rättSvar, Math.min(...xs), 1e-5);
   const aa = Q('2.1914').rättSvar; noll((x) => aa * Math.sqrt(x) + 2 * x, [4]);
-  const L = (x) => 2 * x + 200 / x; nara(Q('2.1915').rättSvar, Math.min(...Array.from({ length: 5000 }, (_, i) => L(1 + i / 100))), 1e-3);
+  const L = (x) => 2 * x + 392 / x; nara(Q('2.1915').rättSvar, Math.min(...Array.from({ length: 5000 }, (_, i) => L(1 + i / 100))), 1e-3);
   const [x0, y0] = Q('2.1916').rättSvar; nara(d((x) => x ** -2, x0), 16, 1e-4); nara(y0, x0 ** -2);
   const n = Q('2.1917').rättSvar; nara(n * 4 ** (n - 1), 1.75 * 4 ** n, 1e-6);
   for (const t of [0.5, 2, 9]) { const k = d((x) => 7 / x, t), m = 7 / t - k * t; nara(0.5 * (-m / k) * m, Q('2.1918').rättSvar, 1e-4); }

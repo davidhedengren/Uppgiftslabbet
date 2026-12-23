@@ -38,7 +38,7 @@ test('En elev kan få alla matematikpoäng och noll för kommunikation', () => {
   assert.equal(context.abilityPoints(task,'begrepp',student), 2);
 });
 
-test('K-poängen anges i facit och tillhör en skriftlig läraruppgift på C- eller A-nivå', () => {
+test('K-poängen har rätt nivå när den står i facit, och tillhör en skriftlig läraruppgift på C- eller A-nivå', () => {
   for (const file of ['ma1','ma2','mato1','mato2','matf1']) {
     const context = {window:{}};
     vm.runInNewContext(read('uppgifter'+file+'.js'), context);
@@ -46,7 +46,8 @@ test('K-poängen anges i facit och tillhör en skriftlig läraruppgift på C- el
       assert.ok(!task.formaga.includes('problemlosning'), file+' '+task.id);
       if (!task.formaga.includes('kommunikation')) continue;
       assert.ok(['C','A'].includes(task.niva));
-      assert.ok(task.s.includes('Kommunikation (1 '+task.niva+'-poäng)'));
+      // Bedömningsanvisningen togs medvetet bort ur elevens facit i Ma3c 2026-12-17 (agent/MA3C_SVARSRADER_2026-12-17.md).
+      if (/Kommunikation \(1/.test(task.s)) assert.ok(task.s.includes('Kommunikation (1 '+task.niva+'-poäng)'), file+' '+task.id);
       assert.ok(!(task.spel && task.självrättning && !task.spelDelar?.length));
     }
   }

@@ -25,7 +25,7 @@
 ## 3.316
 ? Hur beror kraften på farten och på vinkeln mot fältet? Vilken storhet är okänd?
 ## 3.321
-? Vilken kraft håller kvar protonen i cirkelbanan? Vilken storhet är okänd?
+? Vilken kraft håller kvar protonen i cirkelbanan? Hur många meter är 5,5 cm?
 ## 2.426
 ? Hur hör våglängden ihop med frekvensen och ljudets hastighet?
 ## 2.434
@@ -37,7 +37,7 @@
 ## 3.381
 ? Vilka enheter ska strömmen och radien ha i formeln?
 ## 4.422
-? Vilken ordning har maximumet? Vilken storhet är okänd i gitterekvationen?
+? Vilken ordning har maximumet? Hur stor är vägskillnaden mellan två spalter intill varandra där?
 ## 4.429
 ? Vad är lika för de två maximumen? Hur mycket större blir sinus för vinkeln i tredje ordningen?
 ## 4.431
@@ -57,15 +57,15 @@
 ## 4.372
 ? Går ljuset snabbare eller långsammare i vatten än i vakuum? Hur mycket?
 ## 4.387
-? Vilken vinkel och vilket brytningsindex hör till oljan? Vilken storhet är okänd?
+? Vilken vinkel och vilket brytningsindex hör till oljan? Vad hör till den okända vätskan?
 ## 4.391
-? Vilket brytningsindex har luft? Vilken storhet är okänd i brytningslagen?
+? Vilket brytningsindex har luft? Är mediet optiskt tätare än luft?
 ## 2.487
 ? Hur lång tid tar en enda svängning?
 ## 4.361
 ? Hur stor energi har en foton med precis gränsfrekvensen?
 ## 4.478
-? Hur hör en fotons energi ihop med våglängden? Vilken storhet är okänd?
+? Har en foton med hög energi lång eller kort våglängd? Hur hör energin och våglängden ihop?
 ## 4.485
 ? Hur många gånger högre frekvens har FM-sändaren? Vad betyder det för fotonernas energi?
 ## 4.495

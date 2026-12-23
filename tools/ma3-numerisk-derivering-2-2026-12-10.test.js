@@ -66,7 +66,7 @@ test('differenskvoter och avlästa lutningar stämmer', () => {
   nara(Q('2.1832').rättSvar, (6 - 4) / (5 - 1));
   nara(Q('2.1834').rättSvar, (123.5 - 118.3) / 0.2);
   nara(Q('2.1835').rättSvar, (81.4 - 84.6) / 2);
-  nara(Q('2.1836').rättSvar, d(Math.sqrt, 4), 1e-6);
+  nara(Q('2.1836').rättSvar, d(Math.sqrt, 16), 1e-6);
   nara(Q('2.1838').rättSvar, d((x) => 2 ** x, 3), 1e-5);
   nara(Q('2.1839').rättSvar, (1.1 ** 3 - 1) / 0.1 - 3);
   nara(Q('2.1840').rättSvar, 2.25 - 2 * 2.25 * Math.log(1.5), 1e-6);

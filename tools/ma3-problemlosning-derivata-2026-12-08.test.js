@@ -48,7 +48,7 @@ test('talsvaren räknas om', () => {
   lika('3.1434', D((t) => 20 * t - 2 * t * t, 0));
   lika('3.1435', D((t) => t * t / 2 + 2, 2));
   lika('3.1436', 5); lika('3.1437', D((t) => 4 * t + 1, 5));
-  lika('3.1438', 180); lika('3.1440', D((t) => 4.9 * t * t, 2)); lika('3.1441', 12 * 5);
+  lika('3.1438', 180); lika('3.1440', D((t) => 4.9 * t * t, 3)); lika('3.1441', 12 * 5);
   lika('3.1442', 3); lika('3.1443', D((t) => 30 - 5 * t * t, 1));
   lika('3.1445', 3); assert.ok(Math.abs(D((t) => t ** 3 - 3 * t * t, 3) - 9) < 1e-6);
   lika('3.1446', 0.8); assert.ok(Math.abs(D((t) => 1.5 + 12 * t - 5 * t * t, 0.8) - 4) < 1e-6);
@@ -58,7 +58,7 @@ test('talsvaren räknas om', () => {
   assert.deepEqual(Q('3.1450').rättSvar, [2, -16]); assert.equal(Q('3.1450').svarsstruktur, 'ordnad');
   lika('3.1451', 2); lika('3.1453', 8); lika('3.1454', 10); lika('3.1455', 8 + 10);
   lika('3.1456', 11 - 18); lika('3.1457', -D((t) => 15 + 10 * t - 5 * t * t, 3));
-  lika('3.1458', 10 * 20); lika('3.1459', 2.5 * 5 / 2); lika('3.1460', 75);
+  lika('3.1458', 14 * 28); lika('3.1459', 2.5 * 5 / 2); lika('3.1460', 75);
   lika('3.1461', -2); lika('3.1462', 4); lika('3.1463', 20 + 4 + 4); lika('3.1464', 2 * 3 * (27 - 9));
   // största värden kontrolleras numeriskt
   const max = (f, a, b) => { let m = -Infinity; for (let x = a; x <= b; x += 0.001) m = Math.max(m, f(x)); return m; };

@@ -5,11 +5,11 @@ const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'..',
 const B=c.window.BANKMATO2,q=id=>{const x=B.find(x=>x.id===id);assert.ok(x,id);return x;};
 const rad=x=>x*Math.PI/180;
 
-test('1.192: rättSvar hör till frågan sin 2x = 0, inte till tan x = √3',()=>{
-  const x=q('1.192');assert.match(x.t,/\\sin 2x=0/);
-  assert.deepEqual(Array.from(x.rättSvar,Number),[0,90,180,270]);
-  for(const v of x.rättSvar.map(Number))assert.ok(Math.abs(Math.sin(rad(2*v)))<1e-12);
-  assert.equal(x.tolerans.length,4);assert.equal(x.svarFormat.length,4);
+test('1.192: rättSvar hör till frågan sin 2x = −1, inte till tan x = √3',()=>{
+  const x=q('1.192');assert.match(x.t,/\\sin 2x=-1/);
+  assert.deepEqual(Array.from(x.rättSvar,Number),[135,315]);
+  for(const v of x.rättSvar.map(Number))assert.ok(Math.abs(Math.sin(rad(2*v))+1)<1e-12);
+  assert.equal(x.tolerans.length,2);assert.equal(x.svarFormat.length,2);
   assert.doesNotMatch(x.ledtrad,/Tangens/);
 });
 

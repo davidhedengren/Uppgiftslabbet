@@ -1,0 +1,50 @@
+# matf1
+4.325 | hos ett föremål följer | hos en nygräddad pepparkaka följer
+4.325 | och \(T(0)=80\). | och \(T(0)=80\), där \(t\) är tiden i minuter.
+4.86 | Ett föremål med temperaturen 90 °C placeras i ett rum med 20 °C. | En kastrull soppa med temperaturen 90 °C ställs i ett rum där det är 20 °C.
+4.86 | när föremålet svalnar | när soppan svalnar
+4.86 | Föremålet är varmare | Soppan är varmare
+4.166 | Ett föremål håller 70 °C när det placeras i ett rum | En mugg varm choklad håller 70 °C när den ställs i ett rum
+4.304 | Ett föremål med temperaturen | En bakplåt med temperaturen
+4.304 | skulle ett varmt föremål bli ännu varmare | skulle en varm bakplåt bli ännu varmare
+4.304 | när föremålet | när bakplåten
+4.304 | När föremålet | När bakplåten
+4.500 | Ett föremål står | En nybakad limpa står
+4.500 | så föremålet svalnar | så limpan svalnar
+4.501 | Ett föremål står | Ett glas mjölk står
+4.501 | Är föremålet varmare | Är mjölken varmare
+4.501 | så föremålet värms | så mjölken värms
+4.503 | Ett föremål har | En gryta har
+4.542 | Ett föremål som är 150 °C ställs ut där det är 35 °C. | En ugnsform som är 150 °C ställs ut en het sommardag när det är 35 °C.
+4.542 | är föremålet | är formen
+4.542 | ställdes föremålet | ställdes formen
+4.546 | Ett föremål ställs i ett rum som är 20 °C. | En varm metallsked läggs på ett bord i ett rum som är 20 °C.
+4.546 | hade föremålet | hade skeden
+4.467 | Ett föremål med massan 80 kg faller genom luften. | En fallskärmshoppare med massan 80 kg har inte öppnat skärmen än.
+3.348 | Ett föremål har hastigheten \(v(t)=3t^2\) m/s. Hur långt rör det sig | En modellraket har hastigheten \(v(t)=3t^2\) m/s. Hur långt rör den sig
+# mato1
+2.311 | Ett föremål är i läget \(s(t)=t^3-6t^2+9t\) efter | En liten robot är i läget \(s(t)=t^3-6t^2+9t\) meter efter
+3.270 | Två föremål startar | Två kanoter startar
+3.270 | är föremålen | är kanoterna
+3.270 | går det första föremålet | går den första kanoten
+3.488 | Ett föremål har accelerationen | En modellraket har accelerationen
+2.601 | Ett föremåls höjd | En drönares höjd
+2.601 | föremålet stiger | drönaren stiger
+3.1258 | Ett föremål rör sig | En fjärrstyrd bil rör sig
+3.1258 | är föremålet | är bilen
+3.1258 | Föremålet vände | Bilen vände
+3.1258 | rörde det sig | rörde den sig
+2.1665 | Ett föremål rör sig | En motorcykel rör sig
+2.1703 | Ett föremål har | En raket har
+2.1703 | föremålets hastighet | raketens hastighet
+# mato2
+3.496 | Ett föremål har hastigheten \(v(t)=2t\) m/s. Hur långt färdas det | En cykel har hastigheten \(v(t)=2t\) m/s. Hur långt färdas den
+# ma1
+0.579 | Ett föremål är gjort av ett material | En metallkula är gjord av ett material
+0.579 | Föremålets massa | Kulans massa
+0.579 | om det kan vara massivt | om den kan vara massiv
+0.579 | beskriva föremålet | beskriva kulan
+0.579 | Vad skulle föremålet väga om det var massivt | Vad skulle kulan väga om den var massiv
+0.579 | Ett massivt föremål | En massiv kula
+0.579 | Föremålet väger 640 g, så det kan inte vara massivt | Kulan väger 640 g, så den kan inte vara massiv
+0.579 | Föremålet kan inte vara massivt | Kulan kan inte vara massiv

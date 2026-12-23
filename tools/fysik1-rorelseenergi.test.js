@@ -2,7 +2,7 @@ const test=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const vm=require('node:vm');
-const c={window:{}};vm.runInNewContext(fs.readFileSync(require('node:path').join(__dirname,'../uppgifter.js'),'utf8'),c);
+const c={window:{}};vm.runInNewContext(fs.readFileSync(require('node:path').join(__dirname,'../uppgifter.js'),'utf8'),c);require('./grundenheter.js')(c.window.BANK,'fy1');
 const q=id=>c.window.BANK.find(q=>q.id===id);
 const g=9.82,sin=x=>Math.sin(x*Math.PI/180),cos=x=>Math.cos(x*Math.PI/180);
 // Oberoende uttryck från manuellt avlästa givna värden; läser inte facit för att beräkna svaret.
@@ -33,7 +33,7 @@ const cases=[
  ['5.221',[Math.sqrt((((2*g)*2.5)*(sin(37)+((2/7)*cos(37))))),Math.sqrt((((2*g)*2.5)*(sin(37)-((2/7)*cos(37)))))]],
  ['5.222',[(((0.5*((10**2)-(9**2)))/2)+(((0.5*g)*12)*sin(30))),((((0.5*((10**2)-(9**2)))/2)+(((0.5*g)*12)*sin(30)))/(((0.5*g)*cos(30))*12))]],
  ['5.223',((0.8-((7**2)/((2*g)*10)))/0.6)],
- // Samma bromskraft följer med från a; avrunda först slutsvaret. Eget b-kort ger 1,4457 N.
+ // Samma bromskraft följer med från a; avrunda först slutsvaret. Eget b-kort ger 1,446 N.
  ['5.224',[(((0.5*(5**2))/(2*2))-((0.5*g)*sin(20))),(16/(((0.5*g)*sin(40))+(((0.5*(5**2))/(2*2))-((0.5*g)*sin(20))))) ]],
  ['5.226',[((30*cos(60))*5),(((30*cos(60))-5)*5)]],
  ['5.228',[((0.03*0.25)*g),(-0.03*g),(25/(0.03*g)),((-0.25*(25**2))/2)]],
@@ -93,7 +93,7 @@ const cases=[
  ['5.539',(((((80*((12**2)-(10**2)))/2)+((80*g)*(30-40)))+(25*600))/0.2)],
  ['5.540',((((18000*90)-((2200*((22**2)-(10**2)))/2))-150000)/(2200*g))],
  ['5.541',[Math.sqrt((((2*g)*3)*(sin(35)+(0.2*cos(35))))),Math.sqrt((((2*g)*3)*(sin(35)-(0.2*cos(35)))))]],
- ['5.542',[(((0.6*((8**2)-(7**2)))/2)+(((0.6*g)*15)*sin(25))),(41.9/(((0.6*g)*cos(25))*15)),((0.8-((7**2)/((2*g)*10)))/0.6)]],
+ ['5.542',[(((0.6*((8**2)-(7**2)))/2)+(((0.6*g)*15)*sin(25))),(41.9/(((0.6*g)*cos(25))*15)),((0.6-((8**2)/((2*g)*10)))/0.8)]],
  ['5.543',[(((0.4*(6**2))/(2*2.5))-((0.4*g)*sin(25))),(((0.4*(7**2))/2)/(((0.4*g)*sin(35))+1.22))]],
  ['5.544',[(((((88*g)*3)/40)+20)*4),Math.sqrt(((3**2)+(((2*((((88*g)*3)/40)-20))*160)/88)))]],
  ['5.545',Math.sqrt(((2**2)+((2*(((45*5)-(((3*g)*5)*sin(20)))-((((0.3*3)*g)*cos(20))*5)))/3)))],

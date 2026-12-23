@@ -1,0 +1,617 @@
+0.36|”Av” betyder gånger, precis som i hälften av 10.
+0.51|Inget tal gånger 0 kan bli \(\frac35\).
+0.55|Första decimalen är tiondelar och den andra är hundradelar.
+0.60|Halvor och tredjedelar är olika stora delar och måste först göras lika stora.
+0.62|Då blir det \(-4+15\), eftersom \(-3\cdot(-5)=15\).
+0.63|\(\frac23\div\frac34=\frac23\cdot\frac43=\frac89\).
+0.66|\(\frac25\) är mindre än 1. Då minskar en multiplikation och ökar en division.
+0.77|Att addera ett negativt tal är att gå åt vänster.
+0.80|Kontroll: \(10+(-3)=7\).
+0.83|Två minus tar ut varandra, men det tredje blir över.
+0.86|Inget tal gånger 0 kan bli \(-5\).
+0.87|Ett tal blir mindre när det multipliceras med något mellan 0 och 1.
+0.92|Utan parentes är det bara tvåan som kvadreras.
+0.96|Till exempel ger \(\frac13\) och \(\frac12\) resultatet \(\frac25\), som ligger mellan dem.
+0.98|Båda kvoterna är positiva, och \(a\) ligger längst från noll.
+0.104|Både plus gånger plus och minus gånger minus ger plus.
+0.106|0,4600 är samma tal som 0,46, så Nora har inte multiplicerat alls.
+0.131|\((-6)\div(-2)=3\), eftersom \(3\cdot(-2)=-6\).
+0.136|Båda har motsatt tecken mot \(b\), och summan ska bli noll.
+0.166|Rabatten dras av en enda gång, efter att alla tre paketen har räknats.
+0.168|Båda delarna måste vara klara före additionen, men ordningen mellan dem är fri.
+0.172|\(A\) är alltid 12, medan \(B\) är 12 delat med \(c^2\).
+0.186|Man avrundar alltid från det ursprungliga talet, inte i flera steg.
+0.190|Tal från 98 500 upp till 99 500 avrundas till 99 000.
+0.192|Avrundat till tiotal kan felet vara 5, men avrundat till heltal högst 0,5.
+0.200|\(6\cdot20=120\).
+0.201|Båda talen är nära de ursprungliga, och hälften av 300 är lätt att räkna ut.
+0.203|Alla priser är avrundade uppåt, och summan 420 kr är ändå mindre än 500 kr.
+0.204|\(20\cdot5=100\), så svaret är ungefär tio gånger för stort.
+0.205|\(2-13=-11\), och den exakta differensen är 511.
+0.206|\(2\,000\cdot0{,}05=100\).
+0.207|Ju mindre talet man delar med är, desto större blir kvoten.
+0.228|Både längden och bredden ska omvandlas, så faktorn är \(100\cdot100\).
+0.248|Milli betyder tusendel, så det går 1 000 mA på 1 A.
+0.256|Rätt svar är \(8\cdot3+2=26\).
+0.257|Bråkstrecket fungerar som parenteser runt täljaren och nämnaren.
+0.259|Summan räknas först, sedan kvadreras den och till sist divideras den.
+0.264|\(5\cdot4=20\), och \(20-20=0\).
+0.267|Parentesen gör att hela summan multipliceras med 5, och det blir 40.
+0.268|Potenser räknas före multiplikation och subtraktion.
+0.269|Rätt svar är \(12-8=4\).
+0.270|\(8\cdot2=16\). Utan parentes blir värdet 13.
+0.278|Parentesen behövs för att hela summan ska multipliceras med 3.
+0.279|Skillnaden ska räknas först, och därför behövs parentesen.
+0.280|Räknat från vänster blir det \(4\cdot2=8\).
+0.281|Räkningen blir \(7-4=3\), \(3^2=9\), \(2\cdot9=18\) och \(3+18=21\).
+0.287|Division och multiplikation räknas från vänster till höger.
+0.301|Både 56 och 98 är delbara med 14, och 4 och 7 har ingen gemensam faktor.
+0.307|Sjundedelar är större än niondelar, och antalet är detsamma.
+0.309|Med nämnaren 99 blir bråken \(\frac{44}{99}\) och \(\frac{45}{99}\).
+0.310|Det ryms 100 rutor i varje rad, och det finns 100 rader.
+0.313|En halv timme är 30 minuter.
+0.322|Minustecknet står utanför kvadraten, så det blir \(-(4\cdot4)\).
+0.328|Är \(ab\) minst 10 måste talfaktorn delas med 10, och då ökar exponenten med 1.
+0.329|Talfaktorn 4,2 är minst 1 och mindre än 10.
+0.330|Talfaktorn blev 10 gånger mindre, så tiopotensen måste bli 10 gånger större.
+0.334|\(10^{-2}\) är en hundradel, så 3,1 delas med 100.
+0.403|2,495 är större än 2,490 och mindre än 2,500.
+0.404|Skriv 1,10 som 1,100 och jämför med 1,099.
+0.412|Från \(10^{-3}\) till \(10^6\) är det nio steg.
+0.500|En penna är ungefär lika lång som en hand.
+0.504|Meter är en mindre enhet, så det behövs fler av dem.
+0.513|0,6 kg är 600 g, så ordningen är 55 g, 600 g och 650 g.
+0.540|1 m² är \(100\cdot100\) cm².
+0.554|En liter är 1 dm³, och 1 m är 10 dm.
+0.564|1 000 cm³ är 1 liter, så 1 cm³ är en tusendels liter.
+0.573|Kvoten blir \(\dfrac{1\,000\,000}{1\,000\,000}=1\).
+0.643|Är \(\frac ab\) mindre än 1 måste talfaktorn göras 10 gånger större, och då minskar exponenten med 1.
+0.644|Talfaktorn måste vara mindre än 10.
+0.645|Då har talfaktorn exakt en siffra före decimaltecknet, och den är inte noll.
+0.646|Talfaktorn ändras inte, så den ligger kvar mellan 1 och 10.
+0.647|Talfaktorn blev 10 gånger mindre, så exponenten ökar med 1.
+0.648|Talfaktorn är minst 1, så produkten kan aldrig bli 0.
+0.649|Talet utan minustecken har talfaktorn 3,4, som är mellan 1 och 10.
+0.650|\(4{,}5+7{,}2=11{,}7\), och \(11{,}7\cdot10^8=1{,}17\cdot10^9\).
+0.651|Då är \(a^2\) minst 10, och det är för stort för en talfaktor.
+0.652|Ett steg i exponenten betyder tio gånger, och talfaktorn är alltid mindre än 10.
+0.653|Talfaktorn blev 100 gånger mindre, så exponenten ökar med 2.
+0.654|Talfaktorn blev 10 gånger större, så exponenten minskar med 1.
+0.655|Talfaktorn blev 10 gånger mindre, så exponenten ökar från \(-3\) till \(-2\).
+0.656|Talfaktorn blev 100 gånger större, så exponenten minskar med 2.
+0.657|Talfaktorn blev 1 000 gånger mindre, så exponenten ökar med 3.
+0.658|Talfaktorn blev 1 000 gånger större, så exponenten minskar med 3.
+0.659|Talfaktorn blev 10 gånger mindre, så exponenten ökar från \(-7\) till \(-6\).
+0.660|Talfaktorn blev 10 gånger större, så exponenten minskar från \(-2\) till \(-3\).
+0.661|Talfaktorn blev 100 gånger mindre, så exponenten ökar från \(-4\) till \(-2\).
+0.662|Talfaktorn blev 100 gånger större, så exponenten minskar från 9 till 7.
+0.673|µ är \(10^{-6}\) och m är \(10^{-3}\), alltså tre steg.
+0.674|k är \(10^3\) och m är \(10^{-3}\), alltså sex steg.
+0.675|n är \(10^{-9}\) och m är \(10^{-3}\), alltså sex steg.
+0.676|M är \(10^6\) och k är \(10^3\), alltså tre steg.
+0.677|m är \(10^{-3}\), så 1 s är 1 000 ms.
+0.678|µ är \(10^{-6}\), så 1 g är en miljon µg.
+0.679|m är \(10^{-3}\) och µ är \(10^{-6}\), alltså tre steg.
+0.680|G är \(10^9\) och k är \(10^3\), alltså sex steg.
+0.681|1 mm är 1 000 µm.
+0.682|n är \(10^{-9}\) och m är \(10^{-3}\), alltså sex steg.
+0.727|Hundradelssiffran är 6, så talet avrundas uppåt till 3,3.
+0.728|44 ligger närmare 40 än 50.
+0.740|Svaret är ungefär tio gånger större än överslaget.
+0.741|Båda talen ändras bara lite, och räkningen blir enkel.
+0.742|1 187 är nära 1 200, och \(1\,200\div6=200\).
+0.743|\(50\cdot40=2\,000\).
+0.744|Omars svar är bara ungefär en tiondel av överslaget.
+0.745|Båda talen ändras bara lite, och räkningen blir enkel.
+0.768|A har andelen \(\frac29\approx22{,}2\ \%\) och B \(\frac3{14}\approx21{,}4\ \%\).
+0.800|\(12{,}5\div5=2{,}5\).
+0.801|Kvoten mellan \(y\) och \(x\) är 2,5 i varje kolumn.
+0.804|Priset är 23 kr/kg i butik B och 24 kr/kg i butik A.
+1.13|Bokstaven byts mot talet, så \(2\cdot6+5=17\).
+1.15|Termerna i en summa får byta plats.
+1.19|Fyra gånger parentesen är fyra \(x\) och fyra treor.
+1.33|Dra bort \(2l\) från båda leden och dela sedan med 2.
+1.37|Båda leden delas med \(P\).
+1.44|En lösning är ett tal som gör likheten sann.
+1.48|\(14-5=9\).
+1.57|\(-15\) ingår men inte 45.
+1.74|Hela talet \(-3\) kvadreras, och minus gånger minus blir plus.
+1.82|Uttrycket förenklas till \(2x+6\).
+1.88|Den utbrutna faktorn är den som står framför parentesen.
+1.96|4 och 3 har ingen gemensam faktor, så inget mer kan brytas ut.
+1.98|\(\dfrac{\text m}{\text s}\cdot\text s=\text m\).
+1.107|Inträdet betalas en gång, och varje serie kostar 45 kr.
+1.113|Fyran ska multipliceras med båda termerna, och \(4\cdot3=12\).
+1.121|Vid 50 finns ett likhetsstreck, men inte vid \(-20\).
+1.125|Läst från höger: \(x\) är minst \(-2\) och mindre än 6.
+1.126|En öppen punkt ingår inte, men en fylld punkt gör det.
+1.148|Minus gånger minus blir plus.
+1.157|\(3x\) multipliceras med båda termerna, och \(3x\cdot3x=9x^2\).
+1.158|\(6\cdot x+6\cdot3=6x+18\).
+1.159|\(8\div4=2\), och \(4(3x+2)=12x+8\).
+1.170|Produkten av längd och bredd ska vara densamma.
+1.184|Man drar bort 8 från båda leden.
+1.188|Parentesen räknas först, och sedan multipliceras resultatet.
+1.199|Bara \(x\) delas med 3, och 7 läggs till efteråt.
+1.200|\(3x\), 6 och 18 har alla delats med 3.
+1.209|Formeln ger 8, men bredden är 3.
+1.213|Fyran är ett tal utan \(x\) och kan inte läggas ihop med \(x\)-termerna.
+1.218|Leden är lika för alla \(x\), eftersom \(2(x+4)=2x+8\).
+1.221|Båda leden har delats med 3, som är positivt, så olikhetstecknet står kvar.
+1.223|\(2-7=-5\).
+1.234|Inget tal kan vara minst 5 och samtidigt mindre än 5.
+1.253|Startavgiften betalas en gång, och varje kilometer kostar 14 kr.
+1.254|Omkretsen är två längder och två bredder.
+1.256|De första 8 GB ingår, så bara \(x-8\) GB kostar extra.
+1.257|Parentesen gör att hela skillnaden multipliceras med 5.
+1.264|2 och 3 har ingen gemensam faktor, så inget mer kan brytas ut.
+1.265|Multiplicerar man in femman får man tillbaka vänsterledet för alla \(a\).
+1.267|6 gånger ett heltal är alltid delbart med 6.
+1.274|\(x\)-termerna försvinner, och kvar blir något som aldrig är sant.
+1.440|Då är \(y=m\) oavsett vilket \(x\) man väljer.
+1.905|\(4+7=11\) och \(5+7=12\).
+1.907|\(3\cdot3=9\) men \(2\cdot3=6\).
+1.915|\(x^2=x\cdot x\) och \(x=x\cdot1\).
+1.925|Båda leden delas med \(b\).
+1.926|Båda leden delas med \(v\).
+1.928|Båda leden delas med 2.
+1.930|4 är större än 2 och mindre än 7.
+1.933|”Minst” betyder att själva talet 7 också ingår.
+1.938|Negativa tal ligger till vänster om noll.
+1.939|Strecket under tecknet betyder att 5 ingår.
+1.946|”Är” motsvarar likhetstecknet.
+1.947|Dubbelt så mycket är två gånger talet.
+1.950|\(-3\) ligger till höger om \(-8\) på tallinjen.
+1.966|När man multiplicerar in ska man få tillbaka \(-3x+6\).
+1.1067|5 ingår, eftersom tecknet där är \(\le\).
+1.1068|Talet 10 ingår, och därför behövs tecknet \(\ge\).
+1.1069|”Högst 3” betyder att 3 ingår, men 0 ingår inte.
+2.15|Annars går det inte att säga vilket \(y\) som hör till ett visst \(x\).
+2.40|\(x\) står i basen, och exponenten är ett bestämt tal.
+2.104|Första koordinaten är \(x\) och den andra är funktionens värde.
+2.106|Den har formen \(y=kx+m\).
+2.114|Linjen skär \(y\)-axeln vid 4 och sjunker 2 för varje steg åt höger.
+2.146|Den har formen \(y=kx+m\), men \(m\) är inte noll.
+2.236|\(k\) är ändringen i \(y\) när \(x\) ökar med 1.
+2.246|\(y\) är 6 när \(x=0\) och ökar med 4 för varje steg.
+2.253|Startvärdet är 3, och faktorn är större än 1.
+2.254/b|\(k\) står framför \(x\), och \(m\) är priset när \(x=0\).
+2.287|Sätter man in \(x=-1\) får man värdet 3.
+2.319|\(96\div6=16\), så behållaren är tom efter 16 minuter.
+2.329|2,4 står framför \(x\) och är alltså \(k\).
+2.339|Skillnaderna är 2, 4 och 8.
+2.340|A ger 82 cm och B cirka 70 cm.
+2.341|Efter 20 timmar ger A bara 20 mg, men B cirka 44 mg.
+2.343|En exponentiell modell minskar hela tiden men når aldrig noll.
+2.368|När \(t=0\) är värdet \(35\cdot1=35\).
+2.369|7 % per tidsenhet är mer än 3 %.
+2.371|Varje år multipliceras mängden med 1,05.
+2.372|Varje år är 88 % av värdet kvar.
+2.381|\(y\) är 5 när \(x=0\) och ökar med 3 för varje steg.
+2.385|\(y\) minskar med 8 när \(x\) ökar med 4, så \(k=-2\).
+2.404|Startvärdet multipliceras med 1,05 en gång för varje år.
+2.409|Det är priset när \(x=0\).
+2.410|Talet framför \(x\) är ökningen per timme.
+2.498|Grundavgiften betalas en gång, och varje kilometer kostar 12 kr.
+2.499|Ljuset börjar på 20 cm och blir kortare, så ändringen är negativ.
+2.500|Kostnaden är 99 kr för alla värden på \(x\).
+2.510|Man köper hela biljetter och högst 6.
+2.511|Definitionsmängden hör till \(x\) och värdemängden till \(y\).
+2.512|Ett tal i kvadrat är aldrig negativt.
+2.513|Definitionsmängden är de tider då man mäter.
+2.532|Värdet ökar med 30 enheter varje år.
+2.533|Värdet multipliceras med 1,08 varje år.
+2.534|Ökningen är lika stor i kronor varje månad.
+2.535|Värdet multipliceras med 0,5 varje vecka.
+2.536|Värdet börjar på 3 och fördubblas i varje steg.
+2.537|Värdet börjar på 10 och ökar med 6 i varje steg.
+2.541|A ger 1 040 och B cirka 1 049.
+2.542|A ger 900 och B cirka 970.
+2.543|A ger 480 och B cirka 472.
+2.544|Talet framför \(x\) är ökningen för varje år.
+3.13|Täljaren är \(2\cdot4^{2x}\), och \(4^{2x}\div4^x=4^x\).
+3.15|\(4\cdot4^{-n-2}=4^{1-n-2}\).
+3.45|\(4\cdot4^{n-1}=4^{1+n-1}\).
+3.55|\(3^x\) är alltid positivt, så \(16\cdot3^x\) kan inte bli noll.
+3.115|Exponenten 3 betyder tre faktorer.
+3.117|När basen är samma adderas exponenterna.
+3.121|Kvoten är både \(7^0\) och 1.
+3.147|Både 2 och \(a\) upphöjs till 3, och \(2^3=8\).
+3.149|\(5^2=25\), och roten ur 5 går inte att förenkla.
+3.196|Talen är 0,01, 0,1, 1 och 10.
+3.201|\(1{,}08^3\approx1{,}2597\), alltså knappt 26 % totalt för A.
+3.210|För \(a=-3\) blir roten 3, inte \(-3\).
+3.250|A kostar 800 kr och B kostar 1 320 kr.
+3.251|Samma belopp delas på hälften så många månader.
+3.252|Efter 10 månader är 30 000 kr amorterade i stället för 20 000 kr.
+3.253|A kostar 5 000 kr och B kostar 5 200 kr.
+3.254|Räntan beräknas på skulden, och skulden minskar snabbare i A.
+3.255|Beloppet är detsamma, så den högsta räntan ger mest.
+3.256|A ger 10 300 kr och B ger 10 250 kr.
+3.257|\(1{,}02\cdot1{,}02=1{,}0404\), som är mer än 1,04.
+3.258|B ger 2 032 kr och A ger 1 986 kr.
+3.259|Pengarna på A får ränta i två år, men pengarna på B bara i ett.
+3.410|Varje års minskning räknas på det som är kvar, så faktorerna multipliceras.
+3.411|A har cirka 64,7 % kvar och B har 65 % kvar.
+3.453|Ökningen är 20 kr, och det är 10 % av 200 kr.
+3.454|Skillnaden mellan två procenttal mäts i procentenheter.
+3.468|Alla andra år anges i procent av det året.
+3.469|\(\dfrac{30}{300}=10\ \%\).
+3.512|\(1{,}10^3=1{,}331\), alltså 33,1 % på tre år.
+3.525|År 2 beräknas räntan på 10 500 kr.
+3.526|Båda beloppen multipliceras med samma faktor varje år.
+4.32|Cosinus är närliggande katet delad med hypotenusan.
+4.47|Den andra spetsiga vinkeln är \(90^\circ-25^\circ=65^\circ\).
+4.59|Invers tangens går från tangensvärdet till vinkeln.
+4.80|Diagonalen är cirka 94,0 cm, lite längre än listen.
+4.85|\(32+32=64\), och den räta vinkeln ligger mitt emot den längsta sidan.
+4.170|Den lodräta sträckan är linans längd gånger sinus, och den är lika för båda.
+4.171|Stången och skuggan är de två kateterna.
+4.199|Båda leden blir 1 156.
+4.221|Plankan är hypotenusan, och höjden ligger mitt emot vinkeln.
+4.222|Höjden och den vågräta sträckan är de två kateterna.
+4.223|Vajern är hypotenusan, och sträckan på marken ligger intill vinkeln.
+4.226|Cosinus är närliggande katet delad med hypotenusan.
+4.227|De kända sidorna är båda kateter.
+4.228|Stegen är hypotenusan, och höjden ligger mitt emot vinkeln.
+4.229|Höjden ligger mitt emot vinkeln och avståndet intill.
+4.402|\(49+576=625\), och \(25^2=625\).
+4.405|Sinus är motstående katet delad med hypotenusan.
+4.480|Till exempel har en kraft både en storlek och en riktning.
+4.508|\(9+16=25\), och \(\sqrt{25}=5\).
+4.522|Båda komponenterna är multiplicerade med \(-2\).
+4.523|Tvåan ändrar längden och minustecknet vänder riktningen.
+4.524|En tredjedel av 6 är 2.
+4.532|Både längden och bredden fördubblas, och \(2\cdot2=4\).
+4.550|Begränsningsarean är en area, och kvadratcentimeter är en areaenhet.
+4.552|\(7^2=49\) och \(8^2=64\).
+4.556|Även \((-11)\cdot(-11)=121\).
+4.560|Ett tal i kvadrat är aldrig negativt.
+4.562|\((4,\,-2)+(-3,\,4)=(1,\,2)\).
+4.563|Båda komponenterna är multiplicerade med \(-1{,}5\).
+5.07|Alla punkter ligger på en stigande rät linje.
+5.09|Kunder som kommer senare på dagen har ingen chans att bli valda.
+5.15|Kasten påverkar inte varandra.
+5.20|\(B+C\) är alltid udda, så summan blir udda när A är jämnt.
+5.25|Minustecknet ger riktningen, och 0,93 är nära 1.
+5.29|Populationen är hela gruppen man vill veta något om.
+5.54|När en röd är dragen finns 2 röda kvar av 6.
+5.61|I en stor grupp betyder enstaka ovanliga personer mindre.
+5.62|Få minns exakt hur mycket de tränade för ett år sedan.
+5.64|De 65 % som inte svarar kan ha andra svar än de som svarar.
+5.66|Alla elever har samma chans att bli valda.
+5.69|Alla punkter ligger exakt på linjen, så sambandet kan inte bli starkare.
+5.71|Punkterna varken stiger eller faller åt höger.
+5.73|Punkterna faller åt höger och ligger nära en linje.
+5.75|Punkterna ligger lägre ju längre åt höger man kommer.
+5.76|Punkterna följer en tydlig kurva, men kurvan är inte en rät linje.
+5.77|Punkterna är utspridda utan riktning.
+5.80|Äldre barn har större fötter och har läst längre.
+5.81|Vädret påverkar båda, men de påverkar inte varandra.
+5.84|Regn ger både fler paraplyer och blöta gator.
+5.100|Varje program blir en egen grupp som man lottar inom.
+5.104|Elever som går eller åker buss har ingen chans att bli valda.
+5.106|Enkäten gick till alla, men 140 medlemmar svarade inte.
+5.107|De liknar inte andra invånare i just det som undersöks.
+5.108|Även ett lottat urval kan av en slump bli lite skevt.
+5.110|Ordet säger redan att kundservicen är bra.
+5.111|”Också” och ”fantastiska” visar vilket svar som väntas.
+5.117|Felet går åt samma håll varje gång.
+5.119|Ett kort fattas i leken när det andra dras.
+5.121|5 av 8 kulor är röda, och sedan är 3 av de 7 som är kvar blå.
+5.129|Produkten \(0{,}40\cdot0{,}50\) är lika med sannolikheten att båda inträffar.
+5.140|Komplementet är att händelsen inte inträffar, samma dag och samma maskin.
+5.149|Efter en vit kula finns 3 vita kvar av 9.
+5.150|Punkterna ligger högre ju längre åt höger man kommer.
+5.166|Punkterna stiger åt höger och ligger tätt kring en linje.
+5.174|Läsarna bestämmer själva om de svarar, och de som är emot har starkast skäl.
+5.175|Felet är 1 cm åt samma håll varje gång.
+5.176|Ordet ”visst” visar att den som frågar väntar sig ett ja.
+5.177|Elever i idrottsklasser tränar troligen mer än andra.
+5.178|Få minns vad de åt en vanlig dag för ett halvår sedan.
+5.179|Avläsningarna varierar lite från person till person.
+5.180|De blev utvalda men lämnade inget svar.
+5.181|Skalan har bara hela centimeter, så fyra decimaler går inte att läsa av.
+5.182|De som redan simmar där är troligen mer positiva än andra invånare.
+5.183|En skillnad i resultat kan bero på instruktionerna.
+5.184|Då är det löpningen som leder till skorna, inte tvärtom.
+5.185|Vädret får fler att både sola och grilla.
+5.186|Fler gäster kräver mer personal och ger fler som kan klaga.
+5.187|En observation visar att två saker följs åt, inte varför.
+5.189|Lottningen gör att grupperna är lika från början.
+5.190|Den som har svårt att somna kan också använda skärmen mer.
+5.191|Fler invånare ger både fler poliser och fler brott.
+5.193|De som väljer appen tränade mer redan innan.
+5.194|När \(x\) ökar, ökar också \(y\).
+5.195|När \(x\) ökar, minskar \(y\).
+5.196|Utan riktning finns varken positiv eller negativ korrelation.
+5.197|Riktningen är tydlig, och spridningen gör bara sambandet svagare.
+5.198|I A ligger alla punkter på en fallande linje, men i B är de mer spridda.
+5.200|Om \(y\) ökar när \(x\) ökar, så ökar också \(x\) när \(y\) ökar.
+5.201|Exakt på en linje ger \(r=1\) när linjen stiger.
+5.202|Exakt på en linje ger \(r=-1\) när linjen faller.
+5.205|\(y\) ändras inte på något bestämt sätt när \(x\) ökar.
+5.206|Bland 600 kunder betyder ett enskilt svar mycket mindre.
+5.207|Signifikant betyder att slumpen är en osannolik förklaring, inte att skillnaden är stor.
+5.208|I ett stort stickprov varierar resultatet lite, så även små skillnader syns.
+5.209|En ovanligt lång eller kort maskros påverkar då medelvärdet mindre.
+5.210|I små grupper kan en enda person ändra resultatet mer än så.
+5.211|Frågan är om slumpen ensam lätt kan ge en så stor skillnad.
+5.212|0,02 hål per år är ett hål på 50 personer, även om skillnaden är säkerställd.
+5.213|En liten skillnad drunknar när resultaten varierar mycket inom grupperna.
+5.214|Når metoden fel personer, når den bara fler av dem.
+5.216|Man delar först i grupper och lottar sedan inom varje grupp.
+5.217|Hela populationen svarar, så det är inget stickprov.
+5.218|Det är gruppen som slutsatsen ska gälla för.
+5.219|De är den del av populationen som faktiskt undersöks.
+5.220|Alla elever har samma chans att komma med.
+5.221|Den som arbetar eller går i skolan mitt på dagen kommer inte med.
+5.222|Bara starten lottas, och sedan tas var 20:e person.
+5.223|Ingen lottar fram dem som svarar.
+5.225|De blev utvalda men svarade inte, och \(300-180=120\).
+5.227|A har 0,5 % fel och B har 0,4 % fel.
+5.233|\(1-0{,}85\cdot0{,}75=0{,}3625\). Summan räknar fallet med båda två gånger.
+5.238|\(\frac38=37{,}5\ \%\) och \(\frac4{10}=40\ \%\).
+5.245|\(0{,}35\cdot20=7\), och antalet röda kulor måste vara ett heltal.
+5.256|Minst en träff är allt utom fyra missar.
+5.257|Summan räknar fallet med två träffar en gång för mycket.
+5.258|\(1-0{,}95^5\approx0{,}226\), lite mindre än 25 %.
+5.263|Båda ska inträffa, så sannolikheterna multipliceras.
+5.265|Båda stegen ska lyckas, och en summa större än 1 är omöjlig.
+5.270|\(0{,}008\cdot1\,500=12\) och \(0{,}015\cdot800=12\).
+5.274|Båda anges per användning, så de kan jämföras direkt.
+5.281|Fler svar minskar slumpen, men det är fortfarande samma slags personer som svarar.
+5.283|Enkät B når bara butikens följare, hur många de än är.
+5.284|Fyra gånger så många svar ungefär halverar osäkerheten.
+5.405|KKL, KLK och LKK ger alla två kronor, så svaret är \(\frac38\).
+5.406|Träffen kan komma först eller sist, så produkten räknas två gånger.
+5.416|En sannolikhet är aldrig större än 1, alltså 100 %.
+5.432|Två tärningskast är ett exempel: det första ändrar inte det andra.
+5.448|Då är innehållet i påsen detsamma båda gångerna.
+5.462|Allt annat än noll sexor betyder minst en sexa.
+5.463|En händelse och dess komplement har summan 1.
+5.484|De andra är 0,0015, 0,0025 och 0,002.
+5.493|Den är skillnaden mellan den nya och den gamla risken.
+5.494|Konditionen ökar när träningstiden ökar.
+5.495|Tiden minskar när hastigheten ökar.
+5.496|Styrkan är avståndet från 0, och minustecknet visar bara riktningen.
+5.497|Koefficienten ligger alltid mellan \(-1\) och 1.
+5.498|Stigande ger plus, och tätt längs linjen ger ett värde nära 1.
+5.499|\(r\) mäter bara hur väl punkterna följer en rät linje.
+5.500|Minustecknet ger riktningen, och 0,85 är nära 1.
+5.501|Ju varmare det är ute, desto mindre el behövs för uppvärmning.
+5.502|Punkterna följer ett tydligt mönster, men ingen rät linje.
+5.503|När det är varmt är fler ute i solen, och då är också getingarna fler.
+5.505|Den ligger bakom båda, så att de följs åt.
+5.506|En stor ort har både fler backar och fler åkare.
+5.507|Lottningen gör grupperna lika, så att bara behandlingen skiljer.
+5.509|Ett stort hus har fler fönster och mer yta att värma.
+5.511|Den visar hur det går utan läkemedlet.
+5.514|Det man trodde var verkan är i själva verket orsaken.
+5.515|Då är det hälsan som leder till träningen.
+5.516|Med lottning fördelas även det man inte känner till jämnt.
+5.517|Båda kan bero på hur stora landsbygdsområden regionen har.
+5.518|Hela gruppen kallas population.
+5.519|Ingen grupp gynnas när alla lottas på samma sätt.
+5.520|Man tar dem som är lättast att nå.
+5.521|Starten lottas, och sedan tas flaskor med jämna mellanrum.
+5.522|En folkräkning är ett exempel.
+5.523|Åldersgrupperna är delarna som man lottar inom.
+5.524|Bara tidningens läsare kan delta, och de med starka åsikter gör det oftast.
+5.525|Ett bra urval ger en god bild utan att miljontals personer behöver frågas.
+5.526|Biblioteksbesökare läser troligen mer än andra.
+5.529|De blev utvalda men lämnade inget svar.
+5.530|”Håller du inte med om” gör det svårt att svara nej.
+5.531|Vågen visar fel åt samma håll varje gång.
+5.532|Ibland trycker man för tidigt och ibland för sent.
+5.533|250 kunder blev utvalda men svarade inte.
+5.534|För höga och för låga värden tar delvis ut varandra.
+5.536|Ofta svarar de som bryr sig mest om ämnet.
+5.537|Många vill ge en bra bild av sig själva.
+5.538|Alla värden är lika mycket för låga, så medelvärdet är det också.
+5.539|Mätaren visar rätt, men värdet läses fel.
+5.540|Vintern och jullovet kan ge en annan skärmtid än resten av året.
+5.541|En tidigare fråga kan påverka hur man tänker i nästa.
+5.542|Ett resultat är lättare att lita på när man vet vad som kan vara fel.
+5.543|Fler svar gör att resultatet varierar mindre.
+5.544|Skillnaden är 0,4 procentenheter, mindre än felmarginalen.
+5.546|Ett annat urval hade gett ett lite annat resultat.
+5.547|40–44 % och 47–51 % överlappar inte.
+5.559|7 krona av 10 är inte ovanligt för ett vanligt mynt.
+5.560|Slumpen jämnas ut när kasten blir många.
+5.564|Lyssnarna väljer själva om de ringer.
+5.565|Höga inkomster blir för vanliga i urvalet.
+5.566|Då har elever i alla skolor och program chans att komma med.
+5.567|Fler svar minskar slumpen, men samma grupper saknas fortfarande.
+6.11|Grafen minskar, så den ligger under linjen till höger om skärningen.
+6.31|I skärningspunkten ger båda funktionerna samma \(y\)-värde.
+6.42|Köpare och säljare måste mena samma sak med ett mått.
+6.50/a|Skillnaden mellan priserna delas med det gamla priset.
+6.56|Resan börjar vid 0 km och kan bara bli längre.
+6.70|Graferna byter ordning två gånger mellan 0 och 20.
+6.76|Där graferna möts är vänsterledet lika med högerledet.
+6.79|Den linjära modellen börjar högre, men den exponentiella växer allt snabbare.
+6.80|Grafen skär \(y\)-axeln vid 50 och stiger åt höger.
+6.99|\(1{,}20\cdot0{,}90=1{,}08\).
+6.104|A ger 528 kg och B ger 378 kg på ett år.
+6.137|Om två personer hade valt annorlunda hade det blivit lika.
+6.405|Utan parenteserna delas bara 14 med 3.
+6.407|I varje steg är 90 % av värdet kvar.
+6.409|Därifrån kommer 60 minuter på en timme.
+6.410|I 507 betyder femman fem hundratal, eftersom den står på hundratalsplatsen.
+6.411|I Elementa bevisas geometrin från några få axiom.
+6.412|Med koordinatsystemet kan en linje beskrivas med en ekvation.
+6.413|Logaritmen av en produkt är summan av logaritmerna.
+6.414|Newton arbetade i England och Leibniz i Tyskland.
+1.1083|Man drar bort \(4x\) från båda leden.
+1.1091|Minustecknet framför parentesen byter tecken på båda termerna.
+1.1097|\(\frac{2x}6+\frac x6=\frac{3x}6\).
+1.1098|\(\frac{4x}{10}-\frac x{10}=\frac{3x}{10}\).
+1.1100|\(\frac{5x}{10}-\frac{2x}{10}=\frac{3x}{10}\).
+1.1104|Talen ökar med 3, och \(3\cdot1+2=5\).
+7.02|2,0 m är 200 cm, och \(200\div5{,}0=40\).
+7.05|Den första når upp till 10,1 cm och den andra ned till 10,1 cm.
+7.15|\(7{,}8\cdot2{,}4\) är knappt 19 m², och en burk räcker till 22,5 m².
+7.28|Varje sida kan avvika med 0,05 m, och omkretsen har fyra sidor.
+7.33|Liter delat med liter per minut ger minuter.
+7.38|850 000 µg är 0,850 g, mer än både 0,750 g och 0,800 g.
+7.56|\(375\div250=1{,}5\).
+7.88|Volymen förkortas bort, och \(\frac{12}{18}=\frac23\).
+7.90|Gå 0,5 mm åt vardera hållet från 83,2 mm.
+7.91|Samma formel används varje gång, så bara indata behöver kontrolleras.
+7.105|398 är mycket nära 400, och 51 ändras inte alls.
+7.110|Decimaltecknet har troligen hamnat fel.
+7.112|Svaret ska vara ungefär 150, inte över tusen.
+7.114|Gå 0,2 mm åt vardera hållet från 25,0 mm.
+7.119|Dollartecknen låser H1 när formeln fylls ned.
+7.137|Den största möjliga längden är \(12{,}5+0{,}2=12{,}7\) cm.
+7.175|Båda talen ändras bara lite, och räkningen går lätt i huvudet.
+7.177|\(80\cdot25=2\,000\).
+7.180|En summa av två längder är en längd, inte en area.
+7.182|Kollegans svar är tio gånger större än överslaget.
+7.185|\(\frac2{80}\) och \(\frac{10}{400}\) är båda 0,025.
+7.191|Det mesta flaskan kan innehålla är 255 ml.
+7.194|Den kan mäta hundradels millimeter.
+7.195|Ett rum är flera meter långt.
+7.196|En termometer mäter temperatur.
+7.197|Det kan läsas av på tiondels millimeter när.
+7.204|Kartsträckan mättes i centimeter, så svaret blir också i centimeter.
+7.219|Marginalen jämförs med vad utrustningen är godkänd för: \(\frac{640}{3\,200}\).
+7.436|\(12\cdot2{,}4\) är 28,8, så decimaltecknet har försvunnit.
+7.437|En liter vatten väger ungefär 1 kg.
+7.438|En vuxen är cirka 1,8 m lång, och taket sitter en bit ovanför.
+7.441|En kilometer tar då 12 minuter.
+7.450|Tillåtna mått är från 49,8 mm till 50,2 mm.
+7.451|För långa och för korta tider jämnar ut varandra i medelvärdet.
+7.452|Alla mätningar blir 5 mm för långa.
+7.453|Två decimaler betyder att man har mätt till närmaste centimeter.
+7.466|Bitar som sågas bort kan sällan användas.
+7.468|0,5 kg har försvunnit under tillagningen.
+7.469|Många plattor måste kapas, och bitarna går ofta inte att använda.
+7.500|Med 9 personer blir hissen för tung.
+7.519|Den har en fast vinkel på 90° att jämföra med.
+7.520|Luftbubblan hamnar mitt emellan strecken när hyllan är vågrät.
+7.521|230 V är mer än hundra gånger så mycket som området klarar.
+7.522|Ett sovrum är ofta 8–15 m².
+0.809|B har 62,5 % färgat och A har 50 %.
+0.823|A har \(\frac27\approx28{,}6\ \%\) och B har \(\frac3{10}=30\ \%\).
+0.831|Kvoten mellan \(y\) och \(x\) är 3,5 för alla paren.
+0.835|A kostar 24 kr/kg och B kostar 23 kr/kg.
+0.840|Dubbelt så lång tid ger dubbelt så lång sträcka, och 0 h ger 0 km.
+0.845|Division och multiplikation går före addition och räknas från vänster.
+0.850|En cykel har två hjul och en trehjuling har tre.
+0.860|\(4\cdot2\) räknas först, och \(6+8=14\).
+0.879|\((-3)^3=-27\), och minustecknet framför ger 27.
+0.906|Tal från 5,95 upp till 6,05 avrundas till 6,0.
+0.915|\(30\cdot200=6\,000\).
+0.919|Hälften av 5 000 är 2 500, så svaret är ungefär tio gånger för stort.
+0.920|Att dela med ett tal nära 1 ändrar inte talet mycket.
+0.921|\(30\,000\div5\,000=6\), alltså ungefär en vecka.
+0.923|\(18\cdot1{,}95\approx35\) kr per dag, och det blir nästan 13 000 kr på 365 dagar.
+0.924|\(3\,600\cdot24\cdot365\approx31{,}5\) miljoner.
+0.926|Produkten ökar mer när 47 höjs till 50 än den minskar när 83 sänks till 80.
+0.927|Båda talen ändras lite, och 0,4 får plats 20 gånger i 8.
+0.929|Det blir ungefär 100 000 slag per dygn.
+0.964|A vann 68 % och B vann cirka 66,7 %.
+0.986|Noll liter kostar 0 kr, och dubbelt så mycket bensin kostar dubbelt så mycket.
+0.1006|Varje paket väger ungefär 1 kg.
+0.1008|En fjärdedel av 800 är 200.
+0.1009|\(900\cdot6=5\,400\), och båda talen är avrundade uppåt.
+0.1010|0,05 får plats 20 gånger i 1, alltså 480 gånger i 24.
+0.1011|Golvet är ungefär 30 m², och \(30\cdot400=12\,000\).
+0.1012|Produkten minskar mer när 31,7 sänks till 30 än den ökar när 58,4 höjs till 60.
+0.1013|En dusch tar cirka 100 liter, och familjen duschar fyra gånger per dag.
+0.1020|\(\frac7{12}\approx58{,}3\ \%\) och \(\frac{10}{18}\approx55{,}6\ \%\).
+0.1036|Kvoten mellan \(y\) och \(x\) är 3 för alla paren.
+0.1055|Det går 10 papper på 1 mm, och 1 m är 1 000 mm.
+0.1056|Det blir 4 tandborstar per person och år.
+0.1057|Volymen är 168 m³, och 1 m³ är 1 000 liter.
+0.1058|\(600\,000\div0{,}7\approx860\,000\).
+0.1059|Ett år är cirka 31,5 miljoner sekunder.
+2.550/a|Volymen är 0,15 liter gånger antalet sekunder, i alla kolumner.
+2.551/a|Volymen är 0,12 liter gånger antalet sekunder, i alla kolumner.
+1.1150|\((-2)\cdot(-3)=+6\).
+1.1151|Faktorn framför parentesen är \(-2\), och minus gånger minus blir plus.
+1.1174|\(6-3(x-2)\) förenklas till \(12-3x\), som har motsatt tecken.
+1.1175|\(-(6y-4)=-6y+4\).
+1.1303|\(4\cdot3-2=10\) och \(2\cdot3+4=10\).
+1.1304|\(3x\) dras bort från båda leden.
+1.1308|När \(6x\) dras bort återstår \(1=4\), som aldrig är sant.
+1.1309|Multiplicerar man in 3 blir leden exakt lika.
+1.1322|Båda leden blir 20 när \(x=3\).
+1.1328|Minustecknet gör \(-1\) till \(+1\), och \(9+1=10\).
+1.1338|Femman multipliceras med båda termerna, och \(5\cdot2=10\).
+1.1345|Varje medlem betalar 200 kr, och det finns \(x\) medlemmar.
+1.1354|Alla termer multipliceras med 5, även ettan och fyran.
+1.1365|En halv är 0,5.
+1.1368|Startavgiften betalas en gång och månadsavgiften \(x\) gånger.
+1.1380|\(12+24=36\).
+8.10|Den fasta kostnaden är 90 kr, och varje extra gigabyte kostar 12 kr.
+8.17|Den som bor nära skolan kan både cykla och sova längre.
+8.19|A minskar med 10 ton varje vecka och B med 10 % varje vecka.
+4.705|Volymen är tre längder i centimeter gånger varandra.
+4.712|\(2\cdot2\cdot2=8\), eftersom alla tre riktningarna fördubblas.
+1.1503|Talen ökar med 5, och \(5\cdot1+1=6\).
+1.1513|98 dagar är 14 hela veckor, och sedan återstår två dagar.
+1.1514|Det finns \(n\) rader med \(n+1\) prickar i varje rad.
+1.1515|Hörnen räknas två gånger i \(4n\), så fyra prickar dras bort.
+7.703|Det första talet gäller ritningen och det andra verkligheten.
+7.708|Längd, bredd och höjd är alla 10 gånger så stora.
+7.709|Bildens mått står först, och alla sidor har fördubblats.
+7.712|Ordningen spelar ingen roll när de tre vinklarna är desamma.
+5.612|3 av 7 är röda först, och sedan är 2 av 6 röda.
+3.608|\(1{,}20\cdot0{,}80=0{,}96\), så priset är 4 % lägre.
+0.1205|\(\frac58=\frac{25}{40}\) och \(\frac35=\frac{24}{40}\).
+0.1208|\(\frac23=\frac8{12}\), och C ligger på den åttonde markeringen av tolv.
+4.761|\(\sqrt{16}=4\) och \(\sqrt9=3\).
+7.726|Kvoten mellan \(y\) och \(x\) är 5 för alla paren.
+2.601|\(2\cdot1^3=2\) och \(2\cdot2^3=16\).
+3.639|Index är 162 det året, högst i diagrammet.
+6.434|\(-3\) är mindre än 0, så raden under if körs.
+6.437|Tecknet * betyder gånger, och \(6\cdot4=24\).
+2.630|Linjen skär \(y\)-axeln vid 3 och lutar nedåt.
+0.1228|Andelen saft är 25 % i A, cirka 28,6 % i B och cirka 27,3 % i C.
+0.1233|Grafen är rak och går genom origo.
+0.1239|En resa på 0 km kostar 40 kr.
+3.665|Skulden minskar lika mycket varje gång, så grafen är en rät linje.
+0.1251|Skrivna med nämnaren 40 är täljarna 25 och 24.
+3.675|Räntan beräknas på ett allt större saldo, så grafen böjer uppåt.
+1.1543|Dubbla talet är \(2x\), och sedan dras 3 bort.
+6.459|47 är mindre än 50, så villkoret är falskt.
+7.779|Med 24 kartonger blir lasten för tung.
+4.773|Båda går 2 steg åt höger och 3 steg uppåt.
+4.776|\(x\)-komponenten är 0 och \(y\)-komponenten är positiv.
+4.787|\((2,\,3)\) är hälften av \((4,\,6)\).
+4.808|Närliggande katet delad med hypotenusan är cosinus för vinkeln.
+5.644|Tärningen och hjulet påverkar inte varandra.
+5.663|För oberoende händelser är produkten lika med sannolikheten för båda.
+5.677|Skillnaden kan bero på mätmetoden i stället för på eleverna.
+5.678|A stiger tätt längs en linje, B faller med spridning och C saknar riktning.
+5.680|De som valde läromedlet kan ha varit mer motiverade redan från början.
+1.1565|Den förenklas till \(6=5\), som aldrig är sant.
+4.821|Båda går 3 steg åt höger och 2 steg uppåt.
+7.786|\(40\cdot80+6\cdot400=5\,600\).
+2.662|\(2\cdot0+3=3\) och \(2\cdot1+3=5\), precis som i grafen.
+2.669|Volymen börjar på 90 liter och minskar med 12 liter på 2 minuter.
+2.674|\(y\) börjar på 6 och ökar med 4 för varje steg.
+2.679|Grafen skär \(y\)-axeln vid 7 och sjunker 2 på 4 steg.
+2.682|\(y\) börjar på 1 och ökar med 2 för varje steg.
+2.685|\(y\) börjar på 2 och ökar med 2 för varje steg.
+2.691|Startavgiften betalas en gång, och varje minut kostar 4 kr.
+2.692|Tanken börjar på 90 liter och förlorar 4 liter varje minut.
+2.693|\(y\) är 4 för alla värden på \(x\).
+2.703|Grafen skär \(y\)-axeln vid 2 och stiger 6 på 2 steg.
+2.709|Antalet minskar med 40 på 2 timmar, och \(140+20=160\) är startvärdet.
+2.717|\(y\) ökar med 6 på 2 steg, och \(3\cdot1+1=4\).
+2.718|Grafen skär \(y\)-axeln vid \(-3\) och stiger 4 på 2 steg.
+2.726|Grafen skär \(y\)-axeln vid 3 och sjunker 1 för varje steg.
+2.731|\(y\) är 2 när \(x=0\) och ökar med 3 på 6 steg.
+2.739|Grafen skär \(y\)-axeln vid \(-2\) och sjunker 1 för varje steg åt höger.
+2.772|\(2+3=5\).
+2.784|\(y\) är alltid 5 gånger \(x\).
+2.785|\(y\) börjar på 10 och minskar med 1 för varje steg.
+2.786|\(2\cdot1-1=1\), \(2\cdot2-1=3\) och \(2\cdot4-1=7\).
+2.787|Varje glass till kostar 14 kr, och \(14\cdot1+4=18\).
+2.788|Grafen går genom origo och stiger 2 för varje steg.
+2.789|Grafen skär \(y\)-axeln vid 4 och sjunker 2 för varje steg.
+2.790|Den skär \(y\)-axeln vid \(-2\).

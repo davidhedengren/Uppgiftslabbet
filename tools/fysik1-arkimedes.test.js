@@ -2,7 +2,7 @@ const test=require('node:test');
 const {svarsrader,avvikelse}=require('./svarstal.js');
 const assert=require('node:assert/strict');
 const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
-const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../uppgifter.js'),'utf8'),c);
+const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../uppgifter.js'),'utf8'),c);require('./grundenheter.js')(c.window.BANK,'fy1');
 const q=id=>c.window.BANK.find(q=>q.id===id);
 const G0=9.82,S=r=>4*Math.PI*r**3/3,rv=(a,b,w=1000)=>w*a/(a-b);
 // Oberoende fysikmodeller från givna mått, massor, densiteter och krafter.

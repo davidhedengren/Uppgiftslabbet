@@ -104,6 +104,9 @@ def klass(u, d):
     if key in OVERRIDE:
         return OVERRIDE[key]
     del_, nr = map(int, u['id'].split('.'))  # id-prefixet är det gamla kapitlet (kap ändrades 2026-12-01)
+    if (del_ == 1 and 109 <= nr <= 129) or (del_ == 2 and 189 <= nr <= 217):
+        # Graf- och köuppgifterna 2026-12-23 (bygg-ai-grafer- och bygg-ai-kostack-2026-12-23.py): nivån sätts i byggskriptet, även A (4).
+        return (d['niva'], d['traningsniva'])
     if del_ == 3 and 81 <= nr <= 255:
         # Spelträd på nivå 1–5 (2026-11-23): nivån sätts i bygg-ai-speltrad-nivaer-2026-11-23.py enligt användarens
         # trappa (1–2 rotvärde E, 3 en beskärning C, 4 flera beskärningar A, 5 α och β A).

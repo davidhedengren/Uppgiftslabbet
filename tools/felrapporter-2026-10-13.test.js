@@ -28,7 +28,7 @@ test('Fasvinklar återskapar båda ursprungliga koefficienterna i grader',()=>{
  assert.equal(b.mato2.get('1.149').alternativ.find(a=>a.ratt).txt,String.raw`\(5\sin(x-53{,}1^\circ)\)`); // flervalskort sedan 2026-10-24assert.match(b.mato2.get('1.149').t,/53\{,\}1/);
 });
 test('Kurvfrågor är fullständiga och deras svar stämmer med funktionerna',()=>{
- for(const [id,expected]of [['1.01',[5,'pi/2',2,[7,-3]]],['1.17',[2,'2*pi/3','pi/6','y=1']],['1.72',[3,'pi',-4,[-1,-7]]],['1.93',[4,'2*pi/3',[2,-6]]],['1.56',['pi/2',['-pi/4','pi/4'],1]],['1.59',[3,'y=2',4]]]){
+ for(const [id,expected]of [['1.01',[5,'pi/2',2,[7,-3]]],['1.17',[2,'2*pi/3','pi/6','y=1']],['1.72',[3,'pi',-4,[-1,-7]]],['1.93',[4,'2*pi/3',[2,-6]]],['1.56',['pi/4',['-pi/8','pi/8'],'sqrt(3)']],['1.59',[3,'y=2',4]]]){
   const q=b.mato2.get(id);assert.deepEqual(q.rättSvar,expected);assert.doesNotMatch(q.spelIntro,/bestäm<\/p>|funktionens<\/p>/i);
   for(const p of q.spelDelar){assert.match(p.fraga,/Bestäm|Ange|Beräkna|Hur/);assert.doesNotMatch(p.fraga,/,<\/p>| och<\/p>/);}
  }

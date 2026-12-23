@@ -89,7 +89,7 @@ test('språkgenomläsningen av äldre kort', () => {
   for (const id of ['2.10', '2.393', '2.394', '2.395']) assert.doesNotMatch(Q(id).t, /Skriv gärna/, id);
   for (const id of ['2.1221', '2.1231']) assert.doesNotMatch(Q(id).t, /<table/, id);
   for (let n = 1221; n <= 1240; n++) assert.doesNotMatch(Q('2.' + n).t.replace(/<svg[\s\S]*?<\/svg>/g, ''), / x &gt; 0| x = \d|x-värde|Bestäm [abckn]\b| ges av/, '2.' + n);
-  for (const id of ['2.1231', '2.1232', '2.1233', '2.1236']) assert.doesNotMatch(Q(id).kgInstruktion, /Avrunda|Svara exakt/, id);
+  for (const id of ['2.1231', '2.1232', '2.1233', '2.1236']) assert.doesNotMatch(Q(id).kgInstruktion || '', /Avrunda|Svara exakt/, id);
   const mall = /Tänk så här|Viktigt steg|Det centrala steget|Behandla termerna|exponenten flyttas fram som faktor och minskas|Kontrollera särskilt tecken/;
   for (const q of B.filter((x) => x.omr === 'derivata_potens')) assert.doesNotMatch(q.ledtrad || '', mall, q.id);
   // svaren är oförändrade

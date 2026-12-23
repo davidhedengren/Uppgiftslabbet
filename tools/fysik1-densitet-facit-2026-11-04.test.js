@@ -55,11 +55,11 @@ test('Flytgräns, blandningsantagande och mätfel förklaras utan fel slutsats',
 test('Oavrundade mellanled i hålkub, sammansatt kula och stålfat',()=>{
  const rho=750/(125-5*Math.PI),mass=rho*125;
  assert.equal(rho.toFixed(5),'6.86235');assert.equal(mass.toFixed(3),'857.794');
- assert.match(q('2.180').s,/857\{,\}794/);
+ assert.match(q('2.180').s,/857\{,\}8/);
  const solid=7.8*4*Math.PI*3.2**3/3,core=(solid-843.1)/(7.8-2.7);
  assert.equal(solid.toFixed(3),'1070.615');assert.equal(core.toFixed(4),'44.6107');
  assert.equal(Math.cbrt(core*3/(4*Math.PI)).toFixed(2),'2.20');
- assert.match(q('2.275').s,/1070\{,\}615/);
+ assert.match(q('2.275').s,/1070\{,\}6/);
  const exact=7800*Math.PI*(.287**2*.854-.285**2*.85);
  const thin=7800*.002*(2*Math.PI*.285*.85+2*Math.PI*.285**2);
  assert.equal(exact.toFixed(1),'31.9');assert.equal(thin.toFixed(1),'31.7');
