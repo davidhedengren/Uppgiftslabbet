@@ -1,0 +1,29 @@
+# fy1
+3.270 | En sparkcykel ökar farten | En moped ökar farten
+3.369 | En curlingsten glider med 12 m/s och bromsas med konstant acceleration till stillastående på 32 m. | En cyklist kör med 12 m/s och bromsar med konstant acceleration till stillastående på 32 m.
+3.369 | En puck bromsas med konstant acceleration till stillastående efter 52 m på 2,3 s. | En racerbil bromsar med konstant acceleration till stillastående på 52 m. Det tar 2,3 s.
+3.369 | Med vilken fart sköts den iväg? | Vilken fart hade racerbilen från början?
+4.532 | En curlingsten glider 36,21 m | En puck glider 36,21 m
+5.374 | En släde glider på horisontell snö med farten 42 m/s. | En störtloppsåkare ramlar och glider vidare på horisontell snö med farten 42 m/s.
+5.374 | Friktionstalet mellan släden och snön | Friktionstalet mellan åkaren och snön
+5.374 | Vilken fart har släden efter | Vilken fart har åkaren efter
+5.374 | Vilken kraft bromsar släden? | Vilken kraft bromsar åkaren?
+5.479 | En pulka har farten 22,5 m/s när den kommer till foten av en backe. | En skidåkare glider med farten 22,5 m/s vid foten av en backe.
+5.479 | Vilken fart har pulkan när den kommer upp på toppen? | Vilken fart har skidåkaren på toppen?
+5.509 | En curlingsten med massan 18,0 kg glider med farten 12,0 m/s och stannar efter 45,0 m. | En släde med massan 18,0 kg glider på snö med farten 12,0 m/s och stannar efter 45,0 m.
+5.509 | Hur mycket rörelseenergi har stenen från början? | Hur mycket rörelseenergi har släden från början?
+3.369 | Stenen stannar till slut. | Cyklisten stannar till slut.
+4.534 | En häst drar en släde | Två hästar drar en släde
+4.534 | Dragkraften är horisontell och konstant, 7,0 kN. | Hästarnas totala dragkraft är horisontell och konstant, 7,0 kN.
+4.658 | Ett lok med massan 500 kg drar två vagnar | Ett litet lok på ett nöjesfält har massan 500 kg. Det drar två vagnar
+5.449 | En isbit med massan 5,00 kg | Ett isblock med massan 5,00 kg
+5.449 | krockar med en likadan isbit som | krockar med ett likadant isblock som
+5.449 | Isbitarna fastnar | Isblocken fastnar
+5.449 | får isbitarna tillsammans? | får isblocken tillsammans?
+# ma1
+3.478 | En lön ökar från 420 kr per timme till 546 kr per timme. | En rörmokare höjer sitt timpris från 420 kr till 546 kr.
+3.478 | Förändringsfaktorn är den nya lönen delad med den gamla | Förändringsfaktorn är det nya priset delat med det gamla
+3.478 | Den nya timlönen är 130 % av den gamla, alltså 30 % högre. | Det nya timpriset är 130 % av det gamla, alltså 30 % högre.
+# matf1
+4.551 | En stek som är 20 °C ställs in i en ugn som är 200 °C. Efter 30 minuter är steken 120 °C. | En gjutjärnsgryta som är 20 °C ställs in i en ugn som är 200 °C. Efter 30 minuter är grytan 120 °C.
+4.551 | Hur varm är steken efter 1 timme? | Hur varm är grytan efter 1 timme?

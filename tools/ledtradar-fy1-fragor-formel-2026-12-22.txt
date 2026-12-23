@@ -5472,7 +5472,7 @@
 ?c Hur många gånger längre från axeln sitter den ena vikten i fall c?
 
 ## 4.127
-?a Vad står \(l\) för? Hur vinkelrät är kraften mot nyckeln?
+?a Är kraften vinkelrät mot nyckeln? Vad är då momentarmen?
 
 ## 4.128
 ? Hur långt från gångjärnet verkar kraften i varje läge? Vad händer med momentet?
@@ -6590,7 +6590,7 @@
 ## 5.509
 ?a Hur många m/s är 95 km/h? Hur mycket rörelseenergi är kvar när bilen står still?
 ?b Hur stor är rörelseenergin vid 7,0 m/s? Hur stor var den vid 6,0 m/s?
-?c Hur mycket rörelseenergi har stenen från början? Hur många meter tas den bort på?
+?c Hur mycket rörelseenergi har släden från början? Hur många meter tas den bort på?
 ?d Hur mycket rörelseenergi ska målet få? Hur mycket ger 4,0 N på varje meter?
 
 ## 5.510
@@ -7492,7 +7492,7 @@
 ?b Hur många meter lägre kommer bollen efter studsen?
 
 ## 5.449
-? Vilken fart får isbitarna tillsammans? Hur högt räcker den rörelseenergin?
+? Vilken fart får isblocken tillsammans? Hur högt räcker den rörelseenergin?
 
 ## 5.450
 ? Vid vilka tillfällen ändras massan? Vid vilka ändras höjden?

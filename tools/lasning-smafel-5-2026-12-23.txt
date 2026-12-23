@@ -1,0 +1,13 @@
+# ma1
+2.600 | <strong>Svar:</strong> 12,5 | <strong>Svar:</strong> \(y=12{,}5\)
+2.762 | <strong>Svar:</strong> 5 | <strong>Svar:</strong> \(y=5\)
+# matf1
+1.402 | Utan att utveckla hela polynomet, bestäm \(f^{(4)}(0)\). | Bestäm \(f^{(4)}(0)\) utan att utveckla hela polynomet.
+# mato1
+2.08 | <strong>Svar:</strong> 1,49 | <strong>Svar:</strong> \(a\approx1{,}49\)
+1.482 | <strong>Svar:</strong> \(-10\) | <strong>Svar:</strong> \(k=-10\)
+3.1109 | Rektangeln ligger under \(x\)-axeln, så integralen är negativ. | Rektangeln har bredden \(5-1=4\) och höjden 3.
+# mato2
+4.642 | <strong>Svar:</strong> 9. | <strong>Svar:</strong> \(a=9\).
+4.644 | <strong>Svar:</strong> −0,5. | <strong>Svar:</strong> \(a=-0{,}5\).
+4.646 | Vad händer med i när | Vad händer med \(i\) när

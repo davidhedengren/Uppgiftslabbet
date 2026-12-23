@@ -1,0 +1,36 @@
+# ma1
+2.664 | \[y=-75\cdot 0+1200=1200\] | \[y=1200-75\cdot 0=1200\]
+2.664 | <p>\(600=-75x+1200\). Det ger \(-75x=-600\), alltså \(x=8\).</p> | <div class="facit-matte">\[600=1200-75x\]</div><div class="facit-matte">\[75x=600\]</div><div class="facit-matte">\[x=8\]</div>
+2.664 | <p>\(0=-75x+1200\). Det ger \(-75x=-1200\), alltså \(x=16\).</p> | <div class="facit-matte">\[0=1200-75x\]</div><div class="facit-matte">\[75x=1200\]</div><div class="facit-matte">\[x=16\]</div>
+2.677 | \[y=-2\cdot 3+12=6\] | \[y=12-2\cdot 3=6\]
+2.677 | <p>\(-2x+12=2\).</p> | <div class="facit-matte">\[12-2x=2\]</div>
+2.677 | <p class="facit-rubrik">Lös \(12-2x=2\)</p><p>\(-2x=-10\) ger \(x=5\).</p> | <p class="facit-rubrik">12 minskat med 10 blir 2, så \(2x\) är 10</p><div class="facit-matte">\[2x=10\]</div><div class="facit-matte">\[x=5\]</div>
+2.696 | <p>\(45=-3x+60\). Det ger \(-3x=-15\), alltså \(x=5\).</p> | <div class="facit-matte">\[45=60-3x\]</div><div class="facit-matte">\[3x=15\]</div><div class="facit-matte">\[x=5\]</div>
+2.696 | \[y=-3\cdot 15+60=15\] | \[y=60-3\cdot 15=15\]
+2.696 | \[y=-3\cdot 20+60=0\] | \[y=60-3\cdot 20=0\]
+2.700 | Rita linjen \(y=-2x+3\) | Rita linjen \(y=3-2x\)
+2.730 | \[y=-3\cdot (-2)+4=10\] | \[y=4-3\cdot(-2)=4+6=10\]
+2.730 | <p>\(-3x+4=-8\).</p> | <div class="facit-matte">\[4-3x=-8\]</div>
+2.730 | <p class="facit-rubrik">Lös \(4-3x=-8\)</p><p>\(-3x=-12\) ger \(x=4\).</p> | <p class="facit-rubrik">4 minskat med 12 blir −8, så \(3x\) är 12</p><div class="facit-matte">\[3x=12\]</div><div class="facit-matte">\[x=4\]</div>
+2.738 | <p>\(9=-1{,}5x+12\). Det ger \(-1{,}5x=-3\), alltså \(x=2\).</p> | <div class="facit-matte">\[9=12-1{,}5x\]</div><div class="facit-matte">\[1{,}5x=3\]</div><div class="facit-matte">\[x=2\]</div>
+2.738 | \[y=-1{,}5\cdot 4+12=6\] | \[y=12-1{,}5\cdot 4=6\]
+2.738 | <p>\(0=-1{,}5x+12\). Det ger \(-1{,}5x=-12\), alltså \(x=8\).</p> | <div class="facit-matte">\[0=12-1{,}5x\]</div><div class="facit-matte">\[1{,}5x=12\]</div><div class="facit-matte">\[x=8\]</div>
+2.660 | \[y=35\cdot 2+240=310\] | \[y=240+35\cdot 2=310\]
+2.660 | <p>\(380=35x+240\). Det ger \(35x=140\), alltså \(x=4\).</p> | <div class="facit-matte">\[380=240+35x\]</div><div class="facit-matte">\[35x=140\]</div><div class="facit-matte">\[x=4\]</div>
+2.675 | \[y=45\cdot 3+80=215\] | \[y=80+45\cdot 3=215\]
+2.675 | <p>\(350=45x+80\). Det ger \(45x=270\), alltså \(x=6\).</p> | <div class="facit-matte">\[350=80+45x\]</div><div class="facit-matte">\[45x=270\]</div><div class="facit-matte">\[x=6\]</div>
+2.689 | \[y=70\cdot 0+40=40\] | \[y=40+70\cdot 0=40\]
+2.689 | \[y=70\cdot 2+40=180\] | \[y=40+70\cdot 2=180\]
+2.689 | <p>\(320=70x+40\). Det ger \(70x=280\), alltså \(x=4\).</p> | <div class="facit-matte">\[320=40+70x\]</div><div class="facit-matte">\[70x=280\]</div><div class="facit-matte">\[x=4\]</div>
+2.694 | <p>\(19=7x+5\). Det ger \(7x=14\), alltså \(x=2\).</p> | <div class="facit-matte">\[19=7x+5\]</div><div class="facit-matte">\[7x=14\]</div><div class="facit-matte">\[x=2\]</div>
+2.715 | \[y=35\cdot 4+20=160\] | \[y=20+35\cdot 4=160\]
+2.715 | <p>\(300=35x+20\). Det ger \(35x=280\), alltså \(x=8\).</p> | <div class="facit-matte">\[300=20+35x\]</div><div class="facit-matte">\[35x=280\]</div><div class="facit-matte">\[x=8\]</div>
+2.690 | <p>\(4x-8=0\) ger \(4x=8\). Därför är \(x=2\).</p> | <div class="facit-matte">\[4x-8=0\]</div><div class="facit-matte">\[4x=8\]</div><div class="facit-matte">\[x=2\]</div>
+2.720 | <p>\(-3x-2=0\) ger \(-3x=2\). Dividera med \(-3\) för att få \(x=-\frac{2}{3}\).</p> | <p>Dividera med \(-3\) i sista steget.</p><div class="facit-matte">\[-3x-2=0\]</div><div class="facit-matte">\[-3x=2\]</div><div class="facit-matte">\[x=-\frac{2}{3}\]</div>
+2.728 | <p>\(0=x-6\). Det ger \(x=6\).</p> | <div class="facit-matte">\[0=x-6\]</div><div class="facit-matte">\[x=6\]</div>
+2.741 | <p>\(-2x-6=0\) ger \(-2x=6\). Därför är \(x=-3\).</p> | <div class="facit-matte">\[-2x-6=0\]</div><div class="facit-matte">\[-2x=6\]</div><div class="facit-matte">\[x=-3\]</div>
+2.749 | <p>\(2x-5=0\) ger \(2x=5\). Dividera med \(2\) för att få \(x=\frac{5}{2}\).</p> | <div class="facit-matte">\[2x-5=0\]</div><div class="facit-matte">\[2x=5\]</div><div class="facit-matte">\[x=\frac{5}{2}\]</div>
+2.752 | <p>\(128=14+6x\) ger \(6x=114\) och \(x=19\). Tunnan innehåller 128 liter efter 19 minuter.</p> | <div class="facit-matte">\[128=14+6x\]</div><div class="facit-matte">\[6x=114\]</div><div class="facit-matte">\[x=19\]</div><p>Tunnan innehåller 128 liter efter 19 minuter.</p>
+2.809 | <p>\(2x-1=17\) ger \(2x=18\), alltså \(x=9\).</p> | <div class="facit-matte">\[2x-1=17\]</div><div class="facit-matte">\[2x=18\]</div><div class="facit-matte">\[x=9\]</div>
+2.810 | <p>\(4=3x-2\) ger \(6=3x\) och \(x=2\).</p> | <div class="facit-matte">\[4=3x-2\]</div><div class="facit-matte">\[3x=6\]</div><div class="facit-matte">\[x=2\]</div>
+2.816 | <p>\(3x=18\) ger \(x=6\). Då blir</p><div class="facit-matte">\[y=19-6=13\]</div> | <div class="facit-matte">\[3x=18\]</div><div class="facit-matte">\[x=6\]</div><div class="facit-matte">\[y=19-6=13\]</div>

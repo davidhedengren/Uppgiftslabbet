@@ -243,7 +243,7 @@
 ?,a Hur många plutoniumatomer finns i 11,0 kg? Hur många av dem sönderfaller varje sekund?
 
 ## 3.369
-?c Stenen stannar till slut. Vilket samband binder ihop farten 12 m/s och sträckan 32 m?
+?c Cyklisten stannar till slut. Vilket samband binder ihop farten 12 m/s och sträckan 32 m?
 
 ## 3.370
 ?a Vilken fart har elektronerna från början? Hur många meter är 15 cm?

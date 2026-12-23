@@ -1,0 +1,12 @@
+# mato2
+4.100 | \left(-\frac53{,}0\right) | \left(-\frac53,\,0\right)
+4.105 | exakt med exponentiell formen | exakt med hjälp av den exponentiella formen
+4.116 | \[-16\sqrt3+16i\] | \[=-16\sqrt3+16i\]
+4.68 | \[-\frac92-\frac{9\sqrt3}{2}i\] | \[=-\frac92-\frac{9\sqrt3}{2}i\]
+2.265 | För \(x&gt;1\) ges</p><p>\[f(x)=\ln(x-1)+\frac{2}{x-1}\] | För funktionen \(f\) gäller att</p><p>\[f(x)=\ln(x-1)+\frac{2}{x-1},\qquad x&gt;1\]
+# matf1
+2.115 | Den sista resten som inte är 0 är \(\text{SGD}\) | Den sista resten som inte är 0 är den största gemensamma delaren
+2.115 | <p class="facit-rubrik">Sambandet \(\text{SGD}(a,b)\cdot \text{MGM}(a,b)=a\cdot b\)</p> | <p class="facit-rubrik">Sambandet \(\text{SGD}(a,b)\cdot \text{MGM}(a,b)=a\cdot b\)</p><p>Dela talens produkt med den största gemensamma delaren. Då får du den minsta gemensamma multipeln.</p>
+2.217 | Den sista resten som inte är 0 är \(\text{SGD}\) | Den sista resten som inte är 0 är den största gemensamma delaren
+2.217 | <p class="facit-rubrik">Sambandet \(\text{SGD}(a,b)\cdot \text{MGM}(a,b)=a\cdot b\)</p> | <p class="facit-rubrik">Sambandet \(\text{SGD}(a,b)\cdot \text{MGM}(a,b)=a\cdot b\)</p><p>Dela talens produkt med den största gemensamma delaren. Då får du den minsta gemensamma multipeln.</p>
+2.327 | Visa att \(d\) också delar \(\text{SGD}(26,\,42)=2\). | Visa att \(d\) också delar den största gemensamma delaren \(\text{SGD}(26,\,42)=2\).

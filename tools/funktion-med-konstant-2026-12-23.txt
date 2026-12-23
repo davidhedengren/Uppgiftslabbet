@@ -1,0 +1,16 @@
+# matf1
+3.12 | För \(a\gt 0\) ges \(f(x)=ax-x^2\). Bestäm \(a\) så att arean mellan grafen och \(x\)-axeln mellan funktionens nollställen är \(\dfrac{9}{2}\). | För funktionen \(f\) gäller att \(f(x)=ax-x^2\), där \(a\) är en positiv konstant. Mellan nollställena är arean mellan grafen och \(x\)-axeln \(\dfrac{9}{2}\). Bestäm \(a\).
+4.344 | Modellen \(P'=0{,}12P\left(1-\dfrac{P}{180}\right)\) ges.</p><p>Bestäm jämviktsnivåerna och avgör | En population följer modellen \(P'=0{,}12P\left(1-\dfrac{P}{180}\right)\).</p><p>Bestäm jämviktsnivåerna och avgör
+3.358 | För \(x>0\) ges funktionen \(f(x)=x^p\), där \(p\) är ett reellt tal. | För funktionen \(f\) gäller att \(f(x)=x^p\), där \(x>0\) och \(p\) är ett reellt tal.
+# mato1
+3.219 | För \(a&gt;0\) ges funktionen</p><p>\[f_a(x)=x^3-3a^2x\] | För funktionen \(f_a\) gäller att</p><p>\[f_a(x)=x^3-3a^2x,\qquad a&gt;0\]
+3.235 | För \(a&gt;0\) ges funktionen</p><p>\[f_a(x)=x^4-2ax^2\] | För funktionen \(f_a\) gäller att</p><p>\[f_a(x)=x^4-2ax^2,\qquad a&gt;0\]
+3.339 | För \(b&gt;0\) ges funktionen</p><p>\[f(x)=-x^2+bx+3\] | För funktionen \(f\) gäller att</p><p>\[f(x)=-x^2+bx+3,\qquad b&gt;0\]
+3.364 | För \(a&gt;0\) ges funktionen</p><p>\[f_a(x)=x^3-3ax\] | För funktionen \(f_a\) gäller att</p><p>\[f_a(x)=x^3-3ax,\qquad a&gt;0\]
+3.249 | För \(a\neq0\) ges funktionen</p><p>\[f_a(x)=ax+\frac{a^2}{x},\qquad x\neq0\]</p><p>Undersök | För funktionen \(f_a\) gäller att</p><p>\[f_a(x)=ax+\frac{a^2}{x},\qquad x\neq0\]</p><p>Konstanten \(a\) är inte noll. Undersök
+# mato2
+2.245 | För \(a&gt;0\) ges funktionen</p><p>\[f(x)=x+\frac{a}{x},\qquad x&gt;0\]</p><p>Funktionens minsta värde är 10. | För funktionen \(f\) gäller att</p><p>\[f(x)=x+\frac{a}{x},\qquad x&gt;0\]</p><p>Konstanten \(a\) är positiv. Funktionens minsta värde är 10.
+3.32 | För varje \(a&gt;0\) ges täthetsfunktionen</p> | En slumpvariabel \(X\) har täthetsfunktionen</p>
+3.32 | För ett visst värde på \(a\) gäller \(P | Konstanten \(a\) är positiv, och \(P
+3.129 | För \(a&gt;0\) ges en familj av täthetsfunktioner av</p><p>\[f_a(x)=a x^{a-1},\qquad 0&lt;x\le1,\]</p><p>För en viss funktion i familjen gäller</p> | En slumpvariabel \(X\) har täthetsfunktionen</p><p>\[f_a(x)=a x^{a-1},\qquad 0&lt;x\le1\]</p><p>Konstanten \(a\) är positiv. Det gäller att</p>
+6.15 | För \(x\ge0\) ges funktionen \(f(x)=xe^{-x}\). | För funktionen \(f\) gäller att \(f(x)=xe^{-x}\), där \(x\ge0\).
