@@ -1,4 +1,4 @@
-"""Kö och stack 1.77–1.82: sammanhanget säger kunder, lådor, sidor … men stegen och frågorna sa ”nod” (språkgranskning
+"""Kö och stack 1.77–1.82 och prioritetsköerna 2.88–2.91: sammanhanget säger kunder, lådor, sidor … men stegen och frågorna sa ”nod” (språkgranskning
 2026-12-23). En kund vid en kassa är ingen nod. Här får varje uppgift sitt eget ord i uppgiften, delkorten, facit,
 ledtrådarna, alternativen och rättSvar. 1.78 talar om ändringar i stället för steg, så att ordet inte krockar med ”Sedan
 görs följande steg”. Ledtrådarna står i tools/ai_egna_ledtradar.py. Idempotent; torrkörning utan --skriv.
@@ -19,6 +19,10 @@ ORD = {
     '1.80': ('en', 'låda', 'lådan', 'lådorna'),
     '1.81': ('ett', 'meddelande', 'meddelandet', 'meddelandena'),
     '1.82': ('en', 'sida', 'sidan', 'sidorna'),
+    '2.88': ('en', 'beställning', 'beställningen', 'beställningarna'),
+    '2.89': ('en', 'patient', 'patienten', 'patienterna'),
+    '2.90': ('ett', 'batteri', 'batteriet', 'batterierna'),
+    '2.91': ('en', 'patient', 'patienten', 'patienterna'),
 }
 EXTRA = {
     '1.78': [('Ångra-stegen i ett ritprogram sparas i en stack.', 'Ändringarna i ett ritprogram sparas i en stack, så att de kan ångras.')],
@@ -32,6 +36,7 @@ def byt(text, art, obest, best, plur):
     vilken = 'Vilket' if neutr else 'Vilken'
     par = [
         ('Den översta noden', f'{Den} översta {best}'), ('Den nod som', f'{Den} {obest} som'),
+        ('den nod som', f'{den} {obest} som'),
         ('den äldsta noden', f'{den} äldsta {best}'), ('den senast inlagda noden', f'{den} senast inlagda {best}'),
         ('Vilken nod', f'{vilken} {obest}'), ('ta ut en nod', f'ta ut {art} {obest}'),
         ('Noderna', plur.capitalize()), ('noderna', plur),

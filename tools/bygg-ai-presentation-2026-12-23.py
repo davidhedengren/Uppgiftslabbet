@@ -280,7 +280,7 @@ def u_lankar():
                  step('Höger gren', 'C lägger in F och G. G tas ut, sedan F.'),
                  step('Vänster gren', 'B tas ut och lägger in D och E. E tas ut, sedan D.')],
                 'Lägg barnen i stacken från vänster till höger. Vilken sida ligger överst?', tn=2),
-        val('Vilken av sökningarna har som mest flest sidor i kön eller stacken samtidigt?', [
+        val('Vilken av sökningarna har flest sidor i kön eller stacken på en gång?', [
             alt('BFS, med 4 sidor', True, 'När C har tagits ut väntar D, E, F och G i kön.'),
             alt('DFS, med 4 sidor', False, 'Stacken har som mest 3 sidor: B, F och G.'),
             alt('Båda har lika många', False, 'BFS har som mest 4 sidor i kön, DFS 3 i stacken.'),

@@ -69,6 +69,19 @@ i kapitlet håller sig under 240 tecken (`ai-speltrad-kortare-2026-12-01`).
   (`tools/sprak/ai_ko_sammanhang_2026-12-23.py`). Testet `ai-mangdtraning-2026-11-12` godtar uppgiftens ord.
 - Pronomen som gissas från ett namn är borttagna: 1.120 ”Vilken får han?”, 1.130 ”Har hon rätt?” och 2.82 (Lisa).
 
+## Omgång 5: BFS, DFS, prioritetsköer och notation (klar)
+
+- Labyrinter med samma sammanhang som en annan uppgift har fått egna: 1.49 (skolkorridor, inte samma lager som 1.48) och
+  1.100–1.103 (majslabyrint, ventilationstrummor, växthus, vrak) i stället för kopior av 1.86–1.89. 1.87 sa ”söker … söker”.
+  `tools/sprak/omskr/ai_labyrint_sammanhang_2026-12-23.py`, ledtrådarna i `ai_egna_ledtradar.py`.
+- 1.133c ”som mest flest” är ”flest … på en gång” (`bygg-ai-presentation`).
+- Prioritetsköerna 2.88–2.91 (tvätteri, tandläkare, laddrobot, vårdcentral) sa ”ta ut en nod” och ”de tre noderna”. De
+  har nu uppgiftens eget ord, med samma skript som 1.77–1.82.
+- f- och h-värden skrivs f(n) och h(n): 2.72, alternativkommentarer i 2.43, 2.72, 2.87 och 2.98 (`ai_kvalitetslyft.py`)
+  och alternativen i 1.98 (`tools/sprak/ai_notation_fhn_2026-12-23.py`).
+- Lämnat: labyrintdrillen i DFS (1.41–1.63, 1.87–1.90) ställer samma fyra frågor i olika labyrinter. Det är avsiktlig
+  mängdträning, och sammanhangen skiljer sig.
+
 ## Lägestabell
 
 | Område | Läst | Åtgärdat | Kvar |
@@ -78,4 +91,6 @@ i kapitlet håller sig under 240 tecken (`ai-speltrad-kortare-2026-12-01`).
 | Spelträd 3.01–3.80 | papper | 3.61–3.78 | 3.01–3.42 är rena träd utan sammanhang (avsiktligt för grundträning) |
 | Agenter och miljöer 0.01–0.44 | papper | 0.43, 0.44 | samma scenariomeningar återkommer i 0.11–0.37 (bedöm) |
 | Kö och stack | papper, delkort | 1.77–1.82, 1.120 | – |
+| BFS och DFS | papper | 1.49, 1.87, 1.100–1.103, 1.133 | – |
+| Prioritetsköer | papper | 2.72, 2.82, 2.88–2.91 | – |
 | Övriga områden | maskinell sökning | – | läsa papper, delkort, kommentarer och facit |

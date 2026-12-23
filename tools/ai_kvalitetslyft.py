@@ -271,7 +271,7 @@ FEL = {
     '2.43a': {
         'A2': 'Starten C1 räknas som första uttag. Efter B1 och A1 kommer A2 på fjärde plats.',
         'A4': 'För att nå A4 längs översta raden måste A3 tas ut först. A4 blir därför uttag nummer sex.',
-        'C3': 'Sökningen når målet via översta raden innan C3 hinner tas ut. Titta på f-värdena längs den vägen.',
+        'C3': 'Sökningen når målet via översta raden innan C3 hinner tas ut. Titta på f(n) för rutorna längs den vägen.',
     },
     '2.52b': {
         'S → B → M': 'Det är billigare att börja med S → B, men sista kanten kostar 6. Räkna med båda kanterna på varje väg.',
@@ -280,7 +280,7 @@ FEL = {
     '2.72a': {
         'Den som lades in först': 'Om en ny ruta har f(n) = 4 och den äldsta har f(n) = 7 får den nya gå före. Åldern styr i en FIFO-kö.',
         'Den som lades in senast': 'En ny ruta med f(n) = 9 får vänta om en äldre ruta har f(n) = 5. Det är i en stack som den senaste alltid går först.',
-        'En slumpmässig nod': 'A* räknar ut en prioritet för varje ruta. Två olika f-värden ger en bestämd ordning.',
+        'En slumpmässig nod': 'A* räknar ut en prioritet för varje ruta. Olika f(n) ger en bestämd ordning.',
     },
     '2.86b': {
         'Noden A': 'A är billigare att nå, men lägg också till 6 för vägen som återstår. Då blir f(A) större än f(B).',
@@ -289,8 +289,8 @@ FEL = {
     },
     '2.87a': {
         'Noden B': 'Girig bäst först jämför enbart uppskattningen för resten av vägen. För B är den 3 och för A är den 1.',
-        'Noden M': 'Målet skulle ha lägst h-värde om det låg i listan. Det finns ingen direkt kant från S till M.',
-        'Noden C': 'C är inte en av de två noder som läggs in från S. Jämför h-värdena för A och B.',
+        'Noden M': 'Målet skulle ha lägst h(n) om det låg i listan. Det finns ingen direkt kant från S till M.',
+        'Noden C': 'C är inte en av de två noder som läggs in från S. Jämför h(A) och h(B).',
     },
     '2.96b': {
         'Rutan A1': 'Från B1 till A1 går du bort från målet. Då blir summan 1 + 8, jämfört med 1 + 6 via C1.',
@@ -302,7 +302,7 @@ FEL = {
     },
     '2.98b': {
         'Rutan B1': 'Via B1 tillkommer ett steg tillbaka till rad C. Då blir f(B1) = 7.',
-        'Rutan D1': 'D1 ligger lika långt från målet som B1. Båda ger ett högre f-värde än steget längs rad C.',
+        'Rutan D1': 'D1 ligger lika långt från målet som B1. Båda ger högre f(n) än steget längs rad C.',
         'Rutan C6': 'Drönaren kan se målets position utan att ha upptäckt en väg dit. Hittills har bara B1, C2 och D1 lagts in.',
     },
     '2.99b': {
@@ -377,7 +377,7 @@ TEXT = {
 '0.59c': ('Ett socialt nätverk ska räkna ut hur många vänskapssteg det är mellan två personer.', 'I ett socialt nätverk räknas en direkt vän som ett steg och en väns vän som två. Ett program ska hitta den kortaste kedjan mellan två personer.'),
 '0.60b': ('En leveransdrönare ska flyga den billigaste vägen mellan flera mellanlandningar. Varje sträcka har olika kostnad, och avståndet till målet är känt.', 'En drönare ska leverera ett paket så billigt som möjligt. Flygkostnaden varierar mellan sträckorna men är alltid minst 2 kr per kilometer. Drönaren vet hur långt det är fågelvägen till målet.'),
 '0.61b': ('Vilken egenskap hos en miljö gör att minimax behövs i stället för A*?', 'Vad gör att minimax passar bättre än A* när ett program ska välja drag i schack?'),
-'2.72a': ('Vilken nod tar en prioritetskö ut?', 'Vilken nod tar A* ut ur prioritetskön om alla noder har olika f-värden?'),
+'2.72a': ('Vilken nod tar en prioritetskö ut?', 'Vilken nod tar A* ut ur prioritetskön om alla noder har olika f(n)-värden?'),
 '4.04b': ('En bank letar efter ovanliga kortköp genom att se vilka köp som skiljer sig mycket från alla andra, utan att ha exempel på bedrägerier.', 'En bank vill upptäcka ovanliga kortköp. Modellen får jämföra köpen med varandra utan att få veta vilka köp som är bedrägerier.'),
 }
 FACIT = {
