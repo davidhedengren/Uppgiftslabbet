@@ -322,7 +322,7 @@ def u_byar():
             [step('Lager för lager', 'E ligger två cykelvägar från S och F tre. E tas därför ut före F.'),
              step('M läggs in av E', 'När F tas ut finns M redan i kön och läggs inte in igen.')],
             'Hur många cykelvägar från S ligger E och F?', niva='C', tn=3,
-            papper='Vägen S → A → C → F → M undersöks också. Varför blir den inte BFS:s väg? Motivera.'),
+            papper='Vägen S → A → C → F → M undersöks också. Varför blir den inte BFS:s väg?'),
     ], 'BFS tar ut byarna lager för lager. Den första vägen som når M har därför färst cykelvägar.',
         ['procedur', 'resonemang'], omr='bfs')
 
@@ -698,7 +698,7 @@ def u_stad():
              step('Sjön', 'Vägen B–M är 13 km fast fågelvägen från B bara är 8 km. Det ser girig bäst först inte i '
                   'förväg.')],
             'Vad tar girig bäst först hänsyn till, och vad struntar den i?', niva='C', tn=3,
-            papper='Varför hittar girig bäst först inte den kortaste vägen här? Motivera.'),
+            papper='Varför hittar girig bäst först inte den kortaste vägen här?'),
     ], 'Girig bäst först tittar bara på h(n). A* lägger också till g(n), vägen hittills.',
         ['procedur', 'resonemang'], omr='astar_sokning')
 
@@ -955,7 +955,7 @@ def u_tva_appar():
              step('B kommer för sent', 'Med h₂(n) får B f(B) = 31. M tas ut med f(M) = 30 innan B, och då stoppar A*.'),
              step('Slutsats', 'En heuristik som överskattar kan få A* att missa den kortaste vägen.')],
             'Vad händer med f(B) när h(B) är större än vägen som faktiskt är kvar?', niva='A', tn=4,
-            papper='Appen 1 hittar en kortare väg via B. Varför missar appen 2 den? Motivera.'),
+            papper='Appen 1 hittar en kortare väg via B. Varför missar appen 2 den?'),
     ], 'A* hittar den kortaste vägen bara om h(n) aldrig är större än vägen som faktiskt är kvar.',
         ['begrepp', 'resonemang'], omr='astar_varden')
 
@@ -1057,7 +1057,7 @@ def u_perfekt():
              step('En bra heuristik', 'En bra heuristik ligger nära den verkliga vägen kvar, överskattar aldrig och går '
                   'snabbt att räkna ut, som fågelvägen.')],
             'Vad måste man veta för att kunna räkna ut h(n) med den perfekta heuristiken?', niva='A', tn=4,
-            papper='Varför används inte den perfekta heuristiken i en riktig navigator? Motivera.'),
+            papper='Varför används inte den perfekta heuristiken i en riktig navigator?'),
     ], 'Ju närmare den verkliga vägen kvar h(n) ligger, utan att överskatta, desto färre platser behöver A* ta ut.',
         ['procedur', 'begrepp', 'resonemang'], omr='astar_varden')
 

@@ -121,7 +121,7 @@ NY = {
               'Om båda väljer så bra de kan blir läget värt 7 för AI:ns lag.'),
     '3.130': ('MIN', True, 1, 'Kusinerna Alicia (MAX) och Gustav (MIN) spelar kort, och Gustav börjar. Talen i löven är Alicias poäng minus Gustavs poäng.',
               'Om båda spelar så bra de kan vinner Alicia med 1 poäng.'),
-    '3.131': ('MAX', True, 6, 'Två robotar tävlar i att flytta klossar till sina hörn. Den orange roboten (MAX) börjar, och den lila är MIN. Talen i löven är hur många fler klossar den orange roboten har i sitt hörn än den lila, och ett negativt tal betyder att den lila har flest.',
+    '3.131': ('MAX', True, 6, 'Två robotar tävlar i att flytta klossar till sina hörn. Den orange roboten (MAX) börjar, och den lila är MIN. Talen i löven är antalet klossar i den orange robotens hörn minus antalet i den lilas.',
               'Om båda robotarna väljer så bra de kan har den orange roboten 6 fler klossar än den lila.'),
     '3.132': ('MAX', True, 6, 'Ett schackprogram (MAX) ska svara på ett drag av en människa (MIN), och nu är det programmets tur. Talen i löven anger hur bra ställningen är för programmet.',
               'Om båda spelar så bra de kan når programmet en ställning som det bedömer till 6, alltså till sin fördel.'),
@@ -198,10 +198,10 @@ NY_AB = {
     '3.166': ('MAX', True, 'Klasskamraterna Ellie (MAX) och Vincent (MIN) spelar ett räknespel, och Ellie börjar. Talen i löven är Ellies poäng minus Vincents poäng.'),
     '3.167': ('MIN', True, 'Ett program (MAX) spelar kvarnspel mot en människa (MIN), och människan börjar. Talen i löven anger hur bra ställningen är för programmet.'),
     '3.168': ('MAX', True, 'Mormor Inger (MAX) och barnbarnet Leon (MIN) spelar kort, och mormor börjar. Talen i löven är Ingers poäng minus Leons poäng.'),
-    '3.169': ('MAX', True, 'Två robotar tävlar om att samla bollar på en plan. Den röda roboten (MAX) börjar, och den blå är MIN. Talen i löven är hur många fler bollar den röda roboten samlar än den blå, och ett negativt tal betyder att den blå samlar flest.'),
+    '3.169': ('MAX', True, 'Två robotar tävlar om att samla bollar på en plan. Den röda roboten (MAX) börjar, och den blå är MIN. Talen i löven är den röda robotens antal bollar minus den blås.'),
     '3.170': ('MIN', True, 'Liv (MAX) och Malik (MIN) spelar ett brädspel, och Malik börjar. Talen i löven är Livs poäng minus Maliks poäng.'),
     '3.171': ('MAX', True, 'En dator (MAX) spelar fyra i rad mot en människa (MIN) och börjar. Talen i löven anger hur bra ställningen är för datorn.'),
-    '3.172': ('MAX', True, 'I ett racingspel väljer en AI-förare (MAX) först väg på banan, och sedan väljer en mänsklig förare (MIN). Talen i löven är hur många sekunder före den mänskliga föraren AI-föraren kommer i mål, och ett negativt tal betyder att den mänskliga föraren vinner.'),
+    '3.172': ('MAX', True, 'I ett racingspel väljer en AI-förare (MAX) först väg på banan, och sedan väljer en mänsklig förare (MIN). Talen i löven är AI-förarens försprång i sekunder vid målgång, och ett negativt tal betyder att den mänskliga föraren vinner.'),
     '3.173': ('MIN', True, 'Ett luffarschackprogram (MAX) spelar mot en människa (MIN), som börjar. Talen i löven anger hur bra ställningen är för programmet.'),
     '3.174': ('MAX', True, 'Nelly (MAX) och Hassan (MIN) spelar ett pusselspel för två i en app, och Nelly börjar. Talen i löven är Nellys poäng minus Hassans poäng.'),
     '3.175': ('MAX', True, 'Ett schackprogram (MAX) analyserar ett mittspel mot en människa (MIN), och programmet är vid draget. Talen i löven anger hur bra ställningen är för programmet.'),
@@ -209,7 +209,7 @@ NY_AB = {
     '3.177': ('MAX', True, 'Pappa Jonas (MAX) och dottern Amira (MIN) turas om att ta stickor, och pappa börjar. Talen i löven är Jonas poäng minus Amiras poäng när stickorna är slut.'),
     '3.178': ('MAX', True, 'I ett strategispel på datorn styr Nadia (MAX) ett rike mot kompisen Filip (MIN), och Nadia börjar. Talen i löven är Nadias poäng minus Filips poäng.'),
     '3.179': ('MIN', True, 'I ett tornförsvarsspel möter en AI (MAX) en mänsklig spelare (MIN), och spelaren börjar. Talen i löven är AI:ns poäng minus spelarens poäng.'),
-    '3.180': ('MAX', True, 'På en programmeringskurs har eleverna byggt ett luffarschackprogram (MAX) som spelar mot läraren (MIN). Programmet börjar. Talen i löven anger hur bra ställningen är för programmet.'),
+    '3.180': ('MAX', True, 'Eleverna på en programmeringskurs har byggt ett luffarschackprogram (MAX) som spelar mot läraren (MIN) och börjar. Talen i löven anger hur bra ställningen är för programmet.'),
     '3.181': ('MAX', True, 'Ett program (MAX) spelar go på en liten bräda mot en människa (MIN) och börjar. Talen i löven anger hur bra ställningen är för programmet.'),
     '3.182': ('MIN', True, 'Ett schackprogram (MAX) spelar svart i ett blixtparti mot en människa (MIN), som börjar med vit. Talen i löven anger hur bra ställningen är för programmet.'),
     '3.183': ('MAX', True, 'Alice (MAX) och Frans (MIN) spelar ett brädspel med pjäser, och Alice börjar. Talen i löven är Alices poäng minus Frans poäng.'),
@@ -230,7 +230,7 @@ NY_AB = {
     '3.198': ('MAX', True, 'Ivar (MAX) och Lykke (MIN) spelar ett räknespel, och Ivar börjar. Talen i löven är Ivars poäng minus Lykkes poäng.'),
     '3.199': ('MIN', True, 'Ett program (MAX) spelar halma mot en människa (MIN), och människan börjar. Talen i löven anger hur bra ställningen är för programmet.'),
     '3.200': ('MAX', True, 'Rumskamraterna Olivia (MAX) och Mattias (MIN) spelar kort, och Olivia börjar. Talen i löven är Olivias poäng minus Mattias poäng.'),
-    '3.201': ('MAX', True, 'Två robotar tävlar om att stapla klossar. Den gula roboten (MAX) börjar, och den svarta är MIN. Talen i löven är hur många fler klossar den gula robotens stapel har än den svartas, och ett negativt tal betyder att den svarta har den högsta stapeln.'),
+    '3.201': ('MAX', True, 'Två robotar tävlar om att stapla klossar. Den gula roboten (MAX) börjar, och den svarta är MIN. Talen i löven är antalet klossar i den gula robotens stapel minus antalet i den svartas.'),
     '3.202': ('MIN', True, 'Ingrid (MAX) och Sebastian (MIN) spelar ett brädspel, och Sebastian börjar. Talen i löven är Ingrids poäng minus Sebastians poäng.'),
     '3.203': ('MAX', True, 'En spelautomat på ett nöjesfält (MAX) spelar fyra i rad mot besökare (MIN) och börjar. Talen i löven anger hur bra ställningen är för automaten.'),
     '3.204': ('MAX', True, 'Kollegorna Petra (MAX) och Hasse (MIN) turas om att ta stickor på fikarasten, och Petra börjar. Talen i löven är Petras poäng minus Hasses poäng.'),
@@ -251,7 +251,7 @@ NY_AB = {
     '3.235': ('MAX', False, 'Ett kafé (MAX) bestämmer först sitt pris på lunch, och sedan svarar kaféet mittemot (MIN) med sitt. Talen i löven är kaféets vinst i tusentals kronor per vecka.'),
     '3.236': ('MAX', False, 'En student (MAX) väljer först hur pengarna på ett sparkonto ska placeras och räknar med att räntan (MIN) sedan ändras så ogynnsamt som möjligt. Talen i löven är avkastningen i hundratals kronor efter ett år.'),
     '3.237': ('MIN', False, 'Ett luffarschackprogram (MAX) spelar mot en människa (MIN), och människan börjar. Talen i löven anger hur bra slutläget är för programmet.'),
-    '3.238': ('MAX', False, 'En säkerhetsvakt (MAX) väljer först vilken entré på en konsertarena som ska bevakas, och sedan väljer en person utan biljett (MIN) var den försöker smita in. Talen i löven anger hur säkert insläppet är, där högre tal betyder säkrare.'),
+    '3.238': ('MAX', False, 'En säkerhetsvakt (MAX) väljer först vilken entré på en konsertarena som ska bevakas, och sedan väljer en person utan biljett (MIN) var den försöker smita in. Talen i löven anger hur säkert insläppet är.'),
     '3.239': ('MAX', False, 'Två mobiloperatörer bestämmer i tur och ordning hur mycket de ska sänka priset. Snabbnät (MAX) väljer först och Mobilia (MIN) sedan. Talen i löven är Snabbnäts vinst i miljoner kronor.'),
     '3.240': ('MAX', True, 'En bokhandel (MAX) bestämmer först sitt pris på en ny bok, och sedan svarar en nätbokhandel (MIN) med sitt. Talen i löven är bokhandelns vinst i tusentals kronor, där ett negativt tal betyder förlust.'),
     '3.241': ('MAX', True, 'Ett fotbollslag (MAX) väljer först uppställning, och sedan väljer motståndarlaget (MIN) sin. Talen i löven anger hur bra matchen ser ut för det första laget, och ett negativt tal betyder att motståndarna har övertaget.'),
@@ -261,14 +261,14 @@ NY_AB = {
     '3.245': ('MIN', False, 'En säljare (MAX) och en köpare (MIN) förhandlar om priset på en begagnad cykel, och köparen börjar. Talen i löven är slutpriset i tusentals kronor.'),
     '3.246': ('MAX', True, 'Ett schackprogram (MAX) möter ett annat program (MIN) i en datorturnering och har vit, så det börjar. Talen i löven är bedömningen av ställningen: positiva tal är bra för MAX och negativa för MIN.'),
     '3.247': ('MAX', True, 'Juno (MAX) och Bill (MIN) turas om att ta stickor från en hög, och Juno börjar. Talen i löven är Junos poäng minus Bills poäng när stickorna är slut.'),
-    '3.248': ('MAX', False, 'Ett antivirusprogram (MAX) väljer först vilka filer som ska skannas, och sedan väljer ett skadeprogram (MIN) var det gömmer sig. Talen i löven anger hur väl datorn är skyddad, där högre tal betyder bättre skydd.'),
+    '3.248': ('MAX', False, 'Ett antivirusprogram (MAX) väljer först vilka filer som ska skannas, och sedan väljer ett skadeprogram (MIN) var det gömmer sig. Talen i löven anger hur väl datorn är skyddad.'),
     '3.249': ('MAX', True, 'Två flygbolag bestämmer i tur och ordning hur många avgångar de ska ha på en linje. Nordvind (MAX) väljer först och Sydflyg (MIN) sedan. Talen i löven är Nordvinds vinst i miljoner kronor, där ett negativt tal betyder förlust.'),
     '3.250': ('MIN', False, 'En konstnär (MAX) och en galleriägare (MIN) förhandlar om priset på en tavla, och galleriägaren lägger det första budet. Talen i löven är slutpriset i tusentals kronor.'),
     '3.251': ('MAX', True, 'Ett program (MAX) spelar shogi, japanskt schack, mot en människa (MIN) och börjar. Talen i löven anger hur bra ställningen är för programmet.'),
     '3.252': ('MAX', True, 'Två lag på en lägerskola turas om att ta stenar från en hög. Lag Ek (MAX) börjar, och lag Björk är MIN. Talen i löven är lag Eks poäng minus lag Björks poäng.'),
     '3.253': ('MAX', False, 'En cyklist (MAX) väljer först väg till skolan, och sedan kan trafikljusen (MIN) slå om på sämsta tänkbara sätt. Talen i löven är hur många minuter före lektionsstart cyklisten kommer fram.'),
-    '3.254': ('MAX', False, 'En robotgräsklippare (MAX) väljer först i vilken ordning den klipper trädgårdens delar, och sedan kan en hund (MIN) lägga sig i vägen på sämsta tänkbara ställe. Talen i löven är hur många av trädgårdens rutor robotgräsklipparen hinner klippa innan batteriet tar slut.'),
-    '3.255': ('MAX', True, 'Två drönare tävlar om att ta flaggor i en hall. Den vita drönaren (MAX) börjar, och den svarta är MIN. Talen i löven är hur många fler flaggor den vita drönaren tar än den svarta, och ett negativt tal betyder att den svarta tar flest.'),
+    '3.254': ('MAX', False, 'En robotgräsklippare (MAX) väljer först i vilken ordning den klipper gräsmattan, och sedan kan en hund (MIN) lägga sig på sämsta tänkbara ställe. Talen i löven är hur många rutor gräsklipparen hinner klippa innan batteriet tar slut.'),
+    '3.255': ('MAX', True, 'Två drönare tävlar om att ta flaggor i en hall. Den vita drönaren (MAX) börjar, och den svarta är MIN. Talen i löven är den vita drönarens antal flaggor minus den svartas.'),
 }
 for _k, (_rot, _neg, _text) in NY_AB.items():
     NY[_k] = (_rot, _neg, None, _text, None)
@@ -306,6 +306,46 @@ BET_AB = {
     '3.247': ('Om båda spelar så bra de kan vinner Ada med 6 poäng.',
               'Om båda spelar så bra de kan vinner Juno med 6 poäng.'),
 }
+
+# Omgång 3: de äldre tillämpningarna 3.62–3.78, där sammanhanget står efter figuren. Ledtrådarna som nämnde de gamla
+# spelarna är ändrade i tools/ai_egna_ledtradar.py. id: (rot, negativa löv, text)
+NY_FIG = {
+    '3.62': ('MAX', True, 'Vilma (MAX) och Aron (MIN) spelar ett brädspel, och Vilma börjar. Talen i löven är Vilmas poäng minus Arons poäng.'),
+    '3.63': ('MIN', True, 'En schackdator (MAX) spelar svart mot en människa (MIN), som börjar med vit. Talen i löven anger hur bra ställningen är för datorn.'),
+    '3.64': ('MAX', True, 'Kusinerna Alba (MAX) och Milo (MIN) spelar kort, och Alba börjar. Talen i löven är Albas poäng minus Milos poäng.'),
+    '3.65': ('MIN', True, 'Ett luffarschackprogram (MAX) spelar mot en elev (MIN), och eleven börjar. Talen i löven anger hur bra ställningen är för programmet.'),
+    '3.66': ('MAX', False, 'Klara (MAX) och Benjamin (MIN) spelar ett räknespel, och Klara börjar. Talen i löven är Klaras poäng.'),
+    '3.67': ('MIN', False, 'En dator (MAX) spelar fyra i rad mot en människa (MIN), och människan lägger den första brickan. Talen i löven anger hur bra ställningen är för datorn.'),
+    '3.68': ('MAX', False, 'I ett strategispel möter en AI (MAX) en mänsklig spelare (MIN), och AI:n börjar. Talen i löven är AI:ns poäng.'),
+    '3.69': ('MIN', False, 'Två robotar turas om att flytta på en bana. Den gröna roboten (MIN) börjar, och den blå är MAX. Talen i löven är den blå robotens poäng.'),
+    '3.70': ('MAX', False, 'Ett program (MAX) spelar ett brädspel mot en människa (MIN) och börjar. Talen i löven anger hur bra slutläget är för programmet.'),
+    '3.71': ('MIN', False, 'Bella (MAX) och Vidar (MIN) spelar kort, och Vidar börjar. Talen i löven är Bellas poäng.'),
+    '3.72': ('MAX', False, 'En dator (MAX) spelar luffarschack mot en människa (MIN) och börjar. Talen i löven anger hur bra slutläget är för datorn.'),
+    '3.73': ('MAX', False, 'Sofia (MAX) och Hjalmar (MIN) spelar ett brädspel, och Sofia börjar. Talen i löven är Sofias poäng.'),
+    '3.74': ('MAX', False, 'En app (MAX) spelar kort mot dig (MIN) och börjar. Talen i löven är appens poäng.'),
+    '3.75': ('MIN', False, 'Rakel (MAX) och Edvard (MIN) spelar ett strategispel, och Edvard börjar. Talen i löven är Rakels poäng.'),
+    '3.76': ('MAX', False, 'Ett program för fyra i rad (MAX) spelar mot en lärare (MIN) och börjar. Talen i löven anger hur bra slutläget är för programmet.'),
+    '3.77': ('MIN', False, 'Två robotar tävlar på en bana. Den röda roboten (MIN) börjar, och den gula är MAX. Talen i löven är den gula robotens poäng.'),
+    '3.78': ('MAX', False, 'Nathalie (MAX) och Jesper (MIN) spelar ett brädspel, och Nathalie börjar. Talen i löven är Nathalies poäng.'),
+}
+
+
+def andra_efter_figur(u):
+    id_ = u['id']
+    rot, neg, ny = NY_FIG[id_]
+    intro = u['spelIntro']
+    svg = re.search(r'<svg.*?</svg>', intro, re.S).group(0)
+    assert ('MAX i roten' in svg) == (rot == 'MAX'), id_
+    assert (min(lov(svg)) < 0) == neg, id_
+    assert u['t'].startswith(intro), id_
+    m = re.search(r'</div><p>(.*?)</p>', intro, re.S)
+    assert not m.group(1).startswith('Spelträdet'), id_
+    u['spelIntro'] = intro[:m.start(1)] + ny + intro[m.end(1):]
+    u['t'] = u['spelIntro'] + u['t'][len(intro):]
+
+
+# 3.61 talade om A:s värde i inledningen och frågade sedan efter det i a).
+AVSLOJAR = {'3.61': '<p>A undersöks först och får värdet 4.</p>'}
 
 # Spelarna i ledtrådarna där sammanhanget byts ut (”där väljer spararen”).
 LED = {
@@ -360,6 +400,13 @@ def main():
     assert len(NY) == 175 and len({v[3] for v in NY.values()}) == 175, 'varje sammanhang ska vara unikt'
     for id_ in NY:
         andra(U[id_])
+    for id_ in NY_FIG:
+        andra_efter_figur(U[id_])
+    assert len({v[2] for v in NY_FIG.values()} | {v[3] for v in NY.values()}) == len(NY) + len(NY_FIG)
+    for id_, mening in AVSLOJAR.items():
+        u = U[id_]
+        u['spelIntro'] = u['spelIntro'].replace(mening, '')
+        u['t'] = u['t'].replace(mening, '')
     # ”Gör likadant för B och C, och välj sedan som roten.” är ingen naturlig svenska.
     for u in bank:
         for obj in [u] + (u.get('spelDelar') or []):
@@ -367,7 +414,7 @@ def main():
                 obj['ledtrad'] = obj['ledtrad'].replace('och välj sedan som roten.', 'och låt sedan roten välja.')
                 assert 'välj sedan som roten' not in obj['ledtrad'], u['id']
     ut = src[:i] + json.dumps(bank, ensure_ascii=False, indent=2) + src[j:]
-    print(f'{len(NY)} spelträd. Ändrad: {ut != src}')
+    print(f'{len(NY) + len(NY_FIG)} spelträd. Ändrad: {ut != src}')
     if '--skriv' in sys.argv and ut != src:
         open(BANK, 'w', encoding='utf-8', newline='').write(ut)
 

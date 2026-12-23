@@ -47,11 +47,25 @@ Bedömningsmeningen ”Talen i löven är programmets bedömning av ställningen
 för människan.” är kortad till ”Talen i löven anger hur bra ställningen är för programmet.” (44 träd), så att snittlängden
 i kapitlet håller sig under 240 tecken (`ai-speltrad-kortare-2026-12-01`).
 
+## Omgång 3: äldre tillämpningar, avslöjande inledning och ”Varför …? Motivera.” (klar)
+
+- 3.62–3.78 hade samma mallsammanhang efter figuren (”Två spelare turas om i ett enkelt brädspel”, ”MAX:s poäng” med negativa
+  löv, ”Ett negativt tal betyder att MAX förlorar” utan negativa löv). Nya sammanhang i samma skript (`NY_FIG`). De 13
+  ledtrådar som nämnde de gamla spelarna är ändrade i `tools/ai_egna_ledtradar.py`.
+- 3.61 sa i inledningen ”A undersöks först och får värdet 4.” och frågade sedan i a) vilket värde A får. Meningen är borttagen,
+  och ledtråden 3.61a pekar nu på A:s löv.
+- ”Varför …? Motivera.” säger samma sak två gånger: 0.44, 0.61, 1.114, 1.124, 2.192, 2.199 och 2.201 slutar nu med frågan,
+  och 0.43 ”Varför? Motivera.” är ”Förklara varför.”. 1.114, 2.192, 2.199 och 2.201 ändras i `bygg-ai-grafer`, 1.124 i
+  `bygg-ai-kostack`, och 0.* med `tools/sprak/omskr/ai_varfor_motivera_2026-12-23.py`. Testet för 2.199–2.205 kräver nu
+  högst ett ”Motivera”. 0.63 ”Motivera dina svar.” gäller hela uppgiften och står kvar.
+- Några långa sammanhang från omgång 2 är kortade, så att snittet i kapitlet håller sig under 240 tecken.
+
 ## Lägestabell
 
 | Område | Läst | Åtgärdat | Kvar |
 |---|---|---|---|
 | Minimax 3.81–3.140, 3.216–3.231 | papper, facit, ledtrådar | sammanhang, facitrad, ledtrådar | – |
 | Alfa–beta 3.141–3.215, 3.232–3.255 | papper, facit | sammanhang, facitrad i tillämpningarna | – |
-| Agenter och miljöer 0.01–0.44 | papper | – | ”Varför? Motivera.” i 0.43 och 0.44; samma scenariomeningar återkommer i 0.11–0.37 (bedöm) |
+| Spelträd 3.01–3.80 | papper | 3.61–3.78 | 3.01–3.42 är rena träd utan sammanhang (avsiktligt för grundträning) |
+| Agenter och miljöer 0.01–0.44 | papper | 0.43, 0.44 | samma scenariomeningar återkommer i 0.11–0.37 (bedöm) |
 | Övriga områden | maskinell sökning | – | läsa papper, delkort, kommentarer och facit |
