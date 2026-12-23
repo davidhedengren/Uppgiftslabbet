@@ -603,7 +603,7 @@
 ## 3.855
 ? Vilken punkt på kurvan går tangenten genom? Hur mycket ändras \(y\) på vägen till y-axeln?
 ## 3.856
-? Hur brant är kurvan i punkten? Vad ger punktens koordinater när lutningen är känd?
+? Vilken konstant i tangentens ekvation visar var den skär \(y\)-axeln?
 ## 3.859
 ? Vilken y-koordinat har tangeringspunkten? Vilket tecken har lutningen där?
 ## 3.860
@@ -613,7 +613,7 @@
 ## 3.869
 ? Vad är derivatan i punkten? Hur mycket ändras \(y\) på vägen från punkten till y-axeln?
 ## 3.870
-? Vilken punkt på kurvan går tangenten genom? Vad blir \(m\) när lutningen är känd?
+? Vilken ekvation har tangenten? Vilket värde har \(y\) på \(x\)-axeln?
 ## 3.935
 ? För vilket \(x\) är arean som störst? Vilken form har rektangeln då?
 ## 3.945

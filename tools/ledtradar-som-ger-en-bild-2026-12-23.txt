@@ -200,6 +200,7 @@
 2.1394 Vilken förändringsfaktor motsvarar 3 % per år? Vad ska den vara lika med i \(K_0e^{kt}\)?
 4.710 Vilken sida i triangeln är rampen? Hur skriver du rampens höjd i centimeter?
 # mato2
+2.516 Var är sinuskurvan brantast? Var är lutningen noll? Vilken känd kurva har de värdena?
 1.423 Vilken vinkel är \(2v\)? Har sinus ett exakt värde för den?
 3.72 Vilken funktion har derivatan \(\sin x\)? Vad får du om du deriverar \(e^{2x}\)?
 3.74 Varje tvärsnitt är en cirkelskiva. Vilken radie har den? Vilken kropp får du när en rät linje genom origo roteras?

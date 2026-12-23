@@ -726,7 +726,7 @@
 ? Vad är \(3^2\) och \(4^3\)? Vad måste då \(5x\) vara?
 
 ## 0.02
-?a Vilket håll går du på tallinjen när du lägger till 5? Var börjar du?
+?a Åt vilket håll går du på tallinjen när du lägger till 5? Var börjar du?
 ?d Vad händer när du drar bort \(-9\)? Vad händer när du lägger till \(-6\)?
 
 ## 0.05
@@ -902,7 +902,7 @@
 ? Vilka talpar har produkten \(-12\)? Vilket av dem har summan 1?
 
 ## 0.1084
-? Vilket håll går du på tallinjen när temperaturen stiger? Vilket går du när den sjunker?
+? Åt vilket håll går du på tallinjen när temperaturen stiger? Vilket går du när den sjunker?
 
 ## 0.1302
 ?a Var hamnar du om du går 4 steg åt höger från \(-6\)?
@@ -5911,7 +5911,7 @@
 ? Vad ska läggas till \(-3\) för att det ska bli 0? Vad ska läggas till 4 för att det ska bli \(-2\)?
 
 ## 4.09
-? Vad är \(2\cdot3\)? Vad är \(2\cdot(-2)\)?
+? Vad händer med vektorns komponenter när den blir dubbelt så lång?
 
 ## 4.28
 ? Vad ska 3 multipliceras med för att det ska bli \(-12\)? Vad säger tecknet om riktningen?

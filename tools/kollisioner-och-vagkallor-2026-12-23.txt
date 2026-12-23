@@ -1,0 +1,31 @@
+# fy1
+5.439 | En vagn med massan 3 000 kg rullar med farten 10 m/s in i en vagn som har massan 1 000 kg och står stilla. | En järnvägsvagn med massan 3 000 kg rullar med farten 10 m/s in i en annan järnvägsvagn, som har massan 1 000 kg och står stilla.
+5.179 | En vagn med massan 2,5 kg rullar med farten 3,2 m/s mot en vagn som står stilla. Vagnarna fastnar i varandra och får farten 2,0 m/s. Hur stor massa har den andra vagnen? | En gädda med massan 2,5 kg simmar med farten 3,2 m/s mot en mindre fisk som är stilla i vattnet. Gäddan sväljer fisken och får då farten 2,0 m/s. Bortse från vattnets motstånd. Hur stor massa har den lilla fisken?
+5.180 | En vagn med massan 0,60 kg rullar åt höger med farten 5,5 m/s mot en vagn med massan 0,90 kg. Vagnarna fastnar i varandra och står sedan stilla. Vilken hastighet hade den tyngre vagnen före krocken? | En lerklump med massan 0,60 kg glider åt höger på is med farten 5,5 m/s mot en lerklump med massan 0,90 kg. Klumparna fastnar i varandra och ligger sedan stilla. Vilken hastighet hade den tyngre klumpen före krocken?
+5.180 | Vagnarna står stilla efter krocken | Klumparna ligger stilla efter krocken
+5.180 | vagnen rullade åt vänster | klumpen gled åt vänster
+5.416 | En vagn med massan 100 g rullar med farten 1,20 m/s och krockar med en vagn som har massan 1,00 kg och står stilla. Den lätta vagnen studsar rakt tillbaka med farten 0,850 m/s. Vilken fart får den tunga vagnen? | En träkula med massan 100 g rullar med farten 1,20 m/s in i en stålkula som har massan 1,00 kg och ligger stilla. Träkulan studsar rakt tillbaka med farten 0,850 m/s. Vilken fart får stålkulan?
+5.416 | rullar den lätta vagnen efteråt | rullar träkulan efteråt
+5.416 | den lätta vagnens första riktning | träkulans första riktning
+5.729 | En vagn med massan 0,50 kg rullar med farten 2,4 m/s och krockar med en stillastående vagn. De fastnar i varandra och rör sig sedan med farten 0,80 m/s. Vilken massa har den andra vagnen? | En klump modellera med massan 0,50 kg kastas med farten 2,4 m/s in i en leksaksbil som står stilla. Klumpen fastnar på bilen, och tillsammans får de farten 0,80 m/s. Vilken massa har leksaksbilen?
+6.302 | på det aktuella djupet | på det djupet
+# fy2
+2.538 | Två högtalare sänder i fas med våglängden 0,50 m. | Två antenner sänder radiovågor i fas med våglängden 0,50 m.
+2.538 | när högtalarna är i fas | när antennerna är i fas
+2.175 | Två högtalare sänder samma ton i fas. | Två kulor doppas i takt i en bassäng och skickar ut vattenvågor i fas.
+2.175 | Ljudets våglängd är | Vågornas våglängd är
+2.175 | Högtalarna sänder i fas | Vågorna skickas ut i fas
+3.142 | En kondensator på 100 µF ansluts till växelström med frekvensen 50 Hz.</p><p>Bestäm den kapacitiva reaktansen. | En kondensator på 100 µF ansluts till växelström.</p><p>Vid vilken frekvens är den kapacitiva reaktansen 8,0 Ω?
+3.142 | \(X_C=\dfrac{1}{2\pi fC}\)</p> | \(X_C=\dfrac{1}{2\pi fC}\), lös ut \(f\)</p>
+3.142 | \[X_C=\frac{1}{2\pi\cdot50\cdot100\cdot10^{-6}}\approx32~\Omega\] | \[f=\frac{1}{2\pi CX_C}=\frac{1}{2\pi\cdot100\cdot10^{-6}\cdot8{,}0}\approx199\ \mathrm{Hz}\]
+3.142 | Den kapacitiva reaktansen är 32 Ω. | Frekvensen är cirka 199 Hz.
+3.142 | Hur beror kondensatorns reaktans på frekvensen och kapacitansen? | Blir reaktansen större eller mindre när frekvensen ökar? Vilken storhet är okänd?
+3.143 | En kondensator på 4,7 µF ansluts till växelström med frekvensen 1000 Hz.</p><p>Bestäm den kapacitiva reaktansen. | En kondensator ansluts till växelström med frekvensen 1,0 kHz. Då är den kapacitiva reaktansen 34 Ω.</p><p>Bestäm kapacitansen i µF.
+3.143 | \(X_C=\dfrac{1}{2\pi fC}\)</p> | \(X_C=\dfrac{1}{2\pi fC}\), lös ut \(C\)</p>
+3.143 | \[X_C=\frac{1}{2\pi\cdot1000\cdot4{,}7\cdot10^{-6}}\approx34~\Omega\] | \[C=\frac{1}{2\pi fX_C}=\frac{1}{2\pi\cdot1{,}0\cdot10^3\cdot34}\approx4{,}7\cdot10^{-6}\ \mathrm F\]
+3.143 | Den kapacitiva reaktansen är 34 Ω. | Kapacitansen är 4,7 µF.
+3.143 | Hur beror kondensatorns reaktans på frekvensen och kapacitansen? | Vilken storhet är okänd? Hur många farad är 1 µF?
+# matf1
+3.321 | Ta differensen mellan gränsvärdena | Dra bort värdet vid den undre gränsen
+3.97 | Sätt in gränserna och ta differensen | Sätt in gränserna och subtrahera
+2.14 | Talföljden \(0,2,5,9,14,20,\ldots\) har successiva differenser \(2,3,4,5,6,\ldots\). | Skillnaderna mellan termerna i talföljden \(0,2,5,9,14,20,\ldots\) är \(2,3,4,5,6,\ldots\).

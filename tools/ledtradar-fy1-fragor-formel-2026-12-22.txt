@@ -2451,7 +2451,7 @@
 ? Var är personen vid varje brytpunkt? När går personen tillbaka?
 ?a Hur högt ligger grafen vid 4 s?
 ?b Hur ser grafen ut mellan 4 och 7 s? Ändras läget?
-?c Vad är läget vid 7 s och vid 12 s? Vilket håll går personen åt?
+?c Vad är läget vid 7 s och vid 12 s? Åt vilket håll går personen?
 
 ## 3.244
 ? Vilka lägen ändras när nollpunkten flyttas? Ändras skillnaden mellan två lägen?
@@ -7386,7 +7386,7 @@
 ? Hur stor rörelsemängd får vagn A? Hur stor får Karl åt andra hållet?
 
 ## 5.416
-? Åt vilket håll rullar den lätta vagnen efteråt? Hur mycket har dess rörelsemängd ändrats?
+? Åt vilket håll rullar träkulan efteråt? Hur mycket har dess rörelsemängd ändrats?
 
 ## 5.417
 ? Hur mycket måste massan vara totalt när farten är 25 km/h?

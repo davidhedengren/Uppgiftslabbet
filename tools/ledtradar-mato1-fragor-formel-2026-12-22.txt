@@ -594,10 +594,10 @@
 ? Hur litet kan en kvadrat bli? För vilket \(x\) händer det?
 
 ## 3.848
-? Hur litet kan en kvadrat bli? För vilket \(x\) händer det?
+? Vad är det minsta som kan dras bort från 17?
 
 ## 3.867
-? Hur litet kan en kvadrat bli? För vilket \(x\) händer det?
+? För vilket \(x\) är kvadraten 0? Vad är \(x\) när funktionen är störst?
 
 ## 3.882
 ? Vad är derivatan där funktionen är störst? Vilket \(x\) ger det?
@@ -627,7 +627,7 @@
 ? Vilket är kvadratens minsta värde? För vilket \(x\) får du det?
 
 ## 3.920
-? Vilket är kvadratens minsta värde? För vilket \(x\) får du det?
+? Vad är det minsta som kan läggas till 29?
 
 ## 3.896
 ? Hur många varor ger störst vinst? Hur stor är vinsten då?
@@ -963,7 +963,7 @@
 ? Vad är \(f'(-1)\), uttryckt i \(a\)? Vad ska det vara lika med?
 
 ## 2.743
-? Vilken lutning har tangenten? Vilken punkt på kurvan har \(x=-1\)?
+? Vilken lutning har linjen? I vilken punkt har kurvan samma lutning?
 
 ## 3.857
 ? Vad är derivatan? Vilket värde har den när \(x=0\)?
@@ -5317,7 +5317,7 @@
 ? Vilken funktion har derivatan \(x^2\)? Vad är \(6^3\)?
 
 ## 3.949
-? Vilken figur bildar området? Hur hög är linjen när \(x=2\)?
+? Vilken funktion ska integreras? Mellan vilka gränser ligger området?
 
 ## 3.958
 ? Vilken figur bildar området under linjen \(y=4\)? Hur bred är den?
