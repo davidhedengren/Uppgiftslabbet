@@ -71144,7 +71144,7 @@ window.BANK2 = [
   "typ": "jämför två möjliga vinklar i ett magnetfält",
   "poang": "(2/0/0)",
   "t": "<p>En ledare i ett homogent fält kan vridas genom 180°. När vinkeln mellan strömmen och fältet är 40° visar en givare kraftens storlek. Vid vilken annan vinkel i samma intervall visar givaren lika stor kraft?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför vinkelräta komponenter, \\(F=BI\\ell\\sin\\alpha\\)</p><p>Strömmen, ledarlängden och flödestätheten är oförändrade. Sinus är lika stor för två vinklar som ligger lika långt från 90°.</p></li><li><p class=\"facit-rubrik\">Den andra vinkeln, \\(\\alpha_2=180^\\circ-\\alpha_1\\)</p><p>180° − 40° = 140°.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 140°.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför vinkelräta komponenter, \\(F=BI\\ell\\sin\\alpha\\)</p><p>Strömmen, ledarlängden och flödestätheten är oförändrade. Sinus är lika stor för två vinklar som ligger lika långt från 90°.</p></li><li><p class=\"facit-rubrik\">Den andra vinkeln, \\(\\alpha_2=180^\\circ-\\alpha_1\\)</p><p>\\(180^\\circ-40^\\circ=140^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 140°.</p></div>",
   "familj": "Kraft på en strömförande ledare",
   "familjNyckel": "magnetism__kraft_pa_en_stromforande_ledare",
   "formaga": [
