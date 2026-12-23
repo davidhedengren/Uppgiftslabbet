@@ -28176,11 +28176,12 @@ window.BANKMATF1 = [
       "Tid"
     ],
     "svarsstruktur": "ordnad",
-    "typ": "fördubblingstid och tillväxtkonstant"
-  ,
-    "svarFormat": ["numeriskt", "numeriskt"]
-  ,
-    "svarEnhet": ["min^-1", "min"]
+    "typ": "fördubblingstid och tillväxtkonstant",
+    "svarFormat": ["numeriskt", "numeriskt"],
+    "svarEnhet": [
+      "min⁻¹",
+      "min"
+    ]
   },
   {
     "kap": 4,
@@ -28371,9 +28372,8 @@ window.BANKMATF1 = [
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Hur många år gick det mellan inventeringarna? Hur många gånger fler par blev det?</p>",
-    "traningsniva": 2
-  ,
-    "svarEnhet": "år^-1"
+    "traningsniva": 2,
+    "svarEnhet": "år⁻¹"
   },
   {
     "kap": 4,
@@ -28398,7 +28398,7 @@ window.BANKMATF1 = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Vilken funktion löser ekvationen? Behöver du veta trycket vid havsytan?</p>",
     "traningsniva": 2,
-    "svarEnhet": "km^-1"
+    "svarEnhet": "km⁻¹"
   },
   {
     "kap": 4,
@@ -29769,8 +29769,8 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "blandningsproblem med figur",
     "poang": "0/3/0",
-    "t": "<p>En tank innehåller 120 L lösning och från början 20 g av ett löst ämne. Lösning med koncentrationen 0,40 g/L rinner in med 3,0 L/min. Samma mängd väl blandad lösning rinner ut per minut.</p><span class=\"fig\"><svg width=\"460\" height=\"300\" viewBox=\"0 0 470 305\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Blandningstank med inflöde och utflöde av saltlösning\">\n<rect width=\"470\" height=\"305\" fill=\"white\"/>\n<path d=\"M130 140 L345 140 L345 245 Q345 260 330 260 L145 260 Q130 260 130 245 Z\" fill=\"#2C62A8\" fill-opacity=\".14\"/>\n<path d=\"M130 80 L130 245 Q130 262 147 262 L328 262 Q345 262 345 245 L345 80\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/>\n<line x1=\"45\" y1=\"76\" x2=\"122\" y2=\"76\" stroke=\"#222\" stroke-width=\"4\"/>\n<path d=\"M112 68 l13 8 -13 8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"/>\n<path d=\"M126 80 v24\" stroke=\"#222\" stroke-width=\"2.5\" stroke-dasharray=\"4 3\"/>\n<text x=\"45\" y=\"36\" font-size=\"14\">in: 3,0 L/min</text>\n<text x=\"45\" y=\"56\" font-size=\"14\" stroke=\"#fff\" stroke-width=\"3.1\" stroke-linejoin=\"round\" paint-order=\"stroke\">med 0,40 g/L</text>\n<line x1=\"349\" y1=\"262\" x2=\"432\" y2=\"262\" stroke=\"#222\" stroke-width=\"4\"/>\n<path d=\"M422 254 l13 8 -13 8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"/>\n<text x=\"352\" y=\"248\" font-size=\"14\" stroke=\"#fff\" stroke-width=\"3.1\" stroke-linejoin=\"round\" paint-order=\"stroke\">ut: 3,0 L/min</text>\n<text x=\"237\" y=\"192\" font-size=\"17\" text-anchor=\"middle\">120 L</text>\n<text x=\"237\" y=\"217\" font-size=\"14\" text-anchor=\"middle\">väl blandad lösning</text>\n<text x=\"237\" y=\"294\" font-size=\"13\" fill=\"#777\" text-anchor=\"middle\">Lika stort in- och utflöde ger konstant volym.</text>\n</svg></span><ol type=\"a\"><li>Ställ upp en differentialekvation för mängden \\(S(t)\\) gram.</li><li>Bestäm mängden efter 30 minuter.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringen är inflödet minus utflödet</p><p>Inflödet är \\(0{,}40\\cdot3{,}0=1{,}2\\) g/min.</p><p>Volymen är hela tiden 120 L, så koncentrationen i tanken är \\(\\frac{S}{120}\\) g/L. Utflödet är \\(3{,}0\\cdot\\frac{S}{120}=0{,}025S\\) g/min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S'=1{,}2-0{,}025S\\) med \\(S(0)=20\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid jämvikt är derivatan 0</p><div class=\"facit-matte\">\\[1{,}2-0{,}025S=0\\]</div><div class=\"facit-matte\">\\[S=48\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mot jämvikten avtar exponentiellt</p><div class=\"facit-matte\">\\[S(t)=48+Ce^{-0{,}025t}\\]</div><p>Startvärdet \\(S(0)=20\\) ger \\(C=-28\\).</p><div class=\"facit-matte\">\\[S(30)=48-28e^{-0{,}75}\\approx34{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 34,8 g.</p></div></div></div>",
+    "t": "<p>En tank innehåller 120 liter lösning och från början 20 g av ett löst ämne. Lösning med koncentrationen 0,40 g/l rinner in med 3,0 liter/min. Samma mängd väl blandad lösning rinner ut per minut.</p><span class=\"fig\"><svg width=\"460\" height=\"300\" viewBox=\"0 0 470 305\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Blandningstank med inflöde och utflöde av saltlösning\">\n<rect width=\"470\" height=\"305\" fill=\"white\"/>\n<path d=\"M130 140 L345 140 L345 245 Q345 260 330 260 L145 260 Q130 260 130 245 Z\" fill=\"#2C62A8\" fill-opacity=\".14\"/>\n<path d=\"M130 80 L130 245 Q130 262 147 262 L328 262 Q345 262 345 245 L345 80\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/>\n<line x1=\"45\" y1=\"76\" x2=\"122\" y2=\"76\" stroke=\"#222\" stroke-width=\"4\"/>\n<path d=\"M112 68 l13 8 -13 8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"/>\n<path d=\"M126 80 v24\" stroke=\"#222\" stroke-width=\"2.5\" stroke-dasharray=\"4 3\"/>\n<text x=\"45\" y=\"36\" font-size=\"14\">in: 3,0 l/min</text>\n<text x=\"45\" y=\"56\" font-size=\"14\" stroke=\"#fff\" stroke-width=\"3.1\" stroke-linejoin=\"round\" paint-order=\"stroke\">med 0,40 g/l</text>\n<line x1=\"349\" y1=\"262\" x2=\"432\" y2=\"262\" stroke=\"#222\" stroke-width=\"4\"/>\n<path d=\"M422 254 l13 8 -13 8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"/>\n<text x=\"352\" y=\"248\" font-size=\"14\" stroke=\"#fff\" stroke-width=\"3.1\" stroke-linejoin=\"round\" paint-order=\"stroke\">ut: 3,0 l/min</text>\n<text x=\"237\" y=\"192\" font-size=\"17\" text-anchor=\"middle\">120 l</text>\n<text x=\"237\" y=\"217\" font-size=\"14\" text-anchor=\"middle\">väl blandad lösning</text>\n<text x=\"237\" y=\"294\" font-size=\"13\" fill=\"#777\" text-anchor=\"middle\">Lika stort in- och utflöde ger konstant volym.</text>\n</svg></span><ol type=\"a\"><li>Ställ upp en differentialekvation för mängden \\(S(t)\\) gram.</li><li>Bestäm mängden efter 30 minuter.</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringen är inflödet minus utflödet</p><p>Inflödet är \\(0{,}40\\cdot3{,}0=1{,}2\\) g/min.</p><p>Volymen är hela tiden 120 liter, så koncentrationen i tanken är \\(\\frac{S}{120}\\) g/l. Utflödet är \\(3{,}0\\cdot\\frac{S}{120}=0{,}025S\\) g/min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S'=1{,}2-0{,}025S\\) med \\(S(0)=20\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid jämvikt är derivatan 0</p><div class=\"facit-matte\">\\[1{,}2-0{,}025S=0\\]</div><div class=\"facit-matte\">\\[S=48\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mot jämvikten avtar exponentiellt</p><div class=\"facit-matte\">\\[S(t)=48+Ce^{-0{,}025t}\\]</div><p>Startvärdet \\(S(0)=20\\) ger \\(C=-28\\).</p><div class=\"facit-matte\">\\[S(30)=48-28e^{-0{,}75}\\approx34{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 34,8 g.</p></div></div></div>",
     "id": "4.40",
     "miniräknare": true,
     "geogebra": false,
@@ -29892,8 +29892,8 @@ window.BANKMATF1 = [
     "typ": "saltblandning och maxvärde",
     "poang": "0/1/3",
     "id": "4.59",
-    "t": "<p>I en tank finns från början 47,5 liter vatten och 2,5 kg salt väl blandat. En saltlösning tillförs med hastigheten 2,5 liter/minut. Den inkommande lösningen har koncentrationen 0,20 kg/L. Samtidigt rinner 5,0 liter/minut ut ur tanken.</p><p>Bestäm hur mycket salt tanken innehåller som mest och när detta sker.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymen ändras med tiden</p><p>Det rinner in 2,5 L/min och ut 5,0 L/min.</p><div class=\"facit-matte\">\\[V(t)=47{,}5-2{,}5t\\]</div><p>Tanken är tom efter 19 minuter.</p></li><li><p class=\"facit-rubrik\">Förändringen är inflödet minus utflödet</p><p>Inflödet är \\(2{,}5\\cdot0{,}20=0{,}5\\) kg/min. Koncentrationen i tanken är \\(\\frac SV\\) kg/L.</p><div class=\"facit-matte\">\\[S'=0{,}5-5{,}0\\cdot\\frac{S}{47{,}5-2{,}5t}=0{,}5-\\frac{2S}{19-t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(u=19-t\\) och pröva \\(S=au+Cu^2\\)</p><p>Eftersom \\(u'=-1\\) är \\(S'=-a-2Cu\\).</p><div class=\"facit-matte\">\\[-a-2Cu=0{,}5-2a-2Cu\\]</div><div class=\"facit-matte\">\\[a=0{,}5\\]</div><div class=\"facit-matte\">\\[S=0{,}5u+Cu^2\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanten med startvärdet</p><p>När \\(t=0\\) är \\(u=19\\) och \\(S=2{,}5\\).</p><div class=\"facit-matte\">\\[2{,}5=9{,}5+361C\\]</div><div class=\"facit-matte\">\\[C=-\\frac{7}{361}\\]</div></li><li><p class=\"facit-rubrik\">Sök andragradsfunktionens största värde</p><div class=\"facit-matte\">\\[0{,}5-\\frac{14u}{361}=0\\]</div><div class=\"facit-matte\">\\[u=\\frac{361}{28}\\approx12{,}89\\]</div><div class=\"facit-matte\">\\[t=19-12{,}89=6{,}11\\]</div><div class=\"facit-matte\">\\[S=0{,}5u-\\frac{7u^2}{361}=\\frac{361}{112}\\approx3{,}22\\]</div><p>Koefficienten framför \\(u^2\\) är negativ, så värdet är störst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tanken innehåller som mest cirka 3,22 kg salt. Det sker efter cirka 6,1 min.</p></div>",
+    "t": "<p>I en tank finns från början 47,5 liter vatten och 2,5 kg salt väl blandat. En saltlösning tillförs med hastigheten 2,5 liter/minut. Den inkommande lösningen har koncentrationen 0,20 kg/l. Samtidigt rinner 5,0 liter/minut ut ur tanken.</p><p>Bestäm hur mycket salt tanken innehåller som mest och när detta sker.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymen ändras med tiden</p><p>Det rinner in 2,5 liter/min och ut 5,0 liter/min.</p><div class=\"facit-matte\">\\[V(t)=47{,}5-2{,}5t\\]</div><p>Tanken är tom efter 19 minuter.</p></li><li><p class=\"facit-rubrik\">Förändringen är inflödet minus utflödet</p><p>Inflödet är \\(2{,}5\\cdot0{,}20=0{,}5\\) kg/min. Koncentrationen i tanken är \\(\\frac SV\\) kg/l.</p><div class=\"facit-matte\">\\[S'=0{,}5-5{,}0\\cdot\\frac{S}{47{,}5-2{,}5t}=0{,}5-\\frac{2S}{19-t}\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(u=19-t\\) och pröva \\(S=au+Cu^2\\)</p><p>Eftersom \\(u'=-1\\) är \\(S'=-a-2Cu\\).</p><div class=\"facit-matte\">\\[-a-2Cu=0{,}5-2a-2Cu\\]</div><div class=\"facit-matte\">\\[a=0{,}5\\]</div><div class=\"facit-matte\">\\[S=0{,}5u+Cu^2\\]</div></li><li><p class=\"facit-rubrik\">Bestäm konstanten med startvärdet</p><p>När \\(t=0\\) är \\(u=19\\) och \\(S=2{,}5\\).</p><div class=\"facit-matte\">\\[2{,}5=9{,}5+361C\\]</div><div class=\"facit-matte\">\\[C=-\\frac{7}{361}\\]</div></li><li><p class=\"facit-rubrik\">Sök andragradsfunktionens största värde</p><div class=\"facit-matte\">\\[0{,}5-\\frac{14u}{361}=0\\]</div><div class=\"facit-matte\">\\[u=\\frac{361}{28}\\approx12{,}89\\]</div><div class=\"facit-matte\">\\[t=19-12{,}89=6{,}11\\]</div><div class=\"facit-matte\">\\[S=0{,}5u-\\frac{7u^2}{361}=\\frac{361}{112}\\approx3{,}22\\]</div><p>Koefficienten framför \\(u^2\\) är negativ, så värdet är störst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tanken innehåller som mest cirka 3,22 kg salt. Det sker efter cirka 6,1 min.</p></div>",
     "miniräknare": true,
     "geogebra": true,
     "familj": "Modellering med differentialekvationer",
@@ -30032,8 +30032,8 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "blandning med konstant volym",
     "poang": "0/2/0",
-    "t": "<p>En tank innehåller 100 L lösning med 5 kg salt. Saltlösning med koncentration 0,08 kg/L rinner in med 4 L/min och lika mycket blandning rinner ut. Ställ upp differentialekvationen för saltmängden \\(S(t)\\).</p><span class=\"fig\"><svg width=\"440\" height=\"270\" viewBox=\"0 0 450 275\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tank med inflöde och utflöde där volymen betecknas V\">\n<rect width=\"450\" height=\"275\" fill=\"white\"/>\n<path d=\"M125 130 L330 130 L330 225 Q330 240 315 240 L140 240 Q125 240 125 225 Z\" fill=\"#2C62A8\" fill-opacity=\".14\"/>\n<path d=\"M125 70 L125 225 Q125 242 142 242 L313 242 Q330 242 330 225 L330 70\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/>\n<line x1=\"42\" y1=\"66\" x2=\"117\" y2=\"66\" stroke=\"#222\" stroke-width=\"4\"/>\n<path d=\"M107 58 l13 8 -13 8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"/>\n<path d=\"M121 70 v22\" stroke=\"#222\" stroke-width=\"2.5\" stroke-dasharray=\"4 3\"/>\n<text x=\"42\" y=\"44\" font-size=\"15\">inflöde</text>\n<line x1=\"334\" y1=\"242\" x2=\"412\" y2=\"242\" stroke=\"#222\" stroke-width=\"4\"/>\n<path d=\"M402 234 l13 8 -13 8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"/>\n<text x=\"337\" y=\"228\" font-size=\"15\">utflöde</text>\n<text x=\"227\" y=\"190\" font-size=\"17\" text-anchor=\"middle\">V liter</text>\n</svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringen är inflödet minus utflödet</p><p>Inflödet är \\(0{,}08\\cdot4=0{,}32\\) kg/min.</p><p>Volymen är hela tiden 100 L, så koncentrationen i tanken är \\(\\frac{S}{100}\\) kg/L. Utflödet är \\(4\\cdot\\frac{S}{100}=0{,}04S\\) kg/min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S'=0{,}32-0{,}04S\\) med \\(S(0)=5\\).</p></div>",
+    "t": "<p>En tank innehåller 100 liter lösning med 5 kg salt. Saltlösning med koncentration 0,08 kg/l rinner in med 4 liter/min och lika mycket blandning rinner ut. Ställ upp differentialekvationen för saltmängden \\(S(t)\\).</p><span class=\"fig\"><svg width=\"440\" height=\"270\" viewBox=\"0 0 450 275\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tank med inflöde och utflöde där volymen betecknas V\">\n<rect width=\"450\" height=\"275\" fill=\"white\"/>\n<path d=\"M125 130 L330 130 L330 225 Q330 240 315 240 L140 240 Q125 240 125 225 Z\" fill=\"#2C62A8\" fill-opacity=\".14\"/>\n<path d=\"M125 70 L125 225 Q125 242 142 242 L313 242 Q330 242 330 225 L330 70\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/>\n<line x1=\"42\" y1=\"66\" x2=\"117\" y2=\"66\" stroke=\"#222\" stroke-width=\"4\"/>\n<path d=\"M107 58 l13 8 -13 8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"/>\n<path d=\"M121 70 v22\" stroke=\"#222\" stroke-width=\"2.5\" stroke-dasharray=\"4 3\"/>\n<text x=\"42\" y=\"44\" font-size=\"15\">inflöde</text>\n<line x1=\"334\" y1=\"242\" x2=\"412\" y2=\"242\" stroke=\"#222\" stroke-width=\"4\"/>\n<path d=\"M402 234 l13 8 -13 8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"/>\n<text x=\"337\" y=\"228\" font-size=\"15\">utflöde</text>\n<text x=\"227\" y=\"190\" font-size=\"17\" text-anchor=\"middle\">V liter</text>\n</svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringen är inflödet minus utflödet</p><p>Inflödet är \\(0{,}08\\cdot4=0{,}32\\) kg/min.</p><p>Volymen är hela tiden 100 liter, så koncentrationen i tanken är \\(\\frac{S}{100}\\) kg/l. Utflödet är \\(4\\cdot\\frac{S}{100}=0{,}04S\\) kg/min.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(S'=0{,}32-0{,}04S\\) med \\(S(0)=5\\).</p></div>",
     "id": "4.115",
     "miniräknare": true,
     "geogebra": false,
@@ -47991,19 +47991,19 @@ window.BANKMATF1 = [
     "poang": "1/2/0",
     "t": "<p>En kub och ett klot har samma volym. Båda volymerna ökar med 4,0 cm³/s. Just nu är kubens sida 12 cm.</p><ol type=\"a\"><li>Hur snabbt ökar kubens sida?</li><li>Hur snabbt ökar klotets radie?</li></ol>",
     "kgInstruktion": "Avrunda till två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av sidan</p><div class=\"facit-matte\">\\[V=s^3\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=3s^2\\cdot\\frac{ds}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[4{,}0=3\\cdot12^2\\cdot\\frac{ds}{dt}=432\\cdot\\frac{ds}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{ds}{dt}=\\frac{4{,}0}{432}\\approx0{,}0093\\ \\mathrm{cm/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan ökar med cirka 0,093 mm/s, alltså 93 µm/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm klotets radie</p><div class=\"facit-matte\">\\[V=12^3=1\\,728\\ \\mathrm{cm^3}\\]</div><div class=\"facit-matte\">\\[\\frac{4\\pi r^3}{3}=1\\,728\\]</div><div class=\"facit-matte\">\\[r=\\sqrt[3]{\\frac{3\\cdot1\\,728}{4\\pi}}\\approx7{,}44\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi r^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dr}{dt}\\approx\\frac{4{,}0}{4\\pi\\cdot7{,}44^2}\\approx0{,}0057\\ \\mathrm{cm/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien ökar med cirka 0,057 mm/s, alltså 57 µm/s.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av sidan</p><div class=\"facit-matte\">\\[V=s^3\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=3s^2\\cdot\\frac{ds}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[4{,}0=3\\cdot12^2\\cdot\\frac{ds}{dt}=432\\cdot\\frac{ds}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{ds}{dt}=\\frac{4{,}0}{432}\\approx0{,}0093\\ \\mathrm{cm/s}=0{,}093\\ \\mathrm{mm/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan ökar med cirka 0,093 mm/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm klotets radie</p><div class=\"facit-matte\">\\[V=12^3=1\\,728\\ \\mathrm{cm^3}\\]</div><div class=\"facit-matte\">\\[\\frac{4\\pi r^3}{3}=1\\,728\\]</div><div class=\"facit-matte\">\\[r=\\sqrt[3]{\\frac{3\\cdot1\\,728}{4\\pi}}\\approx7{,}44\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi r^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dr}{dt}\\approx\\frac{4{,}0}{4\\pi\\cdot7{,}44^2}\\approx0{,}0057\\ \\mathrm{cm/s}=0{,}057\\ \\mathrm{mm/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien ökar med cirka 0,057 mm/s.</p></div></div></div>",
     "id": "3.297",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Relaterade förändringshastigheter",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      92.6,
-      57.5
+      0.0926,
+      0.0574
     ],
     "tolerans": [
-      0.6,
-      0.6
+      0.0006,
+      0.0006
     ],
     "självrättning": true,
     "formaga": [
@@ -48020,8 +48020,8 @@ window.BANKMATF1 = [
       "b"
     ],
     "svarEnhet": [
-      "µm/s",
-      "µm/s"
+      "mm/s",
+      "mm/s"
     ],
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>En kub och ett klot har samma volym. Båda volymerna ökar med 4,0 cm³/s. Just nu är kubens sida 12 cm.</p>",
@@ -48031,7 +48031,7 @@ window.BANKMATF1 = [
         "fraga": "Hur snabbt ökar kubens sida?",
         "t": "<p>En kub och ett klot har samma volym. Båda volymerna ökar med 4,0 cm³/s. Just nu är kubens sida 12 cm.</p><p>Hur snabbt ökar kubens sida?</p>",
         "kgInstruktion": "Avrunda till två värdesiffror.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av sidan</p><div class=\"facit-matte\">\\[V=s^3\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=3s^2\\cdot\\frac{ds}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[4{,}0=3\\cdot12^2\\cdot\\frac{ds}{dt}=432\\cdot\\frac{ds}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{ds}{dt}=\\frac{4{,}0}{432}\\approx0{,}0093\\ \\mathrm{cm/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan ökar med cirka 0,093 mm/s, alltså 93 µm/s.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv volymen som en funktion av sidan</p><div class=\"facit-matte\">\\[V=s^3\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=3s^2\\cdot\\frac{ds}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[4{,}0=3\\cdot12^2\\cdot\\frac{ds}{dt}=432\\cdot\\frac{ds}{dt}\\]</div><div class=\"facit-matte\">\\[\\frac{ds}{dt}=\\frac{4{,}0}{432}\\approx0{,}0093\\ \\mathrm{cm/s}=0{,}093\\ \\mathrm{mm/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sidan ökar med cirka 0,093 mm/s.</p></div>",
         "ledtrad": "<p>Hur beror kubens volym på sidan?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -48042,7 +48042,7 @@ window.BANKMATF1 = [
         "fraga": "Hur snabbt ökar klotets radie?",
         "t": "<p>En kub och ett klot har samma volym. Båda volymerna ökar med 4,0 cm³/s. Just nu är kubens sida 12 cm.</p><p>Hur snabbt ökar klotets radie?</p>",
         "kgInstruktion": "Avrunda till två värdesiffror.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm klotets radie</p><div class=\"facit-matte\">\\[V=12^3=1\\,728\\ \\mathrm{cm^3}\\]</div><div class=\"facit-matte\">\\[\\frac{4\\pi r^3}{3}=1\\,728\\]</div><div class=\"facit-matte\">\\[r=\\sqrt[3]{\\frac{3\\cdot1\\,728}{4\\pi}}\\approx7{,}44\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi r^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dr}{dt}\\approx\\frac{4{,}0}{4\\pi\\cdot7{,}44^2}\\approx0{,}0057\\ \\mathrm{cm/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien ökar med cirka 0,057 mm/s, alltså 57 µm/s.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm klotets radie</p><div class=\"facit-matte\">\\[V=12^3=1\\,728\\ \\mathrm{cm^3}\\]</div><div class=\"facit-matte\">\\[\\frac{4\\pi r^3}{3}=1\\,728\\]</div><div class=\"facit-matte\">\\[r=\\sqrt[3]{\\frac{3\\cdot1\\,728}{4\\pi}}\\approx7{,}44\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Derivera med avseende på tiden med kedjeregeln</p><div class=\"facit-matte\">\\[\\frac{dV}{dt}=4\\pi r^2\\cdot\\frac{dr}{dt}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[\\frac{dr}{dt}\\approx\\frac{4{,}0}{4\\pi\\cdot7{,}44^2}\\approx0{,}0057\\ \\mathrm{cm/s}=0{,}057\\ \\mathrm{mm/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien ökar med cirka 0,057 mm/s.</p></div>",
         "ledtrad": "<p>Hur stor är klotets volym? Vilken radie ger den volymen?</p>",
         "niva": "C",
         "poang": "0/2/0",

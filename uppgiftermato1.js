@@ -54267,7 +54267,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vattenvolymen i en tank modelleras av \\(V(t)=50+12t-0{,}8t^2\\) liter, där \\(t\\) mäts i minuter. Bestäm nettoflödet vid \\(t=5\\) min.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nettoflödet är volymens derivata</p><div class=\"facit-matte\">\\[V'(t)=12-1{,}6t\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=5\\)</p><div class=\"facit-matte\">\\[V'(5)=12-8=4\\ \\text{L/min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 L/min</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nettoflödet är volymens derivata</p><div class=\"facit-matte\">\\[V'(t)=12-1{,}6t\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=5\\)</p><div class=\"facit-matte\">\\[V'(5)=12-8=4\\ \\text{liter/min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 liter/min</p></div>",
     "familj": "Rörelse och hastighet",
     "geogebra": false,
     "miniräknare": false,
@@ -54279,7 +54279,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "svarEnhet": "L/min",
+    "svarEnhet": "liter/min",
     "ledtrad": "<p>Hur hör nettoflödet ihop med volymen? Vad blir derivatan när \\(t=5\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,

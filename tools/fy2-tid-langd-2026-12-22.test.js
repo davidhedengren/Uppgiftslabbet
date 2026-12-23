@@ -37,7 +37,7 @@ test('Egentiden avser utsändningarna i sondens system',()=>{
 test('GPS och tvillingar har rätt underlag till b',()=>{
   const gps=q('6.55'), twins=q('6.57');
   assert.doesNotMatch(gps.spelIntro,/gamma|gammafaktorn/);
-  assert.match(gps.spelDelar[1].t,/7,2 μs/);
+  assert.match(gps.spelDelar[1].t,/7,2 µs/);
   assert.match(twins.spelDelar[1].t,/utresan och hemresan var för sig/);
   assert.doesNotMatch(twins.spelDelar[1].t,/12(?:,0)? år/);
 });
