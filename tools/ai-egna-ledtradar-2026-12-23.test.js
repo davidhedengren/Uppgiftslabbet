@@ -15,11 +15,8 @@ for (const q of bank) for (const d of q.spelDelar || []) delkort.set(q.id + d.et
 const py = fs.readFileSync(path.join(rot, 'tools', 'ai_egna_ledtradar.py'), 'utf8');
 const tabell = [...py.matchAll(/^'(\d\.\d+[a-z])': '(.*)',$/gm)].map((m) => [m[1], m[2]]);
 
-// Områden där varje delkort har en egen ledtråd.
-const KLARA = ['astar_varden', 'alfa_beta', 'minimax', 'dfs', 'bfs', 'agenter_miljoer', 'astar_sokning'];
-
 test('tabellens ledtrådar står i delkorten', () => {
-  assert.ok(tabell.length >= 265);
+  assert.ok(tabell.length >= 690);
   for (const [k, l] of tabell) {
     assert.ok(delkort.has(k), k);
     assert.equal(delkort.get(k).d.ledtrad, '<p>' + l + '</p>', k);
@@ -27,13 +24,15 @@ test('tabellens ledtrådar står i delkorten', () => {
   assert.equal(new Set(tabell.map(([, l]) => l)).size, tabell.length, 'två delkort har samma ledtråd i tabellen');
 });
 
-test('inga delade ledtrådar i de klara områdena', () => {
+test('inget delkort i AI-banken delar ledtråd med ett annat', () => {
   const m = new Map();
-  for (const {q, d} of delkort.values()) {
+  for (const [k, {d}] of delkort) {
     const l = (d.ledtrad || '').replace(/<[^>]+>/g, '').trim();
-    m.set(l, (m.get(l) || []).concat(q.omr));
+    assert.ok(l, `${k} saknar ledtråd`);
+    m.set(l, (m.get(l) || []).concat(k));
   }
-  for (const [l, omr] of m) if (omr.length > 1) for (const o of KLARA) assert.ok(!omr.includes(o), `${o}: ${l}`);
+  const delade = [...m.values()].filter((v) => v.length > 1);
+  assert.deepEqual(delade, []);
 });
 
 test('notationen följer AI-reglerna', () => {

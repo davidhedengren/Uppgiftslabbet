@@ -53,7 +53,16 @@ miljöuppgifterna frågar ledtråden om just det i situationen som avgör egensk
 ”Vad händer med biten medan programmet funderar?”) utan att ge svaret. I A*-uppgifterna lästes labyrinterna ur figurerna, och
 grannar, väggar och vägar kontrollerades mot `rättSvar`.
 
+## Runda 5: resten av banken (2026-12-23)
+
+114 delkort i åtta mindre områden: viktade vägar (25), sökproblem (11), köer och stackar (13), prioritetsköer (14),
+grunder i maskininlärning (18), klassificeringsmatris (11), kNN och k-means (13) och neurala nätverk (9). Kostnaderna i de
+viktade labyrinterna, köernas innehåll och punkterna i kNN-figurerna lästes ur figurerna. Ledtrådarna i ML-uppgifterna frågar
+efter det i situationen som avgör typen av inlärning (”Användarna har redan märkt varje mejl”), och i matriserna säger de vilka
+rutor som är rätt klassade, utan summan.
+
 ## Läge
 
-114 delkort delar fortfarande ledtråd. Nästa: `viktade_vagar`, `ml_grunder`, `prioritetsko`, `ko_stack`, `knn_kmeans`,
-`klassmatris`, `sokproblem` och `neurala`.
+Klart. Alla 1 718 delkort i AI-banken har en egen ledtråd, sammanlagt 690 handskrivna i `tools/ai_egna_ledtradar.py`.
+`tools/ai-egna-ledtradar-2026-12-23.test.js` stoppar en ledtråd som delas mellan två delkort, och kontrollerar att varje
+delkort har en ledtråd och att tabellen står i banken.
