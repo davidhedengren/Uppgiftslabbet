@@ -36,11 +36,22 @@ Uppdatera lägestabellen sist i varje session.
 - Skriptet kontrollerar rot, tecken och rotvärde mot figuren. Testet `ai-speltrad-nivaer-2026-11-23` låste mallsyntaxen och
   kontrollerar nu innehållet: vem som är MAX och MIN, vem som börjar och vad talen i löven betyder.
 
+## Omgång 2: alfa–beta och kortare bedömningsmeningar (klar)
+
+Samma skript, nu 175 uppgifter: alfa–beta 3.141–3.215 och tillämpningarna 3.232–3.255 har också fått egna sammanhang.
+Tillämpningarna var kopior av 3.216–3.231 (lagerrobot, butik, sparare, drönare, Ada och Bo två gånger var) och har nu
+egna situationer, till exempel leveransrobot på sjukhus, kafé, räddningsbåt, antivirusprogram, cyklist och trafikljus.
+Facitraden om vad rotens värde betyder i 3.232–3.247 följer med. Alfa–beta-facit nämner annars inga spelare.
+
+Bedömningsmeningen ”Talen i löven är programmets bedömning av ställningen: positiva tal är bra för programmet och negativa
+för människan.” är kortad till ”Talen i löven anger hur bra ställningen är för programmet.” (44 träd), så att snittlängden
+i kapitlet håller sig under 240 tecken (`ai-speltrad-kortare-2026-12-01`).
+
 ## Lägestabell
 
 | Område | Läst | Åtgärdat | Kvar |
 |---|---|---|---|
 | Minimax 3.81–3.140, 3.216–3.231 | papper, facit, ledtrådar | sammanhang, facitrad, ledtrådar | – |
-| Alfa–beta 3.141–3.215, 3.232–3.255 | papper | – | samma mallsammanhang som minimax före omgång 1 |
+| Alfa–beta 3.141–3.215, 3.232–3.255 | papper, facit | sammanhang, facitrad i tillämpningarna | – |
 | Agenter och miljöer 0.01–0.44 | papper | – | ”Varför? Motivera.” i 0.43 och 0.44; samma scenariomeningar återkommer i 0.11–0.37 (bedöm) |
 | Övriga områden | maskinell sökning | – | läsa papper, delkort, kommentarer och facit |
