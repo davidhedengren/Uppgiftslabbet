@@ -51,5 +51,5 @@ test('Ma5 rekursion: ingen allmän jämviktsmetod för explicit formel, svaren r
  a.match(q(ma5,'2.56').t,/lägg till 1/);a.match(q(ma5,'2.180').t,/dra bort 2/);
  // 2.15: formeln ger startvärdet och uppfyller rekursionen
  const F=k=>120000/11+12000/11*0.78**k;a.ok(Math.abs(F(0)-12000)<1e-9);for(let k=0;k<5;k++)a.ok(Math.abs(0.78*F(k)+2400-F(k+1))<1e-9);
- a.match(q(ma5,'2.15').s,/11760/);a.match(q(ma5,'2.15').s,/10909/);
+ a.match(q(ma5,'2.15').s,/11\\,760/);a.match(q(ma5,'2.15').s,/10\\,909/);
 });
