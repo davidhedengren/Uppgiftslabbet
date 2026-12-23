@@ -112,7 +112,7 @@ test('Startfart, avrundning och kraftbalans finns på det fristående kortet',()
 });
 test('Facits numeriska slutsvar stämmer med de självständiga beräkningarna',()=>{
  // Sedan 2026-11-04 följer facit agent/FACITMALL.md: talet läses ur svarsrutan.
- const svar=s=>{const m=/<strong>Svar:<\/strong>\s*(?:(?:Ungefär|Cirka)\s*)?([−-]?\d+(?: \d{3})*(?:,\d+)?)/.exec(s);return m?Number(m[1].replace('−','-').replace(/ /g,'').replace(',','.')):NaN;};
+ const svar=s=>{const m=/<strong>Svar:<\/strong>\s*(?:(?:Ungefär|Cirka)\s*)?([−-]?\d+(?:[ \u00a0]\d{3})*(?:,\d+)?)/.exec(s);return m?Number(m[1].replace('−','-').replace(/[ \u00a0]/g,'').replace(',','.')):NaN;};
  let checked=0;
  for(const[id,expected]of cases){const t=q(id),vs=Array.isArray(expected)?expected:[expected];
   vs.forEach((v,i)=>{const part=t.spelDelar?t.spelDelar[i]:t,cardId=t.spelDelar?id+String.fromCharCode(97+i):id;

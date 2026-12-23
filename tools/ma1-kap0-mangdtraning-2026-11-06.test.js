@@ -9,13 +9,13 @@ const bank = c.window.BANKMA1, byId = new Map(bank.map(u => [u.id, u]));
 const NYA = Array.from({length: 86}, (_, i) => `0.${1302 + i}`);
 
 const ren = h => h.replace(/\\text\{([cdkm]?m)\}\^([23])/g, (_, e, n) => `\\text{${e}${n === '2' ? '²' : '³'}}`).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
-const tal = s => Number(s.replace(/\\ /g, '').replace(/\{,\}/g, '.').replace(/,/g, '.').replace(/−/g, '-'));
+const tal = s => Number(s.replace(/\\[ ,]/g, '').replace(/\{,\}/g, '.').replace(/,/g, '.').replace(/−/g, '-'));
 const bratal = v => typeof v === 'string' && v.includes('/') ? v.split('/').map(Number).reduce((a, b) => a / b) : v;
 const nara = (a, b) => Math.abs(a - b) <= 1e-9 * Math.max(1, Math.abs(b));
 
 function raknaUttryck(tex) {
   const js = tex.replace(/\\frac\{(\d+)\}\{(\d+)\}/g, '($1/$2)').replace(/\{,\}/g, '.').replace(/\\cdot/g, '*')
-    .replace(/\\div/g, '/').replace(/\^\{?(\d+)\}?/g, '**$1').replace(/\\ /g, '').replace(/\s+/g, '');
+    .replace(/\\div/g, '/').replace(/\^\{?(\d+)\}?/g, '**$1').replace(/\\[ ,]/g, '').replace(/\s+/g, '');
   assert.match(js, /^[-+*/().\d]+$/, tex);
   // -6**2 är inte giltig JS; skriv det som -(6**2) precis som matematiken läser det.
   return Function(`return (${js.replace(/(^|[^\d)])-(\d+)\*\*(\d+)/g, '$1-($2**$3)')});`)();
