@@ -434,7 +434,7 @@
 ## 2.751
 ? Vad är derivatan av \(e^x\)? Vad händer med sexan framför?
 ## 2.765
-? Vilken punkt på kurvan går tangenten genom? Vilket tecken har lutningen där?
+? Vilken ekvation har tangenten? Vilken koordinat är noll på \(x\)-axeln?
 ## 2.772
 ? Vad är derivatan av \(e^x\)? Vad blir \(e\)-potensen när \(x\) är noll?
 ## 2.773
@@ -625,7 +625,7 @@
 ## 3.1013
 ? Vad är sambandet mellan \(f\) och \(F\)? Vad behöver du veta innan du kan räkna ut \(F(2)\)?
 ## 3.1034
-? Vilken y-koordinat har tangeringspunkten? Hur får du \(m\) när lutningen är känd?
+? Vilken lutning har tangenten? Hur mycket ändras \(y\) på tangenten när du går från \(x=4\) till \(x=3\)?
 ## 3.1035
 ? Vilken lutning har kurvan på y-axeln? Hur ser en linje med den lutningen ut?
 ## 3.1050

@@ -1,0 +1,9 @@
+# mato2
+3.446 | \(X\) är likformigt fördelad på [2,8]. Bestäm \(P(3≤X≤5)\). | En slumpvariabel \(X\) är likformigt fördelad på intervallet \(2\le X\le8\). Bestäm \(P(3\le X\le5)\).
+3.447 | En täthetsfunktion har total area 1. Om arean till vänster om \(x=4\) är 0,72, bestäm \(P(X>4)\). | Arean under en täthetsfunktion är 0,72 till vänster om \(x=4\). Bestäm \(P(X\gt4)\).
+3.448 | För en symmetrisk täthetsfunktion kring 0 gäller \(P(X&lt;0)=?\). | En täthetsfunktion är symmetrisk kring 0. Bestäm \(P(X\lt0)\).
+3.449 | Vilket värde delar fördelningen i två lika stora sannolikheter? | Vilken är medianen?
+3.449 | Hälften av sannolikheten ligger på var sida om medelvärdet. | Hälften av sannolikheten ligger på var sida om medelvärdet. Därför är medianen lika med medelvärdet.
+3.451 | <p>\(f(x)=kx^2\) för \(0\le x\le3\). | <p>En slumpvariabel har täthetsfunktionen \(f(x)=kx^2\) för \(0\le x\le3\).
+3.452 | <p>\(f(x)=\dfrac{x}{2}\) för \(0\le x\le2\). Bestäm \(P(X>1)\). | <p>En slumpvariabel \(X\) har täthetsfunktionen \(f(x)=\dfrac{x}{2}\) för \(0\le x\le2\). Bestäm \(P(X\gt1)\).
+3.457 | \(f_a(x)=(a+1)x^a\) på [0,1], \(a\gt-1\). Bestäm \(a\) om | För \(a\gt-1\) är \(f_a(x)=(a+1)x^a\) en täthetsfunktion på intervallet \(0\le x\le1\). Bestäm \(a\) om

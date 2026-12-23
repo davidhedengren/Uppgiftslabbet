@@ -1,0 +1,21 @@
+# fy1
+4.301 | </strong> 17 Nm. | </strong> 17 Nm moturs.
+5.88 | Före rör sig en kula med massan \(m\) och farten \(v\), efter likaså. | Både före och efter stöten rör sig en kula med massan \(m\) och farten \(v\).
+6.346 | och likaså gasen i B | och det gör gasen i B också
+# fy2
+3.89 | Bestäm toppvärdet. Bestäm effektivvärdet. | Bestäm spänningens toppvärde och effektivvärde.
+# matf1
+4.310 | enligt \(T'=-k(T-18)\). | enligt \(T'=-k(T-18)\), där \(t\) är tiden i minuter.
+# mato1
+4.100 | ger utbetalningarna 1000, 1100, 1210, ... kr | ger utbetalningarna 1 000, 1 100, 1 210, … kr
+4.100 | ger 1000 kr första året | ger 1 000 kr första året
+4.100 | \frac{1000(1 | \frac{1\,000(1
+4.100 | \(1000+7\cdot150=2050\) | \(1\,000+7\cdot150=2\,050\)
+4.100 | summan 3050 kr | summan 3 050 kr
+4.100 | 4\cdot3050 | 4\cdot3\,050
+3.1073 | Beräkna arean av området som begränsas av linjen \(y=5x\), \(x\)-axeln och linjen \(x=4\). | Området som begränsas av linjen \(y=5x\), \(x\)-axeln och linjen \(x=b\), där \(b\gt0\), har arean 40 areaenheter. Bestäm \(b\).
+3.1073 | Vilken figur bildar området? Hur hög är linjen när \(x=4\)? | Vilken integral ger arean? Vad blir den uttryckt i \(b\)?
+3.1073 | Arean som integral från 0 till 4 | Arean som integral från 0 till \(b\)
+3.1073 | \[A=\int_0^45x\,dx\] | \[A=\int_0^b5x\,dx\]
+3.1073 | \[\left[\frac{5x^2}{2}\right]_0^4=40\]</div></li> | \[\left[\frac{5x^2}{2}\right]_0^b=\frac{5b^2}{2}\]</div></li><li><p class="facit-rubrik">Arean är 40: \(\dfrac{5b^2}{2}=40\)</p><div class="facit-matte">\[b^2=16\]</div><p>Eftersom \(b\) är positivt gäller bara den positiva roten.</p></li>
+3.1073 | </strong> 40 areaenheter | </strong> \(b=4\)

@@ -20,7 +20,7 @@ test('Varje facit har specifika rubriker, regel, steglista och svarsrad',()=>{
  for(const q of [...qs,...['1.1364','1.270'].map(id=>bank.find(q=>q.id===id))]){
   assert.match(q.s,/<ol class="facit-steglista" role="list">/);assert.match(q.s,/class="facit-svar"/);
   const steps=[...q.s.matchAll(/<li>([\s\S]*?)<\/li>/g)];assert.ok(steps.length);
-  for(const [,step] of steps){assert.match(step,/<p class="facit-rubrik">/);assert.match(step,/class="facit-matte"/)}
+  for(const [,step] of steps){assert.match(step,/<p class="facit-rubrik">/);if(!/facit-rubrik">Nämna(ren|rna) kräver/.test(step))assert.match(step,/class="facit-matte"/)}
   assert.match(q.s,/<p class="facit-rubrik">[^<]*\\\(/);
   assert.doesNotMatch(q.s,/>Steg \d|>Förenkla<|None|null/);assert.ok(q.ledtrad.length>30);
  }

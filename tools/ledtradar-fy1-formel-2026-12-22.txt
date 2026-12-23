@@ -463,7 +463,7 @@
 ## 5.524
 ? Hur stor rörelseenergi har fordonet innan det bromsar? Hur stor är den efteråt?
 ## 5.526
-? Åt vilket håll verkar kraften, och åt vilket håll rör sig lådan? Hur stor är kraften när farten är konstant?
+? Åt vilket håll verkar kraften, och åt vilket håll rör sig kopiatorn? Hur stor är kraften när farten är konstant?
 ## 5.527
 ? Hur mycket höjs tyngdpunkten? Var låg den från början?
 ## 5.528
@@ -473,7 +473,7 @@
 ## 5.531
 ? Hur stor är friktionskraften? Hur stor del av tyngdkraften verkar längs rampen?
 ## 5.534
-? Hur stor del av varje kraft verkar längs golvet? Hur påverkar snörets lutning normalkraften?
+? Hur stor del av varje kraft verkar längs marken? Hur påverkar snörets lutning normalkraften?
 ## 5.617
 ? Hur hör rörelseenergin ihop med massan och farten? Vilken av dem söker du?
 ## 4.757

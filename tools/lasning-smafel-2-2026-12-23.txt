@@ -1,0 +1,40 @@
+# ma1
+0.1386 | Hur många nollor har 5000? | Hur många nollor har 5 000?
+1.1591 | <div class="facit-matte">\[x\ne0\]</div> | <p>Med \(x=0\) blir nämnaren 0, och man kan inte dividera med 0.</p>
+1.1592 | <div class="facit-matte">\[x\ne1,\quad x\ne-2\]</div> | <p>Med något av de värdena blir en av nämnarna 0.</p>
+1.1593 | <div class="facit-matte">\[x\ne2\]</div> | <p>Med \(x=2\) blir nämnaren 0, och man kan inte dividera med 0.</p>
+1.1621 | <div class="facit-matte">\[x\ne-3\]</div> | <p>Med \(x=-3\) blir nämnaren 0, och man kan inte dividera med 0.</p>
+1.1622 | <div class="facit-matte">\[x\ne1,\quad x\ne-1\]</div> | <p>Med något av de värdena blir en av nämnarna 0.</p>
+1.1756 | Subtrahera 12 och byt tecken: \(-x=3\) ger \(x=-3\)</p> | Subtrahera 12 och byt sedan tecken på båda leden</p>
+0.1359 | \ 000 | \,000
+0.1361 | \ 000 | \,000
+0.1362 | \ 000 | \,000
+0.1362 | =1000\ | =1\,000\
+0.1362 | \cdot 1000=1200 | \cdot 1\,000=1\,200
+0.1362 | \(1200\) | \(1\,200\)
+0.1362 | \div 1000 | \div 1\,000
+0.1362 | \cdot 1000=3000 | \cdot 1\,000=3\,000
+0.1362 | \(3000\) | \(3\,000\)
+0.1362 | 1000 | 1 000
+0.1378 | 15\ 501 | 15\,501
+0.1378 | \ 000 | \,000
+0.1378 | 2348 | 2\,348
+0.1378 | 2300 | 2\,300
+0.1381 | \ 500\ 000 | \,500\,000
+0.1381 | 4000 | 4\,000
+0.1383 | \ 500\ 000\ 000 | \,500\,000\,000
+0.1384 | \ 000 | \,000
+0.1385 | \ 000 | \,000
+0.1386 | \ 000 | \,000
+0.1386 | \(5000\) | \(5\,000\)
+0.1386 | \[5000= | \[5\,000=
+0.1386 | 5000 = 5 · 1000 | 5 000 = 5 · 1 000
+0.1387 | \ 000 | \,000
+# fy1
+6.301 | Bestäm tryckökningen från ytan till 0,50 m djup. | Hur mycket ökar trycket från vattenytan till 0,50 m djup i en sjö?
+# mato2
+3.137 | \[E=\int_0^61200\sin | \[E=\int_0^6 1\,200\sin
+3.478 | \[E=\int_0^41000e^ | \[E=\int_0^4 1\,000e^
+# matf1
+4.659 | och \(y=1000\) | och \(y=1\,000\)
+4.659 | När \(y=1000\) | När \(y=1\,000\)

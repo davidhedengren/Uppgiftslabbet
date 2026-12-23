@@ -6009,7 +6009,7 @@
 ?d Hur mycket arbete kräver varje kilogram på 1,8 m?
 
 ## 5.526
-?a Åt vilket håll drar repet? Åt vilket håll rör sig lådan?
+?a Åt vilket håll drar repet? Åt vilket håll rör sig kopiatorn?
 ?b Hur stor är friktionen? Vad gäller för skjutkraften vid konstant fart?
 
 ## 5.527
@@ -6048,7 +6048,7 @@
 ?c Hur mycket rörelseenergi har pucken från början? Hur mycket har den när den står still?
 
 ## 5.534
-?a Hur stor del av snörets kraft verkar längs golvet?
+?a Hur stor del av snörets kraft verkar längs marken?
 ?b Hur mycket lyfter snöret klossen? Hur stor blir då normalkraften?
 
 ## 5.535
@@ -6096,7 +6096,7 @@
 ? Hur många meter lägre ned hamnar barnet? Hur stor är tyngdkraften?
 
 ## 5.794
-? Vilka krafter drar lådan bakåt längs planet? Hur stora är de tillsammans?
+? Vilka krafter drar säcken bakåt längs rampen? Hur stora är de tillsammans?
 
 ## 5.796
 ? Hur mycket energi hade fjädern redan vid 4,0 cm?
@@ -7123,7 +7123,7 @@
 ? Hur mycket minskar 30 N rörelsemängden på en sekund?
 
 ## 5.317
-? Hur mycket ökar vagnens fart?
+? Hur mycket ökar båtens fart?
 
 ## 5.319
 ? Hur mycket ökar hastigheten av knuffen? Vad hade vagnen redan?
@@ -7250,7 +7250,7 @@
 ? Vilken massa ger 3 600 kg·m/s vid 8,0 m/s?
 
 ## 5.804
-? Hur stor rörelsemängd får vagnen av 12 Ns? Vilken fart blir det för 3,0 kg?
+? Hur stor rörelsemängd får kulan av 12 Ns? Vilken fart blir det för 3,0 kg?
 
 ## 5.805
 ? Vad är 25 N gånger 0,40 s?

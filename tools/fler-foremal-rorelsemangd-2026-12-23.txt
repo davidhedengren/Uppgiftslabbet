@@ -1,0 +1,45 @@
+# fy1
+5.298 | En vagn med massan 2,0 kg rullar | En katt med massan 2,0 kg springer
+5.298 | har vagnen? | har katten?
+5.278 | En boll med massan 250 g rullar | En duva med massan 250 g flyger
+5.278 | har bollen? | har duvan?
+5.279 | En boll med massan 0,30 kg har rörelsemängden | En vattenballong med massan 0,30 kg kastas och får rörelsemängden
+5.279 | har bollen? | har ballongen?
+5.280 | En boll kastas | En handboll kastas
+5.280 | har bollen? | har handbollen?
+5.281 | En boll med massan 0,40 kg rullar | En drönare med massan 0,40 kg flyger
+5.281 | bollens | drönarens
+5.281 | Bollen rullar | Drönaren flyger
+5.318 | En vagn med massan 0,50 kg rullar med farten 6,0 m/s | En radiostyrd bil med massan 0,50 kg kör med farten 6,0 m/s
+5.318 | får vagnen? | får bilen?
+5.318 | Vagnens | Bilens
+5.309 | En vagn har | En kundvagn har
+5.309 | har vagnen | har kundvagnen
+5.305 | En vagn får impulsen 15 Ns under 0,30 s. | En curlingsten skjuts iväg och får impulsen 15 Ns under 0,30 s.
+5.305 | på vagnen? | på stenen?
+5.315 | En vagn får impulsen 4,0 Ns bakåt under 80 ms. | En ishockeypuck fångas upp av en klubba och får impulsen 4,0 Ns bakåt under 80 ms.
+5.315 | på vagnen? | på pucken?
+5.317 | En vagn med massan 2,0 kg ökar | En radiostyrd båt med massan 2,0 kg ökar
+5.317 | får vagnen? | får båten?
+5.317 | ökar vagnens fart | ökar båtens fart
+5.367 | En boll med massan 0,50 kg rullar | En kråka med massan 0,50 kg flyger
+5.367 | har bollen? | har kråkan?
+5.804 | En vagn med massan 3,0 kg står stilla. | En bowlingkula med massan 3,0 kg ligger stilla.
+5.804 | får vagnen? | får kulan?
+5.804 | får vagnen av | får kulan av
+5.810 | En boll med massan 0,60 kg | En basketboll med massan 0,60 kg
+5.810 | får bollen? | får basketbollen?
+5.810 | Bollen har massan | Basketbollen har massan
+5.335 | En vagn dras | En resväska på hjul dras
+5.344 | En kloss glider | En bok glider
+5.344 | på klossen | på boken
+5.344 | från klossen | från boken
+5.526 | En låda med massan 120 kg | En kopiator med massan 120 kg
+5.526 | Lådan | Kopiatorn
+5.526 | lådan | kopiatorn
+5.534 | En låda med massan 12 kg dras 6,0 m åt höger över ett golv | En pulka med massan 12 kg dras 6,0 m åt höger över plan snö
+5.534 | längs golvet | längs marken
+5.534 | lyfter snöret lådan | lyfter snöret pulkan
+5.794 | En låda med massan 25 kg dras 4,0 m uppför ett plan | En säck med massan 25 kg dras 4,0 m uppför en ramp
+5.794 | parallell med planet | parallell med rampen
+5.794 | drar lådan bakåt längs planet | drar säcken bakåt längs rampen
