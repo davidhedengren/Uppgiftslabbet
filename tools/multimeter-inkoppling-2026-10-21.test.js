@@ -29,8 +29,8 @@ test('Fyra bildalternativ kräver både rätt mätartyp och rätt koppling',()=>
 test('Kombinationsfrågor kan besvaras fel enbart genom fel inkoppling',()=>{
  const p=q('8.548');assert.ok(p.alternativ.some(a=>!a.ratt&&/COM och 10A.*10 A.*parallellt med L1/.test(a.txt)));
  assert.ok(p.alternativ.some(a=>a.ratt&&/COM och 10A.*10 A.*serie vid Q/.test(a.txt)));
- const r=q('8.564');assert.equal(6/300*1000,20);assert.ok(r.alternativ.some(a=>!a.ratt&&/400 mA; parallellt/.test(a.txt)));assert.ok(r.alternativ.some(a=>!a.ratt&&/4000 µA; i serie/.test(a.txt)));
- assert.match(r.alternativ.find(a=>a.ratt).txt,/400 mA; i serie/);
+ const r=q('8.564');assert.equal(6/300*1000,20);assert.ok(r.alternativ.some(a=>!a.ratt&&/400 mA, parallellt/.test(a.txt)));assert.ok(r.alternativ.some(a=>!a.ratt&&/4000 µA, i serie/.test(a.txt)));
+ assert.match(r.alternativ.find(a=>a.ratt).txt,/400 mA, i serie/);
 });
 test('Alla 44 kort bevarar verktygsregler och blandade alternativ',()=>{
  assert.equal(all.length,62); // 44 + 8 avläsningskort 2026-10-24 (8.628-8.635), varav fem med talsvar, + 10 mängdträningskort 2026-12-07 (8.856-8.865)
@@ -67,6 +67,6 @@ test('Det spelar ingen roll är ibland rätt: begränsat till verkligt likvärdi
 test('Nya spänningsmätningar och dubbelmätning har rätt komponentgränser',()=>{
  assert.match(q('8.569').alternativ.find(a=>a.ratt).txt,/B och D/);
  assert.equal(q('8.571').alternativ.find(a=>a.ratt).txt,'Bild C');
- assert.match(q('8.573').alternativ.find(a=>a.ratt).txt,/serie vid P; voltmetern mellan A och B/);
- assert.ok(q('8.573').alternativ.some(a=>!a.ratt&&/serie vid P; voltmetern mellan C och D/.test(a.txt)));
+ assert.match(q('8.573').alternativ.find(a=>a.ratt).txt,/serie vid P och voltmetern mellan A och B/);
+ assert.ok(q('8.573').alternativ.some(a=>!a.ratt&&/serie vid P och voltmetern mellan C och D/.test(a.txt)));
 });

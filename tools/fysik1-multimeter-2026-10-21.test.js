@@ -74,7 +74,7 @@ test('Förslag B (8.550–8.565) och mindre multimeterfigurer',()=>{
  assert.deepEqual(ratta('8.558'),['COM och 10A']);           // 0,65 A > 400 mA
  assert.deepEqual(ratta('8.560'),['4000 µA']);               // 250 µA
  assert.deepEqual(ratta('8.561'),['0 V']);
- assert.match(ratta('8.564')[0],/400 mA; i serie/);           // 6 V / 300 Ω = 20 mA
+ assert.match(ratta('8.564')[0],/400 mA, i serie/);           // 6 V / 300 Ω = 20 mA
  assert.equal(6/300,0.02);
  for(let i=530;i<=541;i++)assert.ok(q('8.'+i).t.includes('max-width:240px'),'8.'+i);
 });
