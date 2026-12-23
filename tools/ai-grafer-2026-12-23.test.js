@@ -1,0 +1,84 @@
+'use strict';
+// AI-banken 2026-12-23 (tools/bygg-ai-grafer-2026-12-23.py): BFS och DFS i grafer med slingor (1.109–1.119) och A* i
+// grafer med fågelvägen som h(n) (2.189–2.198). Graferna läses ur figurernas <title>, och sökningarna räknas om här.
+const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const c={window:{}};vm.runInNewContext(fs.readFileSync('uppgifterai.js','utf8'),c);
+const bank=c.window.BANKAI,q=id=>bank.find(u=>u.id===id),del=(id,et)=>q(id).spelDelar.find(d=>d.etikett===et);
+const BFS=['1.109','1.110','1.111','1.112','1.113','1.114'],DFS=['1.115','1.116','1.117','1.118','1.119'];
+const ASTAR=['2.189','2.190','2.191','2.192','2.193','2.194','2.195','2.196','2.197','2.198'];
+const alt=d=>d.alternativ.filter(x=>x.ratt).map(x=>x.txt)[0];
+
+function graf(id){
+  const t=q(id).spelIntro.match(/<title>([^<]*)<\/title>/)[1];
+  const gr={},h={};
+  for(const k of t.match(/Kanter: ([^.]*)\./)[1].split(', ')){
+    const m=k.match(/^(\w)–(\w)(?: (\d+))?$/);a.ok(m,k);const c=+(m[3]||1);
+    (gr[m[1]]??={})[m[2]]=c;(gr[m[2]]??={})[m[1]]=c;}
+  const hm=t.match(/ h: ([^.]*)\./);if(hm)for(const x of hm[1].split(', ')){const [n,v]=x.split(' ');h[n]=+v;}
+  return {gr,h,gr_:n=>Object.keys(gr[n]).sort()};
+}
+function bfs(g,mål){const kö=['S'],far={S:null},ut=[];while(kö.length){const n=kö.shift();ut.push(n);if(n===mål)break;
+  for(const m of g.gr_(n))if(!(m in far)){far[m]=n;kö.push(m);}}const v=[mål];while(far[v[0]])v.unshift(far[v[0]]);return {ut,v};}
+function dfs(g,mål){const bes=new Set,ord=[];const rek=n=>{bes.add(n);ord.push(n);if(n===mål)return true;
+  for(const m of g.gr_(n))if(!bes.has(m)&&rek(m))return true;return false;};rek('S');return ord;}
+function astar(g,girig){const gv={S:0},far={S:null},öppen=new Set(['S']),stängd=new Set,ut=[];
+  const pri=x=>girig?g.h[x]:gv[x]+g.h[x];
+  while(öppen.size){const l=[...öppen].sort((x,y)=>pri(x)-pri(y));a.ok(l.length<2||pri(l[0])<pri(l[1]),'lika värden');
+    const n=l[0];öppen.delete(n);stängd.add(n);ut.push(n);if(n==='M')break;
+    for(const m of g.gr_(n)){if(stängd.has(m))continue;const ny=gv[n]+g.gr[n][m];
+      if(!öppen.has(m)){gv[m]=ny;far[m]=n;öppen.add(m);}else if(!girig&&ny<gv[m]){gv[m]=ny;far[m]=n;}}}
+  const v=['M'];while(far[v[0]])v.unshift(far[v[0]]);return {ut,v,kost:gv.M,kvar:[...öppen].sort()};}
+function dijkstra(g){const d={M:0},klar=new Set;while(klar.size<Object.keys(d).length){
+  const n=Object.keys(d).filter(x=>!klar.has(x)).sort((x,y)=>d[x]-d[y])[0];klar.add(n);
+  for(const [m,c] of Object.entries(g.gr[n]))if(d[n]+c<(d[m]??Infinity))d[m]=d[n]+c;}return d;}
+
+test('struktur: 21 uppgifter i rätt område och delmoment',()=>{
+  for(const id of BFS)a.equal(q(id).familj,'BFS i träd och grafer',id);
+  for(const id of DFS)a.equal(q(id).familj,'DFS i träd och grafer',id);
+  for(const id of ASTAR){a.equal(q(id).omr,'astar_sokning',id);
+    a.equal(q(id).familj,['2.192','2.196'].includes(id)?'Girig bäst först jämfört med A*':'A* steg för steg',id);}
+  const alla=[...BFS,...DFS,...ASTAR].map(q);
+  a.equal(alla.reduce((s,u)=>s+u.spelDelar.length,0),70);
+  for(const u of alla)for(const d of u.spelDelar){
+    a.ok(['E','C'].includes(d.niva),u.id+d.etikett);a.equal(d.traningsniva<=2,d.niva==='E',u.id+d.etikett);
+    a.match(d.s,/facit-svar/);a.doesNotMatch(d.s,/Svar:<\/strong> [A-Z](?: och [A-Z])?\.<\/p>/,u.id+d.etikett);
+    if(d.svarstyp==='alternativ')a.ok(d.alternativ.every(x=>x.txt.length>1&&x.kommentar.length>15),u.id+d.etikett);}
+});
+
+test('BFS och DFS räknas om ur figurerna',()=>{
+  a.equal(del('1.109','c').rättSvar,bfs(graf('1.109'),'M').ut.join(', '));
+  a.equal(del('1.109','d').rättSvar,bfs(graf('1.109'),'M').v.length-1);
+  a.equal(del('1.111','a').rättSvar,bfs(graf('1.111'),'M').ut.join(', '));
+  a.equal(del('1.111','b').rättSvar,bfs(graf('1.111'),'M').v.join(', '));
+  a.equal(del('1.112','c').rättSvar,bfs(graf('1.112'),'M').v.length-1);
+  a.equal(del('1.114','b').rättSvar,bfs(graf('1.114'),'M').v.join(', '));
+  a.equal(del('1.115','b').rättSvar,dfs(graf('1.115'),'M').join(', '));
+  a.equal(del('1.116','c').rättSvar,dfs(graf('1.116'),'M').join(', '));
+  a.equal(del('1.117','a').rättSvar,dfs(graf('1.117'),null).join(', '));
+  a.equal(del('1.118','a').rättSvar,dfs(graf('1.118'),'M').join(', '));
+  a.equal(del('1.119','c').rättSvar,dfs(graf('1.119'),'M').join(', '));
+  // BFS utan kontroll: kön efter tre uttag (1.113 b)
+  const g=graf('1.113');let kö=['S'];for(let i=0;i<3;i++){const n=kö.shift();kö.push(...g.gr_(n));}
+  a.equal(del('1.113','b').rättSvar,kö.length);
+  // DFS som bara minns noden den kom ifrån går runt slingan (1.116 b)
+  const g6=graf('1.116'),v=['S'];while(v.length<9){const n=v.at(-1),f=v.at(-2);v.push(g6.gr_(n).filter(m=>m!==f)[0]);}
+  a.equal(del('1.116','b').rättSvar,v.join(', '));
+});
+
+test('A* och girig bäst först räknas om, och h(n) överskattar aldrig',()=>{
+  for(const id of ASTAR){const g=graf(id),d=dijkstra(g);
+    for(const n in g.h){a.ok(g.h[n]<=d[n],id+' '+n);for(const m in g.gr[n])a.ok(g.h[n]<=g.gr[n][m]+g.h[m],id+n+m);}
+    astar(g);}
+  const väg=(id,et)=>{const r=del(id,et).rättSvar,x=astar(graf(id));a.deepEqual([...r],[x.v.join(', '),x.kost],id+et);};
+  väg('2.189','c');väg('2.190','c');väg('2.193','b');väg('2.195','a');väg('2.198','a');
+  a.equal(del('2.189','d').rättSvar,astar(graf('2.189')).ut.join(', '));
+  a.equal(del('2.191','d').rättSvar,astar(graf('2.191')).ut.join(', '));
+  a.equal(del('2.191','c').rättSvar,astar(graf('2.191')).kost);
+  a.equal(del('2.192','a').rättSvar,astar(graf('2.192'),true).v.join(', '));
+  a.equal(del('2.192','c').rättSvar,astar(graf('2.192')).v.join(', '));
+  a.equal(del('2.196','a').rättSvar,astar(graf('2.196'),true).v.join(', '));
+  a.equal(del('2.197','b').rättSvar,astar(graf('2.197')).kost);
+  a.equal(del('2.193','c').rättSvar,astar(graf('2.193')).kvar.join(', '));
+  a.equal(del('2.198','b').rättSvar,astar(graf('2.198')).kvar.join(', '));
+  a.equal(alt(del('2.195','b')),'Platsen '+astar(graf('2.195')).kvar.join(''));
+});
