@@ -9468,7 +9468,7 @@ window.BANKMATF1 = [
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "sidlängd (cm)",
+      "sidlängd",
       "antal plattor"
     ],
     "omrTidigare": [
@@ -9476,6 +9476,10 @@ window.BANKMATF1 = [
     ],
     "familjTidigare": [
       "Delbarhet, primtalsfaktorisering och SGD/MGM"
+    ],
+    "svarEnhet": [
+      "cm",
+      null
     ]
   },
   {
@@ -53056,7 +53060,7 @@ window.BANKMATF1 = [
   "poang": "2/0/0",
   "traningsniva": 2,
   "typ": "Funktionen är \\(f(x)=\\ln(1+x^2)\\)",
-  "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\ln(1+x^2)\\). Bestäm tangentens lutning vid \\(x=1\\).</p>",
+  "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\ln(1+x^2)\\). Bestäm tangentens lutning vid \\(x=1\\).</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera den yttre och inre funktionen</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=\\frac1{1+x^2}\\cdot2x\\]</div><div class=\"facit-matte\">\\[=\\frac{2x}{1+x^2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in tangentpunktens \\(x\\)-värde</p><div class=\"facit-matte\">\\[f^{\\prime}(1)=\\frac{2\\cdot1}{1+1^2}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangentens lutning är \\(1\\).</p></div>",
   "ledtrad": "<p>Logaritmens argument är en funktion av \\(x\\). Vilken extra faktor ger kedjeregeln?</p>",
   "formaga": [
@@ -53081,7 +53085,7 @@ window.BANKMATF1 = [
   "poang": "2/0/0",
   "traningsniva": 2,
   "typ": "Funktionen är \\(f(x)=x^3-3x^2\\)",
-  "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=x^3-3x^2\\). Bestäm \\(f^{\\prime\\prime}(2)\\).</p>",
+  "t": "<p>Bestäm \\(f^{\\prime\\prime}(2)\\) då \\(f(x)=x^3-3x^2\\).</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera två gånger</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2-6x\\]</div><div class=\"facit-matte\">\\[f^{\\prime\\prime}(x)=6x-6\\]</div></li><li><p class=\"facit-rubrik\">Beräkna andraderivatans värde</p><div class=\"facit-matte\">\\[f^{\\prime\\prime}(2)=6\\cdot2-6=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime\\prime}(2)=6\\).</p></div>",
   "ledtrad": "<p>Vad är \\(f'(x)\\)? Vad får du när du deriverar en gång till?</p>",
   "formaga": [
@@ -53165,7 +53169,7 @@ window.BANKMATF1 = [
   "poang": "2/0/0",
   "traningsniva": 2,
   "typ": "Funktionen är \\(f(x)=x^3-3x^2\\)",
-  "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=x^3-3x^2\\). Bestäm \\(x\\)-koordinaten för den lokala maximipunkten.</p>",
+  "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-3x^2\\). Bestäm \\(x\\)-koordinaten för den lokala maximipunkten.</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm de stationära punkternas \\(x\\)-värden</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3x^2-6x=3x(x-2)\\]</div><div class=\"facit-matte\">\\[3x(x-2)=0\\]</div><div class=\"facit-matte\">\\[x=0\\quad\\text{eller}\\quad x=2\\]</div></li><li><p class=\"facit-rubrik\">Undersök andraderivatans tecken</p><div class=\"facit-matte\">\\[f^{\\prime\\prime}(x)=6x-6\\]</div><div class=\"facit-matte\">\\[f^{\\prime\\prime}(0)=-6\\lt0\\]</div><p>Det ger ett lokalt maximum vid \\(x=0\\). Vid \\(x=2\\) är andraderivatan 6 &gt; 0, vilket i stället ger ett lokalt minimum.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den lokala maximipunktens \\(x\\)-koordinat är \\(0\\).</p></div>",
   "ledtrad": "<p>Var är derivatan noll? Hur avgör du vilken av punkterna som är ett maximum?</p>",
   "formaga": [
@@ -53190,7 +53194,7 @@ window.BANKMATF1 = [
   "poang": "2/0/0",
   "traningsniva": 2,
   "typ": "Funktionen är \\(f(x)=x^2+ax\\)",
-  "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=x^2+ax\\). Tangenten vid \\(x=2\\) har lutningen 1. Bestäm \\(a\\).</p>",
+  "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+ax\\). Tangenten vid \\(x=2\\) har lutningen 1. Bestäm \\(a\\).</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera med \\(a\\) som konstant</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2x+a\\]</div></li><li><p class=\"facit-rubrik\">Använd tangentens givna lutning</p><div class=\"facit-matte\">\\[f^{\\prime}(2)=1\\quad\\Rightarrow\\quad4+a=1\\]</div><div class=\"facit-matte\">\\[a=1-4=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-3\\).</p></div>",
   "ledtrad": "<p>Behandla \\(a\\) som en konstant när du deriverar. Vad ska derivatans värde vara vid \\(x=2\\)?</p>",
   "formaga": [
@@ -54513,7 +54517,7 @@ window.BANKMATF1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "kedjeregeln i en punkt",
-  "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=(2x+1)^3\\). Bestäm \\(f^{\\prime}(1)\\).</p>",
+  "t": "<p>Bestäm \\(f^{\\prime}(1)\\) då \\(f(x)=(2x+1)^3\\).</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd kedjeregeln</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=3(2x+1)^2\\cdot2\\]</div><div class=\"facit-matte\">\\[=6(2x+1)^2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\) efter deriveringen</p><div class=\"facit-matte\">\\[f^{\\prime}(1)=6(2\\cdot1+1)^2\\]</div><div class=\"facit-matte\">\\[=6\\cdot9=54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(1)=54\\).</p></div>",
   "familj": "Deriveringsregler med grafer och tabeller",
   "formaga": [
@@ -54538,7 +54542,7 @@ window.BANKMATF1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "produktregeln i en punkt",
-  "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=x^2e^{x}\\). Bestäm \\(f^{\\prime}(1)\\).</p>",
+  "t": "<p>Bestäm \\(f^{\\prime}(1)\\) då \\(f(x)=x^2e^{x}\\).</p>",
   "kgInstruktion": "Svara exakt eller med två decimaler.",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd produktregeln</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=2xe^x+x^2e^x\\]</div><div class=\"facit-matte\">\\[=(2x+x^2)e^x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\) och behåll exakt värde</p><div class=\"facit-matte\">\\[f^{\\prime}(1)=(2+1)e=3e\\]</div></li><li><p class=\"facit-rubrik\">Avrunda om du väljer decimalsvar</p><div class=\"facit-matte\">\\[3e=8{,}154845485\\ldots\\approx8{,}15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3e\\), eller \\(8{,}15\\) med två decimaler.</p></div>",
   "familj": "Deriveringsregler med grafer och tabeller",
@@ -54564,7 +54568,7 @@ window.BANKMATF1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "kvotregeln i en punkt",
-  "t": "<p>Funktionen \\(f\\) ges av \\(f(x)=\\dfrac{x}{x^2+1}\\). Bestäm \\(f^{\\prime}(0)\\).</p>",
+  "t": "<p>Bestäm \\(f^{\\prime}(0)\\) då \\(f(x)=\\dfrac{x}{x^2+1}\\).</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera täljare och nämnare</p><p>Täljaren \\(x\\) har derivatan 1. Nämnaren \\(x^2+1\\) har derivatan \\(2x\\).</p></li><li><p class=\"facit-rubrik\">Använd kvotregeln</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=\\frac{1\\cdot(x^2+1)-x\\cdot2x}{(x^2+1)^2}\\]</div><div class=\"facit-matte\">\\[=\\frac{1-x^2}{(x^2+1)^2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(0)=\\frac{1-0^2}{(0^2+1)^2}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(0)=1\\).</p></div>",
   "familj": "Deriveringsregler med grafer och tabeller",
   "formaga": [

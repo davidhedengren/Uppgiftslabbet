@@ -32353,7 +32353,11 @@ window.BANKMATO1 = [
     ],
     "svarEtiketter": [
       "x",
-      "maximal intäkt (kr)"
+      "maximal intäkt"
+    ],
+    "svarEnhet": [
+      null,
+      "kr"
     ]
   },
   {
@@ -34427,6 +34431,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -35767,8 +35775,12 @@ window.BANKMATO1 = [
       "Geometrisk optimering med derivata"
     ],
     "svarEtiketter": [
-      "längden x (m)",
-      "kortsidan y (m)"
+      "längden x",
+      "kortsidan y"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -36173,8 +36185,12 @@ window.BANKMATO1 = [
       "Geometrisk optimering med kostnadsvillkor"
     ],
     "svarEtiketter": [
-      "kortsidan (m)",
-      "sidan längs floden (m)"
+      "kortsidan",
+      "sidan längs floden"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -40301,8 +40317,12 @@ window.BANKMATO1 = [
       "Beräkna ackumulerad mängd från en förändringshastighet"
     ],
     "svarEtiketter": [
-      "tid t (min)",
-      "största vattenmängd (liter)"
+      "tid t",
+      "största vattenmängd"
+    ],
+    "svarEnhet": [
+      "min",
+      "liter"
     ]
   },
   {
@@ -42593,8 +42613,8 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "a) förflyttning (m)",
-      "b) sträcka (m)"
+      "a) förflyttning",
+      "b) sträcka"
     ],
     "svarFormat": [
       "numeriskt",
@@ -42605,6 +42625,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Förflyttning och sträcka från hastighetsgraf"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -42711,14 +42735,18 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "löpare 1 (m)",
-      "löpare 2 (m)"
+      "löpare 1",
+      "löpare 2"
     ],
     "omrTidigare": [
       "integraltillampningar"
     ],
     "familjTidigare": [
       "Beräkna sträcka från hastighetsfunktion"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -43312,8 +43340,8 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "djup x (m)",
-      "total bredd y (m)"
+      "djup x",
+      "total bredd y"
     ],
     "svarFormat": [
       "numeriskt",
@@ -43324,6 +43352,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Två hagar mot vägg"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -43358,8 +43390,8 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "djup x (m)",
-      "sida längs stranden y (m)"
+      "djup x",
+      "sida längs stranden y"
     ],
     "svarFormat": [
       "numeriskt",
@@ -43370,6 +43402,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Minimera stängsel vid given area"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -43437,8 +43473,8 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "tid (s)",
-      "största höjd (m)"
+      "tid",
+      "största höjd"
     ],
     "svarFormat": [
       "numeriskt",
@@ -43449,6 +43485,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera tillämpade andragradsmodeller"
+    ],
+    "svarEnhet": [
+      "s",
+      "m"
     ]
   },
   {
@@ -44360,14 +44400,18 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "största höjd (m)",
-      "tid (s)"
+      "största höjd",
+      "tid"
     ],
     "omrTidigare": [
       "extremvardesproblem"
     ],
     "familjTidigare": [
       "Optimera tillämpade andragradsmodeller"
+    ],
+    "svarEnhet": [
+      "m",
+      "s"
     ]
   },
   {
@@ -44484,7 +44528,7 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "temperatur (°C)",
+      "temperatur",
       "klockslag (timme)"
     ],
     "omrTidigare": [
@@ -44492,6 +44536,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera tillämpade andragradsmodeller"
+    ],
+    "svarEnhet": [
+      "°C",
+      null
     ]
   },
   {
@@ -44930,8 +44978,8 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "djup x (m)",
-      "total bredd y (m)"
+      "djup x",
+      "total bredd y"
     ],
     "svarFormat": [
       "numeriskt",
@@ -44942,6 +44990,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Flera hagar mot vägg"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -44980,14 +45032,18 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "djup x (m)",
-      "total bredd (m)"
+      "djup x",
+      "total bredd"
     ],
     "omrTidigare": [
       "extremvardesproblem"
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -45025,8 +45081,8 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "bredd (cm)",
-      "höjd (cm)"
+      "bredd",
+      "höjd"
     ],
     "svarFormat": [
       "numeriskt",
@@ -45037,6 +45093,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
+    ],
+    "svarEnhet": [
+      "cm",
+      "cm"
     ]
   },
   {
@@ -45148,8 +45208,8 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "radie (cm)",
-      "höjd (cm)"
+      "radie",
+      "höjd"
     ],
     "svarFormat": [
       "numeriskt",
@@ -45160,6 +45220,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
+    ],
+    "svarEnhet": [
+      "cm",
+      "cm"
     ]
   },
   {
@@ -45197,8 +45261,8 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "radie (cm)",
-      "höjd (cm)"
+      "radie",
+      "höjd"
     ],
     "svarFormat": [
       "numeriskt",
@@ -45209,6 +45273,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
+    ],
+    "svarEnhet": [
+      "cm",
+      "cm"
     ]
   },
   {
@@ -45705,8 +45773,12 @@ window.BANKMATO1 = [
       "Geometrisk optimering med derivata"
     ],
     "svarEtiketter": [
-      "djup (m)",
-      "bredd (m)"
+      "djup",
+      "bredd"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -45945,8 +46017,12 @@ window.BANKMATO1 = [
       "Maximera intäkt från linjär efterfrågemodell"
     ],
     "svarEtiketter": [
-      "biljettpris (kr)",
-      "största intäkt (kr)"
+      "biljettpris",
+      "största intäkt"
+    ],
+    "svarEnhet": [
+      "kr",
+      "kr"
     ]
   },
   {
@@ -46884,6 +46960,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Ekonomisk optimering med derivata"
+    ],
+    "svarEnhet": [
+      "kr",
+      "kr"
     ]
   },
   {
@@ -47066,6 +47146,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera given modell med derivata"
+    ],
+    "svarEnhet": [
+      "h",
+      "W"
     ]
   },
   {
@@ -47284,6 +47368,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Analysera rörelse och förändringshastighet med derivata"
+    ],
+    "svarEnhet": [
+      "s",
+      "m"
     ]
   },
   {
@@ -47641,6 +47729,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera given modell med derivata"
+    ],
+    "svarEnhet": [
+      "km/h",
+      null
     ]
   },
   {
@@ -47794,7 +47886,11 @@ window.BANKMATO1 = [
     "familjTidigare": [
       "Tillämpad optimering med derivata"
     ],
-    "kgInstruktion": "Svara på b) med två decimaler."
+    "kgInstruktion": "Svara på b) med två decimaler.",
+    "svarEnhet": [
+      "°C",
+      "°C"
+    ]
   },
   {
     "id": "3.461",
@@ -49950,8 +50046,8 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "biljettpris (kr)",
-      "största intäkt (kr)"
+      "biljettpris",
+      "största intäkt"
     ],
     "svarFormat": [
       "numeriskt",
@@ -49962,6 +50058,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Ekonomisk optimering med derivata"
+    ],
+    "svarEnhet": [
+      "kr",
+      "kr"
     ]
   },
   {
@@ -50072,13 +50172,17 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "tid \\(t\\)",
-      "största effekt (W)"
+      "största effekt"
     ],
     "omrTidigare": [
       "derivata_tillampningar"
     ],
     "familjTidigare": [
       "Tillämpad optimering med derivata"
+    ],
+    "svarEnhet": [
+      null,
+      "W"
     ]
   },
   {
@@ -50150,8 +50254,8 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "tid (s)",
-      "största höjd (m)"
+      "tid",
+      "största höjd"
     ],
     "svarFormat": [
       "numeriskt",
@@ -50162,6 +50266,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Analysera rörelse och förändringshastighet med derivata"
+    ],
+    "svarEnhet": [
+      "s",
+      "m"
     ]
   },
   {
@@ -50284,8 +50392,8 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "bredd (cm)",
-      "höjd (cm)"
+      "bredd",
+      "höjd"
     ],
     "svarFormat": [
       "numeriskt",
@@ -50296,6 +50404,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Minimera omkrets vid given area"
+    ],
+    "svarEnhet": [
+      "cm",
+      "cm"
     ]
   },
   {
@@ -51163,6 +51275,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Förflyttning och sträcka från hastighetsgraf"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -51831,8 +51947,8 @@ window.BANKMATO1 = [
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "bottenkant (cm)",
-      "höjd (cm)"
+      "bottenkant",
+      "höjd"
     ],
     "svarFormat": [
       "numeriskt",
@@ -51843,6 +51959,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Minimera material för låda"
+    ],
+    "svarEnhet": [
+      "cm",
+      "cm"
     ]
   },
   {
@@ -52896,8 +53016,8 @@ window.BANKMATO1 = [
       "Beräkna sträcka och förflyttning från hastighet"
     ],
     "svarEtiketter": [
-      "tid (s)",
-      "sträcka (m)"
+      "tid",
+      "sträcka"
     ]
   },
   {
@@ -55762,8 +55882,12 @@ window.BANKMATO1 = [
       "Bestäm värdemängd för derivata"
     ],
     "svarEtiketter": [
-      "minsta hastighet (kg/år)",
-      "största hastighet (kg/år)"
+      "minsta hastighet",
+      "största hastighet"
+    ],
+    "svarEnhet": [
+      "kg/år",
+      "kg/år"
     ]
   },
   {
@@ -56234,14 +56358,18 @@ window.BANKMATO1 = [
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "A till masten (m)",
-      "B till masten (m)"
+      "A till masten",
+      "B till masten"
     ],
     "omrTidigare": [
       "trig_tillampningar_bevis"
     ],
     "familjTidigare": [
       "Triangulering med sinussatsen"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -56455,14 +56583,18 @@ window.BANKMATO1 = [
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "A till bojen (m)",
-      "B till bojen (m)"
+      "A till bojen",
+      "B till bojen"
     ],
     "omrTidigare": [
       "trig_tillampningar_bevis"
     ],
     "familjTidigare": [
       "Triangulering med sinussatsen"
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
     ]
   },
   {
@@ -58015,6 +58147,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Trigonometrisk problemlösning i rätvinkliga trianglar"
+    ],
+    "svarEnhet": [
+      "cm",
+      "cm"
     ]
   },
   {
@@ -58259,13 +58395,17 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "största vinkel",
-      "area (cm²)"
+      "area"
     ],
     "omrTidigare": [
       "triangelsatser"
     ],
     "familjTidigare": [
       "Beräkna triangelarea med två sidor och mellanliggande vinkel"
+    ],
+    "svarEnhet": [
+      null,
+      "cm²"
     ]
   },
   {
@@ -58697,9 +58837,9 @@ window.BANKMATO1 = [
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "X (kg)",
-      "Y (kg)",
-      "kostnad (kr)"
+      "X",
+      "Y",
+      "kostnad"
     ],
     "ledtrad": "<p>Vilket villkor ger proteinet, och vilket ger mineralen? Vad kostar blandningen i varje hörnpunkt?</p>",
     "traningsniva": 4,
@@ -58707,6 +58847,11 @@ window.BANKMATO1 = [
     "spel": true,
     "familjTidigare": [
       "Ställa upp och lösa linjära optimeringsproblem"
+    ],
+    "svarEnhet": [
+      "kg",
+      "kg",
+      "kr"
     ]
   },
   {
@@ -66872,6 +67017,10 @@ window.BANKMATO1 = [
     "spel": true,
     "familjTidigare": [
       "Använda geometriska summor i tillämpningar"
+    ],
+    "svarEnhet": [
+      null,
+      "cm"
     ]
   },
   {
@@ -67123,10 +67272,15 @@ window.BANKMATO1 = [
     "svarEtiketter": [
       "antal A",
       "antal B",
-      "maximal vinst (kr)"
+      "maximal vinst"
     ],
     "familjTidigare": [
       "Optimera en målfunktion grafiskt"
+    ],
+    "svarEnhet": [
+      null,
+      null,
+      "kr"
     ]
   },
   {
@@ -71391,6 +71545,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera rektangel med omkretsvillkor"
+    ],
+    "svarEnhet": [
+      "cm",
+      "cm"
     ]
   },
   {
@@ -98037,7 +98195,15 @@ window.BANKMATO1 = [
     "familjTidigare": [
       "Tolka derivata i exponentialmodell"
     ],
-    "kgInstruktion": "Svara i timmar. Avrunda till två decimaler."
+    "kgInstruktion": "Svara i timmar. Avrunda till två decimaler.",
+    "svarEnhet": [
+      null,
+      null,
+      [
+        "h",
+        "h"
+      ]
+    ]
   },
   {
     "id": "2.786",
@@ -99335,7 +99501,14 @@ window.BANKMATO1 = [
     "familjTidigare": [
       "Villkor och jämförelser i exponentialmodeller"
     ],
-    "kgInstruktion": "Svara i minuter, med den nedre gränsen först. Avrunda till två decimaler."
+    "kgInstruktion": "Svara i minuter, med den nedre gränsen först. Avrunda till två decimaler.",
+    "svarEnhet": [
+      [
+        "min",
+        "min"
+      ],
+      null
+    ]
   },
   {
     "id": "2.799",
@@ -117285,12 +117458,16 @@ window.BANKMATO1 = [
   ],
   "svarsstruktur": "ordnad",
   "svarEtiketter": [
-    "a) ökning (liter/min)",
-    "b) tid (min)"
+    "a) ökning",
+    "b) tid"
   ],
   "svarFormat": [
     "numeriskt",
     "numeriskt"
+  ],
+  "svarEnhet": [
+    "liter/min",
+    "min"
   ]
 },
 {
@@ -117608,12 +117785,16 @@ window.BANKMATO1 = [
   ],
   "svarsstruktur": "ordnad",
   "svarEtiketter": [
-    "a) kr/år",
-    "b) kr"
+    "a) förändringshastighet",
+    "b) ökning"
   ],
   "svarFormat": [
     "numeriskt",
     "numeriskt"
+  ],
+  "svarEnhet": [
+    "kr/år",
+    "kr"
   ]
 },
 {
@@ -118201,12 +118382,16 @@ window.BANKMATO1 = [
   ],
   "svarsstruktur": "ordnad",
   "svarEtiketter": [
-    "tid (s)",
-    "hastighet (m/s)"
+    "tid",
+    "hastighet"
   ],
   "svarFormat": [
     "numeriskt",
     "numeriskt"
+  ],
+  "svarEnhet": [
+    "s",
+    "m/s"
   ]
 },
 {
@@ -118372,12 +118557,16 @@ window.BANKMATO1 = [
   ],
   "svarsstruktur": "ordnad",
   "svarEtiketter": [
-    "tid (s)",
-    "sträcka (m)"
+    "tid",
+    "sträcka"
   ],
   "svarFormat": [
     "numeriskt",
     "numeriskt"
+  ],
+  "svarEnhet": [
+    "s",
+    "m"
   ]
 },
 {
@@ -119289,12 +119478,16 @@ window.BANKMATO1 = [
   ],
   "svarsstruktur": "ordnad",
   "svarEtiketter": [
-    "vinkel (°)",
-    "höjd (m)"
+    "vinkel",
+    "höjd"
   ],
   "svarFormat": [
     "numeriskt",
     "numeriskt"
+  ],
+  "svarEnhet": [
+    "°",
+    "m"
   ]
 },
 {
@@ -119440,12 +119633,16 @@ window.BANKMATO1 = [
   ],
   "svarsstruktur": "ordnad",
   "svarEtiketter": [
-    "a) vinkel (°)",
-    "b) höjd (m)"
+    "a) vinkel",
+    "b) höjd"
   ],
   "svarFormat": [
     "numeriskt",
     "numeriskt"
+  ],
+  "svarEnhet": [
+    "°",
+    "m"
   ]
 },
 {
@@ -119575,6 +119772,10 @@ window.BANKMATO1 = [
   "svarFormat": [
     "numeriskt",
     "numeriskt"
+  ],
+  "svarEnhet": [
+    "cm",
+    "cm"
   ]
 },
 {
@@ -119863,12 +120064,16 @@ window.BANKMATO1 = [
   ],
   "svarsstruktur": "ordnad",
   "svarEtiketter": [
-    "tid (min)",
-    "volym (liter)"
+    "tid",
+    "volym"
   ],
   "svarFormat": [
     "numeriskt",
     "numeriskt"
+  ],
+  "svarEnhet": [
+    "min",
+    "liter"
   ]
 },
 {
@@ -119961,12 +120166,16 @@ window.BANKMATO1 = [
   ],
   "svarsstruktur": "ordnad",
   "svarEtiketter": [
-    "x (cm)",
-    "volym (cm³)"
+    "x",
+    "volym"
   ],
   "svarFormat": [
     "numeriskt",
     "numeriskt"
+  ],
+  "svarEnhet": [
+    "cm",
+    "cm³"
   ]
 },
 {
@@ -159404,10 +159613,14 @@ window.BANKMATO1 = [
     "tillagd": "ma3 andringskvoter 2026-12-08",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "0–4 min (liter/min)",
-      "4–10 min (liter/min)"
+      "0–4 min",
+      "4–10 min"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "svarEnhet": [
+      "liter/min",
+      "liter/min"
+    ]
   },
   {
     "id": "2.1464",
@@ -184594,7 +184807,7 @@ window.BANKMATO1 = [
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "k",
-      "Halveringstid (år)"
+      "Halveringstid"
     ],
     "antalSvar": 2,
     "självrättning": true,
@@ -184602,7 +184815,11 @@ window.BANKMATO1 = [
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Vilken förändringsfaktor per år ger minskningen? Vad är \\(e^{kt}\\) när hälften är kvar?</p>",
-    "tillagd": "ma3 derivata_a_x 2026-12-09"
+    "tillagd": "ma3 derivata_a_x 2026-12-09",
+    "svarEnhet": [
+      null,
+      "år"
+    ]
   },
   {
     "id": "2.1688",
@@ -194133,7 +194350,11 @@ window.BANKMATO1 = [
       "framåtkvot",
       "bakåtkvot"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "svarEnhet": [
+      "m/s",
+      "m/s"
+    ]
   },
   {
     "id": "2.1845",
@@ -198327,10 +198548,14 @@ window.BANKMATO1 = [
     "tillagd": "ma3 tangent_sekant 3 2026-12-15",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "medelförändring (m³/h)",
-      "tidpunkt t (h)"
+      "medelförändring",
+      "tidpunkt t"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "svarEnhet": [
+      "m³/h",
+      "h"
+    ]
   },
   {
     "id": "1.1659",
