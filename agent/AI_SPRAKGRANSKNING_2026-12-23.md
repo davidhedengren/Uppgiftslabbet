@@ -125,6 +125,14 @@ i kapitlet håller sig under 240 tecken (`ai-speltrad-kortare-2026-12-01`).
   2.173–2.187 redan gjorde. `tools/sprak/ai_girig_harnast_2026-12-23.py`; de gamla byggskripten och
   `ai-labyrinter-2026-11-26.test.js` är uppdaterade. Övriga frågemallar i A*-områdena lästes utan anmärkning.
 
+## Omgång 10: allmänna facitrubriker (klar)
+
+- 72 facitsteg hette bara ”Räkna”, ”Jämför”, ”Vägen”, ”Slutsats” eller ”Steg 4”, vilket facitmallen inte tillåter. De har
+  fått rubriker för just steget, till exempel ”Stryk återvändsgränderna ur besöksordningen”, ”Följ föräldrarna bakåt
+  från målet”, ”Löven som beskärs” och ”Färst broar är inte alltid billigast”. Samma steg byts i huvudfacit och i
+  delkortens facit, och stegens text är oförändrad. `tools/sprak/ai_facitrubriker_2026-12-23.py` för de äldre uppgifterna;
+  för 1.115–1.135 och 2.195–2.216 står de nya rubrikerna direkt i `bygg-ai-grafer-2026-12-23.py`, som körs i kedjan.
+
 ## Lägestabell
 
 | Område | Läst | Åtgärdat | Kvar |
