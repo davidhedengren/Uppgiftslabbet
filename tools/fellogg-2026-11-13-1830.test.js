@@ -10,7 +10,7 @@ test('Nickeltrådens nettostrålning använder den givna omgivningstemperaturen'
 });
 test('Ljudintensitetens konkreta kedja ger samma 66,77 dB utan en färdig nivåändringsformel',()=>{
  const intensity=1e-12*10**(82/10)*(3/12)**2*4*.12;near(10*Math.log10(intensity/1e-12),66.77121254719663);
- const t=fy('2.104');for(const text of['Decibel är en logaritmisk skala','16 gånger mindre','Fyra oberoende','Skärmen släpper igenom','Tillbaka till decibel'])assert.ok(t.s.includes(text),text);
+ const t=fy('2.104');for(const text of['Decibel är en logaritmisk skala','en sextondel så stor','Fyra oberoende','Skärmen släpper igenom','Tillbaka till decibel'])assert.ok(t.s.includes(text),text);
  assert.doesNotMatch(t.s,/20\\log|Delta L/);assert.match(t.s,/66\{,\}8/);
 });
 test('De fem ljudjämförelserna och piplösningarna har egna rubriker och slutrader',()=>{

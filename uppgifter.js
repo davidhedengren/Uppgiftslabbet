@@ -1428,7 +1428,7 @@ window.BANK = [
     "typ": "jämföra upplösning hos två graderade instrument",
     "poang": "(1/0/0)",
     "t": "<p>Två linjalskalor visas nedan. På båda motsvarar vänster ändpunkt 0 cm och höger ändpunkt 10 cm.</p><span class=\"fig\"><svg width=\"520\" height=\"180\" viewBox=\"0 0 520 180\" role=\"img\" aria-label=\"Två linjaler med olika täta graderingar\"><text x=\"35\" y=\"38\" font-size=\"17.06\" font-weight=\"600\">A</text><line x1=\"70\" y1=\"35\" x2=\"470\" y2=\"35\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"70\" y1=\"35\" x2=\"70\" y2=\"55\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"110\" y1=\"35\" x2=\"110\" y2=\"55\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"150\" y1=\"35\" x2=\"150\" y2=\"55\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"190\" y1=\"35\" x2=\"190\" y2=\"55\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"230\" y1=\"35\" x2=\"230\" y2=\"55\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"270\" y1=\"35\" x2=\"270\" y2=\"55\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"310\" y1=\"35\" x2=\"310\" y2=\"55\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"350\" y1=\"35\" x2=\"350\" y2=\"55\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"390\" y1=\"35\" x2=\"390\" y2=\"55\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"430\" y1=\"35\" x2=\"430\" y2=\"55\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"470\" y1=\"35\" x2=\"470\" y2=\"55\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"35\" y=\"118\" font-size=\"17.06\" font-weight=\"600\">B</text><line x1=\"70\" y1=\"115\" x2=\"470\" y2=\"115\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"70\" y1=\"115\" x2=\"70\" y2=\"135\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"78\" y1=\"115\" x2=\"78\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"86\" y1=\"115\" x2=\"86\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"94\" y1=\"115\" x2=\"94\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"102\" y1=\"115\" x2=\"102\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"110\" y1=\"115\" x2=\"110\" y2=\"135\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"118\" y1=\"115\" x2=\"118\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"126\" y1=\"115\" x2=\"126\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"134\" y1=\"115\" x2=\"134\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"142\" y1=\"115\" x2=\"142\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"150\" y1=\"115\" x2=\"150\" y2=\"135\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"158\" y1=\"115\" x2=\"158\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"166\" y1=\"115\" x2=\"166\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"174\" y1=\"115\" x2=\"174\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"182\" y1=\"115\" x2=\"182\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"190\" y1=\"115\" x2=\"190\" y2=\"135\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"198\" y1=\"115\" x2=\"198\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"206\" y1=\"115\" x2=\"206\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"214\" y1=\"115\" x2=\"214\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"222\" y1=\"115\" x2=\"222\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"230\" y1=\"115\" x2=\"230\" y2=\"135\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"238\" y1=\"115\" x2=\"238\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"246\" y1=\"115\" x2=\"246\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"254\" y1=\"115\" x2=\"254\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"262\" y1=\"115\" x2=\"262\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"270\" y1=\"115\" x2=\"270\" y2=\"135\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"278\" y1=\"115\" x2=\"278\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"286\" y1=\"115\" x2=\"286\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"294\" y1=\"115\" x2=\"294\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"302\" y1=\"115\" x2=\"302\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"310\" y1=\"115\" x2=\"310\" y2=\"135\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"318\" y1=\"115\" x2=\"318\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"326\" y1=\"115\" x2=\"326\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"334\" y1=\"115\" x2=\"334\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"342\" y1=\"115\" x2=\"342\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"350\" y1=\"115\" x2=\"350\" y2=\"135\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"358\" y1=\"115\" x2=\"358\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"366\" y1=\"115\" x2=\"366\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"374\" y1=\"115\" x2=\"374\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"382\" y1=\"115\" x2=\"382\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"390\" y1=\"115\" x2=\"390\" y2=\"135\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"398\" y1=\"115\" x2=\"398\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"406\" y1=\"115\" x2=\"406\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"414\" y1=\"115\" x2=\"414\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"422\" y1=\"115\" x2=\"422\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"430\" y1=\"115\" x2=\"430\" y2=\"135\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"438\" y1=\"115\" x2=\"438\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"446\" y1=\"115\" x2=\"446\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"454\" y1=\"115\" x2=\"454\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"462\" y1=\"115\" x2=\"462\" y2=\"127\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"470\" y1=\"115\" x2=\"470\" y2=\"135\" stroke=\"#333\" stroke-width=\"2\"/></svg></span><p>Vilken skala har bäst upplösning? Förklara med skalstegen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skalsteg: \\(h=\\dfrac{L}{N}\\)</p><p>Båda skalorna täcker 10 cm. Skala A har 10 lika stora steg och skala B 50.</p><div class=\"facit-matte\">\\[h_A=\\frac{10}{10}=1\\ \\mathrm{cm}\\]</div><div class=\"facit-matte\">\\[h_B=\\frac{10}{50}=0{,}2\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Upplösning skiljer sig från kalibrering</p><p>B:s minsta steg är fem gånger mindre. Den kan visa mindre längdskillnader, men det säger inte i sig att skalan är korrekt kalibrerad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skala B har bäst upplösning: 0,2 cm per steg.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skalsteg: \\(h=\\dfrac{L}{N}\\)</p><p>Båda skalorna täcker 10 cm. Skala A har 10 lika stora steg och skala B 50.</p><div class=\"facit-matte\">\\[h_A=\\frac{10}{10}=1\\ \\mathrm{cm}\\]</div><div class=\"facit-matte\">\\[h_B=\\frac{10}{50}=0{,}2\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Upplösning skiljer sig från kalibrering</p><p>B:s minsta steg är en femtedel så stort. Den kan visa mindre längdskillnader, men det säger inte i sig att skalan är korrekt kalibrerad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skala B har bäst upplösning: 0,2 cm per steg.</p></div>",
     "familj": "Mätosäkerhet och felgränser",
     "formaga": [
       "begrepp",
@@ -10493,7 +10493,7 @@ window.BANK = [
     "poang": "(2/2/0)",
     "typ": "bestämma och generalisera ett försprång som ger samtidig målgång",
     "t": "<p>Två löpare springer ett 1500-meterslopp med konstanta farter. A håller 5,2 m/s och B håller 4,8 m/s. B får starta en sträcka \\(h\\) framför startlinjen, men båda startar samtidigt.</p><ol type=\"a\"><li>Hur stort måste försprånget \\(h\\) vara för att de ska gå i mål samtidigt?</li><li>Om B i stället får 100 m försprång, vem vinner och med hur många sekunder?</li><li>Banan har i stället längden \\(L\\). Den snabbare löparen har farten \\(v_A\\) och den långsammare \\(v_B\\). Ta fram ett uttryck för försprånget \\(h\\) som krävs.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma målgång betyder samma tid: Tid med konstant fart: \\(t=\\dfrac{s}{v}\\)</p><div class=\"facit-matte\">\\[\\frac{1500}{5{,}2}=\\frac{1500-h}{4{,}8}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(h\\)</p><div class=\"facit-matte\">\\[h=1500\\left(1-\\frac{4{,}8}{5{,}2}\\right)\\approx115\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 115 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid med konstant fart: \\(t=\\dfrac{s}{v}\\) för båda</p><div class=\"facit-matte\">\\[\\begin{aligned}&t_A=\\frac{1500}{5{,}2}\\approx288{,}46\\ \\mathrm s\\\\&t_B=\\frac{1400}{4{,}8}\\approx291{,}67\\ \\mathrm s\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[291{,}67-288{,}46\\approx3{,}21\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A vinner med cirka 3,21 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma tid: \\(\\dfrac{L}{v_A}=\\dfrac{L-h}{v_B}\\)</p><div class=\"facit-matte\">\\[h=L\\left(1-\\frac{v_B}{v_A}\\right)\\]</div></li><p>Eftersom 0 < v_B/v_A < 1 gäller \\(0\\lt h\\lt L\\).</p></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h=L\\left(1-\\dfrac{v_B}{v_A}\\right)\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid med konstant fart: \\(t=\\dfrac{s}{v}\\)</p><p>Samma målgång betyder samma tid för båda.</p><div class=\"facit-matte\">\\[\\frac{1500}{5{,}2}=\\frac{1500-h}{4{,}8}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(h\\)</p><div class=\"facit-matte\">\\[h=1500\\left(1-\\frac{4{,}8}{5{,}2}\\right)\\approx115\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 115 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid med konstant fart: \\(t=\\dfrac{s}{v}\\) för båda</p><div class=\"facit-matte\">\\[\\begin{aligned}&t_A=\\frac{1500}{5{,}2}\\approx288{,}46\\ \\mathrm s\\\\&t_B=\\frac{1400}{4{,}8}\\approx291{,}67\\ \\mathrm s\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i tid</p><div class=\"facit-matte\">\\[291{,}67-288{,}46\\approx3{,}21\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A vinner med cirka 3,21 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma tid: \\(\\dfrac{L}{v_A}=\\dfrac{L-h}{v_B}\\)</p><div class=\"facit-matte\">\\[h=L\\left(1-\\frac{v_B}{v_A}\\right)\\]</div></li><p>Eftersom 0 < v_B/v_A < 1 gäller \\(0\\lt h\\lt L\\).</p></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h=L\\left(1-\\dfrac{v_B}{v_A}\\right)\\).</p></div></div></div>",
     "familj": "Relativ hastighet",
     "formaga": [
       "modellering",
@@ -14529,7 +14529,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(1/3/0)",
     "t": "<p>En boll släpps från 1,80 m höjd och studsar upp till 1,15 m. Varje studs förlorar samma andel av bollens mekaniska energi.</p>\n<ol type=\"a\"><li>Hur stor andel av energin finns kvar efter varje studs?</li><li>Hur högt kommer bollen efter fem studsar?</li><li>Hur lång sträcka färdas bollen totalt innan den ligger stilla?</li></ol><p>Bortse från luftmotståndet. Du får använda summan \\(r+r^2+r^3+\\ldots=\\dfrac{r}{1-r}\\), som gäller för \\(0\\lt r\\lt1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mekanisk energi vid högsta läget: \\(E=mgh\\)</p><div class=\"facit-matte\">\\[r=\\frac{E_{n+1}}{E_n}=\\frac{h_{n+1}}{h_n}=\\frac{1{,}15}{1{,}80}\\approx0{,}639\\]</div><p>63,9 % finns kvar och 36,1 % förloras vid varje studs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 63,9 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fem studsar: \\(h_5=h_0\\,r^5\\)</p><div class=\"facit-matte\">\\[h_5=1{,}80\\left(\\frac{1{,}15}{1{,}80}\\right)^5\\approx0{,}19\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,19 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje studshöjd passeras två gånger: \\(s=h_0+2(h_0r+h_0r^2+\\ldots)\\)</p><p>Använd summan \\(r+r^2+\\ldots=\\frac{r}{1-r}\\).</p></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[s=1{,}80+2\\cdot1{,}80\\cdot\\frac{0{,}639}{1-0{,}639}\\approx8{,}2\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 8,2 m.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mekanisk energi vid högsta läget: \\(E=mgh\\)</p><div class=\"facit-matte\">\\[r=\\frac{E_{n+1}}{E_n}=\\frac{h_{n+1}}{h_n}=\\frac{1{,}15}{1{,}80}\\approx0{,}639\\]</div><p>63,9 % finns kvar och 36,1 % förloras vid varje studs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 63,9 %.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fem studsar: \\(h_5=h_0\\,r^5\\)</p><div class=\"facit-matte\">\\[h_5=1{,}80\\left(\\frac{1{,}15}{1{,}80}\\right)^5\\approx0{,}19\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,19 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje studshöjd passeras två gånger: \\(s=h_0+2(h_0r+h_0r^2+\\ldots)\\)</p><p>Använd summan \\(r+r^2+\\ldots=\\frac{r}{1-r}\\).</p></li><li><p class=\"facit-rubrik\">Summan av den geometriska serien</p><div class=\"facit-matte\">\\[s=1{,}80+2\\cdot1{,}80\\cdot\\frac{0{,}639}{1-0{,}639}\\approx8{,}2\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 8,2 m.</p></div></div></div>",
     "familj": "Blandat – energi och rörelsemängd",
     "formaga": [
       "modellering",
@@ -14966,7 +14966,7 @@ window.BANK = [
     "typ": "dela upp lopp i accelerationsfas och konstant fas, ur diagram, sökt tid",
     "poang": "(3/0/0)",
     "t": "<p>En löpare accelererar upp till 9 m/s och håller sedan den farten resten av loppet på 100 m.</p><span class=\"fig\"><svg height=\"176\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"0.000 18.443 430.000 121.721\" role=\"img\" aria-label=\"Löpare på en rak sträcka som är 100 m. Farten efter accelerationen är 9 m/s.\"><rect x=\"10\" y=\"92\" width=\"410\" height=\"12\" fill=\"#ECEFF3\"/><line x1=\"10\" y1=\"92\" x2=\"420\" y2=\"92\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><circle cx=\"88\" cy=\"34\" r=\"8\" fill=\"#ECEFF3\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"86\" y1=\"42\" x2=\"76\" y2=\"66\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"round\"/><polyline points=\"83,49 96,46 100,56\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"83,49 70,52 64,43\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"76,66 92,74 88,86\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"76,66 66,80 58,92\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"130\" y1=\"73\" x2=\"190\" y2=\"73\" stroke=\"#2A5D9E\" stroke-width=\"2.2\"/><polygon points=\"200,73 190,77.6 190,68.4\" fill=\"#2A5D9E\"/><text x=\"215\" y=\"77\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"14.11\" font-weight=\"600\" fill=\"#2A5D9E\">v = 9 m/s</text><line x1=\"40\" y1=\"128\" x2=\"410\" y2=\"128\" stroke=\"#9A959C\" stroke-width=\"1.3\" stroke-linecap=\"square\"/><line x1=\"40\" y1=\"123\" x2=\"40\" y2=\"133\" stroke=\"#9A959C\" stroke-width=\"1.3\" stroke-linecap=\"square\"/><line x1=\"410\" y1=\"123\" x2=\"410\" y2=\"133\" stroke=\"#9A959C\" stroke-width=\"1.3\" stroke-linecap=\"square\"/><text x=\"225\" y=\"119\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"12.88\" font-weight=\"400\" fill=\"#5C575E\">100 m</text></svg></span><p>Löparen startar från stillastående vid \\(t=0\\). Accelerationen 1,8 m/s² gäller fram till farten 9 m/s.</p><ol type=\"a\"><li>Bestäm accelerationsfasens tid.</li><li>Bestäm sträckan under accelerationsfasen.</li><li>Bestäm hela loppets tid.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_0=0\\\\&v=9\\ \\mathrm{m/s}\\\\&a=1{,}8\\ \\mathrm{m/s^2}\\end{aligned}\\]</div><p>Sökt: tiden för accelerationsfasen.</p></li><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&9=0+1{,}8\\cdot t\\\\&\\Rightarrow\\  t_1=\\frac{9}{1{,}8}=5\\ \\mathrm s\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_0=0\\\\&v=9\\ \\mathrm{m/s}\\\\&a=1{,}8\\ \\mathrm{m/s^2}\\end{aligned}\\]</div><p>Sökt: sträckan under accelerationsfasen.</p></li><li><p class=\"facit-rubrik\">Tidlösa formeln: \\(v^2=v_0^2+2as\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&9^2=0^2+2\\cdot1{,}8\\cdot s\\\\&\\Rightarrow\\  s_1=\\frac{81}{3{,}6}=22{,}5\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22,5 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationsfasen (hastighetsformeln: \\(v=v_0+at\\) och tidlösa formeln: \\(v^2=v_0^2+2as\\))</p><div class=\"facit-matte\">\\[\\begin{aligned}&t_1=\\frac{9}{1{,}8}=5\\ \\mathrm s\\\\&s_1=\\frac{9^2}{2\\cdot1{,}8}=22{,}5\\ \\mathrm m\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konstant fart: \\(s=vt\\) för resten av loppet</p><div class=\"facit-matte\">\\[\\begin{aligned}&s_2=100-22{,}5=77{,}5\\ \\mathrm m\\\\&t_2=\\frac{77{,}5}{9}\\approx8{,}61\\ \\mathrm s\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Hela tiden</p><div class=\"facit-matte\">\\[t=5+8{,}61\\approx13{,}61\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13,61 s.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_0=0\\\\&v=9\\ \\mathrm{m/s}\\\\&a=1{,}8\\ \\mathrm{m/s^2}\\end{aligned}\\]</div><p>Sökt: tiden för accelerationsfasen.</p></li><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&9=0+1{,}8\\cdot t\\\\&\\Rightarrow\\  t_1=\\frac{9}{1{,}8}=5\\ \\mathrm s\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_0=0\\\\&v=9\\ \\mathrm{m/s}\\\\&a=1{,}8\\ \\mathrm{m/s^2}\\end{aligned}\\]</div><p>Sökt: sträckan under accelerationsfasen.</p></li><li><p class=\"facit-rubrik\">Tidlösa formeln: \\(v^2=v_0^2+2as\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&9^2=0^2+2\\cdot1{,}8\\cdot s\\\\&\\Rightarrow\\  s_1=\\frac{81}{3{,}6}=22{,}5\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22,5 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\) och tidlösa formeln: \\(v^2=v_0^2+2as\\)</p><p>Börja med accelerationsfasen.</p><div class=\"facit-matte\">\\[\\begin{aligned}&t_1=\\frac{9}{1{,}8}=5\\ \\mathrm s\\\\&s_1=\\frac{9^2}{2\\cdot1{,}8}=22{,}5\\ \\mathrm m\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konstant fart: \\(s=vt\\) för resten av loppet</p><div class=\"facit-matte\">\\[\\begin{aligned}&s_2=100-22{,}5=77{,}5\\ \\mathrm m\\\\&t_2=\\frac{77{,}5}{9}\\approx8{,}61\\ \\mathrm s\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Hela tiden</p><div class=\"facit-matte\">\\[t=5+8{,}61\\approx13{,}61\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13,61 s.</p></div></div></div>",
     "familj": "Sträcka vid konstant acceleration",
     "formaga": [
       "procedur"
@@ -15041,7 +15041,7 @@ window.BANK = [
         "etikett": "c",
         "fraga": "Bestäm hela loppets tid.",
         "t": "<p>En löpare accelererar upp till 9 m/s och håller sedan den farten resten av loppet på 100 m.</p><span class=\"fig\"><svg height=\"176\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"0.000 18.443 430.000 121.721\" role=\"img\" aria-label=\"Löpare på en rak sträcka som är 100 m. Farten efter accelerationen är 9 m/s.\"><rect x=\"10\" y=\"92\" width=\"410\" height=\"12\" fill=\"#ECEFF3\"/><line x1=\"10\" y1=\"92\" x2=\"420\" y2=\"92\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><circle cx=\"88\" cy=\"34\" r=\"8\" fill=\"#ECEFF3\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"86\" y1=\"42\" x2=\"76\" y2=\"66\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"round\"/><polyline points=\"83,49 96,46 100,56\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"83,49 70,52 64,43\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"76,66 92,74 88,86\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"76,66 66,80 58,92\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"130\" y1=\"73\" x2=\"190\" y2=\"73\" stroke=\"#2A5D9E\" stroke-width=\"2.2\"/><polygon points=\"200,73 190,77.6 190,68.4\" fill=\"#2A5D9E\"/><text x=\"215\" y=\"77\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"14.11\" font-weight=\"600\" fill=\"#2A5D9E\">v = 9 m/s</text><line x1=\"40\" y1=\"128\" x2=\"410\" y2=\"128\" stroke=\"#9A959C\" stroke-width=\"1.3\" stroke-linecap=\"square\"/><line x1=\"40\" y1=\"123\" x2=\"40\" y2=\"133\" stroke=\"#9A959C\" stroke-width=\"1.3\" stroke-linecap=\"square\"/><line x1=\"410\" y1=\"123\" x2=\"410\" y2=\"133\" stroke=\"#9A959C\" stroke-width=\"1.3\" stroke-linecap=\"square\"/><text x=\"225\" y=\"119\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"12.88\" font-weight=\"400\" fill=\"#5C575E\">100 m</text></svg></span><p>Löparen startar från stillastående vid \\(t=0\\). Accelerationen 1,8 m/s² gäller fram till farten 9 m/s.</p><p>Bestäm hela loppets tid.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationsfasen (hastighetsformeln: \\(v=v_0+at\\) och tidlösa formeln: \\(v^2=v_0^2+2as\\))</p><div class=\"facit-matte\">\\[\\begin{aligned}&t_1=\\frac{9}{1{,}8}=5\\ \\mathrm s\\\\&s_1=\\frac{9^2}{2\\cdot1{,}8}=22{,}5\\ \\mathrm m\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konstant fart: \\(s=vt\\) för resten av loppet</p><div class=\"facit-matte\">\\[\\begin{aligned}&s_2=100-22{,}5=77{,}5\\ \\mathrm m\\\\&t_2=\\frac{77{,}5}{9}\\approx8{,}61\\ \\mathrm s\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Hela tiden</p><div class=\"facit-matte\">\\[t=5+8{,}61\\approx13{,}61\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13,61 s.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\) och tidlösa formeln: \\(v^2=v_0^2+2as\\)</p><p>Börja med accelerationsfasen.</p><div class=\"facit-matte\">\\[\\begin{aligned}&t_1=\\frac{9}{1{,}8}=5\\ \\mathrm s\\\\&s_1=\\frac{9^2}{2\\cdot1{,}8}=22{,}5\\ \\mathrm m\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konstant fart: \\(s=vt\\) för resten av loppet</p><div class=\"facit-matte\">\\[\\begin{aligned}&s_2=100-22{,}5=77{,}5\\ \\mathrm m\\\\&t_2=\\frac{77{,}5}{9}\\approx8{,}61\\ \\mathrm s\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Hela tiden</p><div class=\"facit-matte\">\\[t=5+8{,}61\\approx13{,}61\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13,61 s.</p></div>",
         "ledtrad": "<p>Hur långt är kvar när farten är 9 m/s? Hur lång tid tar den biten?</p>",
         "niva": "E",
         "traningsniva": 2,
@@ -15433,7 +15433,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(0/2/0)",
     "t": "<p>En sten släpps från samma höjd på jorden och på månen. Hur många gånger längre tid tar fallet på månen? Bortse från luftmotståndet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fallsträcka från vila: \\(s=\\dfrac{gt^2}{2}\\) löst för tiden</p><div class=\"facit-matte\">\\[t=\\sqrt{\\dfrac{2h}{g}}\\]</div><p>Samma höjd \\(h\\) men olika \\(g\\).</p></li><li><p class=\"facit-rubrik\">Kvoten</p><div class=\"facit-matte\">\\[\\frac{t_{\\text{måne}}}{t_{\\text{jord}}}=\\frac{\\sqrt{2h/1{,}62}}{\\sqrt{2h/9{,}82}}=\\sqrt{\\frac{9{,}82}{1{,}62}}\\approx2{,}46\\]</div><p>Höjden tar ut sig.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}46\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fallsträcka från vila: \\(s=\\dfrac{gt^2}{2}\\) löst för tiden</p><div class=\"facit-matte\">\\[t=\\sqrt{\\dfrac{2h}{g}}\\]</div><p>Samma höjd \\(h\\) men olika \\(g\\).</p></li><li><p class=\"facit-rubrik\">Kvoten mellan falltiderna</p><div class=\"facit-matte\">\\[\\frac{t_{\\text{måne}}}{t_{\\text{jord}}}=\\frac{\\sqrt{2h/1{,}62}}{\\sqrt{2h/9{,}82}}=\\sqrt{\\frac{9{,}82}{1{,}62}}\\approx2{,}46\\]</div><p>Höjden tar ut sig.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}46\\).</p></div>",
     "familj": "Fritt fall och lodrät kast",
     "formaga": [
       "begrepp",
@@ -16205,7 +16205,7 @@ window.BANK = [
     "typ": "beräkna fallsträckan efter olika tider och upptäcka kvadratberoendet, ur tabell, sökt sträcka",
     "poang": "(6/0/0)",
     "t": "<p>Ett föremål släpps och faller fritt. Bortse från luftmotståndet.</p><table class=\"data\"><tr><th>t (s)</th><th>s (m)</th></tr><tr><td>1,0</td><td>?</td></tr><tr><td>2,0</td><td>?</td></tr><tr><td>3,0</td><td>?</td></tr><tr><td>4,0</td><td>?</td></tr></table>\n<ol type=\"a\"><li>Beräkna fallsträckan vid de fyra tiderna.</li>\n<li>Hur många gånger längre faller föremålet på 2,0 s än på 1,0 s?</li>\n<li>Formulera sambandet mellan fallsträcka och tid i ord.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fallsträcka från vila: \\(s=\\dfrac{gt^2}{2}\\) med \\(\\dfrac{g}{2}=4{,}91\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&s(1)=4{,}91\\ \\mathrm m\\\\&s(2)=19{,}64\\ \\mathrm m\\\\&s(3)=44{,}19\\ \\mathrm m\\\\&s(4)=78{,}56\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,9 m, 19,6 m, 44,2 m och 78,6 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten</p><div class=\"facit-matte\">\\[\\frac{s(2)}{s(1)}=\\frac{19{,}64}{4{,}91}=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 gånger.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samband: \\(s\\propto t^2\\)</p><p>Fallsträckan är proportionell mot tidens kvadrat. Dubbel tid ger fyra gånger så lång sträcka, tre gånger så lång tid ger nio gånger så lång sträcka.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fallsträckan är proportionell mot tiden i kvadrat.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fallsträcka från vila: \\(s=\\dfrac{gt^2}{2}\\) med \\(\\dfrac{g}{2}=4{,}91\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&s(1)=4{,}91\\ \\mathrm m\\\\&s(2)=19{,}64\\ \\mathrm m\\\\&s(3)=44{,}19\\ \\mathrm m\\\\&s(4)=78{,}56\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,9 m, 19,6 m, 44,2 m och 78,6 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten mellan sträckorna</p><div class=\"facit-matte\">\\[\\frac{s(2)}{s(1)}=\\frac{19{,}64}{4{,}91}=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 gånger.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samband: \\(s\\propto t^2\\)</p><p>Fallsträckan är proportionell mot tidens kvadrat. Dubbel tid ger fyra gånger så lång sträcka, tre gånger så lång tid ger nio gånger så lång sträcka.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fallsträckan är proportionell mot tiden i kvadrat.</p></div></div></div>",
     "familj": "Fritt fall och lodrät kast",
     "formaga": [
       "begrepp",
@@ -18073,7 +18073,7 @@ window.BANK = [
     "typ": "skilja sträcka från förflyttning i v-t-diagram",
     "poang": "(0/2/0)",
     "t": "<p>En vagn kör framåt och sedan bakåt. Diagrammet visar hastigheten under 0–7 s.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"470\" height=\"270\" viewBox=\"0 0 470 270\" role=\"img\" aria-label=\"Diagram med t (s) från 0 till 7 på den vågräta axeln och v (m/s) från −2 till 7 på den lodräta. Grafen består av raka delar mellan punkterna (0; 7), (4; 7), (4; −2) och (7; −2).\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"45.00\" y1=\"45\" x2=\"45.00\" y2=\"225\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"72.14\" y1=\"45\" x2=\"72.14\" y2=\"225\" stroke=\"#E4E3E6\" stroke-width=\"1\"/><line x1=\"99.29\" y1=\"45\" x2=\"99.29\" y2=\"225\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"126.43\" y1=\"45\" x2=\"126.43\" y2=\"225\" stroke=\"#E4E3E6\" stroke-width=\"1\"/><line x1=\"153.57\" y1=\"45\" x2=\"153.57\" y2=\"225\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"180.71\" y1=\"45\" x2=\"180.71\" y2=\"225\" stroke=\"#E4E3E6\" stroke-width=\"1\"/><line x1=\"207.86\" y1=\"45\" x2=\"207.86\" y2=\"225\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"235.00\" y1=\"45\" x2=\"235.00\" y2=\"225\" stroke=\"#E4E3E6\" stroke-width=\"1\"/><line x1=\"262.14\" y1=\"45\" x2=\"262.14\" y2=\"225\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"289.29\" y1=\"45\" x2=\"289.29\" y2=\"225\" stroke=\"#E4E3E6\" stroke-width=\"1\"/><line x1=\"316.43\" y1=\"45\" x2=\"316.43\" y2=\"225\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"343.57\" y1=\"45\" x2=\"343.57\" y2=\"225\" stroke=\"#E4E3E6\" stroke-width=\"1\"/><line x1=\"370.71\" y1=\"45\" x2=\"370.71\" y2=\"225\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"397.86\" y1=\"45\" x2=\"397.86\" y2=\"225\" stroke=\"#E4E3E6\" stroke-width=\"1\"/><line x1=\"425.00\" y1=\"45\" x2=\"425.00\" y2=\"225\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"45\" y1=\"225.00\" x2=\"425\" y2=\"225.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"45\" y1=\"205.00\" x2=\"425\" y2=\"205.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"45\" y1=\"185.00\" x2=\"425\" y2=\"185.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"45\" y1=\"165.00\" x2=\"425\" y2=\"165.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"45\" y1=\"145.00\" x2=\"425\" y2=\"145.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"45\" y1=\"125.00\" x2=\"425\" y2=\"125.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"45\" y1=\"105.00\" x2=\"425\" y2=\"105.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"45\" y1=\"85.00\" x2=\"425\" y2=\"85.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"45\" y1=\"65.00\" x2=\"425\" y2=\"65.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"45\" y1=\"45.00\" x2=\"425\" y2=\"45.00\" stroke=\"#CFCDD2\" stroke-width=\"1\"/><line x1=\"45\" y1=\"185.0\" x2=\"425\" y2=\"185.0\" stroke=\"#374151\" stroke-width=\"1.6\"/><line x1=\"45.0\" y1=\"45\" x2=\"45.0\" y2=\"225\" stroke=\"#374151\" stroke-width=\"1.6\"/><polyline points=\"45.0,45.0 262.1,45.0 262.1,225.0 425.0,225.0\" fill=\"none\" stroke=\"#176b87\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"425\" y=\"258\" text-anchor=\"end\" font-size=\"13\" font-family=\"Arial\">t (s)</text><text x=\"12\" y=\"33\" font-size=\"13\" font-family=\"Arial\">v (m/s)</text><text x=\"45.00\" y=\"243\" text-anchor=\"middle\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">0</text><text x=\"99.29\" y=\"243\" text-anchor=\"middle\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">1</text><text x=\"153.57\" y=\"243\" text-anchor=\"middle\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">2</text><text x=\"207.86\" y=\"243\" text-anchor=\"middle\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">3</text><text x=\"262.14\" y=\"243\" text-anchor=\"middle\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">4</text><text x=\"316.43\" y=\"243\" text-anchor=\"middle\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">5</text><text x=\"370.71\" y=\"243\" text-anchor=\"middle\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">6</text><text x=\"425.00\" y=\"243\" text-anchor=\"middle\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">7</text><text x=\"37\" y=\"229.00\" text-anchor=\"end\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">−2</text><text x=\"37\" y=\"209.00\" text-anchor=\"end\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">−1</text><text x=\"37\" y=\"189.00\" text-anchor=\"end\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">0</text><text x=\"37\" y=\"169.00\" text-anchor=\"end\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">1</text><text x=\"37\" y=\"149.00\" text-anchor=\"end\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">2</text><text x=\"37\" y=\"129.00\" text-anchor=\"end\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">3</text><text x=\"37\" y=\"109.00\" text-anchor=\"end\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">4</text><text x=\"37\" y=\"89.00\" text-anchor=\"end\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">5</text><text x=\"37\" y=\"69.00\" text-anchor=\"end\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">6</text><text x=\"37\" y=\"49.00\" text-anchor=\"end\" font-size=\"11\" font-family=\"Arial\" fill=\"#5C575E\">7</text></svg></span><p>Hur många gånger större är den totala körsträckan än avståndet mellan start- och slutpunkten under 0–7 s? Räkna med körningen både framåt och bakåt i körsträckan.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areorna på var sin sida om \\(t\\)-axeln</p><div class=\"facit-matte\">\\[\\begin{aligned}&A_{\\text{framåt}}=7\\cdot4=28\\ \\mathrm m\\\\&A_{\\text{bakåt}}=2\\cdot3=6\\ \\mathrm m\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sträckan är summan av areornas storlek: \\(s=A_{\\text{över}}+A_{\\text{under}}\\)</p><div class=\"facit-matte\">\\[s=28+6=34\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Förflyttningen är arean med tecken: \\(\\Delta s=A_{\\text{över}}-A_{\\text{under}}\\)</p><div class=\"facit-matte\">\\[|\\Delta s|=28-6=22\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Kvoten</p><div class=\"facit-matte\">\\[\\frac{34}{22}\\approx1{,}545\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,545.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areorna på var sin sida om \\(t\\)-axeln</p><div class=\"facit-matte\">\\[\\begin{aligned}&A_{\\text{framåt}}=7\\cdot4=28\\ \\mathrm m\\\\&A_{\\text{bakåt}}=2\\cdot3=6\\ \\mathrm m\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sträckan är summan av areornas storlek: \\(s=A_{\\text{över}}+A_{\\text{under}}\\)</p><div class=\"facit-matte\">\\[s=28+6=34\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Förflyttningen är arean med tecken: \\(\\Delta s=A_{\\text{över}}-A_{\\text{under}}\\)</p><div class=\"facit-matte\">\\[|\\Delta s|=28-6=22\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Kvoten mellan sträcka och avstånd</p><div class=\"facit-matte\">\\[\\frac{34}{22}\\approx1{,}545\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,545.</p></div>",
     "familj": "Sträcka och förflyttning ur v-t-diagram",
     "formaga": [
       "begrepp",
@@ -20366,7 +20366,7 @@ window.BANK = [
     "poang": "(0/3/0)",
     "t": "<p>Diagrammet visar en radiostyrd bil som kör fram och sedan tillbaka.</p><span class=\"fig\"><svg height=\"380.68\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"0 -8 500 307\" role=\"img\" aria-label=\"Diagram med t (s) från 0 till 18 på den vågräta axeln och v (m/s) från −6 till 8 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (6; 8), (10; 8), (14; −5) och (18; −5).\"><rect x=\"54\" y=\"26\" width=\"432\" height=\"220\" fill=\"#fff\"/><line x1=\"54\" y1=\"246\" x2=\"486\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"251.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">−6</text><line x1=\"54\" y1=\"214.57142857142858\" x2=\"486\" y2=\"214.57142857142858\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"220.17\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">−4</text><line x1=\"54\" y1=\"183.14285714285714\" x2=\"486\" y2=\"183.14285714285714\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"188.74\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">−2</text><line x1=\"54\" y1=\"151.71428571428572\" x2=\"486\" y2=\"151.71428571428572\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"157.31\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">0</text><line x1=\"54\" y1=\"120.28571428571429\" x2=\"486\" y2=\"120.28571428571429\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"125.89\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">2</text><line x1=\"54\" y1=\"88.85714285714286\" x2=\"486\" y2=\"88.85714285714286\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"94.46\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">4</text><line x1=\"54\" y1=\"57.428571428571445\" x2=\"486\" y2=\"57.428571428571445\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"63.03\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">6</text><line x1=\"54\" y1=\"26\" x2=\"486\" y2=\"26\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"31.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">8</text><line x1=\"54\" y1=\"26\" x2=\"54\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"54\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">0</text><line x1=\"102\" y1=\"26\" x2=\"102\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"102\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">2</text><line x1=\"150\" y1=\"26\" x2=\"150\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"150\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">4</text><line x1=\"198\" y1=\"26\" x2=\"198\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"198\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">6</text><line x1=\"246\" y1=\"26\" x2=\"246\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"246\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">8</text><line x1=\"294\" y1=\"26\" x2=\"294\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"294\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">10</text><line x1=\"342\" y1=\"26\" x2=\"342\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"342\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">12</text><line x1=\"390\" y1=\"26\" x2=\"390\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"390\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">14</text><line x1=\"438\" y1=\"26\" x2=\"438\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"438\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">16</text><line x1=\"486\" y1=\"26\" x2=\"486\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"486\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">18</text><line x1=\"54\" y1=\"26\" x2=\"54\" y2=\"246\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><line x1=\"54\" y1=\"151.71428571428572\" x2=\"486\" y2=\"151.71428571428572\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><text x=\"16\" y=\"12\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">v (m/s)</text><text x=\"486\" y=\"291\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">t (s)</text><polyline points=\"54,151.71428571428572 198,26 294,26 390,230.28571428571428 486,230.28571428571428\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg></span><ol type=\"a\"><li>Vid vilken tidpunkt byter bilen riktning?</li><li>Hur långt kör bilen totalt under 0–18 s? Räkna med körningen både framåt och bakåt.</li><li>Hur mycket har bilens läge ändrats från starten till 18 s?</li></ol>",
     "kgInstruktion": "Framåt räknas som positiv riktning.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationen är grafens lutning: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\) under 10–14 s</p><div class=\"facit-matte\">\\[a=\\frac{-5-8}{14-10}=-3{,}25\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Vändning där grafen skär \\(t\\)-axeln: \\(v=0\\), hastighetsformeln: \\(v=v_0+at\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&0=8-3{,}25(t-10)\\\\&\\Rightarrow\\  t=10+\\frac{8}{3{,}25}\\approx12{,}46\\ \\mathrm s\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,46 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationen är grafens lutning under 10–14 s: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[a=\\frac{-5-8}{14-10}=-3{,}25\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Vändningen: \\(v=0\\) i \\(v=v_0+at\\)</p><div class=\"facit-matte\">\\[t=10+\\frac{8}{3{,}25}\\approx12{,}46\\ \\mathrm s\\]</div></li><li><p class=\"facit-rubrik\">Vändningen vid 12,46 s delar arean</p><p>Framåt: 0–12,46 s. Bakåt: 12,46–18 s.</p></li><li><p class=\"facit-rubrik\">Areornas storlek</p><div class=\"facit-matte\">\\[\\begin{aligned}A_{\\text{fram}}&=\\frac{6\\cdot8}{2}+4\\cdot8+\\frac{2{,}46\\cdot8}{2}\\\\&\\approx65{,}85\\ \\mathrm m\\end{aligned}\\]</div><div class=\"facit-matte\">\\[A_{\\text{bak}}=\\frac{1{,}54\\cdot5}{2}+4\\cdot5\\approx23{,}85\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Sträckan är summan av areornas storlek: \\(s=A_{\\text{över}}+A_{\\text{under}}\\)</p><div class=\"facit-matte\">\\[s\\approx65{,}85+23{,}85\\approx89{,}7\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 89,7 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förflyttningen är arean med tecken: \\(\\Delta s=A_{\\text{över}}-A_{\\text{under}}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}\\Delta s&=\\frac{6\\cdot8}{2}+4\\cdot8\\\\&\\quad+\\frac{8+(-5)}{2}\\cdot4-5\\cdot4\\end{aligned}\\]</div><div class=\"facit-matte\">\\[\\Delta s=24+32+6-20=+42\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42 m.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationen är grafens lutning: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\) under 10–14 s</p><div class=\"facit-matte\">\\[a=\\frac{-5-8}{14-10}=-3{,}25\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\) med \\(v=0\\)</p><p>Bilen vänder där grafen skär \\(t\\)-axeln.</p><div class=\"facit-matte\">\\[\\begin{aligned}&0=8-3{,}25(t-10)\\\\&\\Rightarrow\\  t=10+\\frac{8}{3{,}25}\\approx12{,}46\\ \\mathrm s\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,46 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationen är grafens lutning under 10–14 s: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[a=\\frac{-5-8}{14-10}=-3{,}25\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Vändningen: \\(v=0\\) i \\(v=v_0+at\\)</p><div class=\"facit-matte\">\\[t=10+\\frac{8}{3{,}25}\\approx12{,}46\\ \\mathrm s\\]</div></li><li><p class=\"facit-rubrik\">Vändningen vid 12,46 s delar arean</p><p>Framåt: 0–12,46 s. Bakåt: 12,46–18 s.</p></li><li><p class=\"facit-rubrik\">Areornas storlek</p><div class=\"facit-matte\">\\[\\begin{aligned}A_{\\text{fram}}&=\\frac{6\\cdot8}{2}+4\\cdot8+\\frac{2{,}46\\cdot8}{2}\\\\&\\approx65{,}85\\ \\mathrm m\\end{aligned}\\]</div><div class=\"facit-matte\">\\[A_{\\text{bak}}=\\frac{1{,}54\\cdot5}{2}+4\\cdot5\\approx23{,}85\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Sträckan är summan av areornas storlek: \\(s=A_{\\text{över}}+A_{\\text{under}}\\)</p><div class=\"facit-matte\">\\[s\\approx65{,}85+23{,}85\\approx89{,}7\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 89,7 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förflyttningen är arean med tecken: \\(\\Delta s=A_{\\text{över}}-A_{\\text{under}}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}\\Delta s&=\\frac{6\\cdot8}{2}+4\\cdot8\\\\&\\quad+\\frac{8+(-5)}{2}\\cdot4-5\\cdot4\\end{aligned}\\]</div><div class=\"facit-matte\">\\[\\Delta s=24+32+6-20=+42\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42 m.</p></div></div></div>",
     "familj": "Sträcka och förflyttning ur v-t-diagram",
     "formaga": [
       "begrepp",
@@ -20421,7 +20421,7 @@ window.BANK = [
         "fraga": "Vid vilken tidpunkt byter bilen riktning?",
         "t": "<p>Diagrammet visar en radiostyrd bil som kör fram och sedan tillbaka.</p><span class=\"fig\"><svg height=\"380.68\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"0 -8 500 307\" role=\"img\" aria-label=\"Diagram med t (s) från 0 till 18 på den vågräta axeln och v (m/s) från −6 till 8 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (6; 8), (10; 8), (14; −5) och (18; −5).\"><rect x=\"54\" y=\"26\" width=\"432\" height=\"220\" fill=\"#fff\"/><line x1=\"54\" y1=\"246\" x2=\"486\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"251.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">−6</text><line x1=\"54\" y1=\"214.57142857142858\" x2=\"486\" y2=\"214.57142857142858\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"220.17\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">−4</text><line x1=\"54\" y1=\"183.14285714285714\" x2=\"486\" y2=\"183.14285714285714\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"188.74\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">−2</text><line x1=\"54\" y1=\"151.71428571428572\" x2=\"486\" y2=\"151.71428571428572\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"157.31\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">0</text><line x1=\"54\" y1=\"120.28571428571429\" x2=\"486\" y2=\"120.28571428571429\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"125.89\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">2</text><line x1=\"54\" y1=\"88.85714285714286\" x2=\"486\" y2=\"88.85714285714286\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"94.46\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">4</text><line x1=\"54\" y1=\"57.428571428571445\" x2=\"486\" y2=\"57.428571428571445\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"63.03\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">6</text><line x1=\"54\" y1=\"26\" x2=\"486\" y2=\"26\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"31.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">8</text><line x1=\"54\" y1=\"26\" x2=\"54\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"54\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">0</text><line x1=\"102\" y1=\"26\" x2=\"102\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"102\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">2</text><line x1=\"150\" y1=\"26\" x2=\"150\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"150\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">4</text><line x1=\"198\" y1=\"26\" x2=\"198\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"198\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">6</text><line x1=\"246\" y1=\"26\" x2=\"246\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"246\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">8</text><line x1=\"294\" y1=\"26\" x2=\"294\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"294\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">10</text><line x1=\"342\" y1=\"26\" x2=\"342\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"342\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">12</text><line x1=\"390\" y1=\"26\" x2=\"390\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"390\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">14</text><line x1=\"438\" y1=\"26\" x2=\"438\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"438\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">16</text><line x1=\"486\" y1=\"26\" x2=\"486\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"486\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">18</text><line x1=\"54\" y1=\"26\" x2=\"54\" y2=\"246\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><line x1=\"54\" y1=\"151.71428571428572\" x2=\"486\" y2=\"151.71428571428572\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><text x=\"16\" y=\"12\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">v (m/s)</text><text x=\"486\" y=\"291\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">t (s)</text><polyline points=\"54,151.71428571428572 198,26 294,26 390,230.28571428571428 486,230.28571428571428\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg></span><p>Vid vilken tidpunkt byter bilen riktning?</p>",
         "kgInstruktion": "Framåt räknas som positiv riktning.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationen är grafens lutning: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\) under 10–14 s</p><div class=\"facit-matte\">\\[a=\\frac{-5-8}{14-10}=-3{,}25\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Vändning där grafen skär \\(t\\)-axeln: \\(v=0\\), hastighetsformeln: \\(v=v_0+at\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&0=8-3{,}25(t-10)\\\\&\\Rightarrow\\  t=10+\\frac{8}{3{,}25}\\approx12{,}46\\ \\mathrm s\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,46 s.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationen är grafens lutning: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\) under 10–14 s</p><div class=\"facit-matte\">\\[a=\\frac{-5-8}{14-10}=-3{,}25\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\) med \\(v=0\\)</p><p>Bilen vänder där grafen skär \\(t\\)-axeln.</p><div class=\"facit-matte\">\\[\\begin{aligned}&0=8-3{,}25(t-10)\\\\&\\Rightarrow\\  t=10+\\frac{8}{3{,}25}\\approx12{,}46\\ \\mathrm s\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,46 s.</p></div>",
         "ledtrad": "<p>Vad är hastigheten just när bilen byter riktning?</p>",
         "niva": "C",
         "traningsniva": 3,
@@ -20566,7 +20566,7 @@ window.BANK = [
     "typ": "jämföra sträckor vid olika acceleration till samma slutfart, ur diagram, sökt sträcka",
     "poang": "(2/1/0)",
     "t": "<p>Diagrammet visar två fordon som startar från stillastående och når samma slutfart.</p><span class=\"fig bred\"><svg height=\"380.68\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"0 -8 500 307\" role=\"img\" aria-label=\"Diagram med t (s) från 0 till 9 på den vågräta axeln och v (m/s) från 0 till 12 på den lodräta. Graf A är en rät linje från (0; 0) till (6; 12). Graf B är en rät linje från (0; 0) till (8; 12).\"><rect x=\"54\" y=\"26\" width=\"432\" height=\"220\" fill=\"#fff\"/><line x1=\"54\" y1=\"246\" x2=\"486\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"251.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">0</text><line x1=\"54\" y1=\"209.33333333333334\" x2=\"486\" y2=\"209.33333333333334\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"214.93\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">2</text><line x1=\"54\" y1=\"172.66666666666669\" x2=\"486\" y2=\"172.66666666666669\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"178.27\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">4</text><line x1=\"54\" y1=\"136\" x2=\"486\" y2=\"136\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"141.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">6</text><line x1=\"54\" y1=\"99.33333333333334\" x2=\"486\" y2=\"99.33333333333334\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"104.93\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">8</text><line x1=\"54\" y1=\"62.66666666666666\" x2=\"486\" y2=\"62.66666666666666\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"68.27\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">10</text><line x1=\"54\" y1=\"26\" x2=\"486\" y2=\"26\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"46\" y=\"31.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">12</text><line x1=\"54\" y1=\"26\" x2=\"54\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"54\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">0</text><line x1=\"102\" y1=\"26\" x2=\"102\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"102\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">1</text><line x1=\"150\" y1=\"26\" x2=\"150\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"150\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">2</text><line x1=\"198\" y1=\"26\" x2=\"198\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"198\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">3</text><line x1=\"246\" y1=\"26\" x2=\"246\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"246\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">4</text><line x1=\"294\" y1=\"26\" x2=\"294\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"294\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">5</text><line x1=\"342\" y1=\"26\" x2=\"342\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"342\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">6</text><line x1=\"390\" y1=\"26\" x2=\"390\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"390\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">7</text><line x1=\"438\" y1=\"26\" x2=\"438\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"438\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">8</text><line x1=\"486\" y1=\"26\" x2=\"486\" y2=\"246\" stroke=\"#A29EA8\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"486\" y=\"267\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"400\" fill=\"#5C575E\">9</text><line x1=\"54\" y1=\"26\" x2=\"54\" y2=\"246\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><line x1=\"54\" y1=\"246\" x2=\"486\" y2=\"246\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><text x=\"16\" y=\"12\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">v (m/s)</text><text x=\"486\" y=\"291\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">t (s)</text><polyline points=\"54,246 342,26\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><text x=\"337\" y=\"17\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"14.38\" font-weight=\"600\" fill=\"#B43123\">A</text><polyline points=\"54,246 438,26\" fill=\"none\" stroke=\"#2A5D9E\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><text x=\"433\" y=\"17\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"14.38\" font-weight=\"600\" fill=\"#2A5D9E\">B</text></svg></span>\n<ol type=\"a\"><li>Bestäm accelerationen för vardera fordonet.</li><li>Vilket fordon färdas längst innan slutfarten nås?</li>\n<li>Hur stor är skillnaden i sträcka?</li></ol><p>Jämför varje fordons sträcka fram till dess egen första tidpunkt vid slutfarten, alltså olika långa tidsintervall.</p><p>Förklara också varför fordonet med lägre acceleration kan färdas längst under dessa tidsintervall.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationen är grafens lutning: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&a_A=\\frac{12}{6}=2{,}0\\ \\mathrm{m/s^2}\\\\&a_B=\\frac{12}{8}=1{,}5\\ \\mathrm{m/s^2}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A: 2,0 m/s². B: 1,5 m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan är arean under v-t-grafen: triangel \\(\\dfrac{bh}{2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&s_A=\\frac{6\\cdot12}{2}=36\\ \\mathrm m\\\\&s_B=\\frac{8\\cdot12}{2}=48\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B färdas längst.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[\\Delta s=48-36=12\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Sträcka med medelhastighet: \\(s=\\dfrac{v_0+v}{2}\\cdot t\\)</p><p>Båda har medelfarten 6 m/s. B behöver längre tid för att nå 12 m/s och hinner därför längre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 m.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Accelerationen är grafens lutning: \\(a=\\dfrac{\\Delta v}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&a_A=\\frac{12}{6}=2{,}0\\ \\mathrm{m/s^2}\\\\&a_B=\\frac{12}{8}=1{,}5\\ \\mathrm{m/s^2}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A: 2,0 m/s². B: 1,5 m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan är arean under v-t-grafen: triangel \\(\\dfrac{bh}{2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&s_A=\\frac{6\\cdot12}{2}=36\\ \\mathrm m\\\\&s_B=\\frac{8\\cdot12}{2}=48\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B färdas längst.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden i sträcka</p><div class=\"facit-matte\">\\[\\Delta s=48-36=12\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Sträcka med medelhastighet: \\(s=\\dfrac{v_0+v}{2}\\cdot t\\)</p><p>Båda har medelfarten 6 m/s. B behöver längre tid för att nå 12 m/s och hinner därför längre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 m.</p></div></div></div>",
     "familj": "Sträcka och förflyttning ur v-t-diagram",
     "formaga": [
       "begrepp",
@@ -20946,7 +20946,7 @@ window.BANK = [
     "niva": "A",
     "poang": "(0/1/4)",
     "t": "<p>Två bollar kastas rakt upp från samma punkt vid marken, båda med begynnelsefarten \\(v_0\\gt0\\). Den andra kastas \\(\\tau\\) sekunder efter den första, där \\(\\tau\\gt0\\). Bortse från luftmotståndet och låt \\(g\\gt0\\) beteckna tyngdaccelerationen.</p><ol type=\"a\"><li>Ta fram mötestiden \\(T\\), räknad från det första kastet.</li><li>Bestäm villkoret på \\(\\tau\\) för att bollarna ska mötas ovanför marken medan båda är i luften.</li><li>Visa att bollarna då har lika stor fart men motsatta riktningar vid mötet.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckformeln för höjden: \\(h=h_0+v_0t+\\dfrac{at^2}{2}\\) för båda</p><div class=\"facit-matte\">\\[\\begin{aligned}&h_1=v_0T-\\frac{gT^2}{2}\\\\&h_2=v_0(T-\\tau)-\\frac{g(T-\\tau)^2}{2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt höjderna lika</p><p>\\(T^2\\)-termerna tar ut varandra:</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_0\\tau-gT\\tau+\\frac{g\\tau^2}{2}=0\\\\&\\Rightarrow\\  T=\\frac{v_0}{g}+\\frac{\\tau}{2}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T=\\dfrac{v_0}{g}+\\dfrac{\\tau}{2}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flygtid: \\(t=\\dfrac{2v_0}{g}\\) (hastighetsformeln, upp och ned)</p><p>Mötet ska ske medan båda är i luften: \\(\\tau\\lt T\\lt \\dfrac{2v_0}{g}\\).</p></li><li><p class=\"facit-rubrik\">Villkor</p><div class=\"facit-matte\">\\[0<\\tau<\\frac{2v_0}{g}\\]</div><p>Vid \\(\\tau=\\dfrac{2v_0}{g}\\) möts bollarna precis vid marken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0<\\tau<\\dfrac{2v_0}{g}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_1=v_0-gT=-\\frac{g\\tau}{2}\\\\&v_2=v_0-g(T-\\tau)=+\\frac{g\\tau}{2}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lika stor fart, \\(\\dfrac{g\\tau}{2}\\), men den första bollen faller och den andra stiger.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckformeln för höjden: \\(h=h_0+v_0t+\\dfrac{at^2}{2}\\) för båda</p><div class=\"facit-matte\">\\[\\begin{aligned}&h_1=v_0T-\\frac{gT^2}{2}\\\\&h_2=v_0(T-\\tau)-\\frac{g(T-\\tau)^2}{2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt höjderna lika</p><p>\\(T^2\\)-termerna tar ut varandra:</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_0\\tau-gT\\tau+\\frac{g\\tau^2}{2}=0\\\\&\\Rightarrow\\  T=\\frac{v_0}{g}+\\frac{\\tau}{2}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T=\\dfrac{v_0}{g}+\\dfrac{\\tau}{2}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flygtid: \\(t=\\dfrac{2v_0}{g}\\) (hastighetsformeln, upp och ned)</p><p>Mötet ska ske medan båda är i luften: \\(\\tau\\lt T\\lt \\dfrac{2v_0}{g}\\).</p></li><li><p class=\"facit-rubrik\">Den andra bollen måste kastas innan den första har landat</p><div class=\"facit-matte\">\\[0<\\tau<\\frac{2v_0}{g}\\]</div><p>Vid \\(\\tau=\\dfrac{2v_0}{g}\\) möts bollarna precis vid marken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0<\\tau<\\dfrac{2v_0}{g}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_1=v_0-gT=-\\frac{g\\tau}{2}\\\\&v_2=v_0-g(T-\\tau)=+\\frac{g\\tau}{2}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lika stor fart, \\(\\dfrac{g\\tau}{2}\\), men den första bollen faller och den andra stiger.</p></div></div></div>",
     "familj": "Fritt fall och lodrät kast",
     "formaga": [
       "modellering",
@@ -21211,7 +21211,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(3/0/0)",
     "t": "<p>En bil startar från stillastående och har konstant acceleration 2,2 m/s² tills den når 24 m/s. Därefter fortsätter bilen med samma fart.</p><ol type=\"a\"><li>Bestäm tiden fram till 24 m/s.</li><li>Bestäm sträckan fram till 24 m/s.</li><li>Bestäm tiden för att färdas totalt 230 m från starten.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_0=0\\\\&v=24\\ \\mathrm{m/s}\\\\&a=2{,}2\\ \\mathrm{m/s^2}\\end{aligned}\\]</div><p>Sökt: tiden till 24 m/s.</p></li><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&24=0+2{,}2t\\\\&\\Rightarrow\\  t_1=\\frac{24}{2{,}2}\\approx10{,}91\\ \\mathrm s\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10,91 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_0=0\\\\&v=24\\ \\mathrm{m/s}\\\\&a=2{,}2\\ \\mathrm{m/s^2}\\end{aligned}\\]</div><p>Sökt: sträckan till 24 m/s.</p></li><li><p class=\"facit-rubrik\">Tidlösa formeln: \\(v^2=v_0^2+2as\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&24^2=0+2\\cdot2{,}2\\cdot s\\\\&\\Rightarrow\\  s_1=\\frac{576}{4{,}4}\\approx130{,}91\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 131 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fartökningen (Hastighetsformeln: \\(v=v_0+at\\) och tidlösa formeln: \\(v^2=v_0^2+2as\\))</p><div class=\"facit-matte\">\\[\\begin{aligned}&t_1=\\frac{24}{2{,}2}\\approx10{,}909\\ \\mathrm s\\\\&s_1=\\frac{24^2}{4{,}4}\\approx130{,}909\\ \\mathrm m\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konstant fart: \\(s=vt\\) för resten</p><div class=\"facit-matte\">\\[\\begin{aligned}&s_2=230-130{,}909=99{,}091\\ \\mathrm m\\\\&t_2=\\frac{99{,}091}{24}\\approx4{,}129\\ \\mathrm s\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Hela tiden</p><div class=\"facit-matte\">\\[t=10{,}909+4{,}129\\approx15{,}04\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15,04 s.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_0=0\\\\&v=24\\ \\mathrm{m/s}\\\\&a=2{,}2\\ \\mathrm{m/s^2}\\end{aligned}\\]</div><p>Sökt: tiden till 24 m/s.</p></li><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&24=0+2{,}2t\\\\&\\Rightarrow\\  t_1=\\frac{24}{2{,}2}\\approx10{,}91\\ \\mathrm s\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10,91 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_0=0\\\\&v=24\\ \\mathrm{m/s}\\\\&a=2{,}2\\ \\mathrm{m/s^2}\\end{aligned}\\]</div><p>Sökt: sträckan till 24 m/s.</p></li><li><p class=\"facit-rubrik\">Tidlösa formeln: \\(v^2=v_0^2+2as\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&24^2=0+2\\cdot2{,}2\\cdot s\\\\&\\Rightarrow\\  s_1=\\frac{576}{4{,}4}\\approx130{,}91\\ \\mathrm m\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 131 m.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\) och tidlösa formeln: \\(v^2=v_0^2+2as\\)</p><p>Börja med fartökningen.</p><div class=\"facit-matte\">\\[\\begin{aligned}&t_1=\\frac{24}{2{,}2}\\approx10{,}909\\ \\mathrm s\\\\&s_1=\\frac{24^2}{4{,}4}\\approx130{,}909\\ \\mathrm m\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konstant fart: \\(s=vt\\) för resten</p><div class=\"facit-matte\">\\[\\begin{aligned}&s_2=230-130{,}909=99{,}091\\ \\mathrm m\\\\&t_2=\\frac{99{,}091}{24}\\approx4{,}129\\ \\mathrm s\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Hela tiden</p><div class=\"facit-matte\">\\[t=10{,}909+4{,}129\\approx15{,}04\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15,04 s.</p></div></div></div>",
     "familj": "Sträcka vid konstant acceleration",
     "formaga": [
       "procedur"
@@ -21286,7 +21286,7 @@ window.BANK = [
         "etikett": "c",
         "fraga": "Bestäm tiden för att färdas totalt 230 m från starten.",
         "t": "<p>En bil startar från stillastående och har konstant acceleration 2,2 m/s² tills den når 24 m/s. Därefter fortsätter bilen med samma fart.</p><p>Bestäm tiden för att färdas totalt 230 m från starten.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fartökningen (Hastighetsformeln: \\(v=v_0+at\\) och tidlösa formeln: \\(v^2=v_0^2+2as\\))</p><div class=\"facit-matte\">\\[\\begin{aligned}&t_1=\\frac{24}{2{,}2}\\approx10{,}909\\ \\mathrm s\\\\&s_1=\\frac{24^2}{4{,}4}\\approx130{,}909\\ \\mathrm m\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konstant fart: \\(s=vt\\) för resten</p><div class=\"facit-matte\">\\[\\begin{aligned}&s_2=230-130{,}909=99{,}091\\ \\mathrm m\\\\&t_2=\\frac{99{,}091}{24}\\approx4{,}129\\ \\mathrm s\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Hela tiden</p><div class=\"facit-matte\">\\[t=10{,}909+4{,}129\\approx15{,}04\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15,04 s.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\) och tidlösa formeln: \\(v^2=v_0^2+2as\\)</p><p>Börja med fartökningen.</p><div class=\"facit-matte\">\\[\\begin{aligned}&t_1=\\frac{24}{2{,}2}\\approx10{,}909\\ \\mathrm s\\\\&s_1=\\frac{24^2}{4{,}4}\\approx130{,}909\\ \\mathrm m\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konstant fart: \\(s=vt\\) för resten</p><div class=\"facit-matte\">\\[\\begin{aligned}&s_2=230-130{,}909=99{,}091\\ \\mathrm m\\\\&t_2=\\frac{99{,}091}{24}\\approx4{,}129\\ \\mathrm s\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Hela tiden</p><div class=\"facit-matte\">\\[t=10{,}909+4{,}129\\approx15{,}04\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15,04 s.</p></div>",
         "ledtrad": "<p>Hur långt har bilen kommit när accelerationen tar slut? Hur stor del av de 230 metrarna är kvar då?</p>",
         "niva": "E",
         "traningsniva": 2,
@@ -21458,7 +21458,7 @@ window.BANK = [
     "typ": "bestämma reaktionstid ur en fallsträcka, ur text, sökt tid",
     "poang": "(2/2/0)",
     "t": "<p>Reaktionstiden går att mäta med en linjal. En kamrat håller linjalen vertikalt mellan dina fingrar och släpper den utan förvarning, och du griper den så fort du kan.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 270\" width=\"360\" height=\"270\" role=\"img\" aria-label=\"En linjal hålls vertikalt mellan tummen och pekfingret och släpps. Linjalen faller 18 cm innan den fångas.\" style=\"max-width:100%;height:auto\"><title>En linjal hålls vertikalt mellan tummen och pekfingret och släpps. Linjalen faller 18 cm innan den fångas.</title><rect width=\"360\" height=\"270\" fill=\"#fff\"/><rect x=\"150.0\" y=\"20.0\" width=\"40.0\" height=\"230.0\" rx=\"2\" fill=\"#f2dcb3\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"150.0\" y1=\"30.0\" x2=\"164.0\" y2=\"30.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><text x=\"186.0\" y=\"34.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\">0</text><line x1=\"150.0\" y1=\"44.0\" x2=\"158.0\" y2=\"44.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><line x1=\"150.0\" y1=\"58.0\" x2=\"158.0\" y2=\"58.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><line x1=\"150.0\" y1=\"72.0\" x2=\"158.0\" y2=\"72.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><line x1=\"150.0\" y1=\"86.0\" x2=\"158.0\" y2=\"86.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><line x1=\"150.0\" y1=\"100.0\" x2=\"164.0\" y2=\"100.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><text x=\"186.0\" y=\"104.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\">10</text><line x1=\"150.0\" y1=\"114.0\" x2=\"158.0\" y2=\"114.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><line x1=\"150.0\" y1=\"128.0\" x2=\"158.0\" y2=\"128.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><line x1=\"150.0\" y1=\"142.0\" x2=\"158.0\" y2=\"142.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><line x1=\"150.0\" y1=\"156.0\" x2=\"158.0\" y2=\"156.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><line x1=\"150.0\" y1=\"170.0\" x2=\"164.0\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><text x=\"186.0\" y=\"174.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\">20</text><line x1=\"150.0\" y1=\"184.0\" x2=\"158.0\" y2=\"184.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><line x1=\"150.0\" y1=\"198.0\" x2=\"158.0\" y2=\"198.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><line x1=\"150.0\" y1=\"212.0\" x2=\"158.0\" y2=\"212.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><line x1=\"150.0\" y1=\"226.0\" x2=\"158.0\" y2=\"226.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><line x1=\"150.0\" y1=\"240.0\" x2=\"164.0\" y2=\"240.0\" stroke=\"#203746\" stroke-width=\"1.2\"/><text x=\"186.0\" y=\"244.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\">30</text><path d=\"M120,52 C112,48 104,52 106,60 L146,64 L146,54 Z\" fill=\"#f0c9a8\" stroke=\"#203746\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M220,52 C228,48 236,52 234,60 L194,64 L194,54 Z\" fill=\"#f0c9a8\" stroke=\"#203746\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><text x=\"244.0\" y=\"46.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" font-weight=\"bold\">fingrarna</text><line x1=\"310.0\" y1=\"70.0\" x2=\"310.0\" y2=\"185.0\" stroke=\"#0b6fa4\" stroke-width=\"3\"/><polygon points=\"310.0,196.0 305.1,185.0 314.9,185.0\" fill=\"#0b6fa4\"/><text x=\"300.0\" y=\"128.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" font-weight=\"bold\">faller</text><text x=\"300.0\" y=\"144.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" font-weight=\"bold\">18 cm</text><text x=\"170.0\" y=\"266.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">reaktionstid ?</text></svg></span>\n<ol type=\"a\"><li>Linjalen faller 18 cm innan du griper den. Vilken reaktionstid har du?</li>\n<li>En annan person griper först efter 25 cm. Hur mycket längre är den reaktionstiden?</li>\n<li>På en linjal med tidsskala i stället för centimeterskala ligger markeringarna för 0,10 s, 0,20 s och 0,30 s inte lika långt från varandra. Förklara varför.</li></ol><p>Bortse från luftmotståndet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_0=0\\\\&a=g=9{,}82\\ \\mathrm{m/s^2}\\\\&s=18\\ \\mathrm{cm}=0{,}18\\ \\mathrm m\\end{aligned}\\]</div><p>Linjalen faller fritt från vila. Sökt: tiden.</p></li><li><p class=\"facit-rubrik\">Sträckformeln från vila: \\(s=\\dfrac{gt^2}{2}\\)</p><div class=\"facit-matte\">\\[t=\\sqrt{\\frac{2s}{g}}=\\sqrt{\\frac{2\\cdot0{,}18}{9{,}82}}\\approx0{,}191\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 0,191 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckformeln från vila: \\(s=\\dfrac{gt^2}{2}\\)</p><div class=\"facit-matte\">\\[t_2=\\sqrt{\\frac{2\\cdot0{,}25}{9{,}82}}\\approx0{,}2256\\ \\mathrm s\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[\\Delta t=0{,}2256-0{,}1915\\approx0{,}034\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 0,034 s längre.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckformeln från vila: \\(s=\\dfrac{gt^2}{2}=4{,}91t^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&s(0{,}10)\\approx4{,}9\\ \\mathrm{cm}\\\\&s(0{,}20)\\approx19{,}6\\ \\mathrm{cm}\\\\&s(0{,}30)\\approx44{,}2\\ \\mathrm{cm}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Sträckan växer med tidens kvadrat, eftersom linjalen faller allt snabbare. Markeringarna hamnar därför allt glesare längre ned.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Linjalen accelererar, så sträckan för varje ny tiondels sekund blir längre.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&v_0=0\\\\&a=g=9{,}82\\ \\mathrm{m/s^2}\\\\&s=18\\ \\mathrm{cm}=0{,}18\\ \\mathrm m\\end{aligned}\\]</div><p>Linjalen faller fritt från vila. Sökt: tiden.</p></li><li><p class=\"facit-rubrik\">Sträckformeln från vila: \\(s=\\dfrac{gt^2}{2}\\)</p><div class=\"facit-matte\">\\[t=\\sqrt{\\frac{2s}{g}}=\\sqrt{\\frac{2\\cdot0{,}18}{9{,}82}}\\approx0{,}191\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 0,191 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckformeln från vila: \\(s=\\dfrac{gt^2}{2}\\)</p><div class=\"facit-matte\">\\[t_2=\\sqrt{\\frac{2\\cdot0{,}25}{9{,}82}}\\approx0{,}2256\\ \\mathrm s\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i reaktionstid</p><div class=\"facit-matte\">\\[\\Delta t=0{,}2256-0{,}1915\\approx0{,}034\\ \\mathrm s\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 0,034 s längre.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckformeln från vila: \\(s=\\dfrac{gt^2}{2}=4{,}91t^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&s(0{,}10)\\approx4{,}9\\ \\mathrm{cm}\\\\&s(0{,}20)\\approx19{,}6\\ \\mathrm{cm}\\\\&s(0{,}30)\\approx44{,}2\\ \\mathrm{cm}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Sträckan växer med tidens kvadrat, eftersom linjalen faller allt snabbare. Markeringarna hamnar därför allt glesare längre ned.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Linjalen accelererar, så sträckan för varje ny tiondels sekund blir längre.</p></div></div></div>",
     "familj": "Reaktions- och bromssträcka",
     "formaga": [
       "modellering",
@@ -25293,7 +25293,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(3/0/0)",
     "t": "<p>En låda med massan 5,0 kg ligger stilla på ett plan som lutar 15°.</p><span class=\"fig\"><svg height=\"176\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"45.257 87.395 350.743 99.341\" role=\"img\" aria-label=\"Låda med massan 5,0 kg på ett plan som lutar 15°.\"><polygon points=\"60,180 380,180 380,94.2563\" fill=\"#E8DCC6\" stroke=\"#2B2527\" stroke-width=\"2\"/><g transform=\"translate(204,141.415) rotate(-15)\"><rect x=\"-30\" y=\"-32\" width=\"60\" height=\"32\" rx=\"3\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"0\" y=\"-12\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"11\" font-weight=\"600\" fill=\"#2B2527\">5,0 kg</text></g><path d=\"M 106 180 A 46 46 0 0 0 104.433 168.094\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2\"/><text x=\"125.435\" y=\"176.168\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"12.5\" font-weight=\"600\" fill=\"#B43123\">15°</text></svg></span><ol type=\"a\"><li>Bestäm tyngdkraftens storlek.</li><li>Bestäm normalkraften.</li><li>Bestäm friktionskraftens storlek.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdkraft: \\(F_g=mg\\)</p><div class=\"facit-matte\">\\[F_g=5{,}0\\cdot9{,}82=49{,}1\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 49,1 N.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalkraft på planet: \\(N=mg\\cos\\alpha\\)</p><div class=\"facit-matte\">\\[N=5{,}0\\cdot9{,}82\\cos15^\\circ\\approx47{,}4\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 47,4 N.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vila längs planet: friktionen tar ut \\(mg\\sin\\alpha\\): \\(f=mg\\sin\\alpha\\)</p><div class=\"facit-matte\">\\[f=5{,}0\\cdot9{,}82\\sin15^\\circ\\approx12{,}7\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,7 N.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdkraft: \\(F_g=mg\\)</p><div class=\"facit-matte\">\\[F_g=5{,}0\\cdot9{,}82=49{,}1\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 49,1 N.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalkraft på planet: \\(N=mg\\cos\\alpha\\)</p><div class=\"facit-matte\">\\[N=5{,}0\\cdot9{,}82\\cos15^\\circ\\approx47{,}4\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 47,4 N.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vila längs planet: \\(f=mg\\sin\\alpha\\)</p><p>Friktionen är lika stor som tyngdkraftens komposant längs planet.</p><div class=\"facit-matte\">\\[f=5{,}0\\cdot9{,}82\\sin15^\\circ\\approx12{,}7\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,7 N.</p></div></div></div>",
     "familj": "Vilofriktion och friktionsgräns på lutande plan",
     "formaga": [
       "modellering",
@@ -25363,7 +25363,7 @@ window.BANK = [
         "etikett": "c",
         "fraga": "Bestäm friktionskraftens storlek.",
         "t": "<p>En låda med massan 5,0 kg ligger stilla på ett plan som lutar 15°.</p><span class=\"fig\"><svg height=\"176\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"45.257 87.395 350.743 99.341\" role=\"img\" aria-label=\"Låda med massan 5,0 kg på ett plan som lutar 15°.\"><polygon points=\"60,180 380,180 380,94.2563\" fill=\"#E8DCC6\" stroke=\"#2B2527\" stroke-width=\"2\"/><g transform=\"translate(204,141.415) rotate(-15)\"><rect x=\"-30\" y=\"-32\" width=\"60\" height=\"32\" rx=\"3\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"0\" y=\"-12\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"11\" font-weight=\"600\" fill=\"#2B2527\">5,0 kg</text></g><path d=\"M 106 180 A 46 46 0 0 0 104.433 168.094\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2\"/><text x=\"125.435\" y=\"176.168\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"12.5\" font-weight=\"600\" fill=\"#B43123\">15°</text></svg></span><p>Bestäm friktionskraftens storlek.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vila längs planet: friktionen tar ut \\(mg\\sin\\alpha\\): \\(f=mg\\sin\\alpha\\)</p><div class=\"facit-matte\">\\[f=5{,}0\\cdot9{,}82\\sin15^\\circ\\approx12{,}7\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,7 N.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vila längs planet: \\(f=mg\\sin\\alpha\\)</p><p>Friktionen är lika stor som tyngdkraftens komposant längs planet.</p><div class=\"facit-matte\">\\[f=5{,}0\\cdot9{,}82\\sin15^\\circ\\approx12{,}7\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,7 N.</p></div>",
         "ledtrad": "<p>Behöver du maximal friktion, eller den friktion som håller just denna låda stilla?</p>",
         "niva": "E",
         "traningsniva": 2,
@@ -25970,7 +25970,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(3/0/0)",
     "t": "<p>En drönare har massan 0,900 kg och fyra rotorer som ger lika stor kraft rakt uppåt. Bortse från luftmotstånd.</p><ol type=\"a\"><li>Bestäm kraften per rotor vid svävning.</li><li>Bestäm kraften per rotor när accelerationen är 1,5 m/s² uppåt.</li><li>Bestäm kraften per rotor vid konstant stigfart.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons första lag: svävning ger \\(F_{\\text{res}}=0\\): \\(4F=mg\\)</p><div class=\"facit-matte\">\\[F=\\frac{0{,}900\\cdot9{,}82}{4}\\approx2{,}21\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,21 N.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[4F-mg=ma\\]</div><div class=\"facit-matte\">\\[F=\\frac{0{,}900(9{,}82+1{,}5)}{4}\\approx2{,}55\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,55 N.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons första lag: konstant hastighet ger \\(F_{\\text{res}}=0\\)</p><div class=\"facit-matte\">\\[4F=mg\\]</div><div class=\"facit-matte\">\\[F=\\frac{0{,}900\\cdot9{,}82}{4}\\approx2{,}21\\ \\mathrm N\\]</div><p>Konstant stigfart kräver samma kraft som svävning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,21 N.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons första lag: svävning ger \\(F_{\\text{res}}=0\\)</p><p>Kraften från de fyra rotorerna bär upp tyngden: \\(4F=mg\\).</p><div class=\"facit-matte\">\\[F=\\frac{0{,}900\\cdot9{,}82}{4}\\approx2{,}21\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,21 N.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[4F-mg=ma\\]</div><div class=\"facit-matte\">\\[F=\\frac{0{,}900(9{,}82+1{,}5)}{4}\\approx2{,}55\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,55 N.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons första lag: konstant hastighet ger \\(F_{\\text{res}}=0\\)</p><div class=\"facit-matte\">\\[4F=mg\\]</div><div class=\"facit-matte\">\\[F=\\frac{0{,}900\\cdot9{,}82}{4}\\approx2{,}21\\ \\mathrm N\\]</div><p>Konstant stigfart kräver samma kraft som svävning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,21 N.</p></div></div></div>",
     "familj": "F = ma",
     "formaga": [
       "begrepp",
@@ -26018,7 +26018,7 @@ window.BANK = [
         "etikett": "a",
         "fraga": "Bestäm kraften per rotor vid svävning.",
         "t": "<p>En drönare har massan 0,900 kg och fyra rotorer som ger lika stor kraft rakt uppåt. Bortse från luftmotstånd.</p><p>Bestäm kraften per rotor vid svävning.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons första lag: svävning ger \\(F_{\\text{res}}=0\\): \\(4F=mg\\)</p><div class=\"facit-matte\">\\[F=\\frac{0{,}900\\cdot9{,}82}{4}\\approx2{,}21\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,21 N.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons första lag: svävning ger \\(F_{\\text{res}}=0\\)</p><p>Kraften från de fyra rotorerna bär upp tyngden: \\(4F=mg\\).</p><div class=\"facit-matte\">\\[F=\\frac{0{,}900\\cdot9{,}82}{4}\\approx2{,}21\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,21 N.</p></div>",
         "ledtrad": "<p>Hur stor ska kraften uppåt vara totalt när drönaren är stilla i luften?</p>",
         "niva": "E",
         "traningsniva": 2,
@@ -28258,7 +28258,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(1/2/0)",
     "t": "<p>Tre böcker ligger staplade på varandra på ett horisontellt bord. Böckernas massa är uppifrån och ned: 1040 g, 1125 g och 2055 g.</p><span class=\"fig bred\"><svg height=\"199\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"58.086 21.682 263.829 84.561\" role=\"img\" aria-label=\"Tre böcker staplade på ett bord. Överst 1040 g, i mitten 1125 g och underst 2055 g.\"><rect x=\"100\" y=\"28\" width=\"180\" height=\"24\" rx=\"3\" fill=\"#E1E9F4\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"190\" y=\"43\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"10\" font-weight=\"400\" fill=\"#2B2527\">1040 g</text><rect x=\"100\" y=\"52\" width=\"180\" height=\"24\" rx=\"3\" fill=\"#F2ECF6\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"190\" y=\"67\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"10\" font-weight=\"400\" fill=\"#2B2527\">1125 g</text><rect x=\"100\" y=\"76\" width=\"180\" height=\"24\" rx=\"3\" fill=\"#ECEFF3\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"190\" y=\"91\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"10\" font-weight=\"400\" fill=\"#2B2527\">2055 g</text><line x1=\"70\" y1=\"100\" x2=\"310\" y2=\"100\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/></svg></span><ol type=\"a\"><li>Hur stor kraft utövar den översta boken på mittenboken?</li><li>Hur stor kraft utövar den understa boken på mittenboken?</li><li>Beskriv alla krafter på den understa boken och ange kraftslag.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdkraft: \\(F_g=mg\\) för översta boken</p><div class=\"facit-matte\">\\[F=1{,}040\\cdot9{,}82\\approx10{,}2\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 10,2 N nedåt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lodrät jämvikt: \\(F_{\\text{upp}}=F_{\\text{ned}}\\) för de två översta böckerna</p><div class=\"facit-matte\">\\[F_N=(1{,}040+1{,}125)\\cdot9{,}82\\approx21{,}3\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 21,3 N uppåt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frilägg kroppen: rita bara krafter som verkar på den: understa boken</p><div class=\"facit-matte\">\\[\\begin{aligned}&F_g=2{,}055\\cdot9{,}82\\approx20{,}2\\ \\mathrm N\\ \\text{(gravitation)}\\\\&21{,}3\\ \\mathrm N\\ \\text{från mittenboken (normalkraft)}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lodrät jämvikt: \\(F_{\\text{upp}}=F_{\\text{ned}}\\)</p><div class=\"facit-matte\">\\[F_{N,\\text{bord}}=20{,}2+21{,}3\\approx41{,}5\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tyngdkraft och mittenbokens normalkraft nedåt, bordets normalkraft 41,5 N uppåt.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdkraft: \\(F_g=mg\\) för översta boken</p><div class=\"facit-matte\">\\[F=1{,}040\\cdot9{,}82\\approx10{,}2\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 10,2 N nedåt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lodrät jämvikt: \\(F_{\\text{upp}}=F_{\\text{ned}}\\) för de två översta böckerna</p><div class=\"facit-matte\">\\[F_N=(1{,}040+1{,}125)\\cdot9{,}82\\approx21{,}3\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 21,3 N uppåt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frilägg den understa boken: rita bara krafter som verkar på den</p><div class=\"facit-matte\">\\[\\begin{aligned}&F_g=2{,}055\\cdot9{,}82\\approx20{,}2\\ \\mathrm N\\ \\text{(gravitation)}\\\\&21{,}3\\ \\mathrm N\\ \\text{från mittenboken (normalkraft)}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lodrät jämvikt: \\(F_{\\text{upp}}=F_{\\text{ned}}\\)</p><div class=\"facit-matte\">\\[F_{N,\\text{bord}}=20{,}2+21{,}3\\approx41{,}5\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tyngdkraft och mittenbokens normalkraft nedåt, bordets normalkraft 41,5 N uppåt.</p></div></div></div>",
     "familj": "Normalkraft vid vila",
     "formaga": [
       "begrepp",
@@ -30262,7 +30262,7 @@ window.BANK = [
     "typ": "analysera glidning på lutande plan med friktion",
     "poang": "(1/2/0)",
     "t": "<p>Två klossar med massorna 6,0 kg och 18 kg glider nedför samma plan med lutningen 21°. Båda har friktionstalet 0,15. Elias säger: ”Den tyngre klossen accelererar mer, eftersom tyngdkraften är större.” Bedöm påståendet med en beräkning och ett resonemang.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag nedför: \\(a=g(\\sin\\alpha-\\mu\\cos\\alpha)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&ma=mg(\\sin21^\\circ-0{,}15\\cos21^\\circ)\\\\&\\Rightarrow\\  a=g(\\sin21^\\circ-0{,}15\\cos21^\\circ)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[a=9{,}82(\\sin21^\\circ-0{,}15\\cos21^\\circ)\\approx2{,}14\\ \\mathrm{m/s^2}\\]</div><p>Massan förkortas. Den tyngre klossen får större kraft men har också större massa att accelerera.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fel. Båda får 2,14 m/s².</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag nedför: \\(a=g(\\sin\\alpha-\\mu\\cos\\alpha)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&ma=mg(\\sin21^\\circ-0{,}15\\cos21^\\circ)\\\\&\\Rightarrow\\  a=g(\\sin21^\\circ-0{,}15\\cos21^\\circ)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samma acceleration för båda klossarna</p><div class=\"facit-matte\">\\[a=9{,}82(\\sin21^\\circ-0{,}15\\cos21^\\circ)\\approx2{,}14\\ \\mathrm{m/s^2}\\]</div><p>Massan förkortas. Den tyngre klossen får större kraft men har också större massa att accelerera.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fel. Båda får 2,14 m/s².</p></div>",
     "familj": "Glidning på lutande plan",
     "formaga": [
       "begrepp",
@@ -31368,7 +31368,7 @@ window.BANK = [
     "typ": "Frilägga på lutande plan",
     "poang": "(1/2/0)",
     "t": "<p>En låda ligger stilla på ett plan som lutar 25°.</p><span class=\"fig bred\"><svg height=\"297\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"14.486 11.142 361.586 173.259\" role=\"img\" aria-label=\"Låda på ett plan som lutar 25°.\"><polygon points=\"30,175 360,175 360,21.1\" fill=\"#E8DCC6\" stroke=\"#2B2527\" stroke-width=\"2\"/><g transform=\"translate(178.5,105.7) rotate(-25)\"><rect x=\"-26\" y=\"-30\" width=\"52\" height=\"30\" rx=\"3\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"0\" y=\"-11\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"11.5\" font-weight=\"600\" fill=\"#2B2527\">låda</text></g><path d=\"M 82 175 A 52 52 0 0 0 77.1 153.0\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.4\"/><text x=\"96\" y=\"163\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"11.5\" font-weight=\"600\" fill=\"#5C575E\">25°</text></svg></span><ol type=\"a\"><li>Rita och namnge krafterna på lådan.</li><li>Åt vilket håll pekar friktionskraften?</li>\n<li>Är normalkraften lika stor som tyngdkraften? Motivera.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frilägg kroppen: \\(F_g\\), \\(N\\) och \\(f\\)</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 355\" width=\"500\" height=\"355\" role=\"img\" aria-label=\"Krafter på en låda i vila på ett lutande plan. Kontaktkrafterna angriper där planet möter lådan.\"><title>Krafter på en låda i vila på ett lutande plan. Kontaktkrafterna angriper där planet möter lådan.</title><rect width=\"500\" height=\"355\" fill=\"#fff\"/><path d=\"M 40 282.03 L 460 86.18 L 460 300 L 40 300 Z\" fill=\"#eadcc3\" stroke=\"#526777\" stroke-width=\"2\"/><polygon points=\"203.77,205.66 321.59,150.72 296.23,96.34 178.41,151.28\" fill=\"#edf4f8\" stroke=\"#203746\" stroke-width=\"2\"/><g data-force-origin=\"250,184.10133756887475\" data-force-vector=\"-38.3022221559489,-82.13938048432695\"><line x1=\"250\" y1=\"184.1\" x2=\"216.35\" y2=\"111.93\" stroke=\"#22764a\" stroke-width=\"5\" /><polygon points=\"211.7,101.96 220.83,109.84 211.86,114.02\" fill=\"#22764a\"/><circle cx=\"250\" cy=\"184.10133756887475\" r=\"3\" fill=\"#22764a\"/></g><g data-force-origin=\"250,184.10133756887475\" data-force-vector=\"38.302222155948904,-17.860619515673033\"><line x1=\"250\" y1=\"184.1\" x2=\"278.33\" y2=\"170.89\" stroke=\"#176c91\" stroke-width=\"3\" /><polygon points=\"288.3,166.24 280.42,175.38 276.24,166.4\" fill=\"#176c91\"/><circle cx=\"250\" cy=\"184.10133756887475\" r=\"3\" fill=\"#176c91\"/></g><g data-force-origin=\"250,151\" data-force-vector=\"0,100\"><line x1=\"250\" y1=\"151\" x2=\"250\" y2=\"240\" stroke=\"#b13b19\" stroke-width=\"3\" /><polygon points=\"250,251 245.05,240 254.95,240\" fill=\"#b13b19\"/><circle cx=\"250\" cy=\"151\" r=\"3\" fill=\"#b13b19\"/></g><text x=\"180\" y=\"92\" fill=\"#22764a\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\">N</text><text x=\"315.2\" y=\"175.3\" fill=\"#176c91\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\">f</text><text x=\"268\" y=\"251\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\">F<tspan baseline-shift=\"sub\" font-size=\"70%\">g</tspan></text></svg></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tyngdkraft, normalkraft och vilofriktion.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vila längs planet: friktionen tar ut \\(mg\\sin\\alpha\\): \\(f=mg\\sin\\alpha\\) uppför</p><p>Utan friktion skulle lådan glida nedför.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uppför planet.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalkraft på planet: \\(N=mg\\cos\\alpha\\)</p><div class=\"facit-matte\">\\[N=mg\\cos25^\\circ\\approx0{,}91mg\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, normalkraften är mindre än tyngdkraften.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frilägg kroppen: \\(F_g\\), \\(N\\) och \\(f\\)</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 355\" width=\"500\" height=\"355\" role=\"img\" aria-label=\"Krafter på en låda i vila på ett lutande plan. Kontaktkrafterna angriper där planet möter lådan.\"><title>Krafter på en låda i vila på ett lutande plan. Kontaktkrafterna angriper där planet möter lådan.</title><rect width=\"500\" height=\"355\" fill=\"#fff\"/><path d=\"M 40 282.03 L 460 86.18 L 460 300 L 40 300 Z\" fill=\"#eadcc3\" stroke=\"#526777\" stroke-width=\"2\"/><polygon points=\"203.77,205.66 321.59,150.72 296.23,96.34 178.41,151.28\" fill=\"#edf4f8\" stroke=\"#203746\" stroke-width=\"2\"/><g data-force-origin=\"250,184.10133756887475\" data-force-vector=\"-38.3022221559489,-82.13938048432695\"><line x1=\"250\" y1=\"184.1\" x2=\"216.35\" y2=\"111.93\" stroke=\"#22764a\" stroke-width=\"5\" /><polygon points=\"211.7,101.96 220.83,109.84 211.86,114.02\" fill=\"#22764a\"/><circle cx=\"250\" cy=\"184.10133756887475\" r=\"3\" fill=\"#22764a\"/></g><g data-force-origin=\"250,184.10133756887475\" data-force-vector=\"38.302222155948904,-17.860619515673033\"><line x1=\"250\" y1=\"184.1\" x2=\"278.33\" y2=\"170.89\" stroke=\"#176c91\" stroke-width=\"3\" /><polygon points=\"288.3,166.24 280.42,175.38 276.24,166.4\" fill=\"#176c91\"/><circle cx=\"250\" cy=\"184.10133756887475\" r=\"3\" fill=\"#176c91\"/></g><g data-force-origin=\"250,151\" data-force-vector=\"0,100\"><line x1=\"250\" y1=\"151\" x2=\"250\" y2=\"240\" stroke=\"#b13b19\" stroke-width=\"3\" /><polygon points=\"250,251 245.05,240 254.95,240\" fill=\"#b13b19\"/><circle cx=\"250\" cy=\"151\" r=\"3\" fill=\"#b13b19\"/></g><text x=\"180\" y=\"92\" fill=\"#22764a\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\">N</text><text x=\"315.2\" y=\"175.3\" fill=\"#176c91\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\">f</text><text x=\"268\" y=\"251\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\">F<tspan baseline-shift=\"sub\" font-size=\"70%\">g</tspan></text></svg></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tyngdkraft, normalkraft och vilofriktion.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vila längs planet: \\(f=mg\\sin\\alpha\\), riktad uppför</p><p>Friktionen är lika stor som tyngdkraftens komposant längs planet.</p><p>Utan friktion skulle lådan glida nedför.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Uppför planet.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalkraft på planet: \\(N=mg\\cos\\alpha\\)</p><div class=\"facit-matte\">\\[N=mg\\cos25^\\circ\\approx0{,}91mg\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, normalkraften är mindre än tyngdkraften.</p></div></div></div>",
     "familj": "Krafter på lutande plan",
     "formaga": [
       "modellering",
@@ -31652,7 +31652,7 @@ window.BANK = [
     "typ": "Frilägga kopplade kroppar",
     "poang": "(1/3/0)",
     "t": "<p>En kloss på ett bord är kopplad med ett snöre över en trissa till en hängande vikt. Klossen glider åt höger och den hängande vikten rör sig nedåt med ökande fart. Bordet är horisontellt och ger glidfriktion.</p><span class=\"fig bred\"><svg height=\"251\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"14.286 79.713 341.143 138.150\" role=\"img\" aria-label=\"Kloss på ett bord. Ett snöre går vågrätt från klossen över en trissa vid bordskanten till en hängande vikt.\"><rect x=\"30\" y=\"120\" width=\"270\" height=\"10\" fill=\"#DCEAF6\"/><line x1=\"30\" y1=\"120\" x2=\"300\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><rect x=\"90\" y=\"88\" width=\"66\" height=\"32\" rx=\"3\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"123\" y=\"109\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"11.5\" font-weight=\"600\" fill=\"#2B2527\">kloss</text><line x1=\"156\" y1=\"96\" x2=\"300\" y2=\"96\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><circle cx=\"300\" cy=\"112\" r=\"16\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"316\" y1=\"112\" x2=\"316\" y2=\"180\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><rect x=\"292\" y=\"180\" width=\"48\" height=\"30\" rx=\"3\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"316\" y=\"200\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"11.5\" font-weight=\"600\" fill=\"#2B2527\">vikt</text></svg></span>\n<ol type=\"a\"><li>Rita och namnge krafterna på klossen.</li><li>Rita och namnge krafterna på den hängande vikten.</li>\n<li>Är spännkraften i snöret lika stor som viktens tyngd? Motivera.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frilägg kroppen: rita bara krafter som verkar på den: klossen</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"320\" viewBox=\"0 0 420 320\" role=\"img\" aria-label=\"Klossen – punktmodell\"><title>Klossen – punktmodell</title><defs><marker id=\"a8_149k\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 Z\" fill=\"#b43123\"/></marker></defs><rect width=\"420\" height=\"320\" fill=\"white\"/><text x=\"210\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#333\">Klossen – punktmodell</text><line x1=\"210\" y1=\"155\" x2=\"210\" y2=\"75\" stroke=\"#b43123\" stroke-width=\"2.2\" marker-end=\"url(#a8_149k)\"/><text x=\"222\" y=\"65\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#8f271c\">N</text><line x1=\"210\" y1=\"155\" x2=\"210\" y2=\"235\" stroke=\"#b43123\" stroke-width=\"2.2\" marker-end=\"url(#a8_149k)\"/><text x=\"222\" y=\"254\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#8f271c\">Fg,k</text><line x1=\"210\" y1=\"155\" x2=\"310\" y2=\"155\" stroke=\"#b43123\" stroke-width=\"2.2\" marker-end=\"url(#a8_149k)\"/><text x=\"322\" y=\"174\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#8f271c\">F<tspan baseline-shift=\"sub\" font-size=\"12\">s</tspan></text><line x1=\"210\" y1=\"155\" x2=\"155\" y2=\"155\" stroke=\"#b43123\" stroke-width=\"2.2\" marker-end=\"url(#a8_149k)\"/><text x=\"143\" y=\"174\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#8f271c\">f</text><circle cx=\"210\" cy=\"155\" r=\"5\" fill=\"#283c49\"/></svg></div><div class=\"facit-matte\">\\[\\begin{aligned}&F_N=F_g\\\\&F_s-F_{\\text{fr}}=m_ka\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tyngdkraft, normalkraft, spännkraft och friktion.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frilägg kroppen: rita bara krafter som verkar på den: vikten</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"320\" viewBox=\"0 0 420 320\" role=\"img\" aria-label=\"Hängande vikten – punktmodell\"><title>Hängande vikten – punktmodell</title><defs><marker id=\"a8_149v\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 Z\" fill=\"#b43123\"/></marker></defs><rect width=\"420\" height=\"320\" fill=\"white\"/><text x=\"210\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#333\">Hängande vikten – punktmodell</text><line x1=\"210\" y1=\"155\" x2=\"210\" y2=\"100\" stroke=\"#b43123\" stroke-width=\"2.2\" marker-end=\"url(#a8_149v)\"/><text x=\"222\" y=\"90\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#8f271c\">F<tspan baseline-shift=\"sub\" font-size=\"12\">s</tspan></text><line x1=\"210\" y1=\"155\" x2=\"210\" y2=\"250\" stroke=\"#b43123\" stroke-width=\"2.2\" marker-end=\"url(#a8_149v)\"/><text x=\"222\" y=\"269\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#8f271c\">Fg,v</text><circle cx=\"210\" cy=\"155\" r=\"5\" fill=\"#283c49\"/></svg></div><div class=\"facit-matte\">\\[m_vg-F_s=m_va\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tyngdkraft och spännkraft.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\) för vikten</p><div class=\"facit-matte\">\\[F_s=m_v(g-a)\\lt m_vg\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, spännkraften är mindre än viktens tyngd.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frilägg klossen: rita bara krafter som verkar på den</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"320\" viewBox=\"0 0 420 320\" role=\"img\" aria-label=\"Klossen – punktmodell\"><title>Klossen – punktmodell</title><defs><marker id=\"a8_149k\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 Z\" fill=\"#b43123\"/></marker></defs><rect width=\"420\" height=\"320\" fill=\"white\"/><text x=\"210\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#333\">Klossen – punktmodell</text><line x1=\"210\" y1=\"155\" x2=\"210\" y2=\"75\" stroke=\"#b43123\" stroke-width=\"2.2\" marker-end=\"url(#a8_149k)\"/><text x=\"222\" y=\"65\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#8f271c\">N</text><line x1=\"210\" y1=\"155\" x2=\"210\" y2=\"235\" stroke=\"#b43123\" stroke-width=\"2.2\" marker-end=\"url(#a8_149k)\"/><text x=\"222\" y=\"254\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#8f271c\">Fg,k</text><line x1=\"210\" y1=\"155\" x2=\"310\" y2=\"155\" stroke=\"#b43123\" stroke-width=\"2.2\" marker-end=\"url(#a8_149k)\"/><text x=\"322\" y=\"174\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#8f271c\">F<tspan baseline-shift=\"sub\" font-size=\"12\">s</tspan></text><line x1=\"210\" y1=\"155\" x2=\"155\" y2=\"155\" stroke=\"#b43123\" stroke-width=\"2.2\" marker-end=\"url(#a8_149k)\"/><text x=\"143\" y=\"174\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#8f271c\">f</text><circle cx=\"210\" cy=\"155\" r=\"5\" fill=\"#283c49\"/></svg></div><div class=\"facit-matte\">\\[\\begin{aligned}&F_N=F_g\\\\&F_s-F_{\\text{fr}}=m_ka\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tyngdkraft, normalkraft, spännkraft och friktion.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frilägg vikten: rita bara krafter som verkar på den</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"320\" viewBox=\"0 0 420 320\" role=\"img\" aria-label=\"Hängande vikten – punktmodell\"><title>Hängande vikten – punktmodell</title><defs><marker id=\"a8_149v\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 Z\" fill=\"#b43123\"/></marker></defs><rect width=\"420\" height=\"320\" fill=\"white\"/><text x=\"210\" y=\"26\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#333\">Hängande vikten – punktmodell</text><line x1=\"210\" y1=\"155\" x2=\"210\" y2=\"100\" stroke=\"#b43123\" stroke-width=\"2.2\" marker-end=\"url(#a8_149v)\"/><text x=\"222\" y=\"90\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#8f271c\">F<tspan baseline-shift=\"sub\" font-size=\"12\">s</tspan></text><line x1=\"210\" y1=\"155\" x2=\"210\" y2=\"250\" stroke=\"#b43123\" stroke-width=\"2.2\" marker-end=\"url(#a8_149v)\"/><text x=\"222\" y=\"269\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#8f271c\">Fg,v</text><circle cx=\"210\" cy=\"155\" r=\"5\" fill=\"#283c49\"/></svg></div><div class=\"facit-matte\">\\[m_vg-F_s=m_va\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tyngdkraft och spännkraft.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\) för vikten</p><div class=\"facit-matte\">\\[F_s=m_v(g-a)\\lt m_vg\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, spännkraften är mindre än viktens tyngd.</p></div></div></div>",
     "familj": "Rita krafter vid acceleration",
     "formaga": [
       "modellering",
@@ -31747,7 +31747,7 @@ window.BANK = [
     "typ": "beräkna fjäderkraft resulterande kraft acceleration och sträcka för en vagn som dras av en utdragen fjäder, ur diagram, sökt kraft acceleration och sträcka",
     "poang": "(3/0/0)",
     "t": "<p>En vagn med massan 1,2 kg dras på ett horisontellt underlag av en fjäder med fjäderkonstanten 240 N/m. Fjäderns förlängning hålls konstant på 5,0 cm. Motståndskraften är 6,0 N. Vagnen startar från stillastående. <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 55 500 225\" width=\"500\" height=\"225\" role=\"img\" aria-label=\"Krafter på vagnen från fjädern och underlaget.\"><title>Krafter på vagnen från fjädern och underlaget.</title><rect width=\"500\" height=\"325\" fill=\"#fff\"/><line x1=\"40\" y1=\"225\" x2=\"460\" y2=\"225\" stroke=\"#526777\" stroke-width=\"2\" /><rect x=\"135\" y=\"125\" width=\"140\" height=\"76\" rx=\"3\" fill=\"#edf4f8\" stroke=\"#203746\" stroke-width=\"2\"/><text x=\"205\" y=\"112\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\">1,2 kg</text><circle cx=\"158\" cy=\"213\" r=\"12\" fill=\"#203746\" stroke=\"#203746\" stroke-width=\"2\"/><circle cx=\"252\" cy=\"213\" r=\"12\" fill=\"#203746\" stroke=\"#203746\" stroke-width=\"2\"/><path d=\"M 275 163 L 285 163 L 291 153 L 300 173 L 309 153 L 318 173 L 327 153 L 336 173 L 345 153 L 354 173 L 363 163 L 395 163\" fill=\"none\" stroke=\"#526777\" stroke-width=\"2\"/><g data-force-origin=\"275,163\" data-force-vector=\"85,0\"><line x1=\"275\" y1=\"163\" x2=\"349\" y2=\"163\" stroke=\"#176c91\" stroke-width=\"3\" /><polygon points=\"360,163 349,167.95 349,158.05\" fill=\"#176c91\"/><circle cx=\"275\" cy=\"163\" r=\"3\" fill=\"#176c91\"/></g><text x=\"316\" y=\"141\" fill=\"#176c91\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">F</text><text x=\"360\" y=\"98\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\">k = 240 N/m</text><g data-force-origin=\"158,225\" data-force-vector=\"-21.25,0\"><line x1=\"158\" y1=\"225\" x2=\"144.19\" y2=\"225\" stroke=\"#b13b19\" stroke-width=\"3\" /><polygon points=\"136.75,225 144.19,221.65 144.19,228.35\" fill=\"#b13b19\"/><circle cx=\"158\" cy=\"225\" r=\"2.55\" fill=\"#b13b19\"/></g><g data-force-origin=\"252,225\" data-force-vector=\"-21.25,0\"><line x1=\"252\" y1=\"225\" x2=\"238.19\" y2=\"225\" stroke=\"#b13b19\" stroke-width=\"3\" /><polygon points=\"230.75,225 238.19,221.65 238.19,228.35\" fill=\"#b13b19\"/><circle cx=\"252\" cy=\"225\" r=\"2.55\" fill=\"#b13b19\"/></g><text x=\"250\" y=\"263\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Motstånd totalt 6,0 N</text></svg></p><ol type=\"a\"><li>Bestäm fjäderkraften.</li><li>Bestäm vagnens acceleration.</li><li>Hur långt rör sig vagnen på 2,0 s?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\)</p><div class=\"facit-matte\">\\[F=240\\cdot0{,}050=12\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 N.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[a=\\frac{12-6{,}0}{1{,}2}=5{,}0\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,0 m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\) och newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[a=\\frac{240\\cdot0{,}050-6{,}0}{1{,}2}=5{,}0\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Sträckformeln från vila: \\(s=\\dfrac{at^2}{2}\\)</p><div class=\"facit-matte\">\\[s=\\frac{5{,}0\\cdot2{,}0^2}{2}=10\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 m.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\)</p><div class=\"facit-matte\">\\[F=240\\cdot0{,}050=12\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 N.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[a=\\frac{12-6{,}0}{1{,}2}=5{,}0\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,0 m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\) och Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[a=\\frac{240\\cdot0{,}050-6{,}0}{1{,}2}=5{,}0\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Sträckformeln från vila: \\(s=\\dfrac{at^2}{2}\\)</p><div class=\"facit-matte\">\\[s=\\frac{5{,}0\\cdot2{,}0^2}{2}=10\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 m.</p></div></div></div>",
     "familj": "Blandat – rörelse och kraft",
     "formaga": [
       "begrepp",
@@ -31823,7 +31823,7 @@ window.BANK = [
         "etikett": "c",
         "fraga": "Hur långt rör sig vagnen på 2,0 s?",
         "t": "<p>En vagn med massan 1,2 kg dras på ett horisontellt underlag av en fjäder med fjäderkonstanten 240 N/m. Fjäderns förlängning hålls konstant på 5,0 cm. Motståndskraften är 6,0 N. Vagnen startar från stillastående. <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 55 500 225\" width=\"500\" height=\"225\" role=\"img\" aria-label=\"Krafter på vagnen från fjädern och underlaget.\"><title>Krafter på vagnen från fjädern och underlaget.</title><rect width=\"500\" height=\"325\" fill=\"#fff\"/><line x1=\"40\" y1=\"225\" x2=\"460\" y2=\"225\" stroke=\"#526777\" stroke-width=\"2\" /><rect x=\"135\" y=\"125\" width=\"140\" height=\"76\" rx=\"3\" fill=\"#edf4f8\" stroke=\"#203746\" stroke-width=\"2\"/><text x=\"205\" y=\"112\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\">1,2 kg</text><circle cx=\"158\" cy=\"213\" r=\"12\" fill=\"#203746\" stroke=\"#203746\" stroke-width=\"2\"/><circle cx=\"252\" cy=\"213\" r=\"12\" fill=\"#203746\" stroke=\"#203746\" stroke-width=\"2\"/><path d=\"M 275 163 L 285 163 L 291 153 L 300 173 L 309 153 L 318 173 L 327 153 L 336 173 L 345 153 L 354 173 L 363 163 L 395 163\" fill=\"none\" stroke=\"#526777\" stroke-width=\"2\"/><g data-force-origin=\"275,163\" data-force-vector=\"85,0\"><line x1=\"275\" y1=\"163\" x2=\"349\" y2=\"163\" stroke=\"#176c91\" stroke-width=\"3\" /><polygon points=\"360,163 349,167.95 349,158.05\" fill=\"#176c91\"/><circle cx=\"275\" cy=\"163\" r=\"3\" fill=\"#176c91\"/></g><text x=\"316\" y=\"141\" fill=\"#176c91\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">F</text><text x=\"360\" y=\"98\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\">k = 240 N/m</text><g data-force-origin=\"158,225\" data-force-vector=\"-21.25,0\"><line x1=\"158\" y1=\"225\" x2=\"144.19\" y2=\"225\" stroke=\"#b13b19\" stroke-width=\"3\" /><polygon points=\"136.75,225 144.19,221.65 144.19,228.35\" fill=\"#b13b19\"/><circle cx=\"158\" cy=\"225\" r=\"2.55\" fill=\"#b13b19\"/></g><g data-force-origin=\"252,225\" data-force-vector=\"-21.25,0\"><line x1=\"252\" y1=\"225\" x2=\"238.19\" y2=\"225\" stroke=\"#b13b19\" stroke-width=\"3\" /><polygon points=\"230.75,225 238.19,221.65 238.19,228.35\" fill=\"#b13b19\"/><circle cx=\"252\" cy=\"225\" r=\"2.55\" fill=\"#b13b19\"/></g><text x=\"250\" y=\"263\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\">Motstånd totalt 6,0 N</text></svg></p><p>Hur långt rör sig vagnen på 2,0 s?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\) och newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[a=\\frac{240\\cdot0{,}050-6{,}0}{1{,}2}=5{,}0\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Sträckformeln från vila: \\(s=\\dfrac{at^2}{2}\\)</p><div class=\"facit-matte\">\\[s=\\frac{5{,}0\\cdot2{,}0^2}{2}=10\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 m.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\) och Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[a=\\frac{240\\cdot0{,}050-6{,}0}{1{,}2}=5{,}0\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Sträckformeln från vila: \\(s=\\dfrac{at^2}{2}\\)</p><div class=\"facit-matte\">\\[s=\\frac{5{,}0\\cdot2{,}0^2}{2}=10\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 m.</p></div>",
         "ledtrad": "<p>Är accelerationen konstant när både förlängningen och motståndet hålls konstanta?</p>",
         "niva": "C",
         "traningsniva": 3,
@@ -32805,7 +32805,7 @@ window.BANK = [
     "typ": "beräkna accelerationen i tre lägen för en kloss i en fjäder och avgöra om rörelsen är likformigt accelererad, ur diagram, sökt acceleration och resonemang",
     "poang": "(2/2/0)",
     "t": "<p>En kloss med massan 0,80 kg är fäst i en fjäder med fjäderkonstanten 50 N/m på ett horisontellt underlag utan friktion. Klossen dras 24 cm från jämviktsläget och släpps.<svg height=\"148\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"0.000 48.242 490.000 116.758\" role=\"img\" aria-label=\"Kloss på 0,80 kg fäst i en vågrät fjäder från en vägg till vänster. Klossen är utdragen 24 cm åt höger från jämviktsläget. Fjäderkonstanten är 50 N/m.\"><rect x=\"20\" y=\"152\" width=\"450\" height=\"8\" fill=\"#E8DCC6\"/><line x1=\"20\" y1=\"152\" x2=\"470\" y2=\"152\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><line x1=\"44\" y1=\"56\" x2=\"44\" y2=\"160\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><line x1=\"44\" y1=\"64\" x2=\"36\" y2=\"56\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"44\" y1=\"74\" x2=\"36\" y2=\"66\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"44\" y1=\"84\" x2=\"36\" y2=\"76\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"44\" y1=\"94\" x2=\"36\" y2=\"86\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"44\" y1=\"104\" x2=\"36\" y2=\"96\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"44\" y1=\"114\" x2=\"36\" y2=\"106\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"44\" y1=\"124\" x2=\"36\" y2=\"116\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"44\" y1=\"134\" x2=\"36\" y2=\"126\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"44\" y1=\"144\" x2=\"36\" y2=\"136\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"44\" y1=\"154\" x2=\"36\" y2=\"146\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"140\" y1=\"76\" x2=\"140\" y2=\"152\" stroke=\"#5C575E\" stroke-width=\"1\" stroke-linecap=\"square\" stroke-dasharray=\"4 4\"/><line x1=\"188\" y1=\"96\" x2=\"188\" y2=\"152\" stroke=\"#5C575E\" stroke-width=\"1\" stroke-linecap=\"square\" stroke-dasharray=\"4 4\"/><polyline points=\"44,127 49.65,137 60.94,117 72.24,137 83.53,117 94.82,137 106.12,117 117.41,137 128.71,117 140,137 151.29,117 162.59,137 173.88,117 185.18,137 196.47,117 207.76,137 219.06,117 236,127\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect x=\"236\" y=\"102\" width=\"66\" height=\"50\" rx=\"3\" fill=\"#E8DCC6\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"269\" y=\"131\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"11.88\" font-weight=\"600\" fill=\"#2B2527\">0,80 kg</text><line x1=\"140\" y1=\"88\" x2=\"236\" y2=\"88\" stroke=\"#5C575E\" stroke-width=\"1.2\" stroke-linecap=\"butt\"/><polygon points=\"140,88 147,91 147,85\" fill=\"#5C575E\"/><polygon points=\"236,88 229,91 229,85\" fill=\"#5C575E\"/><text x=\"188\" y=\"82\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13.13\" font-weight=\"600\" fill=\"#5C575E\">24 cm</text><text x=\"140\" y=\"66\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"12.5\" font-weight=\"600\" fill=\"#5C575E\">jämviktsläge</text><text x=\"322\" y=\"131\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"13.13\" font-weight=\"600\" fill=\"#5C575E\">k = 50 N/m</text></svg></p><ol type=\"a\"><li>Bestäm accelerationens storlek och riktning när klossen släpps.</li><li>Bestäm accelerationens storlek och riktning 12 cm från jämviktsläget.</li><li>Vad är accelerationen i jämviktsläget?</li><li>Varför kan \\(s=\\frac{at^2}{2}\\) inte användas för att beräkna tiden till jämviktsläget?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\) och newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[a=\\frac{50\\cdot0{,}24}{0{,}80}=15\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 m/s² mot jämviktsläget.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\) och newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[a=\\frac{50\\cdot0{,}12}{0{,}80}=7{,}5\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 m/s² mot jämviktsläget.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\) med \\(x=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&F=0\\\\&\\Rightarrow\\  a=0\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noll.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckformeln från vila: \\(s=\\dfrac{at^2}{2}\\) kräver konstant \\(a\\)</p><p>Fjäderkraften och accelerationen minskar när klossen närmar sig jämviktsläget.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen är inte konstant.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\) och Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[a=\\frac{50\\cdot0{,}24}{0{,}80}=15\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 m/s² mot jämviktsläget.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\) och Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[a=\\frac{50\\cdot0{,}12}{0{,}80}=7{,}5\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 m/s² mot jämviktsläget.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\) med \\(x=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&F=0\\\\&\\Rightarrow\\  a=0\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noll.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckformeln från vila: \\(s=\\dfrac{at^2}{2}\\) kräver konstant \\(a\\)</p><p>Fjäderkraften och accelerationen minskar när klossen närmar sig jämviktsläget.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Accelerationen är inte konstant.</p></div></div></div>",
     "familj": "Blandat – rörelse och kraft",
     "formaga": [
       "modellering",
@@ -35456,7 +35456,7 @@ window.BANK = [
     "typ": "frilägga den övre boken i en stapel och skilja på krafter som verkar på och av kroppen, ur diagram, sökt resonemang",
     "poang": "(2/0/0)",
     "t": "<p>Två böcker ligger stilla staplade på ett bord. Frågorna gäller den övre boken.</p><svg height=\"158\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"0.000 67.105 460.000 117.105\" role=\"img\" aria-label=\"Två böcker staplade på ett bord. Den övre boken ligger på den nedre.\"><rect x=\"15\" y=\"170\" width=\"430\" height=\"8\" fill=\"#E8DCC6\"/><line x1=\"15\" y1=\"170\" x2=\"445\" y2=\"170\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><rect x=\"120\" y=\"118\" width=\"220\" height=\"52\" rx=\"3\" fill=\"#E8DCC6\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"230\" y=\"150\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"15.09\" font-weight=\"600\" fill=\"#2B2527\">nedre bok</text><rect x=\"150\" y=\"74\" width=\"160\" height=\"44\" rx=\"3\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"232.3\" y=\"114.5\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"15.09\" font-weight=\"600\" fill=\"#2B2527\">övre bok</text><circle cx=\"230\" cy=\"96\" r=\"3.5\" fill=\"#2B2527\"/></svg><ol type=\"a\"><li>Rita och namnge krafterna på den övre boken.</li><li>Varifrån kommer normalkraften på den övre boken?</li><li>Verkar bordets normalkraft direkt på den övre boken? Motivera.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frilägg kroppen: rita bara krafter som verkar på den: bara den övre boken</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 42 500 246\" width=\"500\" height=\"246\" role=\"img\" aria-label=\"Krafter på den övre av två böcker i vila.\"><title>Krafter på den övre av två böcker i vila.</title><rect width=\"500\" height=\"335\" fill=\"#fff\"/><line x1=\"60\" y1=\"240\" x2=\"440\" y2=\"240\" stroke=\"#526777\" stroke-width=\"2\" /><rect x=\"160\" y=\"190\" width=\"180\" height=\"50\" rx=\"3\" fill=\"#eadcc3\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"185\" y=\"130\" width=\"130\" height=\"60\" rx=\"3\" fill=\"#edf4f8\" stroke=\"#203746\" stroke-width=\"2\"/><g data-force-origin=\"250,190\" data-force-vector=\"0,-100\"><line x1=\"250\" y1=\"190\" x2=\"250\" y2=\"101\" stroke=\"#22764a\" stroke-width=\"6\" /><polygon points=\"250,90 254.95,101 245.05,101\" fill=\"#22764a\"/><circle cx=\"250\" cy=\"190\" r=\"3\" fill=\"#22764a\"/></g><g data-force-origin=\"250,160\" data-force-vector=\"0,100\"><line x1=\"250\" y1=\"160\" x2=\"250\" y2=\"249\" stroke=\"#b13b19\" stroke-width=\"3\" /><polygon points=\"250,260 245.05,249 254.95,249\" fill=\"#b13b19\"/><circle cx=\"250\" cy=\"160\" r=\"3\" fill=\"#b13b19\"/></g><text x=\"215\" y=\"85\" fill=\"#22764a\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\">N från undre boken</text><text x=\"275\" y=\"260\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\">F<tspan baseline-shift=\"sub\" font-size=\"12\">g</tspan></text></svg></div></li><li><p class=\"facit-rubrik\">Lodrät jämvikt: \\(F_{\\text{upp}}=F_{\\text{ned}}\\)</p><div class=\"facit-matte\">\\[F_{N,\\text{bok}}=F_g\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tyngdkraft och normalkraft från den undre boken.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalkraften kommer från den kropp man berör</p><p>Den övre boken berör bara den undre boken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från den undre boken.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontaktkrafter kräver kontakt</p><p>Bordet berör inte den övre boken. Stödet förmedlas genom den undre boken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frilägg den övre boken: rita bara krafter som verkar på den</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 42 500 246\" width=\"500\" height=\"246\" role=\"img\" aria-label=\"Krafter på den övre av två böcker i vila.\"><title>Krafter på den övre av två böcker i vila.</title><rect width=\"500\" height=\"335\" fill=\"#fff\"/><line x1=\"60\" y1=\"240\" x2=\"440\" y2=\"240\" stroke=\"#526777\" stroke-width=\"2\" /><rect x=\"160\" y=\"190\" width=\"180\" height=\"50\" rx=\"3\" fill=\"#eadcc3\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"185\" y=\"130\" width=\"130\" height=\"60\" rx=\"3\" fill=\"#edf4f8\" stroke=\"#203746\" stroke-width=\"2\"/><g data-force-origin=\"250,190\" data-force-vector=\"0,-100\"><line x1=\"250\" y1=\"190\" x2=\"250\" y2=\"101\" stroke=\"#22764a\" stroke-width=\"6\" /><polygon points=\"250,90 254.95,101 245.05,101\" fill=\"#22764a\"/><circle cx=\"250\" cy=\"190\" r=\"3\" fill=\"#22764a\"/></g><g data-force-origin=\"250,160\" data-force-vector=\"0,100\"><line x1=\"250\" y1=\"160\" x2=\"250\" y2=\"249\" stroke=\"#b13b19\" stroke-width=\"3\" /><polygon points=\"250,260 245.05,249 254.95,249\" fill=\"#b13b19\"/><circle cx=\"250\" cy=\"160\" r=\"3\" fill=\"#b13b19\"/></g><text x=\"215\" y=\"85\" fill=\"#22764a\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"end\">N från undre boken</text><text x=\"275\" y=\"260\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\">F<tspan baseline-shift=\"sub\" font-size=\"12\">g</tspan></text></svg></div></li><li><p class=\"facit-rubrik\">Lodrät jämvikt: \\(F_{\\text{upp}}=F_{\\text{ned}}\\)</p><div class=\"facit-matte\">\\[F_{N,\\text{bok}}=F_g\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tyngdkraft och normalkraft från den undre boken.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalkraften kommer från den kropp man berör</p><p>Den övre boken berör bara den undre boken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från den undre boken.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontaktkrafter kräver kontakt</p><p>Bordet berör inte den övre boken. Stödet förmedlas genom den undre boken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p></div></div></div>",
     "familj": "Rita krafter vid jämvikt",
     "formaga": [
       "begrepp",
@@ -38139,7 +38139,7 @@ window.BANK = [
     "typ": "två sammankopplade kroppar med friktion",
     "poang": "(0/2/2)",
     "t": "<p>Två lådor med massorna \\(m_1\\) och \\(m_2\\) glider åt höger på ett horisontellt golv. De är kopplade med ett spänt, lätt snöre. En konstant kraft \\(F\\) drar den främre lådan \\(m_1\\) åt höger. Båda har glidfriktionstalet \\(\\mu\\).</p><ol type=\"a\"><li>Skriv formler för accelerationen och kraften i snöret.</li><li>Noah säger att kraften i snöret ökar när golvet blir strävare. Stämmer det när \\(F\\) och massorna är oförändrade?</li><li>Skriv formlerna om friktionstalen är \\(\\mu_1\\) för främre lådan och \\(\\mu_2\\) för bakre. Vilket villkor krävs för att kraften i snöret ska vara positiv?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela systemet: \\(F_{\\text{res}}=m_{\\text{tot}}a\\)</p><div class=\"facit-matte\">\\[F-\\mu(m_1+m_2)g=(m_1+m_2)a\\]</div><div class=\"facit-matte\">\\[a=\\frac{F}{m_1+m_2}-\\mu g\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\) för den bakre lådan</p><div class=\"facit-matte\">\\[F_s-\\mu m_2g=m_2a\\]</div><div class=\"facit-matte\">\\[F_s=\\frac{m_2F}{m_1+m_2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=\\dfrac{F}{m_1+m_2}-\\mu g\\) och \\(F_s=\\dfrac{m_2F}{m_1+m_2}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snörkraften \\(F_s=\\dfrac{m_2F}{m_1+m_2}\\) innehåller inte \\(\\mu\\)</p><p>Accelerationen minskar, men snörkraften är oförändrad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olika friktionstal: Hela systemet: \\(F_{\\text{res}}=m_{\\text{tot}}a\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&a=\\frac{F-\\mu_1m_1g-\\mu_2m_2g}{m_1+m_2}\\\\&F_s=\\frac{m_2F+m_1m_2g(\\mu_2-\\mu_1)}{m_1+m_2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Positiv snörkraft: \\(F_s\\gt0\\)</p><div class=\"facit-matte\">\\[F+m_1g(\\mu_2-\\mu_1)\\gt0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F_s=\\dfrac{m_2F+m_1m_2g(\\mu_2-\\mu_1)}{m_1+m_2}\\), som är positiv om \\(F\\gt m_1g(\\mu_1-\\mu_2)\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela systemet: \\(F_{\\text{res}}=m_{\\text{tot}}a\\)</p><div class=\"facit-matte\">\\[F-\\mu(m_1+m_2)g=(m_1+m_2)a\\]</div><div class=\"facit-matte\">\\[a=\\frac{F}{m_1+m_2}-\\mu g\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\) för den bakre lådan</p><div class=\"facit-matte\">\\[F_s-\\mu m_2g=m_2a\\]</div><div class=\"facit-matte\">\\[F_s=\\frac{m_2F}{m_1+m_2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=\\dfrac{F}{m_1+m_2}-\\mu g\\) och \\(F_s=\\dfrac{m_2F}{m_1+m_2}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snörkraften \\(F_s=\\dfrac{m_2F}{m_1+m_2}\\) innehåller inte \\(\\mu\\)</p><p>Accelerationen minskar, men snörkraften är oförändrad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela systemet med olika friktionstal: \\(F_{\\text{res}}=m_{\\text{tot}}a\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&a=\\frac{F-\\mu_1m_1g-\\mu_2m_2g}{m_1+m_2}\\\\&F_s=\\frac{m_2F+m_1m_2g(\\mu_2-\\mu_1)}{m_1+m_2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Positiv snörkraft: \\(F_s\\gt0\\)</p><div class=\"facit-matte\">\\[F+m_1g(\\mu_2-\\mu_1)\\gt0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F_s=\\dfrac{m_2F+m_1m_2g(\\mu_2-\\mu_1)}{m_1+m_2}\\), som är positiv om \\(F\\gt m_1g(\\mu_1-\\mu_2)\\).</p></div></div></div>",
     "familj": "Blandat – rörelse och kraft",
     "formaga": [
       "modellering",
@@ -38170,7 +38170,7 @@ window.BANK = [
     "typ": "beräkna kraft och retardation för en vagn som bromsas av en fjäderbuffert vid en viss hoptryckning, ur diagram, sökt kraft och acceleration",
     "poang": "(3/0/0)",
     "t": "<p>En vagn med massan 250 kg rullar mot en fjäder på ett horisontellt spår. Fjäderkonstanten är 80 kN/m och fjädern är just nu hoptryckt 15 cm. Bortse från friktion och luftmotstånd. <svg height=\"162\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"0.000 44.049 490.000 127.951\" role=\"img\" aria-label=\"Vagn på 250 kg som rör sig åt höger och trycker ihop en vågrät fjäder mot en vägg till höger. Fjädern är hoptryckt 15 cm och fjäderkonstanten är 80 kN/m.\"><rect x=\"15\" y=\"158\" width=\"455\" height=\"8\" fill=\"#E5EDF4\"/><line x1=\"15\" y1=\"158\" x2=\"470\" y2=\"158\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"52\" x2=\"430\" y2=\"166\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"60\" x2=\"438\" y2=\"52\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"70\" x2=\"438\" y2=\"62\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"80\" x2=\"438\" y2=\"72\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"90\" x2=\"438\" y2=\"82\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"100\" x2=\"438\" y2=\"92\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"110\" x2=\"438\" y2=\"102\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"120\" x2=\"438\" y2=\"112\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"130\" x2=\"438\" y2=\"122\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"140\" x2=\"438\" y2=\"132\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"150\" x2=\"438\" y2=\"142\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"160\" x2=\"438\" y2=\"152\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><polyline points=\"430,108 425.83,99 417.5,117 409.17,99 400.83,117 392.5,99 384.17,117 375.83,99 367.5,117 359.17,99 350.83,117 342.5,99 330,108\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect x=\"222\" y=\"84\" width=\"108\" height=\"46\" rx=\"3\" fill=\"#E5EDF4\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"276\" y=\"112\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"15\" font-weight=\"600\" fill=\"#2B2527\">250 kg</text><circle cx=\"248\" cy=\"146\" r=\"12\" fill=\"#E5EDF4\" stroke=\"#2B2527\" stroke-width=\"2\"/><circle cx=\"306\" cy=\"146\" r=\"12\" fill=\"#E5EDF4\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"270\" y1=\"54\" x2=\"270\" y2=\"82\" stroke=\"#5C575E\" stroke-width=\"1\" stroke-linecap=\"square\" stroke-dasharray=\"4 4\"/><line x1=\"270\" y1=\"68\" x2=\"330\" y2=\"68\" stroke=\"#5C575E\" stroke-width=\"1.2\" stroke-linecap=\"butt\"/><polygon points=\"270,68 277,71 277,65\" fill=\"#5C575E\"/><polygon points=\"330,68 323,71 323,65\" fill=\"#5C575E\"/><text x=\"300\" y=\"62\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"15.75\" font-weight=\"600\" fill=\"#5C575E\">15 cm</text><line x1=\"60\" y1=\"100\" x2=\"130\" y2=\"100\" stroke=\"#2A5D9E\" stroke-width=\"2.3\" stroke-linecap=\"round\"/><polygon points=\"140,100 130,104.6 130,95.4\" fill=\"#2A5D9E\"/><text x=\"150\" y=\"104\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"17.25\" font-weight=\"600\" fill=\"#2A5D9E\">v</text><text x=\"380\" y=\"146\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"15.75\" font-weight=\"600\" fill=\"#5C575E\">k = 80 kN/m</text></svg></p><ol type=\"a\"><li>Bestäm fjäderkraftens storlek i kN.</li><li>Bestäm accelerationens storlek just nu.</li><li>Hur många gånger g är accelerationen just nu?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\)</p><div class=\"facit-matte\">\\[F=80\\,000\\cdot0{,}15=12\\,000\\ \\mathrm N=12\\ \\mathrm{kN}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 kN.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\) och newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[a=\\frac{80\\,000\\cdot0{,}15}{250}=48\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med \\(g\\): \\(\\dfrac{a}{g}\\)</p><div class=\"facit-matte\">\\[\\frac{48}{9{,}82}\\approx4{,}89\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,89 gånger.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\)</p><div class=\"facit-matte\">\\[F=80\\,000\\cdot0{,}15=12\\,000\\ \\mathrm N=12\\ \\mathrm{kN}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 kN.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\) och Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[a=\\frac{80\\,000\\cdot0{,}15}{250}=48\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med \\(g\\): \\(\\dfrac{a}{g}\\)</p><div class=\"facit-matte\">\\[\\frac{48}{9{,}82}\\approx4{,}89\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,89 gånger.</p></div></div></div>",
     "familj": "Blandat – rörelse och kraft",
     "formaga": [
       "begrepp",
@@ -38235,7 +38235,7 @@ window.BANK = [
         "etikett": "b",
         "fraga": "Bestäm accelerationens storlek just nu.",
         "t": "<p>En vagn med massan 250 kg rullar mot en fjäder på ett horisontellt spår. Fjäderkonstanten är 80 kN/m och fjädern är just nu hoptryckt 15 cm. Bortse från friktion och luftmotstånd. <svg height=\"162\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"0.000 44.049 490.000 127.951\" role=\"img\" aria-label=\"Vagn på 250 kg som rör sig åt höger och trycker ihop en vågrät fjäder mot en vägg till höger. Fjädern är hoptryckt 15 cm och fjäderkonstanten är 80 kN/m.\"><rect x=\"15\" y=\"158\" width=\"455\" height=\"8\" fill=\"#E5EDF4\"/><line x1=\"15\" y1=\"158\" x2=\"470\" y2=\"158\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"52\" x2=\"430\" y2=\"166\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"60\" x2=\"438\" y2=\"52\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"70\" x2=\"438\" y2=\"62\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"80\" x2=\"438\" y2=\"72\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"90\" x2=\"438\" y2=\"82\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"100\" x2=\"438\" y2=\"92\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"110\" x2=\"438\" y2=\"102\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"120\" x2=\"438\" y2=\"112\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"130\" x2=\"438\" y2=\"122\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"140\" x2=\"438\" y2=\"132\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"150\" x2=\"438\" y2=\"142\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"430\" y1=\"160\" x2=\"438\" y2=\"152\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><polyline points=\"430,108 425.83,99 417.5,117 409.17,99 400.83,117 392.5,99 384.17,117 375.83,99 367.5,117 359.17,99 350.83,117 342.5,99 330,108\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><rect x=\"222\" y=\"84\" width=\"108\" height=\"46\" rx=\"3\" fill=\"#E5EDF4\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"276\" y=\"112\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"15\" font-weight=\"600\" fill=\"#2B2527\">250 kg</text><circle cx=\"248\" cy=\"146\" r=\"12\" fill=\"#E5EDF4\" stroke=\"#2B2527\" stroke-width=\"2\"/><circle cx=\"306\" cy=\"146\" r=\"12\" fill=\"#E5EDF4\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"270\" y1=\"54\" x2=\"270\" y2=\"82\" stroke=\"#5C575E\" stroke-width=\"1\" stroke-linecap=\"square\" stroke-dasharray=\"4 4\"/><line x1=\"270\" y1=\"68\" x2=\"330\" y2=\"68\" stroke=\"#5C575E\" stroke-width=\"1.2\" stroke-linecap=\"butt\"/><polygon points=\"270,68 277,71 277,65\" fill=\"#5C575E\"/><polygon points=\"330,68 323,71 323,65\" fill=\"#5C575E\"/><text x=\"300\" y=\"62\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"15.75\" font-weight=\"600\" fill=\"#5C575E\">15 cm</text><line x1=\"60\" y1=\"100\" x2=\"130\" y2=\"100\" stroke=\"#2A5D9E\" stroke-width=\"2.3\" stroke-linecap=\"round\"/><polygon points=\"140,100 130,104.6 130,95.4\" fill=\"#2A5D9E\"/><text x=\"150\" y=\"104\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"17.25\" font-weight=\"600\" fill=\"#2A5D9E\">v</text><text x=\"380\" y=\"146\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"15.75\" font-weight=\"600\" fill=\"#5C575E\">k = 80 kN/m</text></svg></p><p>Bestäm accelerationens storlek just nu.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\) och newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[a=\\frac{80\\,000\\cdot0{,}15}{250}=48\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 m/s².</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\) och Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[a=\\frac{80\\,000\\cdot0{,}15}{250}=48\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 m/s².</p></div>",
         "ledtrad": "<p>Hur stor är fjäderkraften vid 15 cm? Hur många kilogram verkar den på?</p>",
         "niva": "E",
         "traningsniva": 2,
@@ -40345,7 +40345,7 @@ window.BANK = [
     "typ": "frilägga föremål och identifiera yttre krafter",
     "poang": "(1/2/0)",
     "t": "<p>En fallskärmshoppare rör sig fortfarande nedåt efter att skärmen öppnats, men farten minskar. Frilägg endast personen, utan fallskärmen. Bortse från luftkraften direkt på personen och behandla selens kraft som vertikal. Rita krafterna, jämför deras storlek och ange resultantens riktning.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"290\" height=\"260\" viewBox=\"0 0 290 260\" role=\"img\" aria-label=\"Fallskärmshoppare med öppen skärm.\" style=\"max-width:100%;height:auto\"><rect width=\"290\" height=\"260\" fill=\"#fff\"/><g transform=\"translate(0,-22)\"><path d=\"M46 109C61 31 228 31 244 109Q216 94 194 109Q167 94 145 109Q119 94 96 109Q71 94 46 109Z\" fill=\"#f3b065\" stroke=\"#25394c\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M96 109Q100 66 137 53M194 109Q190 66 153 53\" fill=\"none\" stroke=\"#9f602b\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M46 109L134 191 96 109M244 109L156 191 194 109\" fill=\"none\" stroke=\"#62768a\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M139 214L132 232 123 241M151 214L160 232 168 241\" fill=\"none\" stroke=\"#25394c\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M136 189L122 181 116 165M154 189L168 181 174 165\" fill=\"none\" stroke=\"#25394c\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"133\" y=\"180\" width=\"24\" height=\"39\" rx=\"6\" fill=\"#9fd6e2\" stroke=\"#25394c\" stroke-width=\"2\"/><ellipse cx=\"145\" cy=\"168\" rx=\"10\" ry=\"11\" fill=\"#fac79d\" stroke=\"#25394c\" stroke-width=\"2\"/><path d=\"M134 167Q145 145 156 167Z\" fill=\"#165e9b\" stroke=\"#25394c\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M134 187L156 209M156 187L134 209\" fill=\"none\" stroke=\"#62768a\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frilägg kroppen: rita bara krafter som verkar på den: bara personen</p><p>Tyngdkraft nedåt och selens kraft uppåt.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"290\" height=\"225\" viewBox=\"0 0 290 225\" role=\"img\" aria-label=\"Personen med selens kraft uppåt. Tyngdkraft nedåt från tyngdpunkten.\" style=\"max-width:100%;height:auto\"><rect width=\"290\" height=\"225\" fill=\"#fff\"/><g transform=\"translate(0,-65)\"><path d=\"M139 214L132 232 123 241M151 214L160 232 168 241\" fill=\"none\" stroke=\"#25394c\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M136 189L122 181 116 165M154 189L168 181 174 165\" fill=\"none\" stroke=\"#25394c\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"133\" y=\"180\" width=\"24\" height=\"39\" rx=\"6\" fill=\"#9fd6e2\" stroke=\"#25394c\" stroke-width=\"2\"/><ellipse cx=\"145\" cy=\"168\" rx=\"10\" ry=\"11\" fill=\"#fac79d\" stroke=\"#25394c\" stroke-width=\"2\"/><path d=\"M134 167Q145 145 156 167Z\" fill=\"#165e9b\" stroke=\"#25394c\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M134 187L156 209M156 187L134 209\" fill=\"none\" stroke=\"#62768a\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g data-force-origin=\"145,189\" data-force-vector=\"0,-103\"><line x1=\"145\" y1=\"189\" x2=\"145\" y2=\"96.2\" stroke=\"#165e9b\" stroke-width=\"3\"/><polygon points=\"145,86 149.896,96.2 140.104,96.2\" fill=\"#165e9b\"/><circle cx=\"145\" cy=\"189\" r=\"3\" fill=\"#165e9b\"/></g><g data-force-origin=\"145,196\" data-force-vector=\"0,61\"><line x1=\"145\" y1=\"196\" x2=\"145\" y2=\"246.8\" stroke=\"#b73720\" stroke-width=\"3\"/><polygon points=\"145,257 140.104,246.8 149.896,246.8\" fill=\"#b73720\"/><circle cx=\"145\" cy=\"196\" r=\"3\" fill=\"#b73720\"/></g><text x=\"164\" y=\"270\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#b73720\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">F<tspan baseline-shift=\"sub\" stroke=\"none\" font-size=\"12\">g</tspan></text><text x=\"160\" y=\"105\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#165e9b\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">F<tspan baseline-shift=\"sub\" stroke=\"none\" font-size=\"12\">sele</tspan></text></g></svg></div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><p>Farten nedåt minskar.</p><div class=\"facit-matte\">\\[F_{\\text{sele}}\\gt F_g\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Selens kraft är större än tyngdkraften; resultanten är riktad uppåt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frilägg personen: rita bara krafter som verkar på personen</p><p>Tyngdkraft nedåt och selens kraft uppåt.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"290\" height=\"225\" viewBox=\"0 0 290 225\" role=\"img\" aria-label=\"Personen med selens kraft uppåt. Tyngdkraft nedåt från tyngdpunkten.\" style=\"max-width:100%;height:auto\"><rect width=\"290\" height=\"225\" fill=\"#fff\"/><g transform=\"translate(0,-65)\"><path d=\"M139 214L132 232 123 241M151 214L160 232 168 241\" fill=\"none\" stroke=\"#25394c\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M136 189L122 181 116 165M154 189L168 181 174 165\" fill=\"none\" stroke=\"#25394c\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"133\" y=\"180\" width=\"24\" height=\"39\" rx=\"6\" fill=\"#9fd6e2\" stroke=\"#25394c\" stroke-width=\"2\"/><ellipse cx=\"145\" cy=\"168\" rx=\"10\" ry=\"11\" fill=\"#fac79d\" stroke=\"#25394c\" stroke-width=\"2\"/><path d=\"M134 167Q145 145 156 167Z\" fill=\"#165e9b\" stroke=\"#25394c\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M134 187L156 209M156 187L134 209\" fill=\"none\" stroke=\"#62768a\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g data-force-origin=\"145,189\" data-force-vector=\"0,-103\"><line x1=\"145\" y1=\"189\" x2=\"145\" y2=\"96.2\" stroke=\"#165e9b\" stroke-width=\"3\"/><polygon points=\"145,86 149.896,96.2 140.104,96.2\" fill=\"#165e9b\"/><circle cx=\"145\" cy=\"189\" r=\"3\" fill=\"#165e9b\"/></g><g data-force-origin=\"145,196\" data-force-vector=\"0,61\"><line x1=\"145\" y1=\"196\" x2=\"145\" y2=\"246.8\" stroke=\"#b73720\" stroke-width=\"3\"/><polygon points=\"145,257 140.104,246.8 149.896,246.8\" fill=\"#b73720\"/><circle cx=\"145\" cy=\"196\" r=\"3\" fill=\"#b73720\"/></g><text x=\"164\" y=\"270\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#b73720\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">F<tspan baseline-shift=\"sub\" stroke=\"none\" font-size=\"12\">g</tspan></text><text x=\"160\" y=\"105\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#165e9b\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">F<tspan baseline-shift=\"sub\" stroke=\"none\" font-size=\"12\">sele</tspan></text></g></svg></div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><p>Farten nedåt minskar.</p><div class=\"facit-matte\">\\[F_{\\text{sele}}\\gt F_g\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Selens kraft är större än tyngdkraften; resultanten är riktad uppåt.</p></div>",
     "familj": "Rita krafter vid acceleration",
     "formaga": [
       "modellering",
@@ -40540,7 +40540,7 @@ window.BANK = [
     "typ": "avgöra hur fjäderkonstanten ändras när en fjäder klipps itu och beräkna förlängningen, ur diagram, sökt fjäderkonstant och förlängning",
     "poang": "(0/3/0)",
     "t": "<p>En jämnt uppbyggd fjäder har \\(k=120\\) N/m. Den klipps mitt itu och en vikt med massan 1,5 kg hängs stilla i ena halvan. Bortse från fjäderns massa. Anta att varje halva fungerar som en fjäder. Theo skriver: ”Halva fjädern får \\(k=60\\) N/m. Förlängningen blir \\(\\frac{1{,}5\\cdot9{,}82}{60}\\approx25\\) cm.” Förklara felet och bestäm rätt fjäderkonstant och förlängning.</p><span class=\"fig\"><svg height=\"215\" width=\"380\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"55.900 8.608 308.371 174.628\" role=\"img\" aria-label=\"Hel fjäder med ett klippmärke på mitten. Bredvid hänger ena halvan av fjädern med en vikt på 1,5 kg.\"><line x1=\"70\" y1=\"26\" x2=\"350\" y2=\"26\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"/><line x1=\"70\" y1=\"26\" x2=\"78\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"80\" y1=\"26\" x2=\"88\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"90\" y1=\"26\" x2=\"98\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"100\" y1=\"26\" x2=\"108\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"110\" y1=\"26\" x2=\"118\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"120\" y1=\"26\" x2=\"128\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"130\" y1=\"26\" x2=\"138\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"140\" y1=\"26\" x2=\"148\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"150\" y1=\"26\" x2=\"158\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"160\" y1=\"26\" x2=\"168\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"170\" y1=\"26\" x2=\"178\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"180\" y1=\"26\" x2=\"188\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"190\" y1=\"26\" x2=\"198\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"200\" y1=\"26\" x2=\"208\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"210\" y1=\"26\" x2=\"218\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"220\" y1=\"26\" x2=\"228\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"230\" y1=\"26\" x2=\"238\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"240\" y1=\"26\" x2=\"248\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"250\" y1=\"26\" x2=\"258\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"260\" y1=\"26\" x2=\"268\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"270\" y1=\"26\" x2=\"278\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"280\" y1=\"26\" x2=\"288\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"290\" y1=\"26\" x2=\"298\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"300\" y1=\"26\" x2=\"308\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"310\" y1=\"26\" x2=\"318\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"320\" y1=\"26\" x2=\"328\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"330\" y1=\"26\" x2=\"338\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"340\" y1=\"26\" x2=\"348\" y2=\"18\" stroke=\"#2B2527\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><polyline points=\"130,26 120,29.75 140,37.25 120,44.75 140,52.25 120,59.75 140,67.25 120,74.75 140,82.25 120,89.75 140,97.25 120,104.75 140,112.25 120,119.75 140,127.25 120,134.75 130,146\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"104\" y1=\"86\" x2=\"156\" y2=\"86\" stroke=\"#5C575E\" stroke-width=\"1.2\" stroke-linecap=\"square\" stroke-dasharray=\"4 3\"/><text x=\"98\" y=\"90\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"10\" font-weight=\"600\" fill=\"#5C575E\">klipp</text><text x=\"130\" y=\"172\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"10\" font-weight=\"600\" fill=\"#5C575E\">hel fjäder</text><polyline points=\"290,26 280,29.75 300,37.25 280,44.75 300,52.25 280,59.75 300,67.25 280,74.75 290,86\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"290\" y1=\"86\" x2=\"290\" y2=\"96\" stroke=\"#2B2527\" stroke-width=\"1.8\" stroke-linecap=\"square\"/><rect x=\"262\" y=\"96\" width=\"56\" height=\"36\" rx=\"3\" fill=\"#ECEFF3\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"290\" y=\"118\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"10\" font-weight=\"600\" fill=\"#2B2527\">1,5 kg</text><text x=\"290\" y=\"172\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"10\" font-weight=\"600\" fill=\"#5C575E\">ena halvan</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela fjädern är två halvor i serie: Seriekoppling: \\(\\dfrac{1}{k_s}=\\dfrac{1}{k_1}+\\dfrac{1}{k_2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{1}{120}=\\frac{1}{k_h}+\\frac{1}{k_h}=\\frac{2}{k_h}\\\\&\\Rightarrow\\  k_h=240\\ \\mathrm{N/m}\\end{aligned}\\]</div><p>Theo har vänt på sambandet. En halva förlängs bara hälften så mycket av samma kraft, så den är dubbelt så styv.</p></li><li><p class=\"facit-rubrik\">Jämvikt för vikten: \\(kx=mg\\), lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=\\frac{1{,}5\\cdot9{,}82}{240}\\approx0{,}0614\\ \\mathrm m=6{,}14\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=240\\) N/m och förlängningen 6,14 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Seriekoppling: \\(\\dfrac{1}{k_s}=\\dfrac{1}{k_1}+\\dfrac{1}{k_2}\\)</p><p>Hela fjädern är två halvor i serie.</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{1}{120}=\\frac{1}{k_h}+\\frac{1}{k_h}=\\frac{2}{k_h}\\\\&\\Rightarrow\\  k_h=240\\ \\mathrm{N/m}\\end{aligned}\\]</div><p>Theo har vänt på sambandet. En halva förlängs bara hälften så mycket av samma kraft, så den är dubbelt så styv.</p></li><li><p class=\"facit-rubrik\">Jämvikt för vikten: \\(kx=mg\\), lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=\\frac{1{,}5\\cdot9{,}82}{240}\\approx0{,}0614\\ \\mathrm m=6{,}14\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=240\\) N/m och förlängningen 6,14 cm.</p></div>",
     "familj": "Hookes lag och fjäderkonstant",
     "formaga": [
       "modellering",
@@ -46221,7 +46221,7 @@ window.BANK = [
     "typ": "trissa mellan två klossar",
     "poang": "(0/3/0)",
     "t": "<p>En låda med massan 2,0 kg ligger ovanpå en låda med massan 4,0 kg på ett horisontellt golv. Till vänster om lådorna sitter en fast trissa. Ett snöre går från den övre lådan runt trissan till den undre. Båda snördelarna är horisontella och sträckta.</p><p>Den undre lådan dras åt höger med en horisontell kraft P och glider med konstant fart. Den övre glider samtidigt åt vänster. Glidfriktionstalet är 0,40 både mellan lådorna och mellan den undre lådan och golvet. Bestäm P.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons första lag: konstant hastighet ger \\(F_{\\text{res}}=0\\) för den övre lådan</p><div class=\"facit-matte\">\\[F_s=0{,}40\\cdot2{,}0\\cdot9{,}82\\approx7{,}856\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Newtons första lag: konstant hastighet ger \\(F_{\\text{res}}=0\\) för den undre lådan</p><p>Snöret, friktionen från den övre lådan och golvets friktion bromsar.</p></li><li><p class=\"facit-rubrik\">Friktion: \\(F_{\\text{fr}}=\\mu F_N\\) från golvet</p><p>Båda lådorna trycker.</p><div class=\"facit-matte\">\\[F_{\\text{golv}}=0{,}40\\cdot6{,}0\\cdot9{,}82\\approx23{,}57\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Summera</p><div class=\"facit-matte\">\\[P=7{,}856+7{,}856+23{,}57\\approx39{,}28\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 39,28 N.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons första lag: konstant hastighet ger \\(F_{\\text{res}}=0\\) för den övre lådan</p><div class=\"facit-matte\">\\[F_s=0{,}40\\cdot2{,}0\\cdot9{,}82\\approx7{,}856\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Newtons första lag: konstant hastighet ger \\(F_{\\text{res}}=0\\) för den undre lådan</p><p>Snöret, friktionen från den övre lådan och golvets friktion bromsar.</p></li><li><p class=\"facit-rubrik\">Friktion: \\(F_{\\text{fr}}=\\mu F_N\\) från golvet</p><p>Båda lådorna trycker.</p><div class=\"facit-matte\">\\[F_{\\text{golv}}=0{,}40\\cdot6{,}0\\cdot9{,}82\\approx23{,}57\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Summera krafterna åt vänster på den undre lådan</p><div class=\"facit-matte\">\\[P=7{,}856+7{,}856+23{,}57\\approx39{,}28\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 39,28 N.</p></div>",
     "id": "4.568",
     "miniräknare": true,
     "geogebra": false,
@@ -46780,7 +46780,7 @@ window.BANK = [
     "typ": "två hängande vikter i rad",
     "poang": "(2/1/0)",
     "t": "<p>En låda A med massan 30 kg glider på ett horisontellt bord. Ett snöre går över bordskantens trissa till en hängande vikt B med massan 10 kg. Under B hänger vikten C med massan 40 kg i ett andra snöre. Glidfriktionstalet mot bordet är 0,20 och vikterna faller nedåt. Snöret mellan A och trissan är horisontellt.</p><ol type=\"a\"><li>Bestäm accelerationen.</li><li>Hur stor är kraften i snöret mellan B och C?</li><li>Hur stor är kraften i snöret mellan A och B?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela systemet: \\(F_{\\text{res}}=m_{\\text{tot}}\\,a\\)</p><div class=\"facit-matte\">\\[a=\\frac{50\\cdot9{,}82-0{,}20\\cdot30\\cdot9{,}82}{80}\\approx5{,}4\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,4 m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\) för C</p><div class=\"facit-matte\">\\[mg-F_s=ma\\]</div><div class=\"facit-matte\">\\[F_s=40(9{,}82-5{,}401)\\approx176{,}76\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 177 N.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\) för B och C: \\(m_{BC}g-F_s=m_{BC}a\\)</p><div class=\"facit-matte\">\\[F_s=50(9{,}82-5{,}401)\\approx220{,}95\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 221 N.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela systemet: \\(F_{\\text{res}}=m_{\\text{tot}}\\,a\\)</p><div class=\"facit-matte\">\\[a=\\frac{50\\cdot9{,}82-0{,}20\\cdot30\\cdot9{,}82}{80}\\approx5{,}4\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,4 m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\) för C</p><div class=\"facit-matte\">\\[mg-F_s=ma\\]</div><div class=\"facit-matte\">\\[F_s=40(9{,}82-5{,}401)\\approx176{,}76\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 177 N.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag för B och C: \\(m_{BC}g-F_s=m_{BC}a\\)</p><div class=\"facit-matte\">\\[F_s=50(9{,}82-5{,}401)\\approx220{,}95\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 221 N.</p></div></div></div>",
     "id": "4.575",
     "miniräknare": true,
     "geogebra": false,
@@ -46846,7 +46846,7 @@ window.BANK = [
         "etikett": "c",
         "fraga": "Hur stor är kraften i snöret mellan A och B?",
         "t": "<p>En låda A med massan 30 kg glider på ett horisontellt bord. Ett snöre går över bordskantens trissa till en hängande vikt B med massan 10 kg. Under B hänger vikten C med massan 40 kg i ett andra snöre. Glidfriktionstalet mot bordet är 0,20 och vikterna faller nedåt. Snöret mellan A och trissan är horisontellt.</p><p>Vikterna accelererar nedåt med 5,401 m/s².</p><p>Hur stor är kraften i snöret mellan A och B?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\) för B och C: \\(m_{BC}g-F_s=m_{BC}a\\)</p><div class=\"facit-matte\">\\[F_s=50(9{,}82-5{,}401)\\approx220{,}95\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 221 N.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag för B och C: \\(m_{BC}g-F_s=m_{BC}a\\)</p><div class=\"facit-matte\">\\[F_s=50(9{,}82-5{,}401)\\approx220{,}95\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 221 N.</p></div>",
         "ledtrad": "<p>Hur stor är friktionen på A? Hur mycket mer krävs för A:s acceleration?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -48495,7 +48495,7 @@ window.BANK = [
     "typ": "snöret går av",
     "poang": "(0/2/0)",
     "t": "<p>Kloss A med massan 3,00 kg på ett plan med lutningen 37,0° påverkas av en konstant friktionskraft på 10,5 N. Via en trissa överst är den förbunden med en hängande kula B med massan 4,00 kg. Systemet släpps och A glider uppför.</p><ol type=\"a\"><li>Bestäm accelerationen.</li><li>Snöret går av efter 2,00 s. Hur långt uppför planet har A rört sig totalt när den vänder?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela systemet: \\(F_{\\text{res}}=m_{\\text{tot}}\\,a\\)</p><div class=\"facit-matte\">\\[a=\\frac{4{,}00\\cdot9{,}82-3{,}00\\cdot9{,}82\\sin37{,}0^\\circ-10{,}5}{7{,}00}\\approx1{,}58\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,58 m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter 2,00 s: Hastighetsformeln: \\(v=v_0+at\\) och sträckformeln från vila: \\(s=\\dfrac{at^2}{2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&v=1{,}579\\cdot2{,}00\\approx3{,}16\\ \\mathrm{m/s}\\\\&s_1=\\frac{1{,}579\\cdot2{,}00^2}{2}\\approx3{,}16\\ \\mathrm m\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\) för A utan snöre</p><p>Tyngdkomposanten och friktionen bromsar.</p><div class=\"facit-matte\">\\[a=-\\left(9{,}82\\sin37{,}0^\\circ+\\frac{10{,}5}{3{,}00}\\right)\\approx-9{,}41\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Tidlösa formeln: \\(v^2=v_0^2+2as\\) till vändningen</p><div class=\"facit-matte\">\\[s_2=\\frac{3{,}16^2}{2\\cdot9{,}41}\\approx0{,}53\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Hela sträckan</p><div class=\"facit-matte\">\\[3{,}16+0{,}53\\approx3{,}69\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,69 m.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela systemet: \\(F_{\\text{res}}=m_{\\text{tot}}\\,a\\)</p><div class=\"facit-matte\">\\[a=\\frac{4{,}00\\cdot9{,}82-3{,}00\\cdot9{,}82\\sin37{,}0^\\circ-10{,}5}{7{,}00}\\approx1{,}58\\ \\mathrm{m/s^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,58 m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\) och sträckformeln från vila: \\(s=\\dfrac{at^2}{2}\\)</p><p>Räkna ut fart och sträcka efter 2,00 s.</p><div class=\"facit-matte\">\\[\\begin{aligned}&v=1{,}579\\cdot2{,}00\\approx3{,}16\\ \\mathrm{m/s}\\\\&s_1=\\frac{1{,}579\\cdot2{,}00^2}{2}\\approx3{,}16\\ \\mathrm m\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\) för A utan snöre</p><p>Tyngdkomposanten och friktionen bromsar.</p><div class=\"facit-matte\">\\[a=-\\left(9{,}82\\sin37{,}0^\\circ+\\frac{10{,}5}{3{,}00}\\right)\\approx-9{,}41\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Tidlösa formeln: \\(v^2=v_0^2+2as\\) till vändningen</p><div class=\"facit-matte\">\\[s_2=\\frac{3{,}16^2}{2\\cdot9{,}41}\\approx0{,}53\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Hela sträckan</p><div class=\"facit-matte\">\\[3{,}16+0{,}53\\approx3{,}69\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,69 m.</p></div></div></div>",
     "id": "4.662",
     "miniräknare": true,
     "geogebra": false,
@@ -48545,7 +48545,7 @@ window.BANK = [
         "etikett": "b",
         "fraga": "Snöret går av efter 2,00 s. Hur långt uppför planet har A rört sig totalt när den vänder?",
         "t": "<p>Kloss A med massan 3,00 kg på ett plan med lutningen 37,0° påverkas av en konstant friktionskraft på 10,5 N. Via en trissa överst är den förbunden med en hängande kula B med massan 4,00 kg. Systemet släpps och A glider uppför.</p><p>Snöret går av efter 2,00 s. Hur långt uppför planet har A rört sig totalt när den vänder?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter 2,00 s: Hastighetsformeln: \\(v=v_0+at\\) och sträckformeln från vila: \\(s=\\dfrac{at^2}{2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&v=1{,}579\\cdot2{,}00\\approx3{,}16\\ \\mathrm{m/s}\\\\&s_1=\\frac{1{,}579\\cdot2{,}00^2}{2}\\approx3{,}16\\ \\mathrm m\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\) för A utan snöre</p><p>Tyngdkomposanten och friktionen bromsar.</p><div class=\"facit-matte\">\\[a=-\\left(9{,}82\\sin37{,}0^\\circ+\\frac{10{,}5}{3{,}00}\\right)\\approx-9{,}41\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Tidlösa formeln: \\(v^2=v_0^2+2as\\) till vändningen</p><div class=\"facit-matte\">\\[s_2=\\frac{3{,}16^2}{2\\cdot9{,}41}\\approx0{,}53\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Hela sträckan</p><div class=\"facit-matte\">\\[3{,}16+0{,}53\\approx3{,}69\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,69 m.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\) och sträckformeln från vila: \\(s=\\dfrac{at^2}{2}\\)</p><p>Räkna ut fart och sträcka efter 2,00 s.</p><div class=\"facit-matte\">\\[\\begin{aligned}&v=1{,}579\\cdot2{,}00\\approx3{,}16\\ \\mathrm{m/s}\\\\&s_1=\\frac{1{,}579\\cdot2{,}00^2}{2}\\approx3{,}16\\ \\mathrm m\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\) för A utan snöre</p><p>Tyngdkomposanten och friktionen bromsar.</p><div class=\"facit-matte\">\\[a=-\\left(9{,}82\\sin37{,}0^\\circ+\\frac{10{,}5}{3{,}00}\\right)\\approx-9{,}41\\ \\mathrm{m/s^2}\\]</div></li><li><p class=\"facit-rubrik\">Tidlösa formeln: \\(v^2=v_0^2+2as\\) till vändningen</p><div class=\"facit-matte\">\\[s_2=\\frac{3{,}16^2}{2\\cdot9{,}41}\\approx0{,}53\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Hela sträckan</p><div class=\"facit-matte\">\\[3{,}16+0{,}53\\approx3{,}69\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,69 m.</p></div>",
         "ledtrad": "<p>Vilken fart har A efter 2,00 s? Hur snabbt bromsas den när snöret är av?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
@@ -48880,7 +48880,7 @@ window.BANK = [
     "typ": "tre kulor över trissa",
     "poang": "(1/2/0)",
     "t": "<p>Kula A med massan \\(m\\) hänger på ena sidan av en trissa och kula B med massan 1,0 kg på den andra. Under B hänger kula C med massan 9,0 kg i ett eget snöre. Systemet släpps med A vid golvet. Spännkraften mellan B och C är 50,4 N.</p><ol type=\"a\"><li>Bestäm accelerationen.</li><li>Bestäm spännkraften mellan A och B.</li><li>Bestäm \\(m\\).</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\) för C, uppåt positiv</p><div class=\"facit-matte\">\\[a=\\frac{50{,}4-9{,}0\\cdot9{,}82}{9{,}0}\\approx-4{,}22\\ \\mathrm{m/s^2}\\]</div><p>C accelererar alltså nedåt med 4,22 m/s².</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,22 m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\) för B och C nedåt: \\(m_{BC}g-F_s=m_{BC}a\\)</p><div class=\"facit-matte\">\\[F_s=10(9{,}82-4{,}22)=56\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 56 N.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\) för A uppåt</p><div class=\"facit-matte\">\\[F_s-mg=ma\\]</div><div class=\"facit-matte\">\\[m=\\frac{56}{9{,}82+4{,}22}\\approx3{,}99\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,99 kg.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\) för C, uppåt positiv</p><div class=\"facit-matte\">\\[a=\\frac{50{,}4-9{,}0\\cdot9{,}82}{9{,}0}\\approx-4{,}22\\ \\mathrm{m/s^2}\\]</div><p>C accelererar alltså nedåt med 4,22 m/s².</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,22 m/s².</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag för B och C: \\(m_{BC}g-F_s=m_{BC}a\\)</p><div class=\"facit-matte\">\\[F_s=10(9{,}82-4{,}22)=56\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 56 N.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\) för A uppåt</p><div class=\"facit-matte\">\\[F_s-mg=ma\\]</div><div class=\"facit-matte\">\\[m=\\frac{56}{9{,}82+4{,}22}\\approx3{,}99\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,99 kg.</p></div></div></div>",
     "id": "4.669",
     "miniräknare": true,
     "geogebra": false,
@@ -48935,7 +48935,7 @@ window.BANK = [
         "etikett": "b",
         "fraga": "Bestäm spännkraften mellan A och B.",
         "t": "<p>Kula A med massan \\(m\\) hänger på ena sidan av en trissa och kula B med massan 1,0 kg på den andra. Under B hänger kula C med massan 9,0 kg i ett eget snöre. Systemet släpps med A vid golvet. Spännkraften mellan B och C är 50,4 N.</p>Accelerationen är 4,22 m/s².<p>Bestäm spännkraften mellan A och B.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\) för B och C nedåt: \\(m_{BC}g-F_s=m_{BC}a\\)</p><div class=\"facit-matte\">\\[F_s=10(9{,}82-4{,}22)=56\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 56 N.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag för B och C: \\(m_{BC}g-F_s=m_{BC}a\\)</p><div class=\"facit-matte\">\\[F_s=10(9{,}82-4{,}22)=56\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 56 N.</p></div>",
         "ledtrad": "<p>Vilka två krafter drar B nedåt? Hur mycket av dem går åt till accelerationen?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
@@ -50763,7 +50763,7 @@ window.BANK = [
     "typ": "förhållande mellan massor",
     "poang": "(1/0/0)",
     "t": "<p>Samma resulterande kraft ger föremål A accelerationen 5,0 m/s² och föremål B accelerationen 3,0 m/s². Bestäm \\(\\dfrac{m_A}{m_B}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag, lös ut massan: \\(m=\\dfrac{F_{\\text{res}}}{a}\\) för båda</p><div class=\"facit-matte\">\\[\\begin{aligned}&m_A=\\frac{F}{5{,}0}\\\\&m_B=\\frac{F}{3{,}0}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kvoten</p><div class=\"facit-matte\">\\[\\frac{m_A}{m_B}=\\frac{3{,}0}{5{,}0}=0{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,6.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag, lös ut massan: \\(m=\\dfrac{F_{\\text{res}}}{a}\\) för båda</p><div class=\"facit-matte\">\\[\\begin{aligned}&m_A=\\frac{F}{5{,}0}\\\\&m_B=\\frac{F}{3{,}0}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kvoten mellan massorna</p><div class=\"facit-matte\">\\[\\frac{m_A}{m_B}=\\frac{3{,}0}{5{,}0}=0{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,6.</p></div>",
     "id": "4.703",
     "miniräknare": true,
     "geogebra": false,
@@ -55368,7 +55368,7 @@ window.BANK = [
     "typ": "lyft med motstånd",
     "poang": "(0/2/0)",
     "t": "<p>En låda med massan 20 kg dras uppför en 5,0 m lång ramp till en plattform 2,0 m upp. Friktionskraften är 39,28 N längs hela rampen. Lådan står stilla både före och efter. Hur stort arbete uträttar dragkraften?</p><svg width=\"480\" height=\"300\" viewBox=\"0 0 480 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett lutande plan med en låda\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><line x1=\"30\" y1=\"255\" x2=\"455\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"2.2\"/><line x1=\"30\" y1=\"264\" x2=\"38\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"42\" y1=\"264\" x2=\"50\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"54\" y1=\"264\" x2=\"62\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"66\" y1=\"264\" x2=\"74\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"78\" y1=\"264\" x2=\"86\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"90\" y1=\"264\" x2=\"98\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"102\" y1=\"264\" x2=\"110\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"114\" y1=\"264\" x2=\"122\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"126\" y1=\"264\" x2=\"134\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"138\" y1=\"264\" x2=\"146\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"150\" y1=\"264\" x2=\"158\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"162\" y1=\"264\" x2=\"170\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"174\" y1=\"264\" x2=\"182\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"186\" y1=\"264\" x2=\"194\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"198\" y1=\"264\" x2=\"206\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"210\" y1=\"264\" x2=\"218\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"222\" y1=\"264\" x2=\"230\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"234\" y1=\"264\" x2=\"242\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"246\" y1=\"264\" x2=\"254\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"258\" y1=\"264\" x2=\"266\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"270\" y1=\"264\" x2=\"278\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"282\" y1=\"264\" x2=\"290\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"294\" y1=\"264\" x2=\"302\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"306\" y1=\"264\" x2=\"314\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"318\" y1=\"264\" x2=\"326\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"330\" y1=\"264\" x2=\"338\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"342\" y1=\"264\" x2=\"350\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"354\" y1=\"264\" x2=\"362\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"366\" y1=\"264\" x2=\"374\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"378\" y1=\"264\" x2=\"386\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"390\" y1=\"264\" x2=\"398\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"402\" y1=\"264\" x2=\"410\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"414\" y1=\"264\" x2=\"422\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"426\" y1=\"264\" x2=\"434\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"438\" y1=\"264\" x2=\"446\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"450\" y1=\"264\" x2=\"458\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><polygon points=\"45.0,255 375.0,255 375.0,111.0\" fill=\"#d9dde3\" stroke=\"#24262b\" stroke-width=\"2\"/><path d=\"M87.0 255 A42 42 0 0 0 83.5 238.2\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1.4\"/><polygon points=\"191.9,190.9 241.3,169.3 226.9,136.3 177.5,157.9\" fill=\"#e8c99a\" stroke=\"#24262b\" stroke-width=\"2\"/><line x1=\"234.1\" y1=\"152.8\" x2=\"302.0\" y2=\"123.2\" stroke=\"#2b6cb0\" stroke-width=\"3\"/><path d=\"M312.0 118.8 L304.4 128.7 L299.6 117.7 Z\" fill=\"#2b6cb0\"/><text x=\"306\" y=\"110\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"16.88\">F</text><line x1=\"149.2\" y1=\"223.7\" x2=\"370.3\" y2=\"127.2\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"294\" y=\"184\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15.75\">5,0 m</text><line x1=\"393.0\" y1=\"255.0\" x2=\"393.0\" y2=\"111.0\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"419\" y=\"189\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15.75\">2,0 m</text></svg>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen: tillfört arbete \\(=\\) ökad energi \\(+\\) förluster</p><p>Lådan börjar och slutar i vila. Dragkraften ökar lägesenergin och ersätter det som motståndet tar.</p><div class=\"facit-matte\">\\[W=mgh+f\\cdot s\\]</div></li><li><p class=\"facit-rubrik\">Lägesenergi: \\(E_p=mgh\\)</p><div class=\"facit-matte\">\\[mgh=20\\cdot9{,}82\\cdot2{,}0=392{,}8\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Motståndets energiförlust: \\(f\\cdot s\\)</p><div class=\"facit-matte\">\\[f\\cdot s=39{,}28\\cdot5{,}0=196{,}4\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Summera</p><div class=\"facit-matte\">\\[W=392{,}8+196{,}4=589{,}2\\ \\mathrm J\\approx589\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 589 J.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen: tillfört arbete \\(=\\) ökad energi \\(+\\) förluster</p><p>Lådan börjar och slutar i vila. Dragkraften ökar lägesenergin och ersätter det som motståndet tar.</p><div class=\"facit-matte\">\\[W=mgh+f\\cdot s\\]</div></li><li><p class=\"facit-rubrik\">Lägesenergi: \\(E_p=mgh\\)</p><div class=\"facit-matte\">\\[mgh=20\\cdot9{,}82\\cdot2{,}0=392{,}8\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Motståndets energiförlust: \\(f\\cdot s\\)</p><div class=\"facit-matte\">\\[f\\cdot s=39{,}28\\cdot5{,}0=196{,}4\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop lägesenergin och förlusten</p><div class=\"facit-matte\">\\[W=392{,}8+196{,}4=589{,}2\\ \\mathrm J\\approx589\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 589 J.</p></div>",
     "familj": "Lägesenergi och lyftarbete",
     "formaga": [
       "modellering",
@@ -57317,7 +57317,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(1/2/0)",
     "t": "<p>En låda med massan 20 kg dras med konstant fart 12 m uppför en ramp som lutar 10°. Dragkraften är parallell med rampen. Friktionstalet är 0,30.</p><svg width=\"480\" height=\"300\" viewBox=\"0 0 480 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett lutande plan med en låda\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><line x1=\"30\" y1=\"255\" x2=\"455\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"2.2\"/><line x1=\"30\" y1=\"264\" x2=\"38\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"42\" y1=\"264\" x2=\"50\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"54\" y1=\"264\" x2=\"62\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"66\" y1=\"264\" x2=\"74\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"78\" y1=\"264\" x2=\"86\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"90\" y1=\"264\" x2=\"98\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"102\" y1=\"264\" x2=\"110\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"114\" y1=\"264\" x2=\"122\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"126\" y1=\"264\" x2=\"134\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"138\" y1=\"264\" x2=\"146\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"150\" y1=\"264\" x2=\"158\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"162\" y1=\"264\" x2=\"170\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"174\" y1=\"264\" x2=\"182\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"186\" y1=\"264\" x2=\"194\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"198\" y1=\"264\" x2=\"206\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"210\" y1=\"264\" x2=\"218\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"222\" y1=\"264\" x2=\"230\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"234\" y1=\"264\" x2=\"242\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"246\" y1=\"264\" x2=\"254\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"258\" y1=\"264\" x2=\"266\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"270\" y1=\"264\" x2=\"278\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"282\" y1=\"264\" x2=\"290\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"294\" y1=\"264\" x2=\"302\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"306\" y1=\"264\" x2=\"314\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"318\" y1=\"264\" x2=\"326\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"330\" y1=\"264\" x2=\"338\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"342\" y1=\"264\" x2=\"350\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"354\" y1=\"264\" x2=\"362\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"366\" y1=\"264\" x2=\"374\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"378\" y1=\"264\" x2=\"386\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"390\" y1=\"264\" x2=\"398\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"402\" y1=\"264\" x2=\"410\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"414\" y1=\"264\" x2=\"422\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"426\" y1=\"264\" x2=\"434\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"438\" y1=\"264\" x2=\"446\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"450\" y1=\"264\" x2=\"458\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><polygon points=\"45.0,255 375.0,255 375.0,196.8\" fill=\"#d9dde3\" stroke=\"#24262b\" stroke-width=\"2\"/><path d=\"M87.0 255 A42 42 0 0 0 86.4 247.7\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1.4\"/><text x=\"126\" y=\"253\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14.63\">10°</text><polygon points=\"190.0,229.4 243.2,220.1 236.9,184.6 183.8,194.0\" fill=\"#e8c99a\" stroke=\"#24262b\" stroke-width=\"2\"/><line x1=\"240.1\" y1=\"202.3\" x2=\"312.9\" y2=\"189.5\" stroke=\"#2b6cb0\" stroke-width=\"3\"/><path d=\"M323.8 187.6 L314.0 195.4 L311.9 183.6 Z\" fill=\"#2b6cb0\"/><text x=\"321\" y=\"178\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"16.88\">F</text><line x1=\"189.0\" y1=\"223.5\" x2=\"140.7\" y2=\"232.0\" stroke=\"#c0392b\" stroke-width=\"3\"/><path d=\"M129.9 233.9 L139.7 226.1 L141.8 237.9 Z\" fill=\"#c0392b\"/><text x=\"99\" y=\"224\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15.75\">friktion</text><line x1=\"146.3\" y1=\"250.3\" x2=\"367.4\" y2=\"211.4\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"288\" y=\"248\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15.75\">12 m</text></svg><ol type=\"a\"><li>Hur stort arbete uträttar friktionskraften?</li><li>Hur mycket ökar lådans lägesenergi?</li><li>Hur stort arbete uträttar dragkraften?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalkraft på rampen: \\(N=mg\\cos\\alpha\\) och friktion: \\(f=\\mu N\\)</p><div class=\"facit-matte\">\\[f=0{,}30\\cdot20\\cdot9{,}82\\cos10^\\circ\\approx58{,}0\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Arbete med sned kraft: \\(W=Fs\\cos\\alpha\\), med \\(\\alpha=180^\\circ\\)</p><p>Friktionen verkar nedför, mot rörelsen.</p><div class=\"facit-matte\">\\[W_f=-58{,}0\\cdot12\\approx-696\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −696 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjdökning längs rampen: \\(h=s\\sin\\alpha\\)</p><div class=\"facit-matte\">\\[h=12\\sin10^\\circ\\approx2{,}084\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Ökad lägesenergi: \\(\\Delta E_p=mgh\\)</p><div class=\"facit-matte\">\\[\\Delta E_p=20\\cdot9{,}82\\cdot2{,}084\\approx409\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 409 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen: tillfört arbete \\(=\\) ökad energi \\(+\\) förluster: \\(W=\\Delta E_p+|W_f|\\)</p><p>Farten är konstant, så rörelseenergin ändras inte.</p></li><li><p class=\"facit-rubrik\">Ökad lägesenergi: \\(\\Delta E_p=mgs\\sin\\alpha\\)</p><div class=\"facit-matte\">\\[\\Delta E_p=20\\cdot9{,}82\\cdot12\\sin10^\\circ\\approx409{,}3\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Friktionens förlust: \\(|W_f|=\\mu mg\\cos\\alpha\\cdot s\\)</p><div class=\"facit-matte\">\\[|W_f|=0{,}30\\cdot20\\cdot9{,}82\\cos10^\\circ\\cdot12\\approx696{,}3\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Summera</p><div class=\"facit-matte\">\\[W=409{,}3+696{,}3\\approx1106\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1106 J.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalkraft på rampen: \\(N=mg\\cos\\alpha\\) och friktion: \\(f=\\mu N\\)</p><div class=\"facit-matte\">\\[f=0{,}30\\cdot20\\cdot9{,}82\\cos10^\\circ\\approx58{,}0\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Arbete med sned kraft: \\(W=Fs\\cos\\alpha\\), med \\(\\alpha=180^\\circ\\)</p><p>Friktionen verkar nedför, mot rörelsen.</p><div class=\"facit-matte\">\\[W_f=-58{,}0\\cdot12\\approx-696\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −696 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjdökning längs rampen: \\(h=s\\sin\\alpha\\)</p><div class=\"facit-matte\">\\[h=12\\sin10^\\circ\\approx2{,}084\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Ökad lägesenergi: \\(\\Delta E_p=mgh\\)</p><div class=\"facit-matte\">\\[\\Delta E_p=20\\cdot9{,}82\\cdot2{,}084\\approx409\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 409 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen: \\(W=\\Delta E_p+|W_f|\\)</p><p>Det tillförda arbetet är den ökade energin plus förlusterna.</p><p>Farten är konstant, så rörelseenergin ändras inte.</p></li><li><p class=\"facit-rubrik\">Ökad lägesenergi: \\(\\Delta E_p=mgs\\sin\\alpha\\)</p><div class=\"facit-matte\">\\[\\Delta E_p=20\\cdot9{,}82\\cdot12\\sin10^\\circ\\approx409{,}3\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Friktionens förlust: \\(|W_f|=\\mu mg\\cos\\alpha\\cdot s\\)</p><div class=\"facit-matte\">\\[|W_f|=0{,}30\\cdot20\\cdot9{,}82\\cos10^\\circ\\cdot12\\approx696{,}3\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop lägesenergin och förlusten</p><div class=\"facit-matte\">\\[W=409{,}3+696{,}3\\approx1106\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1106 J.</p></div></div></div>",
     "familj": "Arbete W = F·s",
     "formaga": [
       "modellering",
@@ -57395,7 +57395,7 @@ window.BANK = [
         "etikett": "c",
         "fraga": "Hur stort arbete uträttar dragkraften?",
         "t": "<p>En låda med massan 20 kg dras med konstant fart 12 m uppför en ramp som lutar 10°. Dragkraften är parallell med rampen. Friktionstalet är 0,30.</p><svg width=\"480\" height=\"300\" viewBox=\"0 0 480 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett lutande plan med en låda\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><line x1=\"30\" y1=\"255\" x2=\"455\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"2.2\"/><line x1=\"30\" y1=\"264\" x2=\"38\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"42\" y1=\"264\" x2=\"50\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"54\" y1=\"264\" x2=\"62\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"66\" y1=\"264\" x2=\"74\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"78\" y1=\"264\" x2=\"86\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"90\" y1=\"264\" x2=\"98\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"102\" y1=\"264\" x2=\"110\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"114\" y1=\"264\" x2=\"122\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"126\" y1=\"264\" x2=\"134\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"138\" y1=\"264\" x2=\"146\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"150\" y1=\"264\" x2=\"158\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"162\" y1=\"264\" x2=\"170\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"174\" y1=\"264\" x2=\"182\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"186\" y1=\"264\" x2=\"194\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"198\" y1=\"264\" x2=\"206\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"210\" y1=\"264\" x2=\"218\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"222\" y1=\"264\" x2=\"230\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"234\" y1=\"264\" x2=\"242\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"246\" y1=\"264\" x2=\"254\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"258\" y1=\"264\" x2=\"266\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"270\" y1=\"264\" x2=\"278\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"282\" y1=\"264\" x2=\"290\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"294\" y1=\"264\" x2=\"302\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"306\" y1=\"264\" x2=\"314\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"318\" y1=\"264\" x2=\"326\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"330\" y1=\"264\" x2=\"338\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"342\" y1=\"264\" x2=\"350\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"354\" y1=\"264\" x2=\"362\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"366\" y1=\"264\" x2=\"374\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"378\" y1=\"264\" x2=\"386\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"390\" y1=\"264\" x2=\"398\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"402\" y1=\"264\" x2=\"410\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"414\" y1=\"264\" x2=\"422\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"426\" y1=\"264\" x2=\"434\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"438\" y1=\"264\" x2=\"446\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><line x1=\"450\" y1=\"264\" x2=\"458\" y2=\"255\" stroke=\"#24262b\" stroke-width=\"0.9\"/><polygon points=\"45.0,255 375.0,255 375.0,196.8\" fill=\"#d9dde3\" stroke=\"#24262b\" stroke-width=\"2\"/><path d=\"M87.0 255 A42 42 0 0 0 86.4 247.7\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"1.4\"/><text x=\"126\" y=\"253\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14.63\">10°</text><polygon points=\"190.0,229.4 243.2,220.1 236.9,184.6 183.8,194.0\" fill=\"#e8c99a\" stroke=\"#24262b\" stroke-width=\"2\"/><line x1=\"240.1\" y1=\"202.3\" x2=\"312.9\" y2=\"189.5\" stroke=\"#2b6cb0\" stroke-width=\"3\"/><path d=\"M323.8 187.6 L314.0 195.4 L311.9 183.6 Z\" fill=\"#2b6cb0\"/><text x=\"321\" y=\"178\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"16.88\">F</text><line x1=\"189.0\" y1=\"223.5\" x2=\"140.7\" y2=\"232.0\" stroke=\"#c0392b\" stroke-width=\"3\"/><path d=\"M129.9 233.9 L139.7 226.1 L141.8 237.9 Z\" fill=\"#c0392b\"/><text x=\"99\" y=\"224\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15.75\">friktion</text><line x1=\"146.3\" y1=\"250.3\" x2=\"367.4\" y2=\"211.4\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"288\" y=\"248\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15.75\">12 m</text></svg><p>Hur stort arbete uträttar dragkraften?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen: tillfört arbete \\(=\\) ökad energi \\(+\\) förluster: \\(W=\\Delta E_p+|W_f|\\)</p><p>Farten är konstant, så rörelseenergin ändras inte.</p></li><li><p class=\"facit-rubrik\">Ökad lägesenergi: \\(\\Delta E_p=mgs\\sin\\alpha\\)</p><div class=\"facit-matte\">\\[\\Delta E_p=20\\cdot9{,}82\\cdot12\\sin10^\\circ\\approx409{,}3\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Friktionens förlust: \\(|W_f|=\\mu mg\\cos\\alpha\\cdot s\\)</p><div class=\"facit-matte\">\\[|W_f|=0{,}30\\cdot20\\cdot9{,}82\\cos10^\\circ\\cdot12\\approx696{,}3\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Summera</p><div class=\"facit-matte\">\\[W=409{,}3+696{,}3\\approx1106\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1106 J.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen: \\(W=\\Delta E_p+|W_f|\\)</p><p>Det tillförda arbetet är den ökade energin plus förlusterna.</p><p>Farten är konstant, så rörelseenergin ändras inte.</p></li><li><p class=\"facit-rubrik\">Ökad lägesenergi: \\(\\Delta E_p=mgs\\sin\\alpha\\)</p><div class=\"facit-matte\">\\[\\Delta E_p=20\\cdot9{,}82\\cdot12\\sin10^\\circ\\approx409{,}3\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Friktionens förlust: \\(|W_f|=\\mu mg\\cos\\alpha\\cdot s\\)</p><div class=\"facit-matte\">\\[|W_f|=0{,}30\\cdot20\\cdot9{,}82\\cos10^\\circ\\cdot12\\approx696{,}3\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop lägesenergin och förlusten</p><div class=\"facit-matte\">\\[W=409{,}3+696{,}3\\approx1106\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1106 J.</p></div>",
         "ledtrad": "<p>Vilka krafter måste dragkraften övervinna? Hur långt dras lådan?</p>",
         "niva": "C",
         "traningsniva": 3,
@@ -61992,7 +61992,7 @@ window.BANK = [
     "typ": "generalisera impuls vid två slags stöt",
     "poang": "(0/2/3)",
     "t": "<p>Två klossar med massorna \\(m\\) och \\(M\\) krockar rakt. Klossen \\(M\\) står stilla, och klossen \\(m\\) har farten \\(u\\).</p><ol type=\"a\" style=\"display:grid;gap:0.85rem\"><li>Visa att impulsen på \\(M\\) är dubbelt så stor om stöten är elastisk som om klossarna fastnar i varandra.</li><li>Vad kan du säga om medelkrafterna om krockarna tar lika lång tid? Gäller samma sak för de största krafterna?</li><li>Kontrollera förhållandet mellan impulserna för \\(m=2{,}0\\) kg, \\(M=3{,}0\\) kg och \\(u=4{,}0\\) m/s.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(m_1u_1+m_2u_2=(m_1+m_2)v\\), impulsen på \\(M\\)</p><div class=\"facit-matte\">\\[I_{\\text{oel}}=Mv\\]</div><div class=\"facit-matte\">\\[I_{\\text{oel}}=\\frac{mMu}{m+M}\\]</div></li><li><p class=\"facit-rubrik\">Elastisk stöt: \\(v_2=\\dfrac{2mu}{m+M}\\)</p><div class=\"facit-matte\">\\[I_{\\text{el}}=Mv_2=\\frac{2mMu}{m+M}=2I_{\\text{oel}}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Impulsen är dubbelt så stor vid elastisk stöt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelkraft: \\(F=\\dfrac{I}{\\Delta t}\\)</p><p>Samma kontakttid ger dubbelt så stor medelkraft. De största krafterna beror på kraftförloppet och kan inte jämföras med dessa uppgifter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelkraften dubbleras. Om största kraften går inget att säga.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[I_{\\text{oel}}=3{,}0\\cdot\\frac{2{,}0\\cdot4{,}0}{5{,}0}=4{,}8\\ \\mathrm{N\\,s}\\]</div><div class=\"facit-matte\">\\[I_{\\text{el}}=3{,}0\\cdot\\frac{2\\cdot2{,}0\\cdot4{,}0}{5{,}0}=9{,}6\\ \\mathrm{N\\,s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{9{,}6}{4{,}8}=2\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(m_1u_1+m_2u_2=(m_1+m_2)v\\), impulsen på \\(M\\)</p><div class=\"facit-matte\">\\[I_{\\text{oel}}=Mv\\]</div><div class=\"facit-matte\">\\[I_{\\text{oel}}=\\frac{mMu}{m+M}\\]</div></li><li><p class=\"facit-rubrik\">Elastisk stöt: \\(v_2=\\dfrac{2mu}{m+M}\\)</p><div class=\"facit-matte\">\\[I_{\\text{el}}=Mv_2=\\frac{2mMu}{m+M}=2I_{\\text{oel}}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Impulsen är dubbelt så stor vid elastisk stöt.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelkraft: \\(F=\\dfrac{I}{\\Delta t}\\)</p><p>Samma kontakttid ger dubbelt så stor medelkraft. De största krafterna beror på kraftförloppet och kan inte jämföras med dessa uppgifter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelkraften dubbleras. Om största kraften går inget att säga.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva med siffror</p><div class=\"facit-matte\">\\[I_{\\text{oel}}=3{,}0\\cdot\\frac{2{,}0\\cdot4{,}0}{5{,}0}=4{,}8\\ \\mathrm{N\\,s}\\]</div><div class=\"facit-matte\">\\[I_{\\text{el}}=3{,}0\\cdot\\frac{2\\cdot2{,}0\\cdot4{,}0}{5{,}0}=9{,}6\\ \\mathrm{N\\,s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{9{,}6}{4{,}8}=2\\).</p></div></div></div>",
     "familj": "Blandat – energi och rörelsemängd",
     "formaga": [
       "modellering",
@@ -77229,7 +77229,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Is med massan 0,250 kg och temperaturen 0 °C ska smälta. Vattnet värms sedan till 20 °C.</p><p>Hur mycket energi behövs totalt?</p>",
     "kgInstruktion": "Isens smältvärme är 334 kJ/kg. Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_1=334\\cdot0{,}250=83{,}5\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Värm smältvattnet: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_2=4{,}18\\cdot0{,}250\\cdot20=20{,}9\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[E=83{,}5+20{,}9=104{,}4\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 104 kJ.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_1=334\\cdot0{,}250=83{,}5\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Värm smältvattnet: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_2=4{,}18\\cdot0{,}250\\cdot20=20{,}9\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=83{,}5+20{,}9=104{,}4\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 104 kJ.</p></div>",
     "familj": "Energikedjor och värmebalans med fasövergång",
     "familjNyckel": "fasandring__energikedjor_med_fasovergang",
     "formaga": [
@@ -77325,7 +77325,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Is med massan 0,80 kg och temperaturen −10 °C ska omvandlas till vattenånga vid 100 °C.</p><p>Hur mycket energi behövs totalt?</p>",
     "kgInstruktion": "Isens specifika värmekapacitet är 2,10 kJ/(kg·K). Isens smältvärme är 334 kJ/kg. Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K). Vattnets ångbildningsvärme är 2260 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm isen: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_1=2{,}10\\cdot0{,}80\\cdot10=16{,}8\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot0{,}80=267{,}2\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Värm vattnet: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_3=4{,}18\\cdot0{,}80\\cdot100=334{,}4\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Förångning: \\(E=l_{\\text{å}} m\\)</p><div class=\"facit-matte\">\\[E_4=2260\\cdot0{,}80=1808\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[E=16{,}8+267{,}2+334{,}4+1808\\approx2426\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,43 MJ.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm isen: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_1=2{,}10\\cdot0{,}80\\cdot10=16{,}8\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot0{,}80=267{,}2\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Värm vattnet: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_3=4{,}18\\cdot0{,}80\\cdot100=334{,}4\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Förångning: \\(E=l_{\\text{å}} m\\)</p><div class=\"facit-matte\">\\[E_4=2260\\cdot0{,}80=1808\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=16{,}8+267{,}2+334{,}4+1808\\approx2426\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,43 MJ.</p></div>",
     "familj": "Energikedjor och värmebalans med fasövergång",
     "familjNyckel": "fasandring__energikedjor_med_fasovergang",
     "formaga": [
@@ -77858,7 +77858,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>I en frys ska 1,00 kg vatten vid 20 °C bli is vid −18 °C.</p><p>Hur mycket energi behöver föras bort?</p>",
     "kgInstruktion": "Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K). Isens smältvärme är 334 kJ/kg. Isens specifika värmekapacitet är 2,10 kJ/(kg·K).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet svalnar till 0 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_1=4{,}18\\cdot1{,}00\\cdot20=83{,}6\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet fryser: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot1{,}00=334\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Isen svalnar till −18 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_3=2{,}10\\cdot1{,}00\\cdot18=37{,}8\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[E=83{,}6+334+37{,}8=455{,}4\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 455 kJ.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet svalnar till 0 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_1=4{,}18\\cdot1{,}00\\cdot20=83{,}6\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet fryser: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot1{,}00=334\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Isen svalnar till −18 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_3=2{,}10\\cdot1{,}00\\cdot18=37{,}8\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=83{,}6+334+37{,}8=455{,}4\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 455 kJ.</p></div>",
     "familj": "Energikedjor och värmebalans med fasövergång",
     "familjNyckel": "fasandring__energikedjor_med_fasovergang",
     "formaga": [
@@ -78066,7 +78066,7 @@ window.BANK = [
     "poang": "(0/1/0)",
     "t": "<p>En iskub har sidan 3,0 cm och temperaturen −15 °C.</p><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"280\" viewBox=\"0 0 420 280\" role=\"img\" aria-label=\"Iskub med sidan tre centimeter\"><rect width=\"420\" height=\"280\" rx=\"18\" fill=\"#f5f7fa\"/><path d=\"M130 92 L235 58 L307 103 L202 139 Z\" fill=\"#d9eff8\" stroke=\"#35505f\" stroke-width=\"3\"/><path d=\"M130 92 L202 139 L202 230 L130 182 Z\" fill=\"#bee1ef\" stroke=\"#35505f\" stroke-width=\"3\"/><path d=\"M202 139 L307 103 L307 194 L202 230 Z\" fill=\"#a9d4e7\" stroke=\"#35505f\" stroke-width=\"3\"/><line x1=\"132\" y1=\"244\" x2=\"201\" y2=\"244\" stroke=\"#b85735\" stroke-width=\"3\"/><path d=\"M132 244 l12 -7 v14 z M201 244 l-12 -7 v14 z\" fill=\"#b85735\"/><text x=\"166\" y=\"269\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"18\" fill=\"#304657\">3,0 cm</text><text x=\"305\" y=\"55\" font-family=\"Arial\" font-size=\"18\" fill=\"#2b6f92\">−15 °C</text></svg><p>Hur mycket energi behövs för att värma kuben till 0 °C och smälta den?</p>",
     "kgInstruktion": "Isens densitet är 0,917 g/cm³. Isens specifika värmekapacitet är 2,10 kJ/(kg·K). Isens smältvärme är 334 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym: \\(V=s^3\\)</p><div class=\"facit-matte\">\\[V=3{,}0^3=27\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[m=0{,}917\\cdot27\\approx24{,}76\\ \\mathrm{g}\\]</div><p>Det är 0,02476 kg.</p></li><li><p class=\"facit-rubrik\">Värm isen: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_1=2{,}10\\cdot0{,}02476\\cdot15\\approx0{,}78\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot0{,}02476\\approx8{,}27\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[E=0{,}78+8{,}27=9{,}05\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9,05 kJ.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym: \\(V=s^3\\)</p><div class=\"facit-matte\">\\[V=3{,}0^3=27\\ \\mathrm{cm^3}\\]</div></li><li><p class=\"facit-rubrik\">Densitet: \\(m=\\rho V\\)</p><div class=\"facit-matte\">\\[m=0{,}917\\cdot27\\approx24{,}76\\ \\mathrm{g}\\]</div><p>Det är 0,02476 kg.</p></li><li><p class=\"facit-rubrik\">Värm isen: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_1=2{,}10\\cdot0{,}02476\\cdot15\\approx0{,}78\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot0{,}02476\\approx8{,}27\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=0{,}78+8{,}27=9{,}05\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9,05 kJ.</p></div>",
     "familj": "Energikedjor och värmebalans med fasövergång",
     "familjNyckel": "fasandring__energikedjor_med_fasovergang",
     "formaga": [
@@ -78196,7 +78196,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>På en vintertur smälter du 0,230 kg is med temperaturen −14 °C i en kastrull. Sedan värmer du vattnet till 30 °C.</p><p>Hur mycket energi behövs totalt?</p>",
     "kgInstruktion": "Isens specifika värmekapacitet är 2,10 kJ/(kg·K). Isens smältvärme är 334 kJ/kg. Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm isen: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_1=2{,}10\\cdot0{,}230\\cdot14\\approx6{,}76\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot0{,}230=76{,}82\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Värm smältvattnet: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_3=4{,}18\\cdot0{,}230\\cdot30\\approx28{,}84\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[E=6{,}76+76{,}82+28{,}84\\approx112\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 112 kJ.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm isen: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_1=2{,}10\\cdot0{,}230\\cdot14\\approx6{,}76\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot0{,}230=76{,}82\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Värm smältvattnet: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_3=4{,}18\\cdot0{,}230\\cdot30\\approx28{,}84\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=6{,}76+76{,}82+28{,}84\\approx112\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 112 kJ.</p></div>",
     "familj": "Energikedjor och värmebalans med fasövergång",
     "familjNyckel": "fasandring__energikedjor_med_fasovergang",
     "formaga": [
@@ -78229,7 +78229,7 @@ window.BANK = [
     "poang": "(3/0/0)",
     "t": "<p>Ett aluminiumblock med massan 2,0 kg värms från 20 °C till smältpunkten 660 °C och smälter.</p><ol type=\"a\"><li>Hur mycket energi behövs för att värma blocket till smältpunkten?</li><li>Hur mycket energi behövs för smältningen?</li><li>Hur mycket energi tar det upp totalt?</li></ol>",
     "kgInstruktion": "Aluminiumets specifika värmekapacitet är 0,900 kJ/(kg·K) och smältvärmet är 397 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Temperaturen ökar med 660 − 20 = 640 K.</p><div class=\"facit-matte\">\\[E=0{,}900\\cdot2{,}0\\cdot640=1152\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,15 MJ.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E=397\\cdot2{,}0=794\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,794 MJ.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop</p><p>Uppvärmningen kräver 1,152 MJ och smältningen 0,794 MJ.</p><div class=\"facit-matte\">\\[E=1{,}152+0{,}794\\approx1{,}95\\ \\mathrm{MJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,95 MJ.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Temperaturen ökar med 660 − 20 = 640 K.</p><div class=\"facit-matte\">\\[E=0{,}900\\cdot2{,}0\\cdot640=1152\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,15 MJ.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E=397\\cdot2{,}0=794\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,794 MJ.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><p>Uppvärmningen kräver 1,152 MJ och smältningen 0,794 MJ.</p><div class=\"facit-matte\">\\[E=1{,}152+0{,}794\\approx1{,}95\\ \\mathrm{MJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,95 MJ.</p></div></div></div>",
     "familj": "Energikedjor och värmebalans med fasövergång",
     "familjNyckel": "fasandring__energikedjor_med_fasovergang",
     "formaga": [
@@ -78299,7 +78299,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Aluminium tar upp 1,152 MJ under uppvärmningen och 0,794 MJ när det smälter. Hur mycket energi tar det upp totalt?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop</p><p>Uppvärmningen kräver 1,152 MJ och smältningen 0,794 MJ.</p><div class=\"facit-matte\">\\[E=1{,}152+0{,}794\\approx1{,}95\\ \\mathrm{MJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,95 MJ.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><p>Uppvärmningen kräver 1,152 MJ och smältningen 0,794 MJ.</p><div class=\"facit-matte\">\\[E=1{,}152+0{,}794\\approx1{,}95\\ \\mathrm{MJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,95 MJ.</p></div>",
         "ledtrad": "<p>Vilka två energier ska läggas ihop?</p>",
         "niva": "E",
         "traningsniva": 1,
@@ -78358,7 +78358,7 @@ window.BANK = [
     "poang": "(2/0/0)",
     "t": "<p>En bit silver med massan 80 g värms från 20 °C till smältpunkten 962 °C och smälter.</p><ol type=\"a\"><li>Hur mycket energi behövs för att värma silvret till smältpunkten?</li><li>Hur mycket energi behövs totalt för uppvärmning och smältning?</li></ol>",
     "kgInstruktion": "Silvrets specifika värmekapacitet är 0,235 kJ/(kg·K) och smältvärmet är 105 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Massan är 0,080 kg. Temperaturen ökar med 962 − 20 = 942 K.</p><div class=\"facit-matte\">\\[E=0{,}235\\cdot0{,}080\\cdot942\\approx17{,}7\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17,7 kJ.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E=105\\cdot0{,}080=8{,}4\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><p>Uppvärmningen kräver 17,7 kJ.</p><div class=\"facit-matte\">\\[17{,}7+8{,}4=26{,}1\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26,1 kJ.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi vid temperaturändring: \\(E=cm\\Delta T\\)</p><p>Massan är 0,080 kg. Temperaturen ökar med 962 − 20 = 942 K.</p><div class=\"facit-matte\">\\[E=0{,}235\\cdot0{,}080\\cdot942\\approx17{,}7\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17,7 kJ.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E=105\\cdot0{,}080=8{,}4\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><p>Uppvärmningen kräver 17,7 kJ.</p><div class=\"facit-matte\">\\[17{,}7+8{,}4=26{,}1\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26,1 kJ.</p></div></div></div>",
     "familj": "Energikedjor och värmebalans med fasövergång",
     "familjNyckel": "fasandring__energikedjor_med_fasovergang",
     "formaga": [
@@ -78412,7 +78412,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Det går åt 17,71 kJ för att nå smältpunkten. Hur mycket energi behövs totalt för uppvärmning och smältning?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E=105\\cdot0{,}080=8{,}4\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><p>Uppvärmningen kräver 17,7 kJ.</p><div class=\"facit-matte\">\\[17{,}7+8{,}4=26{,}1\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26,1 kJ.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E=105\\cdot0{,}080=8{,}4\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><p>Uppvärmningen kräver 17,7 kJ.</p><div class=\"facit-matte\">\\[17{,}7+8{,}4=26{,}1\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26,1 kJ.</p></div>",
         "ledtrad": "<p>Hur mycket energi behövs för själva smältningen?</p>",
         "niva": "E",
         "traningsniva": 2,
@@ -80058,7 +80058,7 @@ window.BANK = [
     "poang": "(1/1/0)",
     "t": "<p>En skål innehåller 0,250 kg vatten och 0,120 kg is, båda vid 0 °C. En mikrovågsugn på 800 W värmer blandningen i 3,5 minuter. All is smälter och vattnet får temperaturen 18 °C.</p><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"500\" height=\"300\" viewBox=\"0 0 500 300\" role=\"img\" aria-label=\"Skål med vatten och is i mikrovågsugn\"><rect width=\"500\" height=\"300\" rx=\"18\" fill=\"#f5f7fa\"/><rect x=\"65\" y=\"45\" width=\"370\" height=\"210\" rx=\"18\" fill=\"#e9edf0\" stroke=\"#344454\" stroke-width=\"4\"/><rect x=\"95\" y=\"78\" width=\"245\" height=\"145\" rx=\"8\" fill=\"#283b49\"/><path d=\"M135 155 Q217 210 300 155 L285 210 H150 Z\" fill=\"#bfe2f2\" stroke=\"#dce9ef\" stroke-width=\"3\"/><rect x=\"185\" y=\"137\" width=\"38\" height=\"35\" rx=\"5\" fill=\"#e2f4fb\" stroke=\"#39708c\" stroke-width=\"2\"/><rect x=\"235\" y=\"128\" width=\"43\" height=\"40\" rx=\"5\" fill=\"#e2f4fb\" stroke=\"#39708c\" stroke-width=\"2\"/><circle cx=\"387\" cy=\"100\" r=\"24\" fill=\"#cbd4da\" stroke=\"#344454\" stroke-width=\"3\"/><text x=\"387\" y=\"146\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" fill=\"#344454\">800 W</text><text x=\"387\" y=\"174\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" fill=\"#344454\">3,5 min</text><text x=\"217\" y=\"246\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" fill=\"#344454\">vatten + is vid 0 °C</text></svg><ol type=\"a\"><li>Hur mycket energi tar blandningen upp?</li><li>Vilken är verkningsgraden?</li></ol>",
     "kgInstruktion": "Isens smältvärme är 334 kJ/kg. Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_1=334\\cdot0{,}120=40{,}08\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Värm allt vatten: \\(E=cm\\Delta T\\)</p><p>Vattnet har massan 0,250 + 0,120 = 0,370 kg.</p><div class=\"facit-matte\">\\[E_2=4{,}18\\cdot0{,}370\\cdot18\\approx27{,}84\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[E=40{,}08+27{,}84\\approx67{,}9\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 67,9 kJ.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillförd energi: \\(E=Pt\\)</p><p>Tiden är 3,5 · 60 = 210 s.</p><div class=\"facit-matte\">\\[E=0{,}800\\cdot210=168\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Verkningsgrad: \\(\\eta=\\dfrac{E_\\text{nyttig}}{E_\\text{tillförd}}\\)</p><p>Blandningen tar upp 67,92 kJ.</p><div class=\"facit-matte\">\\[\\eta=\\frac{67{,}92}{168}\\approx0{,}404\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40,4 %.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_1=334\\cdot0{,}120=40{,}08\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Värm allt vatten: \\(E=cm\\Delta T\\)</p><p>Vattnet har massan 0,250 + 0,120 = 0,370 kg.</p><div class=\"facit-matte\">\\[E_2=4{,}18\\cdot0{,}370\\cdot18\\approx27{,}84\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=40{,}08+27{,}84\\approx67{,}9\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 67,9 kJ.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillförd energi: \\(E=Pt\\)</p><p>Tiden är 3,5 · 60 = 210 s.</p><div class=\"facit-matte\">\\[E=0{,}800\\cdot210=168\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Verkningsgrad: \\(\\eta=\\dfrac{E_\\text{nyttig}}{E_\\text{tillförd}}\\)</p><p>Blandningen tar upp 67,92 kJ.</p><div class=\"facit-matte\">\\[\\eta=\\frac{67{,}92}{168}\\approx0{,}404\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40,4 %.</p></div></div></div>",
     "familj": "Energikedjor och värmebalans med fasövergång",
     "familjNyckel": "fasandring__effekt_och_verkningsgrad_vid_fasovergang",
     "formaga": [
@@ -80101,7 +80101,7 @@ window.BANK = [
       {
         "etikett": "a",
         "fraga": "Hur mycket energi tar blandningen upp?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_1=334\\cdot0{,}120=40{,}08\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Värm allt vatten: \\(E=cm\\Delta T\\)</p><p>Vattnet har massan 0,250 + 0,120 = 0,370 kg.</p><div class=\"facit-matte\">\\[E_2=4{,}18\\cdot0{,}370\\cdot18\\approx27{,}84\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[E=40{,}08+27{,}84\\approx67{,}9\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 67,9 kJ.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_1=334\\cdot0{,}120=40{,}08\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Värm allt vatten: \\(E=cm\\Delta T\\)</p><p>Vattnet har massan 0,250 + 0,120 = 0,370 kg.</p><div class=\"facit-matte\">\\[E_2=4{,}18\\cdot0{,}370\\cdot18\\approx27{,}84\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=40{,}08+27{,}84\\approx67{,}9\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 67,9 kJ.</p></div>",
         "ledtrad": "<p>Hur stor är hela vattenmassan när isen har smält?</p>",
         "niva": "C",
         "traningsniva": 3,
@@ -80172,7 +80172,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Vattenånga med massan 0,100 kg och temperaturen 100 °C kondenserar, och vattnet svalnar sedan till 40 °C.</p><p>Hur mycket energi avges totalt?</p>",
     "kgInstruktion": "Vattnets ångbildningsvärme är 2260 kJ/kg. Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensation: \\(E=l_{\\text{å}} m\\)</p><div class=\"facit-matte\">\\[E_1=2260\\cdot0{,}100=226\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet svalnar: \\(E=cm\\Delta T\\)</p><p>Temperaturen sjunker med 100 − 40 = 60 K.</p><div class=\"facit-matte\">\\[E_2=4{,}18\\cdot0{,}100\\cdot60=25{,}08\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[E=226+25{,}08\\approx251\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 251 kJ.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensation: \\(E=l_{\\text{å}} m\\)</p><div class=\"facit-matte\">\\[E_1=2260\\cdot0{,}100=226\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet svalnar: \\(E=cm\\Delta T\\)</p><p>Temperaturen sjunker med 100 − 40 = 60 K.</p><div class=\"facit-matte\">\\[E_2=4{,}18\\cdot0{,}100\\cdot60=25{,}08\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=226+25{,}08\\approx251\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 251 kJ.</p></div>",
     "familj": "Latent värme",
     "familjNyckel": "fasandring__kondensation_och_energioverforing",
     "formaga": [
@@ -80518,7 +80518,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(0/1/0)",
     "t": "<p>Ett kylskåp ska omvandla \\(1{,}5\\ \\mathrm{kg}\\) vatten vid \\(20\\,{}^\\circ\\mathrm C\\) till is vid \\(-18\\,{}^\\circ\\mathrm C\\). Kylskåpet flyttar bort värme från vattnet och isen med den genomsnittliga effekten \\(90\\ \\mathrm W\\).</p><ol type=\"a\"><li>Bestäm den totala energi som måste transporteras bort.</li><li>Bestäm tiden.</li><li>Förklara när temperaturen är konstant och varför verklig infrysningstid kan avvika.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet svalnar till 0 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_1=4{,}18\\cdot1{,}5\\cdot20=125{,}4\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet fryser: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot1{,}5=501\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Isen svalnar till −18 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_3=2{,}10\\cdot1{,}5\\cdot18=56{,}7\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[E=125{,}4+501+56{,}7=683{,}1\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 683 kJ.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{683\\,100}{90}=7590\\ \\mathrm{s}\\]</div><div class=\"facit-matte\">\\[\\frac{7590}{3600}\\approx2{,}1\\ \\mathrm{h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 590 s, alltså cirka 2,1 timmar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Temperaturen är konstant under frysningen</p><p>Vattnet är 0 °C tills allt har frusit.</p></li><li><p class=\"facit-rubrik\">Varför tiden kan avvika</p><p>Kylskåpets effekt varierar, och även kärlet och luften ska kylas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Temperaturen är konstant medan vattnet fryser. Tiden kan avvika eftersom effekten varierar och även kärlet och luften kyls.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet svalnar till 0 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_1=4{,}18\\cdot1{,}5\\cdot20=125{,}4\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet fryser: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot1{,}5=501\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Isen svalnar till −18 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_3=2{,}10\\cdot1{,}5\\cdot18=56{,}7\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=125{,}4+501+56{,}7=683{,}1\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 683 kJ.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{683\\,100}{90}=7590\\ \\mathrm{s}\\]</div><div class=\"facit-matte\">\\[\\frac{7590}{3600}\\approx2{,}1\\ \\mathrm{h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 590 s, alltså cirka 2,1 timmar.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Temperaturen är konstant under frysningen</p><p>Vattnet är 0 °C tills allt har frusit.</p></li><li><p class=\"facit-rubrik\">Varför tiden kan avvika</p><p>Kylskåpets effekt varierar, och även kärlet och luften ska kylas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Temperaturen är konstant medan vattnet fryser. Tiden kan avvika eftersom effekten varierar och även kärlet och luften kyls.</p></div></div></div>",
     "familj": "Fasövergångar och värmekurvor",
     "familjNyckel": "fasandring__fasovergangar_i_natur_och_teknik",
     "formaga": [
@@ -101842,7 +101842,8 @@ window.BANK = [
           },
           {
             "txt": "Resistansen är konstant.",
-            "ratt": true
+            "ratt": true,
+            "kommentar": "Lutningen \\(\\dfrac{U}{I}\\) är lika stor längs hela linjen."
           },
           {
             "txt": "Resistansen är noll.",
@@ -113467,7 +113468,7 @@ window.BANK = [
     "typ": "bindningsenergi och isotopjämförelse",
     "poang": "(1/0/0)",
     "t": "<p>Kol-12 och kol-14 är isotoper. Hur stor är skillnaden i neutronantal mellan kärnorna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal neutroner: \\(N=A-Z\\)</p><div class=\"facit-matte\">\\[N_{14}=14-6=8,\\qquad N_{12}=12-6=6\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[8-6=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal neutroner: \\(N=A-Z\\)</p><div class=\"facit-matte\">\\[N_{14}=14-6=8,\\qquad N_{12}=12-6=6\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i antal neutroner</p><div class=\"facit-matte\">\\[8-6=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
     "familj": "Nuklidbeteckning och isotoper",
     "formaga": [
       "procedur",
@@ -114438,7 +114439,7 @@ window.BANK = [
     "niva": "E",
     "poang": "(1/0/0)",
     "t": "<p>Kärna X har 20 nukleoner och bindningsenergin 7,9 MeV per nukleon. Kärna Y har 56 nukleoner och 8,7 MeV per nukleon. Hur mycket större är Y:s totala bindningsenergi?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bindningsenergi: \\(E_b=A\\cdot\\frac{E_b}{A}\\)</p><p>Kärna X:</p><div class=\"facit-matte\">\\[20\\cdot7{,}9=158\\ \\mathrm{MeV}\\]</div><p>Kärna Y:</p><div class=\"facit-matte\">\\[56\\cdot8{,}7=487{,}2\\ \\mathrm{MeV}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[487{,}2-158=329{,}2\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 329 MeV.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bindningsenergi: \\(E_b=A\\cdot\\frac{E_b}{A}\\)</p><p>Kärna X:</p><div class=\"facit-matte\">\\[20\\cdot7{,}9=158\\ \\mathrm{MeV}\\]</div><p>Kärna Y:</p><div class=\"facit-matte\">\\[56\\cdot8{,}7=487{,}2\\ \\mathrm{MeV}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i bindningsenergi</p><div class=\"facit-matte\">\\[487{,}2-158=329{,}2\\ \\mathrm{MeV}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 329 MeV.</p></div>",
     "familj": "Massdefekt och bindningsenergi",
     "formaga": [
       "procedur"
@@ -119468,7 +119469,28 @@ window.BANK = [
     "familjTidigare": [
       "Tyngdpunkt och stabilitet"
     ],
-    "alternativ": [{"txt": "Högre tyngdpunkt och smalare stödyta.", "ratt": false, "kommentar": "Både en högre tyngdpunkt och en smalare stödyta gör att föremålet välter lättare."}, {"txt": "Lägre tyngdpunkt och bredare stödyta.", "ratt": true}, {"txt": "Högre tyngdpunkt och bredare stödyta.", "ratt": false, "kommentar": "En högre tyngdpunkt gör att föremålet välter lättare."}, {"txt": "Lägre tyngdpunkt och smalare stödyta.", "ratt": false, "kommentar": "En smalare stödyta gör att föremålet välter lättare."}]
+    "alternativ": [
+      {
+        "txt": "Högre tyngdpunkt och smalare stödyta.",
+        "ratt": false,
+        "kommentar": "Både en högre tyngdpunkt och en smalare stödyta gör att föremålet välter lättare."
+      },
+      {
+        "txt": "Lägre tyngdpunkt och bredare stödyta.",
+        "ratt": true,
+        "kommentar": "Då krävs större lutning innan lodlinjen från tyngdpunkten når kanten."
+      },
+      {
+        "txt": "Högre tyngdpunkt och bredare stödyta.",
+        "ratt": false,
+        "kommentar": "En högre tyngdpunkt gör att föremålet välter lättare."
+      },
+      {
+        "txt": "Lägre tyngdpunkt och smalare stödyta.",
+        "ratt": false,
+        "kommentar": "En smalare stödyta gör att föremålet välter lättare."
+      }
+    ]
   },
   {
     "id": "4.311",
@@ -119509,7 +119531,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(0/1/0)",
     "t": "<p>En rektangulär låda är 0,80 m hög och 0,50 m bred. Massan är jämnt fördelad. Lådan vrids långsamt kring en nedre kant i breddens riktning. Den glider inte. Hur stor vinkel från lådans ursprungliga vertikala läge gör att tyngdpunkten hamnar rakt över kanten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tippgräns: tyngdpunkten rakt över kanten: \\(\\tan\\theta=\\dfrac{b/2}{h/2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\tan\\theta=\\frac{0{,}25}{0{,}40}\\\\&\\Rightarrow\\ \\theta\\approx32{,}0^\\circ\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32,0°.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tippgräns: \\(\\tan\\theta=\\dfrac{b/2}{h/2}\\)</p><p>I gränsläget ligger tyngdpunkten rakt över kanten.</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\tan\\theta=\\frac{0{,}25}{0{,}40}\\\\&\\Rightarrow\\ \\theta\\approx32{,}0^\\circ\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32,0°.</p></div>",
     "familj": "Tyngdpunkt och tippning",
     "formaga": [
       "modellering",
@@ -119819,7 +119841,7 @@ window.BANK = [
     "typ": "lastbil på sluttning",
     "poang": "(0/1/0)",
     "t": "<p>En lastbil står på tvären mot en sluttning. Avståndet mellan däckens kontaktpunkter tvärs över bilen är 2,4 m. Tyngdpunkten ligger mitt mellan dem, 2,2 m över vägen när den är horisontell. Bilen kan inte glida. Vid vilken lutning nås gränsen till tippning?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tippgräns: tyngdpunkten rakt över kanten: \\(\\tan\\theta=\\dfrac{b/2}{h}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\tan\\theta=\\frac{1{,}2}{2{,}2}\\\\&\\Rightarrow\\ \\theta\\approx28{,}6^\\circ\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28,6°.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tippgräns: \\(\\tan\\theta=\\dfrac{b/2}{h}\\)</p><p>I gränsläget ligger tyngdpunkten rakt över kanten.</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\tan\\theta=\\frac{1{,}2}{2{,}2}\\\\&\\Rightarrow\\ \\theta\\approx28{,}6^\\circ\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28,6°.</p></div>",
     "id": "4.513",
     "miniräknare": true,
     "geogebra": false,
@@ -122956,7 +122978,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(0/2/0)",
     "t": "<p>En lätt ring är i jämvikt. Den påverkas av 150 N åt höger, en snörkraft uppåt åt vänster i vinkeln 28° mot horisontellt och en okänd vertikal kraft nedåt.</p><p>Bestäm den vertikala kraftens storlek.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågrät jämvikt: \\(F_{\\text{höger}}=F_{\\text{vänster}}\\)</p><div class=\"facit-matte\">\\[F_s\\cos28^\\circ=150\\]</div></li><li><p class=\"facit-rubrik\">Lodrät jämvikt: \\(F_{\\text{upp}}=F_{\\text{ned}}\\)</p><div class=\"facit-matte\">\\[F=F_s\\sin28^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Kombinera</p><div class=\"facit-matte\">\\[F=150\\tan28^\\circ\\approx79{,}76\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 79,76 N.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågrät jämvikt: \\(F_{\\text{höger}}=F_{\\text{vänster}}\\)</p><div class=\"facit-matte\">\\[F_s\\cos28^\\circ=150\\]</div></li><li><p class=\"facit-rubrik\">Lodrät jämvikt: \\(F_{\\text{upp}}=F_{\\text{ned}}\\)</p><div class=\"facit-matte\">\\[F=F_s\\sin28^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Kombinera ekvationerna: \\(F=150\\tan28^\\circ\\)</p><div class=\"facit-matte\">\\[F=150\\tan28^\\circ\\approx79{,}76\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 79,76 N.</p></div>",
     "familj": "Snörkrafter och jämvikt",
     "formaga": [
       "modellering",
@@ -123285,7 +123307,7 @@ window.BANK = [
     "typ": "fjäder och vikt över trissa",
     "poang": "(1/0/0)",
     "t": "<p>En fjäder med fjäderkonstanten 50 N/m är fäst i ett bord. Ett snöre från fjädern går över en trissa i taket till en hängande vikt med massan 1,0 kg. Allt är stilla. Hur mycket är fjädern förlängd?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"360\" height=\"250\" role=\"img\" aria-label=\"En fjäder med fjäderkonstanten 50 N/m är fäst i ett bord. Ett snöre från fjädern går över en trissa i taket till en hängande vikt med massan 1,0 kg.\" style=\"max-width:100%;height:auto\"><title>En fjäder med fjäderkonstanten 50 N/m är fäst i ett bord. Ett snöre från fjädern går över en trissa i taket till en hängande vikt med massan 1,0 kg.</title><rect width=\"360\" height=\"250\" fill=\"#fff\"/><rect x=\"60.0\" y=\"8.0\" width=\"240.0\" height=\"12.0\" rx=\"0\" fill=\"#c9d0d5\" stroke=\"#203746\" stroke-width=\"1.6\"/><line x1=\"66.0\" y1=\"8.0\" x2=\"74.0\" y2=\"0.0\" stroke=\"#526777\" stroke-width=\"1\"/><line x1=\"80.0\" y1=\"8.0\" x2=\"88.0\" y2=\"0.0\" stroke=\"#526777\" stroke-width=\"1\"/><line x1=\"94.0\" y1=\"8.0\" x2=\"102.0\" y2=\"0.0\" stroke=\"#526777\" stroke-width=\"1\"/><line x1=\"108.0\" y1=\"8.0\" x2=\"116.0\" y2=\"0.0\" stroke=\"#526777\" stroke-width=\"1\"/><line x1=\"122.0\" y1=\"8.0\" x2=\"130.0\" y2=\"0.0\" stroke=\"#526777\" stroke-width=\"1\"/><line x1=\"136.0\" y1=\"8.0\" x2=\"144.0\" y2=\"0.0\" stroke=\"#526777\" stroke-width=\"1\"/><line x1=\"150.0\" y1=\"8.0\" x2=\"158.0\" y2=\"0.0\" stroke=\"#526777\" stroke-width=\"1\"/><line x1=\"164.0\" y1=\"8.0\" x2=\"172.0\" y2=\"0.0\" stroke=\"#526777\" stroke-width=\"1\"/><line x1=\"178.0\" y1=\"8.0\" x2=\"186.0\" y2=\"0.0\" stroke=\"#526777\" stroke-width=\"1\"/><line x1=\"192.0\" y1=\"8.0\" x2=\"200.0\" y2=\"0.0\" stroke=\"#526777\" stroke-width=\"1\"/><line x1=\"206.0\" y1=\"8.0\" x2=\"214.0\" y2=\"0.0\" stroke=\"#526777\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"8.0\" x2=\"228.0\" y2=\"0.0\" stroke=\"#526777\" stroke-width=\"1\"/><line x1=\"234.0\" y1=\"8.0\" x2=\"242.0\" y2=\"0.0\" stroke=\"#526777\" stroke-width=\"1\"/><line x1=\"248.0\" y1=\"8.0\" x2=\"256.0\" y2=\"0.0\" stroke=\"#526777\" stroke-width=\"1\"/><line x1=\"262.0\" y1=\"8.0\" x2=\"270.0\" y2=\"0.0\" stroke=\"#526777\" stroke-width=\"1\"/><line x1=\"276.0\" y1=\"8.0\" x2=\"284.0\" y2=\"0.0\" stroke=\"#526777\" stroke-width=\"1\"/><line x1=\"290.0\" y1=\"8.0\" x2=\"298.0\" y2=\"0.0\" stroke=\"#526777\" stroke-width=\"1\"/><line x1=\"180.0\" y1=\"20.0\" x2=\"180.0\" y2=\"40.0\" stroke=\"#203746\" stroke-width=\"2\"/><circle cx=\"180.0\" cy=\"58.0\" r=\"18.0\" fill=\"#c9d0d5\" stroke=\"#203746\" stroke-width=\"2\"/><circle cx=\"180.0\" cy=\"58.0\" r=\"3\" fill=\"#203746\" stroke=\"#203746\" stroke-width=\"1\"/><rect x=\"90.0\" y=\"212.0\" width=\"160.0\" height=\"12.0\" rx=\"2\" fill=\"#b98b5a\" stroke=\"#203746\" stroke-width=\"2\"/><polyline points=\"162,212 155,208 169,202 155,196 169,190 155,184 169,178 155,172 169,166 155,160 169,154 155,148 169,142 162,136\" fill=\"none\" stroke=\"#526777\" stroke-width=\"2\"/><line x1=\"162.0\" y1=\"136.0\" x2=\"162.0\" y2=\"58.0\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"198.0\" y1=\"58.0\" x2=\"198.0\" y2=\"140.0\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"182.0\" y=\"140.0\" width=\"32.0\" height=\"30.0\" rx=\"3\" fill=\"#e07a5f\" stroke=\"#203746\" stroke-width=\"2\"/><text x=\"198.0\" y=\"160.0\" fill=\"#fff\" font-family=\"Arial,sans-serif\" font-size=\"10\" text-anchor=\"middle\" font-weight=\"bold\">1,0 kg</text><text x=\"150.0\" y=\"176.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" font-weight=\"bold\">50 N/m</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ideal trissa: samma spännkraft \\(F_s\\) i hela snöret: \\(F_s\\) är viktens tyngd</p><div class=\"facit-matte\">\\[F_s=1{,}0\\cdot9{,}82=9{,}82\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\)</p><div class=\"facit-matte\">\\[x=\\frac{9{,}82}{50}\\approx0{,}196\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,20 m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ideal trissa: samma spännkraft \\(F_s\\) i hela snöret</p><p>Spännkraften är lika stor som viktens tyngd.</p><div class=\"facit-matte\">\\[F_s=1{,}0\\cdot9{,}82=9{,}82\\ \\mathrm N\\]</div></li><li><p class=\"facit-rubrik\">Hookes lag: \\(F=kx\\)</p><div class=\"facit-matte\">\\[x=\\frac{9{,}82}{50}\\approx0{,}196\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,20 m.</p></div>",
     "id": "4.674",
     "miniräknare": true,
     "geogebra": false,
@@ -129479,7 +129501,7 @@ window.BANK = [
     "poang": "(3/0/0)",
     "t": "<ol type=\"a\"><li>En järnbit med massan 55 g värms från 25 °C till 1538 °C och smälter. Hur mycket energi behövs?</li><li>En isbit med massan 18 g och temperaturen −18 °C ska värmas till 0 °C och smälta. Hur mycket energi behövs?</li><li>Vatten vid 21 °C tillförs 0,10 MJ. Det värms till 100 °C och förångas helt. Hur mycket vatten kan omvandlas till ånga?</li></ol>",
     "kgInstruktion": "Järnets specifika värmekapacitet är 0,45 kJ/(kg·K) och smältvärmet är 276 kJ/kg. Isens specifika värmekapacitet är 2,2 kJ/(kg·K). Isens smältvärme är 334 kJ/kg. Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K). Vattnets ångbildningsvärme är 2260 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm järnet: \\(E=cm\\Delta T\\)</p><p>Massan är 0,055 kg. Temperaturen ökar med 1538 − 25 = 1 513 K.</p><div class=\"facit-matte\">\\[E_1=0{,}45\\cdot0{,}055\\cdot1513\\approx37{,}4\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=276\\cdot0{,}055\\approx15{,}2\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[E=37{,}4+15{,}2=52{,}6\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 52,6 kJ, alltså 52 600 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm isen: \\(E=cm\\Delta T\\)</p><p>Massan är 0,018 kg.</p><div class=\"facit-matte\">\\[E_1=2{,}2\\cdot0{,}018\\cdot18\\approx0{,}71\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot0{,}018\\approx6{,}01\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[E=0{,}71+6{,}01=6{,}72\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,72 kJ, alltså 6 720 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi för ett kilogram: \\(c\\Delta T+l_{\\text{å}}\\)</p><p>Temperaturen ökar med 100 − 21 = 79 K.</p><div class=\"facit-matte\">\\[4{,}18\\cdot79+2260\\approx2590\\ \\mathrm{kJ/kg}\\]</div></li><li><p class=\"facit-rubrik\">Vattnets massa: energin delad med energin per kilogram</p><p>Energin är 0,10 MJ = 100 kJ.</p><div class=\"facit-matte\">\\[m=\\frac{100}{2590}\\approx0{,}0386\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0386 kg, alltså 38,6 g.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm järnet: \\(E=cm\\Delta T\\)</p><p>Massan är 0,055 kg. Temperaturen ökar med 1538 − 25 = 1 513 K.</p><div class=\"facit-matte\">\\[E_1=0{,}45\\cdot0{,}055\\cdot1513\\approx37{,}4\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=276\\cdot0{,}055\\approx15{,}2\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=37{,}4+15{,}2=52{,}6\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 52,6 kJ, alltså 52 600 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm isen: \\(E=cm\\Delta T\\)</p><p>Massan är 0,018 kg.</p><div class=\"facit-matte\">\\[E_1=2{,}2\\cdot0{,}018\\cdot18\\approx0{,}71\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot0{,}018\\approx6{,}01\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=0{,}71+6{,}01=6{,}72\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,72 kJ, alltså 6 720 J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi för ett kilogram: \\(c\\Delta T+l_{\\text{å}}\\)</p><p>Temperaturen ökar med 100 − 21 = 79 K.</p><div class=\"facit-matte\">\\[4{,}18\\cdot79+2260\\approx2590\\ \\mathrm{kJ/kg}\\]</div></li><li><p class=\"facit-rubrik\">Vattnets massa: energin delad med energin per kilogram</p><p>Energin är 0,10 MJ = 100 kJ.</p><div class=\"facit-matte\">\\[m=\\frac{100}{2590}\\approx0{,}0386\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0386 kg, alltså 38,6 g.</p></div></div></div>",
     "id": "7.191",
     "miniräknare": true,
     "geogebra": false,
@@ -129522,7 +129544,7 @@ window.BANK = [
         "etikett": "a",
         "fraga": "Hur mycket energi behövs? ",
         "t": "<p>En järnbit med massan 55 g värms från 25 °C till 1538 °C och smälter.</p><p>Hur mycket energi behövs?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm järnet: \\(E=cm\\Delta T\\)</p><p>Massan är 0,055 kg. Temperaturen ökar med 1538 − 25 = 1 513 K.</p><div class=\"facit-matte\">\\[E_1=0{,}45\\cdot0{,}055\\cdot1513\\approx37{,}4\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=276\\cdot0{,}055\\approx15{,}2\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[E=37{,}4+15{,}2=52{,}6\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 52,6 kJ, alltså 52 600 J.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm järnet: \\(E=cm\\Delta T\\)</p><p>Massan är 0,055 kg. Temperaturen ökar med 1538 − 25 = 1 513 K.</p><div class=\"facit-matte\">\\[E_1=0{,}45\\cdot0{,}055\\cdot1513\\approx37{,}4\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=276\\cdot0{,}055\\approx15{,}2\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=37{,}4+15{,}2=52{,}6\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 52,6 kJ, alltså 52 600 J.</p></div>",
         "ledtrad": "<p>Hur mycket ska järnet värmas innan det börjar smälta?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -129534,7 +129556,7 @@ window.BANK = [
         "etikett": "b",
         "fraga": "Hur mycket energi behövs? ",
         "t": "<p>En isbit med massan 18 g och temperaturen −18 °C ska värmas till 0 °C och smälta.</p><p>Hur mycket energi behövs?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm isen: \\(E=cm\\Delta T\\)</p><p>Massan är 0,018 kg.</p><div class=\"facit-matte\">\\[E_1=2{,}2\\cdot0{,}018\\cdot18\\approx0{,}71\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot0{,}018\\approx6{,}01\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[E=0{,}71+6{,}01=6{,}72\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,72 kJ, alltså 6 720 J.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm isen: \\(E=cm\\Delta T\\)</p><p>Massan är 0,018 kg.</p><div class=\"facit-matte\">\\[E_1=2{,}2\\cdot0{,}018\\cdot18\\approx0{,}71\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot0{,}018\\approx6{,}01\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=0{,}71+6{,}01=6{,}72\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,72 kJ, alltså 6 720 J.</p></div>",
         "ledtrad": "<p>Vilken temperatur måste isen ha innan den kan smälta?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -129574,7 +129596,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Man vill omvandla 40,0 g is vid −10 °C till vattenånga vid 110 °C.</p><p>Hur mycket energi behövs totalt?</p>",
     "kgInstruktion": "Isens specifika värmekapacitet är 2,2 kJ/(kg·K). Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K). Ångans specifika värmekapacitet är 2,08 kJ/(kg·K). Isens smältvärme är 334 kJ/kg. Vattnets ångbildningsvärme är 2260 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm isen till 0 °C: \\(E=cm\\Delta T\\)</p><p>Massan är 0,0400 kg.</p><div class=\"facit-matte\">\\[E_1=2{,}2\\cdot0{,}0400\\cdot10=0{,}88\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot0{,}0400=13{,}36\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Värm vattnet till 100 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_3=4{,}18\\cdot0{,}0400\\cdot100=16{,}72\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Förångning: \\(E=l_{\\text{å}} m\\)</p><div class=\"facit-matte\">\\[E_4=2260\\cdot0{,}0400=90{,}4\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Värm ångan till 110 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_5=2{,}08\\cdot0{,}0400\\cdot10\\approx0{,}83\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[E=0{,}88+13{,}36+16{,}72+90{,}4+0{,}83\\approx122\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 122 kJ, alltså 122 000 J.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm isen till 0 °C: \\(E=cm\\Delta T\\)</p><p>Massan är 0,0400 kg.</p><div class=\"facit-matte\">\\[E_1=2{,}2\\cdot0{,}0400\\cdot10=0{,}88\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot0{,}0400=13{,}36\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Värm vattnet till 100 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_3=4{,}18\\cdot0{,}0400\\cdot100=16{,}72\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Förångning: \\(E=l_{\\text{å}} m\\)</p><div class=\"facit-matte\">\\[E_4=2260\\cdot0{,}0400=90{,}4\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Värm ångan till 110 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_5=2{,}08\\cdot0{,}0400\\cdot10\\approx0{,}83\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=0{,}88+13{,}36+16{,}72+90{,}4+0{,}83\\approx122\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 122 kJ, alltså 122 000 J.</p></div>",
     "id": "7.192",
     "miniräknare": true,
     "geogebra": false,
@@ -129924,7 +129946,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>En isklump med massan 5,0 kg och temperaturen 0 °C ska smälta. Vattnet värms sedan till 30 °C.</p><p>Hur mycket energi behövs totalt?</p>",
     "kgInstruktion": "Isens smältvärme är 334 kJ/kg. Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_1=334\\cdot5{,}0=1670\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Värm smältvattnet: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_2=4{,}18\\cdot5{,}0\\cdot30=627\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[E=1670+627=2297\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,30 MJ, alltså 2 300 000 J.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_1=334\\cdot5{,}0=1670\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Värm smältvattnet: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_2=4{,}18\\cdot5{,}0\\cdot30=627\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=1670+627=2297\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,30 MJ, alltså 2 300 000 J.</p></div>",
     "id": "7.199",
     "miniräknare": true,
     "geogebra": false,
@@ -130042,7 +130064,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>I en jordkällare står en tunna med 50 kg vatten vid 10 °C. Vattnet avger energi med effekten 1,2 kW när det svalnar och fryser.</p><p>Hur lång tid tar det tills allt vatten är is vid 0 °C?</p>",
     "kgInstruktion": "Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K). Isens smältvärme är 334 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet svalnar till 0 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_1=4{,}18\\cdot50\\cdot10=2090\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet fryser: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot50=16\\,700\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[E=2090+16\\,700=18\\,790\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{18\\,790}{1{,}2}\\approx15\\,658\\ \\mathrm{s}\\]</div><div class=\"facit-matte\">\\[\\frac{15\\,658}{3600}\\approx4{,}35\\ \\mathrm{h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,35 h.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet svalnar till 0 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_1=4{,}18\\cdot50\\cdot10=2090\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet fryser: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot50=16\\,700\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=2090+16\\,700=18\\,790\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{18\\,790}{1{,}2}\\approx15\\,658\\ \\mathrm{s}\\]</div><div class=\"facit-matte\">\\[\\frac{15\\,658}{3600}\\approx4{,}35\\ \\mathrm{h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,35 h.</p></div>",
     "id": "7.203",
     "miniräknare": true,
     "geogebra": false,
@@ -130225,7 +130247,7 @@ window.BANK = [
     "poang": "(2/0/0)",
     "t": "<p>I ett frysfack kyls 0,200 kg vatten vid 16 °C med effekten 0,100 kW tills allt vatten är is vid 0 °C.</p><ol type=\"a\"><li>Hur lång tid tar det? Bortse från kärlet.</li><li>Vattnet står i stället i ett kopparkärl med massan 0,200 kg vid 16 °C. Hur lång tid tar kylningen och frysningen?</li></ol>",
     "kgInstruktion": "Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K). Isens smältvärme är 334 kJ/kg. Kopparns specifika värmekapacitet är 0,385 kJ/(kg·K).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet svalnar till 0 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_1=4{,}18\\cdot0{,}200\\cdot16\\approx13{,}38\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet fryser: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot0{,}200=66{,}8\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{13{,}38+66{,}8}{0{,}100}\\approx802\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 802 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kärlet svalnar till 0 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_3=0{,}385\\cdot0{,}200\\cdot16\\approx1{,}23\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><p>Vattnet avger 13,38 + 66,8 = 80,18 kJ när det svalnar och fryser.</p><div class=\"facit-matte\">\\[E=80{,}18+1{,}23=81{,}41\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{81{,}41}{0{,}100}\\approx814\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 814 s.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet svalnar till 0 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_1=4{,}18\\cdot0{,}200\\cdot16\\approx13{,}38\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet fryser: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot0{,}200=66{,}8\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{13{,}38+66{,}8}{0{,}100}\\approx802\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 802 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kärlet svalnar till 0 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_3=0{,}385\\cdot0{,}200\\cdot16\\approx1{,}23\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><p>Vattnet avger 13,38 + 66,8 = 80,18 kJ när det svalnar och fryser.</p><div class=\"facit-matte\">\\[E=80{,}18+1{,}23=81{,}41\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{81{,}41}{0{,}100}\\approx814\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 814 s.</p></div></div></div>",
     "id": "7.209",
     "miniräknare": true,
     "geogebra": false,
@@ -130276,7 +130298,7 @@ window.BANK = [
         "etikett": "b",
         "fraga": "Ett kopparkärl med massan 0,200 kg innehåller 0,200 kg vatten, och båda har temperaturen 16 °C. Vattnet ska bli is vid 0 °C. För detta avger vattnet 80,18 kJ. Frysfacket för bort 0,100 kW. Hur lång tid tar kylningen och frysningen?",
         "t": "<p>Ett kopparkärl med massan 0,200 kg innehåller 0,200 kg vatten, och båda har temperaturen 16 °C. Vattnet ska bli is vid 0 °C. För detta avger vattnet 80,18 kJ. Frysfacket för bort 0,100 kW. Hur lång tid tar kylningen och frysningen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kärlet svalnar till 0 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_3=0{,}385\\cdot0{,}200\\cdot16\\approx1{,}23\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><p>Vattnet avger 13,38 + 66,8 = 80,18 kJ när det svalnar och fryser.</p><div class=\"facit-matte\">\\[E=80{,}18+1{,}23=81{,}41\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{81{,}41}{0{,}100}\\approx814\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 814 s.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kärlet svalnar till 0 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_3=0{,}385\\cdot0{,}200\\cdot16\\approx1{,}23\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><p>Vattnet avger 13,38 + 66,8 = 80,18 kJ när det svalnar och fryser.</p><div class=\"facit-matte\">\\[E=80{,}18+1{,}23=81{,}41\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{E}{t}\\), lös ut \\(t\\)</p><div class=\"facit-matte\">\\[t=\\frac{81{,}41}{0{,}100}\\approx814\\ \\mathrm{s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 814 s.</p></div>",
         "ledtrad": "<p>Vad mer ska kylas nu?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -130818,7 +130840,7 @@ window.BANK = [
     "poang": "(0/1/0)",
     "t": "<p>I en kylare blir 8,0 kg vattenånga vid 100 °C per timme vatten vid 50 °C. Kylvattnet värms från 10 °C till 45 °C. All energi från ångan tas upp av kylvattnet.</p><p>Hur mycket kylvatten behövs per timme?</p>",
     "kgInstruktion": "Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K). Vattnets ångbildningsvärme är 2260 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensation: \\(E=l_{\\text{å}} m\\)</p><div class=\"facit-matte\">\\[E_1=2260\\cdot8{,}0=18\\,080\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet svalnar till 50 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_2=4{,}18\\cdot8{,}0\\cdot50=1672\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[E=18\\,080+1672=19\\,752\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Kylvattnet tar upp: \\(E=cm\\Delta T\\), lös ut \\(m\\)</p><p>Temperaturen ökar med 45 − 10 = 35 K.</p><div class=\"facit-matte\">\\[m=\\frac{E}{c\\Delta T}=\\frac{19\\,752}{4{,}18\\cdot35}\\approx135\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 135 kg.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kondensation: \\(E=l_{\\text{å}} m\\)</p><div class=\"facit-matte\">\\[E_1=2260\\cdot8{,}0=18\\,080\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet svalnar till 50 °C: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_2=4{,}18\\cdot8{,}0\\cdot50=1672\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=18\\,080+1672=19\\,752\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Kylvattnet tar upp: \\(E=cm\\Delta T\\), lös ut \\(m\\)</p><p>Temperaturen ökar med 45 − 10 = 35 K.</p><div class=\"facit-matte\">\\[m=\\frac{E}{c\\Delta T}=\\frac{19\\,752}{4{,}18\\cdot35}\\approx135\\ \\mathrm{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 135 kg.</p></div>",
     "id": "7.222",
     "miniräknare": true,
     "geogebra": false,
@@ -137403,7 +137425,7 @@ window.BANK = [
     "typ": "energibalans längs en kuperad väg",
     "poang": "(1/2/0)",
     "t": "<p>En cyklist och cykeln har tillsammans massan 80 kg. Cyklisten färdas från A, som ligger 50 m över en vald nollnivå, till C, som ligger 25 m över samma nivå. Vägen är 1200 m lång och färden tar 109 s. Cyklistens nyttiga medeleffekt är 40 W, och luftmotstånd och friktion bromsar i genomsnitt med 20 N.</p><ol type=\"a\" style=\"display:grid;gap:0.85rem\"><li>Visa att farten i C är lika stor som farten i A.</li><li>Förklara varför resultatet gäller oberoende av hur vägens lutning varierar mellan punkterna, om de givna totalvärdena behålls.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbete och rörelseenergi: \\(W_{\\text{netto}}=\\Delta E_k\\)</p><div class=\"facit-matte\">\\[W_g+W_{\\text{cyklist}}+W_{\\text{mot}}=\\Delta E_k\\]</div><div class=\"facit-matte\">\\[W_g=80\\cdot9{,}82\\cdot25=19\\,640\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[W_{\\text{cyklist}}=40\\cdot109=4360\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[W_{\\text{mot}}=-20\\cdot1200=-24\\,000\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Summera</p><div class=\"facit-matte\">\\[\\Delta E_k=19\\,640+4360-24\\,000=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\Delta E_k=0\\), så farten i C är lika stor som i A.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdkraftens arbete beror bara på höjdskillnaden: \\(W_g=mg\\Delta h\\)</p><p>De andra arbetena bestäms av de givna totalvärdena. Samma arbeten ger samma ändring i rörelseenergi, hur backen än lutar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alla tre arbeten bestäms av totalvärden som inte beror på lutningen.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbete och rörelseenergi: \\(W_{\\text{netto}}=\\Delta E_k\\)</p><div class=\"facit-matte\">\\[W_g+W_{\\text{cyklist}}+W_{\\text{mot}}=\\Delta E_k\\]</div><div class=\"facit-matte\">\\[W_g=80\\cdot9{,}82\\cdot25=19\\,640\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[W_{\\text{cyklist}}=40\\cdot109=4360\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[W_{\\text{mot}}=-20\\cdot1200=-24\\,000\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop arbetena</p><div class=\"facit-matte\">\\[\\Delta E_k=19\\,640+4360-24\\,000=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\Delta E_k=0\\), så farten i C är lika stor som i A.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tyngdkraftens arbete beror bara på höjdskillnaden: \\(W_g=mg\\Delta h\\)</p><p>De andra arbetena bestäms av de givna totalvärdena. Samma arbeten ger samma ändring i rörelseenergi, hur backen än lutar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alla tre arbeten bestäms av totalvärden som inte beror på lutningen.</p></div></div></div>",
     "familj": "Blandat – energi och rörelsemängd",
     "formaga": [
       "modellering",
@@ -137585,7 +137607,7 @@ window.BANK = [
     "typ": "energibalans över flera backar",
     "poang": "(0/1/0)",
     "t": "<p>En cyklist och cykeln har tillsammans massan 80 kg. I punkten A är cyklisten 40 m över en vald nollnivå och har farten 10 m/s. I punkten C är höjden 30 m och farten 12 m/s. Vägen från A till C är 600 m lång, och ett konstant motstånd på 25 N bromsar cyklisten. Hur stort arbete uträttar cyklisten på vägen från A till C?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen: \\(W_{\\text{cyklist}}=\\Delta E_k+\\Delta E_p+F_{\\text{mot}}s\\)</p></li><li><p class=\"facit-rubrik\">Räkna ut termerna var för sig</p><div class=\"facit-matte\">\\[\\Delta E_k=\\frac{80(12^2-10^2)}{2}=1760\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[\\Delta E_p=80\\cdot9{,}82\\cdot(30-40)=-7856\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[F_{\\text{mot}}s=25\\cdot600=15\\,000\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Summera</p><div class=\"facit-matte\">\\[W=1760-7856+15\\,000=8904\\ \\mathrm J\\approx8{,}9\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,9 kJ.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen: \\(W_{\\text{cyklist}}=\\Delta E_k+\\Delta E_p+F_{\\text{mot}}s\\)</p></li><li><p class=\"facit-rubrik\">Räkna ut termerna var för sig</p><div class=\"facit-matte\">\\[\\Delta E_k=\\frac{80(12^2-10^2)}{2}=1760\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[\\Delta E_p=80\\cdot9{,}82\\cdot(30-40)=-7856\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[F_{\\text{mot}}s=25\\cdot600=15\\,000\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop de tre termerna</p><div class=\"facit-matte\">\\[W=1760-7856+15\\,000=8904\\ \\mathrm J\\approx8{,}9\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,9 kJ.</p></div>",
     "familj": "Nettoarbete och energiförluster",
     "formaga": [
       "modellering",
@@ -145497,7 +145519,7 @@ window.BANK = [
     "typ": "dubbel fart ger fyrdubbel bromssträcka",
     "poang": "(2/0/0)",
     "t": "<p>Bil A kör i 50 km/h och bil B i 100 km/h. Båda börjar bromsa direkt, utan reaktionstid, med samma konstanta retardation 3,50 m/s² till stillastående.</p><ol type=\"a\"><li>Bestäm kvoten mellan B:s och A:s stopptider.</li><li>Bestäm kvoten mellan B:s och A:s bromssträckor.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\) med \\(v=0\\)</p><div class=\"facit-matte\">\\[t=\\dfrac{v_0}{b}\\]</div><p>Med samma retardation är bromstiden proportionell mot startfarten.</p></li><li><p class=\"facit-rubrik\">Kvoten</p><div class=\"facit-matte\">\\[\\frac{t_B}{t_A}=\\frac{v_B/b}{v_A/b}=\\frac{100}{50}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bromssträcka till stillastående (tidlösa formeln med \\(v=0\\)): \\(s_b=\\dfrac{v_0^2}{2b}\\)</p><p>Med samma retardation är bromssträckan proportionell mot fartens kvadrat.</p></li><li><p class=\"facit-rubrik\">Kvoten</p><div class=\"facit-matte\">\\[\\frac{s_B}{s_A}=\\left(\\frac{v_B}{v_A}\\right)^2=\\left(\\frac{100}{50}\\right)^2=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\) med \\(v=0\\)</p><div class=\"facit-matte\">\\[t=\\dfrac{v_0}{b}\\]</div><p>Med samma retardation är bromstiden proportionell mot startfarten.</p></li><li><p class=\"facit-rubrik\">Kvoten mellan tiderna</p><div class=\"facit-matte\">\\[\\frac{t_B}{t_A}=\\frac{v_B/b}{v_A/b}=\\frac{100}{50}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bromssträcka till stillastående (tidlösa formeln med \\(v=0\\)): \\(s_b=\\dfrac{v_0^2}{2b}\\)</p><p>Med samma retardation är bromssträckan proportionell mot fartens kvadrat.</p></li><li><p class=\"facit-rubrik\">Kvoten mellan sträckorna</p><div class=\"facit-matte\">\\[\\frac{s_B}{s_A}=\\left(\\frac{v_B}{v_A}\\right)^2=\\left(\\frac{100}{50}\\right)^2=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div></div></div>",
     "id": "3.376",
     "miniräknare": true,
     "geogebra": false,
@@ -145532,7 +145554,7 @@ window.BANK = [
         "etikett": "a",
         "fraga": "Bestäm kvoten mellan B:s och A:s stopptider.",
         "t": "<p>Bil A kör i 50 km/h och bil B i 100 km/h. Båda börjar bromsa direkt, utan reaktionstid, med samma konstanta retardation 3,50 m/s² till stillastående.</p><p>Bestäm kvoten mellan B:s och A:s stopptider.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\) med \\(v=0\\)</p><div class=\"facit-matte\">\\[t=\\dfrac{v_0}{b}\\]</div><p>Med samma retardation är bromstiden proportionell mot startfarten.</p></li><li><p class=\"facit-rubrik\">Kvoten</p><div class=\"facit-matte\">\\[\\frac{t_B}{t_A}=\\frac{v_B/b}{v_A/b}=\\frac{100}{50}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastighetsformeln: \\(v=v_0+at\\) med \\(v=0\\)</p><div class=\"facit-matte\">\\[t=\\dfrac{v_0}{b}\\]</div><p>Med samma retardation är bromstiden proportionell mot startfarten.</p></li><li><p class=\"facit-rubrik\">Kvoten mellan tiderna</p><div class=\"facit-matte\">\\[\\frac{t_B}{t_A}=\\frac{v_B/b}{v_A/b}=\\frac{100}{50}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
         "ledtrad": "<p>Hur ändras stopptiden om farten blir dubbelt så stor?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -145543,7 +145565,7 @@ window.BANK = [
         "etikett": "b",
         "fraga": "Bestäm kvoten mellan B:s och A:s bromssträckor.",
         "t": "<p>Bil A kör i 50 km/h och bil B i 100 km/h. Båda börjar bromsa direkt, utan reaktionstid, med samma konstanta retardation 3,50 m/s² till stillastående.</p><p>Bestäm kvoten mellan B:s och A:s bromssträckor.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bromssträcka till stillastående (tidlösa formeln med \\(v=0\\)): \\(s_b=\\dfrac{v_0^2}{2b}\\)</p><p>Med samma retardation är bromssträckan proportionell mot fartens kvadrat.</p></li><li><p class=\"facit-rubrik\">Kvoten</p><div class=\"facit-matte\">\\[\\frac{s_B}{s_A}=\\left(\\frac{v_B}{v_A}\\right)^2=\\left(\\frac{100}{50}\\right)^2=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bromssträcka till stillastående (tidlösa formeln med \\(v=0\\)): \\(s_b=\\dfrac{v_0^2}{2b}\\)</p><p>Med samma retardation är bromssträckan proportionell mot fartens kvadrat.</p></li><li><p class=\"facit-rubrik\">Kvoten mellan sträckorna</p><div class=\"facit-matte\">\\[\\frac{s_B}{s_A}=\\left(\\frac{v_B}{v_A}\\right)^2=\\left(\\frac{100}{50}\\right)^2=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4.</p></div>",
         "ledtrad": "<p>Hur ändras bromssträckan om farten blir dubbelt så stor?</p>",
         "niva": "E",
         "poang": "(1/0/0)",
@@ -149335,7 +149357,7 @@ window.BANK = [
     "typ": "fartkvot uppför och nedför",
     "poang": "(0/2/2)",
     "t": "<p>En kloss skjuts uppför ett plan med farten \\(u\\). Planet lutar vinkeln \\(\\theta\\) och friktionstalet är \\(\\mu\\). Klossen stannar och glider sedan tillbaka ner till startpunkten. Anta att \\(\\mu\\lt\\tan\\theta\\).</p><ol type=\"a\" style=\"display:grid;gap:0.85rem\"><li>Ta fram förhållandet mellan farten \\(v\\) när klossen är tillbaka vid startpunkten och startfarten \\(u\\).</li><li>Vilket villkor måste gälla för att klossen ska börja glida nedåt igen? Kontrollera svaret för fallet utan friktion.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen upp och ned: \\(\\dfrac{u^2}{2}=gs(\\sin\\theta+\\mu\\cos\\theta)\\), \\(\\dfrac{v^2}{2}=gs(\\sin\\theta-\\mu\\cos\\theta)\\)</p></li><li><p class=\"facit-rubrik\">Dividera</p><div class=\"facit-matte\">\\[\\frac{v}{u}=\\sqrt{\\frac{\\tan\\theta-\\mu}{\\tan\\theta+\\mu}}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{v}{u}=\\sqrt{\\dfrac{\\tan\\theta-\\mu}{\\tan\\theta+\\mu}}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Acceleration nedför: \\(a=g(\\sin\\theta-\\mu\\cos\\theta)>0\\)</p><p>Det kräver \\(\\mu\\lt\\tan\\theta\\).</p></li><li><p class=\"facit-rubrik\">Sätt \\(\\mu=0\\)</p><div class=\"facit-matte\">\\[\\frac{v}{u}=1\\]</div><p>Utan friktion bevaras den mekaniska energin.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\mu\\lt\\tan\\theta\\). Utan friktion blir \\(v=u\\).</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen upp och ned: \\(\\dfrac{u^2}{2}=gs(\\sin\\theta+\\mu\\cos\\theta)\\), \\(\\dfrac{v^2}{2}=gs(\\sin\\theta-\\mu\\cos\\theta)\\)</p></li><li><p class=\"facit-rubrik\">Dividera ekvationerna och dra roten ur</p><div class=\"facit-matte\">\\[\\frac{v}{u}=\\sqrt{\\frac{\\tan\\theta-\\mu}{\\tan\\theta+\\mu}}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{v}{u}=\\sqrt{\\dfrac{\\tan\\theta-\\mu}{\\tan\\theta+\\mu}}\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Acceleration nedför: \\(a=g(\\sin\\theta-\\mu\\cos\\theta)>0\\)</p><p>Det kräver \\(\\mu\\lt\\tan\\theta\\).</p></li><li><p class=\"facit-rubrik\">Sätt \\(\\mu=0\\)</p><div class=\"facit-matte\">\\[\\frac{v}{u}=1\\]</div><p>Utan friktion bevaras den mekaniska energin.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\mu\\lt\\tan\\theta\\). Utan friktion blir \\(v=u\\).</p></div></div></div>",
     "familj": "Blandat – energi och rörelsemängd",
     "formaga": [
       "modellering",
@@ -157811,7 +157833,7 @@ window.BANK = [
     "typ": "friktionsarbete i backar",
     "poang": "(0/3/0)",
     "t": "<p>Bortse från luftmotståndet.</p><ol type=\"a\"><li>En snowboardåkare med massan 55 kg åker uppför en backe. Farten minskar från 20 m/s till 12 m/s medan höjden ökar med 5,0 m. Hur stort arbete uträttar friktionen på åkaren?</li><li>Åke har massan 100 kg och åker från stillastående nedför en 100 m hög backe. Friktionen tar bort 30,0 kJ mekanisk energi. Vilken fart har Åke längst ner?</li><li>En skidåkare med massan 75 kg har farten 8,0 m/s vid foten av en backe. Backen är 8,0 m lång och 1,8 m hög, och friktionskraften är 80 N. Vilken fart har skidåkaren på toppen?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Friktionens arbete: \\(W_f=\\Delta E_k+\\Delta E_p\\)</p><div class=\"facit-matte\">\\[\\Delta E_k=\\frac{55(12^2-20^2)}{2}=-7040\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[\\Delta E_p=55\\cdot9{,}82\\cdot5{,}0=2700{,}5\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Summera</p><div class=\"facit-matte\">\\[W_f=-7040+2700{,}5\\approx-4{,}34\\cdot10^3\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4{,}34\\cdot10^{3}\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen med förluster: \\(E_{\\text{start}}=E_{\\text{slut}}+E_{\\text{förlust}}\\)</p><div class=\"facit-matte\">\\[E_k=mgh-E_{\\text{förlust}}\\]</div><div class=\"facit-matte\">\\[E_k=100\\cdot9{,}82\\cdot100-30\\,000=68\\,200\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\Rightarrow v=\\sqrt{\\dfrac{2E_k}{m}}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot68\\,200}{100}}\\approx36{,}9\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36,9 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen med förluster: \\(E_{\\text{start}}=E_{\\text{slut}}+E_{\\text{förlust}}\\)</p><div class=\"facit-matte\">\\[E_{k,\\text{topp}}=E_{k,\\text{fot}}-mgh-fs\\]</div><div class=\"facit-matte\">\\[E_k=\\frac{75\\cdot8{,}0^2}{2}-75\\cdot9{,}82\\cdot1{,}8-80\\cdot8{,}0\\approx434{,}3\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\Rightarrow v=\\sqrt{\\dfrac{2E_k}{m}}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot434{,}3}{75}}\\approx3{,}40\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,40 m/s.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Friktionens arbete: \\(W_f=\\Delta E_k+\\Delta E_p\\)</p><div class=\"facit-matte\">\\[\\Delta E_k=\\frac{55(12^2-20^2)}{2}=-7040\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[\\Delta E_p=55\\cdot9{,}82\\cdot5{,}0=2700{,}5\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energiändringarna</p><div class=\"facit-matte\">\\[W_f=-7040+2700{,}5\\approx-4{,}34\\cdot10^3\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4{,}34\\cdot10^{3}\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen med förluster: \\(E_{\\text{start}}=E_{\\text{slut}}+E_{\\text{förlust}}\\)</p><div class=\"facit-matte\">\\[E_k=mgh-E_{\\text{förlust}}\\]</div><div class=\"facit-matte\">\\[E_k=100\\cdot9{,}82\\cdot100-30\\,000=68\\,200\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\Rightarrow v=\\sqrt{\\dfrac{2E_k}{m}}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot68\\,200}{100}}\\approx36{,}9\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36,9 m/s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energiprincipen med förluster: \\(E_{\\text{start}}=E_{\\text{slut}}+E_{\\text{förlust}}\\)</p><div class=\"facit-matte\">\\[E_{k,\\text{topp}}=E_{k,\\text{fot}}-mgh-fs\\]</div><div class=\"facit-matte\">\\[E_k=\\frac{75\\cdot8{,}0^2}{2}-75\\cdot9{,}82\\cdot1{,}8-80\\cdot8{,}0\\approx434{,}3\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}\\Rightarrow v=\\sqrt{\\dfrac{2E_k}{m}}\\)</p><div class=\"facit-matte\">\\[v=\\sqrt{\\frac{2\\cdot434{,}3}{75}}\\approx3{,}40\\ \\mathrm{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,40 m/s.</p></div></div></div>",
     "id": "5.493",
     "miniräknare": true,
     "geogebra": false,
@@ -157855,7 +157877,7 @@ window.BANK = [
         "etikett": "a",
         "fraga": "En snowboardåkare med massan 55 kg åker uppför en backe. Farten minskar från 20 m/s till 12 m/s medan höjden ökar med 5,0 m. Hur stort arbete uträttar friktionen på åkaren?",
         "t": "<p>Bortse från luftmotståndet.</p><p>En snowboardåkare med massan 55 kg åker uppför en backe. Farten minskar från 20 m/s till 12 m/s medan höjden ökar med 5,0 m. Hur stort arbete uträttar friktionen på åkaren?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Friktionens arbete: \\(W_f=\\Delta E_k+\\Delta E_p\\)</p><div class=\"facit-matte\">\\[\\Delta E_k=\\frac{55(12^2-20^2)}{2}=-7040\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[\\Delta E_p=55\\cdot9{,}82\\cdot5{,}0=2700{,}5\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Summera</p><div class=\"facit-matte\">\\[W_f=-7040+2700{,}5\\approx-4{,}34\\cdot10^3\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4{,}34\\cdot10^{3}\\) J.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Friktionens arbete: \\(W_f=\\Delta E_k+\\Delta E_p\\)</p><div class=\"facit-matte\">\\[\\Delta E_k=\\frac{55(12^2-20^2)}{2}=-7040\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[\\Delta E_p=55\\cdot9{,}82\\cdot5{,}0=2700{,}5\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energiändringarna</p><div class=\"facit-matte\">\\[W_f=-7040+2700{,}5\\approx-4{,}34\\cdot10^3\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4{,}34\\cdot10^{3}\\) J.</p></div>",
         "ledtrad": "<p>Hur mycket rörelseenergi förlorar åkaren? Hur mycket av den blir lägesenergi?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
@@ -157903,7 +157925,7 @@ window.BANK = [
     "typ": "brännboll och luftmotstånd",
     "poang": "(0/1/0)",
     "t": "<p>En brännboll med massan 75 g slås iväg från 1,2 m höjd med farten 40 m/s. På 20 m höjd har bollen farten 30 m/s. Hur stort arbete har luftmotståndet uträttat på bollen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Luftmotståndets arbete: \\(W=\\Delta E_k+\\Delta E_p\\)</p><p>75 g = 0,075 kg. Höjden ökar 20 − 1,2 = 18,8 m.</p><div class=\"facit-matte\">\\[\\Delta E_k=\\frac{0{,}075(30^2-40^2)}{2}=-26{,}25\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[\\Delta E_p=0{,}075\\cdot9{,}82\\cdot18{,}8\\approx13{,}85\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Summera</p><div class=\"facit-matte\">\\[W=-26{,}25+13{,}85\\approx-12{,}4\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −12,4 J.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Luftmotståndets arbete: \\(W=\\Delta E_k+\\Delta E_p\\)</p><p>75 g = 0,075 kg. Höjden ökar 20 − 1,2 = 18,8 m.</p><div class=\"facit-matte\">\\[\\Delta E_k=\\frac{0{,}075(30^2-40^2)}{2}=-26{,}25\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[\\Delta E_p=0{,}075\\cdot9{,}82\\cdot18{,}8\\approx13{,}85\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energiändringarna</p><div class=\"facit-matte\">\\[W=-26{,}25+13{,}85\\approx-12{,}4\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −12,4 J.</p></div>",
     "id": "5.494",
     "miniräknare": true,
     "geogebra": false,
@@ -159924,7 +159946,7 @@ window.BANK = [
     "typ": "bilmotorns arbete i backe",
     "poang": "(1/1/0)",
     "t": "<ol type=\"a\"><li>En skåpbil med massan 2100 kg kör 450 m uppför en backe. Backens lutningsvinkel \\(\\theta\\) uppfyller tan \\(\\theta=0{,}105\\). Farten ökar från 8,0 m/s till 18 m/s. Friktion och luftmotstånd bromsar med en konstant kraft på 550 N. Hur stort arbete uträttar motorn?</li><li>En skåpbils motor uträttar arbetet 1,5 MJ på 40 s. Hur stor är motorns medeleffekt?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjd: \\(\\sin\\theta=\\dfrac{\\tan\\theta}{\\sqrt{1+\\tan^2\\theta}}\\)</p><div class=\"facit-matte\">\\[\\sin\\theta=\\frac{0{,}105}{1{,}0055}\\approx0{,}10443\\]</div><div class=\"facit-matte\">\\[h=450\\cdot0{,}10443\\approx46{,}99\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Energiprincipen: \\(W=\\Delta E_k+\\Delta E_p+F_{\\text{mot}}s\\)</p><div class=\"facit-matte\">\\[\\Delta E_k=\\frac{2100(18^2-8{,}0^2)}{2}=273\\,000\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[\\Delta E_p=2100\\cdot9{,}82\\cdot46{,}99\\approx969\\,000\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[F_{\\text{mot}}s=550\\cdot450=247\\,500\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Summera</p><div class=\"facit-matte\">\\[W\\approx1{,}49\\cdot10^6\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}49\\cdot10^{6}\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{W}{t}\\)</p><div class=\"facit-matte\">\\[P=\\frac{1{,}5\\cdot10^6}{40}=37\\,500\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}75\\cdot10^{4}\\) W.</p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjd: \\(\\sin\\theta=\\dfrac{\\tan\\theta}{\\sqrt{1+\\tan^2\\theta}}\\)</p><div class=\"facit-matte\">\\[\\sin\\theta=\\frac{0{,}105}{1{,}0055}\\approx0{,}10443\\]</div><div class=\"facit-matte\">\\[h=450\\cdot0{,}10443\\approx46{,}99\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Energiprincipen: \\(W=\\Delta E_k+\\Delta E_p+F_{\\text{mot}}s\\)</p><div class=\"facit-matte\">\\[\\Delta E_k=\\frac{2100(18^2-8{,}0^2)}{2}=273\\,000\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[\\Delta E_p=2100\\cdot9{,}82\\cdot46{,}99\\approx969\\,000\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[F_{\\text{mot}}s=550\\cdot450=247\\,500\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop de tre termerna</p><div class=\"facit-matte\">\\[W\\approx1{,}49\\cdot10^6\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}49\\cdot10^{6}\\) J.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekt: \\(P=\\dfrac{W}{t}\\)</p><div class=\"facit-matte\">\\[P=\\frac{1{,}5\\cdot10^6}{40}=37\\,500\\ \\mathrm W\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}75\\cdot10^{4}\\) W.</p></div></div></div>",
     "id": "5.546",
     "miniräknare": true,
     "geogebra": false,
@@ -159963,7 +159985,7 @@ window.BANK = [
         "etikett": "a",
         "fraga": "En skåpbil med massan 2100 kg kör 450 m uppför en backe. Backens lutningsvinkel \\(\\theta\\) uppfyller tan \\(\\theta=0{,}105\\). Farten ökar från 8,0 m/s till 18 m/s. Friktion och luftmotstånd bromsar med en konstant kraft på 550 N. Hur stort arbete uträttar motorn?",
         "t": "<p>En skåpbil med massan 2100 kg kör 450 m uppför en backe. Backens lutningsvinkel \\(\\theta\\) uppfyller tan \\(\\theta=0{,}105\\). Farten ökar från 8,0 m/s till 18 m/s. Friktion och luftmotstånd bromsar med en konstant kraft på 550 N. Hur stort arbete uträttar motorn?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjd: \\(\\sin\\theta=\\dfrac{\\tan\\theta}{\\sqrt{1+\\tan^2\\theta}}\\)</p><div class=\"facit-matte\">\\[\\sin\\theta=\\frac{0{,}105}{1{,}0055}\\approx0{,}10443\\]</div><div class=\"facit-matte\">\\[h=450\\cdot0{,}10443\\approx46{,}99\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Energiprincipen: \\(W=\\Delta E_k+\\Delta E_p+F_{\\text{mot}}s\\)</p><div class=\"facit-matte\">\\[\\Delta E_k=\\frac{2100(18^2-8{,}0^2)}{2}=273\\,000\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[\\Delta E_p=2100\\cdot9{,}82\\cdot46{,}99\\approx969\\,000\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[F_{\\text{mot}}s=550\\cdot450=247\\,500\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Summera</p><div class=\"facit-matte\">\\[W\\approx1{,}49\\cdot10^6\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}49\\cdot10^{6}\\) J.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjd: \\(\\sin\\theta=\\dfrac{\\tan\\theta}{\\sqrt{1+\\tan^2\\theta}}\\)</p><div class=\"facit-matte\">\\[\\sin\\theta=\\frac{0{,}105}{1{,}0055}\\approx0{,}10443\\]</div><div class=\"facit-matte\">\\[h=450\\cdot0{,}10443\\approx46{,}99\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Energiprincipen: \\(W=\\Delta E_k+\\Delta E_p+F_{\\text{mot}}s\\)</p><div class=\"facit-matte\">\\[\\Delta E_k=\\frac{2100(18^2-8{,}0^2)}{2}=273\\,000\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[\\Delta E_p=2100\\cdot9{,}82\\cdot46{,}99\\approx969\\,000\\ \\mathrm J\\]</div><div class=\"facit-matte\">\\[F_{\\text{mot}}s=550\\cdot450=247\\,500\\ \\mathrm J\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop de tre termerna</p><div class=\"facit-matte\">\\[W\\approx1{,}49\\cdot10^6\\ \\mathrm J\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}49\\cdot10^{6}\\) J.</p></div>",
         "ledtrad": "<p>Hur många meter stiger skåpbilen? Vilka tre poster ska motorn stå för?</p>",
         "niva": "C",
         "poang": "(0/1/0)",
@@ -167812,7 +167834,7 @@ window.BANK = [
       {
         "txt": "Trycket halveras.",
         "ratt": true,
-        "kommentar": ""
+        "kommentar": "Samma kraft fördelas på dubbelt så stor area."
       },
       {
         "txt": "Trycket fördubblas.",
@@ -173791,7 +173813,7 @@ window.BANK = [
       {
         "txt": "De innehåller lika många molekyler.",
         "ratt": true,
-        "kommentar": ""
+        "kommentar": "Produkten \\(pV\\) är lika stor i båda, och temperaturen är densamma."
       },
       {
         "txt": "A innehåller flest molekyler.",
@@ -173862,7 +173884,7 @@ window.BANK = [
       {
         "txt": "Trycket ökar.",
         "ratt": true,
-        "kommentar": ""
+        "kommentar": "Molekylerna rör sig snabbare och stöter hårdare mot väggarna."
       },
       {
         "txt": "Trycket minskar.",
@@ -182532,7 +182554,7 @@ window.BANK = [
     "typ": "vilofriktion på lutande plan",
     "poang": "(1/0/0)",
     "t": "<p>En ryggsäck med massan 12 kg ligger stilla på en stenhäll som lutar 25°. Hur stor är friktionskraften på ryggsäcken?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vila längs planet: friktionen tar ut \\(mg\\sin\\alpha\\): \\(f=mg\\sin\\alpha\\)</p><div class=\"facit-matte\">\\[f=12\\cdot9{,}82\\sin25^\\circ\\approx49{,}8\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 49,8 N.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vila längs planet: \\(f=mg\\sin\\alpha\\)</p><p>Friktionen är lika stor som tyngdkraftens komposant längs planet.</p><div class=\"facit-matte\">\\[f=12\\cdot9{,}82\\sin25^\\circ\\approx49{,}8\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 49,8 N.</p></div>",
     "familj": "Krafter på lutande plan",
     "formaga": [
       "procedur"
@@ -183369,7 +183391,7 @@ window.BANK = [
     "typ": "bil i backe",
     "poang": "(1/0/0)",
     "t": "<p>En bil med massan 1,2 ton står stilla i en backe som lutar 12°. Hur stor är friktionskraften från vägen på bilen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vila längs backen: friktionen tar ut \\(mg\\sin\\alpha\\): \\(f=mg\\sin\\alpha\\)</p><div class=\"facit-matte\">\\[f=1200\\cdot9{,}82\\sin12^\\circ\\approx2450\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2450 N.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vila längs backen: \\(f=mg\\sin\\alpha\\)</p><p>Friktionen är lika stor som tyngdkraftens komposant längs backen.</p><div class=\"facit-matte\">\\[f=1200\\cdot9{,}82\\sin12^\\circ\\approx2450\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2450 N.</p></div>",
     "id": "4.587",
     "miniräknare": true,
     "geogebra": false,
@@ -185990,7 +186012,23 @@ window.BANK = [
     "spel": true,
     "miniräknare": true,
     "geogebra": false,
-    "alternativ": [{"txt": "A", "ratt": true}, {"txt": "B", "ratt": false, "kommentar": "Amperemetern ska sitta i serie med lampan, som i A, så att samma ström går genom båda."}, {"txt": "C", "ratt": false, "kommentar": "Amperemetern ska sitta i serie med lampan, som i A, så att samma ström går genom båda."}]
+    "alternativ": [
+      {
+        "txt": "A",
+        "ratt": true,
+        "kommentar": "Amperemetern sitter i serie, så lampans ström går genom den."
+      },
+      {
+        "txt": "B",
+        "ratt": false,
+        "kommentar": "Amperemetern ska sitta i serie med lampan, som i A, så att samma ström går genom båda."
+      },
+      {
+        "txt": "C",
+        "ratt": false,
+        "kommentar": "Amperemetern ska sitta i serie med lampan, som i A, så att samma ström går genom båda."
+      }
+    ]
   },
   {
     "id": "8.383",
@@ -186015,7 +186053,23 @@ window.BANK = [
     "spel": true,
     "miniräknare": true,
     "geogebra": false,
-    "alternativ": [{"txt": "A", "ratt": false, "kommentar": "Voltmetern ska kopplas parallellt över motståndet, som i B."}, {"txt": "B", "ratt": true}, {"txt": "C", "ratt": false, "kommentar": "Voltmetern ska kopplas parallellt över motståndet, som i B."}]
+    "alternativ": [
+      {
+        "txt": "A",
+        "ratt": false,
+        "kommentar": "Voltmetern ska kopplas parallellt över motståndet, som i B."
+      },
+      {
+        "txt": "B",
+        "ratt": true,
+        "kommentar": "Voltmetern sitter parallellt, med en spets på varje sida om motståndet."
+      },
+      {
+        "txt": "C",
+        "ratt": false,
+        "kommentar": "Voltmetern ska kopplas parallellt över motståndet, som i B."
+      }
+    ]
   },
   {
     "id": "8.384",
@@ -187522,7 +187576,7 @@ window.BANK = [
     "niva": "C",
     "poang": "(0/1/0)",
     "t": "<p>Två protoner påverkar varandra både med en elektrisk kraft och med gravitationskraft. Hur många gånger större är den elektriska kraften än gravitationskraften?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten mellan krafterna: \\(\\frac{F_e}{F_g}=\\frac{ke^2/r^2}{Gm_p^2/r^2}=\\frac{ke^2}{Gm_p^2}\\)</p><p>Avståndet finns i båda formlerna och förkortas bort.</p></li><li><p class=\"facit-rubrik\">Täljaren</p><div class=\"facit-matte\">\\[ke^2=8{,}99\\cdot10^9\\cdot(1{,}602\\cdot10^{-19})^2\\approx2{,}307\\cdot10^{-28}\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren</p><div class=\"facit-matte\">\\[Gm_p^2=6{,}67\\cdot10^{-11}\\cdot(1{,}673\\cdot10^{-27})^2\\approx1{,}867\\cdot10^{-64}\\]</div></li><li><p class=\"facit-rubrik\">Kvoten</p><div class=\"facit-matte\">\\[\\frac{2{,}307\\cdot10^{-28}}{1{,}867\\cdot10^{-64}}\\approx1{,}24\\cdot10^{36}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}24\\cdot10^{36}\\) gånger större.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten mellan krafterna: \\(\\frac{F_e}{F_g}=\\frac{ke^2/r^2}{Gm_p^2/r^2}=\\frac{ke^2}{Gm_p^2}\\)</p><p>Avståndet finns i båda formlerna och förkortas bort.</p></li><li><p class=\"facit-rubrik\">Täljaren</p><div class=\"facit-matte\">\\[ke^2=8{,}99\\cdot10^9\\cdot(1{,}602\\cdot10^{-19})^2\\approx2{,}307\\cdot10^{-28}\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren</p><div class=\"facit-matte\">\\[Gm_p^2=6{,}67\\cdot10^{-11}\\cdot(1{,}673\\cdot10^{-27})^2\\approx1{,}867\\cdot10^{-64}\\]</div></li><li><p class=\"facit-rubrik\">Kvoten mellan krafterna</p><div class=\"facit-matte\">\\[\\frac{2{,}307\\cdot10^{-28}}{1{,}867\\cdot10^{-64}}\\approx1{,}24\\cdot10^{36}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}24\\cdot10^{36}\\) gånger större.</p></div>",
     "familj": "De fyra fundamentala krafterna",
     "formaga": [
       "problemlösning",
@@ -194509,7 +194563,7 @@ window.BANK = [
     "typ": "bomb delas",
     "poang": "(0/1/0)",
     "t": "<p>Ett föremål med massan 7,0 kg ligger stilla och exploderar i två delar med massorna 2,0 kg och 5,0 kg. Den tyngre delen får rörelseenergin 100 J. Hur stor rörelseenergi får den lättare delen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras och är noll från början</p><p>Delarna får lika stora rörelsemängder \\(p\\) åt motsatta håll.</p></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}=\\dfrac{p^2}{2m}\\)</p><p>När \\(p\\) är lika stor får delen med minst massa störst rörelseenergi. Massan 2,0 kg är 2,5 gånger mindre än 5,0 kg.</p><div class=\"facit-matte\">\\[\\frac{5{,}0}{2{,}0}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut energin</p><div class=\"facit-matte\">\\[E_k=2{,}5\\cdot100=250\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 250 J.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rörelsemängden bevaras och är noll från början</p><p>Delarna får lika stora rörelsemängder \\(p\\) åt motsatta håll.</p></li><li><p class=\"facit-rubrik\">Rörelseenergi: \\(E_k=\\dfrac{mv^2}{2}=\\dfrac{p^2}{2m}\\)</p><p>När \\(p\\) är lika stor får delen med minst massa störst rörelseenergi. Massan 5,0 kg är 2,5 gånger så stor som 2,0 kg.</p><div class=\"facit-matte\">\\[\\frac{5{,}0}{2{,}0}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut energin</p><div class=\"facit-matte\">\\[E_k=2{,}5\\cdot100=250\\ \\mathrm{J}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 250 J.</p></div>",
     "id": "5.454",
     "miniräknare": true,
     "geogebra": false,
@@ -196748,7 +196802,7 @@ window.BANK = [
       {
         "txt": "De ger lika stor impuls.",
         "ratt": true,
-        "kommentar": ""
+        "kommentar": "Areorna är lika stora: \\(20\\cdot0{,}20=10\\cdot0{,}40=4{,}0\\) Ns."
       },
       {
         "txt": "A.",
@@ -196908,7 +196962,7 @@ window.BANK = [
       {
         "txt": "Graf B.",
         "ratt": true,
-        "kommentar": ""
+        "kommentar": "Impulsen är lika stor, så längre tid ger mindre kraft."
       },
       {
         "txt": "Graf A.",
@@ -197206,7 +197260,7 @@ window.BANK = [
       {
         "txt": "Kloss A.",
         "ratt": true,
-        "kommentar": ""
+        "kommentar": "Hela lägesenergin blir rörelseenergi när det inte finns någon friktion."
       },
       {
         "txt": "Kloss B.",
@@ -197282,7 +197336,7 @@ window.BANK = [
       {
         "txt": "De utför lika stort arbete.",
         "ratt": true,
-        "kommentar": ""
+        "kommentar": "Triangeln och rektangeln har samma area, 80 J."
       },
       {
         "txt": "Kraften i A.",
@@ -197469,7 +197523,7 @@ window.BANK = [
       {
         "txt": "Inget arbete, 0 J",
         "ratt": true,
-        "kommentar": "Rätt. Kraften är vinkelrät mot förflyttningen."
+        "kommentar": "Kraften är vinkelrät mot förflyttningen."
       },
       {
         "txt": "Kassens tyngd gånger sträckan",
@@ -197914,7 +197968,7 @@ window.BANK = [
       {
         "txt": "Läge B.",
         "ratt": true,
-        "kommentar": ""
+        "kommentar": "Samma kraft på en mindre area ger större tryck."
       },
       {
         "txt": "Läge A.",
@@ -198630,7 +198684,7 @@ window.BANK = [
       {
         "txt": "Pilen åt höger, märkt A på B.",
         "ratt": true,
-        "kommentar": ""
+        "kommentar": "Pilen visar kraften som A utövar på B, och den verkar på vagn B."
       },
       {
         "txt": "Pilen åt vänster, märkt B på A.",
@@ -198706,7 +198760,7 @@ window.BANK = [
       {
         "txt": "De verkar på olika vagnar.",
         "ratt": true,
-        "kommentar": ""
+        "kommentar": "Bara krafter som verkar på samma föremål kan ta ut varandra."
       },
       {
         "txt": "Kraften på A är större.",
@@ -198754,7 +198808,7 @@ window.BANK = [
       {
         "txt": "Vagn A.",
         "ratt": true,
-        "kommentar": ""
+        "kommentar": "Båda vagnarna får kraften 8 N, och A har minst massa."
       },
       {
         "txt": "Vagn B.",
@@ -200793,7 +200847,8 @@ window.BANK = [
     "alternativ": [
       {
         "txt": "A: positiv. B: oladdad.",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "I A är elektronerna borta när ledningen tas bort. I B kan de strömma tillbaka från jorden."
       },
       {
         "txt": "A: oladdad. B: positiv.",
@@ -201352,7 +201407,8 @@ window.BANK = [
     },
     {
       "txt": "B",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Volymen är densamma, så störst massa ger störst densitet."
     },
     {
       "txt": "C",
@@ -201479,7 +201535,8 @@ window.BANK = [
     },
     {
       "txt": "C",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Provbiten har 3,6 g/cm³. De andra har 2,7 g/cm³."
     },
     {
       "txt": "D",
@@ -201813,7 +201870,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "Gravitationen",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Den når hur långt som helst och verkar mellan alla massor."
     },
     {
       "txt": "Den elektromagnetiska kraften",
@@ -201864,7 +201922,8 @@ window.BANK = [
     },
     {
       "txt": "Den elektromagnetiska kraften",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Elektronerna i fötterna och i golvet stöter bort varandra."
     },
     {
       "txt": "Den starka kraften",
@@ -201919,7 +201978,8 @@ window.BANK = [
     },
     {
       "txt": "Den svaga kraften",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Bara den kan göra om en uppkvark till en nedkvark."
     }
   ]
 },
@@ -201930,7 +201990,7 @@ window.BANK = [
   "niva": "C",
   "poang": "(0/1/0)",
   "t": "<p>I en väteatom attraherar protonen och elektronen varandra både elektriskt och med gravitationskraft.</p><p>Hur många gånger större är den elektriska kraften än gravitationskraften?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten mellan krafterna: \\(\\frac{F_e}{F_g}=\\frac{ke^2/r^2}{Gm_em_p/r^2}=\\frac{ke^2}{Gm_em_p}\\)</p><p>Avståndet förkortas bort, så kvoten är densamma på alla avstånd.</p></li><li><p class=\"facit-rubrik\">Täljaren</p><div class=\"facit-matte\">\\[ke^2=8{,}99\\cdot10^9\\cdot(1{,}602\\cdot10^{-19})^2\\approx2{,}307\\cdot10^{-28}\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren</p><div class=\"facit-matte\">\\[Gm_em_p=6{,}674\\cdot10^{-11}\\cdot9{,}109\\cdot10^{-31}\\cdot1{,}673\\cdot10^{-27}\\approx1{,}017\\cdot10^{-67}\\]</div></li><li><p class=\"facit-rubrik\">Kvoten</p><div class=\"facit-matte\">\\[\\frac{2{,}307\\cdot10^{-28}}{1{,}017\\cdot10^{-67}}\\approx2{,}27\\cdot10^{39}\\]</div><p>Gravitationen saknar alltså betydelse inne i atomen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,3·10³⁹ gånger större.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten mellan krafterna: \\(\\frac{F_e}{F_g}=\\frac{ke^2/r^2}{Gm_em_p/r^2}=\\frac{ke^2}{Gm_em_p}\\)</p><p>Avståndet förkortas bort, så kvoten är densamma på alla avstånd.</p></li><li><p class=\"facit-rubrik\">Täljaren</p><div class=\"facit-matte\">\\[ke^2=8{,}99\\cdot10^9\\cdot(1{,}602\\cdot10^{-19})^2\\approx2{,}307\\cdot10^{-28}\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren</p><div class=\"facit-matte\">\\[Gm_em_p=6{,}674\\cdot10^{-11}\\cdot9{,}109\\cdot10^{-31}\\cdot1{,}673\\cdot10^{-27}\\approx1{,}017\\cdot10^{-67}\\]</div></li><li><p class=\"facit-rubrik\">Kvoten mellan krafterna</p><div class=\"facit-matte\">\\[\\frac{2{,}307\\cdot10^{-28}}{1{,}017\\cdot10^{-67}}\\approx2{,}27\\cdot10^{39}\\]</div><p>Gravitationen saknar alltså betydelse inne i atomen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,3·10³⁹ gånger större.</p></div>",
   "familj": "De fyra fundamentala krafterna",
   "formaga": [
     "procedur",
@@ -202006,7 +202066,8 @@ window.BANK = [
     },
     {
       "txt": "Den elektromagnetiska kraften",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Friktionen beror på elektriska krafter mellan atomerna i ytorna."
     },
     {
       "txt": "Den starka kraften",
@@ -202061,7 +202122,8 @@ window.BANK = [
     },
     {
       "txt": "Stapel D",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Gravitationen är den i särklass svagaste kraften, så dess stapel är lägst."
     }
   ]
 },
@@ -202183,7 +202245,8 @@ window.BANK = [
     },
     {
       "txt": "Vagnarna har lika stor acceleration.",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Linjerna är parallella, så de har samma lutning."
     }
   ],
   "visaAlternativ": true
@@ -202465,7 +202528,7 @@ window.BANK = [
       {
         "txt": "Mellan 10 s och 14 s",
         "ratt": true,
-        "kommentar": "Rätt. Grafen lutar nedåt där, så farten minskar."
+        "kommentar": "Grafen lutar nedåt där, så farten minskar."
       },
       {
         "txt": "Mellan 0 s och 4 s",
@@ -202684,7 +202747,7 @@ window.BANK = [
       {
         "txt": "Vagnen rör sig åt vänster och farten minskar.",
         "ratt": true,
-        "kommentar": "Rätt. Hastigheten är negativ, men dess storlek minskar mot noll."
+        "kommentar": "Hastigheten är negativ, men dess storlek minskar mot noll."
       },
       {
         "txt": "Vagnen rör sig åt höger och farten ökar.",
@@ -202741,7 +202804,7 @@ window.BANK = [
     "typ": "stoppsträcka med reaktionstid",
     "poang": "(0/1/0)",
     "t": "<p>Elin kör bil i 90 km/h när en älg plötsligt kliver ut på vägen. Figuren visar bilens fart från det ögonblick hon ser älgen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"270\" viewBox=\"0 0 460 270\" role=\"img\" aria-label=\"v-t-diagram: farten är 25 m/s från 0 till 1 s och minskar sedan jämnt till 0 vid 6 s.\"><title>v-t-diagram: farten är 25 m/s från 0 till 1 s och minskar sedan jämnt till 0 vid 6 s.</title><rect x=\"1\" y=\"1\" width=\"458\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"40\" x2=\"60.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"108.6\" y1=\"40\" x2=\"108.6\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"108.6\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><line x1=\"157.1\" y1=\"40\" x2=\"157.1\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"157.1\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><line x1=\"205.7\" y1=\"40\" x2=\"205.7\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"205.7\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">3</text><line x1=\"254.3\" y1=\"40\" x2=\"254.3\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"254.3\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><line x1=\"302.9\" y1=\"40\" x2=\"302.9\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"302.9\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">5</text><line x1=\"351.4\" y1=\"40\" x2=\"351.4\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"351.4\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">6</text><line x1=\"400.0\" y1=\"40\" x2=\"400.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"400.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">7</text><line x1=\"60\" y1=\"220.0\" x2=\"400\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"224.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">0</text><line x1=\"60\" y1=\"190.0\" x2=\"400\" y2=\"190.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"194.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">5</text><line x1=\"60\" y1=\"160.0\" x2=\"400\" y2=\"160.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"164.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">10</text><line x1=\"60\" y1=\"130.0\" x2=\"400\" y2=\"130.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"134.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">15</text><line x1=\"60\" y1=\"100.0\" x2=\"400\" y2=\"100.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">20</text><line x1=\"60\" y1=\"70.0\" x2=\"400\" y2=\"70.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"74.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">25</text><line x1=\"60\" y1=\"40.0\" x2=\"400\" y2=\"40.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">30</text><line x1=\"60\" y1=\"220.0\" x2=\"408\" y2=\"220.0\" stroke=\"#34495e\" stroke-width=\"1.8\"/><line x1=\"60\" y1=\"220\" x2=\"60\" y2=\"32\" stroke=\"#34495e\" stroke-width=\"1.8\"/><text font-size=\"14\" x=\"60.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">v (m/s)</text><text font-size=\"14\" x=\"414.0\" y=\"225.0\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" fill=\"#5b6773\" font-weight=\"bold\">t (s)</text><polyline points=\"60.0,70.0 108.6,70.0 351.4,220.0 400.0,220.0\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><p>Hur lång sträcka kör bilen innan den står stilla?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}v_0=25\\ \\mathrm{m/s}\\ \\text{under reaktionstiden }1\\ \\mathrm s\\\\\\text{inbromsning från 25 m/s till 0 under 1–6 s}\\\\\\text{Sökt: stoppsträckan }s\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Under reaktionstiden är farten konstant: \\(s=v\\cdot t\\)</p><div class=\"facit-matte\">\\[s_1=25\\cdot1\\ \\mathrm m=25\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Arean under en lutande del är en triangel: \\(s=\\dfrac{v\\cdot t}{2}\\)</p><div class=\"facit-matte\">\\[s_2=\\frac{25\\cdot5}{2}\\ \\mathrm m=62{,}5\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[s=25+62{,}5\\ \\mathrm m=87{,}5\\ \\mathrm m\\approx 88\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 88 m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}v_0=25\\ \\mathrm{m/s}\\ \\text{under reaktionstiden }1\\ \\mathrm s\\\\\\text{inbromsning från 25 m/s till 0 under 1–6 s}\\\\\\text{Sökt: stoppsträckan }s\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Under reaktionstiden är farten konstant: \\(s=v\\cdot t\\)</p><div class=\"facit-matte\">\\[s_1=25\\cdot1\\ \\mathrm m=25\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Arean under en lutande del är en triangel: \\(s=\\dfrac{v\\cdot t}{2}\\)</p><div class=\"facit-matte\">\\[s_2=\\frac{25\\cdot5}{2}\\ \\mathrm m=62{,}5\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop delsträckorna</p><div class=\"facit-matte\">\\[s=25+62{,}5\\ \\mathrm m=87{,}5\\ \\mathrm m\\approx 88\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 88 m.</p></div>",
     "familj": "Sträcka och förflyttning ur v-t-diagram",
     "familjNyckel": "vt_diagram__lutning_och_area_i_rorelsediagram",
     "formaga": [
@@ -204499,7 +204562,8 @@ window.BANK = [
     },
     {
       "txt": "COM och µA mA V Ω Hz",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "En sladd sitter alltid i COM. Uttaget med V används för spänning."
     }
   ],
   "självrättning": true,
@@ -204530,7 +204594,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "µA mA V Ω Hz",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Uttaget är märkt med V, som i volt."
     },
     {
       "txt": "10A",
@@ -204577,7 +204642,8 @@ window.BANK = [
     },
     {
       "txt": "COM och µA mA V Ω Hz",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "85 mA är mindre än 400 mA, så det vanliga mA-uttaget räcker."
     },
     {
       "txt": "COM och 10A",
@@ -204624,7 +204690,8 @@ window.BANK = [
     },
     {
       "txt": "COM och 10A",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "0,65 A är 650 mA. Det är för mycket för mA-uttaget."
     }
   ],
   "självrättning": true,
@@ -204676,7 +204743,8 @@ window.BANK = [
     },
     {
       "txt": "V",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "V står för volt, enheten för spänning."
     }
   ],
   "självrättning": true,
@@ -204723,7 +204791,8 @@ window.BANK = [
     },
     {
       "txt": "4000 µA",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Det är det minsta området som rymmer 250 µA, så det visar flest decimaler."
     }
   ],
   "självrättning": true,
@@ -204755,7 +204824,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "0 V",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Mellan B och F finns bara ledning och ingen komponent, så potentialen är densamma."
     },
     {
       "txt": "6 V",
@@ -204807,7 +204877,8 @@ window.BANK = [
     },
     {
       "txt": "10 A",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Området måste rymma den största strömmen som kan komma, 1,5 A."
     },
     {
       "txt": "400 mA",
@@ -204860,7 +204931,8 @@ window.BANK = [
     },
     {
       "txt": "Flytta sladden från högra uttaget till 10A och vrida till 10 A.",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "0,65 A ryms bara i området 10 A, och då måste både uttag och vred ändras."
     },
     {
       "txt": "Vrida till 4000 µA.",
@@ -204966,7 +205038,8 @@ window.BANK = [
     },
     {
       "txt": "Byta plats på mätspetsarna vid batteriet.",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Minustecknet betyder att spetsarna är omvända. Uttagen är rätt."
     }
   ],
   "självrättning": true,
@@ -208124,7 +208197,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "A",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Hastigheten ändras inte, så accelerationen är noll hela tiden."
     },
     {
       "txt": "B",
@@ -208170,7 +208244,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "Farten minskar",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Accelerationen är riktad bakåt medan hon rör sig framåt."
     },
     {
       "txt": "Farten ökar",
@@ -208215,7 +208290,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "Hastighetsändringen",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Arean är \\(a\\cdot\\Delta t\\), och den har enheten m/s."
     },
     {
       "txt": "Sträckan",
@@ -208261,7 +208337,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "En vågrät linje på −9,82 m/s²",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Accelerationen är konstant och riktad nedåt, alltså negativ när uppåt är positivt."
     },
     {
       "txt": "En vågrät linje på +9,82 m/s²",
@@ -208306,7 +208383,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "2–4 s",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Där ligger grafen högst, på 3 m/s²."
     },
     {
       "txt": "0–2 s",
@@ -208351,7 +208429,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "m/s",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "\\(\\dfrac{\\text{m}}{\\text{s}^2}\\cdot\\text{s}\\) förenklas till \\(\\dfrac{\\text{m}}{\\text{s}}\\)."
     },
     {
       "txt": "m",
@@ -208740,7 +208819,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "Rakt uppåt",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Normalkraften är vinkelrät mot golvet, som är vågrätt."
     },
     {
       "txt": "Rakt nedåt",
@@ -208785,7 +208865,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "B",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Pilen är vinkelrät mot rampens yta och pekar ut från den."
     },
     {
       "txt": "A",
@@ -208860,7 +208941,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "Normalkraften är större än tyngdkraften",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Den resulterande kraften måste vara riktad uppåt, som accelerationen."
     },
     {
       "txt": "Normalkraften är lika stor som tyngdkraften",
@@ -208906,7 +208988,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "Normalkraften är mindre än tyngdkraften",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Den resulterande kraften måste vara riktad nedåt, som accelerationen."
     },
     {
       "txt": "Normalkraften är större än tyngdkraften",
@@ -208952,7 +209035,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "Noll",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Personen och sätet faller med samma acceleration, så de trycker inte på varandra."
     },
     {
       "txt": "Lika stor som tyngdkraften",
@@ -209078,7 +209162,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "Boken är i vila, så nettokraften måste vara noll",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Boken har ingen acceleration, så krafterna på den tar ut varandra."
     },
     {
       "txt": "De är kraft och motkraft enligt Newtons tredje lag",
@@ -209154,40 +209239,41 @@ window.BANK = [
   "svarEnhet": "kg"
 },
 {
-    "id": "4.814",
-    "kap": 4,
-    "omr": "normalkraft",
-    "niva": "E",
-    "typ": "välj pilen för normalkraften",
-    "poang": "(1/0/0)",
-    "t": "<p>En låda står på ett bord. Figuren visar tyngdkraften och normalkraften på lådan.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 310\" width=\"500\" height=\"310\" role=\"img\" aria-label=\"Normalkraft från underlaget och tyngdkraft från tyngdpunkten.\"><title>Normalkraft från underlaget och tyngdkraft från tyngdpunkten.</title><rect width=\"500\" height=\"310\" fill=\"#fff\"/><line x1=\"70\" y1=\"190\" x2=\"430\" y2=\"190\" stroke=\"#526777\" stroke-width=\"3\" /><rect x=\"180\" y=\"110\" width=\"120\" height=\"80\" rx=\"3\" fill=\"#edf4f8\" stroke=\"#203746\" stroke-width=\"2\"/><g data-force-origin=\"240,190\" data-force-vector=\"0,-110\"><line x1=\"240\" y1=\"190\" x2=\"240\" y2=\"91\" stroke=\"#22764a\" stroke-width=\"6\" /><polygon points=\"240,80 244.95,91 235.05,91\" fill=\"#22764a\"/><circle cx=\"240\" cy=\"190\" r=\"3\" fill=\"#22764a\"/></g><g data-force-origin=\"240,150\" data-force-vector=\"0,110\"><line x1=\"240\" y1=\"150\" x2=\"240\" y2=\"249\" stroke=\"#b13b19\" stroke-width=\"2.8\" /><polygon points=\"240,260 235.05,249 244.95,249\" fill=\"#b13b19\"/><circle cx=\"240\" cy=\"150\" r=\"3\" fill=\"#b13b19\"/></g><text x=\"218\" y=\"72\" fill=\"#22764a\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\">2</text><text x=\"217\" y=\"260\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\">1</text></svg></span><p>Vilken av pilarna 1 och 2 visar normalkraften?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalkraften pekar ut från underlaget</p><p>Pil 2 pekar uppåt från bordet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pil 2.</p></div>",
-    "familj": "Normalkraft vid vila",
-    "formaga": [
-      "begrepp"
-    ],
-    "miniräknare": true,
-    "geogebra": false,
-    "spel": true,
-    "självrättning": true,
-    "traningsniva": 1,
-    "arbetsinsats": 1,
-    "ledtrad": "<p>Vilken kraft kommer från bordet? Åt vilket håll trycker bordet?</p>",
-    "svarstyp": "alternativ",
-    "rättSvar": null,
-    "tolerans": null,
-    "alternativ": [
-      {
-        "txt": "Pil 2",
-        "ratt": true
-      },
-      {
-        "txt": "Pil 1",
-        "ratt": false,
-        "kommentar": "Pil 1 pekar nedåt från tyngdpunkten. Det är tyngdkraften."
-      }
-    ]
-  },
+  "id": "4.814",
+  "kap": 4,
+  "omr": "normalkraft",
+  "niva": "E",
+  "typ": "välj pilen för normalkraften",
+  "poang": "(1/0/0)",
+  "t": "<p>En låda står på ett bord. Figuren visar tyngdkraften och normalkraften på lådan.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 310\" width=\"500\" height=\"310\" role=\"img\" aria-label=\"Normalkraft från underlaget och tyngdkraft från tyngdpunkten.\"><title>Normalkraft från underlaget och tyngdkraft från tyngdpunkten.</title><rect width=\"500\" height=\"310\" fill=\"#fff\"/><line x1=\"70\" y1=\"190\" x2=\"430\" y2=\"190\" stroke=\"#526777\" stroke-width=\"3\" /><rect x=\"180\" y=\"110\" width=\"120\" height=\"80\" rx=\"3\" fill=\"#edf4f8\" stroke=\"#203746\" stroke-width=\"2\"/><g data-force-origin=\"240,190\" data-force-vector=\"0,-110\"><line x1=\"240\" y1=\"190\" x2=\"240\" y2=\"91\" stroke=\"#22764a\" stroke-width=\"6\" /><polygon points=\"240,80 244.95,91 235.05,91\" fill=\"#22764a\"/><circle cx=\"240\" cy=\"190\" r=\"3\" fill=\"#22764a\"/></g><g data-force-origin=\"240,150\" data-force-vector=\"0,110\"><line x1=\"240\" y1=\"150\" x2=\"240\" y2=\"249\" stroke=\"#b13b19\" stroke-width=\"2.8\" /><polygon points=\"240,260 235.05,249 244.95,249\" fill=\"#b13b19\"/><circle cx=\"240\" cy=\"150\" r=\"3\" fill=\"#b13b19\"/></g><text x=\"218\" y=\"72\" fill=\"#22764a\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\">2</text><text x=\"217\" y=\"260\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\">1</text></svg></span><p>Vilken av pilarna 1 och 2 visar normalkraften?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Normalkraften pekar ut från underlaget</p><p>Pil 2 pekar uppåt från bordet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Pil 2.</p></div>",
+  "familj": "Normalkraft vid vila",
+  "formaga": [
+    "begrepp"
+  ],
+  "miniräknare": true,
+  "geogebra": false,
+  "spel": true,
+  "självrättning": true,
+  "traningsniva": 1,
+  "arbetsinsats": 1,
+  "ledtrad": "<p>Vilken kraft kommer från bordet? Åt vilket håll trycker bordet?</p>",
+  "svarstyp": "alternativ",
+  "rättSvar": null,
+  "tolerans": null,
+  "alternativ": [
+    {
+      "txt": "Pil 2",
+      "ratt": true,
+      "kommentar": "Pilen pekar uppåt från bordsytan, som trycker på lådan."
+    },
+    {
+      "txt": "Pil 1",
+      "ratt": false,
+      "kommentar": "Pil 1 pekar nedåt från tyngdpunkten. Det är tyngdkraften."
+    }
+  ]
+},
 {
   "id": "4.815",
   "kap": 4,
@@ -209214,7 +209300,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "golvet",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Normalkraften kommer från ytan som lådan vilar på."
     },
     {
       "txt": "jorden, genom gravitationen",
@@ -209314,7 +209401,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "Normalkraften är mindre än tyngdkraften",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Accelerationen är riktad nedåt, så tyngdkraften måste vara störst."
     },
     {
       "txt": "Normalkraften är större, eftersom hissen åker uppåt",
@@ -209787,7 +209875,7 @@ window.BANK = [
       {
         "txt": "När lådan dras med 40 N snett uppåt",
         "ratt": true,
-        "kommentar": "Rätt. Repets vertikala del bär en del av tyngden."
+        "kommentar": "Repets vertikala del bär en del av tyngden."
       }
     ],
     "rättSvar": null,
@@ -210046,7 +210134,7 @@ window.BANK = [
       {
         "txt": "A, boken på bordet",
         "ratt": true,
-        "kommentar": "Rätt. Bordsytan trycker boken uppåt."
+        "kommentar": "Bordsytan trycker boken uppåt."
       },
       {
         "txt": "B, bollen i luften",
@@ -210122,7 +210210,7 @@ window.BANK = [
       {
         "txt": "Mellan 10 s och 12 s",
         "ratt": true,
-        "kommentar": "Rätt. Där är normalkraften större än tyngdkraften."
+        "kommentar": "Där är normalkraften större än tyngdkraften."
       },
       {
         "txt": "Mellan 2 s och 4 s",
@@ -210468,7 +210556,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "Lika stor",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Krafterna är ett kraftpar och är därför lika stora, trots att massorna är olika."
     },
     {
       "txt": "Mycket mindre, eftersom månen har mindre massa",
@@ -210541,7 +210630,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "Gaserna trycker raketen framåt",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Raketen trycker gaserna bakåt, och motkraften verkar på raketen."
     },
     {
       "txt": "Gaserna trycker mot luften bakom raketen",
@@ -210587,7 +210677,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "Marken trycker foten framåt",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Det är motkraften till fotens kraft bakåt på marken."
     },
     {
       "txt": "Benmusklerna trycker kroppen framåt",
@@ -210632,7 +210723,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "Krafterna på flugan och bilen är lika stora",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Krafterna är ett kraftpar. Flugan får mycket större acceleration, eftersom massan är så liten."
     },
     {
       "txt": "Kraften på flugan är mycket större",
@@ -210678,7 +210770,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "Mobilen trycker handen nedåt med 2 N",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Motkraften verkar på handen, är lika stor och har motsatt riktning."
     },
     {
       "txt": "Tyngdkraften på mobilen",
@@ -210778,7 +210871,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "De verkar på olika föremål",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Den ena kraften verkar på A och den andra på B."
     },
     {
       "txt": "De verkar på samma föremål och tar ut varandra",
@@ -210824,7 +210918,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "En gravitationskraft från äpplet på jorden",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Motkraften är alltid av samma slag och verkar på det andra föremålet."
     },
     {
       "txt": "Normalkraften från marken på äpplet",
@@ -210924,7 +211019,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "Båten rör sig bakåt",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Elsa trycker ifrån bakåt mot båten när hon hoppar."
     },
     {
       "txt": "Båten rör sig framåt med Elsa",
@@ -211043,7 +211139,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "Astronauten rör sig åt höger",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Nyckeln trycker tillbaka på astronauten med en lika stor kraft åt höger."
     },
     {
       "txt": "Astronauten följer med åt vänster",
@@ -211089,7 +211186,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "Väggens kraft på Ali, bort från väggen",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Det är motkraften till Alis tryck på väggen."
     },
     {
       "txt": "Alis kraft på väggen",
@@ -211433,7 +211531,7 @@ window.BANK = [
       {
         "txt": "Kraften är mycket liten",
         "ratt": true,
-        "kommentar": "Rätt. G är omkring 6,67·10⁻¹¹ N·m²/kg²."
+        "kommentar": "G är omkring 6,67·10⁻¹¹ N·m²/kg²."
       },
       {
         "txt": "Jordens gravitation tar ut den",
@@ -211644,7 +211742,7 @@ window.BANK = [
       {
         "txt": "Den fördubblas",
         "ratt": true,
-        "kommentar": "Rätt. ½ · 4 = 2."
+        "kommentar": "½ · 4 = 2."
       },
       {
         "txt": "Den halveras",
@@ -211928,7 +212026,7 @@ window.BANK = [
     "poang": "(0/1/0)",
     "t": "<p>Hur många gånger större är jordens gravitationskraft på dig än solens, när du står på jordytan?</p>",
     "kgInstruktion": "Jordens massa är 5,97·10²⁴ kg och dess radie 6 371 km. Solens massa är 1,989·10³⁰ kg och avståndet till solen 1,496·10¹¹ m.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gravitationslagen: \\(F=G\\dfrac{m_1m_2}{r^2}\\) för båda</p><p>Din massa finns i båda krafterna och tar ut sig.</p></li><li><p class=\"facit-rubrik\">Kvoten</p><div class=\"facit-matte\">\\[\\frac{F_J}{F_S}=\\frac{5{,}97\\cdot10^{24}/(6{,}371\\cdot10^6)^2}{1{,}989\\cdot10^{30}/(1{,}496\\cdot10^{11})^2}\\approx1{,}7\\cdot10^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 700 gånger.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gravitationslagen: \\(F=G\\dfrac{m_1m_2}{r^2}\\) för båda</p><p>Din massa finns i båda krafterna och tar ut sig.</p></li><li><p class=\"facit-rubrik\">Kvoten mellan krafterna</p><div class=\"facit-matte\">\\[\\frac{F_J}{F_S}=\\frac{5{,}97\\cdot10^{24}/(6{,}371\\cdot10^6)^2}{1{,}989\\cdot10^{30}/(1{,}496\\cdot10^{11})^2}\\approx1{,}7\\cdot10^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 700 gånger.</p></div>",
     "familj": "Gravitationslagen",
     "familjNyckel": "gravitation__gravitationslagen",
     "formaga": [
@@ -212062,7 +212160,7 @@ window.BANK = [
   "typ": "vilofriktion balanserar komponenten",
   "poang": "(1/0/0)",
   "t": "<p>En låda ligger stilla på en ramp. Tyngdkraftens komposant längs rampen är 40 N. Den balanseras av vilofriktionen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 340\" width=\"500\" height=\"340\" role=\"img\" aria-label=\"Låda på lutande plan. Kontaktkraft från kontaktytan, tyngdkomponent från tyngdpunkten.\"><title>Låda på lutande plan. Kontaktkraft från kontaktytan, tyngdkomponent från tyngdpunkten.</title><rect width=\"500\" height=\"340\" fill=\"#fff\"/><path d=\"M 45 273.177517895837 L 455 81.99137805228759 L 455 290 L 45 290 Z\" fill=\"#eadcc3\" stroke=\"#526777\" stroke-width=\"2\"/><polygon points=\"206.1869893213185,198.01479038035822 314.9439237657165,147.30059897147427 293.8130106786815,101.98520961964178 185.05607623428352,152.69940102852573\" fill=\"#edf4f8\" stroke=\"#203746\" stroke-width=\"2\"/><g stroke-dasharray=\"4 3\"><g data-force-origin=\"250,150\" data-force-vector=\"-90.63077870366499,42.261826174069945\"><line x1=\"250\" y1=\"150\" x2=\"169.34\" y2=\"187.61\" stroke=\"#b13b19\" stroke-width=\"2\" /><polygon points=\"159.37,192.26 167.25,183.13 171.43,192.1\" fill=\"#b13b19\"/><circle cx=\"250\" cy=\"150\" r=\"3\" fill=\"#b13b19\"/></g></g><g data-force-origin=\"250,177.5844479740623\" data-force-vector=\"90.63077870366499,-42.261826174069945\"><line x1=\"250\" y1=\"177.58\" x2=\"330.66\" y2=\"139.97\" stroke=\"#22764a\" stroke-width=\"3\" /><polygon points=\"340.63,135.32 332.75,144.46 328.57,135.49\" fill=\"#22764a\"/><circle cx=\"250\" cy=\"177.5844479740623\" r=\"3\" fill=\"#22764a\"/></g><text x=\"140\" y=\"222.26182617406994\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\">40 N</text><text x=\"338\" y=\"130\" fill=\"#22764a\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\">f = ?</text><text x=\"250\" y=\"322\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\">Streckad pil: tyngdkraftens komposant</text></svg></span><p>Hur stor är vilofriktionen på lådan?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vila längs rampen: friktionen tar ut \\(mg\\sin\\alpha\\): \\(f=F_x\\)</p><div class=\"facit-matte\">\\[f=40\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 N.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vila längs rampen: \\(f=F_x\\)</p><p>Friktionen är lika stor som tyngdkraftens komposant längs rampen.</p><div class=\"facit-matte\">\\[f=40\\ \\mathrm N\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 N.</p></div>",
   "familj": "Vilofriktion och friktionsgräns på lutande plan",
   "familjNyckel": "lutande_plan__vilofriktion_och_friktionsgrans_pa_lutande_plan",
   "formaga": [
@@ -212118,7 +212216,7 @@ window.BANK = [
   "typ": "vilofriktion vid brantare plan",
   "poang": "(1/0/0)",
   "t": "<p>Du provar samma låda på två ramper. Den står stilla på båda. Den högra rampen är brantare.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"230\" viewBox=\"0 0 400 230\" role=\"img\" aria-label=\"Två ramper. Den vänstra lutar 20 grader och den högra 35 grader. Samma låda ligger stilla på båda.\"><title>Två ramper. Den vänstra lutar 20 grader och den högra 35 grader. Samma låda ligger stilla på båda.</title><rect x=\"1\" y=\"1\" width=\"398\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"20,200 180,200 180,141.8\" fill=\"#efe6d4\" stroke=\"#8a6d3b\" stroke-width=\"2\"/><path d=\"M 66,200 A 46 46 0 0 0 63.2,184.3\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"78.0\" y=\"190.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">20°</text><polygon points=\"89.2,174.8 126.8,161.1 117.9,136.7 80.3,150.4\" fill=\"#eef4fb\" stroke=\"#216d87\" stroke-width=\"2.2\"/><circle cx=\"103.6\" cy=\"155.8\" r=\"3\" fill=\"#172b3a\"/><polygon points=\"210,200 370,200 370,88.0\" fill=\"#efe6d4\" stroke=\"#8a6d3b\" stroke-width=\"2\"/><path d=\"M 256,200 A 46 46 0 0 0 247.7,173.6\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"268.0\" y=\"190.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">35°</text><polygon points=\"273.6,155.5 306.4,132.5 291.5,111.2 258.7,134.2\" fill=\"#eef4fb\" stroke=\"#216d87\" stroke-width=\"2.2\"/><circle cx=\"282.5\" cy=\"133.3\" r=\"3\" fill=\"#172b3a\"/><text x=\"100.0\" y=\"222.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">mindre lutning</text><text x=\"290.0\" y=\"222.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">större lutning</text></svg></span><p>Är vilofriktionen på den högra rampen större, mindre eller lika stor som på den vänstra?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vila längs rampen: friktionen tar ut \\(mg\\sin\\alpha\\): \\(f=mg\\sin\\alpha\\)</p><p>Brantare ramp ger större sin α, så vilofriktionen blir större.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Större.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vila längs rampen: \\(f=mg\\sin\\alpha\\)</p><p>Friktionen är lika stor som tyngdkraftens komposant längs rampen.</p><p>Brantare ramp ger större sin α, så vilofriktionen blir större.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Större.</p></div>",
   "familj": "Vilofriktion och friktionsgräns på lutande plan",
   "familjNyckel": "lutande_plan__vilofriktion_och_friktionsgrans_pa_lutande_plan",
   "formaga": [
@@ -215059,7 +215157,7 @@ window.BANK = [
     "poang": "(0/1/0)",
     "t": "<p>En dykare andas luft som har samma tryck som vattnet omkring. Lufttrycket vid ytan är 101 kPa. Hur många gånger större är trycket i lungorna på 25 m djup än vid ytan?</p>",
     "kgInstruktion": "Vattnets densitet är 1000 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absoluttryck: \\(p=p_0+\\rho gh\\)</p><div class=\"facit-matte\">\\[p=101\\,000+1000\\cdot9{,}82\\cdot25=346\\,500\\ \\mathrm{Pa}\\]</div></li><li><p class=\"facit-rubrik\">Kvoten</p><div class=\"facit-matte\">\\[\\frac{346\\,500}{101\\,000}\\approx3{,}43\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,43 gånger.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absoluttryck: \\(p=p_0+\\rho gh\\)</p><div class=\"facit-matte\">\\[p=101\\,000+1000\\cdot9{,}82\\cdot25=346\\,500\\ \\mathrm{Pa}\\]</div></li><li><p class=\"facit-rubrik\">Kvoten mellan trycken</p><div class=\"facit-matte\">\\[\\frac{346\\,500}{101\\,000}\\approx3{,}43\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,43 gånger.</p></div>",
     "familj": "Absoluttryck, övertryck och lufttryck",
     "familjNyckel": "vatsketryck__absoluttryck_overtryck_och_lufttryck",
     "formaga": [
@@ -216502,7 +216600,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "\\(F_x\\) negativ och \\(F_y\\) negativ",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Vänster är negativt i x-led och nedåt är negativt i y-led."
     },
     {
       "txt": "\\(F_x\\) positiv och \\(F_y\\) negativ",
@@ -217161,7 +217260,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "F · cos v",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Den vertikala komposanten ligger intill vinkeln \\(v\\), och då används cosinus."
     },
     {
       "txt": "F · sin v",
@@ -220241,7 +220341,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "45°",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Vid 45° är \\(\\sin\\alpha=\\cos\\alpha\\)."
     },
     {
       "txt": "30°",
@@ -220289,7 +220390,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "Den minskar",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Komposanten är \\(F\\cos\\alpha\\), och cosinus minskar när vinkeln ökar."
     },
     {
       "txt": "Den ökar",
@@ -220338,7 +220440,8 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "(−30, 0) N",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Hela kraften ligger längs den negativa x-axeln, så y-komposanten är noll."
     },
     {
       "txt": "(30, 0) N",
@@ -220591,7 +220694,7 @@ window.BANK = [
     {
       "txt": "Att kärnan fångar in en långsam neutron",
       "ratt": true,
-      "kommentar": "Rätt. Neutronen gör kärnan instabil."
+      "kommentar": "Neutronen gör kärnan instabil."
     },
     {
       "txt": "Att kärnan sänder ut en alfapartikel",
@@ -224588,7 +224691,7 @@ window.BANK = [
       {
         "txt": "En proton",
         "ratt": true,
-        "kommentar": "Rätt. Masstal 1 och atomnummer 1."
+        "kommentar": "Masstal 1 och atomnummer 1."
       },
       {
         "txt": "En elektron",
@@ -224659,7 +224762,7 @@ window.BANK = [
       {
         "txt": "\\({}^{2}\\mathrm H+{}^{3}\\mathrm H\\rightarrow{}^{4}\\mathrm{He}+\\mathrm n\\)",
         "ratt": true,
-        "kommentar": "Rätt. Två lätta kärnor slås ihop till en tyngre."
+        "kommentar": "Två lätta kärnor slås ihop till en tyngre."
       },
       {
         "txt": "\\({}^{235}\\mathrm U+\\mathrm n\\rightarrow{}^{141}\\mathrm{Ba}+{}^{92}\\mathrm{Kr}+3\\,\\mathrm n\\)",
@@ -224991,7 +225094,7 @@ window.BANK = [
       {
         "txt": "Den elektriska kraften mellan de positiva kärnorna",
         "ratt": true,
-        "kommentar": "Rätt. Lika laddningar stöter bort varandra."
+        "kommentar": "Lika laddningar stöter bort varandra."
       },
       {
         "txt": "Gravitationen mellan kärnorna",
@@ -225218,7 +225321,7 @@ window.BANK = [
   "typ": "sträcka genom tre faser ur a-t-diagram",
   "poang": "(0/1/0)",
   "t": "<p>En leksaksvagn startar från vila. Diagrammet visar hur dess acceleration varierar med tiden.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"290\" viewBox=\"0 0 460 290\" role=\"img\" aria-label=\"a-t-diagram: 2,5 m/s² från 0 till 4 s, 0 från 4 till 8 s och −1,5 m/s² från 8 till 12 s.\"><title>a-t-diagram: 2,5 m/s² från 0 till 4 s, 0 från 4 till 8 s och −1,5 m/s² från 8 till 12 s.</title><rect x=\"1\" y=\"1\" width=\"458\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"64.0\" y1=\"40\" x2=\"64.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"120.0\" y1=\"40\" x2=\"120.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"120.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><line x1=\"176.0\" y1=\"40\" x2=\"176.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"176.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><line x1=\"232.0\" y1=\"40\" x2=\"232.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"232.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">6</text><line x1=\"288.0\" y1=\"40\" x2=\"288.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"288.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">8</text><line x1=\"344.0\" y1=\"40\" x2=\"344.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"344.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">10</text><line x1=\"400.0\" y1=\"40\" x2=\"400.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"400.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"middle\" fill=\"#5b6773\">12</text><line x1=\"64\" y1=\"220.0\" x2=\"400\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"57.0\" y=\"224.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"end\" fill=\"#5b6773\">−2</text><line x1=\"64\" y1=\"184.0\" x2=\"400\" y2=\"184.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"57.0\" y=\"188.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"end\" fill=\"#5b6773\">−1</text><line x1=\"64\" y1=\"148.0\" x2=\"400\" y2=\"148.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"57.0\" y=\"152.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"end\" fill=\"#5b6773\">0</text><line x1=\"64\" y1=\"112.0\" x2=\"400\" y2=\"112.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"57.0\" y=\"116.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"end\" fill=\"#5b6773\">1</text><line x1=\"64\" y1=\"76.0\" x2=\"400\" y2=\"76.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"57.0\" y=\"80.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"end\" fill=\"#5b6773\">2</text><line x1=\"64\" y1=\"40.0\" x2=\"400\" y2=\"40.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text x=\"57.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"end\" fill=\"#5b6773\">3</text><line x1=\"64\" y1=\"148.0\" x2=\"408\" y2=\"148.0\" stroke=\"#34495e\" stroke-width=\"1.8\"/><line x1=\"64\" y1=\"220\" x2=\"64\" y2=\"32\" stroke=\"#34495e\" stroke-width=\"1.8\"/><text x=\"72.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"start\" fill=\"#5b6773\" font-weight=\"bold\">a (m/s²)</text><text x=\"400.0\" y=\"258.0\" font-family=\"Arial,sans-serif\" font-size=\"15.09\" text-anchor=\"end\" fill=\"#5b6773\" font-weight=\"bold\">t (s)</text><line x1=\"64.0\" y1=\"58.0\" x2=\"176.0\" y2=\"58.0\" stroke=\"#216d87\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"176.0\" y1=\"58.0\" x2=\"176.0\" y2=\"148.0\" stroke=\"#216d87\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><line x1=\"176.0\" y1=\"148.0\" x2=\"288.0\" y2=\"148.0\" stroke=\"#216d87\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"288.0\" y1=\"148.0\" x2=\"288.0\" y2=\"202.0\" stroke=\"#216d87\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><line x1=\"288.0\" y1=\"202.0\" x2=\"400.0\" y2=\"202.0\" stroke=\"#216d87\" stroke-width=\"3.2\" stroke-linecap=\"round\"/></svg></span><p>Hur lång sträcka kör vagnen under de 12 sekunderna?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastighetsändringen är arean under a-t-grafen: \\(\\Delta v=a\\cdot\\Delta t\\) i varje del</p><div class=\"facit-matte\">\\[\\begin{aligned}&v(4)=2{,}5\\cdot4=10\\ \\mathrm{m/s}\\\\&v(8)=10\\ \\mathrm{m/s}\\\\&v(12)=10-1{,}5\\cdot4=4\\ \\mathrm{m/s}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sträcka med medelhastighet: \\(s=\\dfrac{v_0+v}{2}\\cdot t\\) i varje del</p><div class=\"facit-matte\">\\[\\begin{aligned}&s_1=\\frac{0+10}{2}\\cdot4=20\\ \\mathrm m\\\\&s_2=10\\cdot4=40\\ \\mathrm m\\\\&s_3=\\frac{10+4}{2}\\cdot4=28\\ \\mathrm m\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[s=20+40+28=88\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 88 m.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastighetsändringen är arean under a-t-grafen: \\(\\Delta v=a\\cdot\\Delta t\\) i varje del</p><div class=\"facit-matte\">\\[\\begin{aligned}&v(4)=2{,}5\\cdot4=10\\ \\mathrm{m/s}\\\\&v(8)=10\\ \\mathrm{m/s}\\\\&v(12)=10-1{,}5\\cdot4=4\\ \\mathrm{m/s}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sträcka med medelhastighet: \\(s=\\dfrac{v_0+v}{2}\\cdot t\\) i varje del</p><div class=\"facit-matte\">\\[\\begin{aligned}&s_1=\\frac{0+10}{2}\\cdot4=20\\ \\mathrm m\\\\&s_2=10\\cdot4=40\\ \\mathrm m\\\\&s_3=\\frac{10+4}{2}\\cdot4=28\\ \\mathrm m\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop delsträckorna</p><div class=\"facit-matte\">\\[s=20+40+28=88\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 88 m.</p></div>",
   "familj": "Lutning och area i rörelsediagram",
   "formaga": [
     "procedur",
@@ -226394,7 +226497,7 @@ window.BANK = [
       {
         "txt": "Del B",
         "ratt": true,
-        "kommentar": "Rätt. Grafen är brantast där, 6 m/s."
+        "kommentar": "Grafen är brantast där, 6 m/s."
       },
       {
         "txt": "Del C",
@@ -226662,7 +226765,7 @@ window.BANK = [
       {
         "txt": "4–8 s",
         "ratt": true,
-        "kommentar": "Rätt. Läget minskar när bollen rullar tillbaka."
+        "kommentar": "Läget minskar när bollen rullar tillbaka."
       },
       {
         "txt": "Hela tiden",
@@ -227044,7 +227147,7 @@ window.BANK = [
       {
         "txt": "Vägens friktionskraft framåt på däcken",
         "ratt": true,
-        "kommentar": "Rätt. Det är motkraften till däckens kraft bakåt på vägen."
+        "kommentar": "Det är motkraften till däckens kraft bakåt på vägen."
       },
       {
         "txt": "Däckens kraft bakåt på vägen",
@@ -227097,7 +227200,7 @@ window.BANK = [
       {
         "txt": "Väggens kraft på simmarens fötter",
         "ratt": true,
-        "kommentar": "Rätt. Det är motkraften till fötternas kraft på väggen."
+        "kommentar": "Det är motkraften till fötternas kraft på väggen."
       },
       {
         "txt": "Tyngdkraften",
@@ -227178,7 +227281,7 @@ window.BANK = [
       {
         "txt": "Bokens dragningskraft på jorden",
         "ratt": true,
-        "kommentar": "Rätt. Boken drar jorden uppåt lika mycket som jorden drar boken nedåt."
+        "kommentar": "Boken drar jorden uppåt lika mycket som jorden drar boken nedåt."
       }
     ],
     "rättSvar": null,
@@ -227729,7 +227832,7 @@ window.BANK = [
       {
         "txt": "Marken trycker hästen framåt med en större kraft än vagnen drar bakåt",
         "ratt": true,
-        "kommentar": "Rätt. Resultanten på hästen är framåt."
+        "kommentar": "Resultanten på hästen är framåt."
       },
       {
         "txt": "Tredje lagen gäller inte när föremålen rör sig",
@@ -227935,7 +228038,7 @@ window.BANK = [
       {
         "txt": "Vattnets kraft på årorna, framåt",
         "ratt": true,
-        "kommentar": "Rätt. Den är motkraften till årornas kraft på vattnet."
+        "kommentar": "Den är motkraften till årornas kraft på vattnet."
       },
       {
         "txt": "Årornas kraft på vattnet, bakåt",
@@ -228093,7 +228196,7 @@ window.BANK = [
       {
         "txt": "Pil 2 och pil 3",
         "ratt": true,
-        "kommentar": "Rätt. Bordet trycker på koppen och koppen trycker på bordet."
+        "kommentar": "Bordet trycker på koppen och koppen trycker på bordet."
       },
       {
         "txt": "Pil 1 och pil 2",
@@ -228142,7 +228245,7 @@ window.BANK = [
       {
         "txt": "Krafterna är lika stora, men rutan tål mindre",
         "ratt": true,
-        "kommentar": "Rätt. Tredje lagen ger lika stora krafter, och glas går sönder lättare än en boll."
+        "kommentar": "Tredje lagen ger lika stora krafter, och glas går sönder lättare än en boll."
       },
       {
         "txt": "Bollens kraft på rutan är större",
@@ -228248,7 +228351,7 @@ window.BANK = [
       {
         "txt": "0,6 N åt höger",
         "ratt": true,
-        "kommentar": "Rätt. Lika stor kraft åt motsatt håll, alltså mot B."
+        "kommentar": "Lika stor kraft åt motsatt håll, alltså mot B."
       },
       {
         "txt": "0,6 N åt vänster",
@@ -228787,7 +228890,7 @@ window.BANK = [
       {
         "txt": "Ballongen gör väggens yta närmast sig positivt laddad",
         "ratt": true,
-        "kommentar": "Rätt. Det kallas influens."
+        "kommentar": "Det kallas influens."
       },
       {
         "txt": "Ballongen är klibbig efter gnidningen",
@@ -229315,7 +229418,7 @@ window.BANK = [
   "typ": "våglängden när en radiostation byter frekvens",
   "poang": "(0/1/0)",
   "t": "<p>En radiostation byter sändningsfrekvens från 90 MHz till 100 MHz. Hur mycket kortare blir våglängden?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågekvationen: \\(c=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda_1=\\frac{3{,}00\\cdot10^8}{90\\cdot10^6}\\approx3{,}33\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[\\lambda_2=\\frac{3{,}00\\cdot10^8}{100\\cdot10^6}=3{,}00\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[3{,}33-3{,}00=0{,}33\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 33 cm kortare.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågekvationen: \\(c=f\\lambda\\), lös ut \\(\\lambda\\)</p><div class=\"facit-matte\">\\[\\lambda_1=\\frac{3{,}00\\cdot10^8}{90\\cdot10^6}\\approx3{,}33\\ \\mathrm{m}\\]</div><div class=\"facit-matte\">\\[\\lambda_2=\\frac{3{,}00\\cdot10^8}{100\\cdot10^6}=3{,}00\\ \\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i våglängd</p><div class=\"facit-matte\">\\[3{,}33-3{,}00=0{,}33\\ \\mathrm{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 33 cm kortare.</p></div>",
   "familj": "Det elektromagnetiska spektrumet",
   "formaga": [
     "procedur",
@@ -229401,7 +229504,8 @@ window.BANK = [
     },
     {
       "txt": "Ultraviolett strålning",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Våglängden blir cirka 250 nm, kortare än för synligt ljus."
     },
     {
       "txt": "Röntgenstrålning",
@@ -229570,7 +229674,7 @@ window.BANK = [
       {
         "txt": "Infraröd strålning",
         "ratt": true,
-        "kommentar": "Rätt. Föremål i rumstemperatur sänder ut infraröd strålning."
+        "kommentar": "Föremål i rumstemperatur sänder ut infraröd strålning."
       },
       {
         "txt": "Röntgenstrålning",
@@ -229730,7 +229834,7 @@ window.BANK = [
       {
         "txt": "Den är oförändrad",
         "ratt": true,
-        "kommentar": "Rätt. Samma färg ger samma frekvens och samma fotonenergi."
+        "kommentar": "Samma färg ger samma frekvens och samma fotonenergi."
       }
     ],
     "rättSvar": null,
@@ -230233,7 +230337,8 @@ window.BANK = [
     },
     {
       "txt": "Jupiter",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "\\(g=\\dfrac{2480}{100}=24{,}8\\) m/s², och det stämmer bara för Jupiter."
     },
     {
       "txt": "Neptunus",
@@ -230341,7 +230446,8 @@ window.BANK = [
     },
     {
       "txt": "Låda B har något större tyngd",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Tyngderna är cirka 19,4 N för A och 19,6 N för B."
     },
     {
       "txt": "Det går inte att jämföra, eftersom de står på olika himlakroppar",
@@ -230871,7 +230977,7 @@ window.BANK = [
       {
         "txt": "Balansvågen",
         "ratt": true,
-        "kommentar": "Rätt. Båda sidor påverkas lika mycket av den lägre tyngdaccelerationen."
+        "kommentar": "Båda sidor påverkas lika mycket av den lägre tyngdaccelerationen."
       },
       {
         "txt": "Båda vågarna",
@@ -230926,7 +231032,7 @@ window.BANK = [
       {
         "txt": "Mars",
         "ratt": true,
-        "kommentar": "Rätt. 720 · 3,71 ≈ 2,7 kN."
+        "kommentar": "720 · 3,71 ≈ 2,7 kN."
       },
       {
         "txt": "Jupiter",
@@ -231236,7 +231342,8 @@ window.BANK = [
     },
     {
       "txt": "\\(4{,}0\\cdot10^{3}\\) N/C riktat åt öster",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Laddningen är negativ, så fältet är riktat mot kraften."
     },
     {
       "txt": "\\(2{,}5\\cdot10^{-4}\\) N/C riktat åt väster",
@@ -231417,7 +231524,8 @@ window.BANK = [
     },
     {
       "txt": "Lampan lyser inte, och voltmetern visar nästan batteriets spänning, 9 V",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Voltmetern har mycket stor resistans, så det går nästan ingen ström i kretsen."
     },
     {
       "txt": "Lampan lyser starkare, eftersom voltmetern hjälper strömmen",
@@ -231598,7 +231706,7 @@ window.BANK = [
       {
         "txt": "Hur stor laddning som passerar per sekund",
         "ratt": true,
-        "kommentar": "Rätt. 1 A = 1 C/s."
+        "kommentar": "1 A = 1 C/s."
       },
       {
         "txt": "Hur mycket laddning som finns i batteriet",
@@ -232121,7 +232229,8 @@ window.BANK = [
     },
     {
       "txt": "Båda lamporna slocknar, och batteriet kortsluts",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Nästan all ström tar vägen genom ledningen, och spänningen över lamporna blir nästan noll."
     }
   ]
 },
@@ -232352,7 +232461,8 @@ window.BANK = [
     },
     {
       "txt": "Mot högre potential, motsatt fältets riktning",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Elektronen är negativ, så kraften på den är riktad mot fältet."
     },
     {
       "txt": "Vinkelrätt mot fältet",
@@ -232483,7 +232593,8 @@ window.BANK = [
     },
     {
       "txt": "Bara elektroninfångning",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Beta-plus kräver en skillnad på minst 0,0011 u, och 0,00080 u är för lite."
     }
   ]
 },
@@ -232555,7 +232666,8 @@ window.BANK = [
     },
     {
       "txt": "Beta-minus-sönderfall",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Kärnan ligger ovanför bandet och har för många neutroner. Då omvandlas en neutron till en proton."
     },
     {
       "txt": "Elektroninfångning",
@@ -232601,7 +232713,7 @@ window.BANK = [
       {
         "txt": "Magnesium",
         "ratt": true,
-        "kommentar": "Rätt. Atomnumret ökar från 11 till 12."
+        "kommentar": "Atomnumret ökar från 11 till 12."
       },
       {
         "txt": "Aluminium",
@@ -232672,7 +232784,7 @@ window.BANK = [
       {
         "txt": "Beta-minus-sönderfall",
         "ratt": true,
-        "kommentar": "Rätt. Atomnumret ökar med 1 och masstalet är oförändrat."
+        "kommentar": "Atomnumret ökar med 1 och masstalet är oförändrat."
       },
       {
         "txt": "Beta-plus-sönderfall",
@@ -232748,7 +232860,7 @@ window.BANK = [
       {
         "txt": "Kväve",
         "ratt": true,
-        "kommentar": "Rätt. Atomnumret minskar från 8 till 7."
+        "kommentar": "Atomnumret minskar från 8 till 7."
       },
       {
         "txt": "Syre",
@@ -234306,7 +234418,8 @@ window.BANK = [
       },
       {
         "txt": "L₁ slocknar",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Strömmen har bara en väg att gå, och den är nu bruten."
       },
       {
         "txt": "L₁ lyser svagare",
@@ -234702,7 +234815,8 @@ window.BANK = [
       },
       {
         "txt": "I vilken som helst av P, Q och R",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Strömmen är lika stor överallt i en krets utan förgreningar."
       },
       {
         "txt": "Över L₂, mellan Q och R, utan att bryta kretsen",
@@ -234857,7 +234971,8 @@ window.BANK = [
       },
       {
         "txt": "Glödtråden i L₂ har gått av",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Hela batteriets spänning ligger över det ställe där kretsen är bruten."
       },
       {
         "txt": "L₂ är kortsluten",
@@ -235092,7 +235207,8 @@ window.BANK = [
       },
       {
         "txt": "L₁ lyser lika starkt som förut",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "L₁ har kvar hela batteriets spänning, så strömmen genom den är oförändrad."
       },
       {
         "txt": "L₁ lyser svagare",
@@ -236565,7 +236681,7 @@ window.BANK = [
       {
         "txt": "Nej, den största vilofriktionen är större än komposanten längs planet",
         "ratt": true,
-        "kommentar": "Rätt. 44,5 N mot 41,5 N."
+        "kommentar": "44,5 N mot 41,5 N."
       },
       {
         "txt": "Ja, eftersom komposanten längs planet är större än friktionen",
@@ -237045,7 +237161,7 @@ window.BANK = [
       {
         "txt": "Rörelsemängd",
         "ratt": true,
-        "kommentar": "Rätt. Den har samma riktning som hastigheten."
+        "kommentar": "Den har samma riktning som hastigheten."
       },
       {
         "txt": "Massa",
@@ -237873,7 +237989,7 @@ window.BANK = [
       {
         "txt": "Ja, rörelseenergin är densamma före och efter",
         "ratt": true,
-        "kommentar": "Rätt. 8,0 J både före och efter."
+        "kommentar": "8,0 J både före och efter."
       },
       {
         "txt": "Nej, eftersom den första vagnen stannar",
@@ -238934,7 +239050,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Is med massan 0,30 kg och temperaturen −10 °C ska värmas och smälta till vatten med temperaturen 0 °C. Hur mycket energi behövs?</p>",
     "kgInstruktion": "Isens specifika värmekapacitet är 2,10 kJ/(kg·K). Isens smältvärme är 334 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm isen: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_1=2{,}10\\cdot0{,}30\\cdot10=6{,}3\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot0{,}30=100{,}2\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[E=6{,}3+100{,}2=106{,}5\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 106,5 kJ.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm isen: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_1=2{,}10\\cdot0{,}30\\cdot10=6{,}3\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_2=334\\cdot0{,}30=100{,}2\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=6{,}3+100{,}2=106{,}5\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 106,5 kJ.</p></div>",
     "familj": "Energikedjor och värmebalans med fasövergång",
     "familjNyckel": "fasandring__energikedjor_och_varmebalans_med_fasovergang",
     "formaga": [
@@ -238963,7 +239079,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Hur mycket energi behövs för att värma 0,50 kg vatten från 20 °C till 100 °C och sedan förånga allt?</p>",
     "kgInstruktion": "Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K). Vattnets ångbildningsvärme är 2260 kJ/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm vattnet: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_1=4{,}18\\cdot0{,}50\\cdot80=167{,}2\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Förångning: \\(E=l_{\\text{å}} m\\)</p><div class=\"facit-matte\">\\[E_2=2\\,260\\cdot0{,}50=1\\,130\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[E=167{,}2+1\\,130\\approx1\\,300\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 300 kJ.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värm vattnet: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_1=4{,}18\\cdot0{,}50\\cdot80=167{,}2\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Förångning: \\(E=l_{\\text{å}} m\\)</p><div class=\"facit-matte\">\\[E_2=2\\,260\\cdot0{,}50=1\\,130\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E=167{,}2+1\\,130\\approx1\\,300\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 300 kJ.</p></div>",
     "familj": "Energikedjor och värmebalans med fasövergång",
     "familjNyckel": "fasandring__energikedjor_och_varmebalans_med_fasovergang",
     "formaga": [
@@ -239021,7 +239137,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>En isbit med massan 40 g och temperaturen 0 °C läggs i en dryck. Hur mycket energi tar isbiten upp när den smälter och smältvattnet värms till 8,0 °C?</p>",
     "kgInstruktion": "Isens smältvärme är 334 kJ/kg. Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_1=334\\cdot0{,}040=13{,}36\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Värm smältvattnet: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_2=4{,}18\\cdot0{,}040\\cdot8{,}0\\approx1{,}34\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[E\\approx14{,}7\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14,7 kJ.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Smältning: \\(E=l_s m\\)</p><div class=\"facit-matte\">\\[E_1=334\\cdot0{,}040=13{,}36\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Värm smältvattnet: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_2=4{,}18\\cdot0{,}040\\cdot8{,}0\\approx1{,}34\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E\\approx14{,}7\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14,7 kJ.</p></div>",
     "familj": "Energikedjor och värmebalans med fasövergång",
     "familjNyckel": "fasandring__energikedjor_och_varmebalans_med_fasovergang",
     "formaga": [
@@ -239050,7 +239166,7 @@ window.BANK = [
     "poang": "(1/0/0)",
     "t": "<p>Vattenånga med massan 20 g och temperaturen 100 °C kondenserar och svalnar till vatten med temperaturen 40 °C. Hur mycket energi avges?</p>",
     "kgInstruktion": "Vattnets ångbildningsvärme är 2260 kJ/kg. Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förångning: \\(E=l_{\\text{å}} m\\)</p><div class=\"facit-matte\">\\[E_1=2\\,260\\cdot0{,}020=45{,}2\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet svalnar: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_2=4{,}18\\cdot0{,}020\\cdot60\\approx5{,}02\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[E\\approx50{,}2\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50,2 kJ.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förångning: \\(E=l_{\\text{å}} m\\)</p><div class=\"facit-matte\">\\[E_1=2\\,260\\cdot0{,}020=45{,}2\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Vattnet svalnar: \\(E=cm\\Delta T\\)</p><div class=\"facit-matte\">\\[E_2=4{,}18\\cdot0{,}020\\cdot60\\approx5{,}02\\ \\mathrm{kJ}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop energierna</p><div class=\"facit-matte\">\\[E\\approx50{,}2\\ \\mathrm{kJ}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50,2 kJ.</p></div>",
     "familj": "Energikedjor och värmebalans med fasövergång",
     "familjNyckel": "fasandring__energikedjor_och_varmebalans_med_fasovergang",
     "formaga": [
@@ -240193,7 +240309,7 @@ window.BANK = [
       "procedur"
     ],
     "t": "<p>Tre lika resistorer på 10 Ω är kopplade till ett batteri på 12 V. Brytaren i grenen med R₃ är först öppen och sluts sedan.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"310\" height=\"248\" viewBox=\"0 0 310 248\" role=\"img\" aria-label=\"R₁ i serie med R₂ parallellt med R₃ och en öppen brytare\" style=\"width:100%;max-width:356.5px;height:auto\"><title>R₁ i serie med R₂ parallellt med R₃ och en öppen brytare</title><rect x=\"1\" y=\"1\" width=\"308\" height=\"246\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M20 52 L38 52\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M38 52 L50 52\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M94 52 L106 52\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><rect x=\"50\" y=\"44\" width=\"44\" height=\"16\" fill=\"#fff\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"72\" y=\"36\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#243447\">R₁</text><text x=\"72\" y=\"79\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#243447\">10 Ω</text><path d=\"M106 52 L120 52\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M248 52 L262 52\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M120 52 L120 130\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M248 52 L248 130\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M120 52 L150 52\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M218 52 L248 52\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M150 52 L162 52\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M206 52 L218 52\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><rect x=\"162\" y=\"44\" width=\"44\" height=\"16\" fill=\"#fff\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"184\" y=\"36\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#243447\">R₂</text><text x=\"184\" y=\"79\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#243447\">10 Ω</text><circle cx=\"120\" cy=\"52\" r=\"3.5\" fill=\"#243447\"/><circle cx=\"248\" cy=\"52\" r=\"3.5\" fill=\"#243447\"/><path d=\"M120 130 L132 130\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M176 130 L188 130\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><rect x=\"132\" y=\"122\" width=\"44\" height=\"16\" fill=\"#fff\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"154\" y=\"114\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#243447\">R₃</text><text x=\"154\" y=\"157\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#243447\">10 Ω</text><path d=\"M188 130 L200 130\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M236 130 L248 130\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"200\" cy=\"130\" r=\"3\" fill=\"#243447\"/><circle cx=\"236\" cy=\"130\" r=\"3\" fill=\"#243447\"/><path d=\"M200 130 L236 116\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M262 52 L276 52\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M276 52 L294 52\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M20 52 L20 202\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M294 52 L294 202\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M20 202 L152 202\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M162 202 L294 202\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M152 186 L152 218\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M162 193 L162 211\" stroke=\"#243447\" stroke-width=\"5\"/><text x=\"141\" y=\"192\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#243447\">+</text><text x=\"174\" y=\"192\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#243447\">−</text><text x=\"157\" y=\"236\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#243447\">12 V</text></svg></span><p>Hur mycket ökar strömmen genom batteriet när brytaren sluts?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&U=12\\ \\mathrm V\\\\&R_1=R_2=R_3=10\\ \\Omega\\end{aligned}\\]</div><p>Sökt: ökningen av strömmen.</p></li><li><p class=\"facit-rubrik\">Brytaren öppen: R₁ och R₂ i serie</p><div class=\"facit-matte\">\\[I_{\\text{före}}=\\frac{12}{10+10}=0{,}60\\ \\mathrm A\\]</div></li><li><p class=\"facit-rubrik\">Brytaren sluten: R₂ och R₃ parallellt, i serie med R₁</p><div class=\"facit-matte\">\\[R=10+\\frac{10}{2}=15\\ \\Omega\\]</div><div class=\"facit-matte\">\\[I_{\\text{efter}}=\\frac{12}{15}=0{,}80\\ \\mathrm A\\]</div></li><li><p class=\"facit-rubrik\">Skillnad</p><div class=\"facit-matte\">\\[\\Delta I=0{,}80-0{,}60=0{,}20\\ \\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,20 A.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&U=12\\ \\mathrm V\\\\&R_1=R_2=R_3=10\\ \\Omega\\end{aligned}\\]</div><p>Sökt: ökningen av strömmen.</p></li><li><p class=\"facit-rubrik\">Brytaren öppen: R₁ och R₂ i serie</p><div class=\"facit-matte\">\\[I_{\\text{före}}=\\frac{12}{10+10}=0{,}60\\ \\mathrm A\\]</div></li><li><p class=\"facit-rubrik\">Brytaren sluten: R₂ och R₃ parallellt, i serie med R₁</p><div class=\"facit-matte\">\\[R=10+\\frac{10}{2}=15\\ \\Omega\\]</div><div class=\"facit-matte\">\\[I_{\\text{efter}}=\\frac{12}{15}=0{,}80\\ \\mathrm A\\]</div></li><li><p class=\"facit-rubrik\">Strömmens ökning</p><div class=\"facit-matte\">\\[\\Delta I=0{,}80-0{,}60=0{,}20\\ \\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,20 A.</p></div>",
     "svarstyp": "numeriskt",
     "rättSvar": 0.2,
     "tolerans": 0.005,
@@ -240430,7 +240546,7 @@ window.BANK = [
       "resonemang"
     ],
     "t": "<p>Batteriets spänning är 12 V. En voltmeter mäter spänningen över R₂. Brytaren i grenen med R₃ är först öppen och sluts sedan.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"310\" height=\"292\" viewBox=\"0 0 310 292\" role=\"img\" aria-label=\"R₁ = 6,0 Ω i serie med R₂ = 12 Ω, R₃ = 12 Ω med brytare och en voltmeter parallellt\" style=\"width:100%;max-width:356.5px;height:auto\"><title>R₁ = 6,0 Ω i serie med R₂ = 12 Ω, R₃ = 12 Ω med brytare och en voltmeter parallellt</title><rect x=\"1\" y=\"1\" width=\"308\" height=\"290\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M20 52 L38 52\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M38 52 L50 52\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M94 52 L106 52\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><rect x=\"50\" y=\"44\" width=\"44\" height=\"16\" fill=\"#fff\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"72\" y=\"36\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#243447\">R₁</text><text x=\"72\" y=\"79\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#243447\">6,0 Ω</text><path d=\"M106 52 L120 52\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M248 52 L262 52\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M120 52 L120 191\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M248 52 L248 191\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M120 52 L150 52\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M218 52 L248 52\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M150 52 L162 52\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M206 52 L218 52\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><rect x=\"162\" y=\"44\" width=\"44\" height=\"16\" fill=\"#fff\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"184\" y=\"36\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#243447\">R₂</text><text x=\"184\" y=\"79\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#243447\">12 Ω</text><circle cx=\"120\" cy=\"52\" r=\"3.5\" fill=\"#243447\"/><circle cx=\"248\" cy=\"52\" r=\"3.5\" fill=\"#243447\"/><path d=\"M120 130 L132 130\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M176 130 L188 130\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><rect x=\"132\" y=\"122\" width=\"44\" height=\"16\" fill=\"#fff\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"154\" y=\"114\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#243447\">R₃</text><text x=\"154\" y=\"157\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#243447\">12 Ω</text><path d=\"M188 130 L200 130\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M236 130 L248 130\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"200\" cy=\"130\" r=\"3\" fill=\"#243447\"/><circle cx=\"236\" cy=\"130\" r=\"3\" fill=\"#243447\"/><path d=\"M200 130 L236 116\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"120\" cy=\"130\" r=\"3.5\" fill=\"#243447\"/><circle cx=\"248\" cy=\"130\" r=\"3.5\" fill=\"#243447\"/><path d=\"M120 191 L157 191\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M211 191 L248 191\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M157 191 L169 191\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M199 191 L211 191\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"184\" cy=\"191\" r=\"15\" fill=\"#f0f6fc\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"184\" y=\"196.5\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#243447\">V</text><path d=\"M262 52 L276 52\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M276 52 L294 52\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M20 52 L20 246\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M294 52 L294 246\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M20 246 L152 246\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M162 246 L294 246\" stroke=\"#243447\" stroke-width=\"2\" fill=\"none\"/><path d=\"M152 230 L152 262\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M162 237 L162 255\" stroke=\"#243447\" stroke-width=\"5\"/><text x=\"141\" y=\"236\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#243447\">+</text><text x=\"174\" y=\"236\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#243447\">−</text><text x=\"157\" y=\"280\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#243447\">12 V</text></svg></span><p>Hur mycket minskar voltmeterns utslag när brytaren sluts?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&U=12\\ \\mathrm V\\\\&R_1=6{,}0\\ \\Omega\\\\&R_2=R_3=12\\ \\Omega\\end{aligned}\\]</div><p>Sökt: minskningen av voltmeterns utslag.</p></li><li><p class=\"facit-rubrik\">Brytaren öppen: R₁ och R₂ i serie delar 12 V</p><div class=\"facit-matte\">\\[I=\\frac{12}{6{,}0+12}=\\frac{2}{3}\\ \\mathrm A,\\quad U_2=12\\cdot\\frac{2}{3}=8{,}0\\ \\mathrm V\\]</div></li><li><p class=\"facit-rubrik\">Brytaren sluten: R₂ och R₃ parallellt</p><div class=\"facit-matte\">\\[R_p=\\frac{12}{2}=6{,}0\\ \\Omega,\\quad I=\\frac{12}{6{,}0+6{,}0}=1{,}0\\ \\mathrm A\\]</div><div class=\"facit-matte\">\\[U_p=6{,}0\\cdot1{,}0=6{,}0\\ \\mathrm V\\]</div></li><li><p class=\"facit-rubrik\">Skillnad</p><div class=\"facit-matte\">\\[8{,}0-6{,}0=2{,}0\\ \\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,0 V.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{aligned}&U=12\\ \\mathrm V\\\\&R_1=6{,}0\\ \\Omega\\\\&R_2=R_3=12\\ \\Omega\\end{aligned}\\]</div><p>Sökt: minskningen av voltmeterns utslag.</p></li><li><p class=\"facit-rubrik\">Brytaren öppen: R₁ och R₂ i serie delar 12 V</p><div class=\"facit-matte\">\\[I=\\frac{12}{6{,}0+12}=\\frac{2}{3}\\ \\mathrm A,\\quad U_2=12\\cdot\\frac{2}{3}=8{,}0\\ \\mathrm V\\]</div></li><li><p class=\"facit-rubrik\">Brytaren sluten: R₂ och R₃ parallellt</p><div class=\"facit-matte\">\\[R_p=\\frac{12}{2}=6{,}0\\ \\Omega,\\quad I=\\frac{12}{6{,}0+6{,}0}=1{,}0\\ \\mathrm A\\]</div><div class=\"facit-matte\">\\[U_p=6{,}0\\cdot1{,}0=6{,}0\\ \\mathrm V\\]</div></li><li><p class=\"facit-rubrik\">Spänningens minskning</p><div class=\"facit-matte\">\\[8{,}0-6{,}0=2{,}0\\ \\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,0 V.</p></div>",
     "svarstyp": "numeriskt",
     "rättSvar": 2.0,
     "tolerans": 0.05,
@@ -241660,7 +241776,7 @@ window.BANK = [
       {
         "txt": "Lika stor som din dragkraft",
         "ratt": true,
-        "kommentar": "Rätt. Kraftjämvikt gäller."
+        "kommentar": "Kraftjämvikt gäller."
       },
       {
         "txt": "Alltid lika stor som μ gånger normalkraften",
@@ -243218,7 +243334,7 @@ window.BANK = [
       {
         "txt": "Energi per tidsenhet",
         "ratt": true,
-        "kommentar": "Rätt. 1 W = 1 J/s."
+        "kommentar": "1 W = 1 J/s."
       },
       {
         "txt": "Hur mycket energi något har totalt",
@@ -243698,7 +243814,7 @@ window.BANK = [
       {
         "txt": "Koppar",
         "ratt": true,
-        "kommentar": "Rätt. Koppar har minst specifik värmekapacitet."
+        "kommentar": "Koppar har minst specifik värmekapacitet."
       }
     ],
     "rättSvar": null,
@@ -244857,7 +244973,7 @@ window.BANK = [
       {
         "txt": "10 N åt höger",
         "ratt": true,
-        "kommentar": "Rätt. Med höger som positiv riktning blir \\(F_R=30+(-20)=10\\ \\mathrm N\\)."
+        "kommentar": "Med höger som positiv riktning blir \\(F_R=30+(-20)=10\\ \\mathrm N\\)."
       },
       {
         "txt": "10 N åt vänster",
@@ -244909,7 +245025,7 @@ window.BANK = [
       {
         "txt": "50 N åt höger",
         "ratt": true,
-        "kommentar": "Rätt. Med höger som positiv riktning blir \\(F_R=30+20=50\\ \\mathrm N\\)."
+        "kommentar": "Med höger som positiv riktning blir \\(F_R=30+20=50\\ \\mathrm N\\)."
       },
       {
         "txt": "50 N åt vänster",
@@ -244961,7 +245077,7 @@ window.BANK = [
       {
         "txt": "30 N åt höger",
         "ratt": true,
-        "kommentar": "Rätt. Med höger som positiv riktning blir \\(F_R=20+40+(-30)=30\\ \\mathrm N\\)."
+        "kommentar": "Med höger som positiv riktning blir \\(F_R=20+40+(-30)=30\\ \\mathrm N\\)."
       },
       {
         "txt": "30 N åt vänster",
@@ -245013,7 +245129,7 @@ window.BANK = [
       {
         "txt": "0 N, ingen riktning",
         "ratt": true,
-        "kommentar": "Rätt. Med höger som positiv riktning blir \\(F_R=30+(-30)=0\\ \\mathrm N\\)."
+        "kommentar": "Med höger som positiv riktning blir \\(F_R=30+(-30)=0\\ \\mathrm N\\)."
       },
       {
         "txt": "60 N åt höger",
@@ -245060,7 +245176,7 @@ window.BANK = [
       {
         "txt": "0 N, ingen riktning",
         "ratt": true,
-        "kommentar": "Rätt. Med höger som positiv riktning blir \\(F_R=-20+(-20)+40=0\\ \\mathrm N\\)."
+        "kommentar": "Med höger som positiv riktning blir \\(F_R=-20+(-20)+40=0\\ \\mathrm N\\)."
       },
       {
         "txt": "80 N åt höger",
@@ -245192,7 +245308,7 @@ window.BANK = [
       {
         "txt": "0 N, ingen riktning",
         "ratt": true,
-        "kommentar": "Rätt. Med höger som positiv riktning blir \\(F_R=-90+90=0\\ \\mathrm N\\)."
+        "kommentar": "Med höger som positiv riktning blir \\(F_R=-90+90=0\\ \\mathrm N\\)."
       },
       {
         "txt": "180 N åt höger",
@@ -245277,7 +245393,7 @@ window.BANK = [
       {
         "txt": "15 N åt vänster",
         "ratt": true,
-        "kommentar": "Rätt. Med höger som positiv riktning blir \\(F_R=35+(-50)=-15\\ \\mathrm N\\)."
+        "kommentar": "Med höger som positiv riktning blir \\(F_R=35+(-50)=-15\\ \\mathrm N\\)."
       },
       {
         "txt": "15 N åt höger",
@@ -245362,7 +245478,7 @@ window.BANK = [
       {
         "txt": "0 N, ingen riktning",
         "ratt": true,
-        "kommentar": "Rätt. Med höger som positiv riktning blir \\(F_R=-80+50+30=0\\ \\mathrm N\\)."
+        "kommentar": "Med höger som positiv riktning blir \\(F_R=-80+50+30=0\\ \\mathrm N\\)."
       },
       {
         "txt": "160 N åt höger",
@@ -245527,7 +245643,7 @@ window.BANK = [
           {
             "txt": "Rakt åt höger.",
             "ratt": true,
-            "kommentar": "Rätt. \\(F_{Rx}=20\\ \\mathrm N\\) är positiv, alltså åt höger och \\(F_{Ry}=0\\)."
+            "kommentar": "\\(F_{Rx}=20\\ \\mathrm N\\) är positiv, alltså åt höger och \\(F_{Ry}=0\\)."
           },
           {
             "txt": "Rakt åt vänster.",
@@ -245697,7 +245813,7 @@ window.BANK = [
           {
             "txt": "Rakt uppåt.",
             "ratt": true,
-            "kommentar": "Rätt. \\(F_{Rx}=0\\) och \\(F_{Ry}=20\\ \\mathrm N\\) är positiv, alltså uppåt."
+            "kommentar": "\\(F_{Rx}=0\\) och \\(F_{Ry}=20\\ \\mathrm N\\) är positiv, alltså uppåt."
           },
           {
             "txt": "Rakt nedåt.",
@@ -251521,7 +251637,7 @@ window.BANK = [
           {
             "txt": "Rakt åt höger.",
             "ratt": true,
-            "kommentar": "Rätt. \\(F_{Rx}=60\\ \\mathrm N\\) är positiv, alltså åt höger och \\(F_{Ry}=0\\)."
+            "kommentar": "\\(F_{Rx}=60\\ \\mathrm N\\) är positiv, alltså åt höger och \\(F_{Ry}=0\\)."
           },
           {
             "txt": "Rakt åt vänster.",
@@ -251689,7 +251805,7 @@ window.BANK = [
           {
             "txt": "Rakt nedåt.",
             "ratt": true,
-            "kommentar": "Rätt. \\(F_{Rx}=0\\) och \\(F_{Ry}=-10\\ \\mathrm N\\) är negativ, alltså nedåt."
+            "kommentar": "\\(F_{Rx}=0\\) och \\(F_{Ry}=-10\\ \\mathrm N\\) är negativ, alltså nedåt."
           },
           {
             "txt": "Rakt uppåt.",
@@ -252697,7 +252813,7 @@ window.BANK = [
       {
         "txt": "\\(F_x\\) är negativ och \\(F_y\\) är positiv.",
         "ratt": true,
-        "kommentar": "Rätt. Kraften pekar åt vänster och uppåt."
+        "kommentar": "Kraften pekar åt vänster och uppåt."
       },
       {
         "txt": "Både \\(F_x\\) och \\(F_y\\) är negativa.",
@@ -252736,7 +252852,7 @@ window.BANK = [
       {
         "txt": "Både \\(F_x\\) och \\(F_y\\) är positiva.",
         "ratt": true,
-        "kommentar": "Rätt. Kraften pekar åt höger och uppåt."
+        "kommentar": "Kraften pekar åt höger och uppåt."
       },
       {
         "txt": "\\(F_x\\) är positiv och \\(F_y\\) är negativ.",
@@ -252790,7 +252906,7 @@ window.BANK = [
       {
         "txt": "\\(F_x\\) är positiv och \\(F_y\\) är negativ.",
         "ratt": true,
-        "kommentar": "Rätt. Kraften pekar åt höger och nedåt."
+        "kommentar": "Kraften pekar åt höger och nedåt."
       },
       {
         "txt": "\\(F_x\\) är negativ och \\(F_y\\) är positiv.",
@@ -252849,7 +252965,7 @@ window.BANK = [
       {
         "txt": "Både \\(F_x\\) och \\(F_y\\) är negativa.",
         "ratt": true,
-        "kommentar": "Rätt. Kraften pekar åt vänster och nedåt."
+        "kommentar": "Kraften pekar åt vänster och nedåt."
       }
     ]
   },
@@ -256476,7 +256592,7 @@ window.BANK = [
       {
         "txt": "15–20 s",
         "ratt": true,
-        "kommentar": "Rätt. Negativ acceleration när spårvagnen kör framåt betyder att farten minskar."
+        "kommentar": "Negativ acceleration när spårvagnen kör framåt betyder att farten minskar."
       },
       {
         "txt": "Hela tiden",
@@ -256546,7 +256662,7 @@ window.BANK = [
       {
         "txt": "Hastigheten är konstant",
         "ratt": true,
-        "kommentar": "Rätt. Den kan vara noll eller något annat värde."
+        "kommentar": "Den kan vara noll eller något annat värde."
       },
       {
         "txt": "Hastigheten minskar",
@@ -256732,7 +256848,7 @@ window.BANK = [
     "typ": "bilens sträcka ur ett a-t-diagram",
     "poang": "(0/1/0)",
     "t": "<p>En bil startar från vila. I diagrammet visas bilens acceleration.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"270\" viewBox=\"0 0 460 270\" role=\"img\" aria-label=\"a-t-diagram: 2 m/s² från 0 till 5 s, sedan 0 till 10 s.\"><title>a-t-diagram: 2 m/s² från 0 till 5 s, sedan 0 till 10 s.</title><rect x=\"1\" y=\"1\" width=\"458\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"40\" x2=\"60.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"94.0\" y1=\"40\" x2=\"94.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"94.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><line x1=\"128.0\" y1=\"40\" x2=\"128.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"128.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><line x1=\"162.0\" y1=\"40\" x2=\"162.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"162.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">3</text><line x1=\"196.0\" y1=\"40\" x2=\"196.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"196.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><line x1=\"230.0\" y1=\"40\" x2=\"230.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"230.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">5</text><line x1=\"264.0\" y1=\"40\" x2=\"264.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"264.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">6</text><line x1=\"298.0\" y1=\"40\" x2=\"298.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"298.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">7</text><line x1=\"332.0\" y1=\"40\" x2=\"332.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"332.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">8</text><line x1=\"366.0\" y1=\"40\" x2=\"366.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"366.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">9</text><line x1=\"400.0\" y1=\"40\" x2=\"400.0\" y2=\"220\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"400.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">10</text><line x1=\"60\" y1=\"220.0\" x2=\"400\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"224.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">0</text><line x1=\"60\" y1=\"160.0\" x2=\"400\" y2=\"160.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"164.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">1</text><line x1=\"60\" y1=\"100.0\" x2=\"400\" y2=\"100.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">2</text><line x1=\"60\" y1=\"40.0\" x2=\"400\" y2=\"40.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><text font-size=\"14\" x=\"53.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">3</text><line x1=\"60\" y1=\"220.0\" x2=\"408\" y2=\"220.0\" stroke=\"#34495e\" stroke-width=\"1.8\"/><line x1=\"60\" y1=\"220\" x2=\"60\" y2=\"32\" stroke=\"#34495e\" stroke-width=\"1.8\"/><text font-size=\"14\" x=\"60.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">a (m/s²)</text><text font-size=\"14\" x=\"414.0\" y=\"225.0\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" fill=\"#5b6773\" font-weight=\"bold\">t (s)</text><line x1=\"230.0\" y1=\"100.0\" x2=\"230.0\" y2=\"220.0\" stroke=\"#216d87\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\"/><polyline points=\"60.0,100.0 230.0,100.0\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"230.0,220.0 400.0,220.0\" fill=\"none\" stroke=\"#216d87\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span><p>Hur lång sträcka kör bilen under de tio sekunderna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}v_0=0\\\\a=2\\ \\mathrm{m/s^2}\\ \\text{från 0 till 5 s},\\quad a=0\\ \\text{från 5 till 10 s}\\\\\\text{Sökt: sträckan }s\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Hastighetsändringen är arean under grafen: \\(\\Delta v=a\\cdot\\Delta t\\)</p><div class=\"facit-matte\">\\[v(5)=0+2\\cdot5=10\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Sträcka under accelerationen: \\(s=\\dfrac{v_0+v}{2}\\cdot t\\)</p><div class=\"facit-matte\">\\[s_1=\\frac{0+10}{2}\\cdot5=25\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Sträcka med konstant fart: \\(s=vt\\)</p><div class=\"facit-matte\">\\[s_2=10\\cdot5=50\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[s=25+50=75\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75 m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><div class=\"facit-matte\">\\[\\begin{gathered}v_0=0\\\\a=2\\ \\mathrm{m/s^2}\\ \\text{från 0 till 5 s},\\quad a=0\\ \\text{från 5 till 10 s}\\\\\\text{Sökt: sträckan }s\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Hastighetsändringen är arean under grafen: \\(\\Delta v=a\\cdot\\Delta t\\)</p><div class=\"facit-matte\">\\[v(5)=0+2\\cdot5=10\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Sträcka under accelerationen: \\(s=\\dfrac{v_0+v}{2}\\cdot t\\)</p><div class=\"facit-matte\">\\[s_1=\\frac{0+10}{2}\\cdot5=25\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Sträcka med konstant fart: \\(s=vt\\)</p><div class=\"facit-matte\">\\[s_2=10\\cdot5=50\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop delsträckorna</p><div class=\"facit-matte\">\\[s=25+50=75\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75 m.</p></div>",
     "familj": "Hastighetsändring ur a-t-diagram",
     "formaga": [
       "procedur",
@@ -257102,7 +257218,7 @@ window.BANK = [
       {
         "txt": "Fartygets medeldensitet är mindre än vattnets",
         "ratt": true,
-        "kommentar": "Rätt. Luften inuti räknas med."
+        "kommentar": "Luften inuti räknas med."
       },
       {
         "txt": "Stålet blir lättare i vatten",
@@ -258160,7 +258276,7 @@ window.BANK = [
       {
         "txt": "Den resulterande kraften på pucken är noll.",
         "ratt": true,
-        "kommentar": "Rätt. Konstant hastighet betyder kraftjämvikt."
+        "kommentar": "Konstant hastighet betyder kraftjämvikt."
       },
       {
         "txt": "En kraft framåt håller pucken i rörelse.",
@@ -258208,7 +258324,7 @@ window.BANK = [
       {
         "txt": "Lika stort som tyngdkraften",
         "ratt": true,
-        "kommentar": "Rätt. Konstant fart betyder att krafterna tar ut varandra."
+        "kommentar": "Konstant fart betyder att krafterna tar ut varandra."
       },
       {
         "txt": "Större än tyngdkraften",
@@ -258284,7 +258400,7 @@ window.BANK = [
       {
         "txt": "En cyklist som rullar med konstant fart på en rak väg",
         "ratt": true,
-        "kommentar": "Rätt. Konstant hastighet ger kraftjämvikt."
+        "kommentar": "Konstant hastighet ger kraftjämvikt."
       },
       {
         "txt": "En hiss som börjar åka uppåt",
@@ -258444,7 +258560,7 @@ window.BANK = [
       {
         "txt": "Rakt nedåt",
         "ratt": true,
-        "kommentar": "Rätt. Vid konstant hastighet är kraftresultanten noll, så snörkraften pekar rakt uppåt."
+        "kommentar": "Vid konstant hastighet är kraftresultanten noll, så snörkraften pekar rakt uppåt."
       },
       {
         "txt": "Snett bakåt",
@@ -258909,7 +259025,7 @@ window.BANK = [
       {
         "txt": "Bilens fart ökar med 3 m/s varje sekund",
         "ratt": true,
-        "kommentar": "Rätt. Accelerationen är hastighetsändringen per sekund."
+        "kommentar": "Accelerationen är hastighetsändringen per sekund."
       },
       {
         "txt": "Bilen kör 3 meter längre varje sekund",
@@ -260515,7 +260631,7 @@ window.BANK = [
     "poang": "1/0/0",
     "typ": "fältet på dubbla avståndet från en laddning",
     "t": "<p>På avståndet 10 cm från en liten laddad kula är fältstyrkan 1200 N/C.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 215\" role=\"img\" aria-label=\"En positiv punktladdning. Fältstyrkan är 1200 newton per coulomb 10 centimeter från laddningen. Fältstyrkan 20 centimeter från laddningen är okänd.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"213\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"60\" cy=\"100\" r=\"15\" fill=\"#c8372d\"/><text x=\"60.0\" y=\"105.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#fff\" font-weight=\"bold\">+</text><line x1=\"76.0\" y1=\"100.0\" x2=\"380.0\" y2=\"100.0\" stroke=\"#c9d3dc\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"190\" cy=\"100\" r=\"4\" fill=\"#172b3a\"/><circle cx=\"340\" cy=\"100\" r=\"4\" fill=\"#172b3a\"/><text x=\"340.0\" y=\"82.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c8372d\" font-weight=\"bold\">?</text><line x1=\"70.0\" y1=\"140.0\" x2=\"179.0\" y2=\"140.0\" stroke=\"#4a5b6a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M186.0 140.0 L179.0 143.5 L179.0 136.5 Z\" fill=\"#4a5b6a\"/><line x1=\"70.0\" y1=\"180.0\" x2=\"329.0\" y2=\"180.0\" stroke=\"#4a5b6a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M336.0 180.0 L329.0 183.5 L329.0 176.5 Z\" fill=\"#4a5b6a\"/></svg></span><p>Hur stor är fältstyrkan 20 cm från kulan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(E_1=1200\\) N/C vid \\(r_1=10\\) cm. Sökt: \\(E_2\\) vid \\(r_2=20\\) cm.</p></li><li><p class=\"facit-rubrik\">Punktladdningens fält: \\(E=k\\cdot\\dfrac{Q}{r^2}\\)</p><p>Fältstyrkan är omvänt proportionell mot kvadraten på avståndet. Dubbla avståndet ger \\(2^2=4\\) gånger svagare fält.</p><div class=\"facit-matte\">\\[E_2=\\dfrac{1200\\ \\text{N/C}}{4}=300\\ \\text{N/C}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fältstyrkan är 300 N/C.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(E_1=1200\\) N/C vid \\(r_1=10\\) cm. Sökt: \\(E_2\\) vid \\(r_2=20\\) cm.</p></li><li><p class=\"facit-rubrik\">Punktladdningens fält: \\(E=k\\cdot\\dfrac{Q}{r^2}\\)</p><p>Fältstyrkan är omvänt proportionell mot kvadraten på avståndet. Dubbla avståndet ger ett fält som är en fjärdedel så starkt, eftersom \\(2^2=4\\).</p><div class=\"facit-matte\">\\[E_2=\\dfrac{1200\\ \\text{N/C}}{4}=300\\ \\text{N/C}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fältstyrkan är 300 N/C.</p></div>",
     "familj": "Punktladdningens fält",
     "formaga": [
       "begrepp",
@@ -261146,7 +261262,7 @@ window.BANK = [
     "poang": "1/0/0",
     "typ": "kraften mellan två protoner på halva avståndet",
     "t": "<p>Två protoner i en atomkärna är 2,0 fm från varandra. De stöter bort varandra med den elektriska kraften 58 N.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"165\" viewBox=\"0 0 420 165\" role=\"img\" aria-label=\"De elektriska krafterna på protonerna är lika stora och riktade från varandra.\" style=\"max-width:100%;height:auto\"><rect width=\"420\" height=\"165\" fill=\"#fff\"/><ellipse cx=\"120\" cy=\"72\" rx=\"17\" ry=\"17\" fill=\"#ffdfb6\" stroke=\"#25394c\" stroke-width=\"2\"/><ellipse cx=\"300\" cy=\"72\" rx=\"17\" ry=\"17\" fill=\"#ffdfb6\" stroke=\"#25394c\" stroke-width=\"2\"/><g data-force-origin=\"120,72\" data-force-vector=\"-84,0\"><line x1=\"120\" y1=\"72\" x2=\"46.2\" y2=\"72\" stroke=\"#b73720\" stroke-width=\"3\"/><polygon points=\"36,72 46.2,67.104 46.2,76.896\" fill=\"#b73720\"/><circle cx=\"120\" cy=\"72\" r=\"3\" fill=\"#b73720\"/></g><g data-force-origin=\"300,72\" data-force-vector=\"84,0\"><line x1=\"300\" y1=\"72\" x2=\"373.8\" y2=\"72\" stroke=\"#b73720\" stroke-width=\"3\"/><polygon points=\"384,72 373.8,76.896 373.8,67.104\" fill=\"#b73720\"/><circle cx=\"300\" cy=\"72\" r=\"3\" fill=\"#b73720\"/></g><text x=\"60\" y=\"53\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#b73720\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">F</text><text x=\"350\" y=\"53\" text-anchor=\"start\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#b73720\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">F</text><path d=\"M120 110V124M120 117H300M300 110V124\" fill=\"none\" stroke=\"#62768a\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"210\" y=\"143\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#25394c\" stroke=\"white\" stroke-width=\"3\" paint-order=\"stroke\">r</text></svg></span><p>Hur stor blir den elektriska kraften om avståndet i stället är 1,0 fm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(F_1=58\\) N vid \\(r_1=2{,}0\\) fm. Sökt: kraften \\(F_2\\) vid \\(r_2=1{,}0\\) fm. Laddningarna är desamma.</p></li><li><p class=\"facit-rubrik\">Coulombs lag: \\(F=k\\cdot\\dfrac{Q_1Q_2}{r^2}\\)</p><p>Kraften är omvänt proportionell mot kvadraten på avståndet. Halva avståndet ger \\(2^2=4\\) gånger större kraft.</p><div class=\"facit-matte\">\\[F_2=4\\cdot58\\ \\text{N}=232\\ \\text{N}\\approx230\\ \\text{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den elektriska kraften blir cirka 230 N.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(F_1=58\\) N vid \\(r_1=2{,}0\\) fm. Sökt: kraften \\(F_2\\) vid \\(r_2=1{,}0\\) fm. Laddningarna är desamma.</p></li><li><p class=\"facit-rubrik\">Coulombs lag: \\(F=k\\cdot\\dfrac{Q_1Q_2}{r^2}\\)</p><p>Kraften är omvänt proportionell mot kvadraten på avståndet. Halva avståndet ger \\(2^2=4\\) gånger så stor kraft.</p><div class=\"facit-matte\">\\[F_2=4\\cdot58\\ \\text{N}=232\\ \\text{N}\\approx230\\ \\text{N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den elektriska kraften blir cirka 230 N.</p></div>",
     "familj": "De fyra fundamentala krafterna",
     "formaga": [
       "begrepp",
@@ -263534,7 +263650,7 @@ window.BANK = [
     "poang": "1/0/0",
     "typ": "månens dragningskraft på jorden",
     "t": "<p>Jorden drar månen mot sig med gravitationskraften \\(2{,}0\\cdot10^{20}\\) N.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 215\" role=\"img\" aria-label=\"Jorden drar i månen. Figuren är inte skalenlig.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"213\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"90\" cy=\"120\" r=\"56\" fill=\"#6fa8dc\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><path d=\"M62 92 q18 -10 30 4 q6 16 -12 22 q-14 4 -18 -12 Z\" fill=\"#7cb342\"/><text x=\"90.0\" y=\"198.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">jorden</text><circle cx=\"350\" cy=\"120\" r=\"16\" fill=\"#cfd4da\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><text x=\"350.0\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">månen</text><line x1=\"334.0\" y1=\"120.0\" x2=\"273.0\" y2=\"120.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M262.0 120.0 L273.0 114.5 L273.0 125.5 Z\" fill=\"#c8372d\"/><line x1=\"146.0\" y1=\"120.0\" x2=\"334.0\" y2=\"120.0\" stroke=\"#4a5b6a\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 5\"/></svg></span><p>Hur stor kraft drar månen jorden med?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Jordens kraft på månen: \\(2{,}0\\cdot10^{20}\\) N. Sökt: månens kraft på jorden.</p></li><li><p class=\"facit-rubrik\">Newtons tredje lag: \\(F_{\\text{månen på jorden}}=F_{\\text{jorden på månen}}\\)</p><p>Gravitationen verkar alltid parvis. Krafterna är lika stora och motsatt riktade. Det syns också i gravitationslagen, där båda massorna står i täljaren.</p></li><li><p class=\"facit-rubrik\">Varför märks det mest på månen?</p><p>Samma kraft ger månen en mycket större acceleration, eftersom månens massa är cirka 80 gånger mindre än jordens. Månens drag i jorden syns ändå, till exempel i tidvattnet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Månen drar jorden med kraften \\(2{,}0\\cdot10^{20}\\) N, lika stor som jordens kraft på månen.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Jordens kraft på månen: \\(2{,}0\\cdot10^{20}\\) N. Sökt: månens kraft på jorden.</p></li><li><p class=\"facit-rubrik\">Newtons tredje lag: \\(F_{\\text{månen på jorden}}=F_{\\text{jorden på månen}}\\)</p><p>Gravitationen verkar alltid parvis. Krafterna är lika stora och motsatt riktade. Det syns också i gravitationslagen, där båda massorna står i täljaren.</p></li><li><p class=\"facit-rubrik\">Varför märks det mest på månen?</p><p>Samma kraft ger månen en mycket större acceleration, eftersom jordens massa är cirka 80 gånger så stor som månens. Månens drag i jorden syns ändå, till exempel i tidvattnet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Månen drar jorden med kraften \\(2{,}0\\cdot10^{20}\\) N, lika stor som jordens kraft på månen.</p></div>",
     "familj": "De fyra fundamentala krafterna",
     "formaga": [
       "begrepp"
@@ -264198,7 +264314,7 @@ window.BANK = [
     "poang": "1/0/0",
     "typ": "längre från röntgenröret",
     "t": "<p>Strålningen från ett röntgenrör sprids ut åt alla håll. Dosraten avtar med kvadraten på avståndet till röret.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 190\" role=\"img\" aria-label=\"Ett röntgenrör och en person som först står 1,0 m från röret och sedan 3,0 m från röret.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"188\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"70\" width=\"60\" height=\"44\" rx=\"6\" fill=\"#d6dbe0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"50.0\" y=\"60.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">röntgenrör</text><line x1=\"50.0\" y1=\"150.0\" x2=\"380.0\" y2=\"150.0\" stroke=\"#4a5b6a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"144.0\" x2=\"50.0\" y2=\"156.0\" stroke=\"#4a5b6a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"174.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">0</text><line x1=\"160.0\" y1=\"144.0\" x2=\"160.0\" y2=\"156.0\" stroke=\"#4a5b6a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"160.0\" y=\"174.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">1,0 m</text><line x1=\"270.0\" y1=\"144.0\" x2=\"270.0\" y2=\"156.0\" stroke=\"#4a5b6a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"270.0\" y=\"174.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">2,0 m</text><line x1=\"380.0\" y1=\"144.0\" x2=\"380.0\" y2=\"156.0\" stroke=\"#4a5b6a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"380.0\" y=\"174.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">3,0 m</text><circle cx=\"160\" cy=\"78\" r=\"10\" fill=\"#fff\" stroke=\"#2f6fca\" stroke-width=\"2.2\"/><line x1=\"160.0\" y1=\"88.0\" x2=\"160.0\" y2=\"118.0\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"118.0\" x2=\"151.0\" y2=\"140.0\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"118.0\" x2=\"169.0\" y2=\"140.0\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"96.0\" x2=\"148.0\" y2=\"110.0\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"96.0\" x2=\"172.0\" y2=\"110.0\" stroke=\"#2f6fca\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"380\" cy=\"78\" r=\"10\" fill=\"#fff\" stroke=\"#c8372d\" stroke-width=\"2.2\"/><line x1=\"380.0\" y1=\"88.0\" x2=\"380.0\" y2=\"118.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"380.0\" y1=\"118.0\" x2=\"371.0\" y2=\"140.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"380.0\" y1=\"118.0\" x2=\"389.0\" y2=\"140.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"380.0\" y1=\"96.0\" x2=\"368.0\" y2=\"110.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"380.0\" y1=\"96.0\" x2=\"392.0\" y2=\"110.0\" stroke=\"#c8372d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg></span><p>En person flyttar sig från 1,0 m till 3,0 m från röret. Hur många gånger mindre blir dosraten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Avståndet ökar från 1,0 m till 3,0 m. Dosraten avtar som \\(1/r^2\\). Sökt: hur många gånger mindre dosraten blir.</p></li><li><p class=\"facit-rubrik\">Avståndslagen: \\(\\dfrac{D_1}{D_2}=\\left(\\dfrac{r_2}{r_1}\\right)^2\\)</p><div class=\"facit-matte\">\\[\\dfrac{D_1}{D_2}=\\left(\\dfrac{3{,}0}{1{,}0}\\right)^2=9\\]</div></li><li><p class=\"facit-rubrik\">Avstånd är ett enkelt strålskydd</p><p>Tre gånger längre bort ger nio gånger lägre dosrat. Därför går personalen ut ur rummet eller ställer sig bakom en skärm när bilden tas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Dosraten blir 9 gånger mindre.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>Avståndet ökar från 1,0 m till 3,0 m. Dosraten avtar som \\(1/r^2\\). Sökt: hur många gånger mindre dosraten blir.</p></li><li><p class=\"facit-rubrik\">Avståndslagen: \\(\\dfrac{D_1}{D_2}=\\left(\\dfrac{r_2}{r_1}\\right)^2\\)</p><div class=\"facit-matte\">\\[\\dfrac{D_1}{D_2}=\\left(\\dfrac{3{,}0}{1{,}0}\\right)^2=9\\]</div></li><li><p class=\"facit-rubrik\">Avstånd är ett enkelt strålskydd</p><p>Tre gånger så långt bort blir dosraten en niondel så hög. Därför går personalen ut ur rummet eller ställer sig bakom en skärm när bilden tas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Dosraten blir 9 gånger mindre.</p></div>",
     "familj": "Strålning i medicin",
     "formaga": [
       "procedur",
@@ -265557,7 +265673,7 @@ window.BANK = [
     "poang": "1/0/0",
     "typ": "två satelliter på olika avstånd",
     "t": "<p>Två satelliter går i bana runt jorden. Satellit A har massan 500 kg och satellit B massan 1 000 kg.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 226\" role=\"img\" aria-label=\"Jorden med radien R. Satellit A med massan 500 kg är på avståndet 2R från jordens mitt och satellit B med massan 1 000 kg på avståndet 4R.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"224\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"66\" cy=\"100\" r=\"44\" fill=\"#cfe0f3\" stroke=\"#2f6fca\" stroke-width=\"2\"/><text x=\"66.0\" y=\"90.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">jorden</text><circle cx=\"66\" cy=\"100\" r=\"3\" fill=\"#172b3a\"/><rect x=\"211\" y=\"93\" width=\"18\" height=\"14\" rx=\"2\" fill=\"#9aa3ad\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"198.0\" y1=\"100.0\" x2=\"210.0\" y2=\"100.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"230.0\" y1=\"100.0\" x2=\"242.0\" y2=\"100.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"220.0\" y=\"82.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><rect x=\"365\" y=\"93\" width=\"18\" height=\"14\" rx=\"2\" fill=\"#9aa3ad\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"352.0\" y1=\"100.0\" x2=\"364.0\" y2=\"100.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"384.0\" y1=\"100.0\" x2=\"396.0\" y2=\"100.0\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"374.0\" y=\"82.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><line x1=\"66.0\" y1=\"100.0\" x2=\"66.0\" y2=\"202.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><line x1=\"220.0\" y1=\"112.0\" x2=\"220.0\" y2=\"174.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><line x1=\"374.0\" y1=\"112.0\" x2=\"374.0\" y2=\"202.0\" stroke=\"#4a5b6a\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><line x1=\"66.0\" y1=\"168.0\" x2=\"220.0\" y2=\"168.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"143.0\" y=\"161.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">2R</text><line x1=\"66.0\" y1=\"196.0\" x2=\"374.0\" y2=\"196.0\" stroke=\"#172b3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"220.0\" y=\"189.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">4R</text><text x=\"66.0\" y=\"218.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5b6a\" font-weight=\"bold\">jordens mitt</text></svg></span><p>Hur många gånger större är gravitationskraften från jorden på A än på B?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gravitationslagen: \\(F=G\\dfrac{m_1m_2}{r^2}\\)</p><p>Jordens massa \\(M\\) och \\(G\\) är desamma för båda satelliterna. Jämför \\(\\dfrac{m}{r^2}\\).</p></li><li><p class=\"facit-rubrik\">Sätt in för båda</p><div class=\"facit-matte\">\\[F_A\\propto\\dfrac{500}{(2R)^2}=\\dfrac{125}{R^2}\\]</div><div class=\"facit-matte\">\\[F_B\\propto\\dfrac{1\\,000}{(4R)^2}=\\dfrac{62{,}5}{R^2}\\]</div></li><li><p class=\"facit-rubrik\">Kvoten</p><div class=\"facit-matte\">\\[\\dfrac{F_A}{F_B}=\\dfrac{125}{62{,}5}=2{,}0\\]</div><p>B har dubbelt så stor massa, men det dubbla avståndet gör kraften fyra gånger mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften på A är 2,0 gånger så stor som på B.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gravitationslagen: \\(F=G\\dfrac{m_1m_2}{r^2}\\)</p><p>Jordens massa \\(M\\) och \\(G\\) är desamma för båda satelliterna. Jämför \\(\\dfrac{m}{r^2}\\).</p></li><li><p class=\"facit-rubrik\">Sätt in för båda</p><div class=\"facit-matte\">\\[F_A\\propto\\dfrac{500}{(2R)^2}=\\dfrac{125}{R^2}\\]</div><div class=\"facit-matte\">\\[F_B\\propto\\dfrac{1\\,000}{(4R)^2}=\\dfrac{62{,}5}{R^2}\\]</div></li><li><p class=\"facit-rubrik\">Kvoten mellan krafterna</p><div class=\"facit-matte\">\\[\\dfrac{F_A}{F_B}=\\dfrac{125}{62{,}5}=2{,}0\\]</div><p>B har dubbelt så stor massa, men det dubbla avståndet gör kraften en fjärdedel så stor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kraften på A är 2,0 gånger så stor som på B.</p></div>",
     "familj": "Gravitationslagen",
     "formaga": [
       "procedur",
@@ -268762,7 +268878,7 @@ window.BANK = [
     "poang": "1/0/0",
     "typ": "kvoten mellan elektrisk kraft och gravitation",
     "t": "<p>Mellan två protoner är den elektriska kraften ungefär \\(10^{36}\\) gånger större än gravitationskraften.</p><p>Hur många gånger större är den elektriska kraften om avståndet mellan protonerna blir dubbelt så stort?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Coulombs lag och gravitationslagen</p><div class=\"facit-matte\">\\[F_e=\\dfrac{ke^2}{r^2}\\qquad F_g=\\dfrac{Gm^2}{r^2}\\]</div><p>Båda krafterna är omvänt proportionella mot kvadraten på avståndet.</p></li><li><p class=\"facit-rubrik\">Kvoten beror inte på avståndet</p><div class=\"facit-matte\">\\[\\dfrac{F_e}{F_g}=\\dfrac{ke^2}{Gm^2}\\]</div><p>Avståndet förkortas bort. Med dubbelt avstånd blir båda krafterna fyra gånger mindre, och kvoten är fortfarande cirka \\(10^{36}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den elektriska kraften är fortfarande cirka \\(10^{36}\\) gånger större.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Coulombs lag och gravitationslagen</p><div class=\"facit-matte\">\\[F_e=\\dfrac{ke^2}{r^2}\\qquad F_g=\\dfrac{Gm^2}{r^2}\\]</div><p>Båda krafterna är omvänt proportionella mot kvadraten på avståndet.</p></li><li><p class=\"facit-rubrik\">Kvoten beror inte på avståndet</p><div class=\"facit-matte\">\\[\\dfrac{F_e}{F_g}=\\dfrac{ke^2}{Gm^2}\\]</div><p>Avståndet förkortas bort. Med dubbelt avstånd blir båda krafterna en fjärdedel så stora, och kvoten är fortfarande cirka \\(10^{36}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den elektriska kraften är fortfarande cirka \\(10^{36}\\) gånger större.</p></div>",
     "familj": "De fyra fundamentala krafterna",
     "formaga": [
       "procedur",
@@ -268780,7 +268896,7 @@ window.BANK = [
       {
         "txt": "Fortfarande ungefär \\(10^{36}\\) gånger",
         "ratt": true,
-        "kommentar": "Båda krafterna blir fyra gånger mindre, så kvoten ändras inte."
+        "kommentar": "Båda krafterna blir en fjärdedel så stora, så kvoten ändras inte."
       },
       {
         "txt": "Ungefär \\(4\\cdot10^{36}\\) gånger",
@@ -269409,7 +269525,7 @@ window.BANK = [
       {
         "txt": "Den lätta kulan, eftersom den är lättare att sätta fart på",
         "ratt": false,
-        "kommentar": "Den lätta kulan påverkas också av en tio gånger mindre tyngdkraft."
+        "kommentar": "Den lätta kulan påverkas också av en tiondel så stor tyngdkraft."
       },
       {
         "txt": "Det beror på hur högt de släpps",
@@ -270670,7 +270786,7 @@ window.BANK = [
     "poang": "1/0/0",
     "typ": "energin som försvinner när vagnarna fastnar",
     "t": "<p>En vagn med massan 4,0 kg rullar med farten 1,5 m/s mot en stillastående vagn med massan 2,0 kg. Vagnarna fastnar i varandra.</p><p>Hur mycket rörelseenergi omvandlas till andra energiformer vid stöten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m_1=4{,}0\\) kg, \\(v_1=1{,}5\\) m/s, \\(m_2=2{,}0\\) kg, \\(v_2=0\\). Sökt: minskningen av rörelseenergin.</p></li><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(m_1v_1=(m_1+m_2)v'\\)</p><div class=\"facit-matte\">\\[4{,}0\\cdot1{,}5=6{,}0\\cdot v'\\]</div><div class=\"facit-matte\">\\[v'=1{,}0\\ \\text{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergin: \\(E_k=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E_{\\text{före}}=\\dfrac{4{,}0\\cdot1{,}5^2}{2}\\ \\text{J}=4{,}5\\ \\text{J}\\]</div><div class=\"facit-matte\">\\[E_{\\text{efter}}=\\dfrac{6{,}0\\cdot1{,}0^2}{2}\\ \\text{J}=3{,}0\\ \\text{J}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[4{,}5\\ \\text{J}-3{,}0\\ \\text{J}=1{,}5\\ \\text{J}\\]</div><p>Energin blir framför allt värme och formändring i kopplingen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,5 J rörelseenergi omvandlas till andra energiformer.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(m_1=4{,}0\\) kg, \\(v_1=1{,}5\\) m/s, \\(m_2=2{,}0\\) kg, \\(v_2=0\\). Sökt: minskningen av rörelseenergin.</p></li><li><p class=\"facit-rubrik\">Rörelsemängden bevaras: \\(m_1v_1=(m_1+m_2)v'\\)</p><div class=\"facit-matte\">\\[4{,}0\\cdot1{,}5=6{,}0\\cdot v'\\]</div><div class=\"facit-matte\">\\[v'=1{,}0\\ \\text{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Rörelseenergin: \\(E_k=\\dfrac{mv^2}{2}\\)</p><div class=\"facit-matte\">\\[E_{\\text{före}}=\\dfrac{4{,}0\\cdot1{,}5^2}{2}\\ \\text{J}=4{,}5\\ \\text{J}\\]</div><div class=\"facit-matte\">\\[E_{\\text{efter}}=\\dfrac{6{,}0\\cdot1{,}0^2}{2}\\ \\text{J}=3{,}0\\ \\text{J}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i rörelseenergi</p><div class=\"facit-matte\">\\[4{,}5\\ \\text{J}-3{,}0\\ \\text{J}=1{,}5\\ \\text{J}\\]</div><p>Energin blir framför allt värme och formändring i kopplingen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,5 J rörelseenergi omvandlas till andra energiformer.</p></div>",
     "familj": "Stötar där kropparna fastnar",
     "formaga": [
       "procedur"

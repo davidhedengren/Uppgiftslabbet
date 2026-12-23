@@ -1,0 +1,35 @@
+1.20|Ordningen spelar roll, och bara fem av de 16 spelarna väljs.
+2.302|Det är motsatsen till påståendet, och den ska leda till en motsägelse.
+2.303|\(Q\) och \(\neg Q\) kan inte vara sanna samtidigt, så antagandet är falskt.
+2.304|Det är motsatsen till påståendet, och den leder till en motsägelse.
+2.305|Då får du börja med \(n\), som är lättare att skriva om än \(n^2\).
+2.322|Talen kan skrivas \(2a\) och \(2b\), och summan blir direkt \(2(a+b)\).
+3.60|\(e^b-1\) växer utan gräns när \(b\to\infty\).
+4.37|Lutningen är 0 längs \(y=x\) och positiv under linjen.
+4.304|När föremålet är varmare än rummet blir derivatan negativ, så temperaturen sjunker.
+2.539|Då syns faktorn 2 i båda talen, och den kan brytas ut ur summan.
+2.540|\(2k\) är alltid jämnt, så \(2k+1\) ger alla udda heltal.
+2.541|Kontrapositionen är likvärdig med påståendet och gäller alla heltal, inte bara några exempel.
+2.542|Att 3 delar \(n\) betyder att \(n\) är 3 gånger ett heltal.
+2.543|Motsatsen till att det inte finns några är att det finns minst ett par.
+2.544|Utan ett första fall som stämmer har induktionen ingenting att utgå från.
+2.545|Då följer varje heltal av det föregående, ett steg i taget.
+2.546|Av två heltal i följd är ett jämnt, och det ger produkten faktorn 2.
+2.547|Ett enda fall där påståendet inte stämmer räcker.
+2.548|Det finns bara tio entalssiffror men elva tal.
+2.569|Faktorn 2 kan sedan brytas ut ur summan.
+2.570|Båda är udda, och olika bokstäver gör att talen kan vara olika.
+2.571|Resten vid division med 3 är 1 eller 2 när talet inte är delbart med 3.
+2.572|Slutsats och antagande har bytt plats, och båda är motsatta.
+2.573|Motsatsen till ”det finns inga” är ”det finns minst ett par”.
+2.574|Att 5 delar \(n\) betyder att \(n\) är 5 gånger ett heltal.
+2.575|En jämn faktor räcker för att hela produkten ska vara jämn.
+2.576|Påståendet gäller alla heltal, så ett undantag räcker för att det ska vara falskt.
+2.577|Det är kontrapositionen, som är likvärdig med \(P\Rightarrow Q\).
+2.578|Det är omöjligt, så antagandet som ledde dit är falskt.
+4.513|Den ger \(v(0)=0\), och derivatan \(9{,}82e^{-0{,}50t}\) stämmer med ekvationen.
+1.792|Tre ska väljas av sex, och ordningen spelar ingen roll.
+1.793|Rollerna är olika, så valen är 6, sedan 5 och till sist 4.
+1.795|Det finns 3 val på varje plats, eftersom siffran får upprepas.
+1.797|Du väljer antingen en juice eller ett vatten, så antalen adderas.
+1.800|I en kod spelar platsen roll, så det finns fyra koder.

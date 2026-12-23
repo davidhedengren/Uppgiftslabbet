@@ -1,0 +1,77 @@
+8.158/d|Lutningen \(\dfrac{U}{I}\) är lika stor längs hela linjen.
+4.310|Då krävs större lutning innan lodlinjen från tyngdpunkten når kanten.
+6.353|Samma kraft fördelas på dubbelt så stor area.
+6.516|Produkten \(pV\) är lika stor i båda, och temperaturen är densamma.
+6.518|Molekylerna rör sig snabbare och stöter hårdare mot väggarna.
+8.382|Amperemetern sitter i serie, så lampans ström går genom den.
+8.383|Voltmetern sitter parallellt, med en spets på varje sida om motståndet.
+5.603|Areorna är lika stora: \(20\cdot0{,}20=10\cdot0{,}40=4{,}0\) Ns.
+5.608|Impulsen är lika stor, så längre tid ger mindre kraft.
+5.618|Hela lägesenergin blir rörelseenergi när det inte finns någon friktion.
+5.620|Triangeln och rektangeln har samma area, 80 J.
+6.549|Samma kraft på en mindre area ger större tryck.
+4.754|Pilen visar kraften som A utövar på B, och den verkar på vagn B.
+4.756|Bara krafter som verkar på samma föremål kan ta ut varandra.
+4.757|Båda vagnarna får kraften 8 N, och A har minst massa.
+8.521|I A är elektronerna borta när ledningen tas bort. I B kan de strömma tillbaka från jorden.
+2.327|Volymen är densamma, så störst massa ger störst densitet.
+2.331|Provbiten har 3,6 g/cm³. De andra har 2,7 g/cm³.
+9.428|Den når hur långt som helst och verkar mellan alla massor.
+9.429|Elektronerna i fötterna och i golvet stöter bort varandra.
+9.430|Bara den kan göra om en uppkvark till en nedkvark.
+9.433|Friktionen beror på elektriska krafter mellan atomerna i ytorna.
+9.434|Gravitationen är den i särklass svagaste kraften, så dess stapel är lägst.
+3.442|Linjerna är parallella, så de har samma lutning.
+8.555|En sladd sitter alltid i COM. Uttaget med V används för spänning.
+8.556|Uttaget är märkt med V, som i volt.
+8.557|85 mA är mindre än 400 mA, så det vanliga mA-uttaget räcker.
+8.558|0,65 A är 650 mA. Det är för mycket för mA-uttaget.
+8.559|V står för volt, enheten för spänning.
+8.560|Det är det minsta området som rymmer 250 µA, så det visar flest decimaler.
+8.561|Mellan B och F finns bara ledning och ingen komponent, så potentialen är densamma.
+8.562|Området måste rymma den största strömmen som kan komma, 1,5 A.
+8.563|0,65 A ryms bara i området 10 A, och då måste både uttag och vred ändras.
+8.565|Minustecknet betyder att spetsarna är omvända. Uttagen är rätt.
+3.603|Hastigheten ändras inte, så accelerationen är noll hela tiden.
+3.604|Accelerationen är riktad bakåt medan hon rör sig framåt.
+3.605|Arean är \(a\cdot\Delta t\), och den har enheten m/s.
+3.606|Accelerationen är konstant och riktad nedåt, alltså negativ när uppåt är positivt.
+3.607|Där ligger grafen högst, på 3 m/s².
+3.608|\(\dfrac{\text{m}}{\text{s}^2}\cdot\text{s}\) förenklas till \(\dfrac{\text{m}}{\text{s}}\).
+4.802|Normalkraften är vinkelrät mot golvet, som är vågrätt.
+4.803|Pilen är vinkelrät mot rampens yta och pekar ut från den.
+4.805|Den resulterande kraften måste vara riktad uppåt, som accelerationen.
+4.806|Den resulterande kraften måste vara riktad nedåt, som accelerationen.
+4.807|Personen och sätet faller med samma acceleration, så de trycker inte på varandra.
+4.811|Boken har ingen acceleration, så krafterna på den tar ut varandra.
+4.814|Pilen pekar uppåt från bordsytan, som trycker på lådan.
+4.815|Normalkraften kommer från ytan som lådan vilar på.
+4.818|Accelerationen är riktad nedåt, så tyngdkraften måste vara störst.
+4.820|Krafterna är ett kraftpar och är därför lika stora, trots att massorna är olika.
+4.822|Raketen trycker gaserna bakåt, och motkraften verkar på raketen.
+4.823|Det är motkraften till fotens kraft bakåt på marken.
+4.824|Krafterna är ett kraftpar. Flugan får mycket större acceleration, eftersom massan är så liten.
+4.825|Motkraften verkar på handen, är lika stor och har motsatt riktning.
+4.828|Den ena kraften verkar på A och den andra på B.
+4.829|Motkraften är alltid av samma slag och verkar på det andra föremålet.
+4.832|Elsa trycker ifrån bakåt mot båten när hon hoppar.
+4.835|Nyckeln trycker tillbaka på astronauten med en lika stor kraft åt höger.
+4.836|Det är motkraften till Alis tryck på väggen.
+3.627|Vänster är negativt i x-led och nedåt är negativt i y-led.
+3.644|Den vertikala komposanten ligger intill vinkeln \(v\), och då används cosinus.
+3.725|Vid 45° är \(\sin\alpha=\cos\alpha\).
+3.726|Komposanten är \(F\cos\alpha\), och cosinus minskar när vinkeln ökar.
+3.727|Hela kraften ligger längs den negativa x-axeln, så y-komposanten är noll.
+9.579|Våglängden blir cirka 250 nm, kortare än för synligt ljus.
+4.897|\(g=\dfrac{2480}{100}=24{,}8\) m/s², och det stämmer bara för Jupiter.
+4.900|Tyngderna är cirka 19,4 N för A och 19,6 N för B.
+8.665|Laddningen är negativ, så fältet är riktat mot kraften.
+8.670|Voltmetern har mycket stor resistans, så det går nästan ingen ström i kretsen.
+8.676|Nästan all ström tar vägen genom ledningen, och spänningen över lamporna blir nästan noll.
+8.683|Elektronen är negativ, så kraften på den är riktad mot fältet.
+9.584|Beta-plus kräver en skillnad på minst 0,0011 u, och 0,00080 u är för lite.
+9.586|Kärnan ligger ovanför bandet och har för många neutroner. Då omvandlas en neutron till en proton.
+8.688|Strömmen har bara en väg att gå, och den är nu bruten.
+8.701|Strömmen är lika stor överallt i en krets utan förgreningar.
+8.706|Hela batteriets spänning ligger över det ställe där kretsen är bruten.
+8.713|L₁ har kvar hela batteriets spänning, så strömmen genom den är oförändrad.
