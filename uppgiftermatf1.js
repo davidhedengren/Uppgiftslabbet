@@ -22216,7 +22216,7 @@ window.BANKMATF1 = [
       "problemlösning"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Var befinner sig ballongen och cyklisten efter 4,0 s? Vilket samband gäller mellan avstånden?</p>",
+    "ledtrad": "<p>Var är ballongen och cyklisten efter 4,0 s? Vilket samband gäller mellan avstånden?</p>",
     "traningsniva": 4,
     "omrTidigare": [
       "derivata_tillampningar"
@@ -54844,7 +54844,7 @@ window.BANKMATF1 = [
     {
       "txt": "Diagonalen delar fyrhörningen i två trianglar med vinkelsumman 180° vardera.",
       "ratt": true,
-      "kommentar": "Trianglarnas vinklar utgör tillsammans fyrhörningens vinklar."
+      "kommentar": "Trianglarnas vinklar är tillsammans fyrhörningens vinklar."
     },
     {
       "txt": "Man mäter vinklarna i figuren och får 360°.",
