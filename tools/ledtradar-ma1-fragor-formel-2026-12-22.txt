@@ -726,7 +726,7 @@
 ? Vad är \(3^2\) och \(4^3\)? Vad måste då \(5x\) vara?
 
 ## 0.02
-?a Vilket håll går du på tallinjen när du lägger till 5? Var börjar du?
+?a Åt vilket håll går du på tallinjen när du lägger till 5? Var börjar du?
 ?d Vad händer när du drar bort \(-9\)? Vad händer när du lägger till \(-6\)?
 
 ## 0.05
@@ -902,7 +902,7 @@
 ? Vilka talpar har produkten \(-12\)? Vilket av dem har summan 1?
 
 ## 0.1084
-? Vilket håll går du på tallinjen när temperaturen stiger? Vilket går du när den sjunker?
+? Åt vilket håll går du på tallinjen när temperaturen stiger? Vilket går du när den sjunker?
 
 ## 0.1302
 ?a Var hamnar du om du går 4 steg åt höger från \(-6\)?
@@ -4290,7 +4290,7 @@
 ? Vilka två sträckor är kateter? Vad är summan av deras kvadrater?
 
 ## 4.758
-? Vad är \(7^2+15^2\)? Hur får du diagonalen av det?
+? Vilken vinkel har skärmens hörn? Vilken sida i triangeln är då diagonalen?
 
 ## 4.760
 ? Vad är \(13\cdot13\)? Behöver talet vara större eller mindre?
@@ -5681,7 +5681,7 @@
 ? Hur stor del av dragningarna blev blå? Hur många kulor är hela påsen om 15 är den delen?
 
 ## 4.08
-? Vad är \(9^2+40^2\)? Vad är roten ur det?
+? Vilka två kateter bildar vektorn med koordinataxlarna? Vilken sida i den triangeln är vektorn?
 
 ## 4.26
 ? Vad måste \(a^2\) vara för att \(a^2+4^2\) ska bli \(5^2\)? Vilka två tal passar?
@@ -5695,7 +5695,7 @@
 ?b Vilka komponenter har \(\vec w\)? Vilken sida i triangeln är vektorn?
 
 ## 4.110
-?a Vad är \(3^2+4^2\)? Vad är roten ur det?
+?a Vilka kateter hör till vektorn? Vilken sida i triangeln är dess längd?
 
 ## 4.111
 ? Vilken ekvation ger \(|\vec v|=\sqrt{41}\)? Vad blir den nya vektorn för varje möjligt \(x\)?
@@ -5712,7 +5712,7 @@
 
 ## 4.136
 ? Vad kan \(x\) vara om \(x^2+144=169\)? Vilken vektor får du sedan för varje \(x\)?
-?a Vad är \(13^2-12^2\)? Vilka två tal har den kvadraten?
+?a Vilken katet är känd, och hur lång är hypotenusan? Kan \(x\) också vara negativt?
 ?b Vad blir \((5,12)-(3,4)\)? Vad blir \((-5,12)-(3,4)\)?
 ?c Vad är \((2\sqrt{17})^2\)? Vad är \((8\sqrt2)^2\)?
 
@@ -5747,7 +5747,7 @@
 ? Vad är \((-8)^2\) och \((-15)^2\) tillsammans?
 
 ## 4.498
-? Vad är \(9^2+12^2\)? Vad är roten ur det?
+? Hur långt går vektorn i \(x\)-led och i \(y\)-led? Vilken sida i den rätvinkliga triangeln är absolutbeloppet?
 
 ## 4.499
 ? Hur långt åt höger och hur långt uppåt flyger getingen? Vilken triangel får du?
@@ -5780,7 +5780,7 @@
 ? Var hamnar roboten efter båda förflyttningarna? Hur långt är det dit från starten?
 
 ## 4.790
-? Vad är \(12^2+16^2\)?
+? Vilken triangel bildar vektorns två koordinater? Vilken sats ger den längsta sidan?
 
 ## 4.791
 ? Hur långt åt sidan har båten drivit? Hur långt är det då söderut?
@@ -5911,7 +5911,7 @@
 ? Vad ska läggas till \(-3\) för att det ska bli 0? Vad ska läggas till 4 för att det ska bli \(-2\)?
 
 ## 4.09
-? Vad är \(2\cdot3\)? Vad är \(2\cdot(-2)\)?
+? Vad händer med vektorns komponenter när den blir dubbelt så lång?
 
 ## 4.28
 ? Vad ska 3 multipliceras med för att det ska bli \(-12\)? Vad säger tecknet om riktningen?
@@ -6026,7 +6026,7 @@
 ## 4.91
 ? Var ligger spetsarna? Vilken vinkel har varje vektor mot \(x\)-axeln?
 ?a Vilka koordinater har spetsen på varje vektor?
-?b Vad är \(3^2+3^2\)? Vilken kvadrat finns som faktor i det?
+?b Hur många steg går vektorn i \(x\)-led och i \(y\)-led? Hur kan roten förenklas med en jämn kvadrat?
 
 ## 4.93
 ? Vad är \(3+5\) och \(-2+4\)? Vad är \(-2\vec u\), och hur går du från \(A\) till \(C\)?
@@ -6119,7 +6119,7 @@
 ? Hur lång är diagonalen i lådans botten? Vad händer när höjden 120 cm läggs till som katet?
 
 ## 4.73
-? Vad är \(12^2+35^2\)?
+? Vilken sida ligger mitt emot den räta vinkeln? Blir den längre eller kortare än 35 cm?
 
 ## 4.75
 ? Vad är \(9^2+12^2\)? Vilken sida ger det?
@@ -6135,7 +6135,7 @@
 ? Hur lång är diagonalen i en av kubens sidor? Vilken triangel bildar den med en kant?
 
 ## 4.118
-? Vad är \(48^2+27^2\)?
+? Vilken sida i den rätvinkliga triangeln är skärmens diagonal? Vad vet du om de andra två?
 
 ## 4.119
 ? Hur lång är kvadratens sida, uttryckt i \(r\)? Hur lång är dess diagonal?
@@ -6147,19 +6147,19 @@
 ? Vad är \(s^2+s^2\) uttryckt i \(d\)? Vad är kvadratens area?
 
 ## 4.176
-? Vad är \(18^2+24^2\)?
+? Diagonalen delar gräsmattan i två trianglar. Vilka sidor möts i den räta vinkeln?
 
 ## 4.183
 ? Vad blir summan av två lika stora kvadrater? Vilken kvadrat kan du bryta ut ur roten?
-?a Vad är \(5^2+5^2\)? Vilken kvadrat finns som faktor i det?
-?b Vad är \(6^2+6^2\)? Vilken kvadrat finns som faktor i det?
+?a Diagonalen delar kvadraten i två lika trianglar. Hur långa är kateterna? Hur förenklas roten?
+?b Hur långa är båda kateterna i en likbent rätvinklig triangel? Hur kan roten förenklas?
 ?c Vad blir \(s^2+s^2\)? Vad blir roten ur det?
 
 ## 4.199
-? Vad är \(16^2+30^2\)? Är det lika med \(34^2\)?
+? Vilken sida måste vara hypotenusa om triangeln är rätvinklig? Stämmer Pythagoras sats då?
 
 ## 4.200
-? Vad är \(20^2-12^2\)?
+? Grindens höjd och ribban är två sidor i en rätvinklig triangel. Vilken av dem är hypotenusan?
 
 ## 4.201
 ? Hur lång är den andra sidan? Vad är de två sidornas produkt?
@@ -6168,19 +6168,19 @@
 ? Vilken sida är hypotenusan? Kan en katet bli längre än den?
 
 ## 4.204
-? Vilken sida är linan i triangeln? Vad är \(10^2-6^2\)?
+? Vilken sida i triangeln är linan? Blir avståndet längs marken längre eller kortare än den?
 
 ## 4.205
-? Vad är \(15^2-9^2\)? Hur många sidor av varje längd har rektangeln?
+? Diagonalen och en sida är kända. Hur lång är den andra sidan? Hur många sidor av varje längd har rektangeln?
 
 ## 4.206
 ? Vad är \(3{,}2^2+2{,}4^2\)?
 
 ## 4.207
-? Vad är \(7^2+7^2\)?
+? Vilken triangel får du när diagonalen ritas? Hur långa är dess kateter?
 
 ## 4.208
-? Vad är \(14^2-9^2\)?
+? Vilken av sidorna är längst? Ska den kända katetens kvadrat adderas eller subtraheras?
 
 ## 4.401
 ? Vad är \(9^2+12^2\)? Vad är \(10^2+11^2\)?
@@ -6188,19 +6188,19 @@
 ?b Hur lång är varje diagonal? Hur mycket skiljer de?
 
 ## 4.402
-? Vad är \(7^2+24^2\)? Vad är \(25^2\)?
+? Vilken sida måste vara hypotenusa? Vad ska gälla för sidornas kvadrater i en rätvinklig triangel?
 
 ## 4.403
-? Vad är \(61^2-11^2\)? Vad gör du när du har båda kateterna?
+? Vilken längd saknas för att du ska kunna räkna ut arean? Vilka sidor är bas och höjd?
 
 ## 4.404
-? Vad är \(41^2-9^2\)?
+? Diagonalen och två sidor bildar en rätvinklig triangel. Vilken sida är hypotenusan där?
 
 ## 4.406
-? Vad är \(65^2-39^2\)?
+? Vilken sida i triangeln är 65 cm? Ska skyltens bredd bli större eller mindre än den?
 
 ## 4.407
-? Vad är \(10^2-8^2\)? Är avståndet mer än 5,0 m?
+? Vilken sida i triangeln är stegen? Vad jämför du svaret med i säkerhetsregeln?
 
 ## 4.408
 ? Vad är \(28^2+21^2\)?
@@ -6218,13 +6218,13 @@
 ? Vad är \(4^2+7^2\)? Går roten jämnt ut?
 
 ## 4.419
-? Vad är \(17^2-8^2\)? Varför ska du subtrahera här?
+? Vilken sida är hypotenusan? Varför ska du subtrahera och inte addera här?
 
 ## 4.420
-? Vad är \(10^2-7^2\)? Går roten jämnt ut?
+? Ligger den sökta sidan intill den räta vinkeln eller mitt emot den? Blir den kortare än 10 cm?
 
 ## 4.421
-? Vad är \(25^2-24^2\)?
+? De två längsta sidorna är nästan lika långa. Vad säger det om den tredje sidan? Vilken av dem är hypotenusan?
 
 ## 4.574
 ? Vad blir \((16k)^2+(9k)^2\)? Hur många centimeter är 55 tum?
@@ -6237,7 +6237,7 @@
 ? Vilken sida känner du till, och vilken söker du? Vilket av sinus, cosinus och tangens använder båda?
 
 ## 4.38
-?c Vad är \(8^2+15^2\)? Vilken sida ska stå i nämnaren?
+?c Hur lång är hypotenusan när kateterna är 8 och 15? Vilken sida ska stå i nämnaren?
 
 ## 4.42
 ? Vilken katet är kortast? Vilken sida ska då stå i täljaren?
@@ -6252,7 +6252,7 @@
 ? Hur lång är hypotenusan? Vilken sida ligger mittemot \(v\), och vilken ligger intill?
 
 ## 4.48
-? Vad är \(\sin35^\circ\)? Vad ska det multipliceras med?
+? Ligger den sökta kateten mitt emot vinkeln eller intill den? Vilket samband har den sidan och hypotenusan?
 
 ## 4.50
 ? Vilken sida i triangeln är linan? Ligger höjdskillnaden mittemot eller intill vinkeln?
@@ -6271,7 +6271,7 @@
 ?a Vad är dubbla 0,6?
 
 ## 4.177
-? Vilka två sidor är inblandade: motstående, närliggande eller hypotenusan? Vad är \(\tan18^\circ\)?
+? Vilka två sidor är inblandade: motstående katet, närliggande katet eller hypotenusan? Vilket samband passar dem?
 
 ## 4.179
 ? Hur långa är basen och hypotenusan, uttryckta i \(h\) och \(v\)? Vad blir omkretsen?
@@ -6280,10 +6280,10 @@
 ? Hur lång är den tredje sidan om hypotenusan är \(b\) och en katet är \(a\)?
 
 ## 4.186
-? Vad är \(5^2+12^2\)? Vad händer med förhållandet om alla sidor blir dubbelt så långa?
+? Vilka katetlängder kan ge \(\tan v=\frac5{12}\)? Vad händer med förhållandet om alla sidor blir dubbelt så långa?
 
 ## 4.214
-? Vad är \(\tan25^\circ\)? Vilken sida ska det multipliceras med?
+? Du känner till den ena kateten och söker den andra. Vilket trigonometriskt samband har bara kateter?
 
 ## 4.215
 ? Vilken sida ligger mittemot vinkeln? Vad ska \(\sin52^\circ\) multipliceras med för att bli 7?
@@ -6326,7 +6326,7 @@
 
 ## 4.58
 ?a Vad är 5 % i decimalform? Vilken vinkel har det tangensvärdet?
-?b Vad är \(\tan47^\circ\)? Hur många procent är det?
+?b Hur hänger lutningen i procent ihop med tangens för vinkeln?
 ?c Vilket tangensvärde motsvarar 12 % lutning? Vilken vinkel har det värdet?
 
 ## 4.59
@@ -6483,13 +6483,13 @@
 ? Vilken sida i triangeln är radien? Ligger 6,2 cm mittemot eller intill vinkeln?
 
 ## 4.18
-? Vilken katet är flaggstången? Vad är \(\tan27^\circ\) gånger 14?
+? Vilken katet är flaggstången? Vilket trigonometriskt samband har avståndet på marken och höjden?
 
 ## 4.31
 ? Hur skriver du mastens höjd med hjälp av varje vinkel? När är de två uttrycken lika?
 
 ## 4.33
-? Vilken sida är vägen? Vad ska \(\cos12^\circ\) multipliceras med för att bli 40?
+? Vilken sida i triangeln är vägen? Ligger de 40 metrarna intill vinkeln eller mitt emot den?
 
 ## 4.34
 ? Vad är 1,4 delat med 5,0? Vilket samband har de två sidorna?
@@ -6501,7 +6501,7 @@
 ? Vad blir tornets höjd, uttryckt i \(x\), från var och en av punkterna?
 
 ## 4.61
-? Vilken sida är linan? Vad ska \(\sin52^\circ\) multipliceras med för att bli 6,0?
+? Vilken sida i triangeln är linan? Ligger höjden 6,0 m mitt emot vinkeln eller intill den?
 
 ## 4.62
 ? Hur djupt når varje lina, uttryckt i \(x\)? När är djupen lika?
@@ -6539,10 +6539,10 @@
 ?b Vilken sida ligger mittemot 12°? Vilket samband använder bara kateterna?
 
 ## 4.169
-? Vad är \(\tan11{,}5^\circ\)? Vad ska det multipliceras med?
+? Var ligger flaggstången och skuggan sett från solens höjdvinkel? Vilket samband har de två sidorna?
 
 ## 4.180
-? Vilken sida i triangeln är radien? Vad ska \(\cos21^\circ\) multipliceras med för att bli 5,4?
+? Vilken sida i den rätvinkliga triangeln är radien? Ligger 5,4 cm mitt emot vinkeln eller intill den?
 
 ## 4.182
 ? Vilken sida är stegen? Ligger höjden mittemot eller intill 68°?
@@ -6551,22 +6551,22 @@
 ? Hur långt under cirkelns mitt ligger vägen? Hur lång är radien?
 
 ## 4.230
-? Vad ska \(\cos8^\circ\) multipliceras med för att bli 6,0?
+? Ligger de 6,0 metrarna intill 8° eller mitt emot? Vilken sida är rampen?
 
 ## 4.231
-? Vad ska \(\sin35^\circ\) multipliceras med för att bli 12?
+? Ligger höjden 12 m mitt emot 35° eller intill? Ska vajern bli längre eller kortare än 12 m?
 
 ## 4.232
-? Vad ska \(\sin12^\circ\) multipliceras med för att bli 18?
+? Rita en rätvinklig triangel med stigen som hypotenusa. Var ligger de 18 metrarna sett från 12°?
 
 ## 4.233
-? Vad är \(\tan41^\circ\) gånger avståndet till tornet?
+? Du känner till avståndet på marken och söker höjden. Vilken av dem ligger mitt emot 41°?
 
 ## 4.234
-? Vilken sida ligger intill 52°? Vad är \(\cos52^\circ\) gånger linans längd?
+? Vilken sida i triangeln är linan? Vilket samband har den och sidan intill 52°?
 
 ## 4.448
-? Vad är \(\tan27^\circ\)? Vilken sträcka ska det multipliceras med?
+? Vilken katet är höjdskillnaden, sett från vinkeln 27°? Vilket samband har den och det horisontella avståndet?
 
 ## 4.450
 ? Vilken vinkel har triangeln vid båten? Vilken sida ligger mittemot den?

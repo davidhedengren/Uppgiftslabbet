@@ -31,8 +31,8 @@ def kor(fil, skriv):
         for uid, par in kort.items():
             traff, q = set(), k.kopia(uid)
             q = K.byt(q, par, traff)
-            hel = json.dumps(q, ensure_ascii=False).replace('\\\\', '\\').replace('\xa0', ' ')
-            saknas += [(uid, a) for i, (a, b) in enumerate(par) if i not in traff and b not in hel]
+            hel = json.dumps(q, ensure_ascii=False).replace('\\"', '"').replace('\\\\', '\\').replace('\xa0', ' ')
+            saknas += [(uid, a) for i, (a, b) in enumerate(par) if i not in traff and b.replace('\xa0', ' ') not in hel]
             k.byt(q)
         K.ledtradsfiler(kurs, kort)
         print(kurs, *k.spara(skriv and not saknas))

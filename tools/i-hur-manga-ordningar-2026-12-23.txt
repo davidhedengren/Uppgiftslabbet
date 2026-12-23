@@ -1,0 +1,17 @@
+# fy1
+3.40 | Vilket håll går personen åt? | Åt vilket håll går personen?
+3.273 | Vilket håll pekar tyngdaccelerationen åt? | Åt vilket håll pekar tyngdaccelerationen?
+# ma1
+0.02 | Vilket håll går du på tallinjen | Åt vilket håll går du på tallinjen
+0.1084 | Vilket håll går du på tallinjen | Åt vilket håll går du på tallinjen
+# matf1
+1.509 | Hur många olika ordningar kan 5 personer stå i en kö? | I hur många olika ordningar kan 5 personer stå i en kö?
+1.510 | Hur många olika ordningar kan 6 personer stå i en kö? | På hur många olika sätt kan 6 affischer hängas på rad på en vägg?
+1.510 | \(n\) olika personer kan | \(n\) olika affischer kan
+1.510 | 720 ordningar | 720 sätt
+1.511 | Hur många olika ordningar kan 7 elever stå i en kö? | Sju elever ska redovisa, en i taget. I hur många olika ordningar kan de göra det?
+1.511 | \(n\) olika personer kan | \(n\) olika elever kan
+1.512 | Hur många sätt kan guld, silver och brons fördelas bland 8 löpare? | På hur många sätt kan guld, silver och brons fördelas bland 8 löpare?
+# mato1
+4.508 | \[T_1+T_2\approx806{,}2\approx806\ \text{m}^2\] | \[T_1+T_2\approx393{,}9+412{,}3\approx806\ \text{m}^2\]
+4.508 | \(806{,}2\approx806\) m² | Cirka 806 m²

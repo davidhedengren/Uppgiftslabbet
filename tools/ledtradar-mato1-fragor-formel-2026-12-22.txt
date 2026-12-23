@@ -594,10 +594,10 @@
 ? Hur litet kan en kvadrat bli? För vilket \(x\) händer det?
 
 ## 3.848
-? Hur litet kan en kvadrat bli? För vilket \(x\) händer det?
+? Vad är det minsta som kan dras bort från 17?
 
 ## 3.867
-? Hur litet kan en kvadrat bli? För vilket \(x\) händer det?
+? För vilket \(x\) är kvadraten 0? Vad är \(x\) när funktionen är störst?
 
 ## 3.882
 ? Vad är derivatan där funktionen är störst? Vilket \(x\) ger det?
@@ -627,7 +627,7 @@
 ? Vilket är kvadratens minsta värde? För vilket \(x\) får du det?
 
 ## 3.920
-? Vilket är kvadratens minsta värde? För vilket \(x\) får du det?
+? Vad är det minsta som kan läggas till 29?
 
 ## 3.896
 ? Hur många varor ger störst vinst? Hur stor är vinsten då?
@@ -963,7 +963,7 @@
 ? Vad är \(f'(-1)\), uttryckt i \(a\)? Vad ska det vara lika med?
 
 ## 2.743
-? Vilken lutning har tangenten? Vilken punkt på kurvan har \(x=-1\)?
+? Vilken lutning har linjen? I vilken punkt har kurvan samma lutning?
 
 ## 3.857
 ? Vad är derivatan? Vilket värde har den när \(x=0\)?
@@ -5317,7 +5317,7 @@
 ? Vilken funktion har derivatan \(x^2\)? Vad är \(6^3\)?
 
 ## 3.949
-? Vilken figur bildar området? Hur hög är linjen när \(x=2\)?
+? Vilken funktion ska integreras? Mellan vilka gränser ligger området?
 
 ## 3.958
 ? Vilken figur bildar området under linjen \(y=4\)? Hur bred är den?
@@ -5374,7 +5374,7 @@
 ? Vilken bredd ger en rektangel med höjden 4 arean 16?
 
 ## 3.1022
-? Vilken figur bildar området? Hur hög är linjen när \(x=4\)?
+? Vilka gränser har integralen som ger arean? Vilken ekvation får du när arean är 24?
 
 ## 3.1028
 ? Vilken funktion har derivatan \(6x+3\)? Vad är \(F(4)\) och \(F(0)\)?
@@ -5510,7 +5510,7 @@
 ? Vilken funktion har derivatan \(x\)? Vad är den när \(x=2\)?
 
 ## 3.1073
-? Vilken figur bildar området? Hur hög är linjen när \(x=4\)?
+? Vilken integral ger arean? Vad blir den uttryckt i \(b\)?
 
 ## 3.1104
 ? Hur hög är linjen när \(x=1\) och när \(x=5\)? Vilken figur bildar området?
@@ -6273,10 +6273,10 @@
 ? Vad blir summan av fem termer, uttryckt i \(a\)? Vad ska den vara lika med?
 
 ## 4.152
-? Vad blir \((-2)^5\)? Vilket tecken får nämnaren \(k-1\)?
+? Vilken kvot har talföljden? Vilket tecken får \(k^5\) när kvoten är negativ?
 
 ## 4.155
-? Vad är \(a\), \(k\) och \(n\)? Vad är \(0{,}8^6\)?
+? Hur stor del av termen finns kvar när den minskar med 20 %? Vad är den delen i summan?
 
 ## 4.158
 ? Vad får du när du delar en term med termen före? Hur många steg är det till den sjätte termen?
@@ -8480,7 +8480,7 @@
 ? Vilken sida är stegen? Ligger det sökta avståndet mitt emot vinkeln eller intill den?
 
 ## 4.710
-? Hur många meter högre är rampens övre ände? Hur många centimeter är det?
+? Vilken sida i triangeln är rampen? Hur skriver du rampens höjd i centimeter?
 
 ## 4.712
 ? Vilken sida är linan? Ligger höjdskillnaden mitt emot vinkeln eller intill den?

@@ -1,0 +1,24 @@
+# ma1
+1.1642 | \[\text{HL}=4=4\] | \[\text{HL}=4\]
+4.09 | Vad är \(2\cdot3\)? Vad är \(2\cdot(-2)\)? | Vad händer med vektorns komponenter när den blir dubbelt så lång?
+2.349 | Efter 15 år ger A negativa värden, vilket är orimligt för ett värde. | Efter 15 år blir värdet negativt enligt A, och det är inte möjligt.
+# fy1
+8.317 | Två positiva laddningar ligger 0,60 m från varandra. Den vänstra är +4,0 µC. Fältet är noll i P, 0,40 m från den vänstra och 0,20 m från den högra laddningen. | Två kulor med positiv laddning ligger 0,60 m från varandra. Den vänstra har laddningen +4,0 µC. Fältet är noll i P, 0,40 m från den vänstra och 0,20 m från den högra kulan.
+8.33 | Tre laddningar är placerade enligt figuren. | Tre laddade kulor är placerade enligt figuren.
+8.160 | Tre laddningar är placerade enligt figuren. | Tre laddade kulor är placerade enligt figuren.
+# matf1
+4.513 | Pröva förslaget med faktorn \(1-e\) upphöjt till \(-0{,}50t\). | Pröva \(v=19{,}64(1-e^{-0{,}50t})\).
+4.513 | Konstanttermen försvinner och exponentialtermen ger</p> | Konstanten 19,64 har derivatan 0. Exponentialtermen ger resten.</p>
+4.513 | Multiplicera in 0,50 i parentesen och samla termerna. Högerledet blir samma uttryck som derivatan. | Högerledet blir samma uttryck som derivatan, så differentialekvationen är uppfylld.
+# mato1
+3.949 | Vilken figur bildar området? Hur hög är linjen när \(x=2\)? | Vilken funktion ska integreras? Mellan vilka gränser ligger området?
+2.14 | <div class="facit-matte">\[(3x^4)'=12x^3,\quad (-2x^2)'=-4x\]</div><p>Exponenten flyttas fram som faktor och minskas med 1. Konstanten \(-7\) har derivatan 0.</p> | <p>Exponenten blir faktor och minskar med 1. Konstanten \(-7\) har derivatan 0.</p><div class="facit-matte">\[(3x^4)'=12x^3,\quad (-2x^2)'=-4x,\quad (5x)'=5\]</div>
+2.14 | \(5x\) ger 5 och konstanten \(-7\) ger 0 | Lägg ihop de deriverade termerna
+2.14 | Exponenten flyttas fram och minskas med 1</p><div class="facit-matte">\[(5x^3)'=5\cdot3x^2=15x^2\]</div><p>Koefficienten 5 multipliceras med exponenten 3, och den linjära termen \(4x\) ger talet 4.</p> | Potensregeln på \(5x^3\)</p><p>Talet 5 multipliceras med exponenten 3, och exponenten minskar med 1.</p><div class="facit-matte">\[(5x^3)'=5\cdot3x^2=15x^2\]</div>
+2.14 | Konstanten 3 försvinner vid derivering</p><div class="facit-matte">\[(3)'=0\]</div><p>En konstant ändras aldrig, så 3 ger derivatan 0. Minustecknet följer med till derivatan.</p> | Konstanten 3 har derivatan 0</p><p>En konstant ändras aldrig. Därför återstår bara potensen \(-2x^5\).</p><div class="facit-matte">\[(3)'=0\]</div>
+2.14 | Minustecknet följer med koefficienten | Potensregeln på \(-2x^5\): minustecknet följer med
+2.18 | <div class="facit-matte">\[(x^6)'=6x^5,\quad (-4x^3)'=-12x^2,\quad (2x)'=2\]</div><p>Varje term deriveras för sig: exponenten blir faktor och minskar med 1.</p> | <p>Varje term deriveras för sig: exponenten blir faktor och minskar med 1.</p><div class="facit-matte">\[(x^6)'=6x^5,\quad (-4x^3)'=-12x^2,\quad (2x)'=2\]</div>
+2.18 | <div class="facit-matte">\[\frac{x^4}{2}=\tfrac12x^4\]</div><p>Ett bråk med talnämnare är bara en koefficient: \(\tfrac{x^4}{2}=\tfrac12\cdot x^4\).</p> | <p>Att dela med 2 är samma sak som att multiplicera med en halv.</p><div class="facit-matte">\[\frac{x^4}{2}=\tfrac12x^4\]</div>
+2.18 | Andragradstermen ger \(7\cdot2x\)</p><div class="facit-matte">\[(7x^2)'=14x\]</div><p>Andragradstermen ger \(14x\), den linjära termen ger \(-5\) och konstanten 1 ger 0.</p> | Derivera term för term med potensregeln</p><p>Exponenten blir faktor och minskar med 1. Konstanten 1 har derivatan 0.</p><div class="facit-matte">\[(7x^2)'=14x,\quad (-5x)'=-5\]</div>
+2.18 | \(-5x\) ger \(-5\), konstanten 1 ger 0 | Lägg ihop de deriverade termerna
+3.78 | \(W\cdot s=J\). | En wattsekund är en joule.

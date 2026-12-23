@@ -1,0 +1,26 @@
+# mato1
+2.743 | Vi drar en tangent till kurvan \(y=5x^2\) i den punkt där \(x=-1\). Tangentens ekvation kan skrivas \(y=kx+m\). Bestäm \(m\). | Linjen \(y=-10x+m\) är en tangent till kurvan \(y=5x^2\). Bestäm konstanten \(m\).
+2.743 | Punkt och lutning</p><div class="facit-matte">\[f(-1)=5,\qquad f'(x)=10x\Rightarrow k=-10\]</div> | Tangeringspunkten: derivatan är lika med lutningen \(-10\)</p><div class="facit-matte">\[y'=10x=-10\quad\Rightarrow\quad x=-1\]</div><div class="facit-matte">\[y=5\cdot(-1)^2=5\]</div>
+2.743 | Sätt in punkten i \(y=kx+m\) och lös ut \(m\) | Sätt in punkten i \(y=-10x+m\) och lös ut \(m\)
+2.743 | Vilken lutning har tangenten? Vilken punkt på kurvan har \(x=-1\)? | Vilken lutning har linjen? I vilken punkt har kurvan samma lutning?
+2.706 | </strong> \(-76\) | </strong> \(m=-76\)
+3.1067 | </strong> 7 | </strong> \(m=7\)
+3.856 | Skriv ekvationen för tangenten till kurvan \(y=2x^2-3\) i punkten där \(x=3\) på formen \(y=kx+m\). Ange \(m\). | En tangent dras till kurvan \(y=2x^2-3\) i punkten där \(x=3\). Tangenten skär \(y\)-axeln i en punkt. Vilken \(y\)-koordinat har den punkten?
+3.856 | </strong> \(-21\) | </strong> \(y\)-koordinaten är \(-21\).
+3.856 | Hur brant är kurvan i punkten? Vad ger punktens koordinater när lutningen är känd? | Vilken konstant i tangentens ekvation visar var den skär \(y\)-axeln?
+3.870 | Skriv ekvationen för tangenten till kurvan \(y=x^2\) i punkten där \(x=5\) på formen \(y=kx+m\). Ange \(m\). | En tangent dras till kurvan \(y=x^2\) i punkten där \(x=5\). För vilket \(x\)-värde skär tangenten \(x\)-axeln?
+3.870 | \Rightarrow\quad m=-25\]</div></li></ol> | \Rightarrow\quad m=-25\]</div></li><li><p class="facit-rubrik">På \(x\)-axeln är \(y=0\)</p><div class="facit-matte">\[10x-25=0\quad\Rightarrow\quad x=2{,}5\]</div></li></ol>
+3.870 | </strong> \(-25\) | </strong> \(x=2{,}5\)
+3.870 | Vilken punkt på kurvan går tangenten genom? Vad blir \(m\) när lutningen är känd? | Vilken ekvation har tangenten? Vilket värde har \(y\) på \(x\)-axeln?
+3.848 | Vid vilket \(x\)-värde har \(f(x)=-(x-16)^2+17\) sitt största värde? | Hur stort är det största värdet av \(f(x)=-(x-16)^2+17\)?
+3.848 | </strong> \(x=16\) | </strong> Det största värdet är 17.
+3.848 | Hur litet kan en kvadrat bli? För vilket \(x\) händer det? | Vad är det minsta som kan dras bort från 17?
+3.867 | Vid vilket \(x\)-värde har \(f(x)=-(x-10)^2+8\) sitt största värde? | Funktionen \(f(x)=-(x-a)^2+8\) har sitt största värde när \(x=10\). Bestäm konstanten \(a\).
+3.867 | En kvadrat är aldrig negativ, så \(-(x-h)^2\le0\)</p><p>\(-(x-10)^2\) är 0 när \(x=10\) och negativ annars. | En kvadrat är aldrig negativ, så \(-(x-a)^2\le0\)</p><p>\(-(x-a)^2\) är 0 när \(x=a\) och negativ annars. Då är \(f\) störst.
+3.867 | Största värdet vid \(x=10\)</p><div class="facit-matte">\[f(10)=0+8=8\]</div> | Jämför \(x=a\) med \(x=10\)</p><div class="facit-matte">\[a=10\]</div>
+3.867 | </strong> \(x=10\) | </strong> \(a=10\)
+3.867 | Hur litet kan en kvadrat bli? För vilket \(x\) händer det? | För vilket \(x\) är kvadraten 0? Vad är \(x\) när funktionen är störst?
+3.920 | Vid vilket \(x\)-värde har \(f(x)=(x-12)^2+29\) sitt minsta värde? | Hur stort är det minsta värdet av \(f(x)=(x-12)^2+29\)?
+3.920 | Kvadraten är 0 när \(x=12\), och då är \(f\) minst.</p> | Kvadraten är 0 när \(x=12\), och då är \(f\) minst.</p><div class="facit-matte">\[f(12)=0+29=29\]</div>
+3.920 | </strong> \(x=12\) | </strong> Det minsta värdet är 29.
+3.920 | Vilket är kvadratens minsta värde? För vilket \(x\) får du det? | Vad är det minsta som kan läggas till 29?

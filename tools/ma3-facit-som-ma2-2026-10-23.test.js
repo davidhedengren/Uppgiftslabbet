@@ -23,12 +23,12 @@ test('Genererade svarsrader innehåller ingen rå kalkylatorsyntax',()=>{
   assert.doesNotMatch(s,/sqrt\(|\)\s*\/\s*\(|\^\(|\*|\\dfrac\{-|e-0\d|(?<![\\a-z])pi\b/,`${t.id}: ${s}`);
   assert.doesNotMatch(s,/\{,\}\d*0\\\)/,`${t.id}: avslutande nolla i ${s}`);
  }
- assert.equal(svar(q('3.309').s),'\\(\\dfrac{x^6}{3}-\\dfrac{x^3}{3}+7x+C\\)');
+ assert.equal(svar(q('3.309').s),'\\(F(x)=\\dfrac{x^6}{3}-\\dfrac{x^3}{3}+7x+C\\)');
  assert.equal(svar(q('3.134').s),'\\(F(x)=\\dfrac{2x^{3/2}}{3}+C\\)');
  // 2.127 har sedan FACIT_RUBRIKER_2026-10-27 ett delfacit per del med egen svarsrad.
  assert.ok(q('2.127').s.includes('Svar:</strong> \\(-\\dfrac{1}{x^2}+\\dfrac{5}{2\\sqrt{x}}\\)'));
  assert.ok(q('2.127').s.includes('Svar:</strong> \\(\\dfrac{3(x^{7/2}+2)}{x^3}\\)'));
- assert.equal(svar(q('4.29').s),'\\(-\\dfrac{3}{2}\\)');
+ assert.equal(svar(q('4.29').s),'Lutningen är \\(-\\dfrac{3}{2}\\).');
  // 3.462 har en svarsrad per del sedan omgång 65 (2026-12-23).
  assert.deepEqual([...q('3.462').s.matchAll(/Svar:<\/strong> ([^<]*)/g)].map(m=>m[1].replace(/\.$/,'')),['\\(2{,}958\\)','\\(3\\)','\\(0{,}042\\)']);
 });

@@ -1,0 +1,50 @@
+# fy2
+1.3 | Hur lång sträcka går personen på ett varv? | Hur lång sträcka rör sig personen under ett varv?
+1.3 | Personen går cirka 35 m på ett varv. | Personen rör sig cirka 35 m under ett varv.
+1.8 | Hur lång sträcka går en punkt på kanten under ett varv? | Hur lång sträcka rör sig en punkt på kanten under ett varv?
+1.8 | Punkten går cirka 2,0 m på ett varv. | Punkten rör sig cirka 2,0 m under ett varv.
+# ma1
+7.105 | <p>Tre personer uppskattar \(398\cdot51\):</p><p>Vilket överslag bör ligga närmast det exakta värdet? Svara utan att först multiplicera exakt.</p> | <p>Tre personer gör var sitt överslag av \(398\cdot51\). Vilket överslag bör ligga närmast det exakta värdet? Räkna inte ut den exakta produkten först.</p>
+7.112 | Du ska kontrollera ungefär 18,4 · 7,5. En kalkylator visar 1 380. | Ida räknar ut 18,4 · 7,5 på en kalkylator och får 1 380.
+7.113 | Mätningarna ligger nära målvärdet men visar | Mätningarna ligger nära 25,0 mm men visar
+2.44 | a) bromssträckan är | a) Bromssträckan är
+2.44 | <br>b) mängden ökar | <br>b) Mängden ökar
+2.44 | <br>c) en tank töms | <br>c) En tank töms
+2.44 | <p>bromssträckan är | <p>Bromssträckan är
+2.44 | <p>mängden ökar | <p>Mängden ökar
+2.44 | <p>en tank töms | <p>En tank töms
+# matf1
+4.516 | y=Ce^{-0{,}3x} | y=Ce^{-0{,}3t}
+# mato1
+2.417 | <p>För funktionen \(f(x)=x^4-8x^2\):</p> | <p>För funktionen \(f\) gäller att \(f(x)=x^4-8x^2\).</p>
+3.01 | <p>För funktionen \(f(x)=x^{3} - 3 x^{2}\):</p> | <p>För funktionen \(f\) gäller att \(f(x)=x^3-3x^2\).</p>
+3.07 | <p>För funktionen \(f(x)=x^{3} - 12 x\):</p> | <p>För funktionen \(f\) gäller att \(f(x)=x^3-12x\).</p>
+3.13 | <p>För funktionen \(f(x)=x^{4} - 4 x^{2}\):</p> | <p>För funktionen \(f\) gäller att \(f(x)=x^4-4x^2\).</p>
+3.359 | <p>För funktionen \(f(x)=x^{3} - 3 x^{2} - 9 x + 5\):</p> | <p>För funktionen \(f\) gäller att \(f(x)=x^3-3x^2-9x+5\).</p>
+3.365 | <p>För funktionen \(f(x)=x^{4} - 8 x^{2}\):</p> | <p>För funktionen \(f\) gäller att \(f(x)=x^4-8x^2\).</p>
+3.369 | <p>För funktionen \(f(x)=\frac{x^{4}}{4} - \frac{4 x^{3}}{3} + 2 x^{2}\):</p> | <p>För funktionen \(f\) gäller att \(f(x)=\dfrac{x^4}{4}-\dfrac{4x^3}{3}+2x^2\).</p>
+4.479 | Bestäm utan att bestämma \(v\): | Bestäm följande värden utan att räkna ut \(v\).
+3.305 | </strong> \(x^3-2x^2+x+C\) | </strong> \(F(x)=x^3-2x^2+x+C\)
+3.307 | </strong> \(x^5-3x+C\) | </strong> \(F(x)=x^5-3x+C\)
+3.308 | </strong> \(\dfrac{x^3}{3}+3x^2-2x+C\) | </strong> \(F(x)=\dfrac{x^3}{3}+3x^2-2x+C\)
+3.309 | </strong> \(\dfrac{x^6}{3}-\dfrac{x^3}{3}+7x+C\) | </strong> \(F(x)=\dfrac{x^6}{3}-\dfrac{x^3}{3}+7x+C\)
+# mato2
+1.48 | <p>För uttrycket \(5\sin x+12\cos x\):</p><p>a) Bestäm amplituden \(R\) när uttrycket skrivs | <p>Uttrycket \(5\sin x+12\cos x\) ska skrivas om till en enda sinusfunktion.</p><p>a) Bestäm amplituden \(R\) när uttrycket skrivs
+2.16 | <p>För \(f(x)=x^3-3x\):</p> | <p>För funktionen \(f\) gäller att \(f(x)=x^3-3x\).</p>
+2.16 | a) bestäm punkterna | a) Bestäm punkterna
+2.16 | maximi- eller minimipunkter<br> | maximi- eller minimipunkter.<br>
+2.16 | b) bestäm var funktionen växer respektive avtar<br> | b) Bestäm var funktionen växer och var den avtar.<br>
+2.16 | c) skissa grafen | c) Skissa grafen
+2.96 | <p>För \(f(x)=x^3-12x\):</p> | <p>För funktionen \(f\) gäller att \(f(x)=x^3-12x\).</p>
+2.96 | a) bestäm \(f'(x)\),<br> | a) Bestäm \(f'(x)\).<br>
+2.96 | b) bestäm \(x\)-koordinaterna för de punkter där \(f'(x)=0\),<br> | b) Bestäm \(x\)-koordinaterna för de punkter där \(f'(x)=0\).<br>
+2.96 | c) avgör var funktionen är växande respektive avtagande,<br> | c) Avgör var funktionen är växande och var den är avtagande.<br>
+2.96 | d) bestäm koordinaterna | d) Bestäm koordinaterna
+4.274 | <p>Bestäm för \(z=3-4i\):</p> | <p>För det komplexa talet \(z\) gäller att \(z=3-4i\). Bestäm följande.</p>
+4.58 | <p>För \(p(x)=x^3-x^2-10x-8\):</p> | <p>För polynomet \(p\) gäller att \(p(x)=x^3-x^2-10x-8\).</p>
+4.89 | <p>För \(p(x)=x^3-4x^2-x+4\):</p> | <p>För polynomet \(p\) gäller att \(p(x)=x^3-4x^2-x+4\).</p>
+4.89 | a) visa att \(x-1\) är en faktor,<br> | a) Visa att \(x-1\) är en faktor.<br>
+4.89 | b) visa att \(x+1\) är en faktor,<br> | b) Visa att \(x+1\) är en faktor.<br>
+4.89 | c) faktorisera polynomet | c) Faktorisera polynomet
+2.188 | <p>När vågfrontens radie är 4,0 m:</p> | <p>Frågorna gäller ögonblicket då vågfrontens radie är 4,0 m.</p>
+2.187 | <p>När radien är 6,0 km:</p> | <p>Frågorna gäller ögonblicket då radien är 6,0 km.</p>

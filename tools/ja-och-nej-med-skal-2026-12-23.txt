@@ -1,0 +1,57 @@
+# fy1
+3.86b | Nej, muttern och golvet har samma fart uppåt från början.
+3.167c | Nej, andra rörelser kan ge samma mätpunkter.
+4.26b | Nej, massan förkortas.
+4.39d | Nej, massan är fortfarande 60 kg. Det är normalkraften som har ändrats.
+4.41d | Nej, man måste också se om fjädern återgår till sin obelastade längd.
+4.42c | Nej, beräkningen gäller bara stilla lägen.
+4.58b | Nej, friktionstalet beror bara på vinkeln.
+4.113c | Nej, värdet visar bara det väggrepp som användes vid bromsningen.
+4.118c | Nej, massan förkortas.
+4.133d | Nej, den undre lådan påverkas av den övre lådans tryck.
+4.134d | Nej, personen glider bort från väggen.
+4.200c | Nej, bordet har ingen kontakt med den övre boken.
+4.210d | Nej, massan förkortas.
+4.439b | Nej, kraften i snöret beror inte på friktionstalet.
+4.248b | Nej, massan förkortas.
+4.254c | Nej, tyngdaccelerationen förkortas.
+4.257b | Nej, bollen fortsätter med konstant hastighet när kraftresultanten är noll.
+4.419c | Nej, snörkraftens storlek beror på farten.
+4.266c | Nej, bilen fortsätter framåt av tröghet.
+5.202a | Nej, lådan flyttas inte.
+5.202b | Nej, kraften är vinkelrät mot förflyttningen.
+5.202c | Nej, föremålet flyttas inte.
+# fy2
+5.424 | Nej, stjärnan är för ljussvag.
+# ma1
+2.275 | Ja, varje indata ger exakt ett utdata.
+2.289 | Ja, till varje temperatur hör exakt ett motstånd.
+4.77c | Nej, \(6^2+8^2\ne11^2\).
+5.26 | Nej, sambandet kan ha en annan förklaring.
+5.59a | Nej, ett samband räcker inte för att visa orsak.
+5.102a | Ja, alla anställda får svara.
+5.102b | Nej, elever som inte äter i matsalen kommer inte med.
+5.102c | Ja, alla invånare har samma chans att väljas.
+5.193 | Ja, grupperna skiljer sig redan från början.
+5.210 | Nej, i små grupper kan skillnaden bero på slumpen.
+5.213 | Ja, en liten skillnad syns sämre när resultaten varierar mycket.
+5.283 | Nej, enkät B når bara butikens egna följare.
+5.555 | Nej, intervallet 43–51 % innehåller även andelar över hälften.
+7.107a | Nej, kartongerna kan tillsammans väga mer än 1 050 kg.
+0.1239 | Nej, linjen går inte genom origo.
+5.663 | Nej, \(P(A\text{ och }B)\ne P(A)\cdot P(B)\).
+# matf1
+1.476 | Ja, \(6\in A\).
+1.477 | Nej, \(5\notin A\).
+2.511 | Ja, siffersumman 9 är delbar med 3.
+2.512 | Ja, den alternerande siffersumman är 0, som är delbart med 11.
+2.513 | Ja, talet är jämnt och siffersumman 18 är delbar med 3.
+2.518 | Ja, den alternerande siffersumman är 11.
+2.521 | Nej, 30 är inte delbart med 4.
+2.550 | Nej, den alternerande siffersumman 9 är inte delbar med 11.
+2.553 | Ja, 12 är delbart med 4.
+# mato1
+2.796c | Nej, minskningen är högst 2,4 mg/(l·min) när halten är högst 30 mg/l.
+2.799b | Nej, massan är alltid större än \(L\approx115{,}08\) g.
+1.820 | Ja, grafen hänger ihop vid \(x=1\).
+1.821 | Nej, grafen gör ett hopp vid \(x=1\).

@@ -144,6 +144,51 @@
 0.1392 Hur många gram går åt till varje kvadratmeter?
 2.421 Vad gäller för produkten av riktningskoefficienterna när två linjer är vinkelräta?
 3.172 Vad betyder en negativ exponent? I vilken deluppgift behöver du komma ihåg två rötter?
+4.08 Vilka två kateter bildar vektorn med koordinataxlarna? Vilken sida i den triangeln är vektorn?
+4.18 Vilken katet är flaggstången? Vilket trigonometriskt samband har avståndet på marken och höjden?
+4.33 Vilken sida i triangeln är vägen? Ligger de 40 metrarna intill vinkeln eller mitt emot den?
+4.35 Ligger skuggan mitt emot vinkeln eller intill den? Vilken sida är stolpen?
+4.38c Hur lång är hypotenusan när kateterna är 8 och 15? Vilken sida ska stå i nämnaren?
+4.48 Ligger den sökta kateten mitt emot vinkeln eller intill den? Vilket samband har den sidan och hypotenusan?
+4.58b Hur hänger lutningen i procent ihop med tangens för vinkeln?
+4.61 Vilken sida i triangeln är linan? Ligger höjden 6,0 m mitt emot vinkeln eller intill den?
+4.73 Vilken sida ligger mitt emot den räta vinkeln? Blir den längre eller kortare än 35 cm?
+4.91b Hur många steg går vektorn i \(x\)-led och i \(y\)-led? Hur kan roten förenklas med en jämn kvadrat?
+4.110a Vilka kateter hör till vektorn? Vilken sida i triangeln är dess längd?
+4.118 Vilken sida i den rätvinkliga triangeln är skärmens diagonal? Vad vet du om de andra två?
+4.136a Vilken katet är känd, och hur lång är hypotenusan? Kan \(x\) också vara negativt?
+4.169 Var ligger flaggstången och skuggan sett från solens höjdvinkel? Vilket samband har de två sidorna?
+4.176 Diagonalen delar gräsmattan i två trianglar. Vilka sidor möts i den räta vinkeln?
+4.177 Vilka två sidor är inblandade: motstående katet, närliggande katet eller hypotenusan? Vilket samband passar dem?
+4.180 Vilken sida i den rätvinkliga triangeln är radien? Ligger 5,4 cm mitt emot vinkeln eller intill den?
+4.183a Diagonalen delar kvadraten i två lika trianglar. Hur långa är kateterna? Hur förenklas roten?
+4.183b Hur långa är båda kateterna i en likbent rätvinklig triangel? Hur kan roten förenklas?
+4.186 Vilka katetlängder kan ge \(\tan v=\frac5{12}\)? Vad händer med förhållandet om alla sidor blir dubbelt så långa?
+4.199 Vilken sida måste vara hypotenusa om triangeln är rätvinklig? Stämmer Pythagoras sats då?
+4.200 Grindens höjd och ribban är två sidor i en rätvinklig triangel. Vilken av dem är hypotenusan?
+4.204 Vilken sida i triangeln är linan? Blir avståndet längs marken längre eller kortare än den?
+4.205 Diagonalen och en sida är kända. Hur lång är den andra sidan? Hur många sidor av varje längd har rektangeln?
+4.207 Vilken triangel får du när diagonalen ritas? Hur långa är dess kateter?
+4.208 Vilken av sidorna är längst? Ska den kända katetens kvadrat adderas eller subtraheras?
+4.214 Du känner till den ena kateten och söker den andra. Vilket trigonometriskt samband har bara kateter?
+4.215 Vilken sida ligger mitt emot 52°? Hamnar hypotenusan i täljaren eller i nämnaren?
+4.230 Ligger de 6,0 metrarna intill 8° eller mitt emot? Vilken sida är rampen?
+4.231 Ligger höjden 12 m mitt emot 35° eller intill? Ska vajern bli längre eller kortare än 12 m?
+4.232 Rita en rätvinklig triangel med stigen som hypotenusa. Var ligger de 18 metrarna sett från 12°?
+4.233 Du känner till avståndet på marken och söker höjden. Vilken av dem ligger mitt emot 41°?
+4.234 Vilken sida i triangeln är linan? Vilket samband har den och sidan intill 52°?
+4.402 Vilken sida måste vara hypotenusa? Vad ska gälla för sidornas kvadrater i en rätvinklig triangel?
+4.403 Vilken längd saknas för att du ska kunna räkna ut arean? Vilka sidor är bas och höjd?
+4.404 Diagonalen och två sidor bildar en rätvinklig triangel. Vilken sida är hypotenusan där?
+4.406 Vilken sida i triangeln är 65 cm? Ska skyltens bredd bli större eller mindre än den?
+4.407 Vilken sida i triangeln är stegen? Vad jämför du svaret med i säkerhetsregeln?
+4.419 Vilken sida är hypotenusan? Varför ska du subtrahera och inte addera här?
+4.420 Ligger den sökta sidan intill den räta vinkeln eller mitt emot den? Blir den kortare än 10 cm?
+4.421 De två längsta sidorna är nästan lika långa. Vad säger det om den tredje sidan? Vilken av dem är hypotenusan?
+4.448 Vilken katet är höjdskillnaden, sett från vinkeln 27°? Vilket samband har den och det horisontella avståndet?
+4.498 Hur långt går vektorn i \(x\)-led och i \(y\)-led? Vilken sida i den rätvinkliga triangeln är absolutbeloppet?
+4.758 Vilken vinkel har skärmens hörn? Vilken sida i triangeln är då diagonalen?
+4.790 Vilken triangel bildar vektorns två koordinater? Vilken sats ger den längsta sidan?
 # matf1
 4.494 Vad blir parentesen när \(P=40\)?
 4.498 Vad blir parentesen när \(P=250\)?
@@ -153,7 +198,9 @@
 3.1155 Vad säger derivatan om tangentens lutning?
 1.992 Vad måste gälla för täljarna när nämnarna är lika? Vilken av lösningarna gör nämnaren 0?
 2.1394 Vilken förändringsfaktor motsvarar 3 % per år? Vad ska den vara lika med i \(K_0e^{kt}\)?
+4.710 Vilken sida i triangeln är rampen? Hur skriver du rampens höjd i centimeter?
 # mato2
+2.516 Var är sinuskurvan brantast? Var är lutningen noll? Vilken känd kurva har de värdena?
 1.423 Vilken vinkel är \(2v\)? Har sinus ett exakt värde för den?
 3.72 Vilken funktion har derivatan \(\sin x\)? Vad får du om du deriverar \(e^{2x}\)?
 3.74 Varje tvärsnitt är en cirkelskiva. Vilken radie har den? Vilken kropp får du när en rät linje genom origo roteras?

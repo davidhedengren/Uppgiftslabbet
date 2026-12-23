@@ -1,0 +1,115 @@
+# ma1
+0.118 | 4 olika siffror
+0.125 | 6 heltal
+1.92 | 4 olika värden
+1.120 | 7 heltal
+1.1064 | 5 heltal
+1.1065 | 4 heltal
+1.1066 | 5 heltal
+2.518 | 4 000 bakterier
+2.522 | 3 500 invånare
+5.275 | 12 utfall
+5.276 | 300 koder
+5.277 | 24 menyer
+5.278 | 27 kombinationer
+5.279 | 20 koder
+5.464 | 12 sätt
+5.465 | 30 olika glassar
+5.466 | 1 000 koder
+5.467 | 10 000 pinkoder
+5.468 | 260 skyltar
+5.477 | 24 sätt
+5.478 | 676 lösenord
+1.1103 | 34 personer
+1.1106 | 21 klossar
+1.1502 | Figur 6 har 27.
+0.884 | 40 hundradelar
+0.897 | 9 tal
+0.904 | 4 värdesiffror
+0.940 | 12 sextondelar
+0.950 | 4 bråk
+0.1005 | 100 heltal
+0.1043 | 7 bråk
+0.1045 | 9 olika värden
+0.1050 | 29 tal
+0.1068 | 4 av heltalen
+2.432 | Värdet ska vara 17.
+3.118 | \(4^{90}\) är störst.
+3.193 | \(3^{90}\) är störst.
+4.192 | Summan har längden 26.
+# matf1
+1.484 | 3 element
+1.490 | 9 elever
+1.492 | 8 elever
+1.576 | 3 125 tal
+1.578 | 24 389 koder
+1.582 | 1 024 svarsrader
+1.585 | 360 lösenord
+1.587 | 5 040 sätt
+1.591 | 24 koder
+1.594 | 30 ordningar
+4.661 | 100 rådjur
+# mato1
+1.100 | 0. Ekvationen saknar lösningar.
+1.238 | 0. Ekvationen saknar lösningar.
+1.412 | 4 lösningar
+3.102 | 570 komponenter
+3.136 | 960 bullar
+3.268 | 0. Maskinerna producerar lika mycket.
+3.366 | 3 extrempunkter
+3.595 | 96 skruvar
+3.635 | 2 lokala extrempunkter
+3.637 | 0. Nollstället ger ingen extrempunkt.
+3.639 | 2 lokala minimipunkter
+3.708 | 0. Funktionen saknar extrempunkter.
+3.716 | 2 lokala extrempunkter
+3.720 | 2 lokala extrempunkter
+1.485 | 3 heltal
+1.527 | 1 nollställe
+2.607 | 2 lokala extrempunkter
+2.614 | 1 intervall
+2.627 | 0. Funktionen saknar extrempunkter.
+2.634 | 0. Funktionen saknar extrempunkter.
+2.635 | 1 lokal extrempunkt
+2.647 | 0. Funktionen saknar extrempunkter.
+2.653 | 2 intervall
+2.654 | 1 intervall
+2.655 | 3 punkter
+2.660 | 2 intervall
+2.661 | 2 intervall
+2.664 | 0. Funktionen saknar extrempunkter.
+2.665 | 1 lokal extrempunkt
+2.668 | 1 lokal extrempunkt
+2.669 | 0. Funktionen saknar extrempunkter.
+2.675 | 2 lokala extrempunkter
+2.685 | 3 extrempunkter
+2.692 | 2 extrempunkter
+2.727 | 2 extrempunkter
+2.728 | 1 extrempunkt
+3.824 | 1 extrempunkt
+3.829 | 2 nollställen
+3.835 | 2 nollställen
+3.837 | 2 nollställen
+3.844 | 1 nollställe
+3.854 | 2 nollställen
+3.865 | 1 lokal extrempunkt
+3.866 | 0. Derivatan saknar nollställen.
+3.873 | 3 nollställen
+3.881 | 1 nollställe
+3.889 | 1 lokal extrempunkt
+3.915 | 0. Derivatan saknar nollställen.
+3.928 | 1 lokal extrempunkt
+3.981 | 1 lokal extrempunkt
+3.982 | 1 lokal extrempunkt
+1.849 | 3 olika nollställen
+4.894 | 3 lösningar
+2.388 | \(f'(2)=4\). Tangenten i punkten \((2,\,4)\) har lutningen 4.
+3.59 | Integralen är cirka 0,882.
+3.427 | Integralen är 0.
+# mato2
+1.402 | 1 lösning
+1.583 | 2 lösningar
+4.494 | 5 lösningar
+4.496 | 2 reella lösningar
+4.403 | 2 rötter
+1.679 | Summan är 0 för alla \(v\).
