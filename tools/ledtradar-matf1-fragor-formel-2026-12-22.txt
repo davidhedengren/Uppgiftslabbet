@@ -146,7 +146,7 @@
 ## 2.630
 ?b Hur många månader har den första insättningen fått ränta? Och den sista?
 ## 2.633
-?b Hur räknar du ut ett medelvärde? Vad är summan av de sju temperaturerna?
+?b Hur räknar du ut ett medelvärde? Vad är summan av de sju sträckorna?
 ## 2.634
 ?b Vilken kvot hör till löneökningen? Hur många löner ska summeras?
 ## 2.635

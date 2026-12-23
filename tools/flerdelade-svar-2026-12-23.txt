@@ -1,0 +1,39 @@
+# ma1
+3.166 | Omkretsen är 16 efter ett steg och \(\frac{64}{3}\) efter två steg. ¦ Förändringsfaktorn är \(\frac43\). ¦ = ¦ =
+4.581 | \(\sqrt{16+9}=5\) ¦ \(\sqrt{16}+\sqrt{9}=7\)
+5.35 | = ¦ Sannolikheten är 0,64. ¦ Sannolikheten är 0,32.
+5.569 | Den relativa frekvensen är cirka 0,217. ¦ =
+5.571 | = ¦ Cirka 50 % av skolans elever skulle svara ja.
+1.1119 | Summan är \(2\,500\). ¦ Summan är \(n^2\).
+5.658 | Sannolikheten är 0,855. ¦ Sannolikheten är 0,995.
+5.668 | Andelen är 47,5 %. ¦ Andelen är cirka 52,5 %.
+7.795 | Lutningen är 25 %. ¦ Taket stiger cirka 1,88 m.
+2.803 | = ¦ Efter 3 timmar är 70 % kvar. ¦ =
+# matf1
+2.10 | = ¦ = ¦ Summan är 35 750.
+3.286 | \(\sqrt{4{,}1}\approx2{,}025\) ¦ =
+# mato1
+1.589 | = ¦ Tangentens lutning är \(-1\).
+1.582 | = ¦ Summan är 0,99.
+2.04 | Startvärdet är 150 bakterier. ¦ Antalet ökar med 12 % varje timme. ¦ =
+2.234 | Tillväxthastigheten är cirka 436. ¦ =
+2.68 | \(M(4)\approx1644\) ¦ =
+2.72 | \(M(3)\approx6{,}2\) ¦ =
+3.87 | \(\int_0^4 f(x)\,dx=0\) ¦ Den geometriska arean är 4 areaenheter.
+3.267 | \(\int_0^2(3x^2-x)\,dx=6\) ¦ \(\int_1^2(1+x)\,dx=2{,}5\)
+3.415 | = ¦ Den största arean är 16 areaenheter.
+3.453 | = ¦ Den största vinsten är 1300 kr.
+3.462 | \(I_1\approx2{,}958\) ¦ \(I_2=3\) ¦ \(I_2\) är cirka \(0{,}042\) större.
+3.473 | \(\int_0^5 f(x)\,dx=2\) ¦ Den geometriska arean är 8 areaenheter.
+3.731 | \(\int_1^2 10t\,dt=15\) ¦ =
+4.225 | Den femte termen är \(787{,}32\). ¦ Summan är \(4914{,}12\).
+4.299 | Kvoten är \(0{,}5\). ¦ Bollen når \(7{,}5\) cm.
+3.770 | \(f(5)=5\) ¦ \(f^{\prime}(5)=3\)
+2.619 | Den genomsnittliga förändringshastigheten är 6. ¦ Den momentana förändringshastigheten är 6.
+4.479 | \(\cos v=-0{,}8\) ¦ \(\sin(180^\circ-v)=0{,}6\) ¦ \(\cos(180^\circ+v)=0{,}8\)
+2.826 | = ¦ Det minsta värdet är \(-4\).
+4.876 | \(\sin155^\circ\approx0{,}42\) ¦ \(\sin205^\circ\approx-0{,}42\)
+3.1549 | \(f^{\prime}(2)=4\) ¦ \(f^{\prime}(7)=-2\) ¦ \(f^{\prime}(5)=-2\)
+# mato2
+3.33 | \(\int_0^{2\pi}\sin x\,dx=0\) ¦ Den geometriska arean är 4 areaenheter. ¦ =
+4.514 | \(e^{i\pi/3}+e^{-i\pi/3}=1\) ¦ \(e^{i\pi/3}\cdot e^{i\pi/6}=i\)

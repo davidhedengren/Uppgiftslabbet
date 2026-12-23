@@ -1,0 +1,13 @@
+# matf1
+2.633 | Oskar läser av temperaturen kl. 08.00 varje morgon under en vecka. På måndagen är den 2,4 °C, och varje följande dag är den 5,5 % högre än dagen före. | Oskar tränar inför ett lopp och springer varje dag under en vecka. På måndagen är rundan 2,4 km, och varje följande dag är den 5,5 % längre än dagen före.
+2.633 | Vilken temperatur läser Oskar av på söndagen? | Hur långt springer Oskar på söndagen?
+2.633 | Bestäm medeltemperaturen för de sju avläsningarna. | Hur långt springer Oskar i genomsnitt per dag?
+2.633 | Cirka 3,3 °C. | Oskar springer cirka 3,3 km på söndagen.
+2.633 | Cirka 2,8 °C. | Oskar springer i genomsnitt cirka 2,8 km per dag.
+2.633 | Vad är summan av de sju temperaturerna? | Vad är summan av de sju sträckorna?
+# mato1
+2.571 | Temperaturen i en kopp kaffe är enligt en modell \(T(t)=95e^{-0{,}039t}\), där \(T\) mäts i °C och \(t\) i minuter. | En patient får en spruta med ett smärtstillande läkemedel. Mängden läkemedel i blodet är \(M(t)=95e^{-0{,}039t}\) mg, där \(t\) är tiden i minuter efter sprutan.
+2.571 | Med hur många procent minskar modellens temperatur per minut? | Med hur många procent minskar mängden per minut?
+2.571 | </strong> 3,82 % | </strong> Mängden minskar med 3,82 % per minut.
+# fy2
+4.340 | </strong> Fotonens våglängd är 689 nm. | </strong> Ljusets våglängd är 689 nm.

@@ -1,0 +1,15 @@
+# fy2
+3.462 | Kraft på strömförande ledare: \(F=BIl\sin\alpha\) | Kraften på en ledare vinkelrätt mot fältet: \(F=BIl\), lös ut \(B\)
+3.463 | Kraft på strömförande ledare: \(F=BIl\sin\alpha\) | Kraften på en ledare vinkelrätt mot fältet: \(F=BIl\), lös ut \(I\)
+3.357 | Kraft på strömförande ledare: \(F=BIl\sin\alpha\) | Kraften på en ledare i ett magnetfält: \(F=BIl\sin\alpha\)
+3.360 | Kraft på strömförande ledare: \(F=BIl\sin\alpha\) | Kraften på en ledare i ett magnetfält: \(F=BIl\sin\alpha\)
+# mato2
+2.815 | Bilden flyttar sig lika mycket som ljuset men åt andra hållet. | När ljuset flyttas en liten bit bort från linsen kommer bilden ungefär lika mycket närmare linsen.
+# mato1
+2.1857 | växer som h². | växer som \(h^2\).
+1.1630 | \((5,\,400)\) och (15, 1 500) i en graf | \((5,\,400)\) och \((15,\,1\,500)\) i en graf
+2.207 | Potensregeln gäller även negativa exponenter: exponenten minskar med 1. | Exponenten \(-2\) blir \(-3\), och exponenten \(-3\) blir \(-4\).
+2.207 | <p>Konstanten \(-1{,}2\) ger 0.</p><p>Decimaltalet 0,4 är en vanlig koefficient. | <p>Decimaltalet 0,4 är en vanlig koefficient.
+2.1237 | När \(x\) ökar minskar båda termerna, eftersom exponenterna är negativa. | Exponenterna är negativa. Med positiva exponenter är termerna \(\frac{1}{2\sqrt x}\) och \(\frac{3}{2x^{5/2}}\), och nämnarna växer.
+# ma1
+5.647 | <p>Sannolikheterna på grenarna från samma punkt har summan 1.</p> | 

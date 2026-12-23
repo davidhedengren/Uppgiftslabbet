@@ -8462,7 +8462,7 @@
 ? Var på banan är båten som närmast stationen? Hur långt har den då åkt?
 
 ## 4.491
-? Hur skriver du tornets höjd från \(A\) och från \(B\), om avståndet från \(B\) till tornet är \(x\)?
+? Hur skriver du bergets höjd från \(A\) och från \(B\), om det horisontella avståndet från \(B\) till toppen är \(x\)?
 
 ## 4.700
 ? Vilken katet ska stå i täljaren, och vilken ska stå i nämnaren, när du räknar ut tangens?

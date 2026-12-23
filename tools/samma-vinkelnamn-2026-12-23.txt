@@ -1,0 +1,11 @@
+# fy1
+3.330 | \tan\beta= | \tan\alpha=
+3.330 | \Rightarrow\ \beta\approx | \Rightarrow\ \alpha\approx
+3.333 | \tan\beta= | \tan\alpha=
+3.333 | \Rightarrow\ \beta\approx | \Rightarrow\ \alpha\approx
+3.650 | Riktning: \(\tan\alpha= | Riktning: \(\tan u=
+# ma1
+0.743 | Det är nästan två gånger för litet. Överslaget blir 50 · 40 = 2 000. | Det räcker inte ens till 38 muggar för 40 kr. Överslaget blir 50 · 40 = 2 000.
+# mato2
+6.20 | R\cos\varphi=3 | R\cos v=3
+6.20 | R\sin\varphi=b | R\sin v=b

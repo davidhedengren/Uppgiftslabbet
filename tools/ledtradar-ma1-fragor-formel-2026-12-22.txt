@@ -6575,7 +6575,7 @@
 ? Vad är de två spetsiga vinklarna tillsammans?
 
 ## 4.573
-? Vad blir fyrens höjd från \(B\)? Vad blir den från \(A\), om avståndet är 200 m längre?
+? Vad blir fyrens höjd från \(B\)? Vad blir den från \(A\), om avståndet är 90 m längre?
 
 ## 4.584
 ? Hur långt från klippan är varje båt? Vilken vinkel har triangeln vid båten?

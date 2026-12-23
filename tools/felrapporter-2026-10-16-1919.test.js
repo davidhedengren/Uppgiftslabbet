@@ -16,7 +16,7 @@ test('Alla rötter är korrekta och ska kunna ges i valfri ordning',()=>{
  assert.equal(q('2.530').traningsniva,3);
 });
 test('Modeller definierar tiden och använder rätt tids- och svarsenheter',()=>{
- assert.match(q('2.571').t,/minuter/);assert.match(q('2.571').t,/°C/);assert.equal(q('2.571').svarEnhet,'%');assert.ok(Math.abs(q('2.571').rättSvar-100*(1-Math.exp(-.039)))<.005);
+ assert.match(q('2.571').t,/minuter/);assert.match(q('2.571').t,/mg/)/* läkemedel sedan omgång 180: en temperatur i °C ändras inte i procent */;assert.equal(q('2.571').svarEnhet,'%');assert.ok(Math.abs(q('2.571').rättSvar-100*(1-Math.exp(-.039)))<.005);
  /* 2026-12-17: inget e före talet_e (tools/mato1-kap2-forkunskaper-2026-12-17.py) */const t=q('2.321').rättSvar;assert.ok(Math.abs(1200*Math.log(1.08)*1.08**t-150)<1e-9);assert.equal(Math.round(t*10)/10,6.3);assert.equal(q('2.321').svarEnhet,'år');assert.equal(q('2.321').geogebra,true);
  assert.match(q('2.537').t,/minuter/);assert.match(q('3.655').t,/timmar/);assert.equal(q('3.655').svarEnhet,'bakterier/h');
  assert.match(q('3.656').t,/tiden i år/);assert.ok(Math.abs(q('3.656').rättSvar-100*Math.exp(.5))<1e-9);assert.equal(q('3.656').svarEnhet,'individer/år');

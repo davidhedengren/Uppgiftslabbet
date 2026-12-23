@@ -1,0 +1,17 @@
+# ma1
+4.573 | Du ror 200 m rakt | Du ror 90 m rakt
+4.573 | om avståndet är 200 m längre | om avståndet är 90 m längre
+4.573 | &h=(d+200)\tan12^\circ | &h=(d+90)\tan12^\circ
+4.573 | \[d=\frac{200\tan12^\circ}{\tan20^\circ-\tan12^\circ}\approx280{,}8\] | \[d=\frac{90\tan12^\circ}{\tan20^\circ-\tan12^\circ}\approx126{,}3\]
+4.573 | \[h=280{,}8\tan20^\circ\approx102\] | \[h=126{,}3\tan20^\circ\approx46\]
+4.573 | </strong> Cirka 102 m | </strong> Fyren är cirka 46 m hög.
+4.564 | Parallella vektorer: \(\vec v=k\vec u\) för ett tal \(k\) | Parallella vektorer: \(\vec u=t\vec v\) för ett tal \(t\)
+# mato1
+4.491 | toppen av ett torn under | toppen av ett berg under
+4.491 | ligger 150 m närmare tornet, är | ligger 150 m närmare berget, är
+4.491 | Hur högt är tornet? | Punkterna ligger på samma höjd. Hur högt över dem ligger bergets topp?
+4.491 | Hur skriver du tornets höjd från | Hur skriver du bergets höjd från
+4.491 | avståndet från \(B\) till tornet är | det horisontella avståndet från \(B\) till toppen är
+4.491 | Inför höjden \(h\) och avståndet \(x\) från \(B\) | Inför höjden \(h\) och det horisontella avståndet \(x\) från \(B\)
+4.491 | Punkten \(A\) ligger \(x+150\) m från tornet. | Från \(A\) är det horisontella avståndet till toppen \(x+150\) m.
+4.491 | </strong> Cirka \(618\) m | </strong> Toppen ligger cirka 618 m över punkterna.
