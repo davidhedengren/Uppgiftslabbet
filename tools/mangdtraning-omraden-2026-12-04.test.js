@@ -2125,7 +2125,7 @@ test('Fy1 acceleration: 3.889–3.898, sju på nivå 1 och tre på nivå 2 (2026
   assert.equal(qa('3.889').rättSvar, 2.5);
   assert.equal(qa('3.897').svarEnhet, 'km/h');
   // Tecknet tränas i 3.896, så riktningen står kvar men utan mallfrasen ”positiv riktning”.
-  assert.match(qa('3.896').t, /Hastigheter åt höger räknas positiva/);
+  assert.match(qa('3.896').t, /Hastigheter åt höger räknas som positiva/);
   assert.doesNotMatch(qa('3.896').t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /[Pp]ositiva? riktning/);
   const ratt = (id) => qa(id).alternativ.find((a) => a.ratt).txt;
   assert.equal(ratt('3.891'), 'Bilen');
@@ -2758,7 +2758,7 @@ test('Fy1 acceleration: 3.919–3.927, sju på nivå 1 och två på nivå 2 (202
   for (const id of ['3.919', '3.924', '3.926', '3.927']) assert.match(qa(id).t, /<svg/, id);
   // Negativt svar: frågan säger vilket håll som räknas positivt och frågar inte ”Hur stor”.
   assert.equal(qa('3.927').rättSvar, -2);
-  assert.match(qa('3.927').t, /Hastigheter uppför backen räknas positiva/);
+  assert.match(qa('3.927').t, /Hastigheter uppför backen räknas som positiva/);
   assert.doesNotMatch(qa('3.927').t.replace(/<svg[\s\S]*?<\/svg>/g, ''), /Hur stor/);
   // Stenen lagras med tre värdesiffror så att både g = 9,82 och 9,81 godtas.
   assert.equal(qa('3.926').rättSvar, 1.53);

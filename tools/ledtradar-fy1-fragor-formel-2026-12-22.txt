@@ -4588,7 +4588,7 @@
 ? Hur långa är kateterna jämfört med varandra när vinkeln är 45°?
 
 ## 3.646
-? Vilken funktion av lutningsvinkeln ger delen längs planet? När är den 0,40?
+? Vilken funktion av lutningsvinkeln ger delen längs planet? Vilket värde ska den ha?
 
 ## 3.647
 ? Hur lång är hypotenusan när kateterna är 9 och 12?

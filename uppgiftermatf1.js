@@ -15705,7 +15705,7 @@ window.BANKMATF1 = [
         "t": "<p>Frans öppnar en webbutik. Den första månaden säljer han för 22 000 kr. Därefter ökar försäljningen med 5,0 % varje månad.</p><p>Hur mycket säljer han för den trettionde månaden?</p>",
         "kgInstruktion": "Avrunda till hela kronor.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Geometrisk talföljd: \\(a_n=a_1\\cdot k^{n-1}\\)</p><p>En ökning med 5,0 % ger \\(k=1{,}05\\).</p><div class=\"facit-matte\">\\[a_{30}=22\\,000\\cdot1{,}05^{29}\\approx90\\,555\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 90 555 kr.</p></div>",
-        "ledtrad": "<p>Förändringsfaktorn är 1,05. Hur många ökningar har skett till månad 30?</p>",
+        "ledtrad": "<p>Vilken förändringsfaktor hör till ökningen? Hur många ökningar har skett till månad 30?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -51236,7 +51236,7 @@ window.BANKMATF1 = [
     "niva": "E",
     "typ": "luftmotstånd – grundmodell",
     "poang": "1/0/0",
-    "t": "<p>En sten faller utan luftmotstånd. Hastigheten räknas positiv nedåt och \\(v(0)=0\\). Modellen är \\(v'=9{,}82\\). Bestäm hastigheten efter 1,0 s.</p>",
+    "t": "<p>En sten faller utan luftmotstånd. Hastigheten räknas som positiv nedåt och \\(v(0)=0\\). Modellen är \\(v'=9{,}82\\). Bestäm hastigheten efter 1,0 s.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är integralen av accelerationen</p><div class=\"facit-matte\">\\[v=9{,}82t+C\\]</div><p>Startvärdet \\(v(0)=0\\) ger \\(C=0\\).</p><div class=\"facit-matte\">\\[v(1{,}0)=9{,}82\\cdot1{,}0=9{,}82\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9,82 m/s.</p></div>",
     "svarEnhet": "m/s",
     "id": "4.508",
@@ -52449,7 +52449,7 @@ window.BANKMATF1 = [
     "niva": "A",
     "typ": "kast uppåt med luftmotstånd",
     "poang": "0/3/2",
-    "t": "<p>En pil med massan 60 g skjuts rakt upp med hastigheten 49 m/s. Luftmotståndet är proportionellt mot hastigheten med konstanten 0,0024 kg/s. Hastigheten räknas positiv uppåt. Använd \\(g=9{,}82\\ \\text{m/s}^2\\).</p><ol type=\"a\"><li>Efter hur många sekunder vänder pilen?</li><li>Hur högt kommer pilen?</li></ol>",
+    "t": "<p>En pil med massan 60 g skjuts rakt upp med hastigheten 49 m/s. Luftmotståndet är proportionellt mot hastigheten med konstanten 0,0024 kg/s. Hastigheten räknas som positiv uppåt. Använd \\(g=9{,}82\\ \\text{m/s}^2\\).</p><ol type=\"a\"><li>Efter hur många sekunder vänder pilen?</li><li>Hur högt kommer pilen?</li></ol>",
     "kgInstruktion": "a) Avrunda till två decimaler. b) Avrunda till hela meter.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><p>Båda krafterna är riktade nedåt när pilen är på väg upp.</p><div class=\"facit-matte\">\\[-0{,}060\\cdot9{,}82-0{,}0024v=0{,}060v'\\]</div><div class=\"facit-matte\">\\[v'=-9{,}82-0{,}040v\\]</div></li><li><p class=\"facit-rubrik\">Lös differentialekvationen</p><p>Högerledet är 0 när</p><div class=\"facit-matte\">\\[v=-\\frac{9{,}82}{0{,}040}=-245{,}5\\]</div><div class=\"facit-matte\">\\[v(t)=-245{,}5+Ce^{-0{,}040t}\\]</div><p>Starthastigheten 49 m/s ger \\(C=294{,}5\\).</p></li><li><p class=\"facit-rubrik\">I vändpunkten är hastigheten 0</p><div class=\"facit-matte\">\\[e^{-0{,}040t}=\\frac{245{,}5}{294{,}5}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{294{,}5}{245{,}5}}{0{,}040}\\approx4{,}55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 4,55 s.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[-0{,}060\\cdot9{,}82-0{,}0024v=0{,}060v'\\]</div><div class=\"facit-matte\">\\[v'=-9{,}82-0{,}040v\\]</div><p>Starthastigheten är 49 m/s, vilket ger lösningen \\(v(t)=-245{,}5+294{,}5e^{-0{,}040t}\\).</p></li><li><p class=\"facit-rubrik\">I vändpunkten är hastigheten 0</p><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{294{,}5}{245{,}5}}{0{,}040}\\approx4{,}55\\]</div></li><li><p class=\"facit-rubrik\">Höjden är integralen av hastigheten</p><div class=\"facit-matte\">\\[h=\\int_0^{4{,}55}\\left(-245{,}5+294{,}5e^{-0{,}040t}\\right)\\,dt\\]</div><div class=\"facit-matte\">\\[h=-245{,}5\\cdot4{,}55+\\frac{294{,}5}{0{,}040}\\left(1-e^{-0{,}040\\cdot4{,}55}\\right)\\approx108\\]</div><p>Utan luftmotstånd hade pilen nått cirka 122 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 108 m.</p></div></div></div>",
     "id": "4.568",
@@ -52484,12 +52484,12 @@ window.BANKMATF1 = [
       "m"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En pil med massan 60 g skjuts rakt upp med hastigheten 49 m/s. Luftmotståndet är proportionellt mot hastigheten med konstanten 0,0024 kg/s. Hastigheten räknas positiv uppåt. Använd \\(g=9{,}82\\ \\text{m/s}^2\\).</p>",
+    "spelIntro": "<p>En pil med massan 60 g skjuts rakt upp med hastigheten 49 m/s. Luftmotståndet är proportionellt mot hastigheten med konstanten 0,0024 kg/s. Hastigheten räknas som positiv uppåt. Använd \\(g=9{,}82\\ \\text{m/s}^2\\).</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Efter hur många sekunder vänder pilen?",
-        "t": "<p>En pil med massan 60 g skjuts rakt upp med hastigheten 49 m/s. Luftmotståndet är proportionellt mot hastigheten med konstanten 0,0024 kg/s. Hastigheten räknas positiv uppåt. Använd \\(g=9{,}82\\ \\text{m/s}^2\\).</p><p>Efter hur många sekunder vänder pilen?</p>",
+        "t": "<p>En pil med massan 60 g skjuts rakt upp med hastigheten 49 m/s. Luftmotståndet är proportionellt mot hastigheten med konstanten 0,0024 kg/s. Hastigheten räknas som positiv uppåt. Använd \\(g=9{,}82\\ \\text{m/s}^2\\).</p><p>Efter hur många sekunder vänder pilen?</p>",
         "kgInstruktion": "Avrunda till två decimaler.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><p>Båda krafterna är riktade nedåt när pilen är på väg upp.</p><div class=\"facit-matte\">\\[-0{,}060\\cdot9{,}82-0{,}0024v=0{,}060v'\\]</div><div class=\"facit-matte\">\\[v'=-9{,}82-0{,}040v\\]</div></li><li><p class=\"facit-rubrik\">Lös differentialekvationen</p><p>Högerledet är 0 när</p><div class=\"facit-matte\">\\[v=-\\frac{9{,}82}{0{,}040}=-245{,}5\\]</div><div class=\"facit-matte\">\\[v(t)=-245{,}5+Ce^{-0{,}040t}\\]</div><p>Starthastigheten 49 m/s ger \\(C=294{,}5\\).</p></li><li><p class=\"facit-rubrik\">I vändpunkten är hastigheten 0</p><div class=\"facit-matte\">\\[e^{-0{,}040t}=\\frac{245{,}5}{294{,}5}\\]</div><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{294{,}5}{245{,}5}}{0{,}040}\\approx4{,}55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 4,55 s.</p></div>",
         "ledtrad": "<p>Vad är hastigheten i vändpunkten?</p>",
@@ -52500,7 +52500,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "fraga": "Hur högt kommer pilen?",
-        "t": "<p>En pil med massan 60 g skjuts rakt upp med hastigheten 49 m/s. Luftmotståndet är proportionellt mot hastigheten med konstanten 0,0024 kg/s. Hastigheten räknas positiv uppåt. Använd \\(g=9{,}82\\ \\text{m/s}^2\\).</p><p>Hur högt kommer pilen?</p>",
+        "t": "<p>En pil med massan 60 g skjuts rakt upp med hastigheten 49 m/s. Luftmotståndet är proportionellt mot hastigheten med konstanten 0,0024 kg/s. Hastigheten räknas som positiv uppåt. Använd \\(g=9{,}82\\ \\text{m/s}^2\\).</p><p>Hur högt kommer pilen?</p>",
         "kgInstruktion": "Avrunda till hela meter.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newtons andra lag: \\(F_{\\text{res}}=ma\\)</p><div class=\"facit-matte\">\\[-0{,}060\\cdot9{,}82-0{,}0024v=0{,}060v'\\]</div><div class=\"facit-matte\">\\[v'=-9{,}82-0{,}040v\\]</div><p>Starthastigheten är 49 m/s, vilket ger lösningen \\(v(t)=-245{,}5+294{,}5e^{-0{,}040t}\\).</p></li><li><p class=\"facit-rubrik\">I vändpunkten är hastigheten 0</p><div class=\"facit-matte\">\\[t=\\frac{\\ln\\frac{294{,}5}{245{,}5}}{0{,}040}\\approx4{,}55\\]</div></li><li><p class=\"facit-rubrik\">Höjden är integralen av hastigheten</p><div class=\"facit-matte\">\\[h=\\int_0^{4{,}55}\\left(-245{,}5+294{,}5e^{-0{,}040t}\\right)\\,dt\\]</div><div class=\"facit-matte\">\\[h=-245{,}5\\cdot4{,}55+\\frac{294{,}5}{0{,}040}\\left(1-e^{-0{,}040\\cdot4{,}55}\\right)\\approx108\\]</div><p>Utan luftmotstånd hade pilen nått cirka 122 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 108 m.</p></div>",
         "ledtrad": "<p>Hur får du höjden ur hastigheten? Vilka tidpunkter är gränser?</p>",

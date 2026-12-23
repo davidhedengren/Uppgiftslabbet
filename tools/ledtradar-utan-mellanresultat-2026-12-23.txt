@@ -1,0 +1,129 @@
+# kurs id[del] | ny ledtråd (läses av tools/ledtradar-utan-mellanresultat-2026-12-23.py)
+ma1 0.232 | Var ska decimaltecknet stå för att bara en siffra ska komma före det? Hur många steg är det dit?
+ma1 0.235 | Vilken är den första siffran som inte är noll? Hur många steg flyttas decimaltecknet för att stå precis efter den?
+ma1 0.593 | Hur många siffror ska stå före decimaltecknet i talfaktorn? Hur många steg är det dit från slutet av 62 000?
+ma1 0.595 | Vilken siffra ska stå ensam före decimaltecknet? Hur många siffror kommer efter den i 9 300 000?
+ma1 0.596 | Vilken siffra ska stå ensam före decimaltecknet i talfaktorn? Åt vilket håll flyttas decimaltecknet i 0,0812?
+ma1 3.205 | Mellan vilka tal ska talfaktorn ligga? Hur många steg måste decimaltecknet flyttas, och åt vilket håll?
+ma1 0.1109 | Talet är mindre än 1. Vilket tecken får exponenten? På vilken decimalplats står den första siffran som inte är noll?
+ma1 0.1110 | Vilken siffra ska stå ensam före decimaltecknet? Hur många siffror kommer efter den i 62 000 000?
+ma1 0.1111 | Vilken är den första siffran som inte är noll? På vilken decimalplats står den?
+ma1 0.1386b | Hur många siffror ska stå före decimaltecknet i talfaktorn? Hur många steg blir det i 340 000?
+ma1 0.1386d | Hur många steg åt höger måste decimaltecknet flyttas för att stå precis efter sexan?
+ma1 0.1387 | Var ska decimaltecknet stå för att bara en siffra ska komma före det? Hur många steg har du flyttat det?
+ma1 0.720 | Vilken siffra står på den fjärde decimalplatsen? Avrundar den uppåt eller nedåt?
+ma1 0.1087 | Vilken siffra står på den tredje decimalplatsen? Avrundar den uppåt eller nedåt?
+ma1 0.719 | Vilken siffra avgör om du avrundar uppåt? Vad händer med en nia som ska öka med 1?
+ma1 0.721 | Vilken siffra avgör om du avrundar uppåt? Vad händer med siffrorna före när en nia ska öka med 1?
+ma1 0.1379a | Avrundar hundradelssiffran uppåt eller nedåt? Vad händer med en nia som ska öka med 1?
+ma1 1.1062 | Vad måste \(0{,}5x\) vara för att summan ska bli 9? Hur får du hela \(x\) av hälften?
+ma1 1.1739 | Vad måste \(0{,}5x\) vara för att summan ska bli 8? Vad är då hela \(x\)?
+ma1 1.1627b | Vad måste \(6x\) vara för att summan ska bli 22? Vad är då ett \(x\)?
+ma1 1.1630a | Vad måste \(2t\) vara för att summan ska bli 31? Vad är då ett \(t\)?
+ma1 1.1112 | Vilket tal kan du multiplicera med så att båda nämnarna försvinner? Var behövs det parenteser?
+ma1 1.1586 | Vilket är det minsta tal som både 3 och 5 går jämnt upp i? Vilka termer ska multipliceras med det?
+ma1 1.1588 | Vilket tal kan du multiplicera med så att båda nämnarna försvinner? Vilket tecken får \(x\)-termen?
+ma1 1.1876 | Vad måste \(n(n-1)\) vara? Vilka två tal som följer på varandra har den produkten?
+ma1 3.439 | Vad måste \(x^2\) vara? Hur många tal har den kvadraten?
+ma1 2.42c | Vad måste \(x^3\) vara? Vilket tal har den kuben?
+ma1 2.56c | Vad måste \(x^2\) vara? Hur många tal har den kvadraten?
+ma1 4.111 | Vilken ekvation ger \(|\vec v|=\sqrt{41}\)? Vad blir den nya vektorn för varje möjligt \(x\)?
+ma1 2.187 | Hur stor del av värdet återstår efter ett år? Hur många procent har då försvunnit?
+ma1 2.367 | Hur många procent återstår efter en tidsenhet? Hur stor procentuell del försvinner?
+ma1 2.193c | Vilken förändringsfaktor hör till en minskning med 15 %? Hur många gånger ska den användas på tio år?
+ma1 2.374 | Vad blir 200 efter två ökningar med 22 %? Vilken faktor använd två gånger ger 44 % ökning?
+ma1 2.420a | Vad måste \(b^3\) vara? Vilket tal har den kuben?
+ma1 2.420b | Vad blir förändringsfaktorn \(b\)? Hur mycket mindre än 1 är den?
+ma1 2.540 | Hur många nya följare får kanal A på 10 månader? Vilken förändringsfaktor har kanal B?
+ma1 2.43b | Hur mycket har företag A ökat på 4 år? Vilken förändringsfaktor har företag B, och hur många gånger används den?
+ma1 3.26c | Vilken förändringsfaktor motsvarar index 160? Vilket pris har multiplicerats med den?
+ma1 3.110 | Vilken förändringsfaktor motsvarar index 120? Var priset högre eller lägre basåret?
+ma1 3.232 | Är priset högre eller lägre än basåret när index är 95? Vilken förändringsfaktor motsvarar det?
+ma1 3.39 | Vilken förändringsfaktor hör till 5,5 % ränta? Hur många gånger har startkapitalet multiplicerats med den?
+ma1 3.40b | Vilken förändringsfaktor hör till 2,4 % ränta? Hur många gånger ska den användas?
+ma1 3.40c | Vad blir förändringsfaktorn efter 5 år? Hur mycket fanns det från början?
+ma1 3.62b | Vilken är den totala förändringsfaktorn? Vilket tal gånger sig självt ger den?
+ma1 3.62c | Vilken är den årliga förändringsfaktorn? Hur långt över 1 ligger den?
+ma1 3.65 | Vilken förändringsfaktor hör till 50 % ökning? Vilken faktor använd fem gånger ger samma ökning?
+ma1 3.88b | Vilken förändringsfaktor hör till 2,8 % ökning? Hur många gånger används den?
+ma1 3.111 | Vilken är den totala förändringsfaktorn för alternativ A? Är den större eller mindre än för alternativ B?
+ma1 3.162a | Vilken förändringsfaktor hör till varje höjning? Hur skriver du tre likadana faktorer kortare?
+ma1 3.165b | Vilken förändringsfaktor hör till en minskning med 12 %? Hur många gånger används den?
+ma1 3.168 | Vilken är den totala förändringsfaktorn efter 6 år? Hur långt över 1 ligger den?
+ma1 3.173 | Vilken förändringsfaktor har varje konto? Hur många gånger används den på 5 år?
+ma1 3.174 | Vilken förändringsfaktor motsvarar hela ökningen? Vilken positiv faktor använd två gånger ger samma ökning?
+ma1 3.192a | Vilken förändringsfaktor hör till 18 % per månad? Hur många gånger används den på två månader?
+ma1 3.199 | Vilken förändringsfaktor hör till höjningen? Vilken faktor ska den multipliceras med för att produkten ska bli 1?
+ma1 3.201 | Vilken är den totala förändringsfaktorn för fond A efter tre år? Är den större eller mindre än för fond B?
+ma1 3.203 | Vilken förändringsfaktor hör till 2,5 % ränta? Hur många gånger ska den användas på fem år?
+ma1 3.216 | Hur stor del av priset är kvar efter rean? Vilken faktor tar det tillbaka till hela priset? Hur ser samma sak ut med \(p\)?
+ma1 3.223 | Vilken förändringsfaktor hör till 1,8 % ränta? Hur många gånger ska den användas?
+ma1 3.239 | Hur många procentenheter har andelen minskat? Hur stor del av den ursprungliga andelen är det?
+ma1 3.411 | Hur stor del av svinnet är kvar hos A efter sex år? Är det mer eller mindre än det som är kvar hos B?
+ma1 3.495 | Vilken är den totala förändringsfaktorn efter fem år? Hur många procents ökning motsvarar den?
+ma1 3.500 | Vilken är den totala förändringsfaktorn? Vilket tal upphöjt till 3 ger den?
+ma1 3.510 | Vilken förändringsfaktor hör till 3 % ökning? Hur många gånger används den?
+ma1 3.511 | Vilken förändringsfaktor hör till 6 % minskning? Hur många gånger används den?
+ma1 3.652 | Vilken förändringsfaktor hör till en minskning med 3 %? Hur många gånger används den?
+ma1 3.674 | Vilken förändringsfaktor hör till 5 % ränta? Hur många gånger används den på 10 år?
+ma1 3.678 | Hur många gånger så stort är 32 000 som 25 000? Vilken potens av förändringsfaktorn är större än det?
+ma1 3.679 | Vilken förändringsfaktor hör till 2,5 % ränta? Vilket belopp har multiplicerats med den?
+ma1 6.14b | Vilken förändringsfaktor hör till 7 % ökning? Hur skriver du fyra sådana multiplikationer som en potens?
+ma1 6.14c | Vad blir förändringsfaktorn efter fyra år? Vad ska den multipliceras med?
+ma1 6.30b | Vilken förändringsfaktor hör till räntan? Hur många gånger ska 20 000 multipliceras med den?
+ma1 7.757 | Hur stor del av den hela fiskens vikt är 9 kg? Ska 9 multipliceras eller divideras med den delen?
+ma1 4.58c | Vilket tangensvärde motsvarar 12 % lutning? Vilken vinkel har det värdet?
+ma1 4.67b | Vilket tangensvärde hör till lutningen 1:1,25? Är den nya vinkeln dubbelt så stor som den gamla?
+ma1 4.801 | Hur stor är kvoten mellan kateten intill \(v\) och hypotenusan? Vilket samband använder den kvoten?
+ma1 5.142b | Vad blir de två sannolikheterna tillsammans? Hur skriver du skillnaden i procent?
+ma1 5.144a | Vad är sannolikheten att ett försök misslyckas? Hur stor är sannolikheten att alla fem gör det?
+ma1 5.258 | Vad är sannolikheten för fem missar i rad? Vad är kvar till 1, och är det mer eller mindre än 25 %?
+ma1 5.455 | Vad är sannolikheten att ett kast inte ger en sexa? Hur blir det för tre kast i rad?
+ma1 5.459 | Vad är sannolikheten för en miss? Hur stor är sannolikheten för fyra missar i rad?
+ma1 8.08 | Vad är sannolikheten att en leverans kommer i tid? Vad är motsatsen till att minst en blir sen?
+ma1 5.162 | Vad är sannolikheten att alla \(n\) kontroller missar? Hur liten måste den vara för att kravet ska uppfyllas?
+ma1 5.662 | Vad är sannolikheten att missa alla skott? Hur liten måste den bli?
+ma1 5.667 | Hur många kunder hoppar man fram varje gång? Hur många hopp är det från den första kunden till den 50:e?
+ma1 5.56a | Vad är sannolikheten för röd och sedan blå? Hur många kulor finns kvar vid den andra dragningen, och vilken ordning återstår?
+ma1 5.443 | Vilka två ordningar ger en bit av varje sort? Hur många bitar finns kvar efter den första?
+ma1 2.130a | Hur mycket ändras \(x\) och \(y\) mellan punkterna? Vilket tecken får \(k\)?
+ma1 2.251a | Hur mycket ändras \(y\) när \(x\) går från 2 till 8? Vad blir \(k\)?
+ma1 2.107a | Hur mycket sjunker vattnet varje timme? Hur djupt var det vid midnatt, sex timmar före den första mätningen?
+ma1 6.64b | Hur stor del av startvärdet får högst vara kvar? Pröva hela tal: när blir \(0{,}90^t\) mindre än den delen?
+ma1 2.188c | Hur stor del finns kvar efter varje timme? Hur många gånger ska du multiplicera innan det är mindre än 20 mg?
+ma1 3.167b | Vilken förändringsfaktor har fonden? Vad är den värd efter några hela år, och när passeras 30 000 kr?
+ma1 6.116 | Vilken förändringsfaktor har kommunen? Vad blir befolkningen efter några hela år, och när passeras 35 000?
+ma1 6.424 | När slutar villkoret x*x &lt; 50 att vara sant? Vilket är det första värdet på x som gör det falskt?
+ma1 1.1835c | Hur många rör har en figur med \(n\) rader? Finns det ett heltal \(n\) som ger exakt 300?
+ma1 0.1368a | Hur många hundradelar är 0,35? Vad betyder procent?
+ma1 0.1337a | Vad ska multipliceras med vad i täljaren och i nämnaren? Går bråket att förkorta?
+ma1 0.1337b | Vilka tal i täljarna och nämnarna har en gemensam faktor? Kan du förkorta innan du multiplicerar?
+ma1 0.1104b | Behövs en gemensam nämnare när du multiplicerar? Vilken faktor kan du förkorta med?
+ma1 4.126c | Vad blir \(3\vec u\) och \(2\vec v\) var för sig? Vilka tecken får du när du subtraherar?
+ma1 7.04 | Vilket tiotal ligger närmast 31? Vilket tal nära 5 980 är lätt att dela med det?
+ma1 7.16 | Vilka runda tal ligger nära 47 och 198? Vad blir deras produkt?
+ma1 7.106 | Vilka runda tal ligger nära 398 och 21? Vad blir deras produkt?
+ma1 7.111 | Vilket hundratal ligger närmast varje tal? Vad blir de tillsammans?
+ma1 7.174 | Vilka runda tal ligger nära 28 och 149? Vad blir deras produkt?
+ma1 7.176 | Vilka runda tal ligger nära 1 980 och 49? Går divisionen lätt i huvudet med dem?
+ma1 7.178 | Hur många mil är resan, ungefär? Vilket runt tal ligger nära 0,61, och vad blir produkten?
+ma1 7.181 | Vilket hundratal ligger nära 296? Hur många produkter blir det då?
+ma1 7.183 | Vilket tusental ligger nära 4 980? Hur många är 1 % av det?
+ma1 7.102 | Vilket enkelt bråk ligger nära 19 %? Vilket runt tal ligger nära 510?
+ma1 0.915 | Vilka runda tal ligger nära 28 och 195? Vad kostar resan om du räknar med dem?
+ma1 0.1009 | Hur många hela timmar är flygtiden, ungefär? Vilket runt tal ligger nära 880?
+ma1 0.1011 | Hur stor är arean om du avrundar måtten till hela meter? Vad kostar en kvadratmeter, avrundat?
+ma1 7.786 | Vilka runda tal ligger nära priserna och antalet uttag? Vad kostar varje del av beställningen då?
+ma1 0.921 | Vilket tusental ligger närmast 4 800? Hur många gånger går det i 32 000?
+ma1 0.925 | Vilka två tal får du när du avrundar? Vad betyder det att multiplicera med 0,5?
+mato2 1.424 | Vad blir vinkeln \(2v\)? Vilket exakt värde har cosinus för den vinkeln?
+mato2 1.713 | Kastlängden beror bara på \(\sin2\theta\). Vad är \(2\theta\) i det första kastet, och vilken annan vinkel har samma sinusvärde?
+mato2 1.742 | Hur kan arean skrivas med \(\sin2v\)? Vilket exakt värde har sinus för den vinkeln?
+matf1 2.617a | Vilken förändringsfaktor hör till ökningen? Hur många ökningar har skett till månad 30?
+fy1 3.646 | Vilken funktion av lutningsvinkeln ger delen längs planet? Vilket värde ska den ha?
+mato1 4.783 | Vad måste \(\sin v\) vara enligt areasatsen? Vilka två vinklar mellan 0° och 180° har det värdet?
+mato1 4.674 | Vad måste \(\sin v\) vara när höjden är 3 m? Vilken spetsig vinkel har det sinusvärdet?
+mato1 4.675 | Vad måste \(\cos v\) vara när foten står 2,5 m från väggen? Vilken spetsig vinkel har det cosinusvärdet?
+mato1 4.686 | Är spetsens höjd positiv eller negativ under mittpunkten? Vad måste \(\cos v\) då vara?
+mato1 4.605 | Vad måste \(\cos x\) vara? Vilka två punkter på enhetscirkeln har den \(x\)-koordinaten?
+mato1 1.1179 | Vad måste \(x^3\) vara? Vilket tal gånger sig självt tre gånger ger det?

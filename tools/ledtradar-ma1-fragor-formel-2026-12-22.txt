@@ -35,7 +35,7 @@
 ? Vilket är det minsta tal som är delbart med både 3 och 4?
 
 ## 1.1112
-? Vad får du när du multiplicerar båda leden med 15? Var behövs det parenteser?
+? Vilket tal kan du multiplicera med så att båda nämnarna försvinner? Var behövs det parenteser?
 
 ## 1.1122
 ? Hur lång tid tar varje väg om sträckan är 180 km? Vad är hela sträckan delad med hela tiden?
@@ -167,10 +167,10 @@
 ? Vad blir \(\frac x2-\frac x4\)? Vad blir talen tillsammans?
 
 ## 1.1586
-? Vad blir varje term när du multiplicerar med 15? Glömde du tvåan?
+? Vilket är det minsta tal som både 3 och 5 går jämnt upp i? Vilka termer ska multipliceras med det?
 
 ## 1.1588
-? Vad blir varje term när du multiplicerar med 15? Vilket tecken får \(x\)-termen?
+? Vilket tal kan du multiplicera med så att båda nämnarna försvinner? Vilket tecken får \(x\)-termen?
 
 ## 1.1589
 ? Vilket tal är delbart med 3, 4 och 6? Vad blir ettan när du multiplicerar med det?
@@ -2928,7 +2928,7 @@
 ? Vilka grafer kan du rita? Vad visar punkten där de möts?
 
 ## 6.64
-?b Hur mycket är kvar efter 10 tidsenheter? Hur mycket är kvar efter 11?
+?b Hur stor del av startvärdet får högst vara kvar? Pröva hela tal: när blir \(0{,}90^t\) mindre än den delen?
 
 ## 6.67
 ? När är \(2{,}5x+5\) lika mycket som \(23-1{,}1x\)?
@@ -3001,10 +3001,10 @@
 ?a Vilka förändringsfaktorer hör till de två åren? Vad blir deras produkt?
 
 ## 3.201
-? Vad är \(1{,}08^3\)? Är det mer eller mindre än faktorn för 26 % ökning?
+? Vilken är den totala förändringsfaktorn för fond A efter tre år? Är den större eller mindre än för fond B?
 
 ## 3.411
-? Vad är \(0{,}93^6\)? Är det mer eller mindre än den del som är kvar hos B?
+? Hur stor del av svinnet är kvar hos A efter sex år? Är det mer eller mindre än det som är kvar hos B?
 
 ## 3.512
 ? Vad blir \(1{,}10\cdot1{,}10\cdot1{,}10\)? Är det en ökning med 30 %?
@@ -3185,7 +3185,7 @@
 
 ## 1.1835
 ?b Hur många rader har figur 13? Hur många rör är det i varje rad?
-?c Hur många rör har figur 15 och figur 16? Hamnar 300 mellan dem?
+?c Hur många rör har en figur med \(n\) rader? Finns det ett heltal \(n\) som ger exakt 300?
 
 ## 1.1836
 ?a Hur många upphängningar tillkommer för varje rörlängd? Hur många har tillkommit vid 6?
@@ -4178,14 +4178,14 @@
 ## 3.165
 ? Hur många procent av värdet är kvar varje år? Hur skriver du tre sådana steg som en potens?
 ?a Vilket tal multipliceras värdet med varje år? Hur många gånger på tre år?
-?b Vad är \(0{,}88^3\)? Vad ska det multipliceras med?
+?b Vilken förändringsfaktor hör till en minskning med 12 %? Hur många gånger används den?
 
 ## 3.167
 ? Vilken förändringsfaktor har fonden? Vad ska exponenten vara, och när blir värdet över 30 000?
-?b Vad är fonden värd efter 5 år? Vad är den värd efter 6?
+?b Vilken förändringsfaktor har fonden? Vad är den värd efter några hela år, och när passeras 30 000 kr?
 
 ## 3.173
-? Vad är \(1{,}08^5\) och \(1{,}04^5\)? Vad ska var och en multipliceras med?
+? Vilken förändringsfaktor har varje konto? Hur många gånger används den på 5 år?
 
 ## 3.188
 ? Vilka tre faktorer visar tidslinjen? Vad säger produkten om förändringen i procent?
@@ -4505,7 +4505,7 @@
 ? Vilket tiotal ligger närmast 49,90? Vilket ligger närmast 38?
 
 ## 0.915
-? Vad kostar resan för 30 elever om var och en betalar 200 kr?
+? Vilka runda tal ligger nära 28 och 195? Vad kostar resan om du räknar med dem?
 
 ## 0.916
 ? Vilket heltal ligger närmast vart och ett av de tre talen?
@@ -4514,7 +4514,7 @@
 ? Vilket tiotal ligger närmast varje pris?
 
 ## 0.921
-? Hur många gånger går 5 000 i 32 000?
+? Vilket tusental ligger närmast 4 800? Hur många gånger går det i 32 000?
 
 ## 0.922
 ? Vilket tiotal ligger närmast 18,3? Vad blir 0,72 med en decimal?
@@ -4526,10 +4526,10 @@
 ? Hur många slag blir det på en timme? Hur många blir det på ett dygn?
 
 ## 0.1009
-? Hur långt kommer planet på 6 timmar om farten är 900 km/h?
+? Hur många hela timmar är flygtiden, ungefär? Vilket runt tal ligger nära 880?
 
 ## 0.1011
-? Hur stor är arean om måtten är 5 m och 6 m? Vad kostar en kvadratmeter, avrundat?
+? Hur stor är arean om du avrundar måtten till hela meter? Vad kostar en kvadratmeter, avrundat?
 
 ## 0.1058
 ? Hur många meter är 600 km? Hur många meter är ett steg?
@@ -4538,19 +4538,19 @@
 ? Hur många slag blir det på ett år, ungefär? Vad blir det gånger 80?
 
 ## 7.04
-? Hur många gånger går 30 i 6 000?
+? Vilket tiotal ligger närmast 31? Vilket tal nära 5 980 är lätt att dela med det?
 
 ## 7.15
 ? Hur stor är väggen om du räknar med 8 m och 2,5 m? Hur stor yta räcker en burk till?
 
 ## 7.16
-? Vad kostar 50 delar om de kostar 200 kr styck?
+? Vilka runda tal ligger nära 47 och 198? Vad blir deras produkt?
 
 ## 7.28
 ? Hur kort kan varje sida vara? Hur lång kan den vara?
 
 ## 7.102
-? Vad är en femtedel av 500?
+? Vilket enkelt bråk ligger nära 19 %? Vilket runt tal ligger nära 510?
 
 ## 7.103
 ? Hur stora kan rummets mått vara som mest? Hur mycket material behövs då, med spill?
@@ -4562,7 +4562,7 @@
 ? Vilket av överslagen ändrar talen minst? Tar ändringarna ut varandra?
 
 ## 7.106
-? Vad ger 400 koppar om de kostar 20 kr styck?
+? Vilka runda tal ligger nära 398 och 21? Vad blir deras produkt?
 
 ## 7.107
 ? Hur tung kan en kartong vara som mest? Vad är det för skillnad mellan att kunna och att vara säker?
@@ -4575,34 +4575,34 @@
 ? Hur stor blir arean om du räknar med 4 m och 2 m?
 
 ## 7.111
-? Vad är 400, 600 och 200 tillsammans?
+? Vilket hundratal ligger närmast varje tal? Vad blir de tillsammans?
 
 ## 7.174
-? Vad kostar 30 miniräknare om de kostar 150 kr styck?
+? Vilka runda tal ligger nära 28 och 149? Vad blir deras produkt?
 
 ## 7.175
 ? Vilket tiotal ligger närmast 19,6? Vilket ligger närmast 31?
 
 ## 7.176
-? Hur många gånger går 50 i 2 000?
+? Vilka runda tal ligger nära 1 980 och 49? Går divisionen lätt i huvudet med dem?
 
 ## 7.177
 ? Vad är \(80\cdot25\)? Är det exakta svaret lite större eller lite mindre?
 
 ## 7.178
-? Hur många mil är 398 km, ungefär? Vad är 0,6 liter gånger det?
+? Hur många mil är resan, ungefär? Vilket runt tal ligger nära 0,61, och vad blir produkten?
 
 ## 7.179
 ? Hur många är 10 % av 3 000?
 
 ## 7.181
-? Hur många produkter är det i 300 lådor?
+? Vilket hundratal ligger nära 296? Hur många produkter blir det då?
 
 ## 7.182
 ? Vad är 150 delar i timmen under 8 timmar? Hur många gånger större är kollegans svar?
 
 ## 7.183
-? Hur många är 1 % av 5 000? Hur många är 2 %?
+? Vilket tusental ligger nära 4 980? Hur många är 1 % av det?
 
 ## 7.431
 ? Hur stor är arean om måtten är 4 m och 5 m?
@@ -4626,7 +4626,7 @@
 ? Hur långt är det runt rummet? Hur stor yta ska målas när du har räknat bort dörrar och fönster?
 
 ## 7.786
-? Vad kostar 40 uttag för 80 kr styck? Vad kostar 6 rullar för 400 kr styck?
+? Vilka runda tal ligger nära priserna och antalet uttag? Vad kostar varje del av beställningen då?
 
 ## 7.787
 ? Hur stor är väggarnas area? Hur många liter behövs när den ska målas två gånger?
@@ -5128,7 +5128,7 @@
 ? Vad är sannolikheten att de två första blir friska men inte den tredje? Hur många ordningar finns det?
 
 ## 5.662
-? Vad är sannolikheten att missa alla skott? Hur många skott krävs för att den ska bli mindre än 0,1?
+? Vad är sannolikheten att missa alla skott? Hur liten måste den bli?
 
 ## 5.664
 ? Hur kan A vinna på två matcher? Hur kan A vinna på tre?
@@ -5229,7 +5229,7 @@
 ? Hur stor del av 900 är 765?
 
 ## 6.116
-? Vilken förändringsfaktor har kommunen? Vad blir befolkningen efter 6 och 7 år?
+? Vilken förändringsfaktor har kommunen? Vad blir befolkningen efter några hela år, och när passeras 35 000?
 
 ## 6.117
 ? Hur många gånger tränar Sara på 52 veckor?
@@ -5313,7 +5313,7 @@
 
 ## 5.144
 ? Vad är sannolikheten att ett försök misslyckas? Vilken exponent får den i varje del?
-?a Vad är \(0{,}65^5\)? Vad betyder det talet här?
+?a Vad är sannolikheten att ett försök misslyckas? Hur stor är sannolikheten att alla fem gör det?
 
 ## 5.145
 ? Hur mycket är kvar till 1 när du har räknat bort 0,96?
@@ -5333,7 +5333,7 @@
 ? Vad är sannolikheten att ett kast inte ger en sexa? Vad blir den för fem kast?
 
 ## 5.162
-? Vad är sannolikheten att alla \(n\) kontroller missar? När blir den högst 0,01?
+? Vad är sannolikheten att alla \(n\) kontroller missar? Hur liten måste den vara för att kravet ska uppfyllas?
 
 ## 5.254
 ? Vad är sannolikheten att missa tre gånger i rad?
@@ -5348,7 +5348,7 @@
 ? Vad är sannolikheten för två missar? Vad skulle Noahs metod ge för fyra försök?
 
 ## 5.258
-? Vad är \(0{,}95^5\)? Vad är kvar till 1, och är det mer eller mindre än 25 %?
+? Vad är sannolikheten för fem missar i rad? Vad är kvar till 1, och är det mer eller mindre än 25 %?
 
 ## 5.259
 ? Vad är sannolikheten för tre missar? Vilket tal upphöjt till 3 ger den?
@@ -5405,7 +5405,7 @@
 
 ## 5.56
 ? Hur många kulor finns det vid det andra draget, med och utan återläggning?
-?a Vad är sannolikheten för röd och sedan blå, när 8 kulor är kvar? Vilken ordning är kvar?
+?a Vad är sannolikheten för röd och sedan blå? Hur många kulor finns kvar vid den andra dragningen, och vilken ordning återstår?
 ?b Vad är \(\frac59\cdot\frac49\)? Hur många ordningar ger olika färg?
 ?c Hur många åttioförstadelar är \(\frac59\)?
 
@@ -5698,7 +5698,7 @@
 ?a Vad är \(3^2+4^2\)? Vad är roten ur det?
 
 ## 4.111
-? Vad måste \(x^2\) vara om \(x^2+16=41\)? Vad blir den nya vektorn för varje \(x\)?
+? Vilken ekvation ger \(|\vec v|=\sqrt{41}\)? Vad blir den nya vektorn för varje möjligt \(x\)?
 
 ## 4.133
 ? Vad är \(1{,}2^2+0{,}5^2\)? Vad är roten ur det?
@@ -5837,7 +5837,7 @@
 ? Vad blir \(3\vec u\) och \(2\vec v\) var för sig? Vad händer med tecknen när du subtraherar?
 ?a Vad är \(-2+2\)? Vad är \(1+(-3)\)?
 ?b Vad blir \(-2\) och 1 när de multipliceras med 3?
-?c Vad är \(-6-4\)? Vad är \(3-(-6)\)?
+?c Vad blir \(3\vec u\) och \(2\vec v\) var för sig? Vilka tecken får du när du subtraherar?
 
 ## 4.129
 ? Var är roboten efter tre förflyttningar? Hur kommer den tillbaka därifrån?
@@ -6327,7 +6327,7 @@
 ## 4.58
 ?a Vad är 5 % i decimalform? Vilken vinkel har det tangensvärdet?
 ?b Vad är \(\tan47^\circ\)? Hur många procent är det?
-?c Vilken vinkel har tangensvärdet 0,12?
+?c Vilket tangensvärde motsvarar 12 % lutning? Vilken vinkel har det värdet?
 
 ## 4.59
 ? Känner du till vinkeln eller tangensvärdet? Vilken knapp går från det ena till det andra?
@@ -6518,7 +6518,7 @@
 
 ## 4.67
 ?a Vad är 1 delat med 2,5? Vilken vinkel har det tangensvärdet?
-?b Vilken vinkel har tangensvärdet 0,8? Är det dubbelt så mycket som den gamla?
+?b Vilket tangensvärde hör till lutningen 1:1,25? Är den nya vinkeln dubbelt så stor som den gamla?
 
 ## 4.68
 ? Vad blir bergets höjd, uttryckt i avståndet, från var och en av punkterna?
@@ -7316,7 +7316,7 @@
 
 ## 3.40
 ? Hur mycket blir 1 kr efter ett år? Hur många gånger ska den faktorn användas?
-?c Vad är \(1{,}024^5\)? Hur mycket fanns det från början?
+?c Vad blir förändringsfaktorn efter 5 år? Hur mycket fanns det från början?
 
 ## 3.81
 ? Hur mycket är 1 % av 5 000 kr? Hur mycket är 4 %?
@@ -7339,7 +7339,7 @@
 ?c Vad blir \(8200\cdot1{,}028^3\)? Vad ska du dra bort?
 
 ## 3.111
-? Vad är \(1{,}035^8\)? Är det mer eller mindre än faktorn för alternativ B?
+? Vilken är den totala förändringsfaktorn för alternativ A? Är den större eller mindre än för alternativ B?
 
 ## 3.112
 ? Hur mycket är 4 % av 900 000 kr? Hur stor del av det betalas på en månad?
@@ -7370,13 +7370,13 @@
 ? Hur många gånger större är konto B från början? Ändras det när båda multipliceras med samma tal?
 
 ## 3.674
-? Vad är \(1{,}05^{10}\)? Stämmer svaret med grafen vid 10 år?
+? Vilken förändringsfaktor hör till 5 % ränta? Hur många gånger används den på 10 år?
 
 ## 3.677
 ? Hur mycket ränta ger varje konto på 10 000 kr? Vad är kvar när avgiften är dragen?
 
 ## 3.678
-? Hur många gånger större än 25 000 är 32 000? Vilken potens av 1,04 är större än det?
+? Hur många gånger så stort är 32 000 som 25 000? Vilken potens av förändringsfaktorn är större än det?
 
 ## 7.35
 ? Hur många milligram är en dos? Hur många sådana ryms i dygnsgränsen?
@@ -7454,7 +7454,7 @@
 
 ## 6.14
 ? Vad ska värdet multipliceras med varje år? Hur många gånger görs det?
-?c Vad är \(1{,}07^4\)?
+?c Vad blir förändringsfaktorn efter fyra år? Vad ska den multipliceras med?
 
 ## 6.33
 ? Vad är mängden efter 1, 2 och 3 varv? När är den för första gången under gränsen?
@@ -7948,7 +7948,7 @@
 ? Hur stor är väggen? Hur många rullar räcker till den med spillet?
 
 ## 7.757
-? Vad ska 0,45 multipliceras med för att det ska bli 9 kg?
+? Hur stor del av den hela fiskens vikt är 9 kg? Ska 9 multipliceras eller divideras med den delen?
 
 ## 7.758
 ? Hur många kvadratmeter blir 18 m² med 10 % till? Vad kostar en kvadratmeter?
@@ -8254,7 +8254,7 @@
 
 ## 2.188
 ? Hur stor del av läkemedlet är kvar efter en timme? Vad är kvar efter 4 och 5 timmar?
-?c Vad är kvar efter 4 timmar? Vad är kvar efter 5?
+?c Hur stor del finns kvar efter varje timme? Hur många gånger ska du multiplicera innan det är mindre än 20 mg?
 
 ## 2.189
 ?b Hur högt upp är kurvan när \(x=3\)?
@@ -8293,7 +8293,7 @@
 ? Vad ska 500 multipliceras med för att bli 550?
 
 ## 2.374
-? Vad blir 200 efter två ökningar med 22 %? Vilket tal gånger sig självt är 1,44?
+? Vad blir 200 efter två ökningar med 22 %? Vilken faktor använd två gånger ger 44 % ökning?
 
 ## 2.375
 ? Vad blir 640 efter en timme? Vad blir det efter två?
@@ -8317,7 +8317,7 @@
 ? Hur mycket är kvar av 100 efter ett steg? Hur mycket är kvar efter två?
 
 ## 2.420
-?b Vilket tal upphöjt till 3 är 0,64? Hur mycket mindre än 1 är det?
+?b Vad blir förändringsfaktorn \(b\)? Hur mycket mindre än 1 är den?
 
 ## 2.449
 ? Hur mycket större än 1 är 1,035?
@@ -8338,7 +8338,7 @@
 ? Hur många bakterier har varje kultur efter 3, 6 och 9 timmar?
 
 ## 2.43
-?b Hur mycket har företag A ökat på 4 år? Vad är \(1{,}085^4\)?
+?b Hur mycket har företag A ökat på 4 år? Vilken förändringsfaktor har företag B, och hur många gånger används den?
 
 ## 2.200
 ? Vilka värden har \(x^3\) och \(2^x\) för de första heltalen? När byter de plats?
@@ -8380,7 +8380,7 @@
 ? I vilken modell multipliceras värdet med samma tal varje år?
 
 ## 2.540
-? Hur mycket ökar plan A på 10 år? Vad är \(1{,}05^{10}\)?
+? Hur många nya följare får kanal A på 10 månader? Vilken förändringsfaktor har kanal B?
 
 ## 2.541
 ? Vad är \(60\cdot4\)? Vad är \(1{,}07^4\)?
