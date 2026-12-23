@@ -120,7 +120,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
-    "ledtrad": "<p>I vilken kvadrant ligger varje vinkel? Vilken vinkel i första kvadranten har samma värde, bortsett från tecknet?</p>",
+    "ledtrad": "<p>I vilken kvadrant ligger vinkeln? Vilken vinkel i första kvadranten har samma värde, bortsett från tecknet?</p>",
     "spelIntro": "<p>Bestäm exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -249,7 +249,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
-    "ledtrad": "<p>Hur långt från \\(x\\)-axeln ligger varje vinkel? Vilket tecken får värdet i den kvadranten?</p>",
+    "ledtrad": "<p>Hur stor är vinkeln till närmaste del av \\(x\\)-axeln? Vilket tecken får värdet i den kvadranten?</p>",
     "spelIntro": "<p>Bestäm exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -347,7 +347,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
-    "ledtrad": "<p>I vilken kvadrant ligger varje vinkel? Vilken vinkel i första kvadranten har samma värde, bortsett från tecknet?</p>",
+    "ledtrad": "<p>I vilken kvadrant ligger vinkeln? Vilken vinkel i första kvadranten har samma värde, bortsett från tecknet?</p>",
     "spelIntro": "<p>Bestäm exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -843,7 +843,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_formler__symmetrier_och_periodicitet_i_enhetscirkeln",
-    "ledtrad": "<p>Vilken vinkel i första kvadranten är en spegelbild av varje vinkel? Vilket tecken får värdet?</p>",
+    "ledtrad": "<p>Vilken vinkel i första kvadranten är en spegelbild av vinkeln? Vilket tecken får värdet?</p>",
     "spelIntro": "<p>Använd symmetrier i enhetscirkeln och bestäm exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -1089,7 +1089,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
-    "ledtrad": "<p>Vilka av vinklarna har \\(45^\\circ\\) till närmaste del av \\(x\\)-axeln, och vilka har \\(60^\\circ\\)? Vilket tecken får värdet?</p>",
+    "ledtrad": "<p>Är det \\(45^\\circ\\) eller \\(60^\\circ\\) till närmaste del av \\(x\\)-axeln? Vilket tecken får värdet?</p>",
     "spelIntro": "<p>Bestäm exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -1927,7 +1927,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__koordinater_och_tecken_i_enhetscirkeln",
-    "ledtrad": "<p>Vilken av funktionerna ger \\(x\\)-koordinaten? Vilka tecken har koordinaterna i varje kvadrant?</p>",
+    "ledtrad": "<p>Ger sinus eller cosinus \\(x\\)-koordinaten? Vilka tecken har koordinaterna i den kvadranten?</p>",
     "spelIntro": "<p>Bestäm koordinaterna för punkten på enhetscirkeln som motsvarar vinkeln</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -2457,7 +2457,7 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Avgör utan räknare om uttrycken är positiva eller negativa.</p><p>a) \\(\\sin(210^\\circ)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos(225^\\circ)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\tan(120^\\circ)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\cos(330^\\circ)\\)</p>",
+    "t": "<p>Avgör utan räknare om uttrycket är positivt eller negativt.</p><p>a) \\(\\sin(210^\\circ)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos(225^\\circ)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\tan(120^\\circ)\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\cos(330^\\circ)\\)</p>",
     "kgInstruktion": "Svara med + eller −.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(210^\\circ\\) ligger i tredje kvadranten (mellan \\(180^\\circ\\) och \\(270^\\circ\\))</p><p>Punkten ligger under \\(x\\)-axeln.</p></li><li><p class=\"facit-rubrik\">Sinus är \\(y\\)-koordinaten: \\(\\sin v=y\\)</p><p>Under \\(x\\)-axeln är \\(y\\) negativ, så \\(\\sin210^\\circ\\lt 0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(225^\\circ\\) ligger i tredje kvadranten</p><p>Punkten ligger till vänster om \\(y\\)-axeln.</p></li><li><p class=\"facit-rubrik\">Cosinus är \\(x\\)-koordinaten: \\(\\cos v=x\\)</p><p>Till vänster om \\(y\\)-axeln är \\(x\\) negativ, så \\(\\cos225^\\circ\\lt 0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(120^\\circ\\) ligger i andra kvadranten</p><p>Där är sinus positiv och cosinus negativ.</p></li><li><p class=\"facit-rubrik\">Tangens är kvoten: \\(\\tan v=\\dfrac{\\sin v}{\\cos v}\\)</p><p>Positivt delat med negativt ger negativt, så \\(\\tan120^\\circ\\lt 0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(330^\\circ\\) ligger i fjärde kvadranten</p><p>Punkten ligger till höger om \\(y\\)-axeln.</p></li><li><p class=\"facit-rubrik\">Cosinus är \\(x\\)-koordinaten: \\(\\cos v=x\\)</p><p>Till höger om \\(y\\)-axeln är \\(x\\) positiv, så \\(\\cos330^\\circ\\gt 0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> +</p></div></div></div></div>",
     "familj": "Koordinater och tecken i enhetscirkeln",
@@ -2542,7 +2542,7 @@ window.BANKMATO2 = [
     ],
     "familjNyckel": "enhetscirkeln_trianglar__koordinater_och_tecken_i_enhetscirkeln",
     "ledtrad": "<p>I vilken kvadrant ligger vinkeln? Vilka tecken har \\(x\\)- och \\(y\\)-koordinaten där?</p>",
-    "spelIntro": "<p>Avgör utan räknare om uttrycken är positiva eller negativa.</p>",
+    "spelIntro": "<p>Avgör utan räknare om uttrycket är positivt eller negativt.</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -2639,7 +2639,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
-    "ledtrad": "<p>I vilken kvadrant ligger varje vinkel? Vilken vinkel i första kvadranten har samma värde, bortsett från tecknet?</p>",
+    "ledtrad": "<p>I vilken kvadrant ligger vinkeln? Vilken vinkel i första kvadranten har samma värde, bortsett från tecknet?</p>",
     "spelIntro": "<p>Bestäm exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -2840,7 +2840,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "enhetscirkeln_trianglar__exakta_trigonometriska_varden_i_enhetscirkeln",
-    "ledtrad": "<p>Hur långt från \\(x\\)-axeln ligger varje vinkel? Vilket tecken får värdet i den kvadranten?</p>",
+    "ledtrad": "<p>Hur stor är vinkeln till närmaste del av \\(x\\)-axeln? Vilket tecken får värdet i den kvadranten?</p>",
     "spelIntro": "<p>Bestäm exakt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -5045,7 +5045,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "additionsformler__anvanda_additionsformler_for_sinus_och_cosinus",
-    "ledtrad": "<p>Vilken additionsformel hör till uttrycket? Vilket tecken får den andra termen när funktionen är cosinus?</p>",
+    "ledtrad": "<p>Vilken additionsformel hör till uttrycket? Vilket tecken får den andra termen?</p>",
     "spelIntro": "<p>Utveckla.</p><p><small>I svarsrutan kan du skriva \\(\\sqrt{3}\\) som <strong>sqrt(3)</strong>. Skriv trigonometriska funktioner som <strong>sin(x)</strong> och <strong>cos(x)</strong>.</small></p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -9788,7 +9788,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "trig_grundekvationer__grundlaggande_trigonometriska_ekvationer",
-    "ledtrad": "<p>Vilka kvadranter är möjliga med det tecknet? Vilken vinkel ligger i var och en av dem?</p>",
+    "ledtrad": "<p>I vilka kvadranter har funktionen det tecknet? Vilken vinkel ligger i var och en av dem?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Lös i intervallet \\(0^\\circ\\le x&lt;360^\\circ\\).</p>",
     "spelDelar": [
@@ -17586,7 +17586,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "kurvor_radianer__bestam_trigonometrisk_funktion_fran_graf_och_egenskaper",
-    "ledtrad": "<p>Vilka av talen läser du direkt ur villkoren? Hur många svängningar ska rymmas på \\(2\\pi\\)?</p>",
+    "ledtrad": "<p>Vilka tal läser du direkt ur villkoren? Hur många svängningar ska rymmas på \\(2\\pi\\)?</p>",
     "spelIntro": "<p>Skriv en möjlig funktion av formen \\(y=A\\sin(kx)+B\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -18802,7 +18802,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckel": "kurvor_radianer__amplitud_period_och_medellinje_for_trigonometriska_funktioner",
-    "ledtrad": "<p>Vilket tal i varje formel ändrar höjden på svängningen, vilket ändrar längden och vilket flyttar grafen i höjdled?</p>",
+    "ledtrad": "<p>Vilket tal i formeln ändrar höjden på svängningen, vilket ändrar längden och vilket flyttar grafen i höjdled?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Ange funktionens amplitud, period och medellinje.</p>",
     "spelDelar": [
@@ -29987,7 +29987,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "kvotregeln__derivering_med_kvotregeln",
-    "ledtrad": "<p>Vad är \\(u\\), \\(u'\\), \\(v\\) och \\(v'\\) i varje uttryck?</p>",
+    "ledtrad": "<p>Vad är \\(u\\), \\(u'\\), \\(v\\) och \\(v'\\)?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Derivera.</p>",
     "spelDelar": [
@@ -30605,7 +30605,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "kvotregeln__derivering_med_kvotregeln",
-    "ledtrad": "<p>Vad är \\(u\\), \\(u'\\), \\(v\\) och \\(v'\\) i varje uttryck?</p>",
+    "ledtrad": "<p>Vad är \\(u\\), \\(u'\\), \\(v\\) och \\(v'\\)?</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -30837,7 +30837,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "kvotregeln__derivering_med_kvotregeln",
-    "ledtrad": "<p>Vilka är täljaren och nämnaren i varje funktion? Vilken faktor kan brytas ut och förkortas efter deriveringen?</p>",
+    "ledtrad": "<p>Vad är täljaren och nämnaren? Vilken faktor kan brytas ut och förkortas efter deriveringen?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Derivera och förenkla så långt som möjligt.</p>",
     "spelDelar": [
@@ -31404,7 +31404,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "produktregeln__derivering_med_produktregeln",
-    "ledtrad": "<p>Vilka är de två faktorerna i varje funktion? Derivera dem var för sig.</p>",
+    "ledtrad": "<p>Vilka är de två faktorerna? Vad är derivatan av var och en?</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
@@ -33810,7 +33810,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "derivata_sammansatta__derivering_med_kedjeregeln",
-    "ledtrad": "<p>Vad är exponentens derivata i varje uttryck? Var hamnar den?</p>",
+    "ledtrad": "<p>Vad är exponentens derivata? Var hamnar den?</p>",
     "spelIntro": "<p>Derivera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
@@ -79761,7 +79761,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Vilka värden har cosinus och sinus för varje vinkel? Vad ska de multipliceras med?</p>",
+    "ledtrad": "<p>Vilka värden har cosinus och sinus för vinkeln? Vad ska de multipliceras med?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Skriv på formen \\(a+bi\\).</p>",
     "spelDelar": [
@@ -81803,7 +81803,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>På vilken axel ligger varje tal? Åt vilket håll pekar det från origo?</p>",
+    "ledtrad": "<p>På vilken axel ligger talet? Åt vilket håll pekar det från origo?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Skriv i polär form.</p>",
     "spelDelar": [
@@ -81900,7 +81900,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Åt vilket håll pekar varje vinkel? Vilka värden har cosinus och sinus där?</p>",
+    "ledtrad": "<p>Åt vilket håll pekar vinkeln? Vilka värden har cosinus och sinus där?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Skriv på formen \\(a+bi\\).</p>",
     "spelDelar": [
@@ -82390,7 +82390,7 @@ window.BANKMATO2 = [
       true
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Vilket belopp och vilket argument har varje tal? Var hamnar de i den exponentiella formen?</p>",
+    "ledtrad": "<p>Vilket belopp och vilket argument har talet? Var hamnar de i den exponentiella formen?</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Skriv i exponentiell form.</p>",
     "spelDelar": [
@@ -83708,7 +83708,7 @@ window.BANKMATO2 = [
       }
     ],
     "familjNyckel": "polar_form__vaxla_mellan_former_for_komplexa_tal",
-    "ledtrad": "<p>Åt vilket håll pekar varje vinkel? Vilken av delarna blir noll?</p>",
+    "ledtrad": "<p>Åt vilket håll pekar vinkeln? Vilken av delarna blir noll?</p>",
     "spelIntro": "<p>Skriv i rektangulär form.</p>",
     "traningsniva": 1,
     "arbetsinsats": 3,
@@ -103405,7 +103405,7 @@ window.BANKMATO2 = [
     {
       "txt": "A",
       "ratt": true,
-      "kommentar": "Argumentet 120°."
+      "kommentar": "Argumentet multipliceras med 3: \\(3\\cdot40^\\circ=120^\\circ\\)."
     },
     {
       "txt": "B",
@@ -103456,7 +103456,7 @@ window.BANKMATO2 = [
     {
       "txt": "\\(\\cos2v=\\cos^2v-\\sin^2v\\)",
       "ratt": true,
-      "kommentar": "Realdelarna i båda uttrycken."
+      "kommentar": "\\((\\cos v+i\\sin v)^2\\) har realdelen \\(\\cos^2v-\\sin^2v\\), eftersom \\(i^2=-1\\)."
     },
     {
       "txt": "\\(\\cos2v=2\\cos v\\)",

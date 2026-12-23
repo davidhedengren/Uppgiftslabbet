@@ -62543,7 +62543,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "heltal",
-    "ledtrad": "<p>Vad ger modellerna för 4, 5, 6 och 7 timmar?</p>",
+    "ledtrad": "<p>Vad ger modellerna för 2, 3, 4 och 5 timmar?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -68131,7 +68131,7 @@ window.BANKMA1 = [
       {
         "txt": "Grafens lutning",
         "ratt": false,
-        "kommentar": "Lutningen är något annat."
+        "kommentar": "Lutningen visar hur snabbt funktionen ändras, inte vilka värden den kan anta."
       },
       {
         "txt": "Skärningspunkten med \\(y\\)-axeln",
@@ -81322,7 +81322,7 @@ window.BANKMA1 = [
       {
         "txt": "A har cirka 64,7 % av svinnet kvar och B 65 %, så B har något mer svinn kvar.",
         "ratt": true,
-        "kommentar": "A har cirka 64,7 % kvar och B har 65 % kvar."
+        "kommentar": "Kommun A har \\(0{,}93^6\\approx0{,}647\\) kvar och kommun B \\(1-0{,}35=0{,}65\\)."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -85578,7 +85578,7 @@ window.BANKMA1 = [
       {
         "txt": "Banken ger en bonus år 2",
         "ratt": false,
-        "kommentar": "Det handlar inte om någon bonus."
+        "kommentar": "Den extra räntan är 5 % av räntan från år 1. Banken lägger inte till något annat."
       },
       {
         "txt": "Du får inte mer ränta år 2",
@@ -88270,7 +88270,7 @@ window.BANKMA1 = [
       {
         "txt": "\\(\\dfrac{1}{\\tan(0{,}75)}\\)",
         "ratt": false,
-        "kommentar": "Det ger inte vinkeln."
+        "kommentar": "Här används 0,75 som en vinkel, men 0,75 är värdet på \\(\\tan v\\)."
       },
       {
         "txt": "\\(\\cos^{-1}(0{,}75)\\)",
@@ -118599,7 +118599,7 @@ window.BANKMA1 = [
       {
         "txt": "Risken fördubblades, men den är fortfarande mycket liten",
         "ratt": true,
-        "kommentar": "Den relativa risken fördubblades, men den absoluta risken är liten."
+        "kommentar": "Från 1 till 2 av 100 000 är en fördubbling. Ändå är det 99 998 av 100 000 som inte drabbas."
       },
       {
         "txt": "Nu drabbas hälften av alla",
@@ -158867,7 +158867,7 @@ window.BANKMA1 = [
     {
       "txt": "\\(0{,}98\\cdot45\\) &lt; \\(45\\) &lt; \\(\\frac{45}{0{,}98}\\). Faktorn är mindre än 1. Multiplikation gör talet mindre och division gör det större.",
       "ratt": true,
-      "kommentar": "Faktorn är mindre än 1. Multiplikation gör talet mindre och division gör det större."
+      "kommentar": "98 % av 45 är mindre än 45. Talet 0,98 ryms lite fler än 45 gånger i 45, eftersom 1 ryms precis 45 gånger."
     },
     {
       "txt": "\\(0{,}98\\cdot45\\) &lt; \\(45\\) &lt; \\(\\frac{45}{0{,}98}\\). Multiplikation gör alltid talet större och division gör alltid talet mindre.",
@@ -158919,7 +158919,7 @@ window.BANKMA1 = [
     {
       "txt": "\\(\\frac{60}{1{,}02}\\) &lt; \\(60\\) &lt; \\(1{,}02\\cdot60\\). Faktorn är större än 1. Division gör talet mindre och multiplikation gör det större.",
       "ratt": true,
-      "kommentar": "Faktorn är större än 1. Division gör talet mindre och multiplikation gör det större."
+      "kommentar": "102 % av 60 är mer än 60. Talet 1,02 ryms lite färre än 60 gånger i 60, eftersom 1 ryms precis 60 gånger."
     },
     {
       "txt": "\\(\\frac{60}{1{,}02}\\) &lt; \\(60\\) &lt; \\(1{,}02\\cdot60\\). Multiplikation gör alltid talet större och division gör alltid talet mindre.",
@@ -158971,7 +158971,7 @@ window.BANKMA1 = [
     {
       "txt": "\\(0{,}75\\cdot80\\) &lt; \\(80\\) &lt; \\(\\frac{80}{0{,}75}\\). Faktorn är mindre än 1. Multiplikation gör talet mindre och division gör det större.",
       "ratt": true,
-      "kommentar": "Faktorn är mindre än 1. Multiplikation gör talet mindre och division gör det större."
+      "kommentar": "Tre fjärdedelar av 80 är 60. Talet 0,75 ryms fler än 80 gånger i 80, eftersom 1 ryms precis 80 gånger."
     },
     {
       "txt": "\\(0{,}75\\cdot80\\) &lt; \\(80\\) &lt; \\(\\frac{80}{0{,}75}\\). Multiplikation gör alltid talet större och division gör alltid talet mindre.",
@@ -168218,7 +168218,7 @@ window.BANKMA1 = [
       {
         "txt": "6 gånger",
         "ratt": false,
-        "kommentar": "Räkna kuberna i figuren."
+        "kommentar": "De tre fördubblingarna ska multipliceras, \\(2\\cdot2\\cdot2\\), inte adderas."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -169453,7 +169453,7 @@ window.BANKMA1 = [
       {
         "txt": "\\(4n+4\\)",
         "ratt": false,
-        "kommentar": "Det blir för många."
+        "kommentar": "Hörnen har räknats två gånger i \\(4n\\). Då ska fyra prickar dras bort, inte läggas till."
       }
     ],
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
@@ -182687,7 +182687,7 @@ window.BANKMA1 = [
       {
         "txt": "Skillnaden kan bero på mätmetoden. Båda klasserna måste mäta på samma sätt innan man kan jämföra.",
         "ratt": true,
-        "kommentar": "Skillnaden kan bero på mätmetoden i stället för på eleverna."
+        "kommentar": "Ett slag för mycket under 15 sekunder blir fyra slag för mycket per minut. Därför kan metoden ensam ge en skillnad på flera slag per minut."
       },
       {
         "txt": "Mätmetoden spelar ingen roll, eftersom båda metoderna ger slag per minut.",
@@ -206128,7 +206128,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Förenkla följande uttryck så långt som möjligt.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\((x-4)^2-16\\)</div><div>b) \\((2a)^2-(a+1)(a-1)\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\) med \\(a=x\\), \\(b=4\\)</p><div class=\"facit-matte\">\\[x^2-8x+16-16\\]</div></li><li><p class=\"facit-rubrik\">\\(16-16=0\\)</p><div class=\"facit-matte\">\\[x^2-8x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-8x\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\((2a)^2=4a^2\\) och Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[4a^2-(a^2-1)\\]</div></li><li><p class=\"facit-rubrik\">Minus framför parentesen byter båda tecknen</p><div class=\"facit-matte\">\\[4a^2-a^2+1=3a^2+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3a^2+1\\)</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\) med \\(a=x\\), \\(b=4\\)</p><div class=\"facit-matte\">\\[x^2-8x+16-16\\]</div></li><li><p class=\"facit-rubrik\">\\(16-16=0\\)</p><div class=\"facit-matte\">\\[x^2-8x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-8x\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\((2a)^2=4a^2\\) och konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[4a^2-(a^2-1)\\]</div></li><li><p class=\"facit-rubrik\">Minus framför parentesen byter båda tecknen</p><div class=\"facit-matte\">\\[4a^2-a^2+1=3a^2+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3a^2+1\\)</p></div></div></div></div>",
     "familj": "Uttryck och identiteter med parenteser",
     "geogebra": false,
     "miniräknare": false,
@@ -206167,7 +206167,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Förenkla följande uttryck så långt som möjligt.</p><p>\\((2a)^2-(a+1)(a-1)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\((2a)^2=4a^2\\) och Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[4a^2-(a^2-1)\\]</div></li><li><p class=\"facit-rubrik\">Minus framför parentesen byter båda tecknen</p><div class=\"facit-matte\">\\[4a^2-a^2+1=3a^2+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3a^2+1\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\((2a)^2=4a^2\\) och konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[4a^2-(a^2-1)\\]</div></li><li><p class=\"facit-rubrik\">Minus framför parentesen byter båda tecknen</p><div class=\"facit-matte\">\\[4a^2-a^2+1=3a^2+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3a^2+1\\)</p></div>",
         "ledtrad": "<p>Vad är \\((2a)^2\\)? Vad händer med tecknen när du drar bort \\(a^2-1\\)?</p>",
         "niva": "C",
         "poang": "0/1/0",

@@ -45142,7 +45142,7 @@ window.BANKMATF1 = [
     "niva": "C",
     "typ": "SGD och MGM för uttryck",
     "poang": "1/2/0",
-    "t": "<p>Bestäm SGD och MGM för uttrycken. Variablerna är positiva heltal.</p><ol type=\"a\"><li>MGM\\((12x, 18x)\\)</li><li>MGM\\((4a^2, 6ab)\\)</li><li>SGD\\((4a^2, 6ab)\\)</li></ol>",
+    "t": "<p>Bestäm den minsta gemensamma multipeln (MGM) eller den största gemensamma delaren (SGD). Variablerna är positiva heltal.</p><ol type=\"a\"><li>MGM\\((12x, 18x)\\)</li><li>MGM\\((4a^2, 6ab)\\)</li><li>SGD\\((4a^2, 6ab)\\)</li></ol>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera uttrycken</p><div class=\"facit-matte\">\\[12x=2^2\\cdot3\\cdot x\\]</div><div class=\"facit-matte\">\\[18x=2\\cdot3^2\\cdot x\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla faktorer med största exponenten</p><div class=\"facit-matte\">\\[2^2\\cdot3^2\\cdot x=36x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36x\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera uttrycken</p><div class=\"facit-matte\">\\[4a^2=2^2\\cdot a^2\\]</div><div class=\"facit-matte\">\\[6ab=2\\cdot3\\cdot a\\cdot b\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla faktorer med största exponenten</p><div class=\"facit-matte\">\\[2^2\\cdot3\\cdot a^2\\cdot b=12a^2b\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12a^2b\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera uttrycken</p><div class=\"facit-matte\">\\[4a^2=2^2\\cdot a^2\\]</div><div class=\"facit-matte\">\\[6ab=2\\cdot3\\cdot a\\cdot b\\]</div></li><li><p class=\"facit-rubrik\">SGD: gemensamma faktorer med minsta exponenten</p><div class=\"facit-matte\">\\[2\\cdot a=2a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2a\\).</p></div></div></div>",
     "id": "2.651",
     "miniräknare": false,
@@ -45176,12 +45176,12 @@ window.BANKMATF1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Bestäm SGD och MGM för uttrycken. Variablerna är positiva heltal.</p>",
+    "spelIntro": "<p>Bestäm den minsta gemensamma multipeln (MGM) eller den största gemensamma delaren (SGD). Variablerna är positiva heltal.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "MGM\\((12x, 18x)\\)",
-        "t": "<p>Bestäm SGD och MGM för uttrycken. Variablerna är positiva heltal.</p><p>MGM\\((12x, 18x)\\)</p>",
+        "t": "<p>Bestäm den minsta gemensamma multipeln (MGM) eller den största gemensamma delaren (SGD). Variablerna är positiva heltal.</p><p>MGM\\((12x, 18x)\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera uttrycken</p><div class=\"facit-matte\">\\[12x=2^2\\cdot3\\cdot x\\]</div><div class=\"facit-matte\">\\[18x=2\\cdot3^2\\cdot x\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla faktorer med största exponenten</p><div class=\"facit-matte\">\\[2^2\\cdot3^2\\cdot x=36x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36x\\).</p></div>",
         "ledtrad": "<p>Vilken är den minsta gemensamma multipeln av 12 och 18? Hur många faktorer \\(x\\) behövs?</p>",
         "niva": "E",
@@ -45191,7 +45191,7 @@ window.BANKMATF1 = [
       {
         "etikett": "b",
         "fraga": "MGM\\((4a^2, 6ab)\\)",
-        "t": "<p>Bestäm SGD och MGM för uttrycken. Variablerna är positiva heltal.</p><p>MGM\\((4a^2, 6ab)\\)</p>",
+        "t": "<p>Bestäm den minsta gemensamma multipeln (MGM) eller den största gemensamma delaren (SGD). Variablerna är positiva heltal.</p><p>MGM\\((4a^2, 6ab)\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera uttrycken</p><div class=\"facit-matte\">\\[4a^2=2^2\\cdot a^2\\]</div><div class=\"facit-matte\">\\[6ab=2\\cdot3\\cdot a\\cdot b\\]</div></li><li><p class=\"facit-rubrik\">MGM: alla faktorer med största exponenten</p><div class=\"facit-matte\">\\[2^2\\cdot3\\cdot a^2\\cdot b=12a^2b\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12a^2b\\).</p></div>",
         "ledtrad": "<p>Vilken är den högsta exponenten för varje faktor?</p>",
         "niva": "C",
@@ -45201,7 +45201,7 @@ window.BANKMATF1 = [
       {
         "etikett": "c",
         "fraga": "SGD\\((4a^2, 6ab)\\)",
-        "t": "<p>Bestäm SGD och MGM för uttrycken. Variablerna är positiva heltal.</p><p>SGD\\((4a^2, 6ab)\\)</p>",
+        "t": "<p>Bestäm den minsta gemensamma multipeln (MGM) eller den största gemensamma delaren (SGD). Variablerna är positiva heltal.</p><p>SGD\\((4a^2, 6ab)\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera uttrycken</p><div class=\"facit-matte\">\\[4a^2=2^2\\cdot a^2\\]</div><div class=\"facit-matte\">\\[6ab=2\\cdot3\\cdot a\\cdot b\\]</div></li><li><p class=\"facit-rubrik\">SGD: gemensamma faktorer med minsta exponenten</p><div class=\"facit-matte\">\\[2\\cdot a=2a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2a\\).</p></div>",
         "ledtrad": "<p>Vilka faktorer finns säkert i båda uttrycken?</p>",
         "niva": "C",
@@ -57193,7 +57193,7 @@ window.BANKMATF1 = [
     {
       "txt": "\\(y'=ky\\)",
       "ratt": false,
-      "kommentar": "Obegränsad exponentiell tillväxt."
+      "kommentar": "Det ger exponentiell tillväxt utan någon övre gräns."
     },
     {
       "txt": "\\(y'=k(K-y)\\)",
@@ -57208,7 +57208,7 @@ window.BANKMATF1 = [
     {
       "txt": "\\(y'=ky+K\\)",
       "ratt": false,
-      "kommentar": "Ger obegränsad tillväxt."
+      "kommentar": "Här växer \\(y\\) allt snabbare. Ingen term bromsar tillväxten nära \\(K\\)."
     }
   ]
 },

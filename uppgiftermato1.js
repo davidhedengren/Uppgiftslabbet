@@ -123911,7 +123911,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Skriv polynomen i faktorform.</p><p>a) \\(10x^2+15x\\)</p><p>b) \\(9x^2-4\\)</p><p>c) \\(3x^3-12x\\)</p>",
+    "t": "<p>Skriv polynomet i faktorform.</p><p>a) \\(10x^2+15x\\)</p><p>b) \\(9x^2-4\\)</p><p>c) \\(3x^3-12x\\)</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn är \\(5x\\)</p><p>Både koefficienterna och \\(x\\)-potenserna delas av \\(5x\\).</p></li><li><p class=\"facit-rubrik\">Bryt ut \\(5x\\): dela varje term med \\(5x\\)</p><div class=\"facit-matte\">\\[10x^2+15x=5x(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in igen</p><div class=\"facit-matte\">\\[5x(2x+3)=10x^2+15x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x(2x+3)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a+b)(a-b)\\)</p><p>Båda termerna är kvadrater: \\(9x^2=(3x)^2\\) och \\(4=2^2\\).</p></li><li><p class=\"facit-rubrik\">Skriv som produkt</p><div class=\"facit-matte\">\\[\\begin{aligned}&9x^2-4\\\\&=(3x)^2-2^2\\\\&=(3x+2)(3x-2)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3x+2)(3x-2)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn \\(3x\\)</p><div class=\"facit-matte\">\\[3x^3-12x=3x(x^2-4)\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2-4\\\\&=x^2-2^2\\\\&=(x+2)(x-2)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt ihop faktorerna</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x^3-12x\\\\&=3x(x+2)(x-2)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x(x+2)(x-2)\\)</p></div></div></div></div>",
     "ledtrad": "<p>Vilken är den största faktorn som både talen och \\(x\\)-potenserna har gemensamt?</p>",
     "rättSvar": [
@@ -123937,7 +123937,7 @@ window.BANKMATO1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Skriv polynomen i faktorform.</p>",
+    "spelIntro": "<p>Skriv polynomet i faktorform.</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -124259,7 +124259,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Skriv polynomen i faktorform.</p><p>a) \\(9x^5+6x^3\\)</p><p>b) \\(36x^2-1\\)</p><p>c) \\(3x^3-27x\\)</p>",
+    "t": "<p>Skriv polynomet i faktorform.</p><p>a) \\(9x^5+6x^3\\)</p><p>b) \\(36x^2-1\\)</p><p>c) \\(3x^3-27x\\)</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn är \\(3x^3\\)</p><p>Både koefficienterna och \\(x\\)-potenserna delas av \\(3x^3\\).</p></li><li><p class=\"facit-rubrik\">Bryt ut \\(3x^3\\): dela varje term med \\(3x^3\\)</p><div class=\"facit-matte\">\\[9x^5+6x^3=3x^3(3x^2+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in igen</p><div class=\"facit-matte\">\\[3x^3(3x^2+2)=9x^5+6x^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x^3(3x^2+2)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a+b)(a-b)\\)</p><p>Båda termerna är kvadrater: \\(36x^2=(6x)^2\\) och \\(1=1^2\\).</p></li><li><p class=\"facit-rubrik\">Skriv som produkt</p><div class=\"facit-matte\">\\[\\begin{aligned}&36x^2-1\\\\&=(6x)^2-1^2\\\\&=(6x+1)(6x-1)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((6x+1)(6x-1)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn \\(3x\\)</p><div class=\"facit-matte\">\\[3x^3-27x=3x(x^2-9)\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2-9\\\\&=x^2-3^2\\\\&=(x+3)(x-3)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt ihop faktorerna</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x^3-27x\\\\&=3x(x+3)(x-3)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x(x+3)(x-3)\\)</p></div></div></div></div>",
     "ledtrad": "<p>Vilken är den största faktorn som både talen och \\(x\\)-potenserna har gemensamt?</p>",
     "rättSvar": [
@@ -124285,7 +124285,7 @@ window.BANKMATO1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Skriv polynomen i faktorform.</p>",
+    "spelIntro": "<p>Skriv polynomet i faktorform.</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -125587,7 +125587,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>För vilka värden på \\(x\\) är uttrycken inte definierade?</p><p>a) \\(\\dfrac{3}{(x-2)(x+7)}\\)</p><p>b) \\(\\dfrac{x+1}{x^2-16}\\)</p><p>c) \\(\\dfrac{x-3}{x^2+2x-15}\\)</p><p>d) \\(\\dfrac{2x}{x^3-9x}\\)</p>",
+    "t": "<p>För vilka värden på \\(x\\) är uttrycket inte definierat?</p><p>a) \\(\\dfrac{3}{(x-2)(x+7)}\\)</p><p>b) \\(\\dfrac{x+1}{x^2-16}\\)</p><p>c) \\(\\dfrac{x-3}{x^2+2x-15}\\)</p><p>d) \\(\\dfrac{2x}{x^3-9x}\\)</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett bråk är inte definierat när nämnaren är noll</p><div class=\"facit-matte\">\\[(x-2)(x+7)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[\\begin{aligned}&x-2=0\\;\\Rightarrow\\;x=2\\\\&x+7=0\\;\\Rightarrow\\;x=-7\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-7\\), \\(x=2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll</p><div class=\"facit-matte\">\\[x^2-16=0\\;\\Rightarrow\\;x^2=16\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur båda leden</p><p>Det finns både en positiv och en negativ lösning.</p><div class=\"facit-matte\">\\[x=\\pm4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\), \\(x=4\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll</p><div class=\"facit-matte\">\\[x^2+2x-15=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\tfrac p2\\pm\\sqrt{\\left(\\tfrac p2\\right)^2-q}\\)</p><p>Här är \\(p=2\\) och \\(q=-15\\).</p><div class=\"facit-matte\">\\[x=-1\\pm\\sqrt{1+15}=-1\\pm4\\]</div><p>Det ger \\(x=-5\\) och \\(x=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\), \\(x=3\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll</p><div class=\"facit-matte\">\\[x^3-9x=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(x\\)</p><div class=\"facit-matte\">\\[x(x^2-9)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=0\\\\&\\text{eller}\\\\&x^2=9\\;\\Rightarrow\\;x=\\pm3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\), \\(x=0\\), \\(x=3\\)</p></div></div></div></div>",
     "ledtrad": "<p>När är ett bråk inte definierat? Sätt nämnaren lika med noll.</p>",
     "rättSvar": [
@@ -125656,7 +125656,7 @@ window.BANKMATO1 = [
       "d"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>För vilka värden på \\(x\\) är uttrycken inte definierade?</p>",
+    "spelIntro": "<p>För vilka värden på \\(x\\) är uttrycket inte definierat?</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -125989,7 +125989,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>För vilka värden på \\(x\\) är uttrycken inte definierade?</p><p>a) \\(\\dfrac{4}{(x+2)(x+9)}\\)</p><p>b) \\(\\dfrac{x}{x^2-36}\\)</p><p>c) \\(\\dfrac{x+4}{x^2-4x-21}\\)</p><p>d) \\(\\dfrac{x+3}{x^3-16x}\\)</p>",
+    "t": "<p>För vilka värden på \\(x\\) är uttrycket inte definierat?</p><p>a) \\(\\dfrac{4}{(x+2)(x+9)}\\)</p><p>b) \\(\\dfrac{x}{x^2-36}\\)</p><p>c) \\(\\dfrac{x+4}{x^2-4x-21}\\)</p><p>d) \\(\\dfrac{x+3}{x^3-16x}\\)</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett bråk är inte definierat när nämnaren är noll</p><div class=\"facit-matte\">\\[(x+2)(x+9)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[\\begin{aligned}&x+2=0\\;\\Rightarrow\\;x=-2\\\\&x+9=0\\;\\Rightarrow\\;x=-9\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-9\\), \\(x=-2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll</p><div class=\"facit-matte\">\\[x^2-36=0\\;\\Rightarrow\\;x^2=36\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur båda leden</p><p>Det finns både en positiv och en negativ lösning.</p><div class=\"facit-matte\">\\[x=\\pm6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-6\\), \\(x=6\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll</p><div class=\"facit-matte\">\\[x^2-4x-21=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\tfrac p2\\pm\\sqrt{\\left(\\tfrac p2\\right)^2-q}\\)</p><p>Här är \\(p=-4\\) och \\(q=-21\\).</p><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4+21}=2\\pm5\\]</div><p>Det ger \\(x=-3\\) och \\(x=7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\), \\(x=7\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren får inte vara noll</p><div class=\"facit-matte\">\\[x^3-16x=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(x\\)</p><div class=\"facit-matte\">\\[x(x^2-16)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=0\\\\&\\text{eller}\\\\&x^2=16\\;\\Rightarrow\\;x=\\pm4\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\), \\(x=0\\), \\(x=4\\)</p></div></div></div></div>",
     "ledtrad": "<p>När är ett bråk inte definierat? Sätt nämnaren lika med noll.</p>",
     "rättSvar": [
@@ -126058,7 +126058,7 @@ window.BANKMATO1 = [
       "d"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>För vilka värden på \\(x\\) är uttrycken inte definierade?</p>",
+    "spelIntro": "<p>För vilka värden på \\(x\\) är uttrycket inte definierat?</p>",
     "spelDelar": [
       {
         "etikett": "a",
@@ -144899,7 +144899,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Vilka uppgifter räcker inte för att bestämma alla sidor i en triangel?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre vinklar bestämmer bara triangelns form</p><p>En triangel med vinklarna 50°, 60° och 70° kan vara stor eller liten. Alla sådana trianglar är likformiga.</p></li><li><p class=\"facit-rubrik\">De andra fallen bestäms av Cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\) eller sinussatsen</p><p>Tre sidor, två sidor med vinkeln mellan, och en sida med två vinklar ger alltid en enda triangel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tre vinklar</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre vinklar bestämmer bara triangelns form</p><p>En triangel med vinklarna 50°, 60° och 70° kan vara stor eller liten. Alla sådana trianglar är likformiga.</p></li><li><p class=\"facit-rubrik\">De andra fallen bestäms av cosinussatsen: \\(c^2=a^2+b^2-2ab\\cos C\\) eller sinussatsen</p><p>Tre sidor, två sidor med vinkeln mellan, och en sida med två vinklar ger alltid en enda triangel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tre vinklar</p></div>",
     "familj": "Välja metod",
     "formaga": [
       "begrepp"
@@ -146873,7 +146873,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Förenkla \\(x(x+2)-(x-1)(x+1)\\) så långt som möjligt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in och använd Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[x^2+2x-(x^2-1)\\]</div></li><li><p class=\"facit-rubrik\">Minustecknet byter tecken på båda termerna: \\(x^2+2x-x^2+1\\)</p><div class=\"facit-matte\">\\[2x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x+1\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in och använd konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[x^2+2x-(x^2-1)\\]</div></li><li><p class=\"facit-rubrik\">Minustecknet byter tecken på båda termerna: \\(x^2+2x-x^2+1\\)</p><div class=\"facit-matte\">\\[2x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x+1\\)</p></div>",
     "familj": "Förenkla, utveckla och räkna med potenser",
     "formaga": [
       "procedur"
@@ -166224,7 +166224,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>För \\(x\\neq-2\\) är \\(f(x)=\\dfrac{2x^2-8}{x+2}\\).</p><p>Vilket värde ska \\(f(-2)\\) ha för att funktionen ska bli kontinuerlig?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 2 och använd Konjugatregeln: \\(x^2-a^2=(x+a)(x-a)\\)</p><div class=\"facit-matte\">\\[2x^2-8=2(x^2-4)=2(x+2)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Förkorta bort \\(x+2\\)</p><div class=\"facit-matte\">\\[f(x)=2(x-2)\\qquad x\\neq-2\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet när \\(x\\) går mot \\(-2\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to-2}2(x-2)=2\\cdot(-4)=-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(-2)=-8\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 2 och använd konjugatregeln: \\(x^2-a^2=(x+a)(x-a)\\)</p><div class=\"facit-matte\">\\[2x^2-8=2(x^2-4)=2(x+2)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Förkorta bort \\(x+2\\)</p><div class=\"facit-matte\">\\[f(x)=2(x-2)\\qquad x\\neq-2\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet när \\(x\\) går mot \\(-2\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to-2}2(x-2)=2\\cdot(-4)=-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(-2)=-8\\)</p></div>",
     "familj": "Bestämma parametrar för kontinuitet",
     "formaga": [
       "procedur"
@@ -166515,7 +166515,7 @@ window.BANKMATO1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Funktionen \\(f(x)=\\dfrac{x+2}{x^2-4}\\) är inte definierad för \\(x=2\\) och \\(x=-2\\). För ett av \\(x\\)-värdena kan man välja ett funktionsvärde så att \\(f\\) blir kontinuerlig där.</p><p>Vilket av \\(x\\)-värdena är det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera nämnaren med Konjugatregeln: \\(x^2-a^2=(x+a)(x-a)\\)</p><div class=\"facit-matte\">\\[\\frac{x+2}{x^2-4}=\\frac{x+2}{(x+2)(x-2)}=\\frac{1}{x-2}\\qquad x\\neq\\pm2\\]</div></li><li><p class=\"facit-rubrik\">Vid \\(x=-2\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to-2}\\frac{1}{x-2}=-\\frac{1}{4}\\]</div></li><li><p class=\"facit-rubrik\">Vid \\(x=2\\)</p><p>Nämnaren \\(x-2\\) går mot 0 men täljaren är 1, så \\(f(x)\\) växer utan gräns. Där kan inget värde hjälpa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera nämnaren med konjugatregeln: \\(x^2-a^2=(x+a)(x-a)\\)</p><div class=\"facit-matte\">\\[\\frac{x+2}{x^2-4}=\\frac{x+2}{(x+2)(x-2)}=\\frac{1}{x-2}\\qquad x\\neq\\pm2\\]</div></li><li><p class=\"facit-rubrik\">Vid \\(x=-2\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to-2}\\frac{1}{x-2}=-\\frac{1}{4}\\]</div></li><li><p class=\"facit-rubrik\">Vid \\(x=2\\)</p><p>Nämnaren \\(x-2\\) går mot 0 men täljaren är 1, så \\(f(x)\\) växer utan gräns. Där kan inget värde hjälpa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\)</p></div>",
     "familj": "Kontinuitet och hål i grafer",
     "formaga": [
       "begrepp"
@@ -166860,7 +166860,7 @@ window.BANKMATO1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>För \\(x\\neq\\pm1\\) är \\(f(x)=\\dfrac{x^2-3x+2}{x^2-1}\\).</p><p>Vilket värde ska \\(f(1)\\) få för att \\(f\\) ska bli kontinuerlig vid \\(x=1\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren: lös \\(x^2-3x+2=0\\) med pq-formeln</p><div class=\"facit-matte\">\\[x=\\frac{3}{2}\\pm\\sqrt{\\frac{9}{4}-2}=\\frac{3}{2}\\pm\\frac{1}{2}\\]</div><div class=\"facit-matte\">\\[x^2-3x+2=(x-1)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren med Konjugatregeln: \\(x^2-a^2=(x+a)(x-a)\\)</p><div class=\"facit-matte\">\\[x^2-1=(x+1)(x-1)\\]</div></li><li><p class=\"facit-rubrik\">Förkorta bort \\(x-1\\) och låt \\(x\\) gå mot 1</p><div class=\"facit-matte\">\\[\\lim_{x\\to1}\\frac{x-2}{x+1}=\\frac{1-2}{1+1}=-\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(1)=-\\frac{1}{2}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren: lös \\(x^2-3x+2=0\\) med pq-formeln</p><div class=\"facit-matte\">\\[x=\\frac{3}{2}\\pm\\sqrt{\\frac{9}{4}-2}=\\frac{3}{2}\\pm\\frac{1}{2}\\]</div><div class=\"facit-matte\">\\[x^2-3x+2=(x-1)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren med konjugatregeln: \\(x^2-a^2=(x+a)(x-a)\\)</p><div class=\"facit-matte\">\\[x^2-1=(x+1)(x-1)\\]</div></li><li><p class=\"facit-rubrik\">Förkorta bort \\(x-1\\) och låt \\(x\\) gå mot 1</p><div class=\"facit-matte\">\\[\\lim_{x\\to1}\\frac{x-2}{x+1}=\\frac{1-2}{1+1}=-\\frac{1}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(1)=-\\frac{1}{2}\\)</p></div>",
     "familj": "Kontinuitet och hål i grafer",
     "formaga": [
       "problemlösning"
