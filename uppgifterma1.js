@@ -70212,7 +70212,7 @@ window.BANKMA1 = [
       {
         "txt": "\\(4^{-n-2}\\)",
         "ratt": false,
-        "kommentar": "Fyra lika termer ger \\(4\\cdot4^{-n-2}\\) . Faktorn 4 höjer exponenten med 1."
+        "kommentar": "Fyra lika termer ger \\(4\\cdot4^{-n-2}\\). Faktorn 4 höjer exponenten med 1."
       },
       {
         "txt": "\\(4^{n+1}\\)",
@@ -76579,7 +76579,7 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Vilken procentuell förändring motsvarar faktorn:</p><p>a) 1,12<br>b) 0,93<br>c) 1,004</p>",
+    "t": "<p>Vilken procentuell förändring motsvarar varje faktor?</p><p>a) 1,12<br>b) 0,93<br>c) 1,004</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn 1,12 betyder 112 % av startvärdet</p><div class=\"facit-matte\">\\[1{,}12=112\\ \\%\\]</div><p>Det är 12 % mer än 100 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ökning med 12 %</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn 0,93 betyder 93 % av startvärdet</p><div class=\"facit-matte\">\\[0{,}93=93\\ \\%\\]</div><p>Det är 7 % mindre än 100 %, alltså en minskning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> minskning med 7 %, det vill säga −7 %</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn 1,004 betyder 100,4 % av startvärdet</p><div class=\"facit-matte\">\\[1{,}004=100{,}4\\ \\%\\]</div><p>Det är 0,4 % mer än 100 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ökning med 0,4 %</p></div></div></div></div>",
     "familj": "Från förändringsfaktor till procent",
     "geogebra": false,
@@ -76600,7 +76600,7 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Vilken procentuell förändring motsvarar faktorn:</p><div class=\"spel-en-del\">1,12</div>",
+        "t": "<p>Vilken procentuell förändring motsvarar faktorn 1,12?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn 1,12 betyder 112 % av startvärdet</p><div class=\"facit-matte\">\\[1{,}12=112\\ \\%\\]</div><p>Det är 12 % mer än 100 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ökning med 12 %</p></div>",
         "ledtrad": "<p>Hur många procent är 1,12? Hur mycket mer än 100 är det?</p>",
         "niva": "E",
@@ -76608,7 +76608,7 @@ window.BANKMA1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Vilken procentuell förändring motsvarar faktorn:</p><div class=\"spel-en-del\">0,93</div>",
+        "t": "<p>Vilken procentuell förändring motsvarar faktorn 0,93?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn 0,93 betyder 93 % av startvärdet</p><div class=\"facit-matte\">\\[0{,}93=93\\ \\%\\]</div><p>Det är 7 % mindre än 100 %, alltså en minskning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> minskning med 7 %, det vill säga −7 %</p></div>",
         "ledtrad": "<p>Är faktorn större eller mindre än 1? Vad betyder det för förändringen?</p>",
         "niva": "E",
@@ -76616,7 +76616,7 @@ window.BANKMA1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>Vilken procentuell förändring motsvarar faktorn:</p><div class=\"spel-en-del\">1,004</div>",
+        "t": "<p>Vilken procentuell förändring motsvarar faktorn 1,004?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn 1,004 betyder 100,4 % av startvärdet</p><div class=\"facit-matte\">\\[1{,}004=100{,}4\\ \\%\\]</div><p>Det är 0,4 % mer än 100 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ökning med 0,4 %</p></div>",
         "ledtrad": "<p>Hur många procent är 0,004?</p>",
         "niva": "E",
@@ -107652,7 +107652,7 @@ window.BANKMA1 = [
       {
         "txt": "Bortfallsfel",
         "ratt": false,
-        "kommentar": "Bortfall handlar om personer som inte svarar, inte om en våg som visar fel."
+        "kommentar": "Bortfall handlar om personer som inte svarar, inte om ett mätinstrument som visar fel."
       },
       {
         "txt": "Urvalsfel",
@@ -156558,7 +156558,7 @@ window.BANKMA1 = [
   ],
   "niva": "E",
   "poang": "4/0/0",
-  "t": "<p>a) \\(16-3\\cdot4\\)</p><p>b) \\((-4)\\cdot(-5)-7\\)</p><p>c) \\(100-11+4\\cdot2\\)</p><p>d) \\(\\frac{-24}{-6}+(-3)\\)</p>",
+  "t": "<p>Beräkna.</p><p>a) \\(16-3\\cdot4\\)</p><p>b) \\((-4)\\cdot(-5)-7\\)</p><p>c) \\(100-11+4\\cdot2\\)</p><p>d) \\(\\frac{-24}{-6}+(-3)\\)</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation görs före subtraktion</p><div class=\"facit-matte\">\\[3\\cdot4=12\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera</p><div class=\"facit-matte\">\\[16-12=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två negativa faktorer ger en positiv produkt</p><div class=\"facit-matte\">\\[(-4)\\cdot(-5)=20\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 7</p><div class=\"facit-matte\">\\[20-7=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen först</p><div class=\"facit-matte\">\\[4\\cdot2=8\\]</div></li><li><p class=\"facit-rubrik\">Räkna sedan från vänster</p><div class=\"facit-matte\">\\[100-11+8=89+8=97\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 97</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två negativa tal i en kvot ger ett positivt tal</p><div class=\"facit-matte\">\\[\\frac{-24}{-6}=4\\]</div></li><li><p class=\"facit-rubrik\">Addera −3</p><div class=\"facit-matte\">\\[4+(-3)=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div></div></div></div>",
   "familj": "Räkneordning",
   "formaga": [
@@ -156643,7 +156643,7 @@ window.BANKMA1 = [
   ],
   "niva": "E",
   "poang": "4/0/0",
-  "t": "<p>a) \\(18-2\\cdot6\\)</p><p>b) \\((-3)\\cdot(-6)-8\\)</p><p>c) \\(50-7+3\\cdot4\\)</p><p>d) \\(\\frac{-30}{-5}+(-2)\\)</p>",
+  "t": "<p>Beräkna.</p><p>a) \\(18-2\\cdot6\\)</p><p>b) \\((-3)\\cdot(-6)-8\\)</p><p>c) \\(50-7+3\\cdot4\\)</p><p>d) \\(\\frac{-30}{-5}+(-2)\\)</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation görs före subtraktion</p><div class=\"facit-matte\">\\[2\\cdot6=12\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera</p><div class=\"facit-matte\">\\[18-12=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två negativa faktorer ger en positiv produkt</p><div class=\"facit-matte\">\\[(-3)\\cdot(-6)=18\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 8</p><div class=\"facit-matte\">\\[18-8=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen först</p><div class=\"facit-matte\">\\[3\\cdot4=12\\]</div></li><li><p class=\"facit-rubrik\">Räkna sedan från vänster</p><div class=\"facit-matte\">\\[50-7+12=43+12=55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 55</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två negativa tal i en kvot ger ett positivt tal</p><div class=\"facit-matte\">\\[\\frac{-30}{-5}=6\\]</div></li><li><p class=\"facit-rubrik\">Addera −2</p><div class=\"facit-matte\">\\[6+(-2)=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div></div></div></div>",
   "familj": "Räkneordning",
   "formaga": [
@@ -156728,7 +156728,7 @@ window.BANKMA1 = [
   ],
   "niva": "E",
   "poang": "4/0/0",
-  "t": "<p>a) \\(24-4\\cdot5\\)</p><p>b) \\((-6)\\cdot(-4)-9\\)</p><p>c) \\(80-13+5\\cdot3\\)</p><p>d) \\(\\frac{-42}{-7}+(-4)\\)</p>",
+  "t": "<p>Beräkna.</p><p>a) \\(24-4\\cdot5\\)</p><p>b) \\((-6)\\cdot(-4)-9\\)</p><p>c) \\(80-13+5\\cdot3\\)</p><p>d) \\(\\frac{-42}{-7}+(-4)\\)</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation görs före subtraktion</p><div class=\"facit-matte\">\\[4\\cdot5=20\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera</p><div class=\"facit-matte\">\\[24-20=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två negativa faktorer ger en positiv produkt</p><div class=\"facit-matte\">\\[(-6)\\cdot(-4)=24\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 9</p><div class=\"facit-matte\">\\[24-9=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen först</p><div class=\"facit-matte\">\\[5\\cdot3=15\\]</div></li><li><p class=\"facit-rubrik\">Räkna sedan från vänster</p><div class=\"facit-matte\">\\[80-13+15=67+15=82\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 82</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två negativa tal i en kvot ger ett positivt tal</p><div class=\"facit-matte\">\\[\\frac{-42}{-7}=6\\]</div></li><li><p class=\"facit-rubrik\">Addera −4</p><div class=\"facit-matte\">\\[6+(-4)=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div></div></div></div>",
   "familj": "Räkneordning",
   "formaga": [
@@ -157293,7 +157293,7 @@ window.BANKMA1 = [
   ],
   "niva": "E",
   "poang": "2/0/0",
-  "t": "<p>a) \\(3{,}5\\,\\text{m}\\) = ______ cm</p><p>b) \\(750\\,\\text{ml}\\) = ______ dl</p>",
+  "t": "<p>Vilka tal saknas?</p><p>a) \\(3{,}5\\,\\text{m}\\) = ______ cm</p><p>b) \\(750\\,\\text{ml}\\) = ______ dl</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 m = 100 cm</p><p>Centimeter är mindre, så talet blir större.</p></li><li><p class=\"facit-rubrik\">3,5 gånger 100</p><div class=\"facit-matte\">\\[3{,}5\\cdot100=350\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 350 cm</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 dl = 100 ml</p><p>Deciliter är större, så talet blir mindre.</p></li><li><p class=\"facit-rubrik\">750 delat med 100</p><div class=\"facit-matte\">\\[750\\div100=7{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 dl</p></div></div></div></div>",
   "familj": "Enhetsbyten i tillämpningar",
   "formaga": [
@@ -157360,7 +157360,7 @@ window.BANKMA1 = [
   ],
   "niva": "E",
   "poang": "2/0/0",
-  "t": "<p>a) \\(2{,}8\\,\\text{m}\\) = ______ cm</p><p>b) \\(650\\,\\text{ml}\\) = ______ dl</p>",
+  "t": "<p>Vilka tal saknas?</p><p>a) \\(2{,}8\\,\\text{m}\\) = ______ cm</p><p>b) \\(650\\,\\text{ml}\\) = ______ dl</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje meter är 100 cm</p><p>Talet 2,8 ska alltså bli större.</p></li><li><p class=\"facit-rubrik\">2,8 gånger 100</p><div class=\"facit-matte\">\\[2{,}8\\cdot100=280\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 280 cm</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje deciliter är 100 ml</p><p>Talet 650 ska alltså bli mindre.</p></li><li><p class=\"facit-rubrik\">650 delat med 100</p><div class=\"facit-matte\">\\[650\\div100=6{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,5 dl</p></div></div></div></div>",
   "familj": "Enhetsbyten i tillämpningar",
   "formaga": [
@@ -157427,7 +157427,7 @@ window.BANKMA1 = [
   ],
   "niva": "E",
   "poang": "2/0/0",
-  "t": "<p>a) \\(0{,}45\\,\\text{km}\\) = ______ m</p><p>b) \\(0{,}75\\,\\text{liter}\\) = ______ ml</p>",
+  "t": "<p>Vilka tal saknas?</p><p>a) \\(0{,}45\\,\\text{km}\\) = ______ m</p><p>b) \\(0{,}75\\,\\text{liter}\\) = ______ ml</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 km = 1 000 m</p><p>Meter är mindre, så talet blir större.</p></li><li><p class=\"facit-rubrik\">0,45 gånger 1 000</p><div class=\"facit-matte\">\\[0{,}45\\cdot1\\,000=450\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 450 m</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 liter = 1 000 ml</p><p>Milliliter är mindre, så talet blir större.</p></li><li><p class=\"facit-rubrik\">0,75 gånger 1 000</p><div class=\"facit-matte\">\\[0{,}75\\cdot1\\,000=750\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 750 ml</p></div></div></div></div>",
   "familj": "Enhetsbyten i tillämpningar",
   "formaga": [
@@ -157494,7 +157494,7 @@ window.BANKMA1 = [
   ],
   "niva": "E",
   "poang": "2/0/0",
-  "t": "<p>a) \\(3{,}4\\,\\text{kW}\\) = ______ W</p><p>b) \\(6{,}2\\cdot10^{-2}\\,\\text{s}\\) = ______ ms</p>",
+  "t": "<p>Vilka tal saknas?</p><p>a) \\(3{,}4\\,\\text{kW}\\) = ______ W</p><p>b) \\(6{,}2\\cdot10^{-2}\\,\\text{s}\\) = ______ ms</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilo betyder tusen: 1 kW = 1 000 W</p><div class=\"facit-matte\">\\[3{,}4\\cdot1000=3400\\,\\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 400 W</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(6{,}2\\cdot10^{-2}\\) s är 0,062 s</p><div class=\"facit-matte\">\\[6{,}2\\cdot10^{-2}=0{,}062\\]</div></li><li><p class=\"facit-rubrik\">1 s = 1 000 ms, så multiplicera med 1 000</p><div class=\"facit-matte\">\\[0{,}062\\cdot1000=62\\,\\mathrm{ms}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 62 ms</p></div></div></div></div>",
   "familj": "Prefix och enheter",
   "formaga": [
@@ -157561,7 +157561,7 @@ window.BANKMA1 = [
   ],
   "niva": "E",
   "poang": "2/0/0",
-  "t": "<p>a) \\(2{,}6\\,\\text{kW}\\) = ______ W</p><p>b) \\(4{,}8\\cdot10^{-2}\\,\\text{s}\\) = ______ ms</p>",
+  "t": "<p>Vilka tal saknas?</p><p>a) \\(2{,}6\\,\\text{kW}\\) = ______ W</p><p>b) \\(4{,}8\\cdot10^{-2}\\,\\text{s}\\) = ______ ms</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilo betyder tusen: 1 kW = 1 000 W</p><div class=\"facit-matte\">\\[2{,}6\\cdot1000=2600\\,\\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 600 W</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(4{,}8\\cdot10^{-2}\\) s är 0,048 s</p><div class=\"facit-matte\">\\[4{,}8\\cdot10^{-2}=0{,}048\\]</div></li><li><p class=\"facit-rubrik\">1 s = 1 000 ms, så multiplicera med 1 000</p><div class=\"facit-matte\">\\[0{,}048\\cdot1000=48\\,\\mathrm{ms}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 ms</p></div></div></div></div>",
   "familj": "Prefix och enheter",
   "formaga": [
@@ -157628,7 +157628,7 @@ window.BANKMA1 = [
   ],
   "niva": "E",
   "poang": "2/0/0",
-  "t": "<p>a) \\(0{,}45\\,\\text{MW}\\) = ______ kW</p><p>b) \\(7{,}5\\cdot10^{-3}\\,\\text{s}\\) = ______ ms</p>",
+  "t": "<p>Vilka tal saknas?</p><p>a) \\(0{,}45\\,\\text{MW}\\) = ______ kW</p><p>b) \\(7{,}5\\cdot10^{-3}\\,\\text{s}\\) = ______ ms</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mega är tusen gånger kilo: 1 MW = 1 000 kW</p><div class=\"facit-matte\">\\[0{,}45\\cdot1000=450\\,\\mathrm{kW}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 450 kW</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(10^{-3}\\) s är 1 ms, så \\(7{,}5\\cdot10^{-3}\\) s är 7,5 ms</p><div class=\"facit-matte\">\\[7{,}5\\cdot10^{-3}\\,\\mathrm{s}=0{,}0075\\,\\mathrm{s}=7{,}5\\,\\mathrm{ms}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 ms</p></div></div></div></div>",
   "familj": "Prefix och enheter",
   "formaga": [

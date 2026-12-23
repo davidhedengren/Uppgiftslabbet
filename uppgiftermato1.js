@@ -166223,7 +166223,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För \\(x\\neq-2\\) är \\(f(x)=\\dfrac{2x^2-8}{x+2}\\).</p><p>Definiera \\(f(-2)\\) så att funktionen blir kontinuerlig.</p>",
+    "t": "<p>För \\(x\\neq-2\\) är \\(f(x)=\\dfrac{2x^2-8}{x+2}\\).</p><p>Vilket värde ska \\(f(-2)\\) ha för att funktionen ska bli kontinuerlig?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 2 och använd Konjugatregeln: \\(x^2-a^2=(x+a)(x-a)\\)</p><div class=\"facit-matte\">\\[2x^2-8=2(x^2-4)=2(x+2)(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Förkorta bort \\(x+2\\)</p><div class=\"facit-matte\">\\[f(x)=2(x-2)\\qquad x\\neq-2\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet när \\(x\\) går mot \\(-2\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to-2}2(x-2)=2\\cdot(-4)=-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(-2)=-8\\)</p></div>",
     "familj": "Bestämma parametrar för kontinuitet",
     "formaga": [

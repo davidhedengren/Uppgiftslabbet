@@ -45218,7 +45218,7 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>Asymptoterna skrivs \\(x=a\\) och \\(y=g(x)\\).</p>",
+        "fraga": "<p>Bestäm funktionens asymptoter. Skriv dem som \\(x=a\\) och \\(y=g(x)\\).</p>",
         "kgInstruktion": "Ange a i första fältet och uttrycket g(x) i det andra.",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lodrät asymptot: nämnaren är 0 men inte täljaren</p><div class=\"facit-matte\">\\[x+1=0\\]</div><div class=\"facit-matte\">\\[x=-1\\]</div></li><li><p class=\"facit-rubrik\">Sned asymptot: bråktermen går mot 0 när \\(|x|\\) är stort</p><div class=\"facit-matte\">\\[\\frac{4}{x+1}\\to0\\]</div><p>Grafen närmar sig linjen \\(y=2x-1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\) och \\(y=2x-1\\).</p></div>",
         "svarsstruktur": "ordnad",
