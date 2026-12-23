@@ -39,6 +39,13 @@ eleven ska jämföra α och β (”Efter A vet roten vad den minst får. Kan B e
 beskurna löv eller värden som är svaret. I uppgifter med sammanhang (schackdatorn, kortspelet, robotarna) står vem som väljer.
 Den breda figuren i 3.05 (16 löv, rullbar på mobil) fanns redan före rundan.
 
+## Runda 3: `dfs` och `bfs` (2026-12-23)
+
+145 delkort i 49 uppgifter: 83 i DFS och 62 i BFS. Labyrinterna lästes ur figurerna, och DFS (besök vid inträde) och BFS
+(uttag ur kön) kördes om med grannordningen ↑ → ↓ ←. Besöksordning, vägar, antal och skillnader stämmer med `rättSvar` i alla
+uppgifter. Sökträden i 1.04–1.96 lästes också ur figurerna. Ledtrådarna nämner var gången delar sig, vilken återvändsgränd
+DFS går in i och vilken genväg BFS hittar, men inte den ruta eller det antal som är svaret.
+
 ## Läge
 
-Nästa: `dfs`, `bfs` och `agenter_miljoer`.
+237 delkort delar fortfarande ledtråd. Nästa: `agenter_miljoer` och `astar_sokning`.
