@@ -46,6 +46,14 @@ Den breda figuren i 3.05 (16 löv, rullbar på mobil) fanns redan före rundan.
 uppgifter. Sökträden i 1.04–1.96 lästes också ur figurerna. Ledtrådarna nämner var gången delar sig, vilken återvändsgränd
 DFS går in i och vilken genväg BFS hittar, men inte den ruta eller det antal som är svaret.
 
+## Runda 4: `agenter_miljoer` och `astar_sokning` (2026-12-23)
+
+119 delkort i 38 uppgifter: 67 om algoritmer, sensorer och miljöns egenskaper och 52 om girig bäst först och A*. I
+miljöuppgifterna frågar ledtråden om just det i situationen som avgör egenskapen (”Kan pokerboten se motspelarnas kort?”,
+”Vad händer med biten medan programmet funderar?”) utan att ge svaret. I A*-uppgifterna lästes labyrinterna ur figurerna, och
+grannar, väggar och vägar kontrollerades mot `rättSvar`.
+
 ## Läge
 
-237 delkort delar fortfarande ledtråd. Nästa: `agenter_miljoer` och `astar_sokning`.
+114 delkort delar fortfarande ledtråd. Nästa: `viktade_vagar`, `ml_grunder`, `prioritetsko`, `ko_stack`, `knn_kmeans`,
+`klassmatris`, `sokproblem` och `neurala`.
