@@ -10,7 +10,7 @@ const flervalOk=(alt,id)=>{assert.equal(alt.filter(a=>a.ratt).length,1,id);asser
 test('Ma1: nivå, flerval och tydliga svarsformat',()=>{
   assert.equal(q(MA1,'0.1257').traningsniva,4);
   const e=q(MA1,'3.55');assert.equal(e.svarstyp,'alternativ');flervalOk(e.alternativ,'3.55');
-  assert.equal(e.alternativ.find(a=>a.ratt).txt,'Ekvationen saknar lösning.');
+  assert.equal(e.alternativ.find(a=>a.ratt).txt,'Ekvationen saknar lösning');
   for(const x of [2,0,-2])assert.notEqual(5*3**x,3**(x+2)/5);
   const k=q(MA1,'3.194');assert.match(k.t,/Kantlängden är \\\(s\\\) cm/);assert.match(k.spelDelar[0].t,/Kantlängden är \\\(s\\\) cm/);assert.equal(k.rättSvar[0][0],'s^3=512');
   const d=q(MA1,'2.22');assert.deepEqual(d.svarFormat,['mängd','mängd']);assert.deepEqual(d.rättSvar,['{-3,0,2,5}','{1,4,9}']);

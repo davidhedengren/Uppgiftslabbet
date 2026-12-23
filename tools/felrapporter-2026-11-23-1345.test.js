@@ -17,7 +17,7 @@ test('Ma1 5.242: konkret lyckohjul med figur, svaret 3 nya gula fält',()=>{
  const x=[...Array(10).keys()].find(x=>2*(1+x)===5+x);
  assert.equal(x,3);assert.equal(q.rättSvar,3);assert.equal(q.svarFormat,'heltal');
  assert.match(q.s,/class="facit-rubrik">Sannolikhet: \\\(P/);
- assert.match(q.s,/Svar: 3 gula fält/);
+ assert.match(q.s,/Svar:(?:<\/strong>)? 3 gula fält/);
 });
 
 test('Ma2 2.453: nollställena 70 ± √1300 kräver räknare',()=>{

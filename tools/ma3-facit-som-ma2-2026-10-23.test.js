@@ -29,7 +29,8 @@ test('Genererade svarsrader innehåller ingen rå kalkylatorsyntax',()=>{
  assert.ok(q('2.127').s.includes('Svar:</strong> \\(-\\dfrac{1}{x^2}+\\dfrac{5}{2\\sqrt{x}}\\)'));
  assert.ok(q('2.127').s.includes('Svar:</strong> \\(\\dfrac{3(x^{7/2}+2)}{x^3}\\)'));
  assert.equal(svar(q('4.29').s),'\\(-\\dfrac{3}{2}\\)');
- assert.equal(svar(q('3.462').s),'a) \\(2{,}958\\), b) \\(3\\), c) \\(0{,}042\\)');
+ // 3.462 har en svarsrad per del sedan omgång 65 (2026-12-23).
+ assert.deepEqual([...q('3.462').s.matchAll(/Svar:<\/strong> ([^<]*)/g)].map(m=>m[1].replace(/\.$/,'')),['\\(2{,}958\\)','\\(3\\)','\\(0{,}042\\)']);
 });
 
 test('Handskrivna svarsrader stämmer med egen räkning',()=>{
