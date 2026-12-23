@@ -1003,7 +1003,7 @@
 ? Vilket tryck ger 0,20 m olja? Vilket tryck ger 0,50 m vatten?
 
 ## 6.6
-?b Hur stor volym vatten flyttar föremålet undan? Vad väger det?
+?b Hur stor volym vatten flyttar stenen undan? Vad väger det?
 ?c Vad väger det undanträngda vattnet? Hur stor är dess tyngdkraft?
 
 ## 6.14
@@ -1078,7 +1078,7 @@
 ?e Hur stor är linans tyngdkraft? Hur stor är lyftkraften på den?
 
 ## 6.277
-? Vad väger en kubikmeter av föremålet? Hur stor del av en kubikmeter vatten väger lika mycket?
+? Vad väger en kubikmeter av träet? Hur stor del av en kubikmeter vatten väger lika mycket?
 
 ## 6.77
 ?a Hur många kubikmeter är 350 cm³? Hur stor tyngdkraft har så mycket vatten?
@@ -1108,7 +1108,7 @@
 ?c Hur stor är järnbitens tyngdkraft? Hur mycket av den bär vattnet?
 
 ## 6.280
-? Vad väger föremålet, och vad väger vattnet det tränger undan? Hur stor kraft är kvar åt snöret?
+? Vad väger sandpåsen, och vad väger vattnet den tränger undan? Hur stor kraft är kvar åt snöret?
 
 ## 6.114
 ?a Vilken densitet har etanol enligt tabellen? Vad händer med ett föremål som är tätare?
@@ -1153,7 +1153,7 @@
 ? Vilka två krafter verkar uppåt på stenen? Vad ska de vara tillsammans?
 
 ## 6.324
-? Hur stor är föremålets tyngdkraft? Hur mycket av den är kvar när vattnet bär 7,0 N?
+? Hur stor är stenens tyngdkraft? Hur mycket av den är kvar när vattnet bär 7,0 N?
 
 ## 6.325
 ? Hur stor del av volymen är under ytan? Hur stor del är kvar?
@@ -1703,7 +1703,7 @@
 ?b Hur stor vore slutfarten med bara 2,3 m/s² i 5,0 s? Hur mycket lägre är den?
 
 ## 3.228
-? Vilken fart har föremålet efter 3,5 s? Hur mycket minskar farten varje sekund i materialet?
+? Vilken fart har stenen efter 3,5 s? Hur mycket minskar farten varje sekund i sanden?
 
 ## 3.272
 ? Hur mycket ändras hastigheten, med tecken? Hur många sekunder tar det?
@@ -1782,9 +1782,9 @@
 ? Hur stor är farten i början och i slutet? Hur stor yta har grafen under sig?
 
 ## 3.17
-? Hur stor del av sträckan har föremålet fallit en sekund före slutet? Hur hänger fallsträcka och tid ihop?
-?a Hur stor del av sträckan återstår den sista sekunden? Hur långt hade föremålet fallit efter \(T-1\) sekunder?
-?b Hur lång är hela falltiden? Hur långt faller ett föremål på den tiden?
+? Hur stor del av sträckan har stenen fallit en sekund före slutet? Hur hänger fallsträcka och tid ihop?
+?a Hur stor del av sträckan återstår den sista sekunden? Hur långt hade stenen fallit efter \(T-1\) sekunder?
+?b Hur lång är hela falltiden? Hur långt faller en sten på den tiden?
 
 ## 3.18
 ? Hur mycket ökar farten på 2 s? Vad är medelfarten under de 8 sekunderna?
@@ -1888,7 +1888,7 @@
 ?b Hur länge bromsar cyklisten? Vad är medelfarten under tiden?
 
 ## 3.83
-? Hur långt faller föremålet på 1,0 s? Vad blir tiden i kvadrat i varje rad?
+? Hur långt faller stenen på 1,0 s? Vad blir tiden i kvadrat i varje rad?
 
 ## 3.84
 ? Vilken fart har trucken i början, och när stannar den? Vad visar ytan under grafen?
@@ -2297,7 +2297,7 @@
 ?d Hur mycket har drönaren stigit? Hur mycket har den sjunkit?
 
 ## 3.247
-? Hur långt rör sig föremålet från 0 till 9 s? Var måste det då ha börjat?
+? Hur långt rör sig skridskoåkaren från 0 till 9 s? Var måste rörelsen då ha börjat?
 
 ## 3.107
 ? Hur långt åker hissen uppåt? Hur långt åker den nedåt?
@@ -2768,7 +2768,7 @@
 ?b Hur stor är sidokraften i det andra repet? Vilken kraft i det här repet ger lika mycket åt sidan?
 
 ## 4.102
-? Ändras lådans hastighet? Vad säger det om krafterna tillsammans?
+? Ändras byråns hastighet? Vad säger det om krafterna tillsammans?
 ?a Vilken kraft drar framåt? Hur stor måste kraften bakåt vara när farten inte ändras?
 ?b Hur stor är accelerationen när hastigheten är konstant?
 
@@ -2964,7 +2964,7 @@
 ? Hur stor del av kraften lyfter lådan? Hur stor blir då normalkraften, och kan den vara negativ?
 
 ## 4.101
-? Hur stor är hela kraften på föremålet? Vilken sida är den i den rätvinkliga triangeln?
+? Hur stor är hela kraften på bollen? Vilken sida är den i den rätvinkliga triangeln?
 ?a Vad blir massan multiplicerad med accelerationen?
 ?b Vilken sida i triangeln är 5,4 N? Vilken katet är känd?
 
@@ -3037,7 +3037,7 @@
 
 ## 4.562
 ? Hur mycket är kvar av kraften åt höger? Hur stor är friktionen i varje fall?
-?a Hur mycket större är 11,2 N än 4,90 N? Hur många kilogram ska det accelerera?
+?a Hur mycket större är 11,2 N än 4,90 N? Hur många kilogram ska accelereras?
 ?b Hur stor är normalkraften? Hur stor friktion ger den?
 ?c Hur stor måste friktionen vara när farten är konstant? Hur stor del av normalkraften är det?
 
@@ -3905,7 +3905,7 @@
 ?c Hur stor är dragkraften just när lådan börjar glida? Hur stor är normalkraften?
 
 ## 4.122
-?b Hur stor är lådans tyngdkraft? Hur stor del av den blir friktion?
+?b Hur stor är väskans tyngdkraft? Hur stor del av den blir friktion?
 
 ## 4.126
 ? Hur stor är viktens tyngdkraft? Vad gäller för krafterna på blocket när hastigheten är konstant?
@@ -4063,7 +4063,7 @@
 ? Vilken fart har pulkan när den når sanden? Hur stor är friktionen där jämfört med 70 N?
 
 ## 4.576
-? Hur stor är friktionen just när lådan börjar glida? Hur stor är den när lådan accelererar?
+? Hur stor är friktionen just när stolen börjar glida? Hur stor är den när stolen accelererar?
 ?a Hur stor är friktionen precis vid gränsen? Hur stor är normalkraften?
 ?b Hur mycket av 35,0 N går åt till accelerationen? Vad är resten?
 
@@ -9957,7 +9957,7 @@
 ? Hur många coulomb är 3,2 nC? Vad ska det delas med?
 
 ## 8.181
-? Har föremålet fått eller förlorat elektroner? Hur många ger 6,4 nC?
+? Har staven fått eller förlorat elektroner? Hur många ger 6,4 nC?
 
 ## 8.182
 ? Vad händer med laddningen när hälften av de extra elektronerna försvinner?

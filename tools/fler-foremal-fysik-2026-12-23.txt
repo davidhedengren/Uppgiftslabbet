@@ -1,0 +1,166 @@
+# fy1
+4.387 | En låda glider | En väska glider
+4.388 | En låda med massan 10 kg | En sportväska med massan 10 kg
+4.389 | En låda glider | En fåtölj glider
+4.390 | En låda glider | En läskback glider
+4.391 | En låda med massan 16 kg | En resväska med massan 16 kg
+4.29 | En låda med massan 9,5 kg dras | En stol med massan 9,5 kg dras
+4.117 | En låda glider med konstant hastighet över ett horisontellt golv när den trycks horisontellt med 52 N. | En tv-bänk glider med konstant hastighet över ett horisontellt golv när någon trycker horisontellt på den med 52 N.
+4.117 | lådans massa | tv-bänkens massa
+4.117 | Vilken horisontell kraft behövs för samma lådas konstanta hastighet på ett annat golv med friktionstalet 0,20? | Vilken horisontell kraft behövs för att tv-bänken ska glida med konstant hastighet på ett annat golv, där friktionstalet är 0,20?
+4.122 | Ellen drar en låda med massan 8,0 kg | Ellen drar en väska med massan 8,0 kg
+4.122 | lådans tyngdkraft | väskans tyngdkraft
+4.178 | En låda glider | En tjock bok glider
+4.178 | Bestäm lådans massa | Bestäm bokens massa
+4.548 | En låda med massan 32 kg | En bänk med massan 32 kg
+4.548 | Lådan kan inte tippa | Bänken kan inte tippa
+4.576 | En låda med massan 6,0 kg | En stol med massan 6,0 kg
+4.576 | börjar lådan precis glida | börjar stolen precis glida
+4.576 | lådans acceleration | stolens acceleration
+4.576 | när lådan börjar glida | när stolen börjar glida
+4.576 | när lådan accelererar | när stolen accelererar
+4.1131 | En låda glider över ett golv. Normalkraften på lådan | En ihoprullad matta glider över ett golv. Normalkraften på mattan
+4.449 | En låda med massan 40 kg | En cementsäck med massan 40 kg
+4.396 | En låda med massan 25 kg | En sandsäck med massan 25 kg
+4.398 | En låda med massan 35 kg | En kista med massan 35 kg
+4.398 | så lådan bromsas | så kistan bromsas
+4.398 | bära lådan | bära kistan
+4.318 | En låda glider | En lastpall glider
+4.318 | så lådan bromsas | så lastpallen bromsas
+4.318 | Kan en låda röra sig | Kan en lastpall röra sig
+4.102 | Clara drar en låda horisontellt | Clara drar en byrå horisontellt
+4.102 | Ändras lådans hastighet | Ändras byråns hastighet
+5.334 | En låda dras | En pulka dras
+5.346 | när en låda flyttas | när en kundvagn flyttas
+5.784 | Du skjuter en låda | Du skjuter en soffa
+5.784 | flyttas lådan | flyttas soffan
+5.194 | En låda med massan 120 kg | En motor med massan 120 kg
+5.194 | Lådan lyfts | Motorn lyfts
+5.194 | Lådan dras | Motorn dras
+6.6 | Ett föremål med volymen 250 cm³ hålls helt nedsänkt | En sten med volymen 250 cm³ hålls helt nedsänkt
+6.6 | föremålets volym | stenens volym
+6.6 | tränger föremålet undan | tränger stenen undan
+6.6 | flyttar föremålet undan | flyttar stenen undan
+6.270 | Ett föremål hålls | En motordel hålls
+6.271 | Ett föremål är | En hantel är
+6.321 | Ett föremål är | En sten är
+6.321 | föremålets volym | stenens volym
+6.272 | Ett föremål med volymen | En träkloss med volymen
+6.327 | Ett stelt föremål har | En träkloss har
+6.327 | när halva föremålet är nedsänkt | när halva klossen är nedsänkt
+6.46 | Ett föremål hänger stilla i en kraftmätare. Den visar 5,6 N i luft och 3,4 N när föremålet är helt nedsänkt i vatten. Föremålet rör inte kärlet. | En sten hänger stilla i en kraftmätare. Den visar 5,6 N i luft och 3,4 N när stenen är helt nedsänkt i vatten. Stenen rör inte kärlet.
+6.46 | för ett föremål i luft och 3,4 N när det är helt nedsänkt i vatten. Föremålet hänger | för en sten i luft och 3,4 N när den är helt nedsänkt i vatten. Stenen hänger
+6.46 | Bestäm föremålets | Bestäm stenens
+6.274 | Ett föremål med volymen | En sten med volymen
+6.275 | Ett föremål är helt nedsänkt i etanol och undantränger 2,3 liter | Ett metallblock är helt nedsänkt i etanol och tränger undan 2,3 liter
+6.276 | Ett föremål hänger | En stenbit hänger
+6.276 | när föremålet är | när stenbiten är
+6.276 | Föremålet rör | Stenbiten rör
+6.276 | föremålets densitet | stenbitens densitet
+6.277 | Ett föremål med densiteten 680 kg/m³ | En björkklabbe med densiteten 680 kg/m³
+6.277 | en kubikmeter av föremålet | en kubikmeter av träet
+6.279 | Ett föremål med densiteten 760 kg/m³ | En ekbit med densiteten 760 kg/m³
+6.280 | Ett föremål med volymen 3,5 liter | En sandpåse med volymen 3,5 liter
+6.280 | fäst ovanför föremålet | fäst i påsens ovansida
+6.280 | Vad väger föremålet, och vad väger vattnet det tränger undan? | Vad väger sandpåsen, och vad väger vattnet den tränger undan?
+6.283 | Ett föremål har volymen | Ett träblock har volymen
+6.310 | Ett föremål är | En tegelsten är
+6.311 | Ett föremål är | Ett stort kugghjul är
+6.320 | Ett föremål med volymen 0,75 liter | En tom flaska med volymen 0,75 liter
+6.313 | Ett föremål flyter | En vedklabbe flyter
+6.313 | föremålets massa | vedklabbens massa
+6.313 | när föremålet flyter | när vedklabben flyter
+6.322 | Ett föremål flyter | En leksaksbåt flyter
+6.322 | föremålets massa | båtens massa
+6.322 | samma massa som föremålet | samma massa som båten
+6.324 | Ett föremål med massan 2,0 kg | En sten med massan 2,0 kg
+6.324 | föremålets tyngdkraft | stenens tyngdkraft
+6.317 | Ett föremål med densiteten | En träplanka med densiteten
+6.317 | föremålets volym | plankans volym
+6.317 | föremålets densitet | plankans densitet
+6.318 | Ett föremål flyter | En träkloss flyter
+6.318 | föremålets | klossens
+6.312 | Ett föremål med massan 2,0 kg | En trädgren med massan 2,0 kg
+6.312 | när föremålet flyter | när grenen flyter
+6.314 | Ett föremål tränger undan | Ett ankare tränger undan
+6.323 | Ett föremål hänger | En stenbit hänger
+6.358 | Ett föremål är | En gatsten är
+6.359 | Ett föremål med massan 3,0 kg | En livboj med massan 3,0 kg
+6.359 | när föremålet flyter | när livbojen flyter
+4.24 | Ett föremål påverkas av tyngdkraften 588 N på jorden. Föremålet skickas | En rymdsond påverkas av tyngdkraften 588 N på jorden. Sonden skickas
+4.24 | har föremålet | har sonden
+4.24 | på föremålet | på sonden
+4.24 | följer med föremålet | följer med sonden
+4.101 | Ett föremål med massan 0,60 kg har accelerationen 9,0 m/s². Det påverkas | En boll med massan 0,60 kg har accelerationen 9,0 m/s². Den påverkas
+4.101 | Den ena har storleken | Den ena kraften har storleken
+4.101 | på föremålet | på bollen
+4.562 | Ett föremål med massan 3,50 kg | En träkloss med massan 3,50 kg
+4.562 | Det ligger på ett horisontellt underlag | Den ligger på ett horisontellt underlag
+4.562 | Föremålet glider | Klossen glider
+4.562 | ska det accelerera | ska accelereras
+5.16 | Ett föremål med massan 30 kg | En vinthund med massan 30 kg
+5.16 | har föremålet | har hunden
+5.302 | Ett föremål har | En medicinboll har
+5.302 | föremålets massa | bollens massa
+5.157 | Två föremål har samma rörelsemängd | En hund och ett barn springer med samma rörelsemängd
+5.157 | Det ena föremålet har massan 12 kg. Vilken fart har det? | Hunden har massan 12 kg. Vilken fart har den?
+5.157 | Det andra föremålet har farten 3,0 m/s. Hur stor massa har det? | Barnet har farten 3,0 m/s. Hur stor massa har barnet?
+5.161 | Ett föremål med massan 4,0 kg | En vagn med massan 4,0 kg
+5.161 | får föremålet | får vagnen
+5.161 | föremålets | vagnens
+5.307 | Ett föremål med massan 2,0 kg | En radiostyrd bil med massan 2,0 kg
+5.307 | har föremålet fått | har bilen fått
+5.352 | Ett föremål rör sig med farten | En katt springer med farten
+5.352 | har föremålet | har katten
+5.240 | Ett föremål med massan 5,0 kg dras | En resväska med massan 5,0 kg dras
+5.240 | har föremålet | har väskan
+5.240 | hade föremålet | hade väskan
+7.84 | Ett föremål tar upp | En stekpanna tar upp
+7.84 | föremålets värmekapacitet | stekpannans värmekapacitet
+3.201 | Ett föremål rör sig | En rymdsond rör sig
+3.201 | Är elevens slutsats riktig | Är Tims slutsats riktig
+3.228 | Ett föremål släpps och faller fritt i 3,5 s innan det träffar ett bromsande material. Under inträngningen är retardationen konstant 2000 m/s² tills den står stilla. | En sten släpps och faller fritt i 3,5 s innan den träffar en hög med lös sand. I sanden är retardationen konstant 2000 m/s² tills stenen ligger stilla.
+3.228 | bromstiden i materialet | bromstiden i sanden
+3.228 | har föremålet | har stenen
+3.228 | i materialet, med | i sanden, med
+3.228 | varje sekund i materialet | varje sekund i sanden
+3.17 | Ett föremål släpps och faller fritt. Under den sista sekunden faller det | En sten släpps och faller fritt. Under den sista sekunden faller den
+3.17 | faller föremålet 40 %, så före sista sekunden har det fallit | faller stenen 40 %, så före sista sekunden har den fallit
+3.17 | har föremålet fallit | har stenen fallit
+3.17 | hade föremålet fallit | hade stenen fallit
+3.17 | faller ett föremål på | faller en sten på
+3.83 | Ett föremål släpps | En sten släpps
+3.83 | faller föremålet | faller stenen
+3.245 | Ett föremåls hastighet | En cyklists hastighet
+3.246 | Ett föremåls hastighet | En löpares hastighet
+3.246 | föremålets läge | löparens läge
+3.247 | Ett föremåls hastighet | En skridskoåkares hastighet
+3.247 | rör sig föremålet från 0 till 9 s? Var måste det då ha börjat? | rör sig skridskoåkaren från 0 till 9 s? Var måste rörelsen då ha börjat?
+5.435 | Ett föremål som ligger stilla | En fyrverkeripjäs som ligger stilla
+8.9 | Ett oladdat föremål får | En oladdad metallkula får
+8.9 | får föremålet | får kulan
+8.295 | Ett oladdat föremål får | En oladdad ballong får
+8.295 | får föremålets laddning | får ballongens laddning
+8.295 | Föremålet har fått | Ballongen har fått
+8.295 | föremålet är fortfarande neutralt | ballongen är fortfarande neutral
+8.295 | hur många elektroner det får | hur många elektroner den får
+8.296 | hur många elektroner det förlorar | hur många elektroner den förlorar
+8.296 | Ett oladdat föremål förlorar | En oladdad glasstav förlorar
+8.296 | Föremålet har | Glasstaven har
+8.297 | Ett föremål har | En glasstav har
+8.297 | när föremålet var oladdat | när staven var oladdad
+8.297 | har lämnat föremålet | har lämnat staven
+8.299 | Två oladdade föremål gnids mot varandra, och det ena får laddningen +5 nC. | En oladdad ballong gnids mot en oladdad ylletröja. Tröjan får laddningen +5 nC.
+8.299 | Vilken laddning får det andra? | Vilken laddning får ballongen?
+8.299 | Föremålen var oladdade | Ballongen och tröjan var oladdade
+8.299 | eftersom båda föremålen var oladdade | eftersom båda var oladdade
+8.172 | Ett föremål har | En plexiglasstav har
+8.172 | för att föremålet ska bli oladdat | för att staven ska bli oladdad
+8.475 | Ett föremål har | En metallkula har
+8.181 | Två oladdade föremål gnids mot varandra. Det ena får | En oladdad glasstav gnids med en oladdad silkesduk. Staven får
+8.181 | flyttats mellan föremålen | flyttats mellan staven och duken
+8.181 | Har föremålet fått | Har staven fått
+8.181 | Det positiva föremålet har | Den positiva staven har
+# fy2
+2.324 | Ett föremål sänder ut ljud | En siren sänder ut ljud
+2.324 | från föremålet | från sirenen

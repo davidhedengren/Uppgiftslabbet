@@ -73,7 +73,7 @@ test('De skrivna numeriska slutsvaren stämmer med beräkningarna',()=>{
  if(m&&m[2]){const digits={'⁻':'-','⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9'};shown*=10**Number([...m[2]].map(c=>digits[c]).join(''));}
  const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;
  /* 2026-12-22: svarsraden får vara avrundad till tre värdesiffror (KG-rättningen underkände 543,25 N och liknande). */
- const avrundat=Math.abs(shown-Number(v.toPrecision(3)))<=1e-9*Math.abs(v);
+ const avrundat=[3,4].some(n=>Math.abs(shown-Number(v.toPrecision(n)))<=1e-9*Math.abs(v)); // omgång 131: högst fyra värdesiffror
  if(!avrundat&&!(Math.abs(shown-v)<=tol+1e-10*Math.max(1,Math.abs(v))))failures.push(`${id} del ${i}: skrivet ${shown}, beräknat ${v} ± ${tol}`);checked++;
  });}assert.equal(checked,120);assert.deepEqual(failures,[]);
 });

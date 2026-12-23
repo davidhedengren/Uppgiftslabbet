@@ -6833,7 +6833,7 @@
 ? Vad är en gammal massenhet uttryckt i den nya? Vad är en gammal volymenhet uttryckt i den nya?
 
 ## 0.579
-? Vad skulle föremålet väga om det var massivt? Hur mycket material fattas?
+? Vad skulle kulan väga om den var massiv? Hur mycket material fattas?
 
 ## 0.582
 ? Hur många sekunder är 4 minuter?

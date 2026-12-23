@@ -4769,13 +4769,13 @@
 ? Vilka funktioner har derivatan \(12x^3\)? Vad blir \(C\) när \(F(0)=-1\)?
 
 ## 3.1014
-? Vilken funktion har hastigheten som derivata? Var är bilen när \(t=0\)?
+? Vilken funktion har hastigheten som derivata? Var är cyklisten när \(t=0\)?
 
 ## 3.898
 ? Vilken funktion har hastigheten som derivata? Var är bilen när \(t=0\)?
 
 ## 3.1100
-? Vilken funktion har hastigheten som derivata? Var är bilen när \(t=0\)?
+? Vilken funktion har hastigheten som derivata? På vilken höjd är drönaren när \(t=0\)?
 
 ## 3.1052
 ? Hur skriver du \(F(1)\) med konstanten \(C\) kvar? Vad är \(e^0\)?
