@@ -356,7 +356,7 @@ def nya(u):
     elif i == '4.110':
         u['t'] = p(r'En neuron skickar ut 1 när \(3x-8\ge 0\) och annars 0. Vilket är det minsta heltal x som gör att '
                    'neuronen skickar ut 1?')
-        u['ledtrad'] = p('Pröva x = 2 och x = 3.')
+        u['ledtrad'] = p('Lös 3x − 8 ≥ 0, eller pröva heltal ett i taget.')
         u['s'] = facit([('Pröva heltal',
                          'x = 2: 3 · 2 − 8 = −2, som är mindre än 0. x = 3: 3 · 3 − 8 = 1, som är minst 0.')],
                        'x = 3.')

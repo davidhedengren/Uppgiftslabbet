@@ -88,7 +88,71 @@ NY = [
     ('3.58', 'Jämför', 'A = 4', 'MIN i roten väljer A'),
     ('3.61', 'Räkna', 'L1, L2, L3', 'Löven som undersöks'),
 ]
-GAMLA = ('Räkna', 'Jämför', 'Vägen', 'Slutsats', 'Steg 4')
+# Omgång 11: fler allmänna rubriker (”Resten”, ”Antal”, ”Summera”, ”Lägg ihop”, ”Längden”, ”Billigast” …).
+HJ = 'h(n) = radskillnad + kolumnskillnad'
+NY += [
+    ('0.01', 'Definitionen', 'En algoritm är', 'Vad en algoritm är'),
+    ('0.07', 'Definitionen', 'En agent är', 'Vad en agent är'),
+    ('0.65', 'Ordningen', 'B (lägg', 'Raderna i ordning för BFS'),
+    ('0.65', 'Varför', 'Startnoden läggs in en', 'Varför BFS behöver den ordningen'),
+    ('0.66', 'Ordningen', 'C (lägg', 'Raderna i ordning för DFS'),
+    ('0.66', 'Varför', 'Startnoden läggs i', 'Varför DFS behöver den ordningen'),
+    ('1.127', 'Ordningen', 'Noderna lades', 'Ordningen efter båda stackarna'),
+    ('1.127', 'Varför', 'Varje stack', 'Två vändningar tar ut varandra'),
+    ('1.91', 'Resten', 'H: 1 nod.', 'Noderna som aldrig tas ut'),
+    ('1.92', 'Resten', '0 noder', 'Noderna som aldrig tas ut'),
+    ('1.93', 'Resten', 'H, I, J', 'Noderna som aldrig tas ut'),
+    ('1.94', 'Resten', 'B, E, F, H', 'Noderna som aldrig tas ut'),
+    ('1.95', 'Resten', 'B, E, F:', 'Noderna som aldrig tas ut'),
+    ('1.96', 'Resten', 'B, E, F, H, I, J', 'Noderna som aldrig tas ut'),
+    ('1.108', 'Antal', '6 rum', 'Rummen som BFS undersöker'),
+    ('1.108', 'Antal', '5 rum', 'Rummen som DFS undersöker'),
+    ('2.118', 'Antal', '11 rutor', 'Rutorna som A* tar ut'),
+    ('2.22', 'Summera', '3 + 3 + 1', 'Kostnaden för väg 1'),
+    ('2.22', 'Summera', '3 + 3 + 3', 'Kostnaden för väg 3'),
+    ('2.34', 'Summera', '4 + 3', 'Lägg ihop rutornas kostnader'),
+    ('2.41', 'Kostnaden', 'Alla steg', 'Vägens kostnad, 1 per steg'),
+    ('2.43', 'Kostnaden', 'Alla steg', 'Vägens kostnad, 1 per steg'),
+    ('2.54', 'Kostnaden', 'Alla steg', 'Vägens kostnad, 1 per steg'),
+    ('2.74', 'Kostnaden', 'Alla steg', 'Vägens kostnad, 1 per steg'),
+    ('2.62', 'Summera', '4 + 1 + 2', 'Lägg ihop kanterna längs vägen'),
+    ('2.77', 'Summera', '2 + 3 + 2', 'Lägg ihop kanterna på omvägen'),
+    ('2.79', 'Summa', 'h(n) = 2 + 3', HJ),
+    ('2.80', 'Summa', 'h(n) = 4 + 7', HJ),
+    ('2.80', 'Summa', 'h(n) = 3 + 7', 'h(n) för rutan en rad närmare'),
+    ('2.100', 'Övriga rutor', '4 rutor', 'Rutorna utan lera kostar 1 var'),
+    ('2.101', 'Övriga rutor', '6 rutor', 'Rutorna utan lera kostar 1 var'),
+    ('2.102', 'Övriga rutor', '3 rutor', 'Rutorna utan lera kostar 1 var'),
+    ('2.103', 'Övriga rutor', '4 rutor', 'Rutorna utan lera kostar 1 var'),
+    ('2.113', 'Skillnaden', '13 − 8', 'Den givna vägen minus den billigaste'),
+    ('2.114', 'Skillnaden', '17 − 10', 'Den givna vägen minus den billigaste'),
+    ('2.115', 'Skillnaden', '16 − 10', 'Den givna vägen minus den billigaste'),
+    ('2.116', 'Skillnaden', '19 − 9', 'Den givna vägen minus den billigaste'),
+    ('2.196', 'Skillnaden', '35 − 28', 'Den giriga vägen är längre'),
+    ('2.203', 'Längden', 'S → A → M är', 'Längden på vägen som BFS hittar'),
+    ('2.203', 'Längden', '10 + 11 + 12', 'Längden på vägen som DFS hittar'),
+    ('2.204', 'Längden', '2 · 4', 'Längden på karta 1'),
+    ('2.204', 'Längden', '3 + 12', 'Längden på karta 2'),
+    ('2.205', 'Längden', '10 + 9 + 9', 'Längden med bokstavsordning'),
+    ('2.205', 'Längden', '9 + 9 + 8', 'Längden med omvänd bokstavsordning'),
+    ('2.207', 'Väg 2', '4 + 3 + 5', 'Väg 2 förbrukar minst'),
+    ('2.207', 'Skillnaden', '15 − 12', 'Väg 1 minus väg 2'),
+    ('2.211', 'Lägg ihop', '30 + 35', 'Batteriet på vägen S → A → M'),
+    ('2.211', 'Vägarna', 'S → A → M:', 'Batteriet på varje väg'),
+    ('2.211', 'Minst', 'S → B → C', 'Vägen som använder minst batteri'),
+    ('2.211', 'Kvar', 'Drönaren började', 'Det som är kvar av batteriet'),
+    ('2.212', 'Billigast', 'S → B → M kostar', 'Den billigaste vägen före fällan'),
+    ('2.212', 'Billigast nu', 'S → B → C', 'Den billigaste vägen med fällan'),
+    ('2.214', 'Billigast', '14 liter', 'Den billigaste vägen till M'),
+    ('2.215', 'Lägg ihop', '9 + 14', 'Tiden för S → A → M'),
+    ('2.216', 'Lägg ihop', '5 + 6 + 8', 'Tiden för S → A → C → M'),
+    ('2.217', 'Lägg ihop', '40 + 30', 'Priset för S → A → M'),
+    ('2.217', 'Billigast', 'S → B → A', 'Den billigaste vägen går via B och A'),
+    ('4.109', 'Lägg ihop', '0 + 0 + 5', 'Lägg ihop de tre utdata'),
+]
+GAMLA = ('Räkna', 'Jämför', 'Vägen', 'Slutsats', 'Steg 4', 'Resten', 'Antal', 'Summera', 'Summa', 'Kostnaden',
+         'Övriga rutor', 'Skillnaden', 'Längden', 'Lägg ihop', 'Billigast', 'Definitionen', 'Ordningen', 'Varför',
+         'Vägarna', 'Minst', 'Kvar')
 
 
 def main():
@@ -96,6 +160,10 @@ def main():
     i, j = src.index('['), src.rindex(']') + 1
     bank = json.loads(src[i:j])
     U = {u['id']: u for u in bank}
+    for u in bank:  # 1.91: ”1 noder” blir ”1 nod”.
+        for o in [u] + u.get('spelDelar', []):
+            if isinstance(o.get('s'), str):
+                o['s'] = o['s'].replace('<p>H: 1 noder.</p>', '<p>H: 1 nod.</p>')
     for id_, gammal, borjan, ny in NY:
         u = U[id_]
         g = f'<p class="facit-rubrik">{gammal}</p><p>{borjan}'

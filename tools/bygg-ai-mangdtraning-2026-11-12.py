@@ -253,7 +253,7 @@ def trad_drill(id_, seed, dfs, sammanhang):
         b_txt, b_steg = 'Hur många noder tas aldrig ut?', 'tas ut'
     aldrig = [n for n in alla if n not in ordning]
     b = num(b_txt, [step(f'Trädet har {len(alla)} noder', f'{len(ordning)} av dem {b_steg} innan sökningen stoppar.'),
-                    step('Resten', (f'{lista(aldrig)}: ' if aldrig else '') + f'{len(aldrig)} noder.')],
+                    step('Noderna som aldrig tas ut', (f'{lista(aldrig)}: ' if aldrig else '') + f'{len(aldrig)} ' + ('nod.' if len(aldrig) == 1 else 'noder.'))],
             len(aldrig), 'Räkna alla noder i trädet och dra bort dem som hinner undersökas.', 2)
     c = lst('Vilken väg till målet hittar sökningen?',
             [step('Följ trädet från målet upp till S', f'{pil(vag)}.')], vag,

@@ -181,7 +181,7 @@ def t358():
     intro = (fig(vals, False, 'Spelträd med MIN i roten och MAX-noderna A och B. Löven heter L1–L4.') + AB +
              p('A är redan undersökt och har värdet 4. Sökningen har just utvärderat B:s första löv, L3 = 6.'))
     a = num('B är en MAX-nod. Vilket är det minsta värde B kan få?', [step('MAX väljer största värdet', 'B har redan 6 att välja, så B blir minst 6.')], 6,
-            'Kan MAX välja något sämre än 6 när 6 finns?', 3)
+            'Ett av B:s barn är redan undersökt. Kan MAX i B välja något sämre än det barnets värde?', 3)
     b = mc('Behöver lövet L4 undersökas?', 'B ≥ 6 är sämre för MIN än A = 4',
            'Roten är en MIN-nod och har redan 4 via A. B blir minst 6, vilket är sämre för MIN. Roten väljer A vad L4 än är.',
            [('Nej, roten väljer A ändå', True, 'B ≥ 6 är större än A = 4, och MIN vill ha lågt värde.'),
