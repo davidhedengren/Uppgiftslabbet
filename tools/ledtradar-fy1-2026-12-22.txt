@@ -436,7 +436,7 @@
 ## 4.586
 ?a Hur stor del av tyngdkraften verkar längs backen? Hur stor är den delen för ett kilogram?
 ## 4.589
-? Vilka krafter verkar längs planet? Hur stor är normalkraften?
+? Vilka krafter verkar längs backen? Hur stor är normalkraften?
 ## 4.592
 ? Vilka krafter längs underlaget är precis lika stora när patienten börjar glida?
 ## 4.607
@@ -555,7 +555,7 @@
 ## 5.535
 ? Hur beror arbetet på hur långt fjädern är utdragen? Är den spänd redan från början?
 ## 4.636
-?b Vilken kraft är störst när lådan accelererar uppåt? Hur stor är skillnaden?
+?b Vilken kraft är störst när motorn accelererar uppåt? Hur stor är skillnaden?
 ## 4.637
 ? Hur stor är tyngdkraften? Hur mycket mer kan kabeln dra?
 ## 4.640

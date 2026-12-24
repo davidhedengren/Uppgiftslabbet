@@ -8,6 +8,7 @@ const texts=q=>[...q.t.matchAll(/<text\b([^>]*)>([^<]*)<\/text>/g)].map(m=>({x:+
 const vectors=(q,color)=>[...q.t.matchAll(/<path\b[^>]*>/g)].map(m=>m[0]).filter(t=>attr(t,'stroke')===color&&attr(t,'stroke-width')==='3').map(t=>attr(t,'d').match(/^M([\d.]+) ([\d.]+)L([\d.]+) ([\d.]+)$/)).filter(Boolean).map(m=>({a:[+m[1],+m[2]],b:[+m[3],+m[4]]}));
 test('Kompassernas facit följer fältet från N till S vid den utritade positionen',()=>{
  for(let n=230;n<=240;n++){
+  if([232,236,238].includes(n))continue; // visar nålen och frågar efter polen sedan 2026-12-24, se tvillingkort-flerval-2026-12-24.test.js
   const q=get(`3.${n}`),ts=texts(q),N=ts.find(t=>t.text==='N'),S=ts.find(t=>t.text==='S');
   const ring=[...q.t.matchAll(/<circle\b[^>]*>/g)].map(m=>m[0]).find(t=>attr(t,'r')==='23');assert.ok(ring,q.id);
   const P=[+attr(ring,'cx'),+attr(ring,'cy')];

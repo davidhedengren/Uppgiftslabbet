@@ -1855,7 +1855,7 @@
 ?c Hur mycket större blir \(t^2\) när \(t\) blir dubbelt så stort?
 
 ## 3.72
-? Hur många gånger större är tyngdaccelerationen på jorden än på månen? Hur beror falltiden på den?
+? Hur många gånger så stor är tyngdaccelerationen på jorden som på månen? Hur beror falltiden på den?
 
 ## 3.73
 ? Hur långt behöver planet för att nå 65 m/s? Är banan längre eller kortare än så?
@@ -3673,8 +3673,8 @@
 
 ## 4.636
 ? Åt vilket håll är accelerationen i varje fall? Ska repet då dra mer eller mindre än tyngdkraften?
-?a Vilka två krafter verkar på lådan? Vad gäller när den är i vila?
-?c Åt vilket håll är accelerationen när lådan bromsar på väg upp?
+?a Vilka två krafter verkar på motorn? Vad gäller när den är i vila?
+?c Åt vilket håll är accelerationen när motorn bromsar på väg upp?
 
 ## 4.638
 ? Är linans kraft större eller mindre än tyngdkraften? Hur mycket bär linan av varje kilogram?
@@ -3717,7 +3717,7 @@
 ? Hur stor tyngdkraft har 60 kg?
 
 ## 4.809
-? Hur stor är tyngdkraften på lådan? Hur stor är den på varje kilogram?
+? Hur stor är tyngdkraften på gasflaskan? Hur stor är den på varje kilogram?
 
 ## 4.810
 ? Vilken kraft drar katten nedåt? Hur stor måste pallens kraft vara?
@@ -3759,7 +3759,7 @@
 ? Hur stor är Leos tyngdkraft? Hur stor kraft krävs dessutom för accelerationen?
 
 ## 4.1111
-? Vilken del av tyngdkraften trycker lådan mot rampen?
+? Vilken del av tyngdkraften trycker väskan mot rampen?
 
 ## 4.1113
 ? Hur stor kraft från vågen behöver varje kilogram när hissen accelererar uppåt?
@@ -3768,7 +3768,7 @@
 ? Hur mycket större är kabelns kraft än hissens tyngdkraft? Vilken acceleration får passageraren?
 
 ## 4.1117
-? Hur stor är lådans tyngdkraft? Hur mycket mer får golvplattan trycka?
+? Hur stor är statyns tyngdkraft? Hur mycket mer får golvplattan trycka?
 
 ## 4.1118
 ? Hur stor del av din kraft är riktad nedåt? Vad mer trycker mot golvet?
@@ -5132,7 +5132,7 @@
 
 ## 4.604
 ? Hur stora delar har 600 N längs planet och vinkelrätt mot det?
-?a Hur mycket lyfter dragkraften lådan från planet? Hur stor är då normalkraften?
+?a Hur mycket lyfter dragkraften frysboxen från planet? Hur stor är då normalkraften?
 ?b Hur stor del av 600 N är riktad uppför? Vilka två krafter drar ifrån?
 
 ## 4.605
@@ -5146,7 +5146,7 @@
 ## 4.610
 ? Åt vilket håll verkar friktionen på väg uppför, och åt vilket håll på väg nedför?
 ?a Hur mycket drar tyngdkraften varje kilogram nedför? Hur mycket tar friktionen?
-?b Vilka två krafter bromsar lådan på väg uppför? Vilken fart har den när den vänder?
+?b Vilka två krafter bromsar boken på väg uppför? Vilken fart har den när den vänder?
 ?c Är accelerationen lika stor upp som ned? Hur lång är sträckan åt varje håll?
 
 ## 4.611
@@ -5268,7 +5268,7 @@
 ? Vilken kraft drar skateboarden framåt? Hur mycket får varje kilogram?
 
 ## 4.1196
-? Hur stor del av lådans tyngdkraft försöker få den att glida ned?
+? Hur stor del av vagnens tyngdkraft försöker få den att rulla ned?
 
 ## 4.1197
 ? Vilka två sidor i triangeln är kända? Vilken av dem står mitt emot vinkeln?

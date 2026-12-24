@@ -24,7 +24,7 @@ test('Fy1: massa och tyngd på månen, resultant mot rörelsen',()=>{
   assert.equal(ratt(F1.get('4.1052')),'80 kg och 130 N');assert.equal(Math.round(80*1.62),130);
   const q=F1.get('4.918');assert.match(q.t,/>Ali 100 N</);assert.match(q.t,/>Bea 80 N</);assert.match(q.t,/>friktion 45 N</);assert.equal(100-80-45,-25);assert.equal(ratt(q),'25 N åt vänster')});
 // f'(x) räknas direkt ur frågans formel
-const der=q=>{const m=q.t.match(/f'\(x\)=(.+?)\\\)/)[1];return new Function('x','return '+m.replace(/\^/g,'**').replace(/^-\(/,'-1*(').replace(/\)\(/g,')*('))};
+const der=q=>{const m=q.t.match(/f'\(x\)=(.+?)\\\)/)[1];return new Function('x','return '+m.replace(/\^/g,'**').replace(/^-\(/,'-1*(').replace(/([)\d])\(/g,'$1*('))};
 test('Ma3c: extrempunktens sort stämmer med derivatans tecken',()=>{const sort=new Set();for(const id of ['3.853','3.926','3.978','3.979','3.1112']){const q=C.get(id),f=der(q),a=Number(q.t.match(/där \\\(x=(-?\d+)\\\)/)[1]);
   const v=Math.sign(f(a-.1)),h=Math.sign(f(a+.1));const r=v===h?'En terrasspunkt':v>0?'En maximipunkt':'En minimipunkt';assert.equal(ratt(q),r,id);sort.add(r)}assert.equal(sort.size,3)});
 test('Ma3c: intervallen för växande och avtagande stämmer',()=>{const sort=new Set();for(const id of ['3.872','3.927','3.930','3.999','3.1000','3.1111']){const q=C.get(id),f=der(q),vill=/är \\\(f\\\) växande/.test(q.t)?1:-1;

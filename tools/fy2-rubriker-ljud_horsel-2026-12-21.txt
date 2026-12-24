@@ -392,7 +392,7 @@ $ L=10\lg\frac{1,32\cdot10^{-4}}{10^{-12}}\approx81,2~dB
 a)
 # Intensiteterna jämförs: \(\dfrac{I_2}{I_1}=10^{\Delta L/10}\)
 $ \frac{I_2}{I_1}=10^{5,0/10}\approx3,2
-= Den starkare källan har 3,2 gånger större intensitet.
+= Den starkare källan har 3,2 gånger så stor intensitet.
 b)
 # Skillnaden i ljudnivå: \(\Delta L=10\lg\dfrac{I_2}{I_1}\)
 $ \Delta L=10\lg100=20~dB
@@ -417,13 +417,13 @@ a)
 $ r^2=100^2+100^2=20 000~m^2
 # Effekten är densamma på alla avstånd: \(\dfrac{I_1}{I_2}=\dfrac{r_2^2}{r_1^2}\)
 $ \frac{I_1}{I_2}=\frac{20 000}{100^2}=2,0
-= Adam uppfattar 2,0 gånger större intensitet än Bo.
+= Adam uppfattar 2,0 gånger så stor intensitet som Bo.
 b)
 # Cecilias avstånd till explosionen med Pythagoras sats: \(r^2=a^2+b^2\)
 $ r^2=100^2+200^2=50 000~m^2
 # Effekten är densamma på alla avstånd: \(\dfrac{I_1}{I_2}=\dfrac{r_2^2}{r_1^2}\)
 $ \frac{I_1}{I_2}=\frac{50 000}{100^2}=5,0
-= Adam uppfattar 5,0 gånger större intensitet än Cecilia.
+= Adam uppfattar 5,0 gånger så stor intensitet som Cecilia.
 ## 2.347
 ? Hur stor del av bilarna finns kvar på kvällen? Hur stor del av intensiteten finns då kvar?
 # Intensiteten är proportionell mot antalet bilar

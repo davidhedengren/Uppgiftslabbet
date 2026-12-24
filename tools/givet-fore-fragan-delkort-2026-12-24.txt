@@ -81,10 +81,10 @@
 4.720a | Hopparen accelererar med 0,500 m/s² nedåt. Hur stort är luftmotståndet?
 4.720b | Hopparen faller med konstant fart. Hur stort är luftmotståndet?
 4.720c | Hopparen bromsas med en acceleration på 0,300 m/s² uppåt. Hur stort är luftmotståndet?
-4.636i | En låda med massan 50 kg hänger i ett rep.
-4.636a | Lådan hänger stilla. Bestäm spännkraften i repet.
-4.636b | Lådan rör sig uppåt och accelererar med 5,0 m/s². Bestäm spännkraften i repet.
-4.636c | Lådan rör sig uppåt men bromsar med 5,0 m/s². Bestäm spännkraften i repet.
+4.636i | En motor med massan 50 kg hänger i ett rep.
+4.636a | Motorn hänger stilla. Bestäm spännkraften i repet.
+4.636b | Motorn rör sig uppåt och accelererar med 5,0 m/s². Bestäm spännkraften i repet.
+4.636c | Motorn rör sig uppåt men bromsar med 5,0 m/s². Bestäm spännkraften i repet.
 4.647i | I taket på en hiss sitter en fjäder med fjäderkonstanten 405 N/m. I fjädern hänger en vikt med massan 2,00 kg. Vikten är stilla i förhållande till hissen.
 4.647a | Hissen står stilla. Hur mycket är fjädern förlängd?
 4.647b | Hissen accelererar uppåt med 3,2 m/s². Hur mycket är fjädern förlängd?

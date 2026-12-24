@@ -1,0 +1,92 @@
+fy1 3.72 | Hur många gånger längre tid tar fallet på månen? | Hur många gånger så lång tid tar fallet på månen?
+fy1 3.72 | \(2{,}46\) gånger längre tid på månen. | \(2{,}46\) gånger så lång tid på månen.
+fy1 3.72 | Hur många gånger större är tyngdaccelerationen på jorden än på månen? | Hur många gånger så stor är tyngdaccelerationen på jorden som på månen?
+fy1 3.164 | Hur många gånger längre blir den på is? | Hur många gånger så lång blir den på is?
+fy1 3.164 | Cirka 4,7 gånger längre. | Bromssträckan blir cirka 4,7 gånger så lång på is.
+fy1 4.72 | Hur många gånger större är hinkens tyngd än vevkraften? | Hur många gånger så stor är hinkens tyngd som vevkraften?
+fy1 4.72 | Cirka 4,4 gånger större. | Hinkens tyngd är cirka 4,4 gånger så stor som vevkraften.
+fy1 4.72 | Handen rör sig 4,4 gånger längre än hinken. | Handen rör sig 4,4 gånger så långt som hinken.
+fy1 4.128 | 3,75 gånger större, så dörren | 3,75 gånger så stort, så dörren
+fy1 4.190 | Hur många gånger större är tyngdkraften på roboten på jorden än på Mars? | Hur många gånger så stor är tyngdkraften på roboten på jorden som på Mars?
+fy1 4.190 | Tyngdkraften är 2,65 gånger större på jorden. | Tyngdkraften är 2,65 gånger så stor på jorden.
+fy1 6.176 | 20,0 gånger större | 20,0 gånger så stort
+fy1 5.507 | Hur många gånger större fart har det lättare föremålet? | Hur många gånger så stor fart har det lättare föremålet?
+fy1 5.507 | 2,19 gånger större fart | 2,19 gånger så stor fart
+fy1 4.761 | Hur många gånger större tyngdkraft påverkas ett föremål av på planet B än på planet A? | Hur många gånger så stor är tyngdkraften på ett föremål på planet B som på planet A?
+fy1 4.761 | Tyngdkraften är 2,5 gånger större på planet B. | Tyngdkraften är 2,5 gånger så stor på planet B.
+fy1 9.754 | Hur många gånger mer energi per nukleon ger fusionen? | Hur många gånger så mycket energi per nukleon ger fusionen?
+fy1 9.754 | Cirka 4,2 gånger mer. | Fusionen ger cirka 4,2 gånger så mycket energi per nukleon.
+fy1 9.927 | cirka 3,5 gånger större än gravitationen | cirka 3,5 gånger så stor som gravitationen
+fy2 1.10 | Hur många gånger tyngre än vanligt känner sig passageraren? | Hur många gånger så tung som vanligt känner sig passageraren?
+fy2 1.10 | cirka 2,4 gånger tyngre än vanligt | cirka 2,4 gånger så tung som vanligt
+fy2 1.32 | Hur många gånger större är B:s fart respektive acceleration än A:s? | Hur många gånger så stora är B:s fart och acceleration som A:s?
+fy2 1.32 | är 2,5 gånger större för B. | är 2,5 gånger så stora för B.
+fy2 1.69 | Hur många gånger större blir värdena på månen? | Hur många gånger så stora blir värdena på månen?
+fy2 1.69 | Hur många gånger större är de tre värdena på månen? | Hur många gånger så stora är de tre värdena på månen?
+fy2 1.69 | Alla tre är cirka 6,1 gånger större, eftersom tyngdaccelerationen är 6,1 gånger mindre. | Alla tre är cirka 6,1 gånger så stora på månen, eftersom tyngdaccelerationen är 6,1 gånger så stor på jorden.
+fy2 5.36 | Hur många gånger högre är A:s yttemperatur än B:s? | Hur många gånger så hög är A:s yttemperatur som B:s?
+fy2 5.36 | Stjärna A har 1,26 gånger högre yttemperatur än B. | A:s yttemperatur är 1,26 gånger så hög som B:s.
+fy2 5.36 | Hur många gånger större luminositet har A? | Hur många gånger så stor luminositet har A?
+fy2 2.340 | Hur många gånger större intensitet har den starkare? | Hur många gånger så stor intensitet har den starkare?
+fy2 2.340 | En ljudkälla har 100 gånger större intensitet än en annan. | En ljudkälla har 100 gånger så stor intensitet som en annan.
+fy2 2.340 | 3,2 gånger större intensitet. | 3,2 gånger så stor intensitet.
+fy2 2.344 | Hur många gånger större intensitet uppfattar Adam än Bo? | Hur många gånger så stor intensitet uppfattar Adam som Bo?
+fy2 2.344 | Hur många gånger större intensitet uppfattar Adam än Cecilia? | Hur många gånger så stor intensitet uppfattar Adam som Cecilia?
+fy2 2.344 | 2,0 gånger större intensitet än Bo. | 2,0 gånger så stor intensitet som Bo.
+fy2 2.344 | 5,0 gånger större intensitet än Cecilia. | 5,0 gånger så stor intensitet som Cecilia.
+fy2 5.361 | Hur många gånger större luminositet än solen har Bellatrix? | Hur många gånger så stor luminositet som solen har Bellatrix?
+fy2 5.361 | Hur många gånger större radie än solen har Bellatrix? | Hur många gånger så stor radie som solen har Bellatrix?
+fy2 5.361 | gånger större luminositet än solen. | gånger så stor luminositet som solen.
+fy2 5.361 | 2,2 gånger större radie än solen. | 2,2 gånger så stor radie som solen.
+fy2 5.363 | Hur många gånger större luminositet har A än B? | Hur många gånger så stor luminositet har A som B?
+fy2 5.363 | 3,7 gånger större luminositet än B. | 3,7 gånger så stor luminositet som B.
+fy2 5.363 | A har 3,69 gånger större luminositet än B. | A har 3,69 gånger så stor luminositet som B.
+fy2 1.144 | 1,5 gånger större | 1,5 gånger så stor
+ma1 0.1040 | blir 1,5 gånger större. | blir 1,5 gånger så stora.
+ma1 0.1040 | Hur många gånger större blir arean? | Hur många gånger så stor blir arean?
+ma1 3.24 | Hur många gånger större är 45 % än 18 %? | Vilket tal ska 18 % multipliceras med för att bli 45 %?
+ma1 3.25 | Hur många gånger större är index 2025 än index det år då priset är känt? | Vilken är förändringsfaktorn från index det år då priset är känt till index 2025?
+ma1 3.38 | Hur många gånger större är 680 000 än 550 000? | Vilken är förändringsfaktorn från 550 000 till 680 000?
+ma1 3.62 | Hur många gånger större blev antalet? | Hur många gånger så stort blev antalet?
+ma1 3.62 | Hur många gånger större är 121 än 100? | Vilken är förändringsfaktorn från 100 till 121?
+ma1 3.63 | Hur många gånger större blev befolkningen? | Med vilken faktor växte befolkningen?
+ma1 3.73 | Hur många gånger större har lönen blivit? Hur många gånger större har priserna blivit? | Vilken förändringsfaktor har lönen? Vilken har priserna?
+ma1 3.75 | Hur många gånger större är 108 000 än 40 000? Hur många gånger större är 330 än 120? | Vilken är förändringsfaktorn från 40 000 till 108 000? Vilken är den från 120 till 330?
+ma1 3.103 | Hur många gånger större är 575 än 500? | Vilken är förändringsfaktorn från 500 till 575?
+ma1 3.109 | Hur många gånger lägre var priserna 2010 än 2025? Hur många gånger lägre var de 2000 än 2010? | Hur stor del av priserna 2025 var priserna 2010? Hur stor del av priserna 2010 var priserna 2000?
+ma1 3.130 | Hur många gånger större är försäljningspriset än inköpspriset? | Vilken är förändringsfaktorn från inköpspriset till försäljningspriset?
+ma1 3.135 | Hur många gånger större eller mindre blir varje mängd? | Vilken förändringsfaktor har varje mängd?
+ma1 3.135 | Hur många gånger större är 1 440 än 1 000? | Vilken är förändringsfaktorn från 1 000 till 1 440?
+ma1 3.135 | Hur många gånger större är 400 än 50? | Vilken är förändringsfaktorn från 50 till 400?
+ma1 3.150 | Hur många gånger större är 900 än 720? | Vilken är förändringsfaktorn från 720 till 900?
+ma1 3.460 | Hur många gånger större är 200 än 160? | Vilken är förändringsfaktorn från 160 till 200?
+ma1 3.478 | Hur många gånger större är 546 än 420? | Vilken är förändringsfaktorn från 420 till 546?
+ma1 3.526 | Hur många gånger större är konto B från början? | Hur många gånger så mycket finns det på konto B från början?
+ma1 3.536 | Hur många gånger högre är priserna när indexet är 138? | Hur många gånger så höga är priserna när indexet är 138?
+ma1 3.600 | Hur många gånger större blev antalet på två år? | Vilken förändringsfaktor har antalet på två år?
+ma1 3.605 | Hur många gånger fler invånare blev det? | Med vilken faktor ändrades antalet invånare?
+ma1 3.609 | Hur många gånger större är 640 än 512? | Vilken är förändringsfaktorn från 512 till 640?
+ma1 3.612 | Hur många gånger större är 31 000 än 26 000? | Vilken är förändringsfaktorn från 26 000 till 31 000?
+ma1 3.631 | Hur många gånger större har beloppet blivit? | Vilken förändringsfaktor har beloppet under hela tiden?
+ma1 5.154 | För vilket värde på \(p\) är chansen att lyckas minst två gånger större än 50 %? | För vilket värde på \(p\) är den sannolikheten större än 50 %?
+ma1 5.492 | alltså hur många gånger större den blev. | alltså hur många gånger så stor den blev.
+ma1 5.492 | Relativ risk: hur många gånger större | Relativ risk: den nya risken delad med den gamla
+ma1 5.492 | Hur många gånger större blev risken? | Hur många gånger så stor blev risken?
+ma1 5.493 | Den relativa ökningen anger hur många gånger större risken blev, inte hur många fler som drabbas. | Den relativa ökningen anger i procent hur mycket risken ökade, inte hur många fler som drabbas.
+ma1 5.493 | anger hur många gånger större risken blev. | anger hur många gånger så stor risken blev.
+ma1 5.553 | Hur många gånger större måste stickprovet bli för att | Hur många gånger så stort måste stickprovet bli för att
+ma1 5.554 | Hur många gånger större är stickprovet? | Hur många gånger så stort är det nya stickprovet?
+ma1 5.632 | Hur många gånger högre är risken per kilometer med bil än med buss? | Hur många gånger så hög är risken per kilometer med bil som med buss?
+ma1 5.632 | Hur många gånger större: dela värdena | Risken med bil delad med risken med buss
+ma1 5.673 | Hur många gånger mindre ska felmarginalen bli? Tänk på att stickprovet då måste bli kvadraten på det talet gånger större. | Med vilken faktor ska felmarginalen minska? Hur beror den på roten ur stickprovets storlek?
+ma1 5.673 | Felmarginalen ska bli 2,5 gånger mindre | Den gamla felmarginalen är 2,5 gånger så stor som den nya
+ma1 5.673 | Då måste \(\sqrt n\) bli 2,5 gånger större och \(n\) bli \(2{,}5^2\) gånger större | Då måste \(\sqrt n\) bli 2,5 gånger så stort och \(n\) bli \(2{,}5^2\) gånger så stort
+ma1 3.106 | Hur många gånger större är antalet efter två år? | Vilken är förändringsfaktorn från 200 till 242?
+ma1 3.132 | Hur många gånger större är medlemsantalet efter två år? | Vilken är förändringsfaktorn från 2 500 till 2 704? Hur många år gäller den för?
+ma1 3.192 | Hur många gånger större än 3 000 kr är skulden efter ett år? | Vilken är den totala förändringsfaktorn för ett år?
+ma1 3.194 | Hur många gånger större blir volymen? | Hur många gånger så stor blir volymen?
+ma1 3.407 | Hur många gånger större än 6,3 är 63 000? | Dela 63 000 med 6,3
+ma1 3.416 | Hur många gånger längre är sidan i kub B än i kub A? | Hur många gånger så lång är sidan i kub B som i kub A?
+ma1 3.470 | Hur många gånger större än 100 är 250? | Hur många gånger så stort som 100 är 250?
+ma1 3.498 | Hur många gånger fler användare finns efter två år? | Vilken är förändringsfaktorn från 400 till 576? Hur många år gäller den för?
+ma1 3.504 | Hur många gånger högre är priset efter tre år? | Vilken är förändringsfaktorn från 120 till 150?

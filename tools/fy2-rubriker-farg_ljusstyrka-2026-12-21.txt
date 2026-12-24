@@ -173,11 +173,11 @@ a)
 # Absolut magnitud jämfört med solen: \(M=4,74-2,5\lg\dfrac{L}{L_\odot}\), lös ut \(\dfrac{L}{L_\odot}\)
 $ \lg\frac{L}{L_\odot}=\frac{4,74-(-2,8)}{2,5}=3,016
 $ \frac{L}{L_\odot}=10^{3,016}\approx1040
-= Bellatrix har cirka 1 040 gånger större luminositet än solen.
+= Bellatrix har cirka 1 040 gånger så stor luminositet som solen.
 b)
 # Stefan–Boltzmanns lag jämfört med solen: \(\dfrac{L}{L_\odot}=\left(\dfrac{R}{R_\odot}\right)^2\left(\dfrac{T}{T_\odot}\right)^4\), lös ut \(\dfrac{R}{R_\odot}\)
 $ \frac{R}{R_\odot}=\sqrt{1040}\cdot\left(\frac{5772}{22000}\right)^2\approx2,2
-= Bellatrix har cirka 2,2 gånger större radie än solen.
+= Bellatrix har cirka 2,2 gånger så stor radie som solen.
 ## 5.362
 ? Hur hör luminositeten ihop med radien och temperaturen? Vad säger den om magnituden?
 ?a Hur hör luminositeten ihop med radien och temperaturen?
@@ -198,7 +198,7 @@ a)
 # Stefan–Boltzmanns lag: \(L=4\pi R^2\sigma T^4\)
 Konstanterna förkortas bort när luminositeterna delas med varandra.
 $ \frac{L_A}{L_B}=3^2\cdot0,8^4\approx3,69
-= Stjärna A har 3,7 gånger större luminositet än B.
+= Stjärna A har 3,7 gånger så stor luminositet som B.
 b)
 # Skillnaden i magnitud: \(\Delta M=2,5\lg\dfrac{L_A}{L_B}\)
 $ \Delta M=2,5\lg3,69\approx1,42

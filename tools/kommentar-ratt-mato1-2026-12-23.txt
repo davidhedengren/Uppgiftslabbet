@@ -69,11 +69,11 @@
 3.880|Derivatan är negativ före \(x=-4\) och positiv efter.
 3.894|En kvadrat med minustecken är högst noll, så värdet är högst 7.
 3.916|En kvadrat är minst noll, så värdet är minst 3.
-3.926|Derivatan är noll där utan att byta tecken.
+3.926|Faktorn \(x^2\) byter inte tecken vid \(x=0\), så derivatan är negativ både före och efter.
 3.927|Där är \(x+4\) positiv och \(x-2\) negativ.
 3.930|Där har faktorerna samma tecken, och minustecknet gör derivatan negativ.
 3.970|Derivatan är positiv före \(x=-2\) och negativ efter.
-3.974|Derivatan är negativ före \(x=-3\) och positiv efter.
+3.974|Derivatan är negativ före \(x=3\) och positiv efter.
 3.978|Derivatan är noll där men negativ på båda sidor, så funktionen avtar hela vägen.
 3.979|\((x+4)^3\) är negativ före \(x=-4\) och positiv efter.
 3.999|Där är \(x+3\) positiv och \(x-2\) negativ.
@@ -81,7 +81,7 @@
 3.1025|\(-(x-2)^2\) är högst noll, så värdet är högst 8.
 1.539|Nämnaren är noll när \(x=2\), och förenklingen gäller bara för andra \(x\).
 2.771|Derivatan är \(2e^{0{,}5x}\), och \(4e^{0{,}5x}\) är \(f(x)-7\).
-3.1086|Derivatan är positiv före \(x=-6\) och negativ efter.
+3.1086|Derivatan är positiv före \(x=6\) och negativ efter.
 3.1111|Där är båda faktorerna negativa, och produkten blir positiv.
 3.1112|Minustecknet gör derivatan positiv före \(x=-2\) och negativ efter.
 3.1113|\((x-6)^2\) är minst noll, så värdet är minst 8.

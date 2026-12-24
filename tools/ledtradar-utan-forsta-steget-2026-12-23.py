@@ -120,7 +120,7 @@ LED = {
     'ma1': {
         '2.182': r'Vilka termer innehåller \(a\), och vad kan du bryta ut? För vilket \(x\) spelar värdet på \(a\) ingen roll?',
         '3.61': r'Vilken förändringsfaktor har varje steg? Vad ska produkten av de tre faktorerna vara?',
-        '3.63': r'Hur många gånger större blev befolkningen? Vilken årlig förändringsfaktor ger det efter 130 år?',
+        '3.63': r'Med vilken faktor växte befolkningen? Vilken årlig förändringsfaktor ger det efter 130 år?',
         '3.186b': r'Vilken förändringsfaktor har kontot? Hur stor ska den totala förändringsfaktorn bli för att beloppet ska fördubblas?',
     },
     'matf1': {

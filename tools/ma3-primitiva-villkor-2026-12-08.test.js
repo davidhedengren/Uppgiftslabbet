@@ -89,7 +89,7 @@ test('språkgenomläsningen av äldre kort', () => {
   assert.doesNotMatch(Q('3.1011').t, /decimaler/);
   assert.match(Q('3.1011').kgInstruktion, /två decimaler/);
   assert.match(Q('3.1261').t, /<p>När är volymen störst, och hur stor är den då\?<\/p>$/);
-  assert.doesNotMatch(Q('3.353').t + Q('3.354').t, /\(1;/);
+  assert.doesNotMatch((Q('3.353').t + Q('3.354').t).replace(/<svg[\s\S]*?<\/svg>/g, ''), /\(1;/);
   assert.doesNotMatch(Q('3.1147').kgInstruktion, /Svara exakt/);
   const mall = ['3.22', '3.28', '3.34', '3.154', '3.166', '3.310', '3.354'].map((id) => Q(id).ledtrad);
   assert.equal(new Set(mall).size, mall.length);

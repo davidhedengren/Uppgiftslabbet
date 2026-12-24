@@ -656,7 +656,7 @@ c)
 # Alla tre storheterna är omvänt proportionella mot \(g\)
 Flygtiden är \(\dfrac{2v_{0y}}{g}\), höjden \(\dfrac{v_{0y}^2}{2g}\) och kastlängden \(\dfrac{2v_{0x}v_{0y}}{g}\). Starthastigheten är densamma.
 $ \frac{9,82}{1,62}\approx6,1
-= Alla tre är cirka 6,1 gånger större, eftersom tyngdaccelerationen är 6,1 gånger mindre.
+= Alla tre är cirka 6,1 gånger så stora på månen, eftersom tyngdaccelerationen är 6,1 gånger så stor på jorden.
 ## 1.70
 ? Vilken komposant av bollens hastighet påverkas av att målvakten springer?
 ?a Vilken komposant av bollens hastighet påverkas av att målvakten springer?
