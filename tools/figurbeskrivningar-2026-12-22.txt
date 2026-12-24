@@ -366,13 +366,13 @@ ma1 2.242 91ca2f731b | Diagram med tid (h) från 0 till 5 på den vågräta axel
 ma1 2.261 39416f93d2 | Diagram med tid (h) från 0 till 8 på den vågräta axeln och temperatur (°C) från 0 till 24 på den lodräta. En streckad linje går rakt från (0; 18) till (8; 18). Graf T är en rät linje från (0; 6) till (8; 22).
 ma1 3.21 1d351ad1f4 | Parallellogram med basen a och höjden b samt en triangel med basen 0,4a och höjden b.
 ma1 4.87 588fffcac6 | Två vektorer från origo. Vektorn u går till punkten (4, 2) och vektorn v till punkten (1, 5).
-ma1 4.100 ac7bc1df79 | Koordinatsystem med vektorn v från origo. Pilens spets ligger 4 steg åt höger och 3 steg uppåt.
-ma1 4.130 b2ba0018a3 | Koordinatsystem med två vektorer från origo. Vektorn u går till (2, 4) och vektorn v till (4, 1).
+ma1 4.100 285464c65c | Koordinatsystem med vektorn v från origo. Pilens spets ligger 4 steg åt höger och 3 steg uppåt.
+ma1 4.130 0bec423e3e | Koordinatsystem med två vektorer från origo. Vektorn u går till (2, 4) och vektorn v till (4, 1).
 ma1 5.38 421e5d186d | Tre lyckohjul med lika stora fält. Hjul A har talen 1, 2, 3 och 4. Hjul B har talen 2, 5 och 8. Hjul C har talen 1 och 3.
 ma1 5.77 766ab69973 | Spridningsdiagram med punkterna (1, 7), (2, 12), (3, 4), (4, 10), (5, 6), (6, 13) och (7, 5).
 ma1 5.166 be2d1648cf | Spridningsdiagram med punkterna (1, 3), (2, 4), (3, 6), (4, 7), (5, 9), (6, 10) och (7, 13).
 mato1 1.176 da7a0490ff | V-formad graf. Den går rakt från (−3; 5) till (−1; 1) och sedan rakt genom (0; 3) till (1; 5).
 mato1 1.179 fd6cda2d73 | V-formad graf. Den går rakt från (−4; 3) till (1; −2) och sedan rakt till (4; 1).
-mato1 4.142 d697175fba | Tillåtet område i form av en femhörning med hörnen (0; 0), (0; 5), (3; 5), (6; 2) och (6; 0).
-mato1 4.145 46d71ddfaa | Tillåtet område i form av en femhörning med hörnen (0; 0), (0; 4), (2; 6), (6; 2) och (7; 0).
-mato1 4.148 d0dfb2b541 | Tillåtet område i form av en fyrhörning med hörnen (0; 0), (0; 7), (4; 5) och (8; 0).
+mato1 4.142 4bb9eac64f | Tillåtet område i form av en femhörning med hörnen (0; 0), (0; 5), (3; 5), (6; 2) och (6; 0).
+mato1 4.145 1f4517a193 | Tillåtet område i form av en femhörning med hörnen (0; 0), (0; 4), (2; 6), (6; 2) och (7; 0).
+mato1 4.148 ed5afc99c0 | Tillåtet område i form av en fyrhörning med hörnen (0; 0), (0; 7), (4; 5) och (8; 0).

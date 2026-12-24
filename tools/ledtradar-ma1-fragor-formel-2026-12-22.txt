@@ -3016,7 +3016,7 @@
 ? Hur stor del av 6 400 är 4 900? Vilken faktor per år ger det efter två år?
 
 ## 3.602
-? Hur många år är det mellan de två staplarna? Vilket tal upphöjt till det antalet ger hela ökningen?
+? Hur många år är det mellan den första och den sista punkten? Vilket tal upphöjt till det antalet ger hela ökningen?
 
 ## 3.603
 ? Vilken faktor hör till 26,25 % ökning? Vilket tal upphöjt till 4 ger den?
