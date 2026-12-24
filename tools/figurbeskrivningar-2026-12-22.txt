@@ -23,11 +23,11 @@ fy1 3.10 be3a9845da | Motorcykel i två lägen på en rak väg. I det första ä
 fy1 3.11 8e39cd918f | Diagram med t (s) från 0 till 26 på den vågräta axeln och h (m) från 0 till 14 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (6; 12), (14; 12), (20; 4) och (26; 4).
 fy1 3.12 7f110440ef | Diagram med t (s) från 0 till 20 på den vågräta axeln och v (m/s) från −6 till 4 på den lodräta. Grafen består av raka delar mellan punkterna (0; 4), (12; 4), (12; 0), (16; 0), (16; −6) och (22; −6).
 fy1 3.13 b27f4ce121 | Diagram med t (s) från 0 till 20 på den vågräta axeln och s (m) från 0 till 120 på den lodräta. Graf A är en rät linje från (0; 0) till (20; 120). Graf B är en rät linje från (0; 20) till (20; 100).
-fy1 3.240 0bb9da35e3 | Diagram med t (s) från 0 till 4 på den vågräta axeln och x (m) från 0 till 10 på den lodräta. Grafen är en rät linje från (0; 0) till (4; 10).
+fy1 3.240 735a9fdf50 | Diagram med t (s) från 0 till 4 på den vågräta axeln och x (m) från 0 till 10 på den lodräta. Grafen är en rät linje från (0; 0) till (4; 10).
 fy1 3.14 d35711eea3 | Diagram med t (s) från 0 till 4 på den vågräta axeln och a (m/s²) från 0 till 3 på den lodräta. Grafen är en rät linje från (0; 3) till (4; 3).
 fy1 3.15 c358833f7b | Diagram med t (s) från 0 till 10 på den vågräta axeln och a (m/s²) från −4 till 4 på den lodräta. Grafen består av raka delar mellan punkterna (0; 3), (4; 3), (4; −2) och (10; −2).
 fy1 3.16 d14ad2f636 | Diagram med t (s) från 0 till 8 på den vågräta axeln och v (m/s) från 0 till 12 på den lodräta. Grafen är en rät linje från (0; 0) till (8; 12).
-fy1 3.241 1d620e2716 | Diagram med t (s) från 0 till 5 på den vågräta axeln och v (m/s) från 0 till 4 på den lodräta. Grafen är en rät linje från (0; 4) till (5; 4).
+fy1 3.241 c3cf46620b | Diagram med t (s) från 0 till 5 på den vågräta axeln och v (m/s) från 0 till 4 på den lodräta. Grafen är en rät linje från (0; 4) till (5; 4).
 fy1 3.20 9bb68bbef1 | Person mellan två väggar. Ljud går åt vänster mot den närmaste väggen på avståndet d₁ och åt höger mot den andra väggen på avståndet d₂.
 fy1 3.21 bdfb927239 | Fartyg med ekolod på vattenytan. En ljudpuls går ned till havsbotten och tillbaka upp. Djupet är okänt.
 fy1 3.23 3ace665ba6 | Diagram med t (s) från 0 till 12 på den vågräta axeln och v (m/s) från 0 till 2 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (3; 2), (9; 2) och (12; 0).
@@ -37,7 +37,7 @@ fy1 3.26 86a1c00ae5 | Diagram med t (s) från 0 till 6 på den vågräta axeln o
 fy1 3.27 af12fb2fe1 | Ballong som stiger med farten 5,0 m/s. En sandsäck har lossnat under ballongen, 80 m över marken.
 fy1 3.29 b0e381dce8 | Tåg på ett rakt spår mellan station A och station B. Avståndet är 2,4 km. Tåget accelererar, håller konstant fart 24 m/s och bromsar till sist.
 fy1 3.31 93c181bedf | Diagram med t (s) från 0 till 16 på den vågräta axeln och v (m/s) från 0 till 8 på den lodräta. Graf A är en rät linje från (0; 4) till (16; 4). Graf B är en rät linje från (0; 0) till (16; 8).
-fy1 3.242 2398dd3fff | Diagram med t (s) från 0 till 6 på den vågräta axeln och x (m) från 0 till 25 på den lodräta. Grafen är en rät linje från (0; 4) till (6; 25).
+fy1 3.242 fab8f199f9 | Diagram med t (s) från 0 till 6 på den vågräta axeln och x (m) från 0 till 25 på den lodräta. Grafen är en rät linje från (0; 4) till (6; 25).
 fy1 3.32 63f530882c | Diagram med t (s) från 0 till 20 på den vågräta axeln och v (m/s) från 0 till 8 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (6; 8), (16; 8) och (20; 0).
 fy1 3.33 0f154be23c | Diagram med t (s) från 0 till 20 på den vågräta axeln och v (m/s) från 0 till 4 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (6; 3) och (20; 3).
 fy1 3.34 48bf0f5754 | Diagram med t (s) från 0 till 50 på den vågräta axeln och v (m/s) från 0 till 20 på den lodräta. Grafen består av raka delar mellan punkterna (0; 20), (10; 20) och (50; 0).
@@ -45,27 +45,27 @@ fy1 3.243 ade41014c1 | Diagram med t (s) från 0 till 7 på den vågräta axeln 
 fy1 3.35 d72eb3d37e | Diagram med t (s) från 0 till 60 på den vågräta axeln och v (m/s) från 0 till 5 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (10; 4), (50; 4) och (60; 0).
 fy1 3.36 c9eef5b814 | Diagram med t (s) från 0 till 12 på den vågräta axeln och s (m) från 0 till 48 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (3; 18), (7; 18) och (12; 42).
 fy1 3.37 81e41452b0 | Diagram med t (s) från 0 till 14 på den vågräta axeln och v (m/s) från −4 till 4 på den lodräta. Grafen består av raka delar mellan punkterna (0; 4), (8; −2) och (14; −2).
-fy1 3.39 0666b37123 | Bil vid ett trafikljus och en lastbil på samma väg. Bilen startar från vila med accelerationen 2,5 m/s². Lastbilen har den konstanta farten 15 m/s i samma riktning.
+fy1 3.39 aa63054311 | Bil vid ett trafikljus och en lastbil på samma väg. Bilen startar från vila med accelerationen 2,5 m/s². Lastbilen har den konstanta farten 15 m/s i samma riktning.
 fy1 3.40 904191757d | Diagram med t (s) från 0 till 12 på den vågräta axeln och s (m) från 0 till 8 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (4; 8), (7; 8) och (12; 0).
-fy1 3.244 6172a9fa52 | Diagram med t (s) från 0 till 4 på den vågräta axeln och x (m) från 0 till 12 på den lodräta. Grafen är en rät linje från (0; 2) till (4; 12).
+fy1 3.244 f392f9b8c9 | Diagram med t (s) från 0 till 4 på den vågräta axeln och x (m) från 0 till 12 på den lodräta. Grafen är en rät linje från (0; 2) till (4; 12).
 fy1 3.41 14c346ddfb | Diagram med t (s) från 0 till 8 på den vågräta axeln och s (m) från 0 till 70 på den lodräta. Grafen går genom punkterna (0; 0), (1; 1), (2; 4), (3; 9), (4; 16), (5; 25), (6; 36), (7; 49) och (8; 64).
 fy1 3.42 4f63eb8c82 | Diagram med t (s) från 0 till 20 på den vågräta axeln och v (m/s) från 0 till 50 på den lodräta. Grafen är en kurva ungefär genom (0; 0), (5; 39), (10; 52), (15; 54) och (20; 55).
 fy1 3.45 5659aa1244 | Sten vid taket på ett hus, 18 m över marken.
 fy1 3.47 26a1a030f5 | Diagram med t (s) från 0 till 4 på den vågräta axeln och v (m/s) från −20 till 20 på den lodräta. Grafen är en rät linje från (0; 20) till (4,1; −20).
-fy1 3.245 0114c71991 | Diagram med t (s) från 0 till 10 på den vågräta axeln och v (m/s) från 0 till 8 på den lodräta. Grafen består av raka delar mellan punkterna (0; 3), (5; 3) och (10; 8).
+fy1 3.245 22fa76a927 | Diagram med t (s) från 0 till 10 på den vågräta axeln och v (m/s) från 0 till 8 på den lodräta. Grafen består av raka delar mellan punkterna (0; 3), (5; 3) och (10; 8).
 fy1 3.50 66a18dfa57 | Kanot på en älv sedd från sidan. Pilar visar strömmen, 0,7 m/s åt höger.
 fy1 3.55 2316684dc6 | Fladdermus och insekt. En pil visar det utsända ljudet från fladdermusen till insekten och en pil visar ekot tillbaka.
 fy1 3.56 754a0e9212 | Diagram med t (s) från 0 till 10 på den vågräta axeln och s (m) från 0 till 6 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (4; 6), (8; 6) och (10; 2).
 fy1 3.56 e511db34a2 | Diagram med t (s) från 0 till 10 på den vågräta axeln och v (m/s) från −2 till 1,5 på den lodräta. Grafen består av raka delar mellan punkterna (0; 1,5), (4; 1,5), (4; 0), (8; 0), (8; −2) och (10; −2).
 fy1 3.59 e486ba84a2 | Diagram med t (s) från 0 till 620 på den vågräta axeln och x (m) från 0 till 1200 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (100; 600), (250; 1200), (370; 1200) och (620; 0).
 fy1 3.60 1fd9d1c614 | Diagram med t (s) från 0 till 25 på den vågräta axeln och djup (m) från 0 till 225 på den lodräta. Grafen är en rät linje från (0; 0) till (25; 225).
-fy1 3.246 33277f01b9 | Diagram med t (s) från 0 till 7 på den vågräta axeln och v (m/s) från 0 till 6 på den lodräta. Grafen består av raka delar mellan punkterna (0; 4), (3; 4) och (7; 6).
+fy1 3.246 de4f6a3c84 | Diagram med t (s) från 0 till 7 på den vågräta axeln och v (m/s) från 0 till 6 på den lodräta. Grafen består av raka delar mellan punkterna (0; 4), (3; 4) och (7; 6).
 fy1 3.61 c38d8edac1 | Diagram med t (s) från 0 till 20 på den vågräta axeln och v (m/s) från 0 till 10 på den lodräta. Graf A består av raka delar mellan punkterna (0; 0), (5; 10) och (20; 10). Graf B består av raka delar mellan punkterna (0; 0), (10; 10) och (20; 10).
-fy1 3.62 9c6ca1218d | Två bilar som kör åt samma håll. Bil A ökar farten från 70 till 90 km/h. Bil B håller 70 km/h.
+fy1 3.62 944b08ebdb | Två bilar som kör åt samma håll. Bil A ökar farten från 70 till 90 km/h. Bil B håller 70 km/h.
 fy1 3.66 8224abbacd | Löpare på en rak sträcka som är 100 m. Farten efter accelerationen är 9 m/s.
 fy1 3.67 940201d185 | Diagram med t (s) från 0 till 120 på den vågräta axeln och v (m/s) från 0 till 30 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (20; 30), (100; 30) och (130; 0).
 fy1 3.69 a646b51833 | Kula vid starten överst på ett lutande plan. Märken på planet visar läget efter 1,0 s, 2,0 s och 3,0 s. Avstånden mellan märkena blir allt större.
-fy1 3.70 ac549c1e06 | Tidslinje över bilens läge vid 0 s, 1 s, 2 s och 3 s. De tre delsträckorna är okända och blir allt längre.
+fy1 3.70 593b5f92b4 | Tidslinje över bilens läge vid 0 s, 1,0 s, 2,0 s och 3 s. De tre delsträckorna är okända och blir allt längre.
 fy1 3.71 7f3381cbdc | Sten vid kanten av ett gruvschakt. Vattenytan ligger 45 m längre ned.
 fy1 3.75 90be2070ba | Diagram med t (s) från 0 till 4 på den vågräta axeln och v (m/s) från −20 till 20 på den lodräta. Grafen är en rät linje från (0; 20) till (4; −20).
 fy1 3.76 a3d9978fc5 | Diagram med t (s) från 0 till 8 på den vågräta axeln och v (m/s) från 0 till 18 på den lodräta. Graf A är en rät linje från (0; 6) till (8; 17,2). Graf B är en rät linje från (0; 0) till (8; 11,2).
@@ -76,15 +76,15 @@ fy1 3.84 b4734f0ec4 | Diagram med t (s) från 0 till 8 på den vågräta axeln o
 fy1 3.87 6c676dea81 | Hus med en balkong 4,0 m över marken. Bollen kastas uppåt från balkongen med startfarten v₀.
 fy1 3.91 f6b19a07a6 | Tåg på ett rakt spår med loket längst fram till höger. En pil åt höger visar startfarten 30 m/s och en pil åt vänster visar bromsningen 0,50 m/s².
 fy1 3.106 b743b33f6f | Diagram med t (s) från 0 till 28 på den vågräta axeln och v (m/s) från −8 till 8 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (4; 8), (10; 8), (14; 0), (18; −6), (24; −6) och (28; 0).
-fy1 3.247 635a78019a | Diagram med t (s) från 0 till 9 på den vågräta axeln och v (m/s) från 0 till 7 på den lodräta. Grafen består av raka delar mellan punkterna (0; 5), (4; 5) och (9; 7).
+fy1 3.247 10299928ed | Diagram med t (s) från 0 till 9 på den vågräta axeln och v (m/s) från 0 till 7 på den lodräta. Grafen består av raka delar mellan punkterna (0; 5), (4; 5) och (9; 7).
 fy1 3.107 f300e8bb02 | Diagram med t (s) från 0 till 26 på den vågräta axeln och v (m/s) från −9 till 9 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (4; 6), (10; 6), (14; 0), (18; −9), (22; −9) och (26; 0).
 fy1 3.108 76a1e76322 | Diagram med t (s) från 0 till 120 på den vågräta axeln och avstånd (m) från 0 till 120 på den lodräta. Grafen består av raka delar mellan punkterna (0; 120), (60; 60), (90; 60) och (120; 0).
 fy1 3.109 0ec25abc1b | Diagram med t (s) från 0 till 24 på den vågräta axeln och v (m/s) från 0 till 40 på den lodräta. Grafen är en kurva ungefär genom (0; 0), (4; 19,5), (8; 29,5), (12; 34,6), (16; 37,2), (20; 38,6) och (24; 39,3).
 fy1 3.110 3fcc22f9ae | Diagram med t (s) från 0 till 16 på den vågräta axeln och v (m/s) från 0 till 32 på den lodräta. Graf A är en rät linje från (0; 12) till (16; 12). Graf B är en rät linje från (0; 0) till (16; 32).
 fy1 3.111 2cbe07ebbd | Diagram med t (s) från 0 till 20 på den vågräta axeln och s (m) från 0 till 120 på den lodräta. Graf A är en rät linje från (0; 0) till (20; 100). Graf B består av raka delar mellan punkterna (0; 0), (8; 20) och (20; 110).
-fy1 3.248 8dca300907 | Diagram med t (s) från 0 till 7 på den vågräta axeln och v (m/s) från −2 till 7 på den lodräta. Grafen består av raka delar mellan punkterna (0; 7), (4; 7), (4; −2) och (7; −2).
+fy1 3.248 cba1a0c72a | Diagram med t (s) från 0 till 7 på den vågräta axeln och v (m/s) från −2 till 7 på den lodräta. Grafen består av raka delar mellan punkterna (0; 7), (4; 7), (4; −2) och (7; −2).
 fy1 3.113 e2a48ea1c0 | Diagram med t (s) från 0 till 8 på den vågräta axeln och v (m/s) från −4 till 6 på den lodräta. Grafen består av raka delar mellan punkterna (0; 6), (5; 6), (5; −4) och (8; −4).
-fy1 3.249 3d257bdf29 | Diagram med t (s) från 0 till 8 på den vågräta axeln och v (m/s) från −3 till 5 på den lodräta. Grafen består av raka delar mellan punkterna (0; 5), (5; 5), (5; −3) och (8; −3).
+fy1 3.249 8a0ea570c6 | Diagram med t (s) från 0 till 8 på den vågräta axeln och v (m/s) från −3 till 5 på den lodräta. Grafen består av raka delar mellan punkterna (0; 5), (5; 5), (5; −3) och (8; −3).
 fy1 3.116 b878dcb8fc | Diagram med t (s) från 0 till 7 på den vågräta axeln och v (m/s) från 0 till 24 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (3; 12), (5; 24) och (7; 4,4).
 fy1 3.117 ebe6edf904 | Kran med fyra droppar rakt under varandra. Droppe 4 är vid kranen och droppe 1 vid golvet, 1,2 m längre ned. Avståndet mellan dropparna ökar nedåt.
 fy1 3.120 e5d722d2e6 | Fallskärmshoppare med öppen skärm. En pil nedåt visar rörelsen. Farten är 55 m/s från början och 6,0 m/s efter 3,0 s.
@@ -100,7 +100,7 @@ fy1 3.139 17b008d1c2 | Diagram med t (s) från 0 till 80 på den vågräta axeln
 fy1 3.140 cbc2bc1317 | Diagram med t (s) från 0 till 10 på den vågräta axeln och a (m/s²) från 0 till 12 på den lodräta. Grafen består av raka delar mellan punkterna (0; 12), (5; 12), (5; 0) och (10; 0).
 fy1 3.141 459cdc5afa | Diagram med t (s) från 0 till 12 på den vågräta axeln och v (m/s) från 0 till 8 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (4; 8), (8; 8) och (12; 0).
 fy1 3.141 69cf97e4a0 | Diagram med t (s) från 0 till 12 på den vågräta axeln och x (m) från 0 till 64 på den lodräta. Grafen är en kurva ungefär genom (0; 0), (2; 4), (4; 16), (6; 32), (8; 48), (10; 60) och (12; 64).
-fy1 3.251 5054d611c0 | Diagram med t (s) från 0 till 8 på den vågräta axeln och v (m/s) från −3 till 7 på den lodräta. Grafen består av raka delar mellan punkterna (0; 7), (5; 7), (5; −3) och (8; −3).
+fy1 3.251 53deaa5bd5 | Diagram med t (s) från 0 till 8 på den vågräta axeln och v (m/s) från −3 till 7 på den lodräta. Grafen består av raka delar mellan punkterna (0; 7), (5; 7), (5; −3) och (8; −3).
 fy1 3.143 6e0213bfdc | Diagram med t (s) från 0 till 14 på den vågräta axeln och a (m/s²) från −3 till 4 på den lodräta. Grafen består av raka delar mellan punkterna (0; 3), (4; 3), (4; 0), (7; 0) och (7; −2). En streckad linje går rakt från (7; −2) till (14; −2).
 fy1 3.144 1aa74047af | Diagram med t (s) från 0 till 10 på den vågräta axeln och v (m/s) från 0 till 40 på den lodräta. Graf A är en rät linje från (0; 20) till (10; 20). Graf B är en rät linje från (0; 0) till (10; 40).
 fy1 3.145 5ec326ad06 | Diagram med t (s) från 0 till 18 på den vågräta axeln och v (m/s) från −6 till 8 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (6; 8), (10; 8), (14; −5) och (18; −5).
@@ -110,7 +110,7 @@ fy1 3.150 9ed334cb3b | Husvägg med ett fönster som är 2,0 m högt. En sten fa
 fy1 3.152 62d91b68ab | Cyklist överst i en backe. En pil längs backen pekar nedåt, med startfarten v₀.
 fy1 3.160 25ffcc3bb1 | Diagram med t (s) från 0 till 4 på den vågräta axeln och s (m) från 0 till 40 på den lodräta. Grafen går genom punkterna (0; 0), (1; 6,8), (2; 15), (3; 24,8) och (4; 36).
 fy1 3.161 f4b61d836e | Sten vid kanten av en brunn. Djupet ned till vattenytan är okänt.
-fy1 3.163 1563bdab4d | Puck på is. En pil åt höger visar startfarten 12 m/s och en pil åt vänster visar friktionen.
+fy1 3.163 c29fa37757 | Puck på is. En pil åt höger visar startfarten 12 m/s och en pil åt vänster visar friktionen.
 fy1 3.166 b629687ce2 | Bilens läge efter 0 s, 1,0 s, 2,0 s, 3,0 s och 4,0 s under inbromsningen. Sträckan från 0 s till 1,0 s är 22 m och sträckan från 3,0 s till 4,0 s är 10 m.
 fy1 3.168 d465828106 | Diagram med t (s) från 0 till 10 på den vågräta axeln och a (m/s²) från 0 till 4 på den lodräta. Grafen består av raka delar mellan punkterna (0; 3), (4; 3), (4; 1) och (10; 1).
 fy1 3.169 d86c6ee457 | Diagram med t (s) från 0 till 12 på den vågräta axeln och v (m/s) från 0 till 48 på den lodräta. Graf A är en rät linje från (0; 20) till (12; 20). Graf B är en rät linje från (0; 0) till (12; 48).
@@ -128,7 +128,7 @@ fy1 4.41 7dcea36f04 | Diagram med Δl (m) från 0 till 0,3 på den vågräta axe
 fy1 4.45 8803518bd9 | Låda med massan 5,0 kg på ett plan som lutar 15°.
 fy1 4.46 52924937ec | Låda på en 2,0 m lång planka. Plankans ena ände ligger på marken och den andra är 70 cm över marken.
 fy1 4.49 a58099d379 | Kran med vågrät balk. Motvikten hänger 4,0 m till vänster om tornet och lasten 10 m till höger.
-fy1 4.50 3d965b8ae6 | Diagram med l (m) från 0 till 1 på den vågräta axeln och M (Nm) från 0 till 200 på den lodräta. Graf F₁ är en rät linje från (0; 0) till (1; 200). Graf F₂ är en rät linje från (0; 0) till (1; 100). Markerade punkter: (0,3; 60) och (0,6; 60).
+fy1 4.50 cde824f4cc | Diagram med l (m) från 0 till 1 på den vågräta axeln och M (Nm) från 0 till 200 på den lodräta. Graf F₁ är en rät linje från (0; 0) till (1; 200). Graf F₂ är en rät linje från (0; 0) till (1; 100). Markerade punkter: (0,3; 60) och (0,6; 60).
 fy1 4.52 41a914157d | Låda som hänger i två snören från taket. Spännkrafterna Fs1 och Fs2 pekar snett uppåt åt var sitt håll. Tyngdkraften Fg pekar rakt nedåt.
 fy1 4.59 01841cd865 | Låda på ett plan som lutar 20°.
 fy1 4.61 43faca0a37 | Gungbräda på ett stöd. Barnet på 30 kg sitter 1,5 m till vänster om stödet. Barnet på 45 kg sitter till höger på okänt avstånd.
@@ -145,7 +145,7 @@ fy1 4.76 d3233eaf9b | Tre plankor som balanserar på var sitt stöd. a) 5 kg lig
 fy1 4.78 399ec02117 | Balansvåg. Varuskålen hänger 24 cm till vänster om upphängningspunkten och viktskålen 20 cm till höger.
 fy1 4.79 4c9fd244d5 | Skylt på 22 kg med en fot som är 0,60 m bred. Vindens kraft F pekar åt höger, 1,2 m över marken. Tyngdkraften Fg pekar nedåt från mitten av skylten.
 fy1 4.83 4b41502e32 | Låda på ett golv. En kraft på 60 N pekar åt höger och en kraft på 25 N åt vänster.
-fy1 4.85 00517e6132 | Diagram med t (ms) från 0 till 1,5 på den vågräta axeln och v (m/s) från 0 till 1 på den lodräta. Grafen är en rät linje från (0; 0) till (1,2; 0,8).
+fy1 4.85 822b390bb3 | Diagram med t (ms) från 0 till 1,5 på den vågräta axeln och v (m/s) från 0 till 1 på den lodräta. Grafen är en rät linje från (0; 0) till (1,2; 0,8).
 fy1 4.86 716273ba52 | Två dynamometrar i serie under ett stativ. Dynamometer A hänger överst, B hänger i A och en vikt på 2,0 kg hänger i B.
 fy1 4.87 c9c8ca6687 | Puck på en vågrät isyta. En pil visar att hastigheten v är riktad åt höger.
 fy1 4.87 0376055b9a | Kraftdiagram för pucken. Normalkraften N pekar uppåt, tyngdkraften Fg pekar nedåt och friktionskraften Ffr pekar åt vänster.
@@ -183,7 +183,7 @@ fy1 4.157 c839851e64 | Diagram med t (s) från 0 till 10 på den vågräta axeln
 fy1 4.160 affd6cad60 | Bil på 1400 kg som drar ett släp på 600 kg med en vajer. En pil visar att accelerationen a är riktad åt höger, framåt.
 fy1 4.161 3f214562cb | Diagram med t (s) från 0 till 350 på den vågräta axeln och v (m/s) från 0 till 25 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (100; 20), (300; 20) och (350; 0).
 fy1 4.162 30ff57fc23 | Två klossar på ett underlag. Klossen på 3,0 kg är till vänster och klossen på 2,0 kg till höger. Mellan dem sitter en fjäder med fjäderkonstanten 500 N/m. Kraften 20 N drar den högra klossen åt höger.
-fy1 4.163 d5d3844cb0 | Kloss på 0,80 kg fäst i en vågrät fjäder från en vägg till vänster. Klossen är utdragen 24 cm åt höger från jämviktsläget. Fjäderkonstanten är 50 N/m.
+fy1 4.163 eae6ac145f | Kloss på 0,80 kg fäst i en vågrät fjäder från en vägg till vänster. Klossen är utdragen 24 cm åt höger från jämviktsläget. Fjäderkonstanten är 50 N/m.
 fy1 4.168 ab5fabbb24 | Kloss på 2,5 kg högt upp på ett plan som lutar 20°.
 fy1 4.169 46c607cc3d | Kran med en last på 350 kg i en lina. En pil visar att accelerationen a är riktad uppåt.
 fy1 4.170 bc8f086524 | Diagram med t (s) från 0 till 8 på den vågräta axeln och v (m/s) från 0 till 24 på den lodräta. Grafen är en rät linje från (0; 0) till (8; 24).
@@ -219,11 +219,11 @@ fy1 4.232 44244f54d6 | Person sedd uppifrån med armarna rakt ut åt sidorna. I 
 fy1 4.233 2ea49cb1e7 | Vagn på marken. Kraften 180 N pekar snett uppåt åt höger, 35° över marken.
 fy1 4.236 861467d762 | Trafikljus på 120 kg som hänger i två linor från taket. Linan med kraften F₁ bildar 35° mot taket och linan med kraften F₂ bildar 43°.
 fy1 4.239 824d2b863e | Kedja som är 3,0 m lång på ett bord. Kraften 30 N drar åt höger i den högra änden. Ett snitt är markerat på avståndet x från den högra änden.
-fy1 4.240 0f58f0acf9 | Diagram med t (s) från 0 till 18 på den vågräta axeln och v (m/s) från 0 till 2,5 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (4; 2), (14; 2) och (16; 0).
+fy1 4.240 e6f2a84472 | Diagram med t (s) från 0 till 18 på den vågräta axeln och v (m/s) från 0 till 2,5 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (4; 2), (14; 2) och (16; 0).
 fy1 4.241 258e040325 | Viktmagasin på 35 kg i en vajer. Vajern går rakt upp till en fast trissa och rakt ned till ett handtag. En pil vid handtaget pekar nedåt.
 fy1 4.242 32c2545500 | Vågrät stång på 4,0 kg som är 1,20 m lång och ledad i en vägg till vänster. En skylt på 18 kg hänger i stångens yttre ände. Ett stag går från den yttre änden snett upp till väggen och bildar 35° mot stången. Kraften Fs i staget pekar snett uppåt mot väggen.
 fy1 4.243 18ab79d6c3 | Planka som är 3,6 m lång på två stöd. Det ena stödet är vid den vänstra änden. Den högra änden sticker ut 0,9 m utanför det högra stödet, och där står en person.
-fy1 4.244 1e0cd15362 | Vevarm, framdrev, kedja, bakdrev och hjul på en cykel. Kraften på trampan är 300 N och vevarmen är 0,17 m. Framdrevets radie är 9,0 cm, bakdrevets radie är 4,5 cm och hjulets radie är 0,34 m. Drivkraften verkar där hjulet möter marken.
+fy1 4.244 37143cde33 | Vevarm, framdrev, kedja, bakdrev och hjul på en cykel. Kraften på trampan är 300 N och vevarmen är 0,17 m. Framdrevets radie är 9,0 cm, bakdrevets radie är 4,5 cm och hjulets radie är 0,34 m. Drivkraften verkar där hjulet möter marken.
 fy1 4.248 25274d17e5 | Stege som lutar mot en vägg. Vinkeln mellan stegen och golvet heter θ.
 fy1 4.249 769f68387e | Vågrät stång på ett stöd. Kraften F₁ pekar nedåt 0,4 m till vänster om stödet och kraften F₂ pekar nedåt 1,2 m till höger.
 fy1 4.252 a5c930a6e2 | Besman som hänger i en krok. Lasten hänger 5,0 cm till vänster om upphängningspunkten. Motvikten på 2,0 kg hänger på avståndet x till höger.
@@ -249,12 +249,12 @@ fy1 4.283 438cb233ec | Kloss på 2,5 kg fäst i en vågrät fjäder från en vä
 fy1 4.284 bcd7c52d1c | Kloss på 3,0 kg på ett bord. Ett snöre går vågrätt från klossen över en trissa vid bordskanten till en hängande vikt på 1,2 kg.
 fy1 4.285 780c458d13 | Kloss på 3,0 kg på ett golv. En vågrät fjäder till höger om klossen drar åt höger. Fjädern är förlängd 12 cm och fjäderkonstanten är 250 N/m.
 fy1 4.289 d0b85d0c84 | Skiftnyckel på en mutter. Kraften F verkar vinkelrätt mot nyckeln, 0,40 m från muttern.
-fy1 4.290 5c28254e3b | Diagram med a (m/s²) från 0 till 5 på den vågräta axeln och F (N) från 0 till 20 på den lodräta. Graf A är en rät linje från (0; 0) till (5; 20). Graf B är en rät linje från (0; 0) till (5; 10). Markerade punkter: P (2,5; 10) och Q (4; 8).
+fy1 4.290 0ca53b5ce1 | Diagram med a (m/s²) från 0 till 5 på den vågräta axeln och F (N) från 0 till 20 på den lodräta. Graf A är en rät linje från (0; 0) till (5; 20). Graf B är en rät linje från (0; 0) till (5; 10). Markerade punkter: P (2,5; 10) och Q (4; 8).
 fy1 4.291 1e63eaeb69 | Stege som är 4,0 m lång och lutar mot en lodrät vägg. Stegens fot står 1,6 m från väggen.
 fy1 4.295 5cca8bd518 | Brygga som är 4,0 m lång med ett stöd i varje ände. En person står 1,0 m från det vänstra stödet.
 fy1 4.297 0f950fbe3f | Momentnyckel inställd på 120. Kraften F verkar på handtaget, 0,45 m från nyckelns huvud. En förlängning gör att bulten sitter 0,10 m längre bort än huvudet.
 fy1 4.299 67763e056d | Vågrät lastbrygga med gångjärn i en vägg till vänster. En kedja går från bryggans yttre ände snett upp till väggen och bildar 40° mot bryggan. Tyngdkraften Fg pekar nedåt från bryggans mitt.
-fy1 4.300 b8801151b7 | Lastbil på en våg. Framaxeln till vänster belastar vågen med 3,2 ton och bakaxeln till höger med 5,4 ton. Axelavståndet är 4,2 m. Tyngdpunkten ligger på avståndet x från framaxeln.
+fy1 4.300 d2613f6551 | Lastbil på en våg. Framaxeln till vänster belastar vågen med 3,2 ton och bakaxeln till höger med 5,4 ton. Axelavståndet är 4,2 m. Tyngdpunkten ligger på avståndet x från framaxeln.
 fy1 4.303 34780c477f | Föremål med massan 2,0 kg. En kraft på 10 N pekar åt höger och en kraft på 24 N pekar nedåt.
 fy1 4.304 981c59686a | Stång som hänger i en tråd. En vikt på 300 g hänger 20 cm till vänster om tråden. En vikt med okänd massa hänger 40 cm till höger.
 fy1 5.3 34efcc1ad1 | Energikedja i tre steg: bränsle till kraftverk med verkningsgraden 38 %, sedan elnät med 92 % och lampa med 40 %. Ut kommer ljus. Från varje steg går en pil med förluster som värme.
@@ -274,7 +274,7 @@ fy1 5.70 f3a7058b47 | Diagram med x (m) från 0 till 0,6 på den vågräta axeln
 fy1 5.93 a1c48099de | Diagram med t (s) från 0 till 6 på den vågräta axeln och F (N) från −3 till 3 på den lodräta. Grafen består av raka delar mellan punkterna (0; 2), (2; 2), (2; 0), (3; 0), (3; −2,5), (5; −2,5), (5; 0) och (6; 0).
 fy1 5.143 916928a844 | Diagram med s (m) från 0 till 10 på den vågräta axeln och F (N) från 0 till 20 på den lodräta. Grafen består av raka delar mellan punkterna (0; 20), (4; 20), (4; 10) och (10; 10).
 fy1 5.166 cce1a8122b | Diagram med t (s) från 0 till 6 på den vågräta axeln och v (m/s) från 0 till 18 på den lodräta. Grafen består av raka delar mellan punkterna (0; 0), (4; 16), (5; 16) och (6; 0).
-fy1 6.4 ce2ad6085b | Lodrät cylinder med gas under en kolv. Kolvens area är 20 cm² och en vikt på 15 kg ligger på kolven.
+fy1 6.4 eefedcabd9 | Lodrät cylinder med gas under en kolv. Kolvens area är 20 cm² och en vikt på 15,0 kg ligger på kolven.
 fy1 6.27 e56c6b0b39 | Sugkopp på en lodrät vägg med en last som hänger under. En pil visar att lufttrycket pressar sugkoppen mot väggen.
 fy1 6.32 2919d18391 | Båt på en vattenyta med ett bete i en lina. Betet är 4,5 m under ytan.
 fy1 6.33 6fe24334bd | Vattenfylld behållare med lock. Ett smalt lodrätt rör med diametern 8,0 mm går upp från locket. Vattenytan i röret är 4,0 m över locket.
@@ -284,18 +284,18 @@ fy1 6.60 ed7375453c | Samma block i tre lägen på ett bord. Kontaktytorna är 2
 fy1 6.73 3b23c5b7ce | Kloss som flyter i vatten. Klossen är 20 cm hög och 8,0 cm av den är ovanför vattenytan.
 fy1 6.74 ef9259724f | Frigolitflotte med volymen 0,80 m³ som ligger helt nere i vattnet med överkanten vid vattenytan. En last ligger ovanpå.
 fy1 6.79 c0228f29a6 | Flöte vid vattenytan med en lina rakt ned till ett sänke i vattnet.
-fy1 6.82 51d0c03e25 | Cylinder med 3,0 liter gas under en kolv. En pil visar att kolven trycks nedåt.
-fy1 6.85 9c37fe9724 | Fisk på två djup. På 12 m djup är simblåsans volym 6,0 cm³. Vid ytan är volymen okänd.
+fy1 6.82 9436e31b9f | Cylinder med 3,00 liter gas under en kolv. En pil visar att kolven trycks nedåt.
+fy1 6.85 0e17c8ee4f | Fisk på två djup. På 12,0 m djup är simblåsans volym 6,0 cm³. Vid ytan är volymen okänd.
 fy1 6.99 b7c1bbf2bf | Tegelsten i tre lägen på ett golv. Kontaktytan är 12 × 25 i läge A, 6,0 × 25 i läge B och 6,0 × 12 i läge C. Måtten är i centimeter.
 fy1 6.101 432018d908 | Kärl med vatten. Djupet under ytan är 2,5 m.
 fy1 6.109 7d555274a5 | Akvarium med vattendjupet 0,60 m. Botten är 0,80 m × 0,35 m.
-fy1 6.124 5c4a8f95c0 | Två behållare som är förbundna med en ventil. Den vänstra är på 4,0 liter och har trycket 300 kPa. Den högra är på 6,0 liter och är tom.
+fy1 6.124 5c4a8f95c0 | Två behållare som är förbundna med en ventil. Den vänstra är på 4,00 liter och har trycket 300 kPa. Den högra är på 6,00 liter och är tom.
 fy1 6.131 f923ef8969 | Frigolitkloss med volymen 0,020 m³ helt under vattenytan.
 fy1 6.135 a33f09f867 | Kloss som flyter i ett kärl med vatten. En del av klossen är under vattenytan.
 fy1 7.7 ba5838896e | Diagram med Q (kJ) från 0 till 300 på den vågräta axeln och T (°C) från −20 till 60 på den lodräta. Grafen består av raka delar mellan punkterna (0; −20), (21; 0), (188; 0) och (293; 50).
 fy1 7.9 87dde14925 | Diagram med t (min) från 0 till 60 på den vågräta axeln och T (°C) från 0 till 90 på den lodräta. Grafen går genom punkterna (0; 85), (10; 64), (20; 50), (30; 41), (40; 34), (50; 29) och (60; 26).
 fy1 8.7 1223987f76 | Krets med en enda slinga. Till vänster sitter batteriet ε₁ på 12 V och till höger batteriet ε₂ på 6,0 V, båda med pluspolen uppåt. Överst sitter R₁ på 100 Ω och underst R₂, som är okänd. Strömmen 15 mA går åt höger i den övre ledningen.
-fy1 8.11 a5706bb587 | Två vågräta plattor med spänningen 200 V och avståndet 5,0 cm. Den övre är positiv och den nedre negativ. Fältlinjerna går nedåt. En negativ kula är mellan plattorna.
+fy1 8.11 cc1a8384ca | Två vågräta plattor med spänningen 200 V och avståndet 5 cm. Den övre är positiv och den nedre negativ. Fältlinjerna går nedåt. En negativ kula är mellan plattorna.
 fy1 8.16 fec45e382d | Batteri på 5,0 V med två grenar bredvid varandra. I den ena sitter R₁ på 100 Ω och i den andra R₂ på 1000 Ω.
 fy1 8.19 f6dc639669 | Batteri på 6,0 V med tre grenar bredvid varandra: R₁ på 200 Ω, en voltmeter och R₂ på 300 Ω.
 fy1 8.29 17c2955bde | Två vågräta plattor med spänningen 120 V och avståndet 4,0 cm. Den övre är positiv och den nedre negativ. Pilar mellan plattorna går från den övre till den nedre.
@@ -315,7 +315,7 @@ fy1 8.88 fb0c1c689f | Batteri på 3,0 V med två grenar bredvid varandra. I den 
 fy1 8.89 ff663e8d38 | Batteri på 12 V, R₁ på 200 Ω och R₂ på 400 Ω efter varandra i en enda slinga.
 fy1 8.91 09da9d0dca | Batteri på 9,0 V med två grenar bredvid varandra. I den ena sitter R₁ på 300 Ω och i den andra R₂ på 600 Ω.
 fy1 8.103 ac23a0520b | Batteri på 12 V, R₁ på 200 Ω och R₂ på 400 Ω efter varandra i en enda slinga. Från pluspolen kommer först R₁, sedan punkten A och sist R₂. Batteriets minuspol är jordad, 0 V.
-fy1 8.105 6c335365ad | Två vågräta plattor med spänningen 300 V och avståndet 1,5 cm. Den övre är positiv och den nedre negativ. Fältlinjerna går nedåt.
+fy1 8.105 b4913093e5 | Två vågräta plattor med spänningen 300 V och avståndet 1,5 cm. Den övre är positiv och den nedre negativ. Fältlinjerna går nedåt.
 fy1 8.115 f30f2e8178 | Positiv kula med laddningen 40 nC. Åtta fältlinjer går rakt ut från kulan åt alla håll.
 fy1 8.116 a5ba29c298 | Krets med en enda slinga. Till vänster sitter batteriet ε₁ på 6,0 V med pluspolen uppåt och till höger batteriet ε₂ på 9,0 V med pluspolen nedåt. Överst sitter R₁ på 150 Ω och underst R₂ på 350 Ω. Strömmen I är ritad åt höger i den övre ledningen.
 fy1 8.117 79f9904342 | Krets med en enda slinga. Till vänster sitter laddaren ε₁ på 14 V och till höger batteriet ε₂ på 12 V, båda med pluspolen uppåt. Överst sitter R på 20 Ω. Strömmen I är ritad åt höger i den övre ledningen.

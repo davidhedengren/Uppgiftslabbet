@@ -7643,7 +7643,7 @@
 ?b Vad måste \(I^2\) vara för att 800 Ω ska ge 20 W?
 
 ## 8.210
-? Hur många volt försvinner inne i batteriet? Vilken ström ger det över 0,3 Ω?
+? Hur många volt försvinner inne i batteriet? Vilken ström ger det över 0,30 Ω?
 
 ## 8.211
 ? Hur stort blir spänningsfallet \(Ir\) när strömmen är noll?
@@ -8556,7 +8556,7 @@
 ? Hur många newton verkar på varje coulomb? Hur stor del av en coulomb har du?
 
 ## 8.30
-? Hur många meter är 4 mm? Hur många volt blir det på en hel meter?
+? Hur många meter är 4,0 mm? Hur många volt blir det på en hel meter?
 
 ## 8.326
 ? Hur stor kraft skulle en hel coulomb få i samma fält?
@@ -8589,7 +8589,7 @@
 ?b Hur stor är laddningen i coulomb? Påverkar minustecknet kraftens storlek?
 
 ## 8.333
-? Hur många meter är 3 cm? Hur många volt per meter blir 600 V på den sträckan?
+? Hur många meter är 3,0 cm? Hur många volt per meter blir 600 V på den sträckan?
 
 ## 8.335
 ? Hur stor är droppens laddning i coulomb? Vad händer med tiopotenserna?

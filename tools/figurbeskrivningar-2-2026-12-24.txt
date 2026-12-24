@@ -28,13 +28,13 @@ ma1 6.80 d5cf877886 | Koordinatsystem med x från 0 till 6 och y från 0 till 16
 ma1 6.81 8c273dfeac | Koordinatsystem med x från 0 till 40 och y från 50 till 450. Grafen till L är en rät linje från (0; 50) till (40; 370). Grafen till E är en kurva från (0; 90) som böjer uppåt till ungefär (40; 432).
 ma1 6.82 2c7c10831f | Koordinatsystem med x från 0 till 6 och y från 0 till 12. En graf är en rät linje från (0; 10) till (5; 0). Den andra är en rät linje från (0; 1) till (6; 7).
 mato1 1.27 01abf1a925 | Koordinatsystem med x från −3 till 3 och y från −5 till 5. Grafen är en kurva genom (−3; 5), (−2; 0), (−1; −3), (0; −4), (1; −3), (2; 0) och (3; 5).
-mato1 1.32 114415da61 | Koordinatsystem med x från −3 till 5 och y från −4 till 6. Grafen är en kurva genom (−2; −2,5), (−1; 0), (0; 1,5), (1; 2), (2; 1,5), (3; 0) och (4; −2,5).
+mato1 1.32 c1c55d9c51 | Koordinatsystem med x från −3 till 5 och y från −4 till 6. Grafen är en kurva genom (−2; −2,5), (−1; 0), (0; 1,5), (1; 2), (2; 1,5), (3; 0) och (4; −2,5).
 mato1 1.69 1f465b9b6c | Koordinatsystem med x från −3 till 3 och y från −1 till 6. Grafen är en rät linje från (−3; −1) till (3; 5) med ett hål i (1; 3). En fylld punkt P ligger i (1; 1).
 mato1 1.74 9df736a2ab | Koordinatsystem med x från −3 till 3 och y från −1 till 6. Grafen är en rät linje från (−3; 0) till (3; 6) med ett hål i (−1; 2). En fylld punkt P ligger i (−1; 4).
 mato1 1.229 b08af9a669 | Koordinatsystem med x från −3 till 4 och y från −5 till 8. Grafen är en rät linje genom (−3; −5) och (3; 7).
 mato1 1.230 54afbfab15 | Koordinatsystem med x från −3 till 4 och y från −5 till 8. Grafen är en rät linje genom (−3; 7) och (4; 0).
 mato1 1.270 a491563db1 | Koordinatsystem med x från 0 till 14 och y från 0 till 20. Graf f är en rät linje genom ungefär (2; 5,4) och (14; 19,8). Graf g är en kurva genom ungefär (2; 7,1), (6; 14), (10; 16,5) och (14; 17,5).
-mato1 2.03 8dc5e3cd2d | Koordinatsystem med x från 0 till 4 och y från 0 till 5. Grafen är en kurva med tangenten t i punkten P, som ligger i (2; 3). Tangenten går också genom (0; 1) och (4; 5).
+mato1 2.03 5bdbb91301 | Koordinatsystem med x från 0 till 4 och y från 0 till 5. Grafen är en kurva med tangenten t i punkten P, som ligger i (2; 3). Tangenten går också genom (0; 1) och (4; 5).
 mato1 2.05 2b688e6e98 | Koordinatsystem med x från 0 till 4 och y från 0 till 6. Grafen är en kurva genom A i (0; 1), B i (2; 5) och C i (4; 1).
 mato1 2.07 5a1c381d04 | Koordinatsystem med x från −2 till 3 och y från 0 till 6. Grafen är en kurva genom (0; 5), (1; 4) och (2; 5).
 mato1 2.13 fba7775267 | Koordinatsystem med x från −2 till 3 och y från 0 till 4. Kurvan stiger i punkten A, når en topp i B där x = −1 och sjunker i punkten C där x = 0,5.
@@ -62,7 +62,7 @@ mato1 2.416 669cb9d4c5 | Koordinatsystem med x från −3 till 3 och y från −
 mato1 2.418 6975b61766 | Koordinatsystem med x från −3 till 3 och y från −3 till 5. Grafen är en kurva genom (−2; 3), (−1; 0), (0; −1), (1; 0) och (2; 3).
 mato1 3.19 4cd9cb0c90 | Koordinatsystem med x från −3 till 3 och y från −5 till 6. Grafen är en kurva genom (−2; −2), (−1; 2), (0; 0), (1; −2) och (2; 2).
 mato1 3.29 dbb339e193 | Koordinatsystem med x från −2 till 2 och y från −1 till 6. Grafen är en kurva genom (−2; 0), (−1; 3), (0; 4), (1; 3) och (2; 0). Området under grafen från x = 0 till x = 2 är markerat.
-mato1 3.31 d5357c5d89 | Koordinatsystem med x från −3 till 3 och y från −3 till 6. Grafen är en kurva genom (−2; 4), (−1; 0), (0; −2), (0,5; −2,3), (1; −2), (2; 0) och (3; 4).
+mato1 3.31 6e2b303974 | Koordinatsystem med x från −3 till 3 och y från −3 till 6. Grafen är en kurva genom (−2; 4), (−1; 0), (0; −2), (0,5; −2,3), (1; −2), (2; 0) och (3; 4).
 mato1 3.35 284dab6f7c | Koordinatsystem med x från −2 till 3 och y från −1 till 6. Grafen är en rät linje från (−2; 0) till (3; 5). Området under grafen från x = 0 till x = 2 är markerat.
 mato1 3.86 adb56c4c14 | Koordinatsystem med x från −3 till 3 och y från 0 till 10. Parabeln går genom (−3; 0), (−2; 5), (0; 9), (2; 5) och (3; 0).
 mato1 3.209 a245812d72 | Koordinatsystem med x från −2 till 3 och y från −1 till 3. Grafen är en kurva genom (−1; 3), (0; 0), (1; −1), (2; 0) och (3; 3).
@@ -115,17 +115,17 @@ mato1 2.1165 c5a0b19fcb | Koordinatsystem med x från −2 till 2 och y från 0 
 mato1 3.1244 3640bb4a22 | Koordinatsystem med x från 0 till 4 och y från 0 till 4. Grafen består av raka delar mellan punkterna (0; 1), (2; 3) och (4; 2).
 mato2 1.59 8b441bd579 | Koordinatsystem med x från 0 till 6 och y från −1 till 5. Sinuskurvan har toppar i (2; 5) och (6; 5), bottnar i (0; −1) och (4; −1) och går genom (1; 2), (3; 2) och (5; 2).
 mato2 1.129 6bd189307f | Koordinatsystem med tiden från 0 till 24 min och höjden från 0 till 50 m. Kurvan går i vågor med en markerad topp i (4; 46), en markerad botten i (10; 10), en topp i (16; 46) och en botten i (22; 10).
-mato2 2.31 557cc19a9b | Koordinatsystem med x från −1 till 4 och y från 0 till 6. Kurvan går genom (0; 2), punkten P i (1; 2) och (2; 4). Tangenten i P är också ritad.
+mato2 2.31 14c7507a17 | Koordinatsystem med x från −1 till 4 och y från 0 till 6. Kurvan går genom (0; 2), punkten P i (1; 2) och (2; 4). Tangenten i P är också ritad.
 mato2 2.58 66bedac7ba | Koordinatsystem med v från 0 till 20 och P(v) från 0 till 1 200. Kurvan börjar i (0; 0), stiger till en topp och sjunker sedan till (20; 0).
 mato2 2.02 0de13e4b06 | Koordinatsystem med x från −4 till 5 och y från −2 till 4. Grafen är en kurva genom (−3; 4), (−2; 0), (−1; −2), (0; −2), (1; 0) och (2; 4).
 mato2 2.42 9dc6c80727 | Koordinatsystem med x från −3 till 4 och y från −4 till 8. Grafen är en kurva genom (−2; 4), (−1; 0), (0; −2), (1; −2), (2; 0) och (3; 4).
-mato2 3.121 62279a4a4d | Koordinatsystem med t (min) från 0 till 16 och q (liter/min) från 0 till 30. Grafen består av raka delar mellan punkterna (0; 15), (4; 30), (10; 30) och (16; 15).
+mato2 3.121 889baab7d8 | Koordinatsystem med t (min) från 0 till 16 och q (liter/min) från 0 till 30. Grafen består av raka delar mellan punkterna (0; 15), (4; 30), (10; 30) och (16; 15).
 mato2 4.69 929fa11c9c | Komplext talplan från −3 till 3 på båda axlarna. En sträcka går från origo till talet z, som ligger ungefär 1,7 åt vänster och 1 uppåt.
 mato2 6.09 9cfafb184f | Koordinatsystem med x från 0 till 3 och y från 0 till 3. Grafen är en kurva genom (0; 0), (1; 1,4), (2; 2) och (3; 2,4).
 fy1 2.27 c666d353d4 | Tunn rektangulär guldfolie med arean 0,50 m² och massan 1,0 g. Tjockleken t är okänd.
 fy1 2.258 ee16110c9c | Tre likadana termometrar. En i smältande is, 0 °C, visar 0,8 °C. En i kokande vatten, 100 °C, visar 100,6 °C. Den tredje visar 50,7 °C.
 fy1 4.292 4cd3e585ea | Kula med massan 25 kg som hänger stilla i ett snöre.
-fy1 7.3 543534f876 | Kärl med 4,0 liter vatten som har temperaturen 12 °C. En doppvärmare med effekten 400 W är nedsänkt i vattnet.
+fy1 7.3 72672cc1a4 | Kärl med 4,0 liter vatten som har temperaturen 12 °C. En doppvärmare med effekten 400 W är nedsänkt i vattnet.
 fy1 7.12 4c2db720fb | Solen strålar 700 W/m² mot en solfångare med arean 4,0 m². Från solfångaren går 45 % vidare till vattnet.
 fy1 8.329 425b14455c | Parallella fältlinjer åt höger i ett homogent fält med fältstyrkan 3 500 V/m. Punkten B ligger 8,0 cm till höger om punkten A, längs en fältlinje.
 fy1 5.198 cd798f8a6a | En väska med massan 4,5 kg står på ett bord 0,95 m över golvet. Bredvid finns en hylla 1,75 m över golvet.
@@ -246,7 +246,7 @@ mato1 1.905 c3e8251d5d | Tabell med två nollställen: p(1) = 0 och p(−2) = 0.
 mato1 1.912 84b47f83a7 | Tabell med faktorer och nollställen: x − a ger nollstället a, x + 2 ger −2 och x − 4 ger 4.
 mato1 4.533 1dd86a85a0 | Triangel ABC där sidan AB är 60 m, vinkeln A är 55° och vinkeln B är 75°.
 mato1 4.556 3ece66743d | Triangel ABC där AB är 8 cm, AC är 6 cm och BC är 11 cm.
-mato2 1.137 70a71e5019 | Koordinatsystem med x från 0 till 2π och y från −1 till 3. Kurvan börjar i (0; −1), har sin topp i (π; 3) och slutar i (2π; −1).
+mato2 1.137 f0fa207c78 | Koordinatsystem med x från 0 till 2π och y från −1 till 3. Kurvan börjar i (0; −1), har sin topp i (π; 3) och slutar i (2π; −1).
 mato2 1.452 ddc27f5155 | Cirkelsektor med radien 4,5 cm och båglängden 6,3 cm. Medelpunktsvinkeln är okänd.
 mato2 1.453 a55528fbcb | Cirkelsektor med radien 5 cm och arean A. Medelpunktsvinkeln är okänd.
 mato2 1.83 ce67e925d4 | Cirkelsektor med radien 8 cm och båglängden 4π cm. Medelpunktsvinkeln är okänd.
