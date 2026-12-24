@@ -365,7 +365,7 @@ ma1 2.142 d0c23adf07 | Diagram med tid (min) från 0 till 8 på den vågräta ax
 ma1 2.242 91ca2f731b | Diagram med tid (h) från 0 till 5 på den vågräta axeln och sträcka (km) från 0 till 300 på den lodräta. Graf s består av raka delar mellan punkterna (0; 0), (2; 120), (3; 120) och (5; 240).
 ma1 2.261 39416f93d2 | Diagram med tid (h) från 0 till 8 på den vågräta axeln och temperatur (°C) från 0 till 24 på den lodräta. En streckad linje går rakt från (0; 18) till (8; 18). Graf T är en rät linje från (0; 6) till (8; 22).
 ma1 3.21 1d351ad1f4 | Parallellogram med basen a och höjden b samt en triangel med basen 0,4a och höjden b.
-ma1 4.87 3a438c20c2 | Två vektorer från origo. Vektorn u går till punkten (4, 2) och vektorn v till punkten (1, 5).
+ma1 4.87 4c0ca6f692 | Två vektorer från origo. Vektorn u går till punkten (4, 2) och vektorn v till punkten (1, 5).
 ma1 4.100 46d1088add | Koordinatsystem med vektorn v från origo. Pilens spets ligger 4 steg åt höger och 3 steg uppåt.
 ma1 4.130 9bee94ffa5 | Koordinatsystem med två vektorer från origo. Vektorn u går till (2, 4) och vektorn v till (4, 1).
 ma1 5.38 421e5d186d | Tre lyckohjul med lika stora fält. Hjul A har talen 1, 2, 3 och 4. Hjul B har talen 2, 5 och 8. Hjul C har talen 1 och 3.

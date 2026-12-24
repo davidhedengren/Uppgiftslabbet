@@ -3873,7 +3873,7 @@
 ? Vilket värde har \(g\) på varje planet?
 
 ## 4.1062
-? Hur många gånger större är 24,8 än jordens tyngdacceleration?
+? Hur stort är 24,8 jämfört med jordens tyngdacceleration?
 
 ## 4.1066
 ? Hur mycket mindre drar Mars i varje kilogram än jorden gör?

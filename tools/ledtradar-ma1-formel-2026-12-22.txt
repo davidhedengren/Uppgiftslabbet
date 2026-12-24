@@ -378,7 +378,7 @@
 ## 2.606
 ? Vad blir \(x^n\) när \(x=1\)? Hur många gånger större blir \(y\) när \(x\) fördubblas?
 ## 2.609
-? Hur många gånger större blir hastigheten? Vad händer när den ökningen upphöjs till 3?
+? Hur många gånger så hög blir hastigheten? Vad händer när den ökningen upphöjs till 3?
 ## 3.655
 ? Vilken förändringsfaktor har varje år? Vad ska produkten av dem vara?
 ## 6.433

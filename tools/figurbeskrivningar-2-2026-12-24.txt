@@ -85,7 +85,7 @@ mato1 3.546 beb3de74f9 | Koordinatsystem med t från 0 till 15 och q(t) från 0 
 mato1 3.552 e30149646f | Koordinatsystem med x från 0 till 5 och y från 0 till 5. Grafen består av raka delar mellan punkterna (0; 0), (2; 4) och (5; 4).
 mato1 3.553 44a744d9b4 | Koordinatsystem med x från −4 till 3 och y från −4 till 8. Grafen är en kurva genom (−3; 4), (−2; 0), (−1; −2), (0; −2), (1; 0) och (2; 4).
 mato1 3.554 a1385b575c | Koordinatsystem med x från −3 till 4 och y från −6 till 10. Grafen är en kurva genom (−3; 10), (−2; 4), (−1; 0), (0; −2), (1; −2), (2; 0), (3; 4) och (4; 10).
-mato1 3.555 82b596a145 | Koordinatsystem med x från −1 till 4 och y från −4 till 8. Parabeln går genom (−1; 4), (0; 1), (1; 0), (2; 1) och (3; 4). Tangenten i den markerade punkten (2; 1) är också ritad.
+mato1 3.555 104123ae7c | Koordinatsystem med x från −1 till 4 och y från −4 till 8. Parabeln går genom (−1; 4), (0; 1), (1; 0), (2; 1) och (3; 4). Tangenten i den markerade punkten (2; 1) är också ritad.
 mato1 3.593 f9e624e452 | Koordinatsystem med t (min) från 0 till 8 och r (liter/min) från 0 till 12. Grafen är en rät linje genom (0; 12) och (8; 8).
 mato1 3.597 1177700b3b | Koordinatsystem med t (min) från 0 till 10 och r (liter/min) från 10 till 19. Grafen är en rät linje genom (0; 18) och (10; 12).
 mato1 3.604 fcc36e2890 | Koordinatsystem med t (min) från 0 till 25 och q (liter/min) från 0 till 20. Grafen är en rät linje från (0; 20) till (25; 0).
@@ -152,7 +152,7 @@ ma1 0.28 0d2e84ad8d | Tallinje från 0,40 till 0,50 med 10 lika stora delar. A l
 ma1 0.34 71ef506b7c | Tallinje från 1,00 till 1,50 med 25 lika stora delar.
 ma1 0.40 7aeee8fd01 | Tallinje från −0,30 till −0,20 med 20 lika stora delar. M ligger 11 delar till höger om −0,30.
 ma1 0.43 79caddb7e1 | Tallinje från −0,5 till 0,5 med 10 lika stora delar.
-ma1 3.188 0279b0074b | Tidslinje med tre förändringar i följd: +5 % med faktorn 1,05, −10 % med faktorn 0,90 och +20 % med faktorn 1,20.
+ma1 3.188 96a3b67341 | Tidslinje med tre förändringar i följd: +5 % med faktorn 1,05, −10 % med faktorn 0,90 och +20 % med faktorn 1,20.
 ma1 4.11 c35da078b7 | Rätvinklig triangel med kateterna x och 5 cm och hypotenusan 13 cm.
 ma1 4.19 19ce72e866 | Koordinatsystem med x från −4 till 8 och y från −2 till 7. Punkterna A i (−2; 5) och B i (6; 1) är markerade.
 ma1 4.71 76a377cb1e | Rätvinklig triangel med kateterna 8 cm och 15 cm och hypotenusan c.
@@ -226,11 +226,11 @@ mato1 4.216 0b53711d49 | Enhetscirkel där vinkeln 40° hör till punkten (0,77;
 mato1 4.217 6682e222f2 | Skuggat område med hörnen (0; 0), (6; 0), (4; 4) och (0; 6).
 mato1 4.218 7875c9757a | Skuggat område med hörnen (0; 0), (5; 0), (5; 1), (3; 5) och (0; 5).
 mato1 4.219 da2ffe98b6 | Skuggat område med hörnen (0; 0), (6; 0), (2; 6) och (0; 4).
-mato1 4.304 53459f81ed | Skuggat område i första kvadranten med hörnen (0; 0), (7; 0), (5; 4) och (0; 9).
-mato1 4.305 6e99c077fc | Skuggat område i första kvadranten med hörnen (0; 0), (6; 0), (4; 4) och (0; 6).
+mato1 4.304 7270fe17ae | Skuggat område i första kvadranten med hörnen (0; 0), (7; 0), (5; 4) och (0; 9).
+mato1 4.305 55ab1ec760 | Skuggat område i första kvadranten med hörnen (0; 0), (6; 0), (4; 4) och (0; 6).
 mato1 4.308 24ab675ae0 | Ett torn står vinkelrätt mot marken, 30 m från en punkt på marken. Från punkten syns toppen i höjdvinkeln 35°.
 mato1 4.313 3b531b5f91 | Ett träd står vinkelrätt mot marken, 14 m från en punkt på marken. Från punkten syns toppen i höjdvinkeln 32°.
-mato1 4.407 406cbcffa0 | Skuggat område i första kvadranten med hörnen (0; 0), (4; 0), (2; 4) och (0; 6).
+mato1 4.407 db96a702d7 | Skuggat område i första kvadranten med hörnen (0; 0), (4; 0), (2; 4) och (0; 6).
 mato1 4.411 2adc84c5de | Enhetscirkel med en markerad punkt vid vinkeln 150°.
 mato1 4.412 f8bc489ea1 | Enhetscirkel med en markerad punkt vid vinkeln 225°.
 mato1 4.415 3ff5e38146 | Enhetscirkel med en markerad punkt vid vinkeln 315°.
@@ -279,3 +279,102 @@ mato2 4.32 bcdee4e217 | Tomt komplext talplan från −2 till 2 på båda axlarn
 ma1 0.31 4db35d1d38 | Tallinje från 0,200 till 0,210 med 10 lika stora delar.
 ma1 0.37 80dad9cf74 | Tallinje från 0,300 till 0,310 med 10 lika stora delar.
 ma1 0.37 465cb9f580 | Tallinje från 0,30 till 0,40 med 10 lika stora delar.
+fy1 4.79 bb4e0fdfa6 | Skylten på sin fot. Tyngdkraften verkar nedåt mitt över foten, och tippkanten är markerad vid fotens högra kant.
+fy1 4.400 497cf161fc | Två lika långa pilar från en punkt: normalkraften N uppåt och tyngdkraften nedåt.
+fy1 4.401 575bb5dcb0 | Två lika långa pilar från en punkt: kraften från sladden uppåt och tyngdkraften nedåt.
+fy1 4.402 6d2788eff7 | En enda pil från en punkt: tyngdkraften nedåt.
+fy1 4.403 2e6b82262c | Två lika långa pilar från en punkt: lyftkraften uppåt och tyngdkraften nedåt.
+fy1 4.137 a89b5da8a2 | En bil som kör åt höger. Tyngdkraften verkar nedåt, en normalkraft uppåt vid varje hjulpar, drivkraften åt höger vid hjulet och motståndet åt vänster.
+fy1 4.404 11ae78da07 | Fyra pilar från en punkt: normalkraften uppåt och tyngdkraften nedåt är lika långa, drivkraften åt höger och motståndet åt vänster är lika långa.
+fy1 4.405 e61da0a905 | Fyra pilar från en punkt: tyngdkraften nedåt, en kortare normalkraft uppåt, kraften från repet snett uppåt åt höger och friktionen åt vänster.
+fy1 4.406 ec264e6493 | Två lika långa pilar från en punkt: normalkraften från vågen uppåt och tyngdkraften nedåt.
+fy1 4.407 a9ee4e51aa | Tre pilar från en punkt: tyngdkraften rakt nedåt, normalkraften vinkelrätt ut från planet och friktionen nedför planet.
+fy1 4.146 2233609f5c | Kloss mot en vägg till vänster. Handens kraft verkar åt vänster, väggens normalkraft åt höger, friktionen uppåt längs väggen och tyngdkraften nedåt.
+fy1 4.409 1f5638929f | Två lika långa pilar från en punkt: lyftkraften uppåt och tyngdkraften nedåt.
+fy1 4.410 16091e70f6 | Fyra pilar från en punkt: normalkraften uppåt och tyngdkraften nedåt är lika långa. Drivkraften åt höger är längre än luftmotståndet åt vänster.
+fy1 4.149 7bbf19ccbf | Fyra pilar från klossen: normalkraften uppåt och tyngdkraften nedåt är lika långa. Snörets kraft åt höger är längre än friktionen åt vänster.
+fy1 4.149 cff859c48e | Två pilar från den hängande vikten: tyngdkraften nedåt är längre än snörets kraft uppåt.
+fy1 4.411 a03c6c5a7d | Tre pilar från en punkt: normalkraften uppåt och tyngdkraften nedåt är lika långa, och motståndet verkar åt vänster.
+fy1 4.171 f1cc0fce28 | Ballong mot ett tak. Lyftkraften 70 mN verkar uppåt. Tyngdkraften 49,1 mN och takets normalkraft 20,9 mN verkar nedåt.
+fy1 4.412 8bd42f4d83 | Två pilar från en punkt: tyngdkraften nedåt är längre än normalkraften från vågen uppåt.
+fy1 4.200 a5f8492d74 | Två staplade böcker. På den övre verkar tyngdkraften nedåt och normalkraften från den undre boken uppåt.
+fy1 4.220 4c12f1a347 | Vågrät underarm med armbågen till vänster. Muskelkraften verkar uppåt 4,0 cm från armbågen, hantelns tyngdkraft nedåt 32 cm från armbågen.
+fy1 4.262 1723bf20aa | Kloss mot en vägg till vänster. Kraften F verkar åt vänster, väggens normalkraft åt höger, friktionen uppåt längs väggen och tyngdkraften nedåt.
+fy1 4.272 b0e613d01b | Stången i de två fjädrarna, 150 N/m till vänster och 250 N/m till höger. Vikten på 4,0 kg hänger 0,625L från vänster fäste, närmare den styvare fjädern.
+fy1 4.292 61bcae1100 | Kula med två lika långa pilar: kraften från snöret uppåt och tyngdkraften nedåt.
+fy1 8.10 5acebbaa35 | Polspänningen U mot strömmen I. De fyra mätpunkterna ligger längs en rät linje som börjar i 1,5 V och sjunker till cirka 0,8 V vid 1,8 A.
+fy1 8.10 973208b4b0 | Linjen för polspänningen förlängd tills den skär strömaxeln vid 3,8 A, där spänningen är noll.
+fy1 8.13 cb999391dd | Effekten i den yttre resistorn mot resistansen R. Kurvan stiger snabbt till sitt största värde vid R = 0,60 Ω och sjunker sedan långsamt.
+fy1 8.108 94e8b1c7e7 | Spänningen mot strömmen. De fyra mätpunkterna ligger på en rät linje genom origo till 80 mA och 5,44 V.
+fy1 2.203 d6bf1e3ca2 | Massan mot längden, tre raka delar. Linjen är brantast i guldet till 0,3 m, flackast i aluminiumet till 0,7 m och brantare igen i silvret till 1 m.
+fy1 3.421 fa53492fb1 | Läget mot tiden med en streckad tangent vid 2 s. Tangenten går genom (0 s; 5,3 m) och (4 s; 20 m).
+fy1 3.424 9d4fc28baf | Läget mot tiden för A med en streckad tangent vid 4 s. Tangenten går genom (2 s; 2 m) och (5 s; 14 m).
+fy1 3.424 a7ebe98ba3 | Läget mot tiden för B med en streckad tangent vid 4 s. Tangenten går genom (2 s; 8 m) och (6 s; 12 m).
+fy1 3.425 c7d69765e6 | Höjden mot tiden med en streckad tangent vid 4 s. Tangenten går genom (2 s; 1 m) och (6 s; 11 m).
+fy1 3.426 2b98fc0521 | Läget mot tiden med en streckad tangent vid 4 s. Tangenten lutar nedåt och går genom (2 s; 30 m) och (6 s; 14 m).
+fy1 3.427 39b911ff31 | Läget mot tiden med en streckad tangent vid 2 s. Tangenten går genom (0 s; 7 m) och (4 s; 15 m).
+fy1 3.427 6f9b142023 | Läget mot tiden med en streckad tangent vid 6 s, där kurvan vänder. Tangenten är vågrät i höjd med 15 m.
+fy1 3.428 b5df4855f8 | Läget mot tiden med en streckad tangent vid 4 s. Tangenten går genom (3 s; 4 m) och (5 s; 16 m).
+fy1 3.429 e8becba5de | Läget mot tiden med tangenten vid 3 s. Tangenten är vågrät i läget 0, och kurvan stiger på båda sidor om punkten.
+fy1 3.432 f4947af69a | Bollens höjd mot tiden med en streckad tangent vid 0,5 s. Tangenten lutar uppåt.
+fy1 3.432 04d7529a5e | Bollens höjd mot tiden med en streckad tangent vid 1,5 s. Tangenten lutar nedåt lika brant som den lutar uppåt vid 0,5 s.
+fy1 3.437 2a4e94b568 | Läget mot tiden med en streckad tangent vid 5,5 s. Tangenten går genom (4,5 s; 15,3 m) och (6 s; 29,6 m).
+fy1 3.437 2a6860ddd3 | Läget mot tiden med en streckad tangent vid cirka 5 s. Tangenten har lutningen 8,3 m/s.
+fy1 3.438 ce00dc441d | Drönare A:s höjd mot tiden med en streckad tangent vid 4 s. Tangenten går genom (2 s; 0 m) och (5 s; 12 m).
+fy1 3.438 253ca9b34e | Drönare B:s höjd mot tiden i minuter med en streckad tangent vid 2 min. Tangenten går genom (1 min; 0 m) och (3 min; 240 m).
+fy1 3.439 d7fc2b1f5d | Vagnens läge mot tiden med en streckad tangent vid 3,5 s. Tangenten lutar nedåt genom (3 s; 3,0 cm) och (4 s; 0,1 cm).
+fy1 3.439 a580dc488e | Vagnens läge mot tiden med en streckad tangent vid 4,5 s. Tangenten lutar nedåt genom (4 s; −0,1 cm) och (5 s; −3,0 cm).
+mato2 1.179 51122423c1 | Sinuskurva från 0 till 2π med amplituden 1 och perioden π. Den börjar i origo och stiger.
+mato2 1.180 cf89459097 | Cosinuskurva från 0 till 4π med amplituden 1 och perioden 4π. Den börjar i (0, 1) och har minimum vid 2π.
+mato2 1.181 3b5a9b8881 | Sinuskurva från 0 till 2π med amplituden 2 och perioden 2π. Den har maximum 2 vid π/2 och minimum −2 vid 3π/2.
+mato2 1.182 da4333c6ba | Cosinuskurva från 0 till 2π kring medellinjen y = 1. Den börjar i (0, 3) och har minimum −1 vid π.
+mato2 1.183 7eefa3f13c | Sinuskurva från 0 till 2π, förskjuten π/3 åt höger. Den skär x-axeln vid π/3 och 4π/3.
+mato2 1.184 eb14a2d40f | Kurva från 0 till 2π med amplituden 2 och perioden π. Den börjar i minimipunkten (0, −2) och har maximum 2 vid π/2 och 3π/2.
+mato2 1.185 f7b5b38c6e | Sinuskurva från 0 till 4π kring medellinjen y = −1. Den börjar i (0, −1), har maximum 2 vid π och minimum −4 vid 3π.
+mato2 1.186 e4a63bc5f0 | Cosinuskurva från 0 till 2π kring medellinjen y = 1, förskjuten π/4 åt vänster. Minimum är −1 vid 3π/4 och maximum 3 vid 7π/4.
+mato2 1.187 afd406ea25 | Den streckade kurvan y = sin x och kurvan y = sin 2x, som har samma amplitud men hinner två perioder på 2π.
+mato2 1.188 02dec89515 | Den streckade kurvan y = cos x och kurvan y = cos(x/2), som har samma amplitud men bara hinner en period på 4π.
+mato2 2.14 ffbcb8075d | Grafen till f. Den stiger brant från mycket låga värden nära y-axeln till maximipunkten (2, ln 2 − 1) och sjunker sedan.
+mato2 2.265 901a68f7af | Grafen till f med asymptoten x = 1 och den streckade linjen y = 2. Kurvan skär linjen två gånger och har sitt minsta värde däremellan.
+mato2 2.266 c77c5c980a | Grafen till f och den streckade linjen y = 1. Kurvan börjar på linjen, går ned till ett minimum och skär linjen igen mellan 1 och 2.
+mato2 2.268 ec03a22636 | Grafen till f med asymptoten x = 1 och den streckade linjen y = 10. Den vänstra grenen skär linjen, och den högra har sitt minsta värde på linjen.
+matf1 3.68 8f921f62b6 | En 6,0 m hög gatlykta och en person som är 1,8 m lång på avståndet x. Ljusstrålen över personens huvud når marken, och skuggan har längden s.
+matf1 3.100 03a983244f | Rätvinklig triangel med kajens höjd 3,0 m och avståndet x till båten som kateter. Repet s är hypotenusa.
+matf1 3.114 4dcf9158bb | Rätvinklig triangel med kateten 12 m längs marken och kateten y längs väggen. Vinkeln v mellan marken och ljusstrålen är markerad.
+matf1 3.115 fd6288c398 | Rätvinklig triangel med höjden 1,2 km och det horisontella avståndet x som kateter. Avståndet s från O till helikoptern är hypotenusa.
+fy1 3.410 eaf6a0b0f5 | Läge x (m) mot tid (s). Kurvan går ungefär genom (0; 2), (1; 2,5), (2; 4), (3; 6,5), (4; 10), (5; 14,5) och (6; 20). Den streckade tangenten vid 2 s går genom A (1; 2) och B (4; 8).
+fy1 3.411 5b85160b94 | Läge x (m) mot tid (s). Kurvan går ungefär genom (0; 14), (1; 13,5), (2; 12), (3; 9,5), (4; 6) och (5; 1,5). Den streckade tangenten vid 2 s går genom A (1; 14) och B (5; 6).
+fy1 3.412 9077cccdd6 | Läge x (m) mot tid (s). Kurvan går ungefär genom (0; 3), (1; 8), (2; 11), (3; 12), (4; 11), (5; 8) och (6; 3). Den streckade tangenten vid 3 s går genom A (1; 12) och B (5; 12).
+fy1 3.413 9506c76c18 | Hastighet v (m/s) mot tid (s). Kurvan går ungefär genom (0; 2), (1; 2,5), (2; 4), (3; 6,5), (4; 10), (5; 14,5) och (6; 20). Den streckade tangenten vid 4 s går genom A (2; 2) och B (5; 14).
+fy1 3.414 f31075165c | Hastighet v (m/s) mot tid (s). Kurvan går ungefär genom (0; 18), (1; 17,5), (2; 16), (3; 13,5), (4; 10), (5; 5,5) och (6; 0). Den streckade tangenten vid 4 s går genom A (3; 14) och B (6; 2).
+fy1 3.415 b1161b6dc3 | Hastighet v (m/s) mot tid (s). Kurvan går ungefär genom (0; 3), (1; 6), (2; 7), (3; 6) och (4; 3). Den streckade tangenten vid 2 s går genom A (0,5; 7) och B (3,5; 7).
+fy1 3.416 148f5be492 | Läge x (m) mot tid (s). Kurvan går ungefär genom (0; 0), (1; 0,3), (2; 2), (3; 6,8) och (4; 16). Den streckade tangenten vid 2 s går genom A (2; 2) och B (4; 8).
+fy1 3.417 04eebfd4fd | Hastighet v (km/h) mot tid (s). Kurvan går ungefär genom (0; 7,2), (1; 8,1), (2; 10,8), (3; 15,3), (4; 21,6), (5; 29,7) och (6; 39,6). Den streckade tangenten vid 4 s går genom A (2; 7,2) och B (6; 36).
+fy1 3.421 162e67af2b | Läge x (m) mot tid (s). Kurvan går ungefär genom (0; 0), (1; 7,9), (2; 12,6), (3; 15,5), (4; 17,3), (5; 18,4) och (6; 19).
+fy1 3.422 d28965d50a | Hastighet v (m/s) mot tid (s). Kurvan går ungefär genom (0; 0), (1; 0,1), (2; 1), (3; 3,4), (4; 8) och (5; 15,6).
+fy1 3.423 9b8f3537e0 | Hastighet v (m/s) mot tid (s). Kurvan går ungefär genom (0; −6), (1; −7,5), (2; −8), (3; −7,5), (4; −6), (5; −3,5) och (6; 0).
+fy1 3.424 ac0f3afb8c | Läge x (m) mot tid (s). Kurvan för cyklist A går ungefär genom (0; 2), (1; 2,5), (2; 4), (3; 6,5), (4; 10), (5; 14,5) och (6; 20). Kurvan för cyklist B går ungefär genom (0; 8), (1; 8,1), (2; 8,5), (3; 9,1), (4; 10), (5; 11,1) och (6; 12,5).
+fy1 3.425 288f7e7976 | Höjd h (m) mot tid (s). Kurvan går ungefär genom (0; 0), (2; 2), (4; 6), (6; 12) och (8; 20).
+fy1 3.426 172446245b | Läge x (m) mot tid (s). Kurvan går ungefär genom (0; 30), (1; 29,5), (2; 28), (3; 25,5), (4; 22), (5; 17,5) och (6; 12).
+fy1 3.427 5912c80278 | Läge x (m) mot tid (s). Kurvan går ungefär genom (0; 6), (2; 11), (4; 14), (6; 15) och (8; 14).
+fy1 3.428 9ba9eaf218 | Läge x (m) mot tid (s). Kurvan går ungefär genom (0; 2), (1; 2,1), (2; 3), (3; 5,4), (4; 10), (5; 17,6) och (6; 29).
+fy1 3.429 52b31f99b5 | Läge x (m) mot tid (s). Kurvan går ungefär genom (0; −6,7), (1; −2), (2; −0,2), (3; 0), (4; 0,3), (5; 2) och (6; 6,8).
+fy1 3.430 5eade75bc3 | Hastighet v (m/s) mot tid (s). Kurvan går ungefär genom (0; 2), (2; 5,5), (4; 8), (6; 9,5) och (8; 10).
+fy1 3.431 a00581a2e4 | Hastighet v (m/s) mot tid (s). Kurvan går ungefär genom (0; 12), (2; 8), (4; 6), (6; 4,8), (8; 4), (10; 3,4) och (12; 3).
+fy1 3.432 d77c239dec | Höjd h (m) mot tid (s). Kurvan går ungefär genom (0; 1), (0,5; 4,7), (1; 5,9), (1,5; 4,7) och (2; 1).
+fy1 3.433 2b19abb318 | Hastighet v (m/s) mot tid (s). Kurvan går ungefär genom (0; 0), (1; 1,3), (2; 4), (3; 6,8), (4; 8), (5; 6,3) och (6; 0).
+fy1 3.434 108037b5ba | Hastighet v (m/s) mot tid (s). Kurvan för båt A går ungefär genom (0; 2), (2; 3), (4; 6), (6; 11) och (8; 18). Kurvan för båt B går ungefär genom (0; 10), (2; 10,3), (4; 11), (6; 12,3) och (8; 14).
+fy1 3.435 35d1b67383 | Hastighet v (m/s) mot tid (ms). Kurvan går ungefär genom (0; 3), (10; 3), (20; 0,5), (30; −2) och (40; −2).
+fy1 3.436 9a3f7736aa | Hastighet v (m/s) mot tid (s). Kurvan går ungefär genom (0; 24), (2; 23,2), (4; 20,8), (6; 16,8), (8; 11,2) och (10; 4).
+fy1 3.437 9d2020b059 | Läge x (m) mot tid (s). Kurvan går ungefär genom (0; 0), (1; 2,1), (2; 4,7), (3; 8,3), (4; 13,3), (5; 20,4) och (6; 30).
+fy1 3.438 3cbe6a454b | Höjd h (m) mot tid (s). Kurvan går ungefär genom (0; 0), (1; 0,5), (2; 2), (3; 4,5), (4; 8), (5; 12,5) och (6; 18).
+fy1 3.438 f72d82f5f6 | Höjd h (m) mot tid (min). Kurvan går ungefär genom (0; 0), (0,5; 7), (1; 30), (1,5; 68), (2; 120), (2,5; 188) och (3; 270).
+fy1 3.439 0043cabe9d | Läge x (cm) mot tid (s). Kurvan går ungefär genom (0; 0), (2; 4), (4; 0), (6; −4) och (8; 0).
+fy1 3.430 d56ffbce96 | Hastigheten mot tiden med en streckad tangent vid 2 s. Tangenten går genom (1 s; 4 m/s) och (5 s; 10 m/s).
+fy1 3.430 e21d7c04ae | Hastigheten mot tiden med en streckad tangent vid 6 s. Tangenten går genom (3 s; 8 m/s) och (7 s; 10 m/s).
+fy1 3.431 a65131a63a | Hastigheten mot tiden med en streckad tangent vid 4 s. Tangenten lutar nedåt genom (0 s; 9 m/s) och (8 s; 3 m/s).
+fy1 3.433 6c0abb787a | Hastigheten mot tiden med en vågrät streckad tangent vid 4 s, där hastigheten är störst, 8 m/s.
+fy1 3.434 9dd6389357 | Båt A:s hastighet mot tiden med en streckad tangent vid 4 s. Tangenten går genom (2 s; 2 m/s) och (6 s; 10 m/s).
+fy1 3.434 f376526ffa | Båt B:s hastighet mot tiden med en streckad tangent vid 4 s. Tangenten går genom (0 s; 9 m/s) och (6 s; 12 m/s).
+fy1 3.435 bdd819940b | Bollens hastighet mot tiden med en streckad tangent vid 20 ms. Tangenten lutar brant nedåt genom (16 ms; 3 m/s) och (24 ms; −2 m/s).
+fy1 3.436 bc2d9e86aa | Bilens hastighet mot tiden med en streckad tangent vid cirka 6,3 s. Tangenten går genom (5 s; 19,3 m/s) och (9 s; 9,3 m/s).

@@ -7070,7 +7070,7 @@
 ? Vad är \(5^2\)? Vad är tre gånger det?
 
 ## 2.608
-? Hur många gånger större är 40 än 30? Vad blir det talet i kvadrat?
+? Hur många gånger så stort är 40 som 30? Vad blir det talet i kvadrat?
 
 ## 3.17
 ? Vilka tal upphöjda till exponenten ger högerledet? Fungerar även ett negativt tal?

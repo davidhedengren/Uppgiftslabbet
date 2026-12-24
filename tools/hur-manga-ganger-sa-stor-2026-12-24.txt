@@ -1,0 +1,95 @@
+# ma1
+2.198 | Hur många gånger större blir \(y\)? | Hur många gånger så stort blir \(y\)?
+2.198 | Svar:</strong> Cirka 2,83 gånger | Svar:</strong> \(y\) blir cirka 2,83 gånger så stort.
+2.351 | Hur många gånger större är \(f(4)\) än \(f(2)\)? | Hur många gånger så stort är \(f(4)\) som \(f(2)\)?
+2.351 | Svar:</strong> 4 gånger | Svar:</strong> \(f(4)\) är 4 gånger så stort som \(f(2)\).
+2.365 | Hur många gånger mer deg behövs det | Hur många gånger så mycket deg behövs det
+2.365 | Hur många gånger större blir \(y\)? | Hur många gånger så stort blir \(y\)?
+2.407 | Hur många gånger större blir arean? | Hur många gånger så stor blir arean?
+2.407 | Svar:</strong> 9 gånger | Svar:</strong> Arean blir 9 gånger så stor.
+2.454 | Svar:</strong> 3 gånger | Svar:</strong> Kanten är 3 gånger så lång.
+2.604 | Hur många gånger tyngre är den stora lådan | Hur många gånger så tung är den stora lådan
+2.604 | Svar:</strong> 27 gånger | Svar:</strong> Den stora lådan är 27 gånger så tung.
+2.608 | Hur många gånger större area har den stora pizzan? | Hur många gånger så stor area har den stora pizzan som den lilla?
+2.608 | Hur många gånger större är 40 än 30? | Hur många gånger så stort är 40 som 30?
+2.608 | Svar:</strong> Cirka 1,78 gånger | Svar:</strong> Den stora pizzan har cirka 1,78 gånger så stor area.
+2.609 | Hur många gånger större blir effekten? | Hur många gånger så stor blir effekten?
+2.609 | Hur många gånger större blir hastigheten? | Hur många gånger så hög blir hastigheten?
+2.609 | Svar:</strong> 3,375 gånger | Svar:</strong> Effekten blir 3,375 gånger så stor.
+7.205 | På vilken karta blir vägen längst och hur många gånger längre? | På vilken karta blir vägen längst, och hur många gånger så lång är den där?
+3.416 | Svar:</strong> 2 gånger | Svar:</strong> Sidan är 2 gånger så lång.
+4.712 | Svar:</strong> 8 gånger | Svar:</strong> Volymen blir 8 gånger så stor.
+5.553 | Svar:</strong> 4 gånger | Svar:</strong> Stickprovet måste bli 4 gånger så stort.
+5.632 | Svar:</strong> 7,5 gånger | Svar:</strong> Risken är 7,5 gånger så hög med bil.
+0.124 | Svar:</strong> 100 gånger | Svar:</strong> Det största talet är 100 gånger så stort som det minsta.
+0.893 | Hur många gånger större är värdet av siffran 3 i talet 43,1 än i talet 1,43? | Hur många gånger så stort är värdet av siffran 3 i talet 43,1 som i talet 1,43?
+0.893 | Svar:</strong> 100 gånger | Svar:</strong> Värdet är 100 gånger så stort.
+0.1048 | Hur många gånger större är 3,6 än 0,036? | Hur många gånger så stort är 3,6 som 0,036?
+0.1048 | Svar:</strong> 100 gånger | Svar:</strong> 3,6 är 100 gånger så stort som 0,036.
+7.194 | Ett mätband är för grovt, och ett litermått mäter volym. | Ett måttband och en tumstock är för grova.
+7.194 | Ett mätband är för grovt för en tunn tråd. | Ett måttband är för grovt för en tunn tråd.
+7.194 | Mätband | Måttband
+# mato1
+4.756 | Hur många gånger längre än sidan \(a\) är sidan \(b\)? | Hur många gånger så lång som sidan \(a\) är sidan \(b\)?
+2.1230 | Svar:</strong> 4 gånger. | Svar:</strong> Adams belopp blir 4 gånger så stort.
+2.1337 | Svar:</strong> \(0{,}693\) gånger | Svar:</strong> \(f^{\prime}(3)\) är \(0{,}693\) gånger så stort som \(f(3)\).
+# mato2
+1.467 | Hur många gånger längre är bågen i den större cirkeln? | Hur många gånger så lång är bågen i den större cirkeln?
+# fy1
+3.83 | Hur många gånger längre faller stenen på 2,0 s än på 1,0 s? | Hur många gånger så långt faller stenen på 2,0 s som på 1,0 s?
+3.83 | Svar:</strong> 4 gånger. | Svar:</strong> 4 gånger så långt.
+3.248 | Hur många gånger större är den totala körsträckan än avståndet mellan | Hur många gånger så lång är den totala körsträckan som avståndet mellan
+3.424 | hur många gånger större är den? | hur många gånger så stor är den?
+4.30 | Hur många gånger större dragkraft krävs för konstant fart på C än på B? | Hur många gånger så stor dragkraft krävs för konstant fart på C som på B?
+4.30 | Svar:</strong> 3 gånger. | Svar:</strong> 3 gånger så stor.
+4.140 | Svar:</strong> Cirka 94 gånger. | Svar:</strong> Cirka 94 gånger så stor.
+4.220 | Hur många gånger större är muskelkraften än hantelns tyngdkraft? | Hur många gånger så stor är muskelkraften som hantelns tyngdkraft?
+4.220 | Svar:</strong> 8 gånger. | Svar:</strong> 8 gånger så stor.
+4.888 | Hur många gånger större massa har B än A? | Hur många gånger så stor massa har B som A?
+4.888 | Svar:</strong> 6,06 gånger. | Svar:</strong> B har 6,06 gånger så stor massa.
+4.1030 | Hur många gånger större acceleration får käglan än klotet under stöten? | Hur många gånger så stor acceleration får käglan som klotet under stöten?
+4.1030 | Svar:</strong> 4,0 gånger. | Svar:</strong> Käglan får 4,0 gånger så stor acceleration.
+4.1062 | Hur många gånger större tyngd skulle en person ha där än på jorden? | Hur många gånger så stor tyngd skulle en person ha där som på jorden?
+4.1062 | Hur många gånger större är 24,8 än jordens tyngdacceleration? | Hur stort är 24,8 jämfört med jordens tyngdacceleration?
+4.1062 | Svar:</strong> 2,53 gånger. | Svar:</strong> Tyngden är 2,53 gånger så stor där.
+4.1237 | Hur många gånger större är jordens gravitationskraft på dig än solens, när | Hur många gånger så stor är jordens gravitationskraft på dig som solens, när
+4.1237 | Svar:</strong> Cirka 1 700 gånger. | Svar:</strong> Jordens gravitationskraft är cirka 1 700 gånger så stor.
+5.59 | Hur många gånger större än tyngdkraften på personen är mattans medelkraft? | Hur många gånger så stor som tyngdkraften på personen är mattans medelkraft?
+5.59 | Svar:</strong> 4 gånger. | Svar:</strong> 4 gånger så stor.
+5.137 | hur många gånger större är den ökningen? | hur många gånger så stor är den ökningen som den andra?
+5.172 | Hur många gånger större än tyngdkraften är den? | Hur många gånger så stor som tyngdkraften är den?
+5.365 | Hur många gånger större blir medelkraften jämfört med om spelaren bara hade stoppat bollen på 12 ms? | Hur många gånger så stor blir medelkraften som om spelaren bara hade stoppat bollen på 12 ms?
+5.399 | Hur många gånger större än tyngdkraften är bromskraften | Hur många gånger så stor som tyngdkraften är bromskraften
+5.491 | Hur många gånger större än \(g\) är hammarens acceleration | Hur många gånger så stor som \(g\) är hammarens acceleration
+5.609 | Hur många gånger större rörelseenergi har B än A? | Hur många gånger så stor rörelseenergi har B som A?
+5.609 | Svar:</strong> 2 gånger. | Svar:</strong> B har 2 gånger så stor rörelseenergi.
+5.610 | Hur många gånger större rörelseenergi har B än A? | Hur många gånger så stor rörelseenergi har B som A?
+5.610 | Svar:</strong> 4 gånger. | Svar:</strong> B har 4 gånger så stor rörelseenergi.
+6.94 | Hur många gånger större är trycket från personen än trycket från fordonet? | Hur många gånger så stort är trycket från personen som trycket från fordonet?
+6.95 | Hur många gånger större är trycket under klacken än under elefantens fötter? | Hur många gånger så stort är trycket under klacken som under elefantens fötter?
+6.716 | Hur många gånger större är trycket i lungorna på 25 m djup än vid ytan? | Hur många gånger så högt är trycket i lungorna på 25 m djup som vid ytan?
+6.716 | Svar:</strong> 3,43 gånger. | Svar:</strong> Trycket är 3,43 gånger så högt.
+7.71 | Hur många gånger större blir kopparns temperaturökning än vattnets? | Hur många gånger så stor blir kopparns temperaturökning som vattnets?
+7.71 | Svar:</strong> 10,9 gånger. | Svar:</strong> Kopparns temperaturökning blir 10,9 gånger så stor.
+7.102 | Hur många gånger större är energin för förångningen än energin för uppvärmningen? | Hur många gånger så stor är energin för förångningen som energin för uppvärmningen?
+7.102 | Svar:</strong> 6,76 gånger. | Svar:</strong> 6,76 gånger så stor.
+7.221 | Hur många gånger större är isens massa än ångans massa? | Hur många gånger så stor är isens massa som ångans massa?
+8.143 | Hur många gånger större är elektronens fart än protonens? | Hur många gånger så hög är elektronens fart som protonens?
+8.143 | Svar:</strong> 43 gånger. | Svar:</strong> 43 gånger så hög.
+8.486 | Hur många gånger större är den elektriska kraften än tyngdkraften? | Hur många gånger så stor är den elektriska kraften som tyngdkraften?
+8.486 | Svar:</strong> 2,9 gånger. | Svar:</strong> 2,9 gånger så stor.
+8.668 | Hur många gånger större är lampans resistans vid 6,0 V än vid 2,0 V? | Hur många gånger så stor är lampans resistans vid 6,0 V som vid 2,0 V?
+9.71 | Hur många gånger större är energin per kg för D–T-bränslet? | Hur många gånger så stor är energin per kg för D–T-bränslet?
+9.71 | Svar:</strong> Cirka 4,1 gånger. | Svar:</strong> Cirka 4,1 gånger så stor.
+9.540 | Hur många gånger större är röntgenfotonens energi? | Hur många gånger så stor är röntgenfotonens energi?
+9.540 | Svar:</strong> 5 000 gånger. | Svar:</strong> Röntgenfotonens energi är 5 000 gånger så stor.
+9.715 | Hur många gånger högre frekvens har gammastrålningen än ljuset? | Hur många gånger så hög frekvens har gammastrålningen som ljuset?
+9.715 | Svar:</strong> 4,0·10⁵ gånger. | Svar:</strong> Gammastrålningen har 4,0·10⁵ gånger så hög frekvens.
+9.822 | Hur många gånger större energi har en foton från 5G-nätet än en foton från hörlurarna? | Hur många gånger så stor energi har en foton från 5G-nätet som en foton från hörlurarna?
+9.831 | Hur många gånger mer energi frigjordes än laserljuset förde in? | Hur många gånger så mycket energi frigjordes som laserljuset förde in?
+9.914 | Hur många gånger större massa har tauonen än myonen? | Hur många gånger så stor massa har tauonen som myonen?
+9.914 | Tauonen har cirka 17 gånger större massa än myonen. | Tauonen har cirka 17 gånger så stor massa som myonen.
+# fy2
+4.459 | Hur många gånger större blir nettoutstrålningen? | Hur många gånger så stor blir nettoutstrålningen?
+5.356 | Hur många gånger större luminositet än solen har Altair? | Hur många gånger så stor luminositet som solen har Altair?
+5.356 | Altair har cirka 10 gånger större luminositet än solen. | Altair har cirka 10 gånger så stor luminositet som solen.
