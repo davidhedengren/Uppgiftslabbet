@@ -3301,7 +3301,7 @@
 ? Hur mycket minskar farten varje sekund? Hur många kilogram ska bromsas?
 
 ## 4.689
-? Vilken massa har en proton? Vilken fart får den, och hur hänger den ihop med sträckan?
+? Hur stor acceleration ger kraften? Vilken fart får protonen, och hur hänger den ihop med sträckan?
 
 ## 4.690
 ? Hur mycket minskar farten varje sekund? Hur stor kraft kräver det per kilogram?
@@ -7053,7 +7053,7 @@
 ? Hur många kilogram är 250 g?
 
 ## 5.16
-?b Vilken massa har en proton? Vad händer med tiopotenserna när du multiplicerar?
+?b Vad händer med tiopotenserna när du multiplicerar?
 
 ## 5.279
 ? Hur många gånger går 0,30 i 3,6?
@@ -9518,7 +9518,7 @@
 
 ## 9.389
 ? Vad väger delarna var för sig? Hur mycket lättare är den färdiga atomen?
-?a Vad väger en väteatom, och vad väger en neutron? Hur många är det av varje?
+?a Vilka två produkter ska du lägga ihop?
 ?b Hur mycket mindre väger atomen än sina fria delar?
 
 ## 9.570

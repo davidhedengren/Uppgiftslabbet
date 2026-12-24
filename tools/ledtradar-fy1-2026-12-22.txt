@@ -180,7 +180,7 @@
 ?a Vad är massan i kilogram? Hur hör den ihop med kraften och retardationen?
 ?c Vilket samband mellan fart, acceleration och sträcka klarar sig utan tiden?
 ## 4.689
-?a Vilken massa har en proton? Hur hör den ihop med kraften och accelerationen?
+?a Hur hör massan ihop med kraften och accelerationen?
 ?b Vilken fart hade protonen från början? Hur beror sträckan då på tiden?
 ?c Hur länge accelereras protonen? Hur mycket ökar farten varje sekund?
 ## 4.691

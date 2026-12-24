@@ -15,6 +15,13 @@
 9.94 c | Vilka två stråldoser jämförs? Hur många gånger ryms den ena i den andra?
 9.98 b | Vilka två stråldoser jämförs? Hur många gånger ryms den ena i den andra?
 9.98 c | Vilka två stråldoser jämförs? Har de samma enhet?
+4.689 | Hur stor acceleration ger kraften? Vilken fart får protonen, och hur hänger den ihop med sträckan?
+4.689 a | Hur hör massan ihop med kraften och accelerationen?
+5.16 | Hur stor rörelsemängd har 30 kg vid farten 1 m/s? Vad händer med tiopotenserna när du multiplicerar?
+5.16 b | Vad händer med tiopotenserna när du multiplicerar?
+9.31 a | Hur får du en gemensam massa av två? Varför behöver du behålla alla decimaler?
+9.389 a | Vilka två produkter ska du lägga ihop?
+9.415 b | Hur beror rörelseenergin på farten? Vad ska du lösa ut?
 # fy2
 1.73 b | Vilken del av farten i markplanet är riktad rakt mot mållinjen? Vilken av komposanterna avgör tiden?
 1.77 c | Rita farten i markplanet som hypotenusa. Vilken katet är riktad längs mittlinjen?
@@ -76,3 +83,11 @@
 4.423 b | Hur stort kan \(\sin\alpha\) vara som mest? Finns det maximum på båda sidor om mitten?
 4.433 b | Hur långt från mitten hamnar den högsta ordningen på skärmen? Behövs lika mycket plats på båda sidor?
 4.499 b | Vilken acceleration ger kraften? Hur många sekunder är 24 h?
+5.19 b | Blir antalet ljusår större eller mindre än antalet parsec?
+5.343 b | Blir antalet ljusår större eller mindre än antalet parsec?
+5.435 | Blir antalet ljusår större eller mindre än antalet parsec?
+5.345 a | Blir antalet parsec större eller mindre än antalet ljusår?
+5.345 | Blir antalet parsec större eller mindre än antalet ljusår? Hur hör avståndet ihop med parallaxen?
+5.21 | Blir antalet parsec större eller mindre än antalet ljusår? Hur hör avståndet ihop med parallaxen?
+5.346 | Vilken enhet får avståndet när parallaxen är given i bågsekunder? Blir antalet ljusår större eller mindre?
+5.347 | Hur definieras enheten parsec? Blir antalet ljusår större eller mindre än antalet parsec?

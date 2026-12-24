@@ -138,7 +138,7 @@ $ E=0,0067174\cdot931,5\approx6,26~MeV
 ## 9.415
 ? Vilket samband kopplar temperaturen till den genomsnittliga rörelseenergin?
 ?a Vilket samband kopplar temperaturen till den genomsnittliga rörelseenergin?
-?b Hur beror rörelseenergin på farten? Vilken massa har en proton?
+?b Hur beror rörelseenergin på farten? Vad ska du lösa ut?
 a)
 # Genomsnittlig rörelseenergi: \(E_k=\frac{3}{2}kT\)
 $ E_k=1,5\cdot1,3806\cdot10^{-23}\cdot2,0\cdot10^7\approx4,1\cdot10^{-16}~J

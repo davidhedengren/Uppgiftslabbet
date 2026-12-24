@@ -132,7 +132,7 @@
 ?b Hur många ljusår är avståndet? Hur långt hinner ljuset på ett år?
 ?c Vad händer med rummet, och därmed med ljusets våglängd, medan ljuset är på väg?
 ## 5.346
-? Vilken enhet får avståndet när parallaxen är given i bågsekunder? Hur många ljusår är en parsec?
+? Vilken enhet får avståndet när parallaxen är given i bågsekunder? Blir antalet ljusår större eller mindre?
 ## 5.348
 ? Hur många parsec är 10,8 ljusår? Hur hör avståndet i parsec ihop med parallaxen?
 ## 5.353

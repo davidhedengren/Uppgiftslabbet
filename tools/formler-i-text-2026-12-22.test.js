@@ -40,5 +40,5 @@ test('ångbildningsvärmet skrivs med rakt index å',()=>{
 });
 test('Tangentbordstexten i svarsrutans instruktion är inte omvandlad till formler',()=>{
   const u=bank('uppgiftermato2.js').find(u=>u.id==='2.164');
-  assert.match(u.spelIntro,/<strong>sin\(x\)<\/strong>/);
+  assert.equal(u.kgInstruktion,'Skriv potenser med ^ och multiplikation med *.'); // stod i introtexten före omgång 248
 });

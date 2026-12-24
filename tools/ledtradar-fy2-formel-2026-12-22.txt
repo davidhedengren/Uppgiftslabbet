@@ -71,7 +71,7 @@
 ? Vad säger rödförskjutningen om farten? Hur hör farten ihop med avståndet?
 ?a Vilken av storheterna får du direkt av rödförskjutningen? Vilken lag ger sedan avståndet?
 ## 5.347
-? Hur definieras enheten parsec? Hur många ljusår är en parsec?
+? Hur definieras enheten parsec? Blir antalet ljusår större eller mindre än antalet parsec?
 ## 2.394
 ? Hur många våglängder får plats på strängen i grundtonen? Hur lång är våglängden?
 ## 2.179

@@ -24,7 +24,7 @@
 4.586a Hur stor del av tyngdkraften verkar längs backen? Hur stor är den delen för ett kilogram?
 4.1370 Hur mycket ökar accelerationen när kraften ökar med 0,20 N?
 5.322 Hur många joule uträttar motorn varje sekund?
-5.16 Hur stor rörelsemängd har 30 kg vid farten 1 m/s? Vilken massa har en proton?
+5.16 Hur stor rörelsemängd har 30 kg vid farten 1 m/s? Vad händer med tiopotenserna när du multiplicerar?
 5.16a Hur stor rörelsemängd har 30 kg vid farten 1 m/s?
 5.301 Hur stor rörelsemängd skulle lådan ha vid farten 1 m/s?
 5.312 Hur stor rörelsemängd skulle bollen ha vid farten 1 m/s?

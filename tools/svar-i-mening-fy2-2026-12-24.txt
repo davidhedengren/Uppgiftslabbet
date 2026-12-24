@@ -124,7 +124,7 @@
 4.475 | Temperaturen är 3 864 K.
 4.476 | Våglängden är \(2{,}6\cdot10^{-6}\) m.
 4.449 | Frekvensen är \(5{,}50\cdot10^{14}\) Hz.
-4.496 | Våglängden är högst 0,075 m.
+4.496 | Antennen är högst 0,075 m lång.
 4.497 | Det tar 760 s (cirka 12,7 min).
 4.372 | Det tar 0,665 µs.
 4.375 | Våglängden är 444 nm.
