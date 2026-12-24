@@ -295,13 +295,11 @@
 2.615 | Den genomsnittliga förändringshastigheten är 8.
 2.618 | Den genomsnittliga förändringshastigheten är 3.
 2.703 | Riktningskoefficienten är 8.
-3.858 | Riktningskoefficienten är 28.
 3.891 | Integralens värde är 25.
 3.901 | Integralens värde är 24.
 3.961 | Integralens värde är 30.
 3.1029 | Integralens värde är 48.
 3.1032 | Riktningskoefficienten är 4.
-2.756 | Riktningskoefficienten är 80.
 2.762 | Förändringskvoten är 2.
 2.811 | Förändringskvoten är 3.
 2.822 | Förändringskvoten är 7.

@@ -38,10 +38,10 @@ test('Fem jämförelser: partikel, inträdesriktning och talvärden',()=>{
  const e=1.602e-19,me=9.109e-31,mp=1.673e-27;
  const t=.0225/5.4e6,a=2*.00618/t**2;
  near(q(fy2,'3.337').rättSvar[0],me*a/e,.001);near(q(fy2,'3.337').rättSvar[1],Math.hypot(5.4e6,a*t),.001);
- near(q(fy2,'3.338').rättSvar[0],.5*e*(90/.02)/me*(.05/1e7)**2,.001);
- near(q(fy2,'3.339').rättSvar[0],.5*e*4e5/mp*(.12/1.5e7)**2,.001);
+ near(q(fy2,'3.338').rättSvar[0],1000*.5*e*(90/.02)/me*(.05/1e7)**2,.001);
+ near(q(fy2,'3.339').rättSvar[0],1000*.5*e*4e5/mp*(.12/1.5e7)**2,.001);
  near(q(fy2,'3.340').rättSvar,me*(3e6)**2*Math.tan(10*Math.PI/180)/(e*2),.001);
- near(q(fy2,'3.341').rättSvar,.5*e*1000/me*(.03/2.7e6)**2,.001);
+ near(q(fy2,'3.341').rättSvar,100*.5*e*1000/me*(.03/2.7e6)**2,.001);
  assert.match(q(fy2,'3.339').t,/vinkelrätt/);assert.match(q(fy2,'3.341').t,/vinkelrätt/);assert.equal(q(fy2,'3.341').traningsniva,3);
 });
 test('Kondensatorer: enheter, prefix, svar och tillåten miniräknare',()=>{

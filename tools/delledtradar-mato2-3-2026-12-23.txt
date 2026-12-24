@@ -125,9 +125,9 @@ b: Vad ska sinus vara när höjden är 31 m? Vilken vinkel passar först efter s
 a: Vilken höjd ligger mitt emellan den högsta och den lägsta? Hur lång tid tar ett varv i grafen?
 b: Vad ska sinus vara när höjden är precis 11 m? Vid vilka två tider händer det under varvet?
 ## 1.76
-a: Hur högt når sensorn som mest och som minst? När är den högst?
-b: Vad ska cosinus vara när höjden är 9? Hur långt är det från toppen till de tiderna?
-c: Vad ska cosinus vara när höjden är 9? Vid vilka tider är sensorn som högst?
+a: Hur djupt är vattnet som mest och som minst? När är det djupast?
+b: Vad ska cosinus vara när djupet är 9 m? Hur långt är det från toppen till de tiderna?
+c: Vad ska cosinus vara när djupet är 9 m? Vid vilka tider är vattnet djupast?
 ## 1.484
 a: Vilket värde svänger grafen kring?
 b: Hur långt från medellinjen når grafen som mest?

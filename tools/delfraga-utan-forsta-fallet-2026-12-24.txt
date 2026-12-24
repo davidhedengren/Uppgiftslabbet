@@ -1,0 +1,35 @@
+# fy1
+3.46c | Du går i stället nedåt | Du går nedåt
+3.100b | Cyklisten kommer i stället mot dig. | Cyklisten kommer mot dig.
+3.169d | Hur långt från startpunkten sker det andra mötet? | Hur långt från startpunkten är bilarna när B är ikapp A igen?
+3.184b | när den i stället håller | när den håller
+4.206c | Personen hänger nu stilla i en hand. | Personen hänger stilla i en hand.
+4.398b | när kraften i stället pekar | när kraften pekar
+4.569b | Lådan är nu utan last. | Lådan är utan last.
+5.2b | Vilken fart får vagnen om motståndskrafterna i stället uträttar arbetet −12 J? | Motståndskrafterna uträttar arbetet −12 J. Vilken fart får vagnen?
+5.194b | Motorn dras i stället 5,0 m | Motorn dras 5,0 m
+5.380b | Knuffen ger i stället en | Knuffen ger en
+5.382b | Bollen kommer i stället rakt mot foten med farten 13 m/s och sparkas tillbaka. Hur länge är foten i kontakt med bollen då? | Bollen kommer rakt mot foten med farten 13 m/s och sparkas tillbaka. Hur länge är foten i kontakt med bollen?
+5.405b | Båten rör sig i stället först mot | Båten rör sig först mot
+5.405c | Båten rör sig i stället först bort | Båten rör sig först bort
+5.419b | Vilken fart får du om bollen i stället studsar rakt tillbaka med farten 12,0 m/s? | Bollen studsar rakt tillbaka med farten 12,0 m/s. Vilken fart får du?
+5.440c | Pilen går i stället rakt igenom | Pilen går rakt igenom
+5.480c | Hon hoppar i stället med farten | Hon hoppar med farten
+5.565b | Bilen kör i stället uppför en backe och kommer 3,00 m högre upp under fartökningen. Hur lång tid tar det då att nå 15,0 m/s? | Bilen kör uppför en backe och kommer 3,00 m högre upp under fartökningen. Hur lång tid tar det att nå 15,0 m/s?
+6.368b | Trycket inuti sugkoppen är i stället 30,0 kPa. | Trycket inuti sugkoppen är 30,0 kPa.
+7.224b | Hur mycket vatten behöver förångas om silvret i stället kyls till 100 °C genom att vatten vid 10 °C värms och förångas vid 100 °C? | Silvret kyls till 100 °C genom att vatten vid 10 °C värms och förångas vid 100 °C. Hur mycket vatten behöver förångas?
+2.300b | De startar i stället samtidigt men Frida längre fram. Hur långt framför ska hon starta? | De startar samtidigt, men Frida startar längre fram. Hur långt framför Rita ska hon starta?
+# fy2
+2.154b | Vad händer om motljudets väg i stället blir 0,30 m längre? | Vad händer i en punkt där motljudets väg är 0,30 m längre än fläktljudets?
+2.174b | om de i stället kopplas i serie | om de kopplas i serie
+2.333b | Om fönstren i stället halverar intensiteten, hur många dB sjunker ljudnivån? | Fönstren halverar intensiteten. Hur många dB sjunker ljudnivån?
+2.443d | Fjädrarna kopplas i stället parallellt. Hur stor blir förlängningen? | Två likadana fjädrar kopplas parallellt och vikten hängs i dem. Hur stor blir förlängningen?
+2.449c | Hur mycket energi är då lagrad i senan? | Senan tål högst 138 N. Hur mycket energi är lagrad i den precis innan den går av?
+2.474b | I stället fastnar en insekt med massan 0,10 g i nätet. | Spindeln lämnar nätet, och en insekt med massan 0,10 g fastnar i det.
+2.483c | Den tunga kulan lossnar i stället. | Den tunga kulan lossnar.
+3.344c | Hur långt har den hunnit längs plattorna då? | Hur långt har den hunnit längs plattorna när den träffar den övre plattan?
+# ma1
+2.91b | Tolka svaret i situationen. | I modellen är \(T(5)=12\). Vad betyder det för temperaturen i boxen?
+3.31b | om priset i stället ändras | om priset ändras
+# mato2
+4.542b | Anta i stället att livslängden | Anta att livslängden

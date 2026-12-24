@@ -24,7 +24,7 @@ test('Arbete och urladdning har entydiga riktningar och gränsvärden', () => {
   assert.match(fy2('3.565').t, /högre till lägre potential/);
   assert.ok(Math.abs(fy2('3.565').rättSvar-5e-6*120*1000)<1e-12);
   assert.match(fy2('3.350').t, /nå gränsen/);
-  assert.equal(fy2('3.350').rättSvar, .002-4500/3e6);
+  assert.ok(Math.abs(fy2('3.350').rättSvar-1000*(.002-4500/3e6))<1e-9); // mm
   assert.match(fy1('5.796').t, /redan.*4,0 cm.*totalt 10 cm/);
   assert.ok(Math.abs(fy1('5.796').rättSvar-500*(.10**2-.04**2)/2)<1e-12);
 });

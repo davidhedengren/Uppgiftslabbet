@@ -91,7 +91,7 @@
 ## 1.243
 ? Hur många tal ligger på avståndet \(a\) från 1? När är det bara ett?
 ## 1.249
-? Var skär graferna varandra? Vilka skärningspunkter har ett positivt \(x\)?
+? Var skär graferna varandra? Vilken skärningspunkt har ett positivt \(x\)?
 ## 1.254
 ? Hur kan du rita de båda leden som två grafer? När är nämnaren noll?
 ## 1.255
@@ -103,7 +103,7 @@
 ## 1.265
 ? Vilka två värden kan \(2x+1\) ha? Hur syns det när du ritar vänsterledet och högerledet?
 ## 1.269
-? Vad gäller för modellerna där graferna skär varandra? Vilken lösning ligger i det tillåtna intervallet?
+? Vad gäller för höjderna där graferna skär varandra? Vilken lösning ligger i det tillåtna intervallet?
 ## 1.278
 ? Vilket värde har den vänstra delen i skarven? Vad måste den högra delen närma sig?
 ## 1.279

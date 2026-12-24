@@ -29,12 +29,13 @@ test('Kapitlet omfattar också kraftvektorer med äldre nummer. Frågor och faci
     if (!t.spelDelar) continue;
     assert.equal(count,t.spelDelar.length,t.id);
     const intro = text(t.spelIntro);
-    assert.ok(intro,t.id);
+    // tom inledning är tillåten när varje delfråga själv innehåller allt som behövs
+    assert.ok(intro||t.spelDelar.every(d=>text(d.fraga).length>60),t.id);
     for (const d of t.spelDelar) {
       const id = t.id + d.etikett;
       const full = d.t || t.spelIntro + '<p>'+d.fraga+'</p>';
       assert.ok(full.startsWith(t.spelIntro),id);
-      assert.ok(!text(full.slice(t.spelIntro.length)).includes(intro),id);
+      assert.ok(!intro||!text(full.slice(t.spelIntro.length)).includes(intro),id);
       assert.ok((full.match(/<svg\b/g)||[]).length <= 1,id);
       assert.doesNotMatch(text(d.fraga),/^[a-zåäö]/,id);
     }

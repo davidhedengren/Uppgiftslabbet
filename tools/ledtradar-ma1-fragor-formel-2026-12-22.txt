@@ -8314,7 +8314,7 @@
 ? Vad är \(1{,}08\cdot1{,}08\)? Hur många procent mer än 1 är det?
 
 ## 2.412
-? Hur mycket är kvar av 100 efter ett steg? Hur mycket är kvar efter två?
+? Hur mycket är kvar av 100 lux efter en skiva? Hur mycket är kvar efter två?
 
 ## 2.420
 ?b Vad blir förändringsfaktorn \(b\)? Hur mycket mindre än 1 är den?
@@ -8323,7 +8323,7 @@
 ? Hur mycket större än 1 är 1,035?
 
 ## 2.450
-? Hur stor del av värdet är kvar efter en tidsenhet? Hur stor del har försvunnit?
+? Hur stor del av grodorna är kvar efter ett år? Hur stor del har försvunnit?
 
 ## 2.451
 ? Vad blir 100 kr efter ökningen? Hur mycket är 30 % av det nya beloppet?
@@ -8350,7 +8350,7 @@
 ? I vilken modell står \(x\) i exponenten? I vilken är \(x\) basen?
 
 ## 2.244
-? Vad ger modellerna för \(x=1\), 2, 3 och uppåt? Hur mycket ökar var och en per steg därefter?
+? Hur många medlemmar har klubbarna för \(x=1\), 2, 3 och uppåt? Hur mycket ökar var och en per steg därefter?
 
 ## 2.257
 ?b Hur mycket dyrare är lampa B att köpa? Hur mycket mindre kostar den per timme?

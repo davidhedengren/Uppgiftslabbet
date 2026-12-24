@@ -57,8 +57,6 @@
 3.334 | Tiden i fältet är \(6{,}5\cdot10^{-7}\) s.
 4.68 | Våglängden är 644 nm.
 4.69 | Våglängden är 403 nm.
-5.346 | Avståndet är 5,953 ljusår.
-5.347 | Avståndet är 41,09 ljusår.
 5.348 | Parallaxen är 0,302″.
 5.353 | Avståndet är 263 pc.
 2.426 | Våglängden är 5,7 mm.

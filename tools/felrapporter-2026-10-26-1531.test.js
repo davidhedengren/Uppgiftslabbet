@@ -16,7 +16,7 @@ test('Ma1: nivå, flerval och tydliga svarsformat',()=>{
   const d=q(MA1,'2.22');assert.deepEqual(d.svarFormat,['mängd','mängd']);assert.deepEqual(d.rättSvar,['{-3,0,2,5}','{1,4,9}']);
   const f=q(MA1,'1.440');flervalOk(f.alternativ,'1.440');assert.doesNotMatch(JSON.stringify(f.alternativ),/annars inget x/);
   assert.match(q(MA1,'2.334').t,/Teckna ett uttryck för kostnaden/);
-  const p=q(MA1,'2.415');assert.equal(p.tolerans,0);assert.equal(p.rättSvar,9*4**0.5);assert.match(p.t,/y=9/);
+  const p=q(MA1,'2.415');assert.equal(p.tolerans,0);assert.equal(p.rättSvar,9*4**0.5);assert.match(p.t,/ser Nour 9 km bort/);
   assert.deepEqual(q(MA1,'2.180').självrättning,[true,true,false]);
 });
 test('Ma1: tanken är tom från början och alternativen förklarar proportionalitet',()=>{

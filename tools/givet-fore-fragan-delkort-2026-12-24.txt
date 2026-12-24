@@ -1,0 +1,114 @@
+# ma1
+1.20c | Uttrycken \(E(a)\) och \(F(a)\) har samma värde när \(a=6\). Bestäm det värdet.
+2.12b | I grafen är \(f(0)=2\). Bestäm \(f(f(0))\).
+2.16b | Kostnadsfunktionen är \(K(n)=38n+60\). Gör en tabell för \(n=0,3,8\).
+2.23b | Konstanten \(a\) är 3, så \(f(x)=3x+5\). Bestäm alla \(x\) som uppfyller \(f(f(x))=17\).
+2.54b | Basen kan skrivas som \(b(h)=\dfrac{60}{h}\). Den ska vara minst 2 m, och höjden ska vara minst 1 m. Vilken definitionsmängd har funktionen \(b(h)\)?
+2.82b | Vinkeln \(y\) är en funktion av \(x\): \(y=155-2x\). Bestäm funktionens definitionsmängd och värdemängd om alla vinklar ska vara positiva.
+2.94b | Funktionen är \(f(x)=-2x+9\). Bestäm skärningspunkten mellan grafen till \(f\) och linjen \(y=x-5\).
+2.112b | Funktionen är \(f(x)=12-2{,}5x\). Bestäm funktionsvärdet när \(x=4\).
+2.126b | Funktionen är \(f(x)=-1{,}5x+5\). Beräkna \(f(10)\).
+2.166c | Modellen är \(V(t)=102-6t\). När är tunnan tom enligt modellen? I vilket tidsintervall är det då rimligt att använda modellen?
+2.169b | Funktionen är \(f(x)=-2x+3\). Bestäm \(x\) så att \(f(x)=11\).
+2.210b | Linjerna är \(A:y=x+1\) och \(B:y=-2x+4\). Bestäm skärningspunkten algebraiskt.
+2.218b | Kostnaden för \(t\) timmars arbete är \(K(t)=500t+350\) kr. Vad kostar 5,5 timmars arbete enligt modellen?
+2.223b | Vid temperaturen \(T\) °C är spänningen \(U(T)=0{,}06T+1{,}2\) volt. Vilken temperatur motsvarar 2,4 V?
+2.251b | Funktionen är \(f(x)=-0{,}5x+6\). Bestäm funktionens nollställe.
+2.274b | Funktionen är \(f(x)=3x+1\). Bestäm \(x\) så att \(f(2x)=f(x)+15\).
+2.446b | Efter \(t\) timmar är bilen \(s(t)=40+70t\) kilometer hemifrån. Gör en värdetabell för \(t=0\), \(t=2\) och \(t=4\).
+3.100b | Elcykeln kostade 15 000 kr före höjningen. Anta att det ursprungliga priset i stället hade sänkts med 6 %. Vad hade elcykeln kostat då?
+3.102b | Det gäller när \(q=2\). Tolka de två förändringarna i procent.
+3.154b | Materialkostnaden är 6 000 kr. Firman lägger sedan på 15 % på summan av arbete och material. Vad blir slutkostnaden?
+3.162b | Priset efter höjningarna är \(89\cdot1{,}15^3\) kr. Beräkna priset.
+3.162c | Efter de tre höjningarna är priset cirka 135,36 kr. Hur många procent har priset totalt ökat?
+3.189b | Den totala förändringsfaktorn är \(1{,}0304\). Hur många procent har priset förändrats totalt?
+3.189c | Den totala förändringsfaktorn är \(1{,}0304\). Vad är priset efter båda förändringarna?
+4.13b | Höjden är \(x\approx56{,}3\) cm. Bestäm den lilla triangelns bas \(y\).
+4.13c | Höjden är \(x\approx56{,}3\) cm och den lilla triangelns bas är \(y\approx62{,}6\) cm. Hur mycket större är den stora triangelns omkrets än den lilla?
+4.64b | De markerade längderna är \(x=65\) cm och \(y=65\) cm. Hur stor är skillnaden mellan trianglarnas omkretsar?
+4.93b | Punkten \(B\) har koordinaterna \((8,2)\). Punkten \(C\) ligger så att \(\overrightarrow{BC}=-2\vec u\). Bestäm \(C\).
+4.93c | Punkterna \(B\) och \(C\) har koordinaterna \((8,2)\) och \((-2,-6)\). Visa att \(A\), \(B\) och \(C\) ligger på samma räta linje.
+4.136b | De möjliga värdena på \(x\) är 5 och \(-5\). Bestäm längden av \(\vec v-(3,4)\) för vart och ett av dem.
+4.136c | Vektorn \(\vec v-(3,4)\) har längden \(2\sqrt{17}\) när \(x=5\) och \(8\sqrt2\) när \(x=-5\). Vilket av värdena på \(x\) ger den kortaste vektorn?
+4.142b | Det gäller att \(\vec v=k\vec u\) med \(k=1{,}5\). Förklara hur talet \(k\) hänger ihop med kvoten \(\dfrac{|\vec v|}{|\vec u|}\).
+4.150b | Förflyttningen beskrivs av vektorn \((-6,9)\). Bestäm slutpunkten \(B\).
+4.150c | Förflyttningen från \(A\) till slutpunkten \(B\) beskrivs av vektorn \((-6,9)\). Bestäm avståndet \(AB\).
+4.167b | Avståndet från den närmare punkten till tornets fot är cirka 47,3 m. Hur högt är tornet?
+5.147b | Sannolikheten att en detalj är defekt är \(p=0{,}10\). Hur många detaljer måste minst kontrolleras för att sannolikheten att hitta minst en defekt detalj ska vara minst 90 %?
+6.08c | Vid 10 km kostar taxibolagen lika mycket. Vilket bolag blir billigast för längre resor?
+6.15c | Figur \(n\) kräver \(3n+1\) stickor. Du har 3 000 stickor och vill bygga en så stor figur som möjligt enligt mönstret. Hur många stickor blir över?
+6.39c | Hushållet vill fortsätta minska utsläppen med 25 % per år. Efter \(n\) år är de då \(U(n)=3{,}9\cdot0{,}75^n\) ton per år. Efter hur många hela år är utsläppen enligt modellen under 2 ton?
+6.112b | Efter de planerade åtgärderna återstår totalt 882 ton, varav 216 ton kommer från uppvärmning. Målet är att minska de totala utsläppen med 30 %, och bara uppvärmningen kan förbättras ytterligare. Hur många procent av de <em>återstående</em> uppvärmningsutsläppen måste tas bort för att precis nå målet?
+7.21b | Volymökningen är 4,8 liter. Enligt en branschregel ska expansionskärlet rymma minst 1,5 gånger volymökningen. Hur stort måste kärlet minst vara?
+7.21c | Enligt en branschregel ska kärlet rymma minst 7,2 liter. Företaget vill ha 20 % extra reserv utöver det. Kärl finns på 8, 12 och 18 liter. Vilket är det minsta kärl som räcker?
+7.24b | Färgen räcker till 135 m². En yta på 160 m² ska målas i två lager. Räcker färgen?
+7.27b | Skiktet väger 6,075 kg. Hur mycket material bör beställas med 7 % spill?
+7.73b | Temperaturökningen är 45 °C. Hur många kWh går åt?
+7.73c | Uppvärmningen kräver 7,83 kWh. Vad kostar den?
+7.113c | Medelvärdet är 25,04 mm och variationsbredden 0,3 mm. Vilken slutsats är bäst?
+7.132b | De relativa felmarginalerna är 0,4 % för skruven och 1,25 % för brickan. Vilken mätning är mest noggrann relativt sett, den första eller den andra?
+7.216b | Säkerhetsmarginalen är 20 % för A och 25 % för B. Hur många procentenheter större är marginalen för B?
+7.225b | Det behövs 17 rullar. Vad kostar kabeln?
+3.135a | En surdegsodling i en bageributik växer från 1 000 g till 1 440 g på två år. Bestäm den genomsnittliga procentuella förändringen per år.
+3.135b | Antalet sålda dvd-skivor i en butik minskar från 200 till 128 på två år. Bestäm den genomsnittliga procentuella förändringen per år.
+3.135c | Antalet gäster på en musikfestival växer från 50 till 400 på tre år. Bestäm den genomsnittliga procentuella förändringen per år.
+3.194b | En kub har sex lika stora sidor. Bestäm förpackningens totala area.
+7.29a | En pall mäts till 50,0 cm med osäkerheten \(\pm0{,}5\) cm. Mellan vilka värden ligger pallens verkliga längd?
+7.29b | En säck potatis vägs till 12,0 kg med osäkerheten \(\pm0{,}2\) kg. Mellan vilka värden ligger säckens verkliga vikt?
+7.29c | Ett mätglas visar 100 ml med osäkerheten \(\pm2\) ml. Mellan vilka värden ligger den verkliga volymen?
+7.30a | Till ett trädäck behövs 25 m² brädor, och man räknar med 12 % spill. Hur mycket ska beställas?
+7.30b | Till ett elarbete behövs 35 m kabel, och man räknar med 5 % spill. Hur mycket ska beställas?
+7.30c | Till en trädgårdsmur behövs 60 stenar, och man räknar med att 15 % går sönder. Hur många stenar ska beställas?
+7.72a | En lyftögla tål 1 600 N och får belastas till 80 %. Hur stor är den största tillåtna belastningen?
+7.72b | En lastpall tål 250 kg och får lastas till 70 %. Hur mycket får pallen lastas med?
+7.72c | En dunk rymmer 40 liter och får fyllas till 90 %. Hur mycket får man hälla i dunken?
+# fy1
+4.735i | Avståndet mäts mellan tyngdpunkterna.
+4.735a | Två boxare väger 75 kg och 86 kg. Avståndet är 3,50 m. Hur stor är gravitationskraften mellan dem?
+4.735b | Två blyklot har massorna 25 kg och 40 kg. Avståndet är 45 cm. Hur stor är gravitationskraften mellan kloten?
+4.735c | En astronaut väger 120 kg och ett rymdskepp har massan 32 ton. Avståndet är 13,0 m. Hur stor är gravitationskraften mellan dem?
+4.736i | 
+4.736a | Två stjärnor har massorna \(2{,}3\cdot10^{30}\) kg och \(6{,}8\cdot10^{30}\) kg. Avståndet mellan deras centrum är \(8{,}8\cdot10^{11}\) m. Hur stor är gravitationskraften mellan stjärnorna?
+4.736b | Avståndet mellan protonen och elektronen i en väteatom är \(5{,}3\cdot10^{-11}\) m. Hur stor är gravitationskraften mellan dem?
+4.737i | 
+4.737a | Två kulor med massorna 1,0 kg och 3,0 kg påverkar varandra med gravitationskraften \(2{,}5\cdot10^{-10}\) N. Hur långt är det mellan kulornas centrum?
+4.737b | En kula med massan 40,0 g och ett bowlingklot med massan 5,50 kg påverkar varandra med gravitationskraften \(1{,}2\cdot10^{-9}\) N. Hur långt är det mellan deras centrum?
+4.537i | En bil bromsar med låsta hjul på en plan väg. Bortse från luftmotståndet.
+4.537a | Startfarten är 120 km/h och glidfriktionstalet är 0,68. Hur lång blir bromssträckan?
+4.537b | Startfarten är 240 km/h och glidfriktionstalet är 0,68. Hur lång blir bromssträckan?
+4.537c | Startfarten är 120 km/h och glidfriktionstalet är 0,34. Hur lång blir bromssträckan?
+4.720i | En fallskärmshoppare med utrustning har massan 93,4 kg och rör sig nedåt. Använd värdet 915 N för tyngdkraften.
+4.720a | Hopparen accelererar med 0,500 m/s² nedåt. Hur stort är luftmotståndet?
+4.720b | Hopparen faller med konstant fart. Hur stort är luftmotståndet?
+4.720c | Hopparen bromsas med en acceleration på 0,300 m/s² uppåt. Hur stort är luftmotståndet?
+4.636i | En låda med massan 50 kg hänger i ett rep.
+4.636a | Lådan hänger stilla. Bestäm spännkraften i repet.
+4.636b | Lådan rör sig uppåt och accelererar med 5,0 m/s². Bestäm spännkraften i repet.
+4.636c | Lådan rör sig uppåt men bromsar med 5,0 m/s². Bestäm spännkraften i repet.
+4.647i | I taket på en hiss sitter en fjäder med fjäderkonstanten 405 N/m. I fjädern hänger en vikt med massan 2,00 kg. Vikten är stilla i förhållande till hissen.
+4.647a | Hissen står stilla. Hur mycket är fjädern förlängd?
+4.647b | Hissen accelererar uppåt med 3,2 m/s². Hur mycket är fjädern förlängd?
+4.647c | Hissen accelererar nedåt med 2,5 m/s². Hur mycket är fjädern förlängd?
+5.52i | 
+5.52a | En löpare med massan 65 kg springer med farten 8,0 m/s. Beräkna löparens rörelseenergi.
+5.52b | En bil med massan 1400 kg kör i 70 km/h. Beräkna bilens rörelseenergi.
+5.52c | En insekt med massan 0,50 g kryper med farten 1,5 cm/s. Beräkna insektens rörelseenergi.
+5.158i | 
+5.158a | En person med massan 78 kg springer med farten 5,5 m/s. Beräkna personens rörelsemängd.
+5.158b | En bil med massan 1100 kg kör i 80 km/h. Beräkna bilens rörelsemängd.
+5.158c | Ett flygplan med massan 280 ton flyger i 900 km/h. Beräkna flygplanets rörelsemängd.
+5.524i | 
+5.524a | En cyklist och cykeln har tillsammans massan 92 kg och farten 9,0 m/s. Cyklisten bromsar till stillastående. Hur mycket rörelseenergi tar bromsarna från cykeln och cyklisten?
+5.524b | En bil med massan 1,6 ton har farten 25 m/s. Bilen bromsar till stillastående. Hur mycket rörelseenergi tar bromsarna från bilen?
+6.513i | Alla tryck är absoluta.
+6.513a | En gasflaska innehåller luft med trycket 5,00 MPa vid 15,0 °C. Temperaturen höjs till 80,0 °C. Flaskan är tät och dess volym ändras inte. Vad blir trycket?
+6.513b | Gasen i en lufttät behållare har trycket 240 kPa vid 20,0 °C. Temperaturen sjunker till −25,0 °C. Behållarens volym ändras inte. Vad blir trycket?
+6.513c | I en korkad flaska är trycket 1 010 mbar vid 17 °C. Flaskan läggs i kokande vatten som håller 100 °C. Korken sitter kvar och släpper inte ut någon luft. Vad blir trycket i flaskan?
+6.513d | Gasen i en halogenlampa har trycket 115 kPa vid 20,0 °C. När lampan lyser värms gasen till 70,0 °C. Lampans volym ändras inte. Vad blir trycket?
+8.8a | Strömmen går fram genom den ena ledaren och tillbaka genom den andra. Bestäm kabelns resistans.
+9.424d | Kol-14 har halveringstiden 5 730 år. En tygbit hade vid mätningen 1988 kol-14-halten 92 % av halten i levande material. Hur gammal var den vid mätningen?
+# fy2
+3.358i | En rak ledare med strömmen 6,40 A ligger i ett magnetfält med flödestätheten 0,90 T.
+3.358a | Ledaren är vinkelrät mot fältet. Beräkna kraften per meter ledare.
+3.358b | Ledaren bildar vinkeln 35,0° med fältet. Beräkna kraften per meter ledare.
+3.358c | Ledaren är parallell med fältet. Beräkna kraften per meter ledare.

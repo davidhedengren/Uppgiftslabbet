@@ -1,0 +1,17 @@
+# fy1
+6.513 | <p>Behållaren är lufttät och har konstant volym. Alla tryck är absoluta. Bestäm | <p>Alla tryck är absoluta. Behållaren är lufttät och har konstant volym. Bestäm
+3.354 | Föremålet startar från stillastående. Diagrammet visar dess acceleration. | En vagn startar från stillastående. Diagrammet visar vagnens acceleration.
+3.354 | Bestäm föremålets hastighet | Bestäm vagnens hastighet
+4.1259 | Underarmen hålls horisontell. Handen håller en vikt med massan 5,0 kg, 0,35 m från armbågsleden. | Du håller en vikt med massan 5,0 kg i handen med underarmen horisontell. Vikten är 0,35 m från armbågsleden.
+6.469 | Föremålen hänger i en kraftmätare och hålls helt under ytan vid mätningen i vatten. | Ett föremål vägs med en kraftmätare, först i luft och sedan helt nedsänkt i vatten.
+6.469 | Bestäm föremålens densitet. | Bestäm föremålets densitet.
+6.469 | 0,544 N helt under vatten. | 0,544 N i vatten.
+6.469 | 60,1 N under vatten. | 60,1 N i vatten.
+6.469 | En krona väger 144 N i luft och 132 N under vatten. | En krona väger 14,4 N i luft och 13,2 N i vatten.
+6.469 | mätaren 144 N i luft och 132 N i vatten | mätaren 14,4 N i luft och 13,2 N i vatten
+6.469 | F_L=144-132=12\ | F_L=14{,}4-13{,}2=1{,}2\
+6.469 | \frac{144}{12}= | \frac{14{,}4}{1{,}2}=
+6.533 | Gasmängden är oförändrad. Alla angivna tryck är absoluta.</p><p>En väderballong | En väderballong
+6.533 | Trycket var 101,3 kPa från början. | Från början var det absoluta trycket i ballongen 101,3 kPa. Ingen gas läcker ut.
+6.538 | Temperaturen och gasmängden är konstanta. Gasens tryck är lika med vattnets tryck. | En gas under vatten har samma tryck som vattnet runt omkring. Räkna med att gasens temperatur inte ändras och att ingen gas försvinner.
+6.548 | Volymen är konstant. Luft släpps ut så att trycket förblir konstant. | När luften i ett utrymme värms strömmar en del av den ut, så att trycket är konstant. Utrymmets volym ändras inte.

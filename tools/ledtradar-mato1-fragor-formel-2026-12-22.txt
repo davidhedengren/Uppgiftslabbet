@@ -969,8 +969,7 @@
 ? Vad är derivatan? Vilket värde har den när \(x=0\)?
 
 ## 3.858
-? Vad är derivatan? Vilket värde har den när \(x=2\)?
-
+? Vad är lika för två parallella linjer? Hur får du fram tangentens lutning när \(x=2\)?
 ## 3.871
 ? Vad är \(f'(2)\) och \(f(2)\)? Hur får du \(m\) av dem?
 
@@ -987,8 +986,7 @@
 ? Vad är derivatan? Vilket värde har den när \(x=-1\)?
 
 ## 2.756
-? Vad är derivatan? Vilket värde har den när \(x=5\)?
-
+? Vilken punkt har grafen och tangenten gemensamt? Vilket \(y\)-värde har den?
 ## 2.764
 ? Vilken ekvation har tangenten? Vad är \(y\) på \(x\)-axeln?
 
@@ -2827,7 +2825,7 @@
 ? När är derivatan av höjden noll? Hur högt är bollen då?
 
 ## 3.372
-? För vilket \(x\) är derivatan noll? Är det gödselmängden eller skörden som söks?
+? För vilket \(x\) är derivatan noll? Är det antalet säckar eller skörden som söks?
 
 ## 3.373
 ? För vilket \(x\) är derivatan noll? Vad är \(K\) då?
@@ -2854,7 +2852,7 @@
 ? När är derivatan noll? Hur mycket vatten finns det då och i ändpunkterna?
 
 ## 3.384
-? Vad är kostnaden där derivatan är noll? Vad är den i ändpunkterna?
+? Vad är priset där derivatan är noll? Vad är det i ändpunkterna?
 
 ## 3.399
 ? Vad blir priset och antalet besökare efter \(x\) höjningar? Hur får du intäkten av dem?
@@ -3186,7 +3184,7 @@
 ? Hur får du accelerationen av hastigheten? När är den noll?
 
 ## 3.578
-? Vilka av derivatans nollställen ligger i intervallet? Hur hög är bågen där och i ändpunkterna?
+? Vilka av derivatans nollställen ligger i intervallet? Hur högt är taket där och i ändpunkterna?
 
 ## 3.650
 ? Vad är derivatan av temperaturen? Vad blir den när \(t=4\)?
@@ -6205,7 +6203,7 @@
 ? Vad blir derivatorna av \(A(t)\) och \(B(t)\)? När är de lika stora?
 
 ## 2.1407
-? Vad blir \(k\) när mängden fördubblas på 6 timmar? Vilken ekvation gäller när den har tredubblats?
+? Vad blir \(k\) när ytan fördubblas på 6 timmar? Vilken ekvation gäller när den har tredubblats?
 
 ## 4.05
 ? Vad är \(a\), \(k\) och \(n\) i summan? Vilken formel ger då summan?

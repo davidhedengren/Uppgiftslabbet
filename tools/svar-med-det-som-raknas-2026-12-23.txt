@@ -92,11 +92,9 @@
 3.844 | 1 nollställe
 3.854 | 2 nollställen
 3.865 | 1 lokal extrempunkt
-3.866 | 0. Derivatan saknar nollställen.
 3.873 | 3 nollställen
 3.881 | 1 nollställe
 3.889 | 1 lokal extrempunkt
-3.915 | 0. Derivatan saknar nollställen.
 3.928 | 1 lokal extrempunkt
 3.981 | 1 lokal extrempunkt
 3.982 | 1 lokal extrempunkt

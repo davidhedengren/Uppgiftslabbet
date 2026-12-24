@@ -1,9 +1,5 @@
 # ma1
 0.797 | \(y=21\)
-2.362 | \(y\)-värdet multipliceras med 4.
-2.363 | \(y\)-värdet multipliceras med 8.
-2.364 | \(y\)-värdet multipliceras med 2.
-2.365 | \(y\)-värdet multipliceras med 2,25.
 2.508 | \(x=3\)
 4.93b | \(C=(−2,\ −6)\)
 0.830 | \(y=31{,}5\)

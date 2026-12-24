@@ -1,0 +1,76 @@
+# fy1
+2.253 | Anta att arken är lika tjocka och ligger tätt utan att pressas ihop. | Hur många ark | Arken ligger tätt utan att pressas ihop.
+2.268 | Anta att sträckan och tiden kan variera oberoende av varandra inom sina intervall. | Vilken är den största
+4.738 | Anta att bollarna är klot med jämnt fördelad massa. | Bestäm massan för en boll
+4.520 | Anta att kylskåpet inte tippar. | Hur stor horisontell kraft
+4.670 | Räkna kulorna som punkter och bortse från snörets korta båge runt trissan. | Hur långt är snöret
+4.694 | Anta att sondens massa är konstant. | Hur många timmar tar det
+4.697 | Anta konstant kraft och att kulan startar från stillastående. | Hur stor är den resulterande kraften | Kulan startar från stillastående, och kraften är konstant.
+9.169 | Räkna källan som en punkt och bortse från bakgrundsstrålning och absorption. | Vad visar den
+5.396 | Räkna med att kraften är konstant. | Hur stor är markens kraft | Marken bromsar det med konstant kraft.
+8.396 | Anta att resistansen är konstant. | Vilken effekt får nu varje lampa
+5.490 | Räkna med att sanden bromsar kulan med lika stor kraft båda gångerna. | Hur djup blir gropen | Sanden bromsar kulan med lika stor kraft oavsett fallhöjden.
+5.516 | Räkna med att varje skiva bromsar kulan med lika stor kraft. | Vilken fart har kulan | Varje skiva bromsar kulan med lika stor kraft.
+9.351 | Anta att farten är konstant. | Hur långt har strålen färdats
+9.357 | Anta att provet bara innehåller dessa två isotoper. | Uppskatta hur många procent
+9.368 | Anta att aktiviteten är konstant. | Bestäm den absorberade dosen
+9.379 | Anta att aktiviteten är konstant. | Bestäm den ekvivalenta dosen
+9.387 | Anta att aktiviteten är konstant. | Bestäm den ekvivalenta dosen
+6.502 | Anta att lyftkraften är konstant tills mittpunkten når ytan. Därefter verkar bara tyngdkraften. | Hur högt över ytan
+5.437 | Räkna med att kraften är konstant och bortse från luftmotståndet. | Hur stor kraft från marken | Marken bromsar dem med konstant kraft. Bortse från luftmotståndet.
+2.342 | Räkna med konstant fart på varje flygsträcka. | Hur långt från basen
+6.766 | Räkna med att temperaturen är densamma. | Hur stort är trycket i pumpen då | Luftens temperatur ändras inte.
+7.275 | Räkna med att läsken har samma specifika värmekapacitet som vatten och att ingen värme går förlorad. | Hur mycket is
+9.587 | Anta att pulsfrekvenserna är konstanta. | Hur många pulser
+9.589 | Anta att fotonerna rör sig med ljusets hastighet. | Hur många centimeter | Båda fotonerna rör sig med ljusets hastighet.
+# fy2
+1.118 | Månens tyngdacceleration är 1,6 m/s². | Vilken fart har den
+2.331 | Anta att luften inte absorberar ljud. | Vilken ljudnivå
+4.376 | Räkna med att signalerna går lika långt. | Vilket brytningsindex | Båda signalerna går lika långt.
+4.542 | Räkna med icke-relativistiska farter. | Hur många gånger så stor
+4.543 | Räkna med icke-relativistiska farter. | Hur mycket måste farten
+4.544 | Räkna med icke-relativistiska farter. | Vilken av ändringarna
+# ma1
+0.09 | Markeringarna ligger på lika stora avstånd. | Vilket tal markerar P
+0.81 | Bråken behöver inte vara förkortade. | Hur många olika täljarpar
+0.170 | En parentes som inte ändrar värdet är tillåten. | Hur många olika värden
+0.1394 | Båda värdena anges i samma enhet. | Vilken är den verkliga halten
+2.05 | Den streckade linjen är \(y=4\). | Lös ekvationen | Figuren visar grafen till \(f\) och den streckade linjen \(y=4\).
+2.96 | Den streckade linjen är \(y=9\). | Lös ekvationen | Figuren visar grafen till \(f\) och den streckade linjen \(y=9\).
+2.27 | Grafen visar \(f\) för hela definitionsmängden \(-4\le x\le5\). | Lös ekvationen
+2.52 | Figuren visar hela grafen. | Bestäm alla
+2.97 | Figuren visar hela graferna. | Bestäm alla lösningar
+2.139 | Figuren visar hela grafen. | Lös ekvationen
+2.141 | Figuren visar hela grafen. | Bestäm \(f(1)\)
+2.144 | Figuren visar hela grafen. | Lös ekvationen
+2.145 | Figuren visar hela grafen. | Lös ekvationen
+2.458 | Den streckade linjen markerar \(y=5\). | Lös ekvationen | Figuren visar grafen till \(f\) och den streckade linjen \(y=5\).
+2.459 | Den streckade linjen markerar \(y=1\). | Lös ekvationen | Figuren visar grafen till \(f\) och den streckade linjen \(y=1\).
+2.460 | Den streckade linjen markerar \(y=3\). | Lös ekvationen | Figuren visar grafen till \(f\) och den streckade linjen \(y=3\).
+2.461 | Den streckade linjen markerar \(y=-5\). | Lös ekvationen | Figuren visar grafen till \(f\) och den streckade linjen \(y=-5\).
+2.462 | Den streckade linjen markerar \(y=-1\). | Lös ekvationen | Figuren visar grafen till \(f\) och den streckade linjen \(y=-1\).
+2.471 | Den streckade linjen är \(y=3\). | Lös ekvationen | Figuren visar grafen till \(f\) och den streckade linjen \(y=3\).
+2.472 | Den streckade linjen är \(y=3\). | Lös ekvationen | Figuren visar grafen till \(f\) och den streckade linjen \(y=3\).
+2.473 | Den streckade linjen är \(y=3\). | Lös ekvationen | Figuren visar grafen till \(f\) och den streckade linjen \(y=3\).
+2.160 | Skärningspunkterna får ligga på de positiva eller de negativa axelhalvorna. | Bestäm alla möjliga
+4.79 | Räkna som om snöret hålls vid marken. | Hur högt flyger
+7.45 | Anta att ingen gas förbrukas mellan fogarna. | Hur många hela fogar | Ingen gas förbrukas mellan fogarna.
+7.77 | Anta att inget färgämne förloras. | Bestäm slutkoncentrationen | Inget färgämne förloras.
+5.657 | Anta att veckodagarna är lika sannolika och att födslarna är oberoende. | Hur stor är sannolikheten
+# matf1
+1.59 | Det finns minst tre av varje färg. | Hur många strumpor
+1.150 | Det finns minst tre av varje färg. | Hur många pennor
+1.506 | Det finns minst fem av varje färg. | Hur många kulor
+1.632 | Varje bricka får användas högst en gång. | Hur många olika
+1.777 | Anta att det finns 366 möjliga födelsedagar. | Hur många människor
+2.06 | Anta att räntan läggs till en gång per år. | Hur mycket finns
+1.677 | Anta att fångsterna är oberoende. | Hur stor är sannolikheten
+4.676 | Tryckskillnaden anges i kPa. | Vilken rad i tabellen
+# mato1
+3.1223 | Figuren visar grafen till \(f\), inte till \(F\). | Bestäm lutningen
+3.1231 | Figuren visar grafen till \(f\), inte till \(F\). | Hur stor är skillnaden
+3.1232 | Figuren visar grafen till \(f\), inte till \(F\). | Bestäm skillnaden
+1.963 | Figuren visar parabeln och punkten \(P=(0,\,1)\), som alla linjerna går genom. | Bestäm alla möjliga
+4.571 | Två sidor och vinkeln mellan dem anges. | Vilken av trianglarna | I varje triangel är två sidor och vinkeln mellan dem givna.
+# mato2
+2.738 | Vridning moturs räknas som positiv. | Vilken vridning

@@ -58,6 +58,6 @@ test('Marsavståndet är ett exempel och 28 µm avser en kall svartkropp',()=>{
   assert.doesNotMatch(q('4.497').t,/närmast/);
   assert.equal(q('4.497').rättSvar,2.28e11/3e8);
   assert.doesNotMatch(q('4.477').t+q('4.477').s,/stjärn/);
-  near(q('4.477').rättSvar,28e-6/16**.25,1e-12);
+  near(q('4.477').rättSvar,28/16**.25,1e-9);
   for(const id of ['4.315','4.539'])assert.match(q(id).t,/Orange ljus.*600 nm/);
 });

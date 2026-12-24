@@ -1,0 +1,4 @@
+# matf1
+4.594 | Hastigheten för en fallskärmshoppare med utlöst skärm uppfyller | En låda med förnödenheter släpps från ett flygplan med en liten fallskärm. Lådans hastighet uppfyller
+4.594 | närmar sig hopparen? | närmar sig lådan?
+4.594 | Fallskärmshopparens hastighet v(t). | Lådans hastighet v(t).
