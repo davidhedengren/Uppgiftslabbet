@@ -30,7 +30,7 @@ test('Genererade svarsrader innehåller ingen rå kalkylatorsyntax',()=>{
  assert.ok(q('2.127').s.includes('Svar:</strong> \\(\\dfrac{3(x^{7/2}+2)}{x^3}\\)'));
  assert.equal(svar(q('4.29').s),'Lutningen är \\(-\\dfrac{3}{2}\\).');
  // 3.462 har en svarsrad per del sedan omgång 65 (2026-12-23).
- assert.deepEqual([...q('3.462').s.matchAll(/Svar:<\/strong> ([^<]*)/g)].map(m=>m[1].replace(/\.$/,'')),['\\(2{,}958\\)','\\(3\\)','\\(0{,}042\\)']);
+ assert.deepEqual([...q('3.462').s.matchAll(/Svar:<\/strong> ([^<]*)/g)].map(m=>m[1].replace(/\.$/,'')),['\\(I_1\\approx2{,}958\\)','\\(I_2=3\\)','\\(I_2\\) är cirka \\(0{,}042\\) större']);
 });
 
 test('Handskrivna svarsrader stämmer med egen räkning',()=>{
@@ -54,7 +54,7 @@ test('Runda 5: lösningsmängder, delvis självrättade delar och handräknade m
  assert.equal(svar(q('4.31').s),'\\(x=30^\\circ\\) eller \\(x=150^\\circ\\)');
  assert.equal(svar(q('4.165').s),'\\(\\cos v=\\dfrac{3}{5}\\), \\(\\sin v=\\dfrac{4}{5}\\)');
  // 1.19 har sedan FACIT_RUBRIKER_2026-10-27 ett delfacit per del, var och en med egen svarsrad.
- assert.match(q('1.19').s,/Svar:<\/strong> 3<\/p>[\s\S]*Svar:<\/strong> \\\(f\(2\)=1\\\)<\/p>[\s\S]*Svar:<\/strong> Nej, gränsvärdet 3 är inte lika med/);
+ assert.match(q('1.19').s,/Svar:<\/strong> Gränsvärdet är 3\.<\/p>[\s\S]*Svar:<\/strong> \\\(f\(2\)=1\\\)<\/p>[\s\S]*Svar:<\/strong> Nej, gränsvärdet 3 är inte lika med/);
  assert.equal(svar(q('4.264').s),'\\((0,\\,5)\\)');
  assert.match(svar(q('1.205').s),/\\dfrac\{\(x-1\)\^2\}\{\(x\+3\)\^2\}.*x=-5.*x=-3.*x=-2.*x=1/);
  // 1.205: nämnarna och divisorns täljare ger -5, -3, -2 och 1 som förbjudna värden.

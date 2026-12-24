@@ -67,8 +67,8 @@ test('köer, stackar och prioritetsköer räknas om ur texten',()=>{
  for(const id of ids(1,77,82)){const u=q(id),stack=/stack/i.test(u.spelIntro.match(/<title>([^<]*)/)[1]);
   const start=u.spelIntro.match(/<title>(?:FIFO-kö|Stack) med ([A-Z, ]+?)(?:,? där| nerifrån)/)[1].split(', ');
   const steg=ren(u.t).match(/följande steg: (.*?)\. a\)/)[1].split(' → ');const s=[...start],ut=[];
-  for(const x of steg){const m=x.match(/^lägg in ([A-Z])$/);if(m)s.push(m[1]);else{a.equal(x,'ta ut en nod');ut.push(stack?s.pop():s.shift());}}
-  a.equal(u.spelDelar[0].rättSvar,L(ut),id);a.equal(rätt(u.spelDelar[1])[0],'Noden '+(stack?s.at(-1):s[0]),id);}
+  for(const x of steg){const m=x.match(/^lägg in ([A-Z])$/);if(m)s.push(m[1]);else{a.match(x,/^ta ut (en|ett) [a-zåäö]+$/);ut.push(stack?s.pop():s.shift());}}
+  a.equal(u.spelDelar[0].rättSvar,L(ut),id);a.match(rätt(u.spelDelar[1])[0],new RegExp('^[A-ZÅÄÖ][a-zåäö]+ '+(stack?s.at(-1):s[0])+'$'),id);}
  for(const id of ids(2,88,91)){const u=q(id),steg=ren(u.t).match(/Stegen: (.*?)\. a\)/)[1].split(' → '),kö=[],ut=[];
   for(const x of steg){const m=x.match(/^lägg in ([A-Z])\((\d+)\)$/);if(m)kö.push([m[1],+m[2]]);else{kö.sort((p,r)=>p[1]-r[1]||p[0].localeCompare(r[0]));ut.push(kö.shift());}}
   const d=u.spelDelar;a.equal(d[0].rättSvar,L(ut.map(x=>x[0])),id);a.equal(d[1].rättSvar,ut[2][1]);a.equal(d[2].rättSvar,Math.min(...kö.map(x=>x[1])));}

@@ -1,4 +1,6 @@
 # fy1
+4.127 Vilka två av kraften, momentarmen och momentet är kända?
+4.127a Är kraften vinkelrät mot nyckeln? Vad är då momentarmen?
 4.324 Hur många meter är 3,0 cm? Hur stor kraft skulle behövas för en hel meter?
 4.350 Hur stor är tyngdkraften på varje kilogram på den planeten?
 4.389 Hur stor del av normalkraften är friktionen?
@@ -80,7 +82,7 @@
 8.860 Vad säger resistansen om hur många volt som behövs för varje ampere?
 9.409b Hur stor energi motsvarar ett helt kilogram?
 3.393c Hur beror fallsträckan på tiden? Hur långt hade stenen fallit om accelerationen var 1 m/s²?
-5.374 Vilken kraft bromsar släden? Hur mycket minskar farten varje sekund?
+5.374 Vilken kraft bromsar åkaren? Hur mycket minskar farten varje sekund?
 5.79c Hur många joule tar tvättmaskinen emot varje sekund?
 5.82b Vad säger impulsen om rörelsemängden?
 8.638 Hur stor laddning passerar på en minut? Hur stor laddning har en elektron?

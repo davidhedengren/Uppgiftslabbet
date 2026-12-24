@@ -17,7 +17,7 @@ const tabell = h => {
 };
 // [lutning, m] för linjen y = kx + m
 const LINJE = {'2.797':[1,1],'2.798':[1,-1],'2.799':[-2,8],'2.800':[2,4],'2.801':[2,-3],'2.802':[0,3],'2.803':[-10,100],'2.804':[0.3,0]};
-const SVAR = {'2.799':'3 liter','2.800':'Efter 2,5 dagar','2.801':'\\(y=0\\)','2.803':'70 %','2.804':'7,5 km'};
+const SVAR = {'2.799':'3 liter','2.800':'Efter 2,5 dagar','2.801':'\\(y=0\\)','2.803':'Efter 3 timmar är 70 %','2.804':'7,5 km'};
 
 test('åtta ritkort på nivå 1–2 i representationer, för papper', () => {
   for (const id of ids) {

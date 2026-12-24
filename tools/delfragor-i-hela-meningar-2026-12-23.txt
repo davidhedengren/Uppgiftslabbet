@@ -1,0 +1,33 @@
+# fy1
+3.151 | \(v_0=0\), \(a=3{,}5\) m/s² och \(t=4{,}5\) s. Bestäm \(v\). | En motorcykel startar från stillastående med accelerationen 3,5 m/s². Vilken hastighet har den efter 4,5 s?
+3.151 | \(v_0=7\) m/s, \(v=19{,}5\) m/s och \(t=5\) s. Bestäm \(a\). | En bil ökar farten från 7 m/s till 19,5 m/s på 5 s. Bestäm accelerationen.
+3.151 | \(v_0=13\) m/s, \(v=3{,}5\) m/s och \(a=-1{,}5\) m/s². Bestäm \(t\). | En spårvagn bromsar från 13 m/s till 3,5 m/s med accelerationen −1,5 m/s². Hur lång tid tar inbromsningen?
+3.151 | \(v=16\) m/s, \(a=1{,}4\) m/s² och \(t=7\) s. Bestäm \(v_0\). | En motorbåt har accelerationen 1,4 m/s² i 7 s och når då hastigheten 16 m/s. Vilken hastighet hade den från början?
+3.192 | Rörelserna är raka och accelerationen konstant. Beräkna det okända värdet i varje fall. | Rörelserna är raka och accelerationen är konstant.
+3.192 | <p>Ett föremål rör sig längs en rak bana med konstant acceleration.</p> | <p>Rörelsen är rak och accelerationen är konstant.</p>
+3.192 | \(v_0=0\), \(a=1{,}85\) m/s², \(t=5{,}5\) s. Bestäm \(v\). | En moped startar från stillastående med accelerationen 1,85 m/s². Vilken hastighet har den efter 5,5 s?
+3.192 | Farten ökar från 12,1 till 16,8 m/s med \(a=0{,}85\) m/s². Bestäm tidsintervallet. | En buss ökar farten från 12,1 till 16,8 m/s med accelerationen 0,85 m/s². Hur lång tid tar det?
+3.192 | Farten ökar från 18 till 25 m/s på 6,1 s. Bestäm \(a\). | En bil ökar farten från 18 till 25 m/s på 6,1 s. Bestäm accelerationen.
+3.192 | Farten minskar från 70 till 50 km/h på 4,80 s. Bestäm \(a\). | En lastbil minskar farten från 70 till 50 km/h på 4,80 s. Bestäm accelerationen.
+3.192 | \(v_0=21{,}2\) m/s, \(a=-1{,}25\) m/s², \(t=12{,}0\) s. Bestäm \(v\). | Ett tåg kör i 21,2 m/s och börjar bromsa med accelerationen −1,25 m/s². Vilken hastighet har det efter 12,0 s?
+3.192 | \(v=0\) efter 6,55 s och \(a=-1{,}30\) m/s². Bestäm \(v_0\). | En cykel bromsar med accelerationen −1,30 m/s² och stannar efter 6,55 s. Vilken hastighet hade den från början?
+4.127 | \(F\) är 200 N och \(l\) är 0,25 m. Bestäm momentet. | Kraften är 200 N och momentarmen är 0,25 m. Bestäm momentet.
+4.127 | \(M\) är 100 Nm och \(l\) är 0,50 m. Bestäm kraften. | Momentet är 100 Nm och momentarmen är 0,50 m. Bestäm kraften.
+4.127 | \(M\) är 150 Nm och \(F\) är 200 N. Bestäm momentarmen. | Momentet är 150 Nm och kraften är 200 N. Bestäm momentarmen.
+4.127 | Med vilken faktor ändras momentet om momentarmen fördubblas och kraften är oförändrad? | Momentarmen fördubblas medan kraften är oförändrad. Med vilken faktor ändras momentet?
+3.131 | Färjan riktas vinkelrätt mot stranden genom vattnet. Hur lång tid | Färjan styr vinkelrätt mot stranden. Hur lång tid
+3.131 | Färjan riktas vinkelrätt mot stranden genom vattnet. Hur långt | Färjan styr vinkelrätt mot stranden. Hur långt
+3.131 | Hur många grader uppströms från riktningen vinkelrätt mot stranden ska färjan riktas för att nå punkten rakt över? | Färjan ska nå punkten rakt över. Hur många grader uppströms måste den styra, räknat från riktningen vinkelrätt mot stranden?
+3.131 | Hur lång tid tar resan till andra stranden när färjan riktas så att den når punkten rakt över? | Hur lång tid tar resan till andra stranden när färjan styr så att den når punkten rakt över?
+3.131 | Båtens uppströmskomposant ska ta ut strömmen. | Färjans fart uppströms ska vara lika stor som strömmens fart.
+# mato2
+1.36 | \(\sin v=\dfrac{7}{25}\), \(0^\circ&lt;v&lt;90^\circ\). | Det gäller att \(\sin v=\dfrac{7}{25}\) och \(0^\circ&lt;v&lt;90^\circ\).
+1.36 | \(\cos v=-\dfrac{5}{13}\), \(90^\circ&lt;v&lt;180^\circ\). | Det gäller att \(\cos v=-\dfrac{5}{13}\) och \(90^\circ&lt;v&lt;180^\circ\).
+1.36 | \(\sin v=-\dfrac{8}{17}\), \(270^\circ&lt;v&lt;360^\circ\). | Det gäller att \(\sin v=-\dfrac{8}{17}\) och \(270^\circ&lt;v&lt;360^\circ\).
+1.36 | \(\cos v=\dfrac{7}{25}\), \(270^\circ&lt;v&lt;360^\circ\). | Det gäller att \(\cos v=\dfrac{7}{25}\) och \(270^\circ&lt;v&lt;360^\circ\).
+1.143 | \(\sin x=\frac35\), första kvadranten. | Vinkeln \(x\) ligger i första kvadranten och \(\sin x=\frac35\).
+1.143 | \(\cos x=-\frac5{13}\), andra kvadranten. | Vinkeln \(x\) ligger i andra kvadranten och \(\cos x=-\frac5{13}\).
+1.143 | \(\sin x=-\frac8{17}\), fjärde kvadranten. | Vinkeln \(x\) ligger i fjärde kvadranten och \(\sin x=-\frac8{17}\).
+1.143 | \(\cos x=-\frac7{25}\), tredje kvadranten. | Vinkeln \(x\) ligger i tredje kvadranten och \(\cos x=-\frac7{25}\).
+# ma1
+3.214 | Positiva heltal \(p\) och \(q\) uppfyller både \((2^p)^q=2^{12}\) och \(2^p\cdot2^q=2^8\). Bestäm \(p\) och \(q\). | För två positiva heltal \(p\) och \(q\) gäller att \((2^p)^q=2^{12}\) och \(2^p\cdot2^q=2^8\). Vilka är de två talen?

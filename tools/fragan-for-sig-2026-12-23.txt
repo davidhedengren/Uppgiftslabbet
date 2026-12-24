@@ -8,7 +8,6 @@
 0.761 | Om 18 elever är 30 % av en grupp, hur många elever finns då i hela gruppen? | I en grupp åker 18 elever buss till skolan. Det är 30 % av gruppen. Hur många elever finns i hela gruppen?
 0.790 | Om 150 g socker används, hur mycket mjöl ska användas? | Hur mycket mjöl behövs till 150 g socker?
 0.824 | Om 180 g socker används, hur mycket mjöl behövs? | Du har 180 g socker och vill använda allt. Hur mycket mjöl behövs?
-1.257 | Om ursprungsvärdet är \(x\), vilket uttryck beskriver slutvärdet? | Ursprungsvärdet är \(x\). Vilket uttryck beskriver slutvärdet?
 3.206 | Uttrycken gäller samma positiva \(a\). Om \(a^{\frac{2}{3}}=16\), bestäm \(a^{\frac{1}{3}}\) och \(a\). | För ett positivt tal \(a\) gäller att \(a^{\frac{2}{3}}=16\). Bestäm \(a^{\frac{1}{3}}\) och \(a\).
 3.448 | Om 12 % av ett belopp är 30 kr, hur stort är då hela beloppet? | Tolv procent av ett belopp är 30 kr. Hur stort är hela beloppet?
 # matf1
@@ -20,7 +19,6 @@
 2.534 | Om \(a\equiv2\pmod 5\) och \(b\equiv3\pmod 5\), vilken rest ger \(ab\) vid division med 5? | Vid division med 5 ger \(a\) resten 2 och \(b\) resten 3. Vilken rest ger produkten \(ab\) vid division med 5?
 2.563 | Om \(a\equiv2\pmod7\) och \(b\equiv3\pmod7\), vilken rest ger \(a+b\) vid division med 7? | För två heltal gäller att \(a\equiv2\pmod7\) och \(b\equiv3\pmod7\). Vilken rest får \(a+b\) vid division med 7?
 2.564 | Om \(a\equiv2\pmod7\) och \(b\equiv3\pmod7\), vilken rest ger \(ab\) vid division med 7? | Vid division med 7 ger \(a\) resten 2 och \(b\) resten 3. Vilken rest ger produkten \(ab\) vid division med 7?
-2.565 | Om \(a\equiv5\pmod7\), vilken rest ger \(a^2\) vid division med 7? | Heltalet \(a\) ger resten 5 vid division med 7. Vilken rest ger \(a^2\) vid division med 7?
 # mato1
 3.448 | Om varje uppvikt sida har höjden \(x\) cm, bestäm \(x\) så att rännans tvärsnittsarea blir så stor som möjligt. | Varje uppvikt sida har höjden \(x\) cm. Bestäm \(x\) så att rännans tvärsnittsarea blir så stor som möjligt.
 # mato2

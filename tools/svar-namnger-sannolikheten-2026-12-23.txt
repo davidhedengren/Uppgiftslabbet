@@ -1,0 +1,353 @@
+# ma1
+5.16 | Sannolikheten är \(\dfrac{2}{7}\).
+5.21 | Sannolikheten är 0,42.
+5.600 | Vid frågetecknet ska det stå \(\dfrac{5}{8}\).
+5.601 | Vid frågetecknet ska det stå \(\dfrac{3}{5}\).
+5.602 | Vid frågetecknet ska det stå \(\dfrac{1}{6}\).
+5.603 | Sannolikheten är \(\dfrac{5}{18}\).
+5.604 | Vid frågetecknet ska det stå \(\dfrac{5}{7}\).
+5.605 | Sannolikheten är \(\dfrac{7}{18}\).
+5.608 | Vid frågetecknet ska det stå \(\dfrac{4}{11}\).
+5.609 | Vid frågetecknet ska det stå \(\dfrac{4}{9}\).
+5.610 | Sannolikheten är \(\dfrac{1}{11}\).
+5.611 | Sannolikheten är \(\dfrac{7}{30}\).
+5.641 | Sannolikheten är 0,42.
+5.647 | På grenen ska det stå 0,3.
+5.651 | Sannolikheten är 0,38.
+5.653 | Sannolikheten är \(\frac1{18}\).
+5.656 | På grenen ska det stå 0,7.
+5.01 | Sannolikheten är \(\dfrac34\).
+5.03 | Sannolikheten är \(\dfrac{35}{66}\).
+5.04 | Sannolikheten är 0,73.
+5.05b | Sannolikheten är \(\dfrac{3}{4}\).
+5.13 | Sannolikheten är \(\dfrac12\).
+5.14b | Sannolikheten är 0,5625.
+5.14c | Sannolikheten är 0,375.
+5.17 | Sannolikheten är \(\dfrac{8}{15}\).
+5.31 | Sannolikheten är \(\dfrac{36}{91}\).
+5.33 | Sannolikheten är \(\dfrac{1}{3}\).
+5.34a | Sannolikheten är 0,06.
+5.36 | Sannolikheten är \(\dfrac{1}{2}\).
+5.41 | Sannolikheten är \(\dfrac{1}{36}\).
+5.42 | Sannolikheten är \(\dfrac29\).
+5.45 | Sannolikheten är \(\dfrac35\).
+5.46 | Sannolikheten är \(\dfrac34\).
+5.47 | Sannolikheten är \(\dfrac35\).
+5.48 | Sannolikheten är \(\dfrac14\).
+5.51 | Sannolikheten är \(\dfrac38\).
+5.55 | Sannolikheten är \(\dfrac{1}{3}\).
+5.56a | Sannolikheten är \(\dfrac{5}{9}\).
+5.56b | Sannolikheten är \(\dfrac{40}{81}\).
+5.56c | Skillnaden är \(\dfrac{5}{81}\).
+5.122 | Sannolikheten är \(\dfrac{1}{3}\).
+5.123b | Sannolikheten är \(\dfrac{2}{5}\).
+5.123c | Sannolikheten är \(\dfrac{14}{15}\).
+5.124 | Sannolikheten är 0,3.
+5.126a | Sannolikheten är \(\dfrac{5}{12}\).
+5.126b | Sannolikheten är \(\dfrac{5}{33}\).
+5.126c | Sannolikheten är \(\dfrac{7}{22}\).
+5.127 | Sannolikheten är \(\dfrac{1}{5}\).
+5.128 | Sannolikheten är \(\dfrac{9}{14}\).
+5.132 | Sannolikheten är \(\dfrac38\).
+5.133a | Sannolikheten är \(\dfrac{1}{12}\).
+5.133b | Sannolikheten är \(\dfrac14\).
+5.135 | Sannolikheten är 0,12.
+5.136a | Sannolikheten är 0,729.
+5.136b | Sannolikheten är 0,271.
+5.137 | Sannolikheten är 0,015.
+5.139a | Sannolikheten är \(\dfrac{1}{625}\).
+5.142a | Sannolikheten är 0,08.
+5.143 | Sannolikheten är \(\dfrac{3}{8}\).
+5.145 | Sannolikheten är 0,04.
+5.146 | Sannolikheten är 0,5904.
+5.148 | Sannolikheten är \(\dfrac{5}{6}\).
+5.152a | Sannolikheten är 0,49.
+5.152b | Sannolikheten är 0,09.
+5.153 | Sannolikheten är \(\dfrac{3}{10}\).
+5.157b | Sannolikheten är 0,25.
+5.157c | Sannolikheten är 0,75.
+5.158 | Sannolikheten är \(\dfrac27\).
+5.159 | Sannolikheten är \(\dfrac16\).
+5.161 | Sannolikheten är \(\dfrac{1}{8}\).
+5.163a | Sannolikheten är 0,12.
+5.163b | Sannolikheten är 0,092928.
+5.165 | Sannolikheten är 0,9025.
+5.168 | Sannolikheten är 0,14.
+5.172 | Sannolikheten är \(\dfrac{28}{45}\).
+5.234 | Sannolikheten är \(\dfrac14\).
+5.236 | Sannolikheten är \(\dfrac25\).
+5.239 | Sannolikheten är \(\dfrac{13}{20}\).
+5.240 | Sannolikheten är \(\dfrac14\).
+5.241 | Sannolikheten är \(\dfrac{1}{13}\).
+5.246 | Sannolikheten är \(\dfrac{3}{14}\).
+5.247a | Sannolikheten är \(\dfrac{1}{15}\).
+5.247b | Sannolikheten är \(\dfrac{1}{9}\).
+5.248 | Sannolikheten är \(\dfrac{4}{7}\).
+5.249 | Sannolikheten är \(\dfrac{2}{5}\).
+5.251 | Sannolikheten är \(\dfrac{15}{28}\).
+5.252a | Sannolikheten är \(\dfrac{8}{15}\).
+5.252b | Sannolikheten är \(\dfrac{12}{25}\).
+5.253 | Sannolikheten är \(\dfrac{1}{2}\).
+5.261a | Sannolikheten är 0,5775.
+5.261b | Sannolikheten är 0,455.
+5.261c | Sannolikheten är 0,1225.
+5.262 | Sannolikheten är \(\dfrac{1}{6}\).
+5.264 | Sannolikheten är \(\dfrac{1}{2}\).
+5.266a | Sannolikheten är \(\dfrac{2}{3}\).
+5.266b | Sannolikheten är \(\dfrac{29}{30}\).
+5.267 | Sannolikheten är \(\dfrac{19}{40}\).
+5.268 | Sannolikheten är 0,34.
+5.269 | Sannolikheten är \(\dfrac{2}{3}\).
+5.401 | Sannolikheten är 0,82.
+5.402 | Sannolikheten är 0,64.
+5.407 | Sannolikheten är \(\dfrac{5}{16}\).
+5.408 | Sannolikheten är \(\dfrac16\).
+5.409 | Sannolikheten är \(\dfrac13\).
+5.410 | Sannolikheten är \(\dfrac{9}{20}\).
+5.411 | Sannolikheten är \(\dfrac{7}{20}\).
+5.412 | Sannolikheten är \(\dfrac{3}{13}\).
+5.413 | Sannolikheten är \(\dfrac{11}{30}\).
+5.414 | Sannolikheten är \(\dfrac13\).
+5.417 | Sannolikheten är \(\dfrac{1}{36}\).
+5.418 | Sannolikheten är \(\dfrac18\).
+5.419 | Sannolikheten är \(\dfrac{1}{10}\).
+5.420 | Sannolikheten är \(\dfrac{1}{12}\).
+5.421 | Sannolikheten är \(\dfrac12\).
+5.422 | Sannolikheten är \(\dfrac{5}{18}\).
+5.423 | Sannolikheten är \(\dfrac{5}{32}\).
+5.424 | Sannolikheten är 0,18.
+5.426 | Sannolikheten är 0,02.
+5.427 | Sannolikheten är 0,343.
+5.428 | Sannolikheten är 0,9604.
+5.429 | Sannolikheten är 0,36.
+5.430 | Sannolikheten är 0,32.
+5.431 | Sannolikheten är 0,6561.
+5.573 | Sannolikheten är 0,441.
+5.433 | Sannolikheten är \(\dfrac{1}{3}\).
+5.434 | Sannolikheten är \(\dfrac{2}{7}\).
+5.435 | Sannolikheten är \(\dfrac{2}{3}\).
+5.436 | Sannolikheten är \(\dfrac{1}{22}\).
+5.437 | Sannolikheten är \(\dfrac{5}{22}\).
+5.438 | Sannolikheten är \(\dfrac{1}{15}\).
+5.439 | Sannolikheten är \(\dfrac{4}{15}\).
+5.440 | Sannolikheten är \(\dfrac{15}{56}\).
+5.441 | Sannolikheten är \(\dfrac{5}{21}\).
+5.442 | Sannolikheten är \(\dfrac{16}{45}\).
+5.443 | Sannolikheten är \(\dfrac{6}{11}\).
+5.444 | Sannolikheten är \(\dfrac{7}{15}\).
+5.445 | Sannolikheten är \(\dfrac{1}{221}\).
+5.446 | Sannolikheten är \(\dfrac{1}{45}\).
+5.449 | Sannolikheten är 0,59.
+5.451 | Sannolikheten är 0,375.
+5.452 | Sannolikheten är \(\dfrac{3}{4}\).
+5.454 | Sannolikheten är \(\dfrac{7}{16}\).
+5.455 | Sannolikheten är \(\dfrac{91}{216}\).
+5.456 | Sannolikheten är \(\dfrac{7}{8}\).
+5.457 | Sannolikheten är \(\dfrac{19}{33}\).
+5.461 | Sannolikheten är 0,99.
+5.469 | Sannolikheten är \(\dfrac{1}{4}\).
+5.470 | Sannolikheten är 0,085.
+5.471 | Sannolikheten är 0,16.
+5.472 | Sannolikheten är 0,55.
+5.473 | Sannolikheten är \(\dfrac{1}{6}\).
+5.474 | Sannolikheten är \(\dfrac{1}{12}\).
+5.475 | Sannolikheten är \(\dfrac{3}{4}\).
+5.476 | Sannolikheten är \(\dfrac{1}{64}\).
+5.574 | Sannolikheten är 0,648.
+5.570 | Sannolikheten är cirka 16 %.
+5.561 | Sannolikheten är cirka 0,28.
+5.615 | Sannolikheten är \(\dfrac{37}{42}\).
+5.617 | Sannolikheten är 0,87.
+1.1550 | Medelvärdet är 2,5.
+5.642 | Sannolikheten är 0,81.
+5.643 | Sannolikheten är \(\frac14\).
+5.645 | Sannolikheten är \(\frac1{1000}\).
+5.646 | Sannolikheten är \(\frac1{16}\).
+5.648 | Sannolikheten är \(\frac19\).
+5.649 | Sannolikheten är \(\frac59\).
+5.650 | Sannolikheten är 0,48.
+5.652 | Sannolikheten är \(\frac78\).
+5.654 | Sannolikheten är 0,999.
+5.657 | Sannolikheten är \(\frac1{343}\).
+5.659 | Sannolikheten är 0,288.
+5.664 | Sannolikheten är 0,648.
+# matf1
+2.11 | Summan är \(\frac{121}{81}\).
+2.126 | Kvoten är 3.
+1.105 | Sannolikheten är cirka 27,4 %.
+1.160 | Sannolikheten är cirka 28,1 %.
+1.227 | Sannolikheten är cirka 10,0 %.
+2.470a | Gränsvärdet är 100.
+3.158 | Integralens värde är \(\dfrac{1}{100}\).
+3.208 | Medelvärdet är \(\frac{64}{3}\).
+3.219 | Medelvärdet är 16.
+3.102 | Medelvärdet är 4.
+1.548 | Sannolikheten är \(\frac{1}{16}\).
+1.549 | Sannolikheten är \(\frac14\).
+1.550 | Sannolikheten är \(\frac{5}{16}\).
+1.551 | Sannolikheten är \(\frac{15}{16}\).
+1.552 | Sannolikheten är \(\frac{3}{16}\).
+1.553 | Sannolikheten är \(\frac{5}{36}\).
+1.554 | Sannolikheten är \(\frac{2}{15}\).
+1.555 | Sannolikheten är \(\frac78\).
+1.556 | Sannolikheten är \(\frac{25}{72}\).
+1.557 | Sannolikheten är \(\frac{25}{216}\).
+1.560 | Sannolikheten är \(\frac{15}{28}\).
+1.561 | Sannolikheten är \(\frac{2}{15}\).
+1.562 | Sannolikheten är \(\frac{15}{28}\).
+1.634 | Sannolikheten är cirka 32,8 %.
+1.636 | Sannolikheten är cirka 30,5 %.
+1.640 | Sannolikheten är cirka 2,20 %.
+1.675a | Sannolikheten är cirka 31,4 %.
+1.675b | Sannolikheten är cirka 0,336 %.
+1.675c | Sannolikheten är cirka 99,7 %.
+1.677 | Sannolikheten är cirka 8,73 %.
+1.696a | Sannolikheten är cirka 21,3 %.
+1.696b | Sannolikheten är cirka 0,264 %.
+1.706a | Sannolikheten är cirka 30,2 %.
+1.706b | Sannolikheten är cirka 27,2 %.
+1.708a | Sannolikheten är cirka 0,818 %.
+1.708b | Sannolikheten är cirka 0,817 %.
+1.709b | Sannolikheten är cirka 0,118 %.
+1.709c | Sannolikheten är cirka 1,71 %.
+1.714a | Sannolikheten är cirka 29,1 %.
+1.714b | Sannolikheten är cirka 48,5 %.
+1.714c | Sannolikheten är cirka 51,5 %.
+1.719a | Sannolikheten är cirka 24,9 %.
+1.719b | Sannolikheten är cirka 56,6 %.
+1.720b | Sannolikheten är cirka 24,4 %.
+1.721 | Sannolikheten är cirka 1,05 %.
+1.722 | Sannolikheten är cirka 18,3 %.
+1.723b | Sannolikheten är cirka 1,60 %.
+1.724a | Sannolikheten är cirka 17,8 %.
+1.724b | Sannolikheten är cirka 13,2 %.
+1.724c | Sannolikheten är cirka 46,6 %.
+1.725a | Sannolikheten är cirka 59,7 %.
+1.726a | Sannolikheten är cirka 27,7 %.
+1.726b | Sannolikheten är cirka 36,5 %.
+1.726c | Sannolikheten är cirka 23,1 %.
+1.727a | Sannolikheten är cirka 15,5 %.
+1.727b | Sannolikheten är cirka 9,29 %.
+1.727c | Sannolikheten är cirka 23,9 %.
+3.269 | Integralens värde är 1.
+3.275 | Integralens värde är \(-1\).
+# mato1
+4.05 | Summan är 189.
+4.10 | Summan är \(9{,}6875\).
+4.15 | Summan är cirka \(1105{,}707\).
+4.20 | Summan är \(1{,}3125\).
+4.143 | Summan är \(381\).
+4.158a | Kvoten är \(3\).
+2.709 | Kvoten är 3.
+2.1116 | Kvoten är \(0{,}5\).
+2.05a | Den genomsnittliga förändringshastigheten är 2.
+2.05b | Den genomsnittliga förändringshastigheten är \(-2\).
+1.14b | Gränsvärdet är 4.
+1.29 | Gränsvärdet är 4.
+1.34 | Gränsvärdet är 2.
+1.39 | Gränsvärdet är 3.
+1.54 | Sekantens lutning är 5.
+1.94 | Gränsvärdet är 1.
+1.154 | Gränsvärdet är 3.
+1.225 | Gränsvärdet är \(\frac{3}{2}\).
+2.37 | Den genomsnittliga förändringshastigheten är 6.
+2.41 | Den genomsnittliga förändringshastigheten är 4.
+2.45 | Den genomsnittliga förändringshastigheten är 17.
+2.809 | Gränsvärdet är 6.
+2.77 | Den genomsnittliga förändringshastigheten är 2.
+2.384 | Ändringskvoten är 7.
+3.77 | Integralens värde är \(\dfrac12\).
+3.101 | Integralens värde är 4.
+3.107 | Integralens värde är \(\dfrac{26}{3}\).
+3.113 | Integralens värde är 6.
+3.119 | Integralens värde är 3.
+3.123 | Integralens värde är 18.
+3.127 | Integralens värde är 9.
+3.131 | Integralens värde är \(\dfrac34\).
+3.135 | Integralens värde är \(\dfrac{16}{3}\).
+3.139 | Integralens värde är \(\dfrac{62}{5}\).
+3.151 | Integralens värde är 2.
+3.315 | Integralens värde är 20.
+3.317 | Integralens värde är 6.
+3.318 | Integralens värde är \(-9\).
+3.461 | Integralens värde är cirka 1,463.
+3.463 | Integralens värde är cirka 1,249.
+3.469 | Integralens värde är cirka 1,357.
+3.501 | Integralens värde är 12.
+3.502 | Integralens värde är 21.
+3.503 | Integralens värde är cirka 7,282.
+3.504 | Integralens värde är 8.
+3.505 | Integralens värde är 7,5.
+3.552 | Integralens värde är 16.
+3.580 | Integralens värde är cirka 0,747.
+3.581 | Integralens värde är cirka 8,146.
+3.582 | Integralens värde är cirka 1,107.
+3.623 | Integralens värde är 28.
+3.624 | Integralens värde är 12.
+3.625 | Integralens värde är 1.
+3.630 | Integralens värde är \(\dfrac12\).
+3.631 | Integralens värde är 25.
+3.632 | Integralens värde är \(\dfrac{14}{3}\).
+1.487 | Riktningskoefficienten är 2.
+2.578 | Förändringskvoten är 4.
+2.580 | Riktningskoefficienten är 24.
+2.584 | Den momentana förändringshastigheten är 12.
+2.615 | Den genomsnittliga förändringshastigheten är 8.
+2.618 | Den genomsnittliga förändringshastigheten är 3.
+2.703 | Riktningskoefficienten är 8.
+3.891 | Integralens värde är 25.
+3.901 | Integralens värde är 24.
+3.961 | Integralens värde är 30.
+3.1029 | Integralens värde är 48.
+3.1032 | Riktningskoefficienten är 4.
+2.762 | Förändringskvoten är 2.
+2.811 | Förändringskvoten är 3.
+2.822 | Förändringskvoten är 7.
+2.776 | Riktningskoefficienten är \(-10\).
+2.777 | Riktningskoefficienten är 6.
+3.1078 | Riktningskoefficienten är \(-6\).
+3.1098 | Integralens värde är 50.
+3.1104 | Integralens värde är 24.
+3.1145 | Integralens värde är 6,5.
+1.829 | Sekantens lutning närmar sig 5.
+2.1126 | Differenskvoten är 6,1.
+1.863 | Tangentens lutning är \(-1{,}5\).
+1.941 | Vänstergränsvärdet är 2.
+1.946 | Gränsvärdet är \(-1\).
+2.1280 | Gränsvärdet är \(\dfrac16\).
+1.1123 | Medelvärdet är \(-2\).
+2.1442 | Förändringskvoten är \(-3\).
+2.1454 | Den genomsnittliga förändringshastigheten är 1.
+2.1455 | Förändringskvoten är \(-1\).
+2.1456 | Den genomsnittliga förändringshastigheten är \(0{,}2\).
+2.1127 | \(f'(2)\approx4\).
+2.1443 | Den genomsnittliga förändringshastigheten är 2.
+2.1446 | Förändringskvoten är \(-2\).
+2.1179 | Förändringskvoten är \(-3\).
+1.569 | Tangentens lutning är cirka 12.
+3.702 | \(\displaystyle\int_2^0 3x^2\,dx=-8\).
+# mato2
+1.482 | Perioden är 10.
+1.584 | Amplituden är 3.
+1.484b | Amplituden är 5.
+3.501 | Medelvärdet är 7.
+3.449 | Medianen är 50.
+3.130 | Sannolikheten är cirka 63,2 %.
+3.257a | Sannolikheten är cirka 0,651.
+3.223 | Sannolikheten är cirka 95,4 %.
+3.509 | Medelvärdet är 5.
+4.532 | Sannolikheten är 0,40.
+4.536a | Sannolikheten är cirka 0,49.
+4.536b | Sannolikheten är cirka 0,25.
+4.537a | Sannolikheten är cirka 0,20.
+4.542a | Sannolikheten är cirka 0,49.
+4.542b | Sannolikheten är cirka 0,16.
+4.543a | Sannolikheten är cirka 0,76.
+4.543b | Sannolikheten är cirka 0,12.
+1.669 | Amplituden är 10.
+2.637 | Amplituden är 5.
+2.656 | Amplituden är 4.
+2.660 | Amplituden är 7.
+2.682 | Amplituden är 5.
+2.712 | Amplituden är 15.
+4.625 | Integralens värde är cirka \(0{,}399\).

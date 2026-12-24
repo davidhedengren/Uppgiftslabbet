@@ -1,0 +1,24 @@
+# fy1
+3.413 | en elsparkcykels hastighet | en motorcykels hastighet
+3.446 | En elsparkcykel bromsar | En cyklist bromsar
+3.356 | hos en elsparkcykel som | hos en moped som
+3.609 | En elsparkcykel accelererar | En moped accelererar
+3.259 | En elsparkcykel kör | En moped kör
+5.432 | farten 1,2 m/s, medan brädan rullar bakåt med farten 15 m/s | farten 0,24 m/s, medan brädan rullar bakåt med farten 4,0 m/s
+5.432 | farten 1,0 m/s framåt och brädan farten 14 m/s bakåt | farten 0,30 m/s framåt och brädan farten 5,6 m/s bakåt
+5.432 | \[m\cdot15=50\cdot1{,}2\] | \[m\cdot4{,}0=50\cdot0{,}24\]
+5.432 | \[m=\frac{60}{15}=4{,}0\ \mathrm{kg}\] | \[m=\frac{12}{4{,}0}=3{,}0\ \mathrm{kg}\]
+5.432 | Skateboarden har massan 4,0 kg. | Skateboarden har massan 3,0 kg.
+5.432 | \[m\cdot1{,}0=4{,}0\cdot14\] | \[m\cdot0{,}30=3{,}0\cdot5{,}6\]
+5.432 | \[m=56\ \mathrm{kg}\] | \[m=\frac{16{,}8}{0{,}30}=56\ \mathrm{kg}\]
+4.617 | En skateboardåkare börjar rulla uppför en backe | En cyklist slutar trampa och rullar uppför en backe
+4.617 | Åkaren stannar efter | Cyklisten stannar efter
+# fy2
+1.6 | En robot kör längs en rundad bana. | En gokart kör genom en rundad kurva.
+1.6 | Hur stor är banans radie? | Hur stor är kurvans radie?
+1.6 | Banans radie är | Kurvans radie är
+# mato1
+2.131 | En drönare stiger | En modellraket stiger
+2.131 | drönarens hastighet | raketens hastighet
+3.541 | En robot rör sig längs en rak bana. Figuren visar robotens hastighet. | En bil kör längs en rak väg. Figuren visar bilens hastighet.
+3.541 | Vilka hastigheter har roboten där | Vilka hastigheter har bilen där

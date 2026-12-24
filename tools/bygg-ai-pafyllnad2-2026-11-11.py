@@ -158,7 +158,7 @@ def t123():
              'A.', 'Vilken av C:s grannar tas ut först?', 2,
              [alt('A', True, 'A tas ut före B och lägger in C.'),
               alt('B', False, 'När B tas ut ligger C redan i kön, så den läggs inte in igen.'),
-              alt('Både A och B', False, 'C läggs bara in en gång. Annars skulle samma nod kunna tas ut flera gånger.'),
+              alt('Både noden A och noden B', False, 'C läggs bara in en gång. Annars skulle samma nod kunna tas ut flera gånger.'),
               alt('S', False, 'S är inte granne till C och kan inte lägga in den.')])
     c = part(p('Varför ska en nod som redan har lagts in i kön inte läggas in igen? Välj ett alternativ.'),
              [step('Grafen har en slinga', 'S, A, C och B bildar en slinga. Utan regeln läggs noder in flera gånger, och sökningen kan gå runt i slingan.')],

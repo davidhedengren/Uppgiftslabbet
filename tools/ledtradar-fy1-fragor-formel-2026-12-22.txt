@@ -1824,7 +1824,7 @@
 ?b Vad är medelfarten under inbromsningen? Hur många gånger går den i 4,0?
 
 ## 3.252
-? Vilken fart har bilen efter 4,5 s? Vilken fart ligger mitt emellan start och slut?
+? Vilken fart har skåpbilen efter 4,5 s? Vilken fart ligger mitt emellan start och slut?
 
 ## 3.65
 ? Hur många gånger längre har kulan rullat efter 2 s än efter 1 s? Vad säger det om accelerationen?
@@ -1855,7 +1855,7 @@
 ?c Hur mycket större blir \(t^2\) när \(t\) blir dubbelt så stort?
 
 ## 3.72
-? Hur många gånger större är tyngdaccelerationen på jorden än på månen? Hur beror falltiden på den?
+? Hur många gånger så stor är tyngdaccelerationen på jorden som på månen? Hur beror falltiden på den?
 
 ## 3.73
 ? Hur långt behöver planet för att nå 65 m/s? Är banan längre eller kortare än så?
@@ -3673,8 +3673,8 @@
 
 ## 4.636
 ? Åt vilket håll är accelerationen i varje fall? Ska repet då dra mer eller mindre än tyngdkraften?
-?a Vilka två krafter verkar på lådan? Vad gäller när den är i vila?
-?c Åt vilket håll är accelerationen när lådan bromsar på väg upp?
+?a Vilka två krafter verkar på motorn? Vad gäller när den är i vila?
+?c Åt vilket håll är accelerationen när motorn bromsar på väg upp?
 
 ## 4.638
 ? Är linans kraft större eller mindre än tyngdkraften? Hur mycket bär linan av varje kilogram?
@@ -3717,7 +3717,7 @@
 ? Hur stor tyngdkraft har 60 kg?
 
 ## 4.809
-? Hur stor är tyngdkraften på lådan? Hur stor är den på varje kilogram?
+? Hur stor är tyngdkraften på gasflaskan? Hur stor är den på varje kilogram?
 
 ## 4.810
 ? Vilken kraft drar katten nedåt? Hur stor måste pallens kraft vara?
@@ -3759,7 +3759,7 @@
 ? Hur stor är Leos tyngdkraft? Hur stor kraft krävs dessutom för accelerationen?
 
 ## 4.1111
-? Vilken del av tyngdkraften trycker lådan mot rampen?
+? Vilken del av tyngdkraften trycker väskan mot rampen?
 
 ## 4.1113
 ? Hur stor kraft från vågen behöver varje kilogram när hissen accelererar uppåt?
@@ -3768,7 +3768,7 @@
 ? Hur mycket större är kabelns kraft än hissens tyngdkraft? Vilken acceleration får passageraren?
 
 ## 4.1117
-? Hur stor är lådans tyngdkraft? Hur mycket mer får golvplattan trycka?
+? Hur stor är statyns tyngdkraft? Hur mycket mer får golvplattan trycka?
 
 ## 4.1118
 ? Hur stor del av din kraft är riktad nedåt? Vad mer trycker mot golvet?
@@ -3888,7 +3888,7 @@
 ?b Hur stor är friktionen när hastigheten är konstant? Hur stor är normalkraften?
 
 ## 4.30
-?b Hur stor är normalkraften på lådan? Vilket friktionstal har A?
+?b Hur stor är normalkraften på resväskan? Vilket friktionstal har A?
 ?d Vad är lika på de två underlagen? Hur många gånger större är 0,60 än 0,20?
 
 ## 4.44
@@ -3997,7 +3997,7 @@
 ? Vilken acceleration ger 1,00 km på 12 s? Vilken kraft från vägen kan ge den?
 
 ## 4.541
-? Vilken fart har lådan när kraften upphör? Hur långt glider den sedan?
+? Vilken fart har soffan när kraften upphör? Hur långt glider den sedan?
 
 ## 4.543
 ? Hur stor är friktionen? Vad ska fjädern räcka till utöver den?
@@ -4037,7 +4037,7 @@
 ## 4.551
 ? Trycker eller lyfter kraften i varje fall? Hur ändras då normalkraften?
 ?a Hur stor är kraften framåt? Hur stor är normalkraften när kraften också trycker nedåt?
-?b Hur mycket mindre blir normalkraften nu? Vilken massa har en låda med tyngdkraften 1000 N?
+?b Hur mycket mindre blir normalkraften nu? Vilken massa har en frys med tyngdkraften 1000 N?
 
 ## 4.552
 ? Vad är krafternas delar framåt tillsammans? Hur påverkar delarna uppåt och nedåt golvet?
@@ -5132,7 +5132,7 @@
 
 ## 4.604
 ? Hur stora delar har 600 N längs planet och vinkelrätt mot det?
-?a Hur mycket lyfter dragkraften lådan från planet? Hur stor är då normalkraften?
+?a Hur mycket lyfter dragkraften frysboxen från planet? Hur stor är då normalkraften?
 ?b Hur stor del av 600 N är riktad uppför? Vilka två krafter drar ifrån?
 
 ## 4.605
@@ -5146,7 +5146,7 @@
 ## 4.610
 ? Åt vilket håll verkar friktionen på väg uppför, och åt vilket håll på väg nedför?
 ?a Hur mycket drar tyngdkraften varje kilogram nedför? Hur mycket tar friktionen?
-?b Vilka två krafter bromsar lådan på väg uppför? Vilken fart har den när den vänder?
+?b Vilka två krafter bromsar boken på väg uppför? Vilken fart har den när den vänder?
 ?c Är accelerationen lika stor upp som ned? Hur lång är sträckan åt varje håll?
 
 ## 4.611
@@ -5268,7 +5268,7 @@
 ? Vilken kraft drar skateboarden framåt? Hur mycket får varje kilogram?
 
 ## 4.1196
-? Hur stor del av lådans tyngdkraft försöker få den att glida ned?
+? Hur stor del av vagnens tyngdkraft försöker få den att rulla ned?
 
 ## 4.1197
 ? Vilka två sidor i triangeln är kända? Vilken av dem står mitt emot vinkeln?
@@ -5472,7 +5472,7 @@
 ?c Hur många gånger längre från axeln sitter den ena vikten i fall c?
 
 ## 4.127
-?a Vad står \(l\) för? Hur vinkelrät är kraften mot nyckeln?
+?a Är kraften vinkelrät mot nyckeln? Vad är då momentarmen?
 
 ## 4.128
 ? Hur långt från gångjärnet verkar kraften i varje läge? Vad händer med momentet?
@@ -6590,7 +6590,7 @@
 ## 5.509
 ?a Hur många m/s är 95 km/h? Hur mycket rörelseenergi är kvar när bilen står still?
 ?b Hur stor är rörelseenergin vid 7,0 m/s? Hur stor var den vid 6,0 m/s?
-?c Hur mycket rörelseenergi har stenen från början? Hur många meter tas den bort på?
+?c Hur mycket rörelseenergi har släden från början? Hur många meter tas den bort på?
 ?d Hur mycket rörelseenergi ska målet få? Hur mycket ger 4,0 N på varje meter?
 
 ## 5.510
@@ -7492,7 +7492,7 @@
 ?b Hur många meter lägre kommer bollen efter studsen?
 
 ## 5.449
-? Vilken fart får isbitarna tillsammans? Hur högt räcker den rörelseenergin?
+? Vilken fart får isblocken tillsammans? Hur högt räcker den rörelseenergin?
 
 ## 5.450
 ? Vid vilka tillfällen ändras massan? Vid vilka ändras höjden?

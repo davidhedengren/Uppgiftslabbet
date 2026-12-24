@@ -1,0 +1,13 @@
+# fy1
+3.362 | \(s(t)=0{,}8t^2\) (meter, sekunder) under de första 10 sekunderna. | \(s(t)=0{,}8t^2\) under de första 10 sekunderna, med \(s\) i meter och \(t\) i sekunder.
+# fy2
+2.304 | \(y(t)=0{,}650\sin(8{,}40t)\) (meter, sekunder). | \(y(t)=0{,}650\sin(8{,}40t)\), med \(y\) i meter och \(t\) i sekunder.
+2.305 | \(v(t)=0{,}036\cos(4{,}71t)\) (m/s, s). | \(v(t)=0{,}036\cos(4{,}71t)\), med \(v\) i m/s och \(t\) i sekunder.
+2.306 | \(y(t)=0{,}074\sin(4{,}16t-2{,}42)\) (meter, sekunder) räknat från att mätningen startar. | \(y(t)=0{,}074\sin(4{,}16t-2{,}42)\), med \(y\) i meter och \(t\) i sekunder. Mätningen startar vid \(t=0\).
+2.507 | \(y=0{,}035\sin(12t)\) (meter, sekunder). | \(y=0{,}035\sin(12t)\), med \(y\) i meter och \(t\) i sekunder.
+2.508 | \(y=0{,}120\sin(9{,}50t)\) (meter, sekunder). | \(y=0{,}120\sin(9{,}50t)\), med \(y\) i meter och \(t\) i sekunder.
+2.509 | \(v=0{,}45\cos(6{,}0t)\) (m/s, s). | \(v=0{,}45\cos(6{,}0t)\), med \(v\) i m/s och \(t\) i sekunder.
+2.510 | \(y=0{,}052\sin(3{,}20t-1{,}90)\) (meter, sekunder). | \(y=0{,}052\sin(3{,}20t-1{,}90)\), med \(y\) i meter och \(t\) i sekunder.
+# ma1
+2.111 | där \(i\) och \(u\) är samtalsminuter. | där \(i\) är antalet samtalsminuter inom Sverige och \(u\) antalet till utlandet.
+2.111 | för varje \(i\)-minut. | för varje samtalsminut inom Sverige.

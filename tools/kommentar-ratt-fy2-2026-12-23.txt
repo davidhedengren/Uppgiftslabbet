@@ -36,13 +36,13 @@
 3.229|Fältet går ut från nordpolen, som ligger närmast kompassen.
 3.230|Fältet går in mot sydpolen, som ligger till vänster om kompassen.
 3.231|Fältet går från nordpolen till vänster mot sydpolen till höger.
-3.232|Även nedanför magneten går fältet från vänster nordpol till höger sydpol.
+3.232|Fältet i P går åt höger, från A mot B. Utanför magneten går fältet från nordpol till sydpol.
 3.233|Fältet går in mot sydpolen, som ligger till höger om kompassen.
 3.234|Fältet går ut från nordpolen och fortsätter åt höger.
 3.235|Fältet går från nordpolen till höger mot sydpolen till vänster.
-3.236|Även nedanför magneten går fältet från höger nordpol till vänster sydpol.
+3.236|Fältet i P går åt vänster, från B mot A. Utanför magneten går fältet från nordpol till sydpol.
 3.237|Fältet går ut från nordpolen och fortsätter uppåt i bilden.
-3.238|Fältet går in mot sydpolen, som ligger ovanför kompassen.
+3.238|Fältet i P går in mot B, så B är sydpol. Då är A nordpol.
 3.239|Vid sidan av magneten går fältet från nordpolen överst till sydpolen nederst.
 3.240|Fältet går nedåt på båda sidor om magneten, från N till S.
 3.173|Högerhandens tumme pekar åt höger och fingrarna mot dig. Handflatan vänds nedåt.

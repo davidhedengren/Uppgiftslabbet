@@ -31,15 +31,19 @@ test('SCEN – beslutsträd, datakvalitet och huspriser', () => {
 
 test('SCEN – strikt gräns vid 50 %, även i jämförelsen med facit', () => {
   for (let n=132;n<=139;n++) {
-    const [p,,limit] = task(n).t.match(/\d+(?:,\d+)?/g).map(s=>Number(s.replace(',','.')));
+    const num = s => Number(s.replace(',','.'));
+    const p = num(task(n).t.match(/ (?:är|sannolikheten) (\d+(?:,\d+)?)/)[1]);
+    const limit = num(task(n).t.match(/högre än (\d+(?:,\d+)?)/)[1]);
     assert.equal(answer(n),Number(p>limit),task(n).id);
   }
   assert.equal(answer(140),0.8*100);
   assert.equal(answer(141),[30,50,55,70,90].filter(x=>x>50).length);
   for (let n=142;n<=149;n++) {
     const text=task(n).t;
-    const pred=text.split('i ordning: ')[1].split('</p>')[0].match(/\d+/g).map(x=>Number(x)>50);
-    const truth=text.split('samma ordning: ')[1].split('</p>')[0].match(/ja|nej/g).map(x=>x==='ja');
+    // Språkgranskningen 2026-12-23: en tabellrad per fall med nummer, sannolikhet (%) och verkligt svar.
+    const rows=[...text.split('<tbody>')[1].matchAll(/<tr><td>\d+<\/td><td>(\d+)<\/td><td>(ja|nej)<\/td><\/tr>/g)];
+    const pred=rows.map(r=>Number(r[1])>50);
+    const truth=rows.map(r=>r[2]==='ja');
     assert.equal(pred.length,truth.length);
     const right=pred.filter((v,i)=>v===truth[i]).length;
     const count=(a,b)=>pred.filter((v,i)=>v===a && truth[i]===b).length;

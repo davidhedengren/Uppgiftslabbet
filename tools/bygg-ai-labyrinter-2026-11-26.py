@@ -414,12 +414,12 @@ def g_girig_astar(old, fro, typ):
         h = {c: A.manhattan(c, goal) for c in nb}
         f = {c: A.cost(rows, c) + h[c] for c in nb}
         g1, a1 = A.cname(gr['order'][1]), A.cname(ast['order'][1])
-        a = val('Vilken granne till start tar girig bäst först ut först?',
+        a = val('Vilken granne till start tar girig bäst först ut härnäst?',
                 [step('Girig bäst först väljer lägst h(n)', ', '.join(f'h({A.cname(c)}) = {h[c]}' for c in nb) + '.')],
                 [alt(A.cname(c), A.cname(c) == g1, f'h({A.cname(c)}) = {h[c]}' + ('. Lägst h(n).' if A.cname(c) == g1 else
                      ', inte lägst. Girig bäst först bryr sig inte om vad rutan kostar.')) for c in nb],
                 'Jämför bara grannarnas h(n).', tn[0])
-        b = val('Vilken granne till start tar A* ut först?',
+        b = val('Vilken granne till start tar A* ut härnäst?',
                 [step('A* väljer lägst f(n) = g(n) + h(n)', ', '.join(f'f({A.cname(c)}) = {A.cost(rows, c)} + {h[c]} = {f[c]}' for c in nb) + '.')],
                 [alt(A.cname(c), A.cname(c) == a1, f'f({A.cname(c)}) = {f[c]}' + ('. Lägst f(n).' if A.cname(c) == a1 else
                      ', inte lägst. Kostnaden för att gå in i rutan räknas med i g(n).')) for c in nb],
@@ -798,11 +798,11 @@ def ny_flera(id_, fro, mall, bokst, i):
             hr = ', '.join(f'h({L}) = {hv[c]}' for c, L in celler)
             fr = ', '.join(f_text(rows, c, L)[2] for c, L in celler)
             parts = [h_del(rows, c1, L1, 1), h_del(rows, c2, L2, 1),
-                     val('Vilken av rutorna tar girig bäst först ut först?',
+                     val('Vilken av rutorna tar girig bäst först ut härnäst?',
                          [step('Girig bäst först jämför bara h(n)', hr + '.')],
                          rutval_alts(celler, hv, 'h', hvin, 'girig bäst först tar ut den först.'),
                          'Jämför h(n) för rutorna.', 1),
-                     val('Vilken av rutorna tar A* ut först?',
+                     val('Vilken av rutorna tar A* ut härnäst?',
                          [step('g(n): stegen från start', ' '.join(g_rad(billigast(rows, c)[1], L, A.cname(c))
                                                                    for c, L in celler)),
                           step('A* jämför f(n) = g(n) + h(n)', fr + '.')],

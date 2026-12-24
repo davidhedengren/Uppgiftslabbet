@@ -29,7 +29,7 @@ ma1 2.42c | Vad måste \(x^3\) vara? Vilket tal har den kuben?
 ma1 2.56c | Vad måste \(x^2\) vara? Hur många tal har den kvadraten?
 ma1 4.111 | Vilken ekvation ger \(|\vec v|=\sqrt{41}\)? Vad blir den nya vektorn för varje möjligt \(x\)?
 ma1 2.187 | Hur stor del av värdet återstår efter ett år? Hur många procent har då försvunnit?
-ma1 2.367 | Hur många procent återstår efter en tidsenhet? Hur stor procentuell del försvinner?
+ma1 2.367 | Hur många procent återstår efter ett steg? Hur stor procentuell del försvinner?
 ma1 2.193c | Vilken förändringsfaktor hör till en minskning med 15 %? Hur många gånger ska den användas på tio år?
 ma1 2.374 | Vad blir 200 efter två ökningar med 22 %? Vilken faktor använd två gånger ger 44 % ökning?
 ma1 2.420a | Vad måste \(b^3\) vara? Vilket tal har den kuben?

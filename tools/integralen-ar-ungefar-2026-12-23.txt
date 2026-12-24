@@ -1,0 +1,10 @@
+# ma1
+1.1003 | Myntens totala värde är 450 kr | Pengarnas totala värde är 450 kr
+# mato1
+3.486 | \[\approx270{,}75\ \text{Mkr}\] | \[\frac{30\cdot(1{,}26677-1)}{\ln1{,}03}\approx270{,}75\ \text{Mkr}\]
+3.486 | Med räknare: \(1{,}03^8\approx1{,}2668\) | Med räknare: \(1{,}03^8\approx1{,}26677\)
+3.492 | \[\approx3836\ \text{bilar}\] | \[\int_0^6\left(500+120\cdot1{,}05^t\right)\,dt\approx3836\]
+3.493 | <div class="facit-matte">\[\approx21{,}8\ \text{mm}\]</div><p>\(te^{-0{,}5t}\) har ingen primitiv funktion inom kursen, så integralen räknas numeriskt.</p> | <p>Kursen har ingen metod för att bestämma en primitiv funktion till \(te^{-0{,}5t}\).</p><div class="facit-matte">\[\int_0^8 6te^{-0{,}5t}\,dt\approx21{,}8\]</div>
+3.608 | <p>Funktionen har ingen primitiv funktion som ingår i kursen.</p><div class="facit-matte">\[\approx1962{,}2\approx1962\]</div> | <p>Kursen har ingen metod för att bestämma en primitiv funktion här.</p><div class="facit-matte">\[\int_0^5\left(350+120e^{-(t-2)^2}\right)\,dt\approx1962{,}2\]</div>
+2.733 | \[\approx330\] | \[329{,}7\approx330\]
+2.780 | \[\approx139\,900\ \text{kr}\] | \[139\,859{,}58\approx139\,900\]

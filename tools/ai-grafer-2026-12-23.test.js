@@ -89,7 +89,7 @@ test('värdera heuristiker (2.199–2.202): nivå A, ändrad h(n) och perfekt h(
   a.equal(nya.reduce((s,u)=>s+u.spelDelar.length,0),29);
   for(const u of nya){a.equal(u.omr,+u.id.slice(2)<=202?'astar_varden':'viktade_vagar',u.id);
     a.ok(u.spelDelar.some(d=>d.niva==='A'&&d.traningsniva===4),u.id+' har A');
-    a.equal((u.t.match(/Motivera/g)||[]).length,1,u.id+' Motivera en gång');
+    a.ok((u.t.match(/Motivera/g)||[]).length<=1,u.id+' Motivera högst en gång'); // ”Varför …?” behöver inget ”Motivera.” (2026-12-23)
     for(const d of u.spelDelar){a.equal(d.traningsniva<=2,d.niva==='E',u.id+d.etikett);a.equal(d.niva==='A',d.traningsniva===4);
       if(d.svarstyp==='alternativ')a.ok(d.alternativ.every(x=>x.txt.length>1&&x.kommentar.length>15),u.id+d.etikett);}}
   // 2.199: h₁(n) = fågelvägen ur figurens koordinater ges i tabellen; h₂ överskattar bara i B och missar vägen via B

@@ -185,7 +185,7 @@ def u_skattjakt():
                   'Upprepa tills målet tas ut eller kön är tom.'),
              step('Därför väntar BFS', 'M kontrolleras först när den tas ut. Det sker efter D och E.')],
             'Tänk på i vilken ordning stegen görs: ta ut, kontrollera, lägg in barnen.', tn=2,
-            papper='Ella säger att sökningen kan sluta redan när M läggs in i kön. Har hon rätt? Motivera.'),
+            papper='Ella säger att sökningen kan sluta redan när M läggs in i kön. Har Ella rätt? Motivera.'),
     ], 'Målet läggs in i kön före det tas ut. Sökningen är klar först vid uttaget.', ['procedur', 'begrepp'],
         omr='bfs')
 
@@ -212,7 +212,7 @@ def u_tva_utgangar():
             'Vilket av S:s barn hamnar överst i stacken?', tn=2),
         ordning('Vilken väg hittar DFS? Skriv rummen från S till utgången.', ['S', 'B', 'F', 'Q'],
                 [step('Följ grenen bakåt', 'Q lades in av F, F av B och B av S.'),
-                 step('Vägen', 'S → B → F → Q, tre steg.')],
+                 step('Vägen som DFS hittar till Q', 'S → B → F → Q, tre steg.')],
                 'Gå bakåt från utgången: vilket rum lade in den i stacken?', tn=2),
         val('Jämför vägen som DFS hittar med vägen från S till P. Vad visar jämförelsen om DFS?', [
             alt('DFS hittar inte alltid den kortaste vägen', True,
@@ -255,7 +255,7 @@ def u_mappar():
                 'Skriv stacken efter varje uttag. Den högra mappen ligger alltid överst.', tn=2),
         tal('Hur många färre mappar tas ut om barnen i stället läggs in från höger till vänster?', 2,
             [step('Vänster gren först', 'Nu ligger det vänstra barnet överst. Uttagen blir S, A, C, D, M.'),
-             step('Jämför', 'Från vänster till höger: 7 uttag. Från höger till vänster: 5 uttag. Skillnaden är 2.')],
+             step('Skillnaden mellan de två grenordningarna', 'Från vänster till höger: 7 uttag. Från höger till vänster: 5 uttag. Skillnaden är 2.')],
             'Gör om sökningen med den vänstra mappen överst och räkna uttagen i båda sökningarna.', niva='C', tn=3),
     ], 'I vilken ordning barnen läggs i stacken avgör vilken gren DFS följer först.', ['procedur', 'begrepp'],
         omr='dfs')
@@ -280,7 +280,7 @@ def u_lankar():
                  step('Höger gren', 'C lägger in F och G. G tas ut, sedan F.'),
                  step('Vänster gren', 'B tas ut och lägger in D och E. E tas ut, sedan D.')],
                 'Lägg barnen i stacken från vänster till höger. Vilken sida ligger överst?', tn=2),
-        val('Vilken av sökningarna har som mest flest sidor i kön eller stacken samtidigt?', [
+        val('Vilken av sökningarna har flest sidor i kön eller stacken på en gång?', [
             alt('BFS, med 4 sidor', True, 'När C har tagits ut väntar D, E, F och G i kön.'),
             alt('DFS, med 4 sidor', False, 'Stacken har som mest 3 sidor: B, F och G.'),
             alt('Båda har lika många', False, 'BFS har som mest 4 sidor i kön, DFS 3 i stacken.'),
@@ -288,7 +288,7 @@ def u_lankar():
                 'försvinner ur den.')],
             [step('BFS', 'Kön blir B, C, sedan C, D, E och sist D, E, F, G. Som mest 4.'),
              step('DFS', 'Stacken blir B, C, sedan B, F, G. Som mest 3.'),
-             step('Slutsats', 'BFS måste hålla en hel nivå i kön. I breda träd kräver BFS mer minne.')],
+             step('BFS behöver mer minne i breda träd', 'BFS måste hålla en hel nivå i kön. I breda träd kräver BFS mer minne.')],
             'Skriv kön och stacken efter varje uttag och räkna hur många sidor som väntar.', niva='C', tn=3),
     ], 'BFS tar ut sidorna nivå för nivå. DFS följer en gren i taget och börjar med den som ligger överst i stacken.',
         ['procedur', 'begrepp'], omr='dfs')
@@ -323,7 +323,7 @@ def u_pussel():
                 'den första lösningen som tas ut, och den har minst antal drag eftersom BFS söker nivå för nivå.')],
             [step('Nivåer', 'Q ligger på nivå 2 och P på nivå 3.'),
              step('Ordningen i kön', 'Q läggs in när B tas ut. P läggs in senare, när C tas ut. Q står därför före P.'),
-             step('Slutsats', 'När Q tas ut har alla lägen ett och två drag bort redan tagits ut. Ingen lösning med '
+             step('Därför kan ingen kortare lösning finnas', 'När Q tas ut har alla lägen ett och två drag bort redan tagits ut. Ingen lösning med '
                   'färre drag kan ha missats.')],
             'Hur många drag från S ligger P och Q?', niva='C', tn=3),
     ], 'BFS provar först alla lägen ett drag bort, sedan alla två drag bort och så vidare.', ['procedur', 'begrepp'],
@@ -353,7 +353,7 @@ def u_nyckel():
                 'Skriv stacken efter varje uttag. Vilket rum ligger längst ned?', tn=2),
         tal('Hur många rum tas ut efter att M har lagts in men innan M tas ut?', 3,
             [step('Mellan inlägg och uttag', 'B, D och C tas ut medan M ligger kvar längst ned.'),
-             step('Räkna', '3 rum.')],
+             step('Rummen som tas ut under tiden', '3 rum.')],
             'Räkna uttagen mellan steget då M läggs in och steget då M tas ut.', tn=2),
     ], 'I en stack får en nod som läggs in tidigt vänta tills allt som läggs ovanpå den har tagits ut.',
         ['procedur', 'begrepp'], omr='dfs')

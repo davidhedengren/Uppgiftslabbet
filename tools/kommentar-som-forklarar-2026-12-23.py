@@ -51,7 +51,7 @@ RATT = {
 # felaktiga alternativ: (början av den gamla kommentaren, ny kommentar)
 FEL = {
     'fy1': {
-        '4.488': [('Den beror på lutningen.', 'Normalkraften är lika stor som tyngdkraftens del vinkelrätt mot planet. Den delen ändras med lutningen.')],
+        '4.488': [('Den beror på lutningen.', 'Normalkraften är lika stor som tyngdkraftens del vinkelrätt mot pärmen. Den delen ändras med lutningen.')],
         '4.825': [('Riktning och föremål är fel.', 'Motkraften verkar på handen, inte på mobilen.'),
                   ('Det är en annan kraft.', 'Det är tyngdkraften på handen. Motkraften ska vara en kraft från mobilen på handen.')],
         '5.364': [('Det gäller inte i allmänhet.', 'Farterna kan bli olika. Det är summan av rörelseenergierna som inte ändras.')],

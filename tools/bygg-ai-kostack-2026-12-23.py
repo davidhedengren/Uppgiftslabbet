@@ -77,7 +77,7 @@ def u_pannkakor():
         'Pappa steker pannkakor och lägger varje ny pannkaka överst på tallriken. Pannkakorna heter A, B, C och D i den '
         'ordning de stektes. Barnen tar alltid den översta pannkakan.')
     return uppgift('1.120', F_STEG, intro, [
-        val('Ali tar den första pannkakan. Vilken får han?', [
+        val('Ali tar den första pannkakan. Vilken pannkaka får Ali?', [
             alt('Pannkaka D', True, 'D stektes sist och ligger överst, så den tas först.'),
             alt('Pannkaka A', False, 'A stektes först och ligger längst ned. Den tas sist.'),
             alt('Pannkaka B', False, 'B ligger näst längst ned under C och D.'),
@@ -271,7 +271,7 @@ def u_parenteser():
              step('Stacken passar', 'En stack ger alltid ut den senast inlagda parentesen. En FIFO-kö skulle ge ut (, '
                   'och då skulle programmet säga att den korrekta formeln är fel.')],
             'Tänk på formeln ( [ ] ). Vilken parentes måste stängas först, den som öppnades först eller sist?',
-            niva='A', tn=4, papper='Varför använder programmet en stack och inte en FIFO-kö? Motivera.'),
+            niva='A', tn=4, papper='Varför använder programmet en stack och inte en FIFO-kö?'),
     ], 'Den senast öppnade parentesen ska stängas först. Det är samma ordning som i en stack.',
         ['procedur', 'resonemang'], omr='ko_stack')
 

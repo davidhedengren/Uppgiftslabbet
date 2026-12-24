@@ -1,0 +1,34 @@
+# ma1
+4.80 | i öppningens plan? Motivera ditt svar. | i öppningens plan?
+4.405 | Vilket samband bör hon använda? Motivera ditt svar. | Vilket samband bör hon använda, och varför?
+4.407 | Enligt säkerhetsregeln i uppgiften får stegens fot stå högst 5,0 m från väggen. | Enligt en säkerhetsregel får stegens fot stå högst 5,0 m från väggen.
+5.50 | Vilken är sannolikheten? Förklara vad Amir har missat. | Vilken är sannolikheten, och vad har Amir missat?
+5.66 | <p>Motivera kort.</p> | 
+6.59 | Förklara varför man bör vara försiktig med att använda modellen ett helt dygn framåt. | Varför bör man vara försiktig med att använda modellen ett helt dygn framåt?
+6.59 | Tre timmar säger inget säkert om resten av dygnet, temperaturen får gärna vara positiv, och antalet mätningar avgör inte vilken typ av modell som passar. | Tre timmar säger inget säkert om resten av dygnet. Temperaturen ökar i modellen, så den blir inte negativ, och 8 °C är bara temperaturen vid starten.
+0.814 | I kommun A finns 90 arbetslösa och 510 ungdomar med arbete. I kommun B finns 120 arbetslösa och 1 080 ungdomar med arbete. | I kommun A finns 90 arbetslösa ungdomar och 510 ungdomar med arbete. I kommun B finns 120 arbetslösa ungdomar och 1 080 ungdomar med arbete.
+# matf1
+2.115 | \mathrm{sgd} | \text{SGD}
+2.115 | \mathrm{mgm} | \text{MGM}
+2.115 | Hur hänger sgd och mgm ihop | Hur hänger SGD och MGM ihop
+2.217 | \mathrm{sgd} | \text{SGD}
+2.217 | \mathrm{mgm} | \text{MGM}
+2.217 | Hur hänger sgd och mgm ihop | Hur hänger SGD och MGM ihop
+2.327 | \mathrm{sgd} | \text{SGD}
+2.346 | \operatorname{SGD} | \text{SGD}
+2.73 | med sigma-notation | med summatecken
+2.106 | med sigma-notation | med summatecken
+2.190 | med sigma-notation | med summatecken
+# mato1
+1.954 | alla reella \(x\)? Motivera ditt svar. | alla reella \(x\)?
+1.955 | exakt 45 kr i porto? Motivera ditt svar. | exakt 45 kr i porto?
+2.1234 | för samma \(x\)? Motivera. | för samma \(x\)?
+2.1249 | med den blå kurvan? Motivera ditt svar. | med den blå kurvan?
+3.1055 | Har Kalle rätt? Motivera. | Har Kalle rätt?
+4.52 | \(B\)? Motivera ditt svar. | \(B\)?
+4.52 | mitt emot vinklarna \(A\) respektive \(B\)? | mitt emot \(A\) och \(B\)?
+# mato2
+1.727 | Kan det stämma? Motivera. | Kan det stämma?
+2.786 | \(f(-1)\) eller \(f(2)\)? Motivera. | \(f(-1)\) eller \(f(2)\)?
+4.714 | \(p(x)=x^3-3x^2+4x-12\)? Motivera. | \(p(x)=x^3-3x^2+4x-12\)?
+2.713 | \(y\)-axeln i \(y=b\) | \(y\)-axeln i \(y=3\)

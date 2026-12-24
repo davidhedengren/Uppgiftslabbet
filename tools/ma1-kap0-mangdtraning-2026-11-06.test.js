@@ -21,7 +21,7 @@ function raknaUttryck(tex) {
   return Function(`return (${js.replace(/(^|[^\d)])-(\d+)\*\*(\d+)/g, '$1-($2**$3)')});`)();
 }
 
-const ENH = {m: 1, dm: .1, cm: .01, mm: .001, km: 1000, g: 1, kg: 1000, mg: .001, ton: 1e6, l: 1, dl: .1, cl: .01, ml: .001,
+const ENH = {m: 1, dm: .1, cm: .01, mm: .001, km: 1000, g: 1, kg: 1000, mg: .001, ton: 1e6, l: 1, liter: 1, dl: .1, cl: .01, ml: .001,
   'dm³': 1, 'cm³': .001, 'm³': 1000, 'm²': 1, 'dm²': .01, 'cm²': 1e-4, 'km²': 1e6, h: 3600, min: 60, s: 1};
 const PREFIX = {k: 3, c: -2, m: -3, 'µ': -6, M: 6, G: 9};
 

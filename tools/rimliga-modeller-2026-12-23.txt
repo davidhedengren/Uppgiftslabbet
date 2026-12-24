@@ -1,0 +1,24 @@
+# matf1
+4.552 | som visar 22 °C | som visar 20 °C
+4.552 | visar den 43 °C | visar den 40 °C
+4.552 | visar den 63 °C | visar den 58 °C
+4.552 | Vilken ugnstemperatur ger dessa mätvärden? | Hur varm är ugnen?
+4.552 | \[\frac{U-43}{U-22}=\frac{U-63}{U-43}\] | \[\frac{U-40}{U-20}=\frac{U-58}{U-40}\]
+4.552 | \[(U-43)^2=(U-22)(U-63)\] | \[(U-40)^2=(U-20)(U-58)\]
+4.552 | \[U^2-86U+1\,849=U^2-85U+1\,386\] | \[U^2-80U+1\,600=U^2-78U+1\,160\]
+4.552 | \[U=463\] | \[440=2U\quad\Rightarrow\quad U=220\]
+4.552 | >Bedöm svaret< | >Rimlighet<
+4.552 | En vanlig ugn blir inte så varm. Antingen är mätvärdena osäkra eller så följer termometern inte modellen. | En vanlig ugn kan ställas in på upp till cirka 250 °C, så 220 °C är rimligt.
+4.552 | </strong> 463 °C. | </strong> Ugnen är 220 °C.
+4.556 | När Bertil kommer till sin stuga är det 14 °C inne. Två timmar efter att han börjat elda är det 17 °C. Anta att temperaturen \(y\) följer | Bertil har satt en surdeg med volymen 14 dl. Efter två timmar har den jäst till 17 dl. Anta att volymen \(y\) dl följer
+4.556 | Hur många timmar efter att han började elda är det 20 °C? | Efter hur många timmar är volymen 20 dl?
+4.556 | När är \(t=0\)? Vilken av temperaturerna ger \(k\)? | Vilken volym gäller när \(t=0\)? Vilken mätning ger \(k\)?
+4.556 | Använd den angivna temperaturmodellen | Ekvationen \(y'=ky\) har lösningen \(y=Ce^{kt}\)
+4.556 | Lös för tiden då temperaturen är 20 °C | Tiden då volymen är 20 dl
+4.556 | <p>Detta är tiden från det att eldningen började, inte ytterligare tid efter mätningen.</p> | <p>Tiden räknas från starten, inte från mätningen efter två timmar.</p>
+4.556 | Cirka 3,7 timmar efter att eldningen började. | Efter cirka 3,7 timmar.
+4.559 | Hur många gånger fler par blev det? | Hur många gånger så många par blev det?
+# fy2
+3.566 | </strong> Potentialskillnaden är | </strong> Spänningen är
+5.425 | </strong> Cirka 4,0 | </strong> Den absoluta magnituden är cirka +4,0.
+5.427 | </strong> 10 gånger | </strong> Luminositeten är 10 gånger högre.

@@ -827,10 +827,10 @@ def t481():
     intro = (neuron_svg([None, None], w, b, 'En neuron med två indata, vikterna 1 och 2 och bias −5.', akt=None,
                         namn=['antalet länkar i mejlet', 'antalet gånger ordet ”gratis” står i mejlet'])
              + p('Ett spamfilter bedömer mejl med en neuron.'))
-    a = num('Ett mejl har 3 länkar och 2 ”gratis”. Beräkna den viktade summan w₁x₁ + w₂x₂.', [step('Viktad summa: w₁x₁ + w₂x₂', '1 · 3 + 2 · 2 = 3 + 4 = 7.')], 7,
+    a = num('Ett mejl har 3 länkar, och ordet ”gratis” står 2 gånger. Beräkna den viktade summan w₁x₁ + w₂x₂.', [step('Viktad summa: w₁x₁ + w₂x₂', '1 · 3 + 2 · 2 = 3 + 4 = 7.')], 7,
             'Sätt in x₁ = 3 och x₂ = 2.', 1)
     bb = num('Vad blir z för samma mejl?', [step('z = viktad summa + b', '7 + (−5) = 2.')], 2, 'Lägg till bias.', 1)
-    c = num('Ett annat mejl har 1 länk och 1 ”gratis”. Beräkna z.', [step('z = w₁x₁ + w₂x₂ + b', '1 · 1 + 2 · 1 + (−5) = 1 + 2 − 5 = −2.')], -2,
+    c = num('Ett annat mejl har 1 länk, och ordet ”gratis” står en gång. Beräkna z.', [step('z = w₁x₁ + w₂x₂ + b', '1 · 1 + 2 · 1 + (−5) = 1 + 2 − 5 = −2.')], -2,
             'Räkna på samma sätt med x₁ = 1 och x₂ = 1.', 2)
     return uppgift('4.81', 'neurala', FAM1, intro, [a, bb, c], 'z = w₁x₁ + w₂x₂ + b.', ['procedur'])
 

@@ -293,7 +293,7 @@
 ## 6.66
 ? Vilka värden har modellerna vid \(t=0\)? Vilken graf ligger överst mellan skärningarna?
 ## 6.68
-? Vad är den linjära modellens värde vid \(t=8\)? Hur många gånger större än startvärdet är det?
+? Hur stort är beloppet \(L\) efter 8 år? Hur många gånger större än startvärdet är det?
 ## 6.71
 ? Vad visar grafen till vänsterledet, och var når den höjden 180?
 ## 6.83

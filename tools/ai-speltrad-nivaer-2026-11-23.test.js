@@ -51,7 +51,7 @@ test('175 nya uppgifter, en fråga var, nivåtrappan 1–5',()=>{
  for(const q of NYA){
   const tn=q.traningsniva,fork={1:'E',2:'E',3:'C',4:'A',5:'A'}[tn];
   a.equal(q.niva,fork,q.id);a.equal(q.spelDelar.length,1,q.id);a.equal(q.spelDelar[0].traningsniva,tn,q.id);a.equal(q.visaSomDelkort,true,q.id);
-  a.equal(q.omr,tn<=2?'minimax':'alfa_beta',q.id);a.match(q.t,/(MAX|MIN) väljer först|Först väljer /,q.id);
+  a.equal(q.omr,tn<=2?'minimax':'alfa_beta',q.id);a.match(q.t,/(MAX|MIN) väljer först|Först väljer |\((MAX|MIN)\)[^.]*(börjar|först|vid draget|tur)|(börjar|det första budet)/,q.id); // vem som börjar (språkgranskningen 2026-12-23 tog bort mallmeningen)
   a.equal(q.spel,true);a.equal(q.självrättning,true);
   a.ok(q.t.startsWith(q.spelIntro)&&q.t.endsWith(q.spelDelar[0].fraga),q.id); // fristående kort, ingen a)
   a.doesNotMatch(q.t,/<p>a\)|\((Skriv|Svara)/,q.id);
@@ -109,7 +109,9 @@ test('Tillämpningar: vem som är MAX och MIN, vad talen betyder och tolkning i 
  const sammanhang=new Set();
  for(const q of TILL){
   const t=synlig(q.t);
-  a.match(t,/ är MAX och .* är MIN\. Först väljer .*\. Talen i löven är /,q.id);
+  // Vem som är MAX och MIN, vem som väljer först och vad talen betyder. Mallen ”X är MAX och Y är MIN. Först väljer X.”
+  // ersattes 2026-12-23 av handskrivna meningar (tools/sprak/ai_speltrad_sammanhang_2026-12-23.py).
+  a.match(t,/\(MAX\)|är MAX/,q.id);a.match(t,/\(MIN\)|är MIN/,q.id);a.match(t,/först|börjar|det första/,q.id);a.match(t,/Talen i löven/,q.id);
   sammanhang.add(t.split('.')[0]);
   a.doesNotMatch(t,/Först väljer (vinden|börsen)/,q.id);
   if(q.traningsniva<=2)a.match(q.s,/Vad värdet betyder/,q.id);

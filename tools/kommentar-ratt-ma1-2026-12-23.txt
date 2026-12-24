@@ -496,7 +496,7 @@
 0.809|B har 62,5 % färgat och A har 50 %.
 0.823|A har \(\frac27\approx28{,}6\ \%\) och B har \(\frac3{10}=30\ \%\).
 0.831|Kvoten mellan \(y\) och \(x\) är 3,5 för alla paren.
-0.835|A kostar 24 kr/kg och B kostar 23 kr/kg.
+0.835|Bil B drar 0,60 liter per mil och bil A drar 0,70 liter per mil.
 0.840|Dubbelt så lång tid ger dubbelt så lång sträcka, och 0 h ger 0 km.
 0.845|Division och multiplikation går före addition och räknas från vänster.
 0.850|En cykel har två hjul och en trehjuling har tre.

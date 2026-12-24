@@ -397,7 +397,7 @@
 ## 1.482
 ? Hur stort måste \(t\) vara för att vinkeln ska ha ökat med \(2\pi\)?
 ## 1.76
-? Hur högt når sensorn som mest och som minst? Vad ska cosinus vara när höjden är 9?
+? Hur djupt är vattnet som mest och som minst? Vad ska cosinus vara när djupet är 9 m?
 ## 1.484
 ? Vilket värde svänger grafen kring? Hur långt därifrån når den som mest?
 ## 1.88

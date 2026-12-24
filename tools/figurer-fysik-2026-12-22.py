@@ -78,7 +78,7 @@ BYT = {
     ('fy1', '7.3'): [('<text x="210" y="120" font-family="Arial" font-size="18"', '<text x="163" y="168" font-family="Arial" font-size="16"'), ('<text x="210" y="177" font-family="Arial" font-size="18"', '<text x="163" y="194" font-family="Arial" font-size="16"')],
     ('fy1', '7.46'): [('<text x="387" y="106" text-anchor="middle"', '<text x="387" y="146" text-anchor="middle"')],
     ('fy1', '5.198'): [('<text x="193" y="219" text-anchor="middle" font-family="Arial" font-size="14"', '<text x="186" y="219" text-anchor="middle" font-family="Arial" font-size="12"')],
-    ('fy1', '5.237'): [('<text x="508" y="218" text-anchor="end"', '<text x="482" y="245" text-anchor="end"')],
+    ('fy1', '5.237'): [('<text x="508" y="218" text-anchor="end"', '<text x="516" y="212" text-anchor="end"')],
     ('fy1', '5.123'): [('<text x="102" y="167"', '<text x="112" y="170.5"')],
     ('fy1', '6.249'): [('<text x="122" y="275" text-anchor="middle"', '<text x="150" y="120" text-anchor="start"')],
     ('fy1', '3.233'): [('<text font-size="15.8" x="196" y="145" text-anchor="middle" transform="rotate(-64 196 145)"', '<text font-size="15.8" x="186" y="141" text-anchor="middle" transform="rotate(-64 186 141)"')],

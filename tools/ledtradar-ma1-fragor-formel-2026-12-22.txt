@@ -1537,7 +1537,7 @@
 ? Vad kostar varje abonnemang efter \(x\) samtalsminuter?
 
 ## 1.277
-? Vid vilket antal enheter är priserna lika? Vilket av dem ökar snabbast efter det?
+? Vid vilket antal kWh är priserna lika? Vilket av dem ökar snabbast efter det?
 
 ## 1.467
 ? Hur många elever är kvar om du tar bort de 4 extra flickorna?
@@ -2608,7 +2608,7 @@
 ? Vad ska 5 multipliceras med för att det ska bli 20? Vad händer när \(x=8\)?
 
 ## 0.835
-? Vad är 84 delat med 3,5? Vad är 115 delat med 5?
+? Hur många mil är 40 km och 60 km? Hur mycket drar varje bil på en mil?
 
 ## 0.836
 ? Hur många sekunder tar en sida?
@@ -2975,26 +2975,26 @@
 
 ## 3.38
 ? Vad är 1 % av priset om 18 % är 99 000 kr? Vilket tal upphöjt till 4 ger sedan ökningen?
-?b Hur många gånger större är 680 000 än 550 000? Vilket tal upphöjt till 4 ger det?
+?b Vilken är förändringsfaktorn från 550 000 till 680 000? Vilket tal upphöjt till 4 ger det?
 
 ## 3.62
-? Hur många gånger större blev antalet? Vilket tal gånger sig självt ger det?
-?a Hur många gånger större är 121 än 100?
+? Hur många gånger så stort blev antalet? Vilket tal gånger sig självt ger det?
+?a Vilken är förändringsfaktorn från 100 till 121?
 
 ## 3.105
 ? Vilken förändringsfaktor är 30 % ökning? Vilket tal upphöjt till 6 ger den?
 
 ## 3.130
-? Hur många gånger större är försäljningspriset än inköpspriset? Vilket tal gånger sig självt ger det?
+? Vilken är förändringsfaktorn från inköpspriset till försäljningspriset? Vilket tal gånger sig självt ger det?
 
 ## 3.133
 ? Vilka förändringsfaktorer gäller för de två sorternas år? Vad blir den totala faktorn för fem år med 6 %?
 
 ## 3.135
-? Hur många gånger större eller mindre blir varje mängd? Hur många år ska faktorn delas upp på?
-?a Hur många gånger större är 1 440 än 1 000? Vilket tal gånger sig självt ger det?
+? Vilken förändringsfaktor har varje mängd? Hur många år ska faktorn delas upp på?
+?a Vilken är förändringsfaktorn från 1 000 till 1 440? Vilket tal gånger sig självt ger det?
 ?b Hur stor del av 200 är 128? Vilket tal gånger sig självt ger det?
-?c Hur många gånger större är 400 än 50? Vilket tal upphöjt till 3 ger det?
+?c Vilken är förändringsfaktorn från 50 till 400? Vilket tal upphöjt till 3 ger det?
 
 ## 3.137
 ? Hur mycket är 100 kr värda efter första året? Hur mycket är de värda efter det andra?
@@ -3010,7 +3010,7 @@
 ? Vad blir \(1{,}10\cdot1{,}10\cdot1{,}10\)? Är det en ökning med 30 %?
 
 ## 3.600
-? Hur många gånger större blev antalet på två år? Vilket tal gånger sig självt ger det?
+? Vilken förändringsfaktor har antalet på två år? Vilket tal gånger sig självt ger det?
 
 ## 3.601
 ? Hur stor del av 6 400 är 4 900? Vilken faktor per år ger det efter två år?
@@ -3025,7 +3025,7 @@
 ? Vilket tal upphöjt till 5 ger 1,5? Vilket tal upphöjt till 4 ger 1,4?
 
 ## 3.605
-? Hur många gånger fler invånare blev det? På hur många år?
+? Med vilken faktor ändrades antalet invånare? På hur många år?
 
 ## 3.606
 ? Hur stor del av värdet är kvar efter varje år? Hur många gånger ska du multiplicera med den?
@@ -3037,7 +3037,7 @@
 ? Vad kostar en hjälm på 100 kr efter höjningen? Vad kostar den efter sänkningen?
 
 ## 3.609
-? Hur många gånger större är 640 än 512? Gäller samma sak för nästa månad?
+? Vilken är förändringsfaktorn från 512 till 640? Gäller samma sak för nästa månad?
 
 ## 3.610
 ? Hur stor del av värdet är kvar efter det första året? Vad ska det multipliceras med för att bli helt igen?
@@ -3046,7 +3046,7 @@
 ? Hur stor del av mängden är kvar efter två timmar? Vilket tal gånger sig självt ger det?
 
 ## 3.612
-? Hur många gånger större är 31 000 än 26 000? Hur många år är det mellan dem?
+? Vilken är förändringsfaktorn från 26 000 till 31 000? Hur många år är det mellan dem?
 
 ## 4.05
 ? Hur långt är det i \(x\)-led från \(P\) till \(Q\)? Hur långt är det i \(y\)-led, och åt vilket håll?
@@ -4089,11 +4089,11 @@
 ?b Vad betyder det att priset multipliceras med 2? Vad blir faktorn för antalet?
 
 ## 3.103
-? Hur många gånger större är 575 än 500? Hur mycket mer än 100 % är det?
+? Vilken är förändringsfaktorn från 500 till 575? Hur mycket mer än 100 % är det?
 ?a Vad ska 500 multipliceras med för att bli 575?
 
 ## 3.150
-? Hur många gånger större är 900 än 720? Vad jämför du med när priset sänks igen?
+? Vilken är förändringsfaktorn från 720 till 900? Vad jämför du med när priset sänks igen?
 ?a Vad ska 720 multipliceras med för att bli 900?
 
 ## 3.158
@@ -4115,7 +4115,7 @@
 ? Hur skriver du 0,6 % i decimalform om 1 % är 0,01?
 
 ## 3.478
-? Hur många gånger större är 546 än 420?
+? Vilken är förändringsfaktorn från 420 till 546?
 
 ## 3.543
 ? Vad blir de två förändringsfaktorernas produkt? Vad ska den vara när priset blir 4 % lägre?
@@ -4194,7 +4194,7 @@
 ## 3.189
 ? Vilka förändringsfaktorer hör till 12 % höjning och 8 % sänkning? Vad blir produkten?
 ?a Vad blir priset gånger efter vintern? Vad blir det gånger efter våren?
-?c Vad är 1,45 gånger \(1{,}0304\)?
+?c Vilket pris ska ändras med den totala faktorn? Blir det nya priset högre eller lägre?
 
 ## 3.191
 ? Hur stor del av värdet är kvar efter tre år? Hur räknar du tillbaka till början?
@@ -4367,7 +4367,7 @@
 ? Hur många \(a\) är det om du skriver \(a^2\cdot a^2\cdot a^2\)?
 
 ## 0.237
-? Vad är 3,5 delat med 1 000?
+? Vilket tal står \(10^{-3}\) för? Blir svaret större eller mindre än 3,5?
 
 ## 0.649
 ? Hur stort är \(3{,}4\cdot10^5\)? Var ligger talet på tallinjen när det har ett minustecken?
@@ -4380,15 +4380,15 @@
 
 ## 0.1384
 ? Vilka av exponenterna är negativa? Blir de talen större eller mindre än 1?
-?a Vad är 3 gånger 10 000?
-?b Vad är 5,2 gånger 1 000?
-?c Vad är 7 delat med 100?
-?d Vad är 4,05 delat med 1 000?
+?a Vilket tal är \(10^4\)?
+?b Hur många steg flyttas decimaltecknet när exponenten är 3?
+?c Vad betyder minustecknet i exponenten? Blir svaret större eller mindre än 7?
+?d Åt vilket håll flyttas decimaltecknet när exponenten är negativ? Hur många steg?
 
 ## 0.1385
 ? Hur stort är \(10^5\)? Hur litet är \(10^{-4}\)?
-?a Vad är 6,1 gånger 100 000?
-?b Vad är 8 delat med 10 000?
+?a Hur många steg flyttas decimaltecknet när exponenten är 5?
+?b Vilket bråk är \(10^{-4}\)? Blir svaret större eller mindre än 8?
 
 ## 0.249
 ? Hur många megahertz är en gigahertz?
@@ -4935,7 +4935,7 @@
 ? Vad blir \(3y\) när du har flyttat de andra termerna? Vad ska varje term delas med?
 
 ## 1.1823
-?a Vad är 10 gånger 25?
+?a Vilken bokstav i formeln står för 25 m?
 
 ## 1.1825
 ? Vad blir de två produkterna? Vilket tal i formeln hör till personerna?
@@ -5044,7 +5044,7 @@
 ? Vilka sidor på tärningen visar mer än 4? Vad är sannolikheten för krona?
 
 ## 5.165
-? Vad är 0,95 gånger 0,95?
+? Hur stor del av gångerna startar den på första försöket? Hur stor del av dem startar den även på det andra?
 
 ## 5.406
 ? Vilka två ordningar av träff och miss finns det?
@@ -5065,7 +5065,7 @@
 ? Vad är hälften av 0,4?
 
 ## 5.426
-? Vad är 0,2 gånger 0,1?
+? Hur stor del av dagarna regnar det? Hur stor del av de dagarna blir bussen sen?
 
 ## 5.427
 ? Vad är \(0{,}7\cdot0{,}7\cdot0{,}7\)?
@@ -5290,7 +5290,7 @@
 
 ## 5.34
 ? Vad blir ”hittar felet” och ”missar felet” tillsammans? Hur skriver du svaret i procent?
-?a Vad är 1 minus 0,94?
+?a Kontrollen hittar felet eller missar det. Vad blir de två sannolikheterna tillsammans?
 ?b Hur många procent är 0,94? Hur mycket fattas till 100?
 
 ## 5.139
@@ -5735,7 +5735,7 @@
 ?c Vad är \((-2)^2+1^2\)? Går roten jämnt ut?
 
 ## 4.189
-? Vad är \((-18)^2+24^2\)?
+? Hur långt åt vänster och hur långt uppåt pekar vektorn? Vilken sida är den i en rätvinklig triangel?
 
 ## 4.195
 ? Vad är \(15^2+(-36)^2\)? Vad säger roten ur det om bilens väg?
@@ -5756,7 +5756,7 @@
 ? Vilka två komponenter har vektorn? Vad är summan av deras kvadrater?
 
 ## 4.501
-? Vad är \((-3)^2+7^2\)?
+? Vilka två sträckor är kateter i triangeln, och vilken sida är båtens väg?
 
 ## 4.502
 ? Vad är \(4^2\) och \((-9)^2\)?
@@ -5786,7 +5786,7 @@
 ? Hur långt åt sidan har båten drivit? Hur långt är det då söderut?
 
 ## 4.793
-? Vad är \(4^2+(-7)^2\)?
+? Vektorn är hypotenusa i en rätvinklig triangel. Hur långa är kateterna?
 
 ## 4.794
 ? Vad blir \(-22-2\)? Vad blir \(13-3\)?
@@ -6575,7 +6575,7 @@
 ? Vad är de två spetsiga vinklarna tillsammans?
 
 ## 4.573
-? Vad blir fyrens höjd från \(B\)? Vad blir den från \(A\), om avståndet är 200 m längre?
+? Vad blir fyrens höjd från \(B\)? Vad blir den från \(A\), om avståndet är 90 m längre?
 
 ## 4.584
 ? Hur långt från klippan är varje båt? Vilken vinkel har triangeln vid båten?
@@ -7150,7 +7150,7 @@
 ? Vilket positivt tal upphöjt till 4 är 625? Vad ska \(x-4\) då vara?
 
 ## 3.631
-? Hur många gånger större har beloppet blivit? Vilket tal upphöjt till 4 är det?
+? Vilken förändringsfaktor har beloppet under hela tiden? Vilket tal upphöjt till 4 är det?
 
 ## 7.24
 ? Räcker en liter lika långt på en slät och en grov vägg? Hur stor yta blir två lager?
@@ -7179,7 +7179,7 @@
 ?b Hur mycket är 10 % av 7,5 liter?
 
 ## 7.116
-? Vad är 12 delat med 4? Stämmer det för de 7 enheterna också?
+? Vad är 12 delat med 4? Stämmer det för de 7 hyllorna också?
 
 ## 7.117
 ? Hur mycket kan instrument A visa fel? Hur bred är toleransen?
@@ -7245,7 +7245,7 @@
 ? Hur många procent av användningarna blev fel i varje system?
 
 ## 5.228
-? Inträffar det exakt 30 händelser varje gång? Vad händer om försöket görs om många gånger?
+? Får exakt 30 personer biverkningen varje gång? Vad händer om försöket görs om många gånger?
 
 ## 5.229
 ? Hur många cyklar kan väntas bli skadade? Vad kostar de att laga?
@@ -7288,7 +7288,7 @@
 ? Hur många procentenheter minskade risken? Hur stor del av 5 är det?
 
 ## 5.492
-? Hur många gånger större blev risken? Hur många av 100 000 drabbas nu?
+? Hur många gånger så stor blev risken? Hur många av 100 000 drabbas nu?
 
 ## 5.631
 ? Hur många tusental är 5 000 patienter?
@@ -7367,7 +7367,7 @@
 ? Hur mycket finns på kontot efter fyra år? Hur mycket av det kom från stugan?
 
 ## 3.526
-? Hur många gånger större är konto B från början? Ändras det när båda multipliceras med samma tal?
+? Hur många gånger så mycket finns det på konto B från början? Ändras det när båda multipliceras med samma tal?
 
 ## 3.674
 ? Vilken förändringsfaktor hör till 5 % ränta? Hur många gånger används den på 10 år?
@@ -7623,7 +7623,7 @@
 ? Hur mycket är 1 % av 90 000 kr? Hur mycket är 4 %?
 
 ## 3.25
-? Hur många gånger större är index 2025 än index det år då priset är känt?
+? Vilken är förändringsfaktorn från index det år då priset är känt till index 2025?
 ?b Hur mycket dyrare är biljetten än den borde vara? Hur stor del av 112,50 är det?
 
 ## 3.26
@@ -7631,17 +7631,17 @@
 ?a Hur mycket mer än 100 är 143?
 
 ## 3.73
-? Hur många gånger större har lönen blivit? Hur många gånger större har priserna blivit?
+? Vilken förändringsfaktor har lönen? Vilken har priserna?
 ?c Vad är 1,19 delat med 1,37? Hur mycket mindre än 1 är det?
 
 ## 3.75
-? Hur många gånger större är 108 000 än 40 000? Hur många gånger större är 330 än 120?
+? Vilken är förändringsfaktorn från 40 000 till 108 000? Vilken är den från 120 till 330?
 
 ## 3.109
-? Hur många gånger lägre var priserna 2010 än 2025? Hur många gånger lägre var de 2000 än 2010?
+? Hur stor del av priserna 2025 var priserna 2010? Hur stor del av priserna 2010 var priserna 2000?
 
 ## 3.460
-? Hur många gånger större är 200 än 160? Vad var priset innan det multiplicerades med det?
+? Vilken är förändringsfaktorn från 160 till 200? Vad var priset innan det multiplicerades med det?
 
 ## 3.461
 ? Hur många procent har lunchen ökat? Hur många procent har KPI ökat?
@@ -8314,7 +8314,7 @@
 ? Vad är \(1{,}08\cdot1{,}08\)? Hur många procent mer än 1 är det?
 
 ## 2.412
-? Hur mycket är kvar av 100 efter ett steg? Hur mycket är kvar efter två?
+? Hur mycket är kvar av 100 lux efter en skiva? Hur mycket är kvar efter två?
 
 ## 2.420
 ?b Vad blir förändringsfaktorn \(b\)? Hur mycket mindre än 1 är den?
@@ -8323,7 +8323,7 @@
 ? Hur mycket större än 1 är 1,035?
 
 ## 2.450
-? Hur stor del av värdet är kvar efter en tidsenhet? Hur stor del har försvunnit?
+? Hur stor del av grodorna är kvar efter ett år? Hur stor del har försvunnit?
 
 ## 2.451
 ? Vad blir 100 kr efter ökningen? Hur mycket är 30 % av det nya beloppet?
@@ -8350,7 +8350,7 @@
 ? I vilken modell står \(x\) i exponenten? I vilken är \(x\) basen?
 
 ## 2.244
-? Vad ger modellerna för \(x=1\), 2, 3 och uppåt? Hur mycket ökar var och en per steg därefter?
+? Hur många medlemmar har klubbarna för \(x=1\), 2, 3 och uppåt? Hur mycket ökar var och en per steg därefter?
 
 ## 2.257
 ?b Hur mycket dyrare är lampa B att köpa? Hur mycket mindre kostar den per timme?

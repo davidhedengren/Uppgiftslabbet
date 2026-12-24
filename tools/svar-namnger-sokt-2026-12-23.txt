@@ -1,9 +1,5 @@
 # ma1
 0.797 | \(y=21\)
-2.362 | \(y\)-värdet multipliceras med 4.
-2.363 | \(y\)-värdet multipliceras med 8.
-2.364 | \(y\)-värdet multipliceras med 2.
-2.365 | \(y\)-värdet multipliceras med 2,25.
 2.508 | \(x=3\)
 4.93b | \(C=(−2,\ −6)\)
 0.830 | \(y=31{,}5\)
@@ -82,7 +78,6 @@
 3.848 | \(x=16\)
 3.857 | Lutningen är 0.
 3.867 | \(x=10\)
-3.868 | \(x=10\)
 3.879 | \(x=3\)
 3.883 | \(x=15\)
 3.893 | \(x=2\)

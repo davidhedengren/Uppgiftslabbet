@@ -1629,7 +1629,7 @@ test('funktionsbegreppet (2.01–2.95, 8.02, 8.05): steglistor med egna rubriker
     }
   }
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
-  assert.match(bank.find(q => q.id === '2.94').spelDelar[1].t, /Du kan använda att \\\(f\(x\)=-2x\+9\\\)/);
+  assert.match(bank.find(q => q.id === '2.94').spelDelar[1].t, /\\\(f\(x\)=-2x\+9\\\)/);
 });
 
 test('funktionsbegreppet (2.226–2.519): steglistor med egna rubriker och egna ledtrådar', () => {
@@ -1650,7 +1650,7 @@ test('funktionsbegreppet (2.226–2.519): steglistor med egna rubriker och egna 
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
   assert.match(bank.find(q => q.id === '2.272').t, /Har Mira rätt\?/);
   assert.match(bank.find(q => q.id === '2.281').t, /Har Linnea rätt\?/);
-  assert.match(bank.find(q => q.id === '2.274').spelDelar[1].t, /Du kan använda att \\\(f\(x\)=3x\+1\\\)/);
+  assert.match(bank.find(q => q.id === '2.274').spelDelar[1].t, /\\\(f\(x\)=3x\+1\\\)/);
 });
 
 test('representationer (2.02–2.650, 6.10–6.82): steglistor med egna rubriker och egna ledtrådar', () => {
@@ -1669,7 +1669,7 @@ test('representationer (2.02–2.650, 6.10–6.82): steglistor med egna rubriker
     }
   }
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
-  assert.match(bank.find(q => q.id === '2.446').spelDelar[1].t, /Du kan använda att \\\(s\(t\)=40\+70t\\\)/);
+  assert.match(bank.find(q => q.id === '2.446').spelDelar[1].t, /\\\(s\(t\)=40\+70t\\\)/);
 });
 
 test('representationer (2.660–2.752): rubriker och ledtrådar för just uppgiften', () => {
@@ -2066,7 +2066,7 @@ test('potensfunktioner (2.407–2.611): rubriker för varje uppgift, svarsrad, e
     const k = text(q.ledtrad); lt.set(k, (lt.get(k) || []).concat(id));
   }
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
-  assert.match(bank.find(x => x.id === '2.413').t, /För ett visst \\\(x\\\)-värde är \\\(y=20\\\)/);
+  assert.match(bank.find(x => x.id === '2.413').t, /Vid en viss fart är luftmotståndet 20 N/);
 });
 
 test('jamfora_modeller (2.11–2.349): rubriker, svarsrad, egna ledtrådar i delkorten och \\gt i formlerna', () => {

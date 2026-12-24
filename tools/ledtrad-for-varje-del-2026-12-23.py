@@ -58,7 +58,7 @@ LED = {
         '3.44': {'b': 'Vilken fart har det snabbare tåget? Hur länge kör det?'},
         '3.48': {
             'a': 'Tiden är inte given. Vilket samband innehåller fart, sträcka och acceleration?',
-            'b': 'Vilken medelfart har bilen under accelerationen? Hur lång tid tar då 55 m?',
+            'b': 'Vilken medelfart har motorcykeln under accelerationen? Hur lång tid tar då 55 m?',
         },
         '3.50': {
             'a': 'Hjälper strömmen kanotisten eller bromsar den?',

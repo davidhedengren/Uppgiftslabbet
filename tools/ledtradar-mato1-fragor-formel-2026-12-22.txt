@@ -23,7 +23,7 @@
 ? Vilket tecken har derivatan för \(x=-4\), \(x=0\) och \(x=2\)? Fick du med minustecknet?
 
 ## 2.381
-? Kan du faktorisera derivatan med konjugatregeln? Vilket tecken har den i varje intervall?
+? För vilka \(x\) är derivatan noll? Vilket tecken har den i varje intervall?
 
 ## 2.524
 ? Vad vet du om lutningen hos parallella tangenter? Vilka derivator behöver du jämföra?
@@ -212,7 +212,7 @@
 ? Vilket tecken har \(x^3\) till vänster och till höger om 0?
 
 ## 2.666
-? Hur ändras derivatans tecken i en maximipunkt? I vilket nollställe händer det?
+? Hur ändras derivatans tecken i en minimipunkt? I vilket nollställe händer det?
 
 ## 2.667
 ? Hur ändras derivatans tecken i en minimipunkt? I vilket nollställe händer det?
@@ -398,7 +398,7 @@
 ? Kan du faktorisera derivatan eller använda pq-formeln? I vilket nollställe går den från plus till minus?
 
 ## 3.1018
-? Kan du faktorisera derivatan eller använda pq-formeln? I vilket nollställe går den från plus till minus?
+? Kan du faktorisera derivatan eller använda pq-formeln? I vilket nollställe går den från minus till plus?
 
 ## 3.972
 ? Kan du faktorisera derivatan med konjugatregeln? I vilket nollställe går den från plus till minus?
@@ -969,8 +969,7 @@
 ? Vad är derivatan? Vilket värde har den när \(x=0\)?
 
 ## 3.858
-? Vad är derivatan? Vilket värde har den när \(x=2\)?
-
+? Vad är lika för två parallella linjer? Hur får du fram tangentens lutning när \(x=2\)?
 ## 3.871
 ? Vad är \(f'(2)\) och \(f(2)\)? Hur får du \(m\) av dem?
 
@@ -987,8 +986,7 @@
 ? Vad är derivatan? Vilket värde har den när \(x=-1\)?
 
 ## 2.756
-? Vad är derivatan? Vilket värde har den när \(x=5\)?
-
+? Vilken punkt har grafen och tangenten gemensamt? Vilket \(y\)-värde har den?
 ## 2.764
 ? Vilken ekvation har tangenten? Vad är \(y\) på \(x\)-axeln?
 
@@ -2530,7 +2528,7 @@
 ? Hur hög är rektangeln när bredden är \(x\)?
 
 ## 3.169
-? Hur skriver du hörnets \(y\)-koordinat med hjälp av \(x\)? Vad blir arean?
+? Hur skriver du hörnets \(y\)-koordinat med hjälp av \(x\)? Hur stor area har triangeln?
 
 ## 3.177
 ? Hur lång är den andra sidan om den ena är \(x\)? När är omkretsens derivata noll?
@@ -2614,7 +2612,7 @@
 ? Hur lång är den andra sidan om den ena är \(x\)? Hur många stängselsträckor har varje längd?
 
 ## 3.398
-? Hur lång är den andra sidan? För vilket \(x\) är areans derivata noll?
+? Hur skriver du arean med hjälp av \(x\)? För vilket \(x\) är areans derivata noll?
 
 ## 3.401
 ? Hur bred och hur hög är rektangeln om det övre högra hörnet har \(x\)-koordinaten \(x\)?
@@ -2827,7 +2825,7 @@
 ? När är derivatan av höjden noll? Hur högt är bollen då?
 
 ## 3.372
-? För vilket \(x\) är derivatan noll? Är det gödselmängden eller skörden som söks?
+? För vilket \(x\) är derivatan noll? Är det antalet säckar eller skörden som söks?
 
 ## 3.373
 ? För vilket \(x\) är derivatan noll? Vad är \(K\) då?
@@ -2854,7 +2852,7 @@
 ? När är derivatan noll? Hur mycket vatten finns det då och i ändpunkterna?
 
 ## 3.384
-? Vad är kostnaden där derivatan är noll? Vad är den i ändpunkterna?
+? Vad är priset där derivatan är noll? Vad är det i ändpunkterna?
 
 ## 3.399
 ? Vad blir priset och antalet besökare efter \(x\) höjningar? Hur får du intäkten av dem?
@@ -2974,7 +2972,7 @@
 ? Vad är funktionens värde i den lokala toppen? Är det större än i ändpunkterna?
 
 ## 3.1525
-? Hur får du kostnaden per enhet av \(K(x)\)? Hur skriver du \(\frac{800}x\) som en potens?
+? Hur får du kostnaden per mugg av \(K(x)\)? Hur skriver du \(\frac{800}x\) som en potens?
 
 ## 2.374
 ? Var är grafens tangent horisontell? Stiger eller sjunker grafen mellan de punkterna?
@@ -3186,7 +3184,7 @@
 ? Hur får du accelerationen av hastigheten? När är den noll?
 
 ## 3.578
-? Vilka av derivatans nollställen ligger i intervallet? Hur hög är bågen där och i ändpunkterna?
+? Vilka av derivatans nollställen ligger i intervallet? Hur högt är taket där och i ändpunkterna?
 
 ## 3.650
 ? Vad är derivatan av temperaturen? Vad blir den när \(t=4\)?
@@ -5096,7 +5094,7 @@
 ? Hur stora är areorna ovanför och under axeln? Hur mycket ändras då \(f\) från \(x=0\) till \(x=4\)?
 
 ## 3.323
-? För vilka \(x\) är \(x^2=x+2\)? Vilken graf ligger överst däremellan?
+? Vid vilka \(x\)-värden börjar och slutar den högra delen? Vilken graf ligger överst där?
 
 ## 3.324
 ? Vad blir integralen om \(k\) får stå kvar? Vad ska den vara lika med?
@@ -5793,7 +5791,7 @@
 ? Vilken funktion har derivatan \(12+0{,}5t^2\)? Vilken enhet får resultatet?
 
 ## 3.541
-? Vilka hastigheter har roboten där grafen byter riktning? Vilka figurer bildar området under den?
+? Vilka hastigheter har bilen där grafen byter riktning? Vilka figurer bildar området under den?
 
 ## 3.542
 ? Vad betyder arean under flödesgrafen? Vilka figurer kan du dela in den i?
@@ -6205,7 +6203,7 @@
 ? Vad blir derivatorna av \(A(t)\) och \(B(t)\)? När är de lika stora?
 
 ## 2.1407
-? Vad blir \(k\) när mängden fördubblas på 6 timmar? Vilken ekvation gäller när den har tredubblats?
+? Vad blir \(k\) när ytan fördubblas på 6 timmar? Vilken ekvation gäller när den har tredubblats?
 
 ## 4.05
 ? Vad är \(a\), \(k\) och \(n\) i summan? Vilken formel ger då summan?
@@ -6617,13 +6615,13 @@
 ? Vilka hörnpunkter visar figuren? Vad blir \(3x+5y\) i var och en av dem?
 
 ## 4.69
-? Vilket villkor ger proteinet, och vilket ger mineralen? Vad kostar blandningen i varje hörnpunkt?
+? Vilket villkor ger proteinet, och vilket ger fibrerna? Vad kostar blandningen i varje hörnpunkt?
 
 ## 4.74
 ? Vad blir \(3x+6y\) i varje hörnpunkt? Vad betyder det om två hörn får samma värde?
 
 ## 4.79
-? Hur mycket av varje resurs går åt när \(x=5\) och \(y=8\)? Hur mycket finns det?
+? Hur mycket mjöl och hur många ägg går åt när \(x=5\) och \(y=8\)? Hur mycket finns det?
 
 ## 4.142
 ? Vilka koordinater har de markerade hörnpunkterna? Vad blir \(4x+3y\) i var och en?
@@ -7976,7 +7974,7 @@
 ? Vad blir vänsterledet när du prövar \(x=1\)? Vilken faktor får du då?
 
 ## 1.1206
-? Vilket uttryck finns på två ställen? Vad blir ekvationen om du ersätter det med \(t\)?
+? Vilket uttryck finns på två ställen? Vad blir ekvationen om du ersätter det med \(u\)?
 
 ## 1.06
 ? Vad kan du bryta ut ur båda termerna? Hur faktoriserar du sedan parentesen?
@@ -8075,7 +8073,7 @@
 ? Vilket \(x\) gör var och en av de tre faktorerna till noll?
 
 ## 1.1313
-? Vad blir \(-1\) gånger \(-5\)?
+? Vilka två tal ger den konstanta termen när parenteserna multipliceras?
 
 ## 1.1314
 ? Vad blir varje parentes när \(x=0\)?
@@ -8462,7 +8460,7 @@
 ? Var på banan är båten som närmast stationen? Hur långt har den då åkt?
 
 ## 4.491
-? Hur skriver du tornets höjd från \(A\) och från \(B\), om avståndet från \(B\) till tornet är \(x\)?
+? Hur skriver du bergets höjd från \(A\) och från \(B\), om det horisontella avståndet från \(B\) till toppen är \(x\)?
 
 ## 4.700
 ? Vilken katet ska stå i täljaren, och vilken ska stå i nämnaren, när du räknar ut tangens?

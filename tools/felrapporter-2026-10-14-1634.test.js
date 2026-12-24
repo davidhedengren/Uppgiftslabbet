@@ -4,7 +4,7 @@ const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
 const ctx={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../uppgifter.js'),'utf8'),ctx);
 const bank=ctx.window.BANK,by=id=>bank.find(t=>t.id===id);
 test('Fristående accelerationskort anger en rörelse och ett eget slutvärde',()=>{
- for(const d of by('3.192').spelDelar){assert.match(d.t,/Ett föremål/);assert.doesNotMatch(d.t,/Rörelserna|varje fall/);}
+ for(const d of by('3.192').spelDelar){assert.match(d.t,/<p>(En|Ett) \p{L}+ /u);assert.doesNotMatch(d.t,/Rörelserna|varje fall/);}
  for(const [i,d] of by('3.197').spelDelar.entries()){
   assert.doesNotMatch(d.t,/vart och ett|slutvärdena/);
   assert.match(d.t,/27,0 m\/s/);assert.match(d.t,/5,0 s/);assert.match(d.t,/Bestäm medelaccelerationen/);

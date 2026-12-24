@@ -119,13 +119,13 @@ $ \lg\frac{d_B}{10}=\frac{1,14-0,91}{5}=0,046
 $ d_B=10\cdot10^{0,046}\approx11,1~pc
 = A ligger 20,8 pc bort och B 11,1 pc bort.
 ## 5.36
-? Hur många gånger större luminositet har A? Vilken storhet skiljer stjärnorna åt?
+? Hur många gånger så stor luminositet har A? Vilken storhet skiljer stjärnorna åt?
 # Skillnaden i magnitud: \(\Delta M=2,5\lg\dfrac{L_A}{L_B}\)
 $ \lg\frac{L_A}{L_B}=\frac{3,0-2,0}{2,5}=0,40
 $ \frac{L_A}{L_B}=10^{0,40}\approx2,51
 # Samma radie ger \(\dfrac{L_A}{L_B}=\left(\dfrac{T_A}{T_B}\right)^4\)
 $ \frac{T_A}{T_B}=2,51^{0,25}\approx1,26
-= Stjärna A har 1,26 gånger högre yttemperatur än B.
+= A:s yttemperatur är 1,26 gånger så hög som B:s.
 ## 5.37
 ? Hur beror luminositeten på radien och på temperaturen?
 ?a Hur beror luminositeten på radien och på temperaturen?

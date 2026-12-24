@@ -322,7 +322,7 @@ def u_byar():
             [step('Lager för lager', 'E ligger två cykelvägar från S och F tre. E tas därför ut före F.'),
              step('M läggs in av E', 'När F tas ut finns M redan i kön och läggs inte in igen.')],
             'Hur många cykelvägar från S ligger E och F?', niva='C', tn=3,
-            papper='Vägen S → A → C → F → M undersöks också. Varför blir den inte BFS:s väg? Motivera.'),
+            papper='Vägen S → A → C → F → M undersöks också. Varför blir den inte BFS:s väg?'),
     ], 'BFS tar ut byarna lager för lager. Den första vägen som når M har därför färst cykelvägar.',
         ['procedur', 'resonemang'], omr='bfs')
 
@@ -362,7 +362,7 @@ def u_grotta():
                    step('Redan besökta', 'Roboten har varit i D och kom till E från C.')],
                   'Vilka rum har roboten varit i innan den når E?', tn=2),
         tal('Hur många gångar har vägen som DFS hittar?', 5,
-            [step('Vägen', 'B och F ingår inte, eftersom roboten vände där. Vägen är S → A → D → C → E → M.'),
+            [step('Stryk återvändsgränderna B och F', 'B och F ingår inte, eftersom roboten vände där. Vägen är S → A → D → C → E → M.'),
              step('Räkna gångarna', '6 rum ger 5 gångar.')],
             'Rummen där roboten vände ingår inte i vägen. Vilka rum blir kvar?', tn=2),
     ], 'Slingan A, D, C och S gör att samma rum kan nås från flera håll. Roboten hoppar över rum den redan har besökt.',
@@ -471,7 +471,7 @@ def u_park():
                       'obesökta grannar. Roboten går tillbaka till F och sedan till M.')],
                 'Vid F kommer E före M i bokstavsordning. Vad händer då?'),
         tal('Hur många stigar har vägen som DFS hittar?', 5,
-            [step('Vägen', 'D och E var en återvändsgränd och ingår inte. Vägen är S → A → B → C → F → M.'),
+            [step('Stryk återvändsgränden D och E', 'D och E var en återvändsgränd och ingår inte. Vägen är S → A → B → C → F → M.'),
              step('Räkna stigarna', '6 platser ger 5 stigar.')],
             'Platserna roboten gick tillbaka från ingår inte i vägen.', tn=1),
         tal('Hur många stigar har den kortaste vägen från S till M?', 4,
@@ -698,7 +698,7 @@ def u_stad():
              step('Sjön', 'Vägen B–M är 13 km fast fågelvägen från B bara är 8 km. Det ser girig bäst först inte i '
                   'förväg.')],
             'Vad tar girig bäst först hänsyn till, och vad struntar den i?', niva='C', tn=3,
-            papper='Varför hittar girig bäst först inte den kortaste vägen här? Motivera.'),
+            papper='Varför hittar girig bäst först inte den kortaste vägen här?'),
     ], 'Girig bäst först tittar bara på h(n). A* lägger också till g(n), vägen hittills.',
         ['procedur', 'resonemang'], omr='astar_sokning')
 
@@ -790,7 +790,7 @@ def u_ambulans():
             'Jämför f(n) för platserna i kön med f(M) = 66.', niva='C', tn=3),
         tal('Hur många platser tas ut ur kön, om man räknar med S och sjukhuset?', 6,
             [step('Uttagen i ordning', 'S (f(n) = 51), B (57), C (60), A (62), E (64) och M (66).'),
-             step('Räkna', '6 platser.')],
+             step('Platserna som tas ut till och med sjukhuset', '6 platser.')],
             'Skriv upp alla platser i kön med sina f(n) och ta ut dem från lägst till högst tills sjukhuset tas ut.',
             niva='C', tn=3),
     ], 'A* tar ut platserna i ordning efter f(n) och stoppar först när sjukhuset tas ut.', ['procedur', 'begrepp'],
@@ -889,7 +889,7 @@ def u_skog():
         tal('Hur många gånger hittar A* en kortare väg till en plats som redan ligger i kön?', 2,
             [step('F', 'F läggs in via E med g(F) = 17 + 9 = 26. När C tas ut blir g(F) = 10 + 9 = 19.'),
              step('D', 'D läggs in via B med g(D) = 9 + 13 = 22. När A tas ut blir g(D) = 11 + 8 = 19.'),
-             step('Räkna', '2 gånger.')],
+             step('Gångerna en kortare väg hittas', '2 gånger.')],
             'Kontrollera för varje uttag om en granne i kön får ett lägre g(n) än förut.', niva='C', tn=3),
     ], 'Flera platser kan nås från två håll. Spara alltid det lägsta g(n) och ta ut platsen med lägst f(n).',
         ['procedur', 'begrepp'], omr='astar_sokning')
@@ -953,9 +953,9 @@ def u_tva_appar():
             alt('Vägen via B är längre', False, 'Vägen via B är 9 + 8 + 9 = 26 km, kortare än 30 km.')],
             [step('h₂(B) överskattar', 'h₂(B) = 22, fast det bara är 17 km kvar från B.'),
              step('B kommer för sent', 'Med h₂(n) får B f(B) = 31. M tas ut med f(M) = 30 innan B, och då stoppar A*.'),
-             step('Slutsats', 'En heuristik som överskattar kan få A* att missa den kortaste vägen.')],
+             step('En heuristik som överskattar kan ge fel väg', 'En heuristik som överskattar kan få A* att missa den kortaste vägen.')],
             'Vad händer med f(B) när h(B) är större än vägen som faktiskt är kvar?', niva='A', tn=4,
-            papper='Appen 1 hittar en kortare väg via B. Varför missar appen 2 den? Motivera.'),
+            papper='Appen 1 hittar en kortare väg via B. Varför missar appen 2 den?'),
     ], 'A* hittar den kortaste vägen bara om h(n) aldrig är större än vägen som faktiskt är kvar.',
         ['begrepp', 'resonemang'], omr='astar_varden')
 
@@ -1042,7 +1042,7 @@ def u_perfekt():
              step('D tas ut', 'M får f(M) = 27 + 0 = 27.'),
              step('A, E och C före M', 'f(A) = 9 + 15 = 24, f(E) = 25 och f(C) = 11 + 15 = 26 är lägre än 27. Alla tre '
                   'tas ut innan M.'),
-             step('Räkna', 'S, B, D, A, E, C och M är 7 platser.')],
+             step('Platserna som tas ut till och med M', 'S, B, D, A, E, C och M är 7 platser.')],
             'Fågelvägen är mindre än den verkliga vägen kvar. Fler platser får då f(n) under 27.', niva='C', tn=3),
         val('Varför används inte den perfekta heuristiken i en riktig navigator?', [
             alt('För att räkna ut den måste man redan känna till den kortaste vägen från varje plats', True,
@@ -1057,7 +1057,7 @@ def u_perfekt():
              step('En bra heuristik', 'En bra heuristik ligger nära den verkliga vägen kvar, överskattar aldrig och går '
                   'snabbt att räkna ut, som fågelvägen.')],
             'Vad måste man veta för att kunna räkna ut h(n) med den perfekta heuristiken?', niva='A', tn=4,
-            papper='Varför används inte den perfekta heuristiken i en riktig navigator? Motivera.'),
+            papper='Varför används inte den perfekta heuristiken i en riktig navigator?'),
     ], 'Ju närmare den verkliga vägen kvar h(n) ligger, utan att överskatta, desto färre platser behöver A* ta ut.',
         ['procedur', 'begrepp', 'resonemang'], omr='astar_varden')
 
@@ -1202,7 +1202,7 @@ def u_bfs_lika():
             'Ändrar längderna vilken väg BFS hittar?', tn=2, enhet='km'),
         tal('Hur lång är den kortaste vägen från S till M på karta 2?', 8,
             [step('Via B och C', 'S → B → C → M är 2 + 3 + 3 = 8 km.'),
-             step('Jämför', 'Vägen via A är 15 km. Vägen via B och C har fler vägsträckor men är kortare.')],
+             step('Fler vägsträckor men kortare väg', 'Vägen via A är 15 km. Vägen via B och C har fler vägsträckor men är kortare.')],
             'Räkna längden på båda vägarna från S till M.', niva='C', tn=3, enhet='km'),
         val('När hittar BFS säkert den kortaste vägen?', [
             alt('När alla vägar är lika långa', True,
@@ -1213,7 +1213,7 @@ def u_bfs_lika():
             alt('Aldrig', False, 'På karta 1 hittar BFS den kortaste vägen.')],
             [step('Karta 1', 'Alla vägar är 4 km. Färst vägsträckor betyder då kortast väg.'),
              step('Karta 2', 'Vägarna är olika långa. Vägen med färst vägsträckor är 15 km, men den kortaste är 8 km.'),
-             step('Slutsats', 'BFS hittar säkert den kortaste vägen bara när alla vägsträckor kostar lika mycket.')],
+             step('BFS räknar vägsträckor, inte kilometer', 'BFS hittar säkert den kortaste vägen bara när alla vägsträckor kostar lika mycket.')],
             'Jämför karta 1 och karta 2. Vad skiljer dem åt?', niva='A', tn=4,
             papper='När hittar BFS säkert den kortaste vägen? Motivera med hjälp av kartorna.'),
     ], 'BFS räknar hur många vägsträckor en väg har, inte hur långa de är.', ['procedur', 'resonemang'],
@@ -1262,7 +1262,7 @@ def u_dfs_ordning():
             alt('Båda körningarna hittar den kortaste vägen', False,
                 'Med bokstavsordning blir vägen 36 km, längre än 26 km.')],
             [step('Två ordningar, två vägar', 'Bokstavsordning gav 36 km och omvänd ordning 26 km.'),
-             step('Slutsats', 'DFS följer den första grannen så långt det går. Om den vägen blir kort är tur, så DFS '
+             step('DFS ger ingen garanti för den kortaste vägen', 'DFS följer den första grannen så långt det går. Om den vägen blir kort är tur, så DFS '
                   'ger ingen garanti för den kortaste vägen.')],
             'Bryr sig DFS om längderna när den väljer granne? Vad avgör då vilken väg den hittar?', niva='A', tn=4,
             papper='Vad visar de två körningarna om DFS? Motivera.'),
@@ -1383,7 +1383,7 @@ def u_routrar():
             'Följ vägen S → A → B → M och lägg ihop de tre talen.', tn=1, enhet='ms'),
         tal('Hur stor är den minsta fördröjningen från S till M?', 15,
             [step('Via C och D', 'S → A → C → D → M ger 4 + 3 + 2 + 6 = 15 ms.'),
-             step('Jämför', 'S → A → B → M ger 16 ms och S → C → D → M ger 10 + 2 + 6 = 18 ms. 15 ms är minst.')],
+             step('Den snabbaste vägen genom nätet', 'S → A → B → M ger 16 ms och S → C → D → M ger 10 + 2 + 6 = 18 ms. 15 ms är minst.')],
             'En väg med fler routrar kan ändå gå fortare. Pröva vägen som går ned via C.', tn=2, enhet='ms'),
         tal('Hur många routrar passerar meddelandet på den snabbaste vägen, utan S och M?', 3,
             [step('Routrarna på vägen', 'S → A → C → D → M passerar A, C och D, alltså 3 routrar.')],
@@ -1407,7 +1407,7 @@ def u_broar():
             'Hitta en väg till M med bara två broar och lägg ihop avgifterna.', tn=1, enhet='kr'),
         vag_kost('Vilken väg är billigast, och vad kostar den?', ['S', 'B', 'C', 'D', 'M'], 45, 'kr', 'Avgift',
                  [step('Över de små öarna', 'S → B → C → D → M kostar 10 + 10 + 10 + 15 = 45 kr.'),
-                  step('Jämför', 'S → A → M kostar 55 kr och S → B → C → M kostar 70 kr. 45 kr är billigast.')],
+                  step('Den billigaste vägen över broarna', 'S → A → M kostar 55 kr och S → B → C → M kostar 70 kr. 45 kr är billigast.')],
                  'Många billiga broar kan kosta mindre än få dyra. Pröva vägen längs de små öarna.'),
         val('Är den billigaste vägen också vägen med färst broar?', [
             alt('Nej, den billigaste vägen går över fyra broar', True,
@@ -1418,7 +1418,7 @@ def u_broar():
             alt('Nej, den billigaste vägen har tre broar', False, 'S → B → C → D → M har fyra broar.')],
             [step('Jämför vägarna', 'Färst broar: S → A → M, 2 broar och 55 kr. Billigast: S → B → C → D → M, 4 '
                   'broar och 45 kr.'),
-             step('Slutsats', 'När broarna kostar olika mycket behöver vägen med färst broar inte vara billigast.')],
+             step('Färst broar är inte alltid billigast', 'När broarna kostar olika mycket behöver vägen med färst broar inte vara billigast.')],
             'Jämför antalet broar och avgiften för de två vägarna du har hittat.', tn=2,
             papper='Är den billigaste vägen också vägen med färst broar? Motivera.'),
     ], 'Räkna avgiften för hela vägen, inte antalet broar.', ['procedur', 'resonemang'], omr='viktade_vagar')
@@ -1440,7 +1440,7 @@ def u_skidspar():
                  'min', 'Tid',
                  [step('Bygg vidare från C', 'Från C tar C → M 15 min, men C → D → M bara 3 + 6 = 9 min.'),
                   step('Hela vägen', 'S → A → C → D → M tar 12 + 9 = 21 min.'),
-                  step('Jämför', 'S → B → D → M tar 5 + 12 + 6 = 23 min och S → A → C → M tar 27 min.')],
+                  step('De andra vägarna tar längre tid', 'S → B → D → M tar 5 + 12 + 6 = 23 min och S → A → C → M tar 27 min.')],
                  'Använd den snabbaste vägen till C. Är det snabbare att åka C → M direkt eller via D?'),
     ], 'Den snabbaste vägen till en stuga kan användas som en del av den snabbaste vägen längre fram.', ['procedur'],
         omr='viktade_vagar')
@@ -1508,7 +1508,7 @@ def u_flyg_pris():
             'Resan har tre flygningar. Lägg ihop deras priser.', tn=1, enhet='kr'),
         tal('Vad kostar den billigaste resan från S till M?', 1700,
             [step('Via A och B', 'S → A → B → M kostar 900 + 300 + 500 = 1 700 kr.'),
-             step('Jämför', 'S → A → M kostar 2 000 kr, S → C → A → B → M 1 900 kr och S → C → D → M 2 100 kr.')],
+             step('Den billigaste av de tre biljetterna', 'S → A → M kostar 2 000 kr, S → C → A → B → M 1 900 kr och S → C → D → M 2 100 kr.')],
             'Det kan löna sig att byta flyg en gång extra. Jämför resorna som går via A.', tn=2,
             enhet='kr'),
         tal('Hur många byten har den billigaste resan?', 2,
@@ -1557,11 +1557,11 @@ def u_orientering():
         vag_kost('Vilken väg från S till M är snabbast, och hur lång tid tar den?', ['S', 'B', 'C', 'D', 'M'], 16,
                  'min', 'Tid',
                  [step('Längs södra delen', 'S → B → C → D → M tar 4 + 5 + 3 + 4 = 16 min.'),
-                  step('Jämför', 'S → B → C → M tar 20 min och S → A → M tar 23 min.')],
+                  step('De andra vägarna tar längre tid', 'S → B → C → M tar 20 min och S → A → M tar 23 min.')],
                  'Stigarna i kartans nedre del är korta. Hur lång tid tar det att springa hela vägen där?'),
         tal('En ny stig mellan S och D tar 10 minuter. Hur lång tid tar den snabbaste vägen från S till M nu?', 14,
             [step('Den nya vägen', 'S → D → M tar 10 + 4 = 14 min.'),
-             step('Jämför', 'Den gamla snabbaste vägen tog 16 min. 14 min är snabbare.')],
+             step('Den nya stigen slår den gamla vägen', 'Den gamla snabbaste vägen tog 16 min. 14 min är snabbare.')],
             'Räkna tiden för en väg som använder den nya stigen och jämför med den snabbaste vägen förut.',
             niva='C', tn=3, enhet='min'),
     ], 'En ny väg kan ge en snabbare väg till målet.', ['procedur'], omr='viktade_vagar')
@@ -1589,7 +1589,7 @@ def u_sjukhusrobot():
         vag_kost('Vilken väg från S till M går allra fortast, och hur lång tid tar den?', ['S', 'B', 'D', 'M'], 17,
                  'min', 'Tid',
                  [step('Vägen via D', 'S → B → D → M tar 7 + 4 + 6 = 17 min.'),
-                  step('Jämför', 'Vägarna via C tar 18 och 19 min, och S → A → B → D → M tar 19 min.')],
+                  step('Vägen via D slår de andra', 'Vägarna via C tar 18 och 19 min, och S → A → B → D → M tar 19 min.')],
                  'Alla vägar till M går in via C eller via D. Pröva också vägen via D.'),
     ], 'Jämför den sammanlagda tiden för alla vägar, även de som inte nämns i frågan.', ['procedur'],
         omr='viktade_vagar')
