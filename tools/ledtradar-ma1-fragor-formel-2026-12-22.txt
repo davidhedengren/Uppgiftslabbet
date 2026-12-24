@@ -4194,7 +4194,7 @@
 ## 3.189
 ? Vilka förändringsfaktorer hör till 12 % höjning och 8 % sänkning? Vad blir produkten?
 ?a Vad blir priset gånger efter vintern? Vad blir det gånger efter våren?
-?c Vad är 1,45 gånger \(1{,}0304\)?
+?c Vilket pris ska ändras med den totala faktorn? Blir det nya priset högre eller lägre?
 
 ## 3.191
 ? Hur stor del av värdet är kvar efter tre år? Hur räknar du tillbaka till början?
@@ -4367,7 +4367,7 @@
 ? Hur många \(a\) är det om du skriver \(a^2\cdot a^2\cdot a^2\)?
 
 ## 0.237
-? Vad är 3,5 delat med 1 000?
+? Vilket tal står \(10^{-3}\) för? Blir svaret större eller mindre än 3,5?
 
 ## 0.649
 ? Hur stort är \(3{,}4\cdot10^5\)? Var ligger talet på tallinjen när det har ett minustecken?
@@ -4380,15 +4380,15 @@
 
 ## 0.1384
 ? Vilka av exponenterna är negativa? Blir de talen större eller mindre än 1?
-?a Vad är 3 gånger 10 000?
-?b Vad är 5,2 gånger 1 000?
-?c Vad är 7 delat med 100?
-?d Vad är 4,05 delat med 1 000?
+?a Vilket tal är \(10^4\)?
+?b Hur många steg flyttas decimaltecknet när exponenten är 3?
+?c Vad betyder minustecknet i exponenten? Blir svaret större eller mindre än 7?
+?d Åt vilket håll flyttas decimaltecknet när exponenten är negativ? Hur många steg?
 
 ## 0.1385
 ? Hur stort är \(10^5\)? Hur litet är \(10^{-4}\)?
-?a Vad är 6,1 gånger 100 000?
-?b Vad är 8 delat med 10 000?
+?a Hur många steg flyttas decimaltecknet när exponenten är 5?
+?b Vilket bråk är \(10^{-4}\)? Blir svaret större eller mindre än 8?
 
 ## 0.249
 ? Hur många megahertz är en gigahertz?
@@ -4935,7 +4935,7 @@
 ? Vad blir \(3y\) när du har flyttat de andra termerna? Vad ska varje term delas med?
 
 ## 1.1823
-?a Vad är 10 gånger 25?
+?a Vilken bokstav i formeln står för 25 m?
 
 ## 1.1825
 ? Vad blir de två produkterna? Vilket tal i formeln hör till personerna?
@@ -5044,7 +5044,7 @@
 ? Vilka sidor på tärningen visar mer än 4? Vad är sannolikheten för krona?
 
 ## 5.165
-? Vad är 0,95 gånger 0,95?
+? Hur stor del av gångerna startar den på första försöket? Hur stor del av dem startar den även på det andra?
 
 ## 5.406
 ? Vilka två ordningar av träff och miss finns det?
@@ -5065,7 +5065,7 @@
 ? Vad är hälften av 0,4?
 
 ## 5.426
-? Vad är 0,2 gånger 0,1?
+? Hur stor del av dagarna regnar det? Hur stor del av de dagarna blir bussen sen?
 
 ## 5.427
 ? Vad är \(0{,}7\cdot0{,}7\cdot0{,}7\)?
@@ -5290,7 +5290,7 @@
 
 ## 5.34
 ? Vad blir ”hittar felet” och ”missar felet” tillsammans? Hur skriver du svaret i procent?
-?a Vad är 1 minus 0,94?
+?a Kontrollen hittar felet eller missar det. Vad blir de två sannolikheterna tillsammans?
 ?b Hur många procent är 0,94? Hur mycket fattas till 100?
 
 ## 5.139
@@ -5735,7 +5735,7 @@
 ?c Vad är \((-2)^2+1^2\)? Går roten jämnt ut?
 
 ## 4.189
-? Vad är \((-18)^2+24^2\)?
+? Hur långt åt vänster och hur långt uppåt pekar vektorn? Vilken sida är den i en rätvinklig triangel?
 
 ## 4.195
 ? Vad är \(15^2+(-36)^2\)? Vad säger roten ur det om bilens väg?
@@ -5756,7 +5756,7 @@
 ? Vilka två komponenter har vektorn? Vad är summan av deras kvadrater?
 
 ## 4.501
-? Vad är \((-3)^2+7^2\)?
+? Vilka två sträckor är kateter i triangeln, och vilken sida är båtens väg?
 
 ## 4.502
 ? Vad är \(4^2\) och \((-9)^2\)?
@@ -5786,7 +5786,7 @@
 ? Hur långt åt sidan har båten drivit? Hur långt är det då söderut?
 
 ## 4.793
-? Vad är \(4^2+(-7)^2\)?
+? Vektorn är hypotenusa i en rätvinklig triangel. Hur långa är kateterna?
 
 ## 4.794
 ? Vad blir \(-22-2\)? Vad blir \(13-3\)?

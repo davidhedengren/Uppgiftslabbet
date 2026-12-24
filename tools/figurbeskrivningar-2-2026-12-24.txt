@@ -41,7 +41,7 @@ mato1 2.13 fba7775267 | Koordinatsystem med x från −2 till 3 och y från 0 ti
 mato1 2.27 495069587a | Koordinatsystem med x från −2 till 4 och y från −3 till 1. Grafen är en kurva genom (0; 1), (1; −2), (2; −3), (3; −2) och (4; 1).
 mato1 2.31 16f7ee0742 | Koordinatsystem med x från −3 till 3 och y från −3 till 3. Grafen är en kurva genom (−2; −2), (−1; 2), (0; 0), (1; −2) och (2; 2).
 mato1 2.35 acd2c79b55 | Koordinatsystem med x från −2 till 2 och y från 0 till 4. Grafen är en kurva genom (−1; 1), (0; 0) och (1; 3).
-mato1 2.39 af37bb57eb | Koordinatsystem med x från −1 till 4 och y från −1 till 8. Grafen är en kurva genom (0; 2) och (2; 6). Tangenten t i punkten P (1; 3) går också genom (0; 1) och (2; 5).
+mato1 2.39 b9933246af | Koordinatsystem med x från −1 till 4 och y från −1 till 8. Grafen är en kurva genom (0; 2) och (2; 6). Tangenten t i punkten P (1; 3) går också genom (0; 1) och (2; 5).
 mato1 2.43 abc80df009 | Koordinatsystem med x från −1 till 4 och y från −1 till 8. Grafen är en kurva genom (0; 8), (1; 4) och (4; 4). Tangenten t i punkten P (2; 2) går också genom (0; 4) och (4; 0).
 mato1 2.47 5bd106fb8e | Koordinatsystem med x från −3 till 2 och y från −1 till 3. Grafen är en kurva genom (−3; 3), (−2; 0), (−1; −1), (0; 0) och (1; 3).
 mato1 2.61 eb41e6ee64 | Koordinatsystem med x från −2 till 4 och y från −3 till 3. Grafen är en kurva genom (−1; −2), (0; 2), (1; 0), (2; −2) och (3; 2).
@@ -114,7 +114,7 @@ mato1 3.1081 31517aaa1a | Koordinatsystem med x från −2 till 2 och y från �
 mato1 2.1165 c5a0b19fcb | Koordinatsystem med x från −2 till 2 och y från 0 till 9. Grafen är en horisontell linje genom y = 7.
 mato1 3.1244 3640bb4a22 | Koordinatsystem med x från 0 till 4 och y från 0 till 4. Grafen består av raka delar mellan punkterna (0; 1), (2; 3) och (4; 2).
 mato2 1.59 8b441bd579 | Koordinatsystem med x från 0 till 6 och y från −1 till 5. Sinuskurvan har toppar i (2; 5) och (6; 5), bottnar i (0; −1) och (4; −1) och går genom (1; 2), (3; 2) och (5; 2).
-mato2 1.129 769fb53de7 | Koordinatsystem med tiden från 0 till 24 min och höjden från 0 till 50 m. Kurvan går i vågor med en markerad topp i (4; 46), en markerad botten i (10; 10), en topp i (16; 46) och en botten i (22; 10).
+mato2 1.129 6bd189307f | Koordinatsystem med tiden från 0 till 24 min och höjden från 0 till 50 m. Kurvan går i vågor med en markerad topp i (4; 46), en markerad botten i (10; 10), en topp i (16; 46) och en botten i (22; 10).
 mato2 2.31 557cc19a9b | Koordinatsystem med x från −1 till 4 och y från 0 till 6. Kurvan går genom (0; 2), punkten P i (1; 2) och (2; 4). Tangenten i P är också ritad.
 mato2 2.58 66bedac7ba | Koordinatsystem med v från 0 till 20 och P(v) från 0 till 1 200. Kurvan börjar i (0; 0), stiger till en topp och sjunker sedan till (20; 0).
 mato2 2.02 0de13e4b06 | Koordinatsystem med x från −4 till 5 och y från −2 till 4. Grafen är en kurva genom (−3; 4), (−2; 0), (−1; −2), (0; −2), (1; 0) och (2; 4).
@@ -185,7 +185,7 @@ ma1 5.51 5fb36e95e2 | Lyckohjul med åtta lika stora fält: tre fält A, tre fä
 ma1 5.76 acf7d910ba | Punktdiagram med punkterna (1; 9), (2; 6), (3; 3,5), (4; 2), (5; 2), (6; 3,5), (7; 6) och (8; 9). Punkterna bildar ett U.
 ma1 6.112 af75482fe5 | Stapeldiagram över utsläppen: el 600, transport 360 och värme 240.
 ma1 7.417 10e6c941d6 | Två likformiga rektanglar. Den lilla är 4 cm bred och 6 cm hög. Den stora är 10 cm bred och x cm hög.
-matf1 3.10 64555ab042 | En ballong stiger med 1,5 m/s och är på höjden y. En cyklist kör åt höger med 6,0 m/s och är på avståndet x från punkten under ballongen. Avståndet mellan dem är s.
+matf1 3.10 725edfea07 | En ballong stiger med 1,5 m/s och är på höjden y. En cyklist kör åt höger med 6,0 m/s och är på avståndet x från punkten under ballongen. Avståndet mellan dem är s.
 matf1 3.11 1761f916d7 | Kon med spetsen nedåt, höjden 3,0 m och radien 1,5 m. Vatten rinner in med 50 liter/min. Vattnet har höjden h, och vattenytans radie är r.
 matf1 3.19 adc4db6b5c | En 5,0 m lång stege lutar mot en vägg. Stegens fot är x = 3,0 m från väggen och glider utåt med 0,80 m/s. Stegen når höjden y på väggen.
 matf1 3.20 503b68f599 | Cirkel med radien 6,0 cm.
@@ -207,7 +207,7 @@ mato1 4.11 c82fb5696f | Enhetscirkel där en radie till punkten P bildar vinkeln
 mato1 4.16 c6cd0db4cb | Enhetscirkel där en radie till punkten P bildar vinkeln 300° med den positiva x-axeln.
 mato1 4.50 36e542ba96 | Geometrisk tillväxt: 800 visningar dag 1, sedan gånger 2,5 till dag 2 och gånger 2,5 till dag 3, och så vidare.
 mato1 4.104 49befd6fb9 | En 6,0 m lång stege lutar mot en vägg och bildar vinkeln 68° med marken. Stegen når höjden h på väggen.
-mato1 4.141 83778a6f62 | Enhetscirkel där en radie till punkten P bildar vinkeln 150° med den positiva x-axeln.
+mato1 4.141 bf4952d22b | Enhetscirkel där en radie till punkten P bildar vinkeln 150° med den positiva x-axeln.
 mato1 4.144 68c3c7a9aa | Enhetscirkel där en radie till punkten P bildar vinkeln 225° med den positiva x-axeln.
 mato1 4.147 8cf72f610d | Enhetscirkel där en radie till punkten P bildar vinkeln 315° med den positiva x-axeln.
 mato1 4.150 95f9b67b7d | Enhetscirkel där en radie till punkten P bildar vinkeln 330° med den positiva x-axeln.
@@ -231,11 +231,11 @@ mato1 4.305 6e99c077fc | Skuggat område i första kvadranten med hörnen (0; 0)
 mato1 4.308 24ab675ae0 | Ett torn står vinkelrätt mot marken, 30 m från en punkt på marken. Från punkten syns toppen i höjdvinkeln 35°.
 mato1 4.313 3b531b5f91 | Ett träd står vinkelrätt mot marken, 14 m från en punkt på marken. Från punkten syns toppen i höjdvinkeln 32°.
 mato1 4.407 406cbcffa0 | Skuggat område i första kvadranten med hörnen (0; 0), (4; 0), (2; 4) och (0; 6).
-mato1 4.411 1fa5a3924c | Enhetscirkel med en markerad punkt vid vinkeln 150°.
+mato1 4.411 2adc84c5de | Enhetscirkel med en markerad punkt vid vinkeln 150°.
 mato1 4.412 f8bc489ea1 | Enhetscirkel med en markerad punkt vid vinkeln 225°.
-mato1 4.415 58fa56df07 | Enhetscirkel med en markerad punkt vid vinkeln 315°.
+mato1 4.415 3ff5e38146 | Enhetscirkel med en markerad punkt vid vinkeln 315°.
 mato1 4.422 c16ab9b684 | Enhetscirkel med en markerad punkt vid vinkeln 50°.
-mato1 4.423 7e17b3198d | Enhetscirkel med en markerad punkt vid vinkeln 230°.
+mato1 4.423 e27fb7700d | Enhetscirkel med en markerad punkt vid vinkeln 230°.
 mato1 3.787 2d2c9e9334 | Rektangel med sidorna x och 30 − x.
 mato1 4.453 48c6286e74 | Skuggat triangelformat område med hörnen (0; 0), (5; 0) och (0; 3).
 mato1 4.455 23ce7d1e28 | Skuggat triangelformat område med hörnen (0; 0), (6; 0) och (0; 3).

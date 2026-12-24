@@ -58,7 +58,7 @@
 ## 3.383
 ? Vilka storheter är kända i varje del? Vilket samband innehåller dem och den du söker?
 ?c Tiden är inte känd. Vilket samband klarar sig utan den?
-?d Vilken medelfart har bilen mellan A och B?
+?d Vilken medelfart har motorcykeln mellan A och B?
 ## 3.384
 ? Vilka storheter är kända i varje del? Vilket samband innehåller dem och den du söker?
 ?a Hur långt hade tåget kommit på 6,0 s med konstant fart?
@@ -77,8 +77,8 @@
 ?a Tiden är inte känd. Vilket samband klarar sig utan den?
 ?b Vilken fart har bilen i B? Hur långt hade den kommit på 45 s med den farten?
 ## 3.388
-? Vilken medelfart har bilen från A till B? Vad är accelerationen?
-?a Vilken medelfart har bilen från A till B?
+? Vilken medelfart har bussen från A till B? Vad är accelerationen?
+?a Vilken medelfart har bussen från A till B?
 ## 3.389
 ? Hur kan läget skrivas för var och en av dem? När är de på samma plats?
 ## 3.390

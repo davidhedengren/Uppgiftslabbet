@@ -1824,7 +1824,7 @@
 ?b Vad är medelfarten under inbromsningen? Hur många gånger går den i 4,0?
 
 ## 3.252
-? Vilken fart har bilen efter 4,5 s? Vilken fart ligger mitt emellan start och slut?
+? Vilken fart har skåpbilen efter 4,5 s? Vilken fart ligger mitt emellan start och slut?
 
 ## 3.65
 ? Hur många gånger längre har kulan rullat efter 2 s än efter 1 s? Vad säger det om accelerationen?

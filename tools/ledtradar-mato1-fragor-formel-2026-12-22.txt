@@ -8073,7 +8073,7 @@
 ? Vilket \(x\) gör var och en av de tre faktorerna till noll?
 
 ## 1.1313
-? Vad blir \(-1\) gånger \(-5\)?
+? Vilka två tal ger den konstanta termen när parenteserna multipliceras?
 
 ## 1.1314
 ? Vad blir varje parentes när \(x=0\)?
