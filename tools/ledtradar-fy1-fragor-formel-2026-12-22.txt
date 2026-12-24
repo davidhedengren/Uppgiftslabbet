@@ -3626,7 +3626,7 @@
 ? Vilka krafter verkar på hästen? Vad gör marken när hästen trycker ifrån?
 
 ## 4.1044
-? Hur stor kraft drar jorden i äpplet med? Hur stor är kraften tillbaka på jorden?
+? Med hur stor kraft drar jorden i äpplet? Hur stor är kraften tillbaka på jorden?
 
 ## 4.1353
 ? Beror krafternas storlek på vilket föremål som går sönder?
