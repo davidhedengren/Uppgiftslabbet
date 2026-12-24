@@ -10,12 +10,6 @@
 2.185 | \[q=\frac{54}{162}=\frac13\] | \[k=\frac{54}{162}=\frac13\]
 2.185 | \(q=\frac13\). | \(k=\frac13\).
 # mato1
-2.714 | Lutningen \(f'(2)=4a\)</p> | Tangentens lutning vid \(x=2\) är \(f'(2)\)</p>
-2.714 | \[f'(x)=2ax\] | \[f'(x)=2ax\quad\Rightarrow\quad f'(2)=4a\]
-2.714 | Parallell med \(y=12x-5\)</p> | Parallella linjer har samma lutning: \(f'(2)=12\)</p>
-2.715 | \(f'(1)=2+a\)</p> | Tangentens lutning vid \(x=1\) är \(f'(1)\)</p>
-2.715 | \[f'(x)=2x+a\] | \[f'(x)=2x+a\quad\Rightarrow\quad f'(1)=2+a\]
-2.715 | Lutningen ska vara 7</p> | Parallella linjer har samma lutning: \(f'(1)=7\)</p>
 2.725 | \(f'(x)=2ax\), alltså \(f'(2)=4a\)</p> | Tangentens lutning vid \(x=2\) är \(f'(2)\)</p>
 2.725 | \[4a=12\] | \[f'(x)=2ax\quad\Rightarrow\quad f'(2)=4a\]
 2.725 | Dela med 4</p> | Riktningskoefficienten är 12: \(f'(2)=12\)</p>

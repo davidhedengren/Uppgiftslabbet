@@ -89,7 +89,6 @@
 3.824 | 1 extrempunkt
 3.829 | 2 nollställen
 3.835 | 2 nollställen
-3.837 | 2 nollställen
 3.844 | 1 nollställe
 3.854 | 2 nollställen
 3.865 | 1 lokal extrempunkt

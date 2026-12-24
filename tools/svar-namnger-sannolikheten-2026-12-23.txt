@@ -298,7 +298,6 @@
 3.858 | Riktningskoefficienten är 28.
 3.891 | Integralens värde är 25.
 3.901 | Integralens värde är 24.
-3.951 | Integralens värde är 48.
 3.961 | Integralens värde är 30.
 3.1029 | Integralens värde är 48.
 3.1032 | Riktningskoefficienten är 4.

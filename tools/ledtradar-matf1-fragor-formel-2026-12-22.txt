@@ -425,13 +425,13 @@
 ? Hur skriver du att tillväxthastigheten är proportionell mot \(N\)? Vad bestämmer startantalet?
 ?b Vad är \(t\) i modellen? Vilken enhet har det?
 ## 4.556
-? När är \(t=0\)? Vilken av temperaturerna ger \(k\)?
+? Vilken volym gäller när \(t=0\)? Vilken mätning ger \(k\)?
 ## 4.558
 ? Vilken funktion beskriver antalet lodjur? Vilken storhet är okänd i den andra delen?
 ?a Hur ser funktionen ut med startantalet 14 och det givna \(k\)?
 ?b Hur många gånger fler lodjur finns efter sju år? Hur löser du ut en exponent?
 ## 4.559
-? Hur många år gick det mellan inventeringarna? Hur många gånger fler par blev det?
+? Hur många år gick det mellan inventeringarna? Hur många gånger så många par blev det?
 ## 4.560
 ? Vilken funktion löser ekvationen? Behöver du veta trycket vid havsytan?
 ## 4.126

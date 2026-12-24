@@ -1,0 +1,174 @@
+# fy2
+1.118 | Farten är 4,1 m/s.
+1.124 | Tyngdaccelerationen är 1,5 m/s².
+2.2 | Fjäderkonstanten är \(80\,\text{N/m}\).
+2.308 | Amplituden är 0,13 m.
+2.465 | Vikten färdas 0,84 m.
+2.468 | Fjäderkonstanten är 1,17 N/m.
+2.469 | Fjäderkonstanten är 0,067 N/m.
+2.470 | Fjäderkonstanten är 316 N/m.
+2.479 | Fjäderkonstanten är 656 N/m.
+2.512 | Amplituden är 0,15 m.
+2.515 | Amplituden är 0,17 m.
+2.516 | Den största farten är 1,9 m/s.
+2.517a | Den största farten är \(1{,}85\) m/s.
+2.517b | Den största accelerationen är \(2{,}27\cdot10^{3}\) m/s².
+2.520 | Frekvensen är 1,01 Hz.
+2.536 | Farten är 30,3 m/s.
+3.2a | Fältstyrkan är \(8{,}0\cdot10^4\,\text{N/C}\).
+3.8 | Strömmen måste vara \(1{,}2\) A (\(1{,}18\) A).
+3.123 | Ledarens magnetfält är 40 µT.
+3.124 | Magnetfältet är 50 µT.
+3.125 | Magnetfältet blir 100 µT.
+3.126 | Strömmen är 15 A.
+3.366 | Flödestätheten är \(2{,}9\cdot10^{-4}\) T.
+3.370 | Flödestätheten är \(2{,}0\cdot10^{-5}\) T.
+3.357 | Kraften är \(5{,}6\cdot10^{-3}\) N.
+3.360 | Kraften är 1,4 N.
+4.2a | Våglängden är cirka \(1{,}25\,\text{cm}\).
+4.2b | Avståndet är cirka \(12{,}0\,\text{km}\).
+6.3 | Farten är cirka \(2{,}6\cdot10^8\) m/s.
+6.14 | Farten är cirka 0,44c.
+6.15 | Avståndet är cirka \(8{,}1\cdot10^{16}\) m.
+6.28 | Resan tar cirka 5,3 år enligt jorden.
+6.63 | Längden är cirka 22 m från perrongen.
+6.59 | Det går cirka 8,3 år enligt jorden.
+6.60 | Resan tar cirka 6,4 år enligt jorden.
+4.64 | Vinkeln är 17,5°.
+4.65 | Våglängden är 405 nm.
+4.66 | Vinkeln är 23,0°.
+2.439 | Fjäderkonstanten är \(1{,}59\cdot10^3\) N/m.
+2.441 | Fjäderkonstanten är cirka 563 N/m.
+3.130 | Spänningen är 1,9 V.
+3.131 | Medelspänningen är 4,0 V.
+3.132 | Spänningen blir 1,2 V.
+3.347 | Fältstyrkan är \(5{,}0\cdot10^5\) V/m.
+3.348 | Avståndet är 9,0 mm.
+3.349 | Spänningen är \(4{,}5\cdot10^9\) V.
+1.92 | Vinkelhastigheten är 26 rad/s.
+1.98 | Accelerationen är \(7{,}6\cdot10^4\) m/s².
+1.100 | Vinkelhastigheten är 2,3 rad/s.
+1.101 | Kraften blir 215 N.
+3.316 | Farten är \(1{,}5\cdot10^7\) m/s.
+3.321a | Farten är \(1{,}58\cdot10^{6}\) m/s.
+3.321b | Rörelseenergin är \(2{,}09\cdot10^{-15}\) J.
+3.321c | Rörelseenergin är \(0{,}0130\) MeV.
+3.323 | Banradien är 0,097 m.
+3.334 | Tiden i fältet är \(6{,}5\cdot10^{-7}\) s.
+4.68 | Våglängden är 644 nm.
+4.69 | Våglängden är 403 nm.
+5.346 | Avståndet är 5,953 ljusår.
+5.347 | Avståndet är 41,09 ljusår.
+5.348 | Parallaxen är 0,302″.
+5.353 | Avståndet är 263 pc.
+2.426 | Våglängden är 5,7 mm.
+2.427 | Det tar 59 s.
+2.430 | Vågornas hastighet är 2,3 m/s.
+2.431 | Avståndet är 1,22 m.
+2.434 | Frekvensen måste vara minst \(1{,}5\cdot10^6\) Hz.
+2.394 | Strängen är 0,333 m lång.
+2.395a | Våglängden är 0,84 m.
+2.395b | Vågornas hastighet är 147 m/s.
+2.409 | Våghastigheten är 7,07 m/s.
+2.368 | Grundtonens frekvens är 124 Hz.
+2.372 | Längden är 0,33 m.
+2.373 | Längden ska vara 0,241 m.
+2.375 | Längden ska vara 4,3 mm.
+2.377 | Grundtonens frekvens är 396 Hz.
+2.381 | Längden är 1,30 m.
+2.382 | Grundtonens frekvens är cirka 3,0 kHz.
+4.318 | Avståndet är 4,0 mm.
+4.319 | Avståndet är 2,00 µm.
+4.321 | Våglängden är 500 nm.
+2.319 | Ljudintensiteten är 1,0 W/m².
+2.320 | Ljudnivån är 62 dB.
+2.332 | Ljudintensiteten var 316 gånger högre.
+2.336 | Ljudnivån blir 107 dB.
+2.337 | Ljudnivån är 82 dB.
+2.341 | Ljudnivån är 134 dB.
+2.343 | Ljudnivån är 37 dB.
+2.345 | Skillnaden är 14 dB.
+2.346 | Klacken består av cirka 80 personer.
+5.321 | Omloppstiden är 18 dygn.
+3.381 | Flödestätheten är \(1{,}5\cdot10^{-4}\) T.
+4.329 | Avståndet är 4,5 cm.
+4.330 | Avståndet är 17 cm.
+4.331 | Våglängden är 450 nm.
+4.332 | Vinkeln är 18,4°.
+4.333 | Vinkeln är 65,4°.
+4.422 | Gitterkonstanten är 1,81 µm.
+4.429 | Vinkeln är \(68{,}0^\circ\).
+4.431 | Vinkeln är \(2{,}9^\circ\).
+4.435 | Vinkeln är \(4{,}33^\circ\).
+4.437 | Våglängden är 493 nm.
+5.332 | Farten är cirka 1 200 km/s.
+5.333 | Farten är 7 000 km/s.
+4.349 | Temperaturen är 3 000 K.
+4.350 | Våglängden är 906 nm.
+4.351 | Våglängden är 464 nm.
+4.352 | Effekten är 2 300 W/m².
+4.353 | Effekten är 37,2 kW/m².
+3.411 | Flödestätheten måste vara 0,11 T.
+4.501 | Våglängden är \(1{,}8\cdot10^{-10}\) m.
+4.450 | Effekten är 316 W.
+4.451 | Effekten är 1,49 kW.
+4.453 | Nettoenergin är 972 J.
+4.455 | Röret förlorar 2,1 W per meter.
+4.458 | Effekten är 1,75 kW.
+4.459 | Nettoutstrålningen blir 16,5 gånger så stor.
+4.462 | Temperaturen blir 833 °C.
+4.463 | Nettoeffekten är 21,8 kW.
+4.464 | Nettoeffekten är 17,6 kW.
+4.465 | Nettoeffekten är 543 W.
+4.466 | Nettoeffekten är 36,0 W.
+4.467 | Nettoeffekten är 157 W.
+4.469 | Nettoeffekten är 99 W.
+4.475 | Temperaturen är 3 864 K.
+4.476 | Våglängden är \(2{,}6\cdot10^{-6}\) m.
+4.449 | Frekvensen är \(5{,}50\cdot10^{14}\) Hz.
+4.496 | Våglängden är högst 0,075 m.
+4.497 | Det tar 760 s (cirka 12,7 min).
+4.372 | Det tar 0,665 µs.
+4.375 | Våglängden är 444 nm.
+2.487a | Perioden är 1,8 s.
+2.487b | Frekvensen är 0,56 Hz.
+2.490 | Väggen är cirka 11 m hög.
+2.493 | Pendeln ska vara 0,99 m lång.
+2.496 | Tyngdaccelerationen är 10,5 m/s².
+2.500 | Perioden blir 3,0 s.
+4.361 | Det krävs minst 4,30 eV.
+4.478 | Våglängden är \(3{,}1\cdot10^{-7}\) m.
+4.480 | Varje kvadratmeter träffas av \(2{,}5\cdot10^{21}\) fotoner per sekund.
+4.490 | Pulsen innehåller \(5{,}5\cdot10^{16}\) fotoner.
+4.491 | Näthinnan nås av 41 fotoner.
+4.492 | Effekten är \(4{,}3\cdot10^{-10}\) W.
+4.495 | Energin är cirka 4 960 eV (4,96 keV).
+3.415 | Spänningen är 0,30 V.
+5.377 | Omloppstiden är 9,5 dygn.
+6.341 | Viloenergin är cirka \(1{,}8\cdot10^{17}\) J.
+6.344 | Rörelseenergin är cirka \(2{,}0\cdot10^{-14}\) J.
+3.462 | Flödestätheten är 0,10 T.
+3.463 | Strömmen är 2,0 A.
+3.506 | Spänningen är 0,8 V.
+3.510 | Magnetfältet är cirka 51 µT.
+2.601 | Avståndet är 13 cm.
+2.602 | Avståndet är 100 m.
+2.608 | Våglängden är 0,68 m.
+5.414 | Den absoluta magnituden är cirka −8.
+5.416 | Yttemperaturen är cirka 3 900 K.
+5.431 | Avståndet är 2,0 pc.
+5.432 | Parallaxen är 0,050″.
+5.441 | Avståndet är 400 pc.
+5.464 | Hubblekonstanten är cirka \(75\ \mathrm{km/(s\cdot Mpc)}\).
+3.571a | Kraften är 12 mN.
+3.571b | Strömmen ska vara 5,8 A.
+3.575 | Strömmen är 3,9 A.
+3.576 | Flödestätheten är 100 mT.
+3.577 | Flödestätheten är 80 mT.
+3.578 | Kraften är 99 mN.
+3.584 | Flödestätheten är 34 mT.
+3.585 | Reaktansen blir 15 Ω.
+5.487 | Hastigheten är −300 km/s, alltså 300 km/s mot oss.
+2.482 | \(\Delta m=0{,}088\) kg
+5.359 | Luminositeten är cirka 34 gånger högre.
+4.485 | Det behövs 138 AM-fotoner.

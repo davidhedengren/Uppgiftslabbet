@@ -212,7 +212,7 @@
 ? Vilket tecken har \(x^3\) till vänster och till höger om 0?
 
 ## 2.666
-? Hur ändras derivatans tecken i en maximipunkt? I vilket nollställe händer det?
+? Hur ändras derivatans tecken i en minimipunkt? I vilket nollställe händer det?
 
 ## 2.667
 ? Hur ändras derivatans tecken i en minimipunkt? I vilket nollställe händer det?
@@ -398,7 +398,7 @@
 ? Kan du faktorisera derivatan eller använda pq-formeln? I vilket nollställe går den från plus till minus?
 
 ## 3.1018
-? Kan du faktorisera derivatan eller använda pq-formeln? I vilket nollställe går den från plus till minus?
+? Kan du faktorisera derivatan eller använda pq-formeln? I vilket nollställe går den från minus till plus?
 
 ## 3.972
 ? Kan du faktorisera derivatan med konjugatregeln? I vilket nollställe går den från plus till minus?
