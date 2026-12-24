@@ -136,7 +136,7 @@ fy1 4.62 b457db766f | Korkskruv på en flaska. Handtagets arm vilar mot flaskhal
 fy1 4.63 c1af6af804 | Stående fjäder på ett golv med en kloss på 3,0 kg ovanpå. Fjäderkonstanten är 600 N/m.
 fy1 4.66 23ef8c6c69 | Lampa som hänger i två lika långa snören. Varje snöre bildar 30° mot taket. Tyngdkraften Fg pekar rakt nedåt från lampan.
 fy1 4.67 700b1ffcbf | Låda på ett plan som lutar 18°. Kraften F pekar uppför planet, parallellt med ytan.
-fy1 4.68 3899c274c2 | Skiftnyckel på en mutter. Kraften F verkar i änden, 0,35 m från muttern, och bildar 55° mot nyckelns riktning.
+fy1 4.68 d50c8f824c | Skiftnyckel på en mutter. Kraften F verkar i änden, 0,35 m från muttern, och bildar 55° mot nyckelns riktning.
 fy1 4.69 9cdffa8db8 | Diagram med Δl (m) från 0 till 0,2 på den vågräta axeln och F (N) från 0 till 24 på den lodräta. Graf A är en rät linje från (0; 0) till (0,2; 24). Graf B är en rät linje från (0; 0) till (0,2; 10).
 fy1 4.70 7846d44679 | Låda på ett golv. En kraft på 42 N pekar åt höger och en kraft på 15 N åt vänster.
 fy1 4.71 cfd0f53f7d | Två staplade klossar. Den övre är fäst i en vägg till vänster med en vågrät tråd. Kraften F drar den undre åt höger.
@@ -365,9 +365,9 @@ ma1 2.142 d0c23adf07 | Diagram med tid (min) från 0 till 8 på den vågräta ax
 ma1 2.242 91ca2f731b | Diagram med tid (h) från 0 till 5 på den vågräta axeln och sträcka (km) från 0 till 300 på den lodräta. Graf s består av raka delar mellan punkterna (0; 0), (2; 120), (3; 120) och (5; 240).
 ma1 2.261 39416f93d2 | Diagram med tid (h) från 0 till 8 på den vågräta axeln och temperatur (°C) från 0 till 24 på den lodräta. En streckad linje går rakt från (0; 18) till (8; 18). Graf T är en rät linje från (0; 6) till (8; 22).
 ma1 3.21 1d351ad1f4 | Parallellogram med basen a och höjden b samt en triangel med basen 0,4a och höjden b.
-ma1 4.87 4c0ca6f692 | Två vektorer från origo. Vektorn u går till punkten (4, 2) och vektorn v till punkten (1, 5).
-ma1 4.100 46d1088add | Koordinatsystem med vektorn v från origo. Pilens spets ligger 4 steg åt höger och 3 steg uppåt.
-ma1 4.130 9bee94ffa5 | Koordinatsystem med två vektorer från origo. Vektorn u går till (2, 4) och vektorn v till (4, 1).
+ma1 4.87 588fffcac6 | Två vektorer från origo. Vektorn u går till punkten (4, 2) och vektorn v till punkten (1, 5).
+ma1 4.100 ac7bc1df79 | Koordinatsystem med vektorn v från origo. Pilens spets ligger 4 steg åt höger och 3 steg uppåt.
+ma1 4.130 b2ba0018a3 | Koordinatsystem med två vektorer från origo. Vektorn u går till (2, 4) och vektorn v till (4, 1).
 ma1 5.38 421e5d186d | Tre lyckohjul med lika stora fält. Hjul A har talen 1, 2, 3 och 4. Hjul B har talen 2, 5 och 8. Hjul C har talen 1 och 3.
 ma1 5.77 766ab69973 | Spridningsdiagram med punkterna (1, 7), (2, 12), (3, 4), (4, 10), (5, 6), (6, 13) och (7, 5).
 ma1 5.166 be2d1648cf | Spridningsdiagram med punkterna (1, 3), (2, 4), (3, 6), (4, 7), (5, 9), (6, 10) och (7, 13).
