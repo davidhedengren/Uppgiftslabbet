@@ -378,3 +378,17 @@ fy1 3.434 9dd6389357 | Båt A:s hastighet mot tiden med en streckad tangent vid 
 fy1 3.434 f376526ffa | Båt B:s hastighet mot tiden med en streckad tangent vid 4 s. Tangenten går genom (0 s; 9 m/s) och (6 s; 12 m/s).
 fy1 3.435 bdd819940b | Bollens hastighet mot tiden med en streckad tangent vid 20 ms. Tangenten lutar brant nedåt genom (16 ms; 3 m/s) och (24 ms; −2 m/s).
 fy1 3.436 bc2d9e86aa | Bilens hastighet mot tiden med en streckad tangent vid cirka 6,3 s. Tangenten går genom (5 s; 19,3 m/s) och (9 s; 9,3 m/s).
+fy1 5.92 33d8cdaefe | En boll rullar åt höger med hastigheten v₀ mot en lodrät vägg. Intill väggen visas bollen igen med hastigheten v åt vänster.
+fy1 5.99 351f95234c | En fjäder är fäst i en vägg och trycker mot en vagn på 0,80 kg. Längre fram på spåret står en vagn på 1,20 kg.
+fy1 5.101 20bf15541d | En kloss på 2,0 kg ligger överst på en krökt bana med höjden 0,80 m. Där banan planar ut ligger en kloss på 3,0 kg. Sträckan efter den är 1,20 m.
+fy1 5.102 76b6158da4 | En kloss på 30 kg glider nedför ett plan som lutar 25°.
+fy1 5.106 8471144343 | En kloss på 6,0 kg rör sig åt höger. Efter en 3,0 m lång sträcka sitter en fjäder som är fäst i en vägg.
+fy1 5.109 3be59b70ce | En hockeyklubba ligger an mot en puck på 0,17 kg på isen.
+fy1 5.118 a654f44934 | En järnvägsvagn på 40 000 kg rullar åt höger mot en stillastående vagn på 20 000 kg.
+fy1 5.119 f7da39529a | Sand faller från en ficka ner i en öppen vagn på 200 kg som rullar åt höger.
+fy1 5.121 938b8003fb | Två personer på 60 kg och 75 kg står mitt emot varandra på is. En boll på 2,0 kg är på väg från den första till den andra.
+fy1 5.122 9fa4752e62 | En drönare på 1,8 kg stiger rakt uppåt med farten 4,0 m/s.
+fy1 5.123 2ced366d04 | En låda på 45 kg dras uppför ett plan som lutar 15°. Kraften F är riktad längs planet.
+fy1 5.129 2441f8eb4f | En vagn på 4,0 kg rullar åt höger mot en stillastående vagn på 2,0 kg.
+fy1 5.171 8b1f2bacff | En snowboardåkare i en backe som lutar 20°. Backens höjd är markerad med h.
+fy1 5.172 71a884a51f | En person hänger i ett rep under en bro. De första 18 m av repet är markerade, och sträckan därifrån ner till personen är markerad med ett frågetecken.

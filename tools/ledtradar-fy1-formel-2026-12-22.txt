@@ -16,12 +16,12 @@
 ? Hur stor spänning ligger över batteriets inre resistans? Vad blir kvar till motorn?
 ## 8.16
 ?a Vilken spänning ligger över varje resistor i en parallellkoppling? Vilken lag ger strömmen?
-?c Hur stor resistans skulle en enda resistor ha om den drog samma totala ström?
+?c Strömmen har två vägar. Blir ersättningsresistansen större eller mindre än den minsta resistansen?
 ## 8.17
 ?b Blir ersättningsresistansen större eller mindre än 200 Ω? Vilket samband gäller för parallellkoppling?
 ## 8.19
 ?b Vilken spänning ligger över varje resistor i en parallellkoppling? Vilken lag ger strömmen?
-?d Du vet spänningen och strömmen genom batteriet. Vilken enda resistor skulle dra samma ström?
+?d Strömmen har två vägar. Blir ersättningsresistansen större eller mindre än den minsta resistansen?
 ## 8.20
 ?a Vilken spänning och vilken ström har just den första resistorn? Vad är 30 mA i ampere?
 ## 8.189
@@ -100,7 +100,7 @@
 ?c Vilket samband gäller för parallellkopplade resistorer? Vilken enda resistor skulle dra samma totala ström?
 ## 8.91
 ?b Vilken spänning ligger över varje resistor? Vilken lag ger strömmen?
-?d Du vet spänningen och den totala strömmen. Vilken enda resistor skulle dra samma ström?
+?d Strömmen har två vägar. Blir ersättningsresistansen större eller mindre än den minsta resistansen?
 ## 8.92
 ?,a Hur stor elektrisk effekt drar motorn? Hur länge gör den det?
 ## 8.226

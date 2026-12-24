@@ -1,0 +1,58 @@
+# Kvalitetslyftet omgång 258: facit säger vad som gäller i stället för "enligt uppgiften" och "frågans regel".
+# kurs id | gammalt | nytt
+fy1 2.15 | Slutsatsen förutsätter, som frågan anger, att arken | Slutsatsen förutsätter att arken
+fy1 2.18 | Volymerna får adderas enligt uppgiftens modell. | Mässingens volym är ungefär summan av metallernas volymer.
+fy1 2.23 | B är vatten enligt uppgiftens alternativ. | B är vatten.
+fy1 2.37 | Med uppgiftens antaganden måste en del av yttervolymen därför vara hålrum. | En del av yttervolymen måste därför vara hålrum.
+fy1 2.43 | Tolka uppgiftens modell | Plasten flyter på sirapen
+fy1 2.44 | Avrunda enligt frågans regel | Avrunda till två värdesiffror
+fy1 2.49 | Felen kan enligt frågan variera oberoende. | Felen kan variera oberoende av varandra.
+fy1 2.49 | Här ska vi däremot, enligt frågan, räkna med oberoende möjliga fel. | Här är felen däremot oberoende av varandra.
+fy1 2.63 | Frågan antar att bärkraften är proportionell mot tvärsnittsarean. | Bärkraften är proportionell mot tvärsnittsarean.
+fy1 2.68 | Avrunda först på slutet till de två decimaler som frågan anger. | Svaret avrundas till två decimaler.
+fy1 2.73 | Frågan ber om kubens volym dividerad med modellens. | Kvoten är kubens volym dividerad med modellens.
+fy1 2.100 | Skilj försöksbeskrivningen från diagrammet | Is är ett fast ämne
+fy1 2.100 | Uppgiften säger att en vätska undersöks. Vanlig is är fast och passar därför inte beskrivningen. | Liv har undersökt en vätska, så ämnet kan inte vara is.
+fy1 2.100 | Is stämmer inte med uppgiftens vätskebeskrivning. Diagrammet ensamt måste bedömas tillsammans med mätosäkerheten. | Nej, Liv har undersökt en vätska och is är fast. Diagrammet ensamt räcker inte för att avgöra det, eftersom mätpunkterna är spridda.
+fy1 2.105 | Enligt uppgiftens antagande består en del av den av luft. | En del av den är luft.
+fy1 2.105 | Det är hålrummet som förklarar P i uppgiftens modell. | Hålrummet förklarar varför P hamnar under linjen.
+fy1 2.145 | Detta är uppgiftens förenklade blandningsmodell. | I verkligheten blir blandningens volym lite mindre än summan.
+fy1 2.189 | Volymerna får adderas enligt uppgiftens antagande. | Blandningens volym är summan av de två volymerna.
+fy1 2.197 | Volymerna adderas enligt uppgiftens modell. | Legeringens volym är ungefär summan av metallernas volymer.
+fy1 2.198 | Volymerna kan adderas enligt uppgiften. | Blandningens volym är summan av vätskornas volymer.
+fy1 2.242 | Frågan anger att osäkerheten ska uppskattas som halva variationsbredden. Det är en uppskattningsmetod, inte en garanti för alla tänkbara mätfel. | Osäkerheten uppskattas som halva variationsbredden. Enstaka mätfel kan ändå vara större.
+fy1 2.255 | Använd den uppskattningsregel som frågan anger. | Därför räknas radiens osäkerhet två gånger.
+fy1 2.256 | Relativ osäkerhet enligt frågan: | Relativ osäkerhet:
+fy1 2.257 | Använd frågans uppskattningsregel och behåll svaret utan ytterligare avrundning. | Osäkerheten är hälften av skillnaden.
+fy1 2.264 | Relativ osäkerhet enligt frågan: | Relativ osäkerhet:
+fy1 2.100 | Punkterna har tydlig spridning. Utan en närmare osäkerhetsbedömning ger en enskild punkt inte stöd för att säkert skilja vatten från is. | Punkterna är spridda kring linjen. En enda mätpunkt räcker därför inte för att skilja vatten från is.
+fy1 2.116 | Både aluminium och graniten i uppgiften har | Både aluminium och graniten har
+fy1 2.246 | Frågan jämför med referensvärdet 12,0 V, inte med instrumentets visning. | Dela med referensvärdet 12,0 V, inte med värdet som instrumentet visar.
+fy1 2.250 | Vid addition utgår avrundningen från den grövsta decimalplatsen. Den första längden är angiven till tiondels centimeter, så slutsvaret redovisas på samma decimalplats. | Vid addition får summan lika många decimaler som den term som har färst decimaler. Den första längden har en decimal, så svaret får också en decimal.
+fy1 2.250 | Vilken decimalplats är den grövsta som används i de två mätvärdena? | Hur många decimaler har varje längd? Vilken har färst?
+fy1 2.251 | Läget 1,4 m är angivet till tiondels meter. Vid subtraktion redovisas slutsvaret på den grövsta decimalplatsen. | Vid subtraktion får svaret lika många decimaler som det tal som har färst decimaler. Läget 1,4 m har en decimal.
+fy1 2.262 | när fler vägningar medelvärdesbildas | när man tar medelvärdet av fler vägningar
+fy1 2.273 | men frågan kräver mindre än 0,5 % | men osäkerheten ska vara mindre än 0,5 %
+fy1 2.367 | Volymandelen 36,4 % står i frågan. | Av kylarvätskans volym är 36,4 % glykol.
+fy1 3.49 | Använd uppgiftens modell med 30 dygn per månad. | Räkna med 30 dygn per månad.
+fy1 3.96 | Uppgiften antar samma medelfart hela dygnet, utan uppehåll. | Snigeln håller samma medelfart hela dygnet, utan uppehåll.
+fy1 3.103 | Börja enligt frågan med att låta de 6,0 sekunderna vara ljudets restid. | Räkna med att ljudet är på väg i 6,0 sekunder.
+fy1 8.396 | Resistansen är konstant enligt uppgiften. | Resistansen är konstant.
+fy1 8.462 | All värme går till isen enligt uppgiften. | All värme går till isen.
+fy1 8.528 | Beräkningen bygger på uppgiftens antagande om konstant resistans. | Beräkningen förutsätter att lampornas resistanser är konstanta.
+fy1 9.363 | All den absorberade energin blir värme enligt uppgiften. | All absorberad energi blir värme.
+fy1 9.373 | All avgiven energi absorberas enligt uppgiften. | All avgiven energi absorberas.
+fy2 4.454 | Enligt frågan är effekten 60 W och emissionstalet 0,60. Inkommande strålning försummas. Därför används inte någon okänd omgivningstemperatur. | Effekten är 60 W och emissionstalet 0,60. Strålningen in från omgivningen försummas, så omgivningens temperatur behövs inte.
+fy2 4.456 | Ändytorna försummas enligt frågan. | Ändytorna försummas.
+fy2 6.47 | Uppgiften ber uttryckligen om den klassiska modellen. | Räkna med klassisk rörelseenergi.
+fy2 6.58 | Vi försummar kärnans lilla rekylenergi enligt uppgiften. | Kärnans lilla rekylenergi försummas.
+matf1 1.758 | Enligt uppgiften är \(p\ne0\). | Värdet \(p=0\) är uteslutet.
+matf1 2.726 | men den är 22 enligt uppgiften | men talens summa är 22
+matf1 3.275 | Enligt uppgiften går \(a\ln a\) mot 0. | Produkten \(a\ln a\) går mot 0.
+mato1 1.1112 | För \(x=0\) gäller samma samband direkt enligt uppgiften. | För \(x=0\) följer sambandet direkt av villkoret \(g(0)=f(0)+3\).
+mato1 2.675 | Teckentabell enligt uppgiften | Teckentabell med derivatans tecken
+mato1 2.679 | Teckentabell enligt uppgiften | Teckentabell med derivatans tecken
+mato1 2.727 | Teckentabell enligt uppgiften | Teckentabell med derivatans tecken
+mato1 3.823 | Teckentabell enligt uppgiften | Teckentabell med derivatans tecken
+mato1 3.824 | Teckentabell enligt uppgiften | Teckentabell med derivatans tecken
+mato1 4.610 | Kontroll med uppgiftens parallellogram | Kontroll med sidorna 8,0 och 5,0

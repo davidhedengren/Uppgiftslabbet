@@ -44,7 +44,7 @@
 ? Vilket tecken har derivatan för \(x=-1\), \(x=1\) och \(x=3\)?
 
 ## 3.219
-? Hur kan du faktorisera derivatan när \(a\) är en konstant? Vilka funktionsvärden får du i extrempunkterna?
+? För vilka \(x\) är derivatan noll när \(a\) är en konstant? Vilka funktionsvärden får du i extrempunkterna?
 
 ## 3.223
 ? Hur kan du faktorisera \(x^2-1\)? Vilket tecken har derivatan i de tre intervallen?
@@ -564,7 +564,7 @@
 ? Hur skriver du skillnaden mellan cyklisternas sträckor? När är den som störst, oavsett vem som leder?
 
 ## 3.410
-? Hur kan du faktorisera derivatan? Vilket tecken har den på var sida om nollstället i intervallet?
+? Var är derivatan noll? Vilket tecken har den på var sida om nollstället i intervallet?
 
 ## 3.452
 ? Vad är kostnaden där derivatan är noll? Vad är den i intervallets ändpunkter?
@@ -7183,37 +7183,37 @@
 
 ## 1.1086
 ? Vilka faktorer har täljaren och nämnaren? Vilken har de gemensamt?
-?a Vilka två tal har produkten \(-6\) och summan 1? Vilka faktorer har nämnaren?
+?a Vilka nollställen har täljaren och nämnaren? Vilken faktor får de gemensamt?
 ?b Vilka två \(x\) gör \(x^2-6x+8\) till noll?
 ?c Vilken ekvation får du när du har förkortat bråket? Är lösningen tillåten i det ursprungliga uttrycket?
 
 ## 1.1087
 ? Vilka faktorer har täljaren och nämnaren? Vilken har de gemensamt?
-?a Vilka två tal har produkten \(-4\) och summan \(-3\)? Vilka faktorer har nämnaren?
+?a Vilka nollställen har täljaren och nämnaren? Vilken faktor får de gemensamt?
 ?b Vilka två \(x\) gör \(x^2-x-2\) till noll?
 ?c Vilken ekvation får du när du har förkortat bråket? Är lösningen tillåten i det ursprungliga uttrycket?
 
 ## 1.1088
 ? Vilka faktorer har täljaren och nämnaren? Vilken har de gemensamt?
-?a Vilka två tal har produkten 3 och summan \(-4\)? Vilka faktorer har nämnaren?
+?a Vilka nollställen har täljaren och nämnaren? Vilken faktor får de gemensamt?
 ?b Vilka två \(x\) gör \(x^2-x-6\) till noll?
 ?c Vilken ekvation får du när du har förkortat bråket? Är lösningen tillåten i det ursprungliga uttrycket?
 
 ## 1.1089
 ? Vilka faktorer har täljaren och nämnaren? Vilken har de gemensamt?
-?a Vilka två tal har produkten 4 och summan 5? Vilka faktorer har nämnaren?
+?a Vilka nollställen har täljaren och nämnaren? Vilken faktor får de gemensamt?
 ?b Vilka två \(x\) gör \(x^2+3x-4\) till noll?
 ?c Vilken ekvation får du när du har förkortat bråket? Är lösningen tillåten i det ursprungliga uttrycket?
 
 ## 1.1090
 ? Vilka faktorer har täljaren och nämnaren? Vilken har de gemensamt?
-?a Vilka två tal har produkten \(-30\) och summan 1? Vilka faktorer har nämnaren?
+?a Vilka nollställen har täljaren och nämnaren? Vilken faktor får de gemensamt?
 ?b Vilka två \(x\) gör \(x^2-8x+15\) till noll?
 ?c Vilken ekvation får du när du har förkortat bråket? Är lösningen tillåten i det ursprungliga uttrycket?
 
 ## 1.1091
 ? Vilka faktorer har täljaren och nämnaren? Vilken har de gemensamt?
-?a Vilka två tal har produkten \(-5\) och summan 4? Vilka faktorer har nämnaren?
+?a Vilka nollställen har täljaren och nämnaren? Vilken faktor får de gemensamt?
 ?b Vilka två \(x\) gör \(x^2+2x-3\) till noll?
 ?c Vilken ekvation får du när du har förkortat bråket? Är lösningen tillåten i det ursprungliga uttrycket?
 
@@ -7236,7 +7236,7 @@
 ? Hur faktoriserar du \(x^2-100\)? Vad kan du bryta ut ur nämnaren?
 
 ## 1.1381
-? Vilka två tal har produkten \(-12\) och summan \(-1\)?
+? Vilka nollställen har täljaren? Vilka faktorer ger de?
 
 ## 1.1382
 ? Vilken kvadrat är täljaren? Hur faktoriserar du nämnaren?
@@ -7897,7 +7897,7 @@
 ? När är någon av faktorerna noll? Vilken av lösningarna är positiv?
 
 ## 1.541
-? Vilka två tal har produkten 12 och summan 8?
+? Vilka två tal har produkten 12 och summan \(-8\)? Vilka nollställen ger de?
 
 ## 1.564
 ? Vilket \(x\) gör \(x-3\) till noll, och vilket gör \(x+4\) till noll?
@@ -8046,22 +8046,22 @@
 ? Vad blir produkten och summan av talen i varje alternativ?
 
 ## 1.1030
-?d Vilka två tal har produkten \(-12\) och summan \(-1\)?
+?d För vilka \(x\) är uttrycket lika med noll? Vilken faktor ger varje nollställe?
 
 ## 1.1032
-?d Vilka två tal har produkten \(-10\) och summan \(-3\)?
+?d För vilka \(x\) är uttrycket lika med noll? Vilken faktor ger varje nollställe?
 
 ## 1.1034
-?d Vilka två tal har produkten 15 och summan \(-8\)?
+?d För vilka \(x\) är uttrycket lika med noll? Vilken faktor ger varje nollställe?
 
 ## 1.1036
-?d Vilka två tal har produkten \(-24\) och summan \(-2\)?
+?d För vilka \(x\) är uttrycket lika med noll? Vilken faktor ger varje nollställe?
 
 ## 1.1307
 ? Vilket tal och vilken potens av \(x\) finns i båda termerna?
 
 ## 1.1309
-? Vilka två tal har produkten \(-6\) och summan \(-1\)?
+? För vilka \(x\) är uttrycket lika med noll? Vilken faktor ger varje nollställe?
 
 ## 1.1310
 ? Vilken faktor blir noll när \(x=1\)? Vilken blir noll när \(x=-4\)?
@@ -8079,7 +8079,7 @@
 ? Vad blir varje parentes när \(x=0\)?
 
 ## 1.1318
-? Vad blir kvar när du bryter ut 3? Vilka två tal har rätt produkt och summa då?
+? Vad blir kvar när du bryter ut 3? Vilka nollställen har parentesen?
 
 ## 1.1322
 ? Vilka faktorer ger nollställena? Vad ger punkten \((0,20)\) för konstanten framför dem?
@@ -8091,7 +8091,7 @@
 ? Vilken faktor hör till nollstället \(x=1\)? Vilken andragradsfaktor blir kvar?
 
 ## 1.1330
-? Vad kan du bryta ut? Vilka två tal har produkten 6 och summan 5?
+? Vad kan du bryta ut? Vilka nollställen har andragradsuttrycket som blir kvar?
 
 ## 1.1331
 ? Vilket positivt tal har kvadraten 9? Hur stor blir då den dubbla produkten?

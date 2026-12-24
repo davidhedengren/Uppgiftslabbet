@@ -488,7 +488,7 @@ $ 1\cdot15p^2x^2+(-x)\cdot(-6px)=(15p^2+6p)x^2
 $ 15p^2+6p=0
 $ 3p(5p+2)=0
 $ p=0\quad\text{eller}\quad p=-\frac25
-Enligt uppgiften är \(p\ne0\).
+Värdet \(p=0\) är uteslutet.
 = \(p=-\frac25\).
 ## 1.759
 ? Vilka termer i de två faktorerna ger tillsammans \(x\)?

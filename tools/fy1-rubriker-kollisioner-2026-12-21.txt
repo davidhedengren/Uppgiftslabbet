@@ -1281,7 +1281,7 @@ $ h=\frac{6,00^2}{2\cdot9,82}\approx1,83~m
 # Rörelsemängden bevaras när Gabriel hoppar upp: \(m_1v_1+m_2v_2=(m_1+m_2)u\)
 $ 50,0\cdot4,00=(50,0+5,00)u
 $ u=\frac{200}{55,0}\approx3,636~m/s
-# Energiprincipen i backen: \(\dfrac{mv_1^2}{2}+mgh=\dfrac{mv_2^2}{2}\)
+# Energiprincipen på vägen ner: \(\dfrac{mv_1^2}{2}+mgh=\dfrac{mv_2^2}{2}\)
 Massan förkortas bort.
 $ v=\sqrt{3,636^2+2\cdot9,82\cdot5,00}\approx10,56~m/s
 # Rörelsemängden bevaras när Juan plockas upp

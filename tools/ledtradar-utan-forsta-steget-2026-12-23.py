@@ -62,7 +62,7 @@ LED = {
         '4.870': r'Hur hör tangens ihop med punktens koordinater på enhetscirkeln? Vad gäller för koordinaterna när \(v=45^\circ\)?',
         '4.874': r'Vilket samband gäller mellan \(x\) och \(y\) på enhetscirkeln? Vilket tecken har \(y\) i fjärde kvadranten?',
         '4.886': r'Vilken vinkel har samma sinusvärde som \(\cos20^\circ\) i en rätvinklig triangel? Finns det en vinkel till med samma sinus?',
-        '1.584': r'När saknar nämnaren nollställen? Vad ska gälla för det som står under rottecknet i pq-formeln?',
+        '1.584': r'Vad är nämnarens minsta värde, uttryckt i \(a\)? När kan nämnaren aldrig bli noll?',
         '1.1128': r'Hur ser en andragradsfunktion ut med obestämda koefficienter? Vilken av dem försvinner när du bildar \(f(4)-f(0)\)?',
         '1.1158': r'Vilka nollställen har grafen, och vilka faktorer ger de? Vilken punkt till i figuren bestämmer faktorn framför?',
         '1.1289': NOLL,

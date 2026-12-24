@@ -5187,7 +5187,7 @@
 ?b Hjälper eller motverkar tyngdkraften inbromsningen i nedförsbacke?
 
 ## 4.621
-? Hur mycket energi har åkaren överst? Var tar den energin vägen?
+? Hur stor är accelerationen i backen, och hur stor är den på marken? Var är farten densamma?
 
 ## 4.622
 ? Vilken fart har Olle vid backens fot? Vad bromsar på den horisontella marken?
@@ -5224,7 +5224,7 @@
 ?b Vilka två krafter trycker klossen mot planet?
 
 ## 4.634
-? Hur mycket lägesenergi får varje kilogram på 2,5 m? Hur mycket rörelseenergi är kvar?
+? Hur stor är accelerationen längs en friktionsfri backe? Hur lång är backen, uttryckt i höjden?
 
 ## 4.635
 ?a Hur stor är accelerationen när farten blir 19,0 m/s på 40,0 m? Vilken lutning ger den?
