@@ -387,8 +387,8 @@ def u_tva_stackar():
             alt('En stack', False, 'En stack skulle ge ut C först. Flytten vänder ordningen en gång till.'),
             alt('En prioritetskö', False, 'Noderna har inga värden. De tas ut i den ordning de lades in.'),
             alt('Ingen av dem', False, 'Noderna kommer ut i den ordning de lades in, precis som i en FIFO-kö.')],
-            [step('Ordningen', 'Noderna lades in A, B, C, D och togs ut A, B, C, D.'),
-             step('Varför', 'Varje stack vänder ordningen. Två vändningar ger tillbaka den ursprungliga ordningen, så '
+            [step('Ordningen efter båda stackarna', 'Noderna lades in A, B, C, D och togs ut A, B, C, D.'),
+             step('Två vändningar tar ut varandra', 'Varje stack vänder ordningen. Två vändningar ger tillbaka den ursprungliga ordningen, så '
                   'programmet fungerar som en FIFO-kö.')],
             'Jämför ordningen när noderna läggs in med ordningen när de tas ut. Vad gör varje stack med ordningen?',
             niva='A', tn=4, papper='Vilken datastruktur beter sig programmet som, sett utifrån? Motivera.'),
