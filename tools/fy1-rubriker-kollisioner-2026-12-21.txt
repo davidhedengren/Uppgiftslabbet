@@ -964,12 +964,12 @@ Sträckan till kanten är radien, 5,0 m.
 $ t=\frac{5,0}{0,080}=62,5~s
 
 ## 5.428
-? Massorna kan stå kvar i u, eftersom enheten är densamma i båda leden.
+? Massorna kan stå kvar i atommassenheter, eftersom enheten är densamma i båda leden.
 # Rörelsemängden bevaras: \(mv=m_1u_1+m_2u_2\)
-Massorna kan stå kvar i u, eftersom enheten är densamma i båda leden.
-$ 222,0\cdot320=218,0\cdot280+4,0u
-# Lös ut \(u\)
-$ u=\frac{71 040-61 040}{4,0}=2500~m/s
+Massorna kan stå kvar i atommassenheter, eftersom enheten är densamma i båda leden.
+$ 222,0\cdot320=218,0\cdot280+4,0u_2
+# Lös ut \(u_2\)
+$ u_2=\frac{71 040-61 040}{4,0}=2500~m/s
 
 ## 5.429
 ? Räkna först ut alfapartikelns fart. Kärnan ligger stilla från början.
@@ -977,10 +977,10 @@ $ u=\frac{71 040-61 040}{4,0}=2500~m/s
 Ljusets fart är \(3,00\cdot10^8\) m/s.
 $ 0,050\cdot3,00\cdot10^8=1,50\cdot10^7~m/s
 # Rörelsemängden bevaras och är noll från början: \(m_1u_1=m_2u_2\)
-Massorna kan stå kvar i u.
-$ 234,0u=4,0\cdot1,50\cdot10^7
-# Lös ut \(u\)
-$ u=\frac{6,0\cdot10^7}{234,0}\approx2,56\cdot10^5~m/s
+Massorna kan stå kvar i atommassenheter, eftersom enheten är densamma i båda leden.
+$ 4,0\cdot1,50\cdot10^7=234,0u_2
+# Lös ut \(u_2\)
+$ u_2=\frac{6,0\cdot10^7}{234,0}\approx2,56\cdot10^5~m/s
 = 2,56 · 10⁵ m/s.
 
 ## 5.430

@@ -20,7 +20,7 @@ $ \frac{1,6\cdot10^{-4}}{2}=8,0\cdot10^{-5}~T
 Mittpunkten ligger 6,0 cm från båda ledarna.
 $ B_1=\frac{4\pi\cdot10^{-7}\cdot8,0}{2\pi\cdot0,060}\approx2,67\cdot10^{-5}~T
 # Högerhandsregeln ger fältens riktning
-Strömmarna går åt motsatta håll, och punkten ligger på var sin sida om ledarna. Därför pekar båda fälten åt samma håll mellan ledarna, och de adderas.
+Strömmarna går åt motsatta håll, och ledarna ligger på var sin sida om punkten. Därför pekar båda fälten åt samma håll mellan ledarna, och de adderas.
 $ B=2\cdot2,67\cdot10^{-5}\approx5,3\cdot10^{-5}~T
 = Magnetfältet mitt emellan ledarna är 5,3·10⁻⁵ T. Bidragen adderas eftersom de har samma riktning.
 ## 3.43

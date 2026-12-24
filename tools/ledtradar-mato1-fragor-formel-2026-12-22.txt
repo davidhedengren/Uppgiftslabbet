@@ -6046,8 +6046,8 @@
 ?c Vad blir derivatan av \(K(x)\)? Vad är den när \(x=100\)?
 
 ## 2.784
-? Hur kan du skriva \(e^{0{,}12t}\) som en potens upphöjd till \(t\)? Vad säger basen om ökningen per vecka?
-?a Hur kan du skriva \(e^{0{,}12t}\) som en potens upphöjd till \(t\)?
+? Hur kan du skriva \(e^{0{,}11t}\) som en potens upphöjd till \(t\)? Vad säger basen om ökningen per vecka?
+?a Hur kan du skriva \(e^{0{,}11t}\) som en potens upphöjd till \(t\)?
 ?b Vilken förändringsfaktor har en vecka? Hur mycket större än 1 är den?
 ?c Vad blir derivatan av \(F(t)\)? Vad är den när \(t=4\)?
 

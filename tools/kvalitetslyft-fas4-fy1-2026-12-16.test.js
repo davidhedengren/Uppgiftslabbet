@@ -59,7 +59,7 @@ const RATT = {
   '9.110a': ["Uran-234, atomnummer 92."],
   '9.111a': ["Uran-235, atomnummer 92."],
   '9.119a': ["Radon-222, atomnummer 86."],
-  '9.49b': ["Produkterna har lika stora rörelsemängder och Eₖ = p²/(2m)."],
+  '9.49b': ["Produkterna har lika stora rörelsemängder och \\(E_k=\\dfrac{p^2}{2m}\\)."],
   '9.111c': ["Deras totala rörelsemängd måste vara noll."],
   '9.69c': ["Den blir främst rörelseenergi hos produkterna."],
   '9.73c': ["Nej, de bestämmer bara den totala ändringen."],

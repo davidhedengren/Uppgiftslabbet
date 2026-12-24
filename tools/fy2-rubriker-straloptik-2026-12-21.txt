@@ -239,10 +239,10 @@ $ v=\frac{3,00\cdot10^8}{1,60}\approx1,88\cdot10^8~m/s
 ## 4.379
 ? Vilket brytningsindex har vätskan? Vad säger det om ljusets fart?
 # Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(n_2\)
-$ n_2=\frac{1,33\cdot\sin37,0^\circ}{\sin25,0^\circ}\approx1,894
+$ n_2=\frac{1,33\cdot\sin37,0^\circ}{\sin33,0^\circ}\approx1,470
 # Brytningsindex: \(n=\dfrac{c}{v}\), lös ut \(v\)
-$ v=\frac{3,00\cdot10^8}{1,894}\approx1,58\cdot10^8~m/s
-= Ljusets hastighet i vätskan är 1,58·10⁸ m/s.
+$ v=\frac{3,00\cdot10^8}{1,470}\approx2,04\cdot10^8~m/s
+= Ljusets hastighet i vätskan är 2,04·10⁸ m/s.
 ## 4.380
 ? Vilken av storheterna fart, våglängd och frekvens ändras inte när ljuset går in i vätskan?
 ?a Vad säger brytningsindexet om ljusets fart i vätskan?
@@ -402,17 +402,17 @@ $ n_2=\frac{1,52\cdot\sin57,2^\circ}{\sin90^\circ}\approx1,28
 = Oljan kan ha brytningsindex högst 1,28.
 ## 4.393
 ? Rita strålen från bottnens kant och strålen från myntet. Vilken vinkel har de mot normalen vid glasets kant?
-# Strålens riktning i luften: \(\tan\alpha_1=\dfrac{8,0}{16,0}\)
-Siktlinjen går från glasets kant till bottnens bortre kant, 8,0 cm i sidled.
-$ \tan\alpha_1=\frac{8,0}{16,0}=0,50
-$ \alpha_1\approx26,57^\circ
-# Strålens riktning i vätskan: \(\tan\alpha_2=\dfrac{4,0}{16,0}\)
-Myntet ligger mitt på bottnen, 4,0 cm i sidled från kanten.
-$ \tan\alpha_2=\frac{4,0}{16,0}=0,25
-$ \alpha_2\approx14,04^\circ
+# Strålens riktning i luften: \(\tan\alpha_1=\dfrac{10,0}{8,0}\)
+Siktlinjen går från glasets kant till bottnens bortre kant, 10,0 cm i sidled.
+$ \tan\alpha_1=\frac{10,0}{8,0}=1,25
+$ \alpha_1\approx51,34^\circ
+# Strålens riktning i vätskan: \(\tan\alpha_2=\dfrac{5,0}{8,0}\)
+Myntet ligger mitt på bottnen, 5,0 cm i sidled från kanten.
+$ \tan\alpha_2=\frac{5,0}{8,0}=0,625
+$ \alpha_2\approx32,01^\circ
 # Brytningslagen: \(n_1\sin\alpha_1=n_2\sin\alpha_2\), lös ut \(n_2\)
-$ n_2=\frac{1,00\cdot\sin26,57^\circ}{\sin14,04^\circ}\approx1,84
-= Vätskans brytningsindex är 1,8.
+$ n_2=\frac{1,00\cdot\sin51,34^\circ}{\sin32,01^\circ}\approx1,47
+= Vätskans brytningsindex är 1,5.
 ## 4.394
 ? Hur stor är brytningsvinkeln när infallsvinkeln är precis gränsvinkeln?
 ?a Hur stor är brytningsvinkeln i isen när infallsvinkeln är precis gränsvinkeln?
