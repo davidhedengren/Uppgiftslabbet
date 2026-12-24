@@ -51,7 +51,7 @@ test('Nya kort: facit räknas om och toleransen tål M☉ = 4,83 och T☉ = 5 77
   for(const [id,p,m,T] of [['5.447',0.0889,-0.05,4290]]){const t=get(id);kedja(p,m,T).forEach((x,i)=>assert.ok(nara(x,t.rättSvar[i]),id+i));
     const alt=kedja(p,m,T,4.83,5778);[2,3].forEach(i=>assert.ok(inom(t,i,alt[i]),`${id} del ${i} med 4,83`));}
   {const t=get('5.455'),k=kedja(0.25,9.0,12000);[1,2,3].forEach((i,j)=>assert.ok(nara(k[i],t.rättSvar[j]),'5.455'));const a=kedja(0.25,9.0,12000,4.83,5778);assert.ok(inom(t,1,a[2])&&inom(t,2,a[3]));}
-  {const t=get('5.457'),T=2.898e-3/500e-9,k=kedja(0.1,4.0,T);assert.ok(nara(t.rättSvar[0],T));[1,2,3].forEach(i=>assert.ok(nara(k[i],t.rättSvar[i])));const a=kedja(0.1,4.0,T,4.83,5778);assert.ok(inom(t,2,a[2])&&inom(t,3,a[3]));}
+  {const t=get('5.457'),T=2.898e-3/450e-9,k=kedja(0.1,4.0,T);assert.ok(nara(t.rättSvar[0],T));[1,2,3].forEach(i=>assert.ok(nara(k[i],t.rättSvar[i])));const a=kedja(0.1,4.0,T,4.83,5778);assert.ok(inom(t,2,a[2])&&inom(t,3,a[3]));}
   {const t=get('5.454'),T=2.898e-3/290e-9;assert.ok(nara(t.rättSvar[0],T)&&nara(t.rättSvar[1],100*(5772/T)**2));}
   assert.ok(nara(v('5.448'),4.74-7.5)&&Math.abs((4.83-7.5)-v('5.448'))<=get('5.448').tolerans);
   assert.equal(v('5.449'),10);assert.ok(nara(v('5.450'),10**(0.4*3.44)));assert.ok(nara(v('5.451'),-1.46+5-5*Math.log10(2.64)));

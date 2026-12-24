@@ -111,7 +111,7 @@
 9.93 | 6,0 cm.
 9.181 | 4,5 mSv.
 9.94 | 96 mSv. | 6,58 µSv. | Ungefär 4,6 dygn.
-9.182 | 20 gånger större.
+9.182 | Den ekvivalenta dosen från alfastrålningen är 5 gånger större.
 9.184 | 3,0 cm.
 9.95 | 4,0 mSv. | 80 mSv. | Alfapartiklarna avger sin energi på en mycket kortare sträcka och kan därför skada cellerna mer.
 9.185 | 16,9 µSv.

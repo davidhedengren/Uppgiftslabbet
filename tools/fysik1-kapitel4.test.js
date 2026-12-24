@@ -88,7 +88,7 @@ const gravity=[
  ['4.1238',3600*(6371/(6371+6000))**2],['4.1239',Math.sqrt(1/G)],
  // mängdträning 2026-12-08 (tools/mangd_2026_12_04/fy1_gravitation.py); flervalen 4.1380, 4.1381 och 4.1383 räknas inte
  ['4.1377',15],['4.1378',36/3**2],['4.1379',(Math.SQRT2-1)*6371],['4.1382',G*70*1e12/2e3**2],
- ['4.1384',(500/2**2)/(1000/4**2)],['4.1385',6371],['4.1386',Math.sqrt(G*5.97e24*800/2e3)],
+ ['4.1384',(500/2**2)/(1000/4**2)],['4.1385',2*6371],['4.1386',Math.sqrt(G*5.97e24*800/2e3)],
 ];
 for(const[area,cases]of [['fjadrar',springs],['gravitation',gravity]])test(`Kapitel 4 ${area}: varje numeriskt svar kontrolleras från uppgiftens givna värden`,()=>{
  const tasks=c.window.BANK.filter(x=>x.kap===4&&x.omr===area&&x.rättSvar!=null&&x.svarstyp!=='alternativ');assert.equal(new Set(cases.map(x=>x[0])).size,tasks.length);

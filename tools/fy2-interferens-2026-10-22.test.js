@@ -44,7 +44,7 @@ test('Nya kort: facit räknas om',()=>{
   assert.ok(nara(v('2.600'),hyp(1.2,1.6)));assert.ok(nara(v('2.601'),13));assert.ok(nara(v('2.602'),hyp(60,80)));
   assert.equal(v('2.603'),25/50);assert.equal(v('2.604'),'maximum');assert.equal(v('2.605'),'minimum');assert.equal(v('2.606'),'minimum');
   assert.ok(nara(v('2.607'),0.4));assert.ok(nara(v('2.608'),0.68));assert.ok(nara(v('2.609'),2.5*4));
-  assert.ok(nara(v('2.610'),V/(2*(hyp(2,1.5)-2))));assert.ok(nara(v('2.611'),hyp(6,8)-8));
+  assert.ok(nara(v('2.610'),V/(2*(hyp(4,3)-4))));assert.ok(nara(v('2.611'),hyp(6,8)-8));
   assert.deepEqual(v('2.612'),[hyp(60,45)-45,'minimum']);assert.ok((hyp(60,45)-45)/12===2.5);
   assert.ok(nara(v('2.613')[0],hyp(7,2.4)-7,1e-12));assert.ok(nara((hyp(7,2.4)-7)/(V/850),1,1e-9));
   assert.ok(nara(v('2.614'),V/850/2));assert.ok(nara(v('2.615'),V/(2*(hyp(1.2,0.5)-1.2))));

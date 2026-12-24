@@ -120,13 +120,13 @@ $ \frac{30}{6,58}\approx4,56
 = Cirka 4,6 dygn.
 
 ## 9.182
-? Den absorberade dosen är lika stor. Vad skiljer då de ekvivalenta doserna åt?
+? Hur stor är den ekvivalenta dosen från varje sorts strålning? Vilken roll spelar viktfaktorn?
 # Ekvivalent dos: \(H=w_R\cdot D\)
 Viktfaktorn är 1 för gammastrålning och 20 för alfastrålning.
-$ H_\gamma=1\cdot2,4=2,4~mSv
-$ H_\alpha=20\cdot2,4=48~mSv
+$ H_\gamma=1\cdot4,8=4,8~mSv
+$ H_\alpha=20\cdot1,2=24~mSv
 # Jämför doserna
-$ \frac{48}{2,4}=20
+$ \frac{24}{4,8}=5
 
 ## 9.95
 ? Vad ska den absorberade dosen multipliceras med för att ge ekvivalent dos?

@@ -692,12 +692,13 @@ $ F_s=51,56-34,37\approx17,2~N
 = 17,2 N.
 
 ## 6.114
-? Jämför föremålets densitet med etanolens. Vad krävs för att det ska flyta?
+? Jämför plastens och träets densitet med etanolens. Vad krävs för att en bit ska flyta?
 ?b Lyftkraften och tyngdkraften är lika stora när träbiten flyter stilla.
 a)
-# Jämför densiteterna: \(\rho_\text{föremål}\le\rho_\text{etanol}\)
-Ett föremål med högre densitet än etanolen sjunker. Gränsen är därför etanolens egen densitet.
-= 0,789 g/cm³.
+# Den största massan: \(m=\rho_\text{etanol}V\)
+Plastbiten sjunker om den har högre densitet än etanolen. Vid gränsen är densiteterna lika.
+$ m=0,789\cdot40,0\approx31,6~g
+= Plastbitens massa kan högst vara 31,6 g.
 b)
 # Andel under ytan: \(\dfrac{V_\text{under}}{V}=\dfrac{\rho}{\rho_\text{etanol}}\)
 $ \frac{0,600}{0,789}\approx0,760

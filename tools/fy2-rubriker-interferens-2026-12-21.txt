@@ -10,11 +10,11 @@ $ r=3,20+0,20=3,40~m
 ## 2.85
 ? Hur stor är vägskillnaden? Hur stor del av en våglängd är det vid det första minimumet?
 # Vägskillnaden: \(\Delta s=r_2-r_1\)
-$ \Delta s=4,60-4,10=0,50~m
+$ \Delta s=4,35-4,10=0,25~m
 # Första minimum när högtalarna är i fas: \(\Delta s=\dfrac{\lambda}{2}\)
-$ \lambda=2\cdot0,50=1,00~m
+$ \lambda=2\cdot0,25=0,50~m
 # Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
-$ f=\frac{340}{1,00}=340~Hz
+$ f=\frac{340}{0,50}=680~Hz
 = Tonens frekvens är 340 Hz.
 ## 2.90
 ? Hur stor är vägskillnaden? Hur många våglängder är det?
@@ -586,19 +586,19 @@ $ s=\frac{0,640-0,254}{1,008}\approx0,383~m
 ?a Hur stor är vägskillnaden? Vilken är den längsta våglängden som ger minimum?
 ?b Hur många våglängder är vägskillnaden vid nästa minimum?
 # Vägskillnaden: \(\Delta s=r_2-r_1\)
-$ \Delta s=3,50-3,00=0,50~m
+$ \Delta s=3,20-3,00=0,20~m
 a)
 # Lägsta frekvensen har längst våglängd: \(\Delta s=0,5\lambda\)
-$ \lambda=\frac{0,50}{0,5}=1,0~m
+$ \lambda=\frac{0,20}{0,5}=0,40~m
 # Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
-$ f=\frac{340}{1,0}=340~Hz
-= Den lägsta frekvensen är 340 Hz.
+$ f=\frac{340}{0,40}=850~Hz
+= Den lägsta frekvensen är 850 Hz.
 b)
 # Nästa minimum: \(\Delta s=1,5\lambda\)
-$ \lambda=\frac{0,50}{1,5}\approx0,3333~m
+$ \lambda=\frac{0,20}{1,5}\approx0,1333~m
 # Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
-$ f=\frac{340}{0,3333}\approx1020~Hz
-= Den näst lägsta frekvensen är 1 020 Hz.
+$ f=\frac{340}{0,1333}\approx2550~Hz
+= Den näst lägsta frekvensen är 2 550 Hz.
 ## 2.359
 ? Hur många våglängder är vägskillnaden där du börjar? Ökar eller minskar den när du går bort?
 # Ljudets hastighet: \(v=f\lambda\), lös ut \(\lambda\)
@@ -720,12 +720,12 @@ $ \Delta s=2,5\cdot4,0=10~cm
 ## 2.610
 ? Hur långt är det från H₁ till det första minimumet? Hur stor del av en våglängd är vägskillnaden där?
 # Avståndet till H₁ med Pythagoras sats: \(c^2=a^2+b^2\)
-$ r_1=\sqrt{2,0^2+1,5^2}=2,5~m
+$ r_1=\sqrt{4,0^2+3,0^2}=5,0~m
 # Första minimum när högtalarna är i fas: \(\Delta s=\dfrac{\lambda}{2}\)
-$ \Delta s=2,5-2,0=0,50~m
-$ \lambda=2\cdot0,50=1,0~m
+$ \Delta s=5,0-4,0=1,0~m
+$ \lambda=2\cdot1,0=2,0~m
 # Ljudets hastighet: \(v=f\lambda\), lös ut \(f\)
-$ f=\frac{340}{1,0}=340~Hz
+$ f=\frac{340}{2,0}=170~Hz
 = Ljudets frekvens är 340 Hz.
 ## 2.611
 ? Var ligger P i förhållande till K₁? Vilken triangel bildar K₁, K₂ och P?

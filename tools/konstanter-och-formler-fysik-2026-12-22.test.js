@@ -8,7 +8,7 @@ const delar = u => u.spelDelar?.length
   ? u.spelDelar.map(d => ({namn: `${u.id}${d.etikett}`, s: d.s, ledtrad: d.ledtrad, fraga: ren([d.t, u.spelIntro, d.fraga, d.kgInstruktion].join(' '))}))
   : [{namn: u.id, s: u.s, ledtrad: u.ledtrad, fraga: ren([u.t, u.kgInstruktion].join(' '))}];
 const VARDEN = {
-  uppgifter: [[/sqrt\{2h\/1,62|&g=1,62/, /1,62/], [/9,46\d?\\cdot ?10\^\{15\}/, /9,46/]],
+  uppgifter: [[/sqrt\{2h\/1,62|&g=1,62/, /1,62/], [/9,46\d?\\cdot ?10\^\{15\}/, /9,46/, /meter är ett ljusår/]],
   uppgifter2: [[/6,96\\cdot ?10\^8/, /6,96/], [/3,83\\cdot ?10\^\{26\}/, /3,83/], [/(?<!\d)5772(?!\d)/, /5 ?772/, /solens yttemperatur/i],
     [/1,989\\cdot ?10\^\{30\}/, /1,989/], [/3,086\\cdot ?10\^\{19\}/, /3,086/], [/1,496\\cdot ?10\^\{11\}/, /1,496/], [/1,90\\cdot ?10\^\{27\}/, /1,90/]],
 };

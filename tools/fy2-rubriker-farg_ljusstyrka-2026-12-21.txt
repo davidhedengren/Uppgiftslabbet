@@ -384,7 +384,7 @@ $ \frac{R_1}{R_2}=\sqrt{100}=10
 ## 5.457
 ? Vad säger våglängden vid maximum? Vad ger parallaxen tillsammans med den apparenta magnituden?
 # Wiens förskjutningslag: \(\lambda_{\text{max}}T=2,898\cdot10^{-3}\), lös ut \(T\)
-$ T=\frac{2,898\cdot10^{-3}}{500\cdot10^{-9}}\approx5796~K
+$ T=\frac{2,898\cdot10^{-3}}{450\cdot10^{-9}}=6440~K
 # Avståndet ur parallaxen: \(d=\dfrac{1}{p}\)
 $ d=\frac{1}{0,10}=10~pc
 # På avståndet 10 pc är absolut och apparent magnitud lika
@@ -393,8 +393,8 @@ $ M=4,0
 $ \lg\frac{L}{L_\odot}=\frac{4,74-4,0}{2,5}=0,296
 $ \frac{L}{L_\odot}=10^{0,296}\approx1,98
 # Stefan–Boltzmanns lag jämfört med solen: \(\dfrac{L}{L_\odot}=\left(\dfrac{R}{R_\odot}\right)^2\left(\dfrac{T}{T_\odot}\right)^4\), lös ut \(\dfrac{R}{R_\odot}\)
-$ \frac{R}{R_\odot}=\sqrt{1,98}\cdot\left(\frac{5772}{5796}\right)^2\approx1,4
-= Yttemperaturen är 5 800 K och den absoluta magnituden +4,0. Luminositeten är 2,0 gånger solens och radien 1,4 solradier.
+$ \frac{R}{R_\odot}=\sqrt{1,98}\cdot\left(\frac{5772}{6440}\right)^2\approx1,13
+= Yttemperaturen är 6 400 K och den absoluta magnituden +4,0. Luminositeten är 2,0 gånger solens och radien 1,1 solradier.
 ## 5.458
 ? Vilken luminositet och temperatur har P enligt axlarna? Hur hör de ihop med radien?
 # Läs av diagrammet

@@ -983,7 +983,7 @@ b)
 $ v_0=15+9,82\cdot2,0=34,64~m/s
 # Hastighet: \(v=v_0-gt\)
 $ v=34,64-9,82\cdot5,0\approx-14,5~m/s
-= Hastigheten är −14 m/s. Stenen är alltså på väg nedåt.
+= Hastigheten är −14,5 m/s. Stenen är alltså på väg nedåt.
 ## 1.120
 # Den första kulan kommer tillbaka till kanten
 Farten är då 30,0 m/s nedåt. Därifrån rör sig kulan precis som den andra. Skillnaden i tid är alltså tiden upp och tillbaka.
