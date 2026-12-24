@@ -1,0 +1,42 @@
+fy1 3.119 | En hiss åker med den konstanta farten 2,4 m/s i 7,0 s. Hur långt åker hissen? | Sedan åker hissen med den konstanta farten 2,4 m/s i 7,0 s. Hur långt åker den under den tiden?
+fy1 4.732 | En kula med halva massan och samma fart bromsas av lika stor kraft. Hur långt in kommer den? | En annan kula har halva massan och samma fart. Den bromsas av lika stor kraft. Hur långt in kommer den?
+fy1 5.264 | En motor har verkningsgraden 81 %. Hur stor effekt måste tillföras för att motorn ska ge 1620 W nyttig effekt? | Motorns verkningsgrad är 81 %. Hur stor effekt måste tillföras för att den ska ge 1620 W nyttig effekt?
+fy1 7.13 | En dusch använder 3,344 kWh el. | Duschen använder 3,344 kWh el.
+fy1 8.15 | En solpanel tar emot | Panelen tar emot
+fy1 8.47 | En elektron finns i fältet 5 000 V/m. Hur stor acceleration ger den elektriska kraften? | Fältstyrkan mellan plattorna är 5 000 V/m. Hur stor acceleration får elektronen av den elektriska kraften?
+fy1 8.56 | En atom har lika många protoner som elektroner. Förklara varför atomen är oladdad. | Atomen har lika många protoner som elektroner. Förklara varför den är oladdad.
+fy1 8.62 | En resistor ersätts med en ledning. | En av resistorerna ersätts med en ledning.
+fy1 8.92 | En motor använder 6,3 J elenergi | Motorn använder 6,3 J elenergi
+fy1 8.128 | En lampa kortsluts inuti sockeln. | En av lamporna kortsluts inuti sockeln.
+fy1 9.8 | Ett sönderfall frigör energin | Sönderfallet frigör energin
+fy1 9.11 | Ett preparat har startaktiviteten | Preparatet har startaktiviteten
+fy1 9.37 | Ett preparat har startaktiviteten | Preparatet har startaktiviteten
+fy1 9.69 | Ett sönderfall frigör | Sönderfallet frigör
+fy1 5.370 | En dragsterbil ökar farten från | Bilen ökar farten från
+fy1 5.370 | Hur långt kör bilen under den tiden? | Hur långt kör den under den tiden?
+fy1 5.371 | En pråm med massan 1500 ton glider med farten 3,0 m/s. En bogserbåt drar bakåt i pråmen med | Pråmen har massan 1500 ton och glider med farten 3,0 m/s. Bogserbåten drar bakåt i pråmen med
+fy1 5.371 | En pråm med massan 1500 ton ska bromsas | Pråmen har massan 1500 ton och ska bromsas
+fy1 5.381 | En boll med massan 0,35 kg rullar mot en vägg med farten 5,0 m/s och studsar | Bollen har massan 0,35 kg. Den rullar mot väggen med farten 5,0 m/s och studsar
+fy1 5.384 | En baseboll med massan 145 g kommer | Bollen har massan 145 g. Den kommer
+fy1 5.384 | En baseboll får impulsen | Bollen får impulsen
+fy1 8.446 | En blixt har effekten | Varje blixt har effekten
+fy1 3.206 | En emu bromsar från 13,0 m/s med konstant retardation 0,60 m/s². | Emun bromsar från 13,0 m/s med den konstanta retardationen 0,60 m/s².
+fy1 5.189 | En kraft på 178 N skjuter kärran 3,00 m. | Kraften är 178 N, och kärran skjuts 3,00 m.
+fy1 5.189 | En kraft på 120 N gör arbetet 534 J på kärran. | Kraften är 120 N och uträttar arbetet 534 J på kärran.
+fy1 5.189 | En kraft gör arbetet 534 J när kärran flyttas 2,5 m. Hur stor är kraften? | Kraften uträttar arbetet 534 J när kärran flyttas 2,5 m. Hur stor är den?
+fy1 9.393 | En syre-16-kärna har massdefekten 0,137005 u. | Massdefekten är 0,137005 u.
+fy1 9.359 | En tallrik ger värmeeffekten | Tallriken ger värmeeffekten
+fy1 9.360 | En värmekälla med plutonium-238 ger från början värmeeffekten 6,24 kW. | Värmekällan ger från början värmeeffekten 6,24 kW.
+fy1 9.373 | Ett preparat sänder ut 8,97·10¹¹ betapartiklar med medelenergin 700 keV. | Preparatet sänder ut 8,97·10¹¹ betapartiklar.
+fy1 6.530 | En gas har volymen | Gasen har volymen
+fy1 6.544 | En tank innehåller 24,0 kg kvävgas vid det absoluta trycket 101,3 kPa. Ytterligare | Trycket 101,3 kPa är det absoluta trycket. Ytterligare
+fy1 8.470 | Ett aluminiumföremål med massan 15 g träffas av | Strålmålet träffas av
+fy1 8.470 | som blir värme i föremålet. | som blir värme i strålmålet.
+fy1 9.415 | En proton har rörelseenergin | En av protonerna har rörelseenergin
+fy1 5.470 | En kula med massan 0,5000 g har rörelseenergin 4,998 J. Vilken fart har kulan? | Kulan får rörelseenergin 4,998 J. Vilken fart får den?
+fy1 8.491 | En proton påverkas av den elektriska kraften | Protonen påverkas av den elektriska kraften
+fy2 2.449 | En vikt med massan 250 g förlänger en sena 1,23 cm. | En vikt med massan 250 g förlänger senan 1,23 cm.
+fy2 2.449 | En sena tål högst | Senan tål högst
+fy2 2.410 | En vikt \(m_2\) till hängs på | Ännu en vikt \(m_2\) hängs på
+fy2 4.487 | En puls innehåller 12,0 mJ. | Varje puls innehåller 12,0 mJ.
+matf1 2.110 | Ett konto följer rekursionen | Saldot följer rekursionen
