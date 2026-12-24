@@ -1,7 +1,7 @@
 ## 9.19
 ? Hur stor är substansmängden? Hur många atomer finns i en mol?
 ?a Hur stor är substansmängden? Hur många atomer finns i en mol?
-?b Hur många gånger större massa har spiken än ett gram järn?
+?b Hur många gånger så stor massa som ett gram järn har spiken?
 a)
 # Substansmängd: \(n=\frac{m}{M}\)
 $ n=\frac{1,0}{55,85}\approx0,01791~mol

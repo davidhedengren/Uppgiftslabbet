@@ -20,7 +20,7 @@ b)
 # Funktionsvärdet: den fyllda punkten
 Den fyllda punkten ligger i \((1, 1)\).
 c)
-# Kontinuerlig: \(\lim_{x\to a}f(x)=f(a)\)
+# Kontinuerlig i \(x=a\): \(\lim_{x\to a}f(x)=f(a)\)
 Gränsvärdet är 3, men funktionsvärdet är 1. De är inte lika.
 ## 1.74
 a)
@@ -31,7 +31,7 @@ b)
 # Funktionsvärdet: den fyllda punkten
 Den fyllda punkten ligger i \((-1, 4)\).
 c)
-# Kontinuerlig: \(\lim_{x\to a}f(x)=f(a)\)
+# Kontinuerlig i \(x=a\): \(\lim_{x\to a}f(x)=f(a)\)
 Gränsvärdet är 2, men funktionsvärdet är 4. De är inte lika.
 ## 1.79
 a)
@@ -42,7 +42,7 @@ b)
 $ \lim_{x\to a}(x+a)=a+a=2a
 = \(\lim_{x\to a}f(x)=2a\).
 c)
-# Kontinuerlig: \(f(a)=\lim_{x\to a}f(x)\)
+# Kontinuerlig i \(x=a\): \(\lim_{x\to a}f(x)=f(a)\)
 Funktionsvärdet ska vara lika med gränsvärdet, som är \(2a\).
 ## 1.84
 ? Pröva \(x\)-värden mycket nära 2 på båda sidor. Närmar sig funktionsvärdena ett tal?
@@ -97,7 +97,7 @@ Grafen är sammanhängande mellan \((0, -2)\) och \((4, 5)\).
 $ -2\lt1\lt5
 Grafen börjar under linjen \(y=1\) och slutar ovanför den. Eftersom den inte kan hoppa måste den skära linjen någonstans. Där är \(f(x)=1\).
 ## 1.160
-# Kontinuerlig: \(\lim_{x\to a}f(x)=f(a)\)
+# Kontinuerlig i \(x=a\): \(\lim_{x\to a}f(x)=f(a)\)
 Det räcker inte att båda värdena finns. De måste också vara lika.
 # Ett motexempel
 Låt \(f(x)=x\) för \(x\ne0\) och \(f(0)=1\).

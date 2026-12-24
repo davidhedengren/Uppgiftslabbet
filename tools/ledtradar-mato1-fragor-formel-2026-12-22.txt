@@ -2017,7 +2017,7 @@
 ? Vad händer med en produkt när den ena faktorn blir dubbelt så stor?
 
 ## 2.1164
-? Vilka två värden har den markerade punkten? Hur många gånger större är det ena än det andra?
+? Vilka två värden har den markerade punkten? Hur många gånger så stort är det ena som det andra?
 
 ## 2.1276
 ? Vad blir \(M'(t)\) när massan är 40 g? Behöver du veta tiden?
@@ -3869,7 +3869,7 @@
 ? Hur mycket vatten rinner till under de tre minuterna? Hur mycket fanns det redan?
 
 ## 2.1184
-? Vad blir förändringskvoten, uttryckt i \(b\)? Vad ska den vara lika med?
+? Vad blir ändringskvoten, uttryckt i \(b\)? Vad ska den vara lika med?
 
 ## 5.03
 ? Hur mycket har volymen ändrats, och på hur många minuter? Vilket tecken får en minskning?
@@ -3902,7 +3902,7 @@
 ? Hur långt kör bussen mellan de två tidpunkterna? Hur stor del av en timme tar det?
 
 ## 2.1461
-? Vad blir förändringskvoten i vart och ett av intervallen? Tänk på tecknen: vilken är störst?
+? Vad blir ändringskvoten i vart och ett av intervallen? Tänk på tecknen: vilken är störst?
 
 ## 2.1463
 ? Hur mycket vatten rinner ut under varje period? Hur många minuter är varje period?
@@ -3914,7 +3914,7 @@
 ? Vad blir \((a+2)^2-a^2\) när du förenklar? Vad ska det delas med?
 
 ## 2.1468
-? När blir en förändringskvot 0? Vad säger det om \(V(x)\) och \(V(x+5)\)?
+? När blir en ändringskvot 0? Vad säger det om \(V(x)\) och \(V(x+5)\)?
 
 ## 2.1469
 ? Vilka \(y\)-värden har punkterna? Vad blir sekantens lutning, uttryckt i \(a\)?

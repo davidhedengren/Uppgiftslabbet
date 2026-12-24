@@ -20,7 +20,7 @@ $ 32a-8a=52-16\quad\Leftrightarrow\quad 24a=36\quad\Leftrightarrow\quad a=\frac3
 $ 4\cdot\frac32+2b=8\quad\Leftrightarrow\quad b=1
 ## 2.189
 ? Derivera med potensregeln. Hur kan du skriva om ekvationen så att exponenterna försvinner?
-# Potensregeln: \(x^n\) har derivatan \(nx^{n-1}\)
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ f'(x)=\frac32x^{1/2}-\frac32x^{-1/2}
 # Lös \(f'(x)=0\)
 $ \frac32x^{1/2}=\frac32x^{-1/2}
@@ -85,7 +85,7 @@ $ f(2)=(2-2)^2+5=5
 \(f'(2)=0\) betyder att tangenten är horisontell för \(x=2\). Det säger inget om hur högt grafen ligger.
 ## 2.237
 ? \(a\) är en konstant, så potensregeln gäller som vanligt. Vad är exponenten?
-# Potensregeln: \(x^n\) har derivatan \(nx^{n-1}\)
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 Exponenten är \(a+2\).
 $ f_a'(x)=\frac{2}{a+2}\cdot(a+2)x^{a+1}
 # Förkorta med \(a+2\)

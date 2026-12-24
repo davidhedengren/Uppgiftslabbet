@@ -22,7 +22,7 @@ $ t=10\cdot10^9\cdot3^{-2,5}\approx6,4\cdot10^8
 ## 5.32
 ? Hur stora är radien och temperaturen jämfört med solens? Vad säger luminositeten om magnituden?
 ?a Hur stora är radien och temperaturen jämfört med solens?
-?b Hur många gånger större luminositet än solen har stjärnan? Vilken magnitud har solen?
+?b Hur många gånger så stor luminositet som solen har stjärnan? Vilken magnitud har solen?
 # Stefan–Boltzmanns lag jämfört med solen: \(\dfrac{L}{L_\odot}=\left(\dfrac{R}{R_\odot}\right)^2\left(\dfrac{T}{T_\odot}\right)^4\)
 $ \frac{L}{L_\odot}=3,4^2\cdot\left(\frac{12000}{5772}\right)^4\approx216
 a)
@@ -78,7 +78,7 @@ $ \frac{R}{R_\odot}=\sqrt{\frac{5}{4^4}}\approx0,140
 ## 5.39
 ? Hur stora är radien och temperaturen jämfört med solens? Vad säger luminositeten om magnituden?
 ?a Hur stora är radien och temperaturen jämfört med solens?
-?b Hur många gånger större luminositet än solen har Procyon? Vilken magnitud har solen?
+?b Hur många gånger så stor luminositet som solen har Procyon? Vilken magnitud har solen?
 # Stefan–Boltzmanns lag jämfört med solen: \(\dfrac{L}{L_\odot}=\left(\dfrac{R}{R_\odot}\right)^2\left(\dfrac{T}{T_\odot}\right)^4\)
 $ \frac{L}{L_\odot}=2,05^2\cdot\left(\frac{6530}{5772}\right)^4\approx6,88
 a)
@@ -152,7 +152,7 @@ Luminositeten ökar uppåt, och temperaturen ökar åt vänster.
 ## 5.360
 ? Hur stor är stjärnans yta, och hur mycket strålar varje kvadratmeter? Hur jämförs luminositeten med solens?
 ?a Hur stor är stjärnans yta? Hur mycket strålar varje kvadratmeter?
-?b Hur många gånger större luminositet än solen har stjärnan?
+?b Hur många gånger så stor luminositet som solen har stjärnan?
 a)
 # Stjärnans yta: \(A=4\pi R^2\)
 $ A=4\pi\cdot(2,37\cdot10^9)^2\approx7,058\cdot10^{19}~m^2

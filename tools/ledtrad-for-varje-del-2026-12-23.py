@@ -170,7 +170,7 @@ LED = {
         },
         '4.468': {
             'a': 'Hur många kelvin är temperaturerna? Vilken potens av temperaturen beror effekten på?',
-            'b': 'Hur många gånger högre är 34,0 °C än 20,0 °C i kelvin? Vad blir det upphöjt till fyra?',
+            'b': 'Hur många gånger så hög är 34,0 °C som 20,0 °C, räknat i kelvin? Vad blir det upphöjt till fyra?',
         },
         '4.483': {
             'a': 'Hur hör en fotons energi ihop med våglängden? Hur många joule är en elektronvolt?',

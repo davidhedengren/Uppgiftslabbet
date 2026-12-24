@@ -43,7 +43,7 @@ b)
 # De Moivres formel: \(\left(r(\cos v+i\sin v)\right)^n=r^n(\cos nv+i\sin nv)\)
 $ 2^2(\cos90^\circ+i\sin90^\circ)=4(0+i)=4i
 c)
-# Potensregeln: \(\left(re^{iv}\right)^n=r^ne^{inv}\)
+# De Moivres formel: \(\left(re^{iv}\right)^n=r^ne^{inv}\)
 $ \left(3e^{i\pi/6}\right)^4=3^4e^{i4\pi/6}=81e^{i2\pi/3}
 # Skriv på formen \(a+bi\) med \(e^{iv}=\cos v+i\sin v\)
 $ 81\left(-\frac12+\frac{\sqrt3}{2}i\right)=-\frac{81}{2}+\frac{81\sqrt3}{2}i

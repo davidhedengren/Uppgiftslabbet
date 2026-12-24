@@ -197,7 +197,7 @@ $ h'(3)=-\frac{5\pi}{6}\sin\frac{\pi}{2}=-\frac{5\pi}{6}
 # Sätt modellerna lika och låt \(u=\frac{\pi t}{6}\)
 $ 1,2\cos u=0,8\cos\left(u-\frac{\pi}{6}\right)
 $ 1,5\cos u=\cos\left(u-\frac{\pi}{6}\right)
-# Subtraktionsformeln: \(\cos(u-v)=\cos u\cos v+\sin u\sin v\)
+# Subtraktionsformeln för cosinus: \(\cos(u-v)=\cos u\cos v+\sin u\sin v\)
 $ 1,5\cos u=\frac{\sqrt3}{2}\cos u+\frac12\sin u
 # Samla \(\cos u\) och dela med \(\cos u\)
 $ (3-\sqrt3)\cos u=\sin u

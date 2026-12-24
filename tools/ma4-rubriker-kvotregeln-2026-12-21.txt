@@ -20,7 +20,7 @@ $ y=\frac12
 ? Dela varje term i täljaren med \(x\). Då kan du derivera term för term.
 # Skriv kvoten som två termer
 $ f(x)=\frac{x^3}{x}+\frac4x=x^2+4x^{-1}
-# Derivera: \(\left(x^n\right)'=nx^{n-1}\)
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ f'(x)=2x-4x^{-2}=2x-\frac{4}{x^2}
 = \(f'(x)=2x-\frac{4}{x^2}\).
 ## 2.57
@@ -145,7 +145,7 @@ $ f'(x)=\frac{e^{-x}}{(1+e^{-x})^2}
 a)
 # Skriv kvoten som två termer
 $ f(x)=\frac{x^2}{x}+\frac1x=x+x^{-1}
-# Derivera: \(\left(x^n\right)'=nx^{n-1}\)
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ f'(x)=1-x^{-2}=1-\frac{1}{x^2}
 b)
 # Jämför med att dela derivatorna

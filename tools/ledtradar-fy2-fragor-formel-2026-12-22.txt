@@ -140,7 +140,7 @@
 ## 5.354
 ? Hur långt bort är stjärnan enligt parallaxen? Ska den absoluta magnituden bli större eller mindre än \(-0,27\)?
 ## 5.359
-? Hur många gånger större blir luminositeten när magnituden minskar med 1? Vad händer när den minskar med 3,83?
+? Hur många gånger så stor blir luminositeten när magnituden minskar med 1? Vad händer när den minskar med 3,83?
 ## 2.427
 ? Vilken frekvens har vågen när korken guppar två gånger per sekund? Hur fort rör sig då ett vågberg?
 ## 2.430
@@ -189,7 +189,7 @@
 ## 2.345
 ? Hur många gånger längre bort är pappans öra? Vad blir kvoten mellan intensiteterna?
 ## 2.346
-? Vad är det som adderas när flera vrålar samtidigt, intensiteterna eller ljudnivåerna? Hur många gånger större är intensiteten vid 109 dB?
+? Vad är det som adderas när flera vrålar samtidigt, intensiteterna eller ljudnivåerna? Hur många gånger så stor är intensiteten vid 109 dB?
 ## 6.301
 ? Vad är \(v/c\) här? Vad blir kvadraten på den kvoten?
 ## 5.321

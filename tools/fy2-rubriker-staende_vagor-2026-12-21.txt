@@ -377,7 +377,7 @@ Två resonanser som följer på varandra skiljer sig därför med grundtonens fr
 $ f_1=1 040-780=260~Hz
 = Grundtonens frekvens är 260 Hz.
 ## 2.401
-? Hur många gånger högre är frekvensen vid det tredje bandet? Hur ändras då längden på den svängande delen?
+? Hur många gånger så hög är frekvensen vid det tredje bandet? Hur ändras då längden på den svängande delen?
 # Frekvensen höjs tre gånger
 $ 1,0595^3\approx1,1893
 # Frekvensen är omvänt proportionell mot längden: \(v=f\cdot2L\)

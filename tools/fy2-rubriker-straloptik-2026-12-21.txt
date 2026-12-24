@@ -274,11 +274,11 @@ $ \alpha_2\approx16,7^\circ
 a)
 # Ljusets fart i glaset: \(n=\dfrac{c}{v}\), lös ut \(v\)
 $ v=\frac{3,00\cdot10^8}{1,52}\approx1,974\cdot10^8~m/s
-# Vågsambandet: \(v=f\lambda\), lös ut \(\lambda\)
+# Vågekvationen: \(v=f\lambda\), lös ut \(\lambda\)
 $ \lambda=\frac{1,974\cdot10^8}{5,80\cdot10^{14}}\approx340\cdot10^{-9}~m
 = Våglängden i glaset är 340 nm.
 b)
-# Vågsambandet: \(c=f\lambda\), lös ut \(\lambda\)
+# Vågekvationen: \(c=f\lambda\), lös ut \(\lambda\)
 $ \lambda=\frac{3,00\cdot10^8}{5,80\cdot10^{14}}\approx517\cdot10^{-9}~m
 = Våglängden i luft är 517 nm.
 c)
@@ -289,7 +289,7 @@ $ \alpha_2\approx49,5^\circ
 ## 4.382
 ? Hur hör brytningsindex ihop med ljusets hastighet? Vad händer med våglängden i luften?
 ?a Hur hör brytningsindex ihop med ljusets hastighet?
-?b Hur många gånger längre blir våglängden i luften?
+?b Hur många gånger så lång blir våglängden i luften?
 ?c Vilken av vinklarna är okänd? Vilket brytningsindex hör till den?
 # Brytningsindex: \(n=\dfrac{c}{v}\)
 $ n=\frac{3,00\cdot10^8}{1,94\cdot10^8}\approx1,546
@@ -476,7 +476,7 @@ $ \sin\alpha_1=\frac{1,517\cdot\sin9,80^\circ}{1,00}\approx0,2582
 $ \alpha_1\approx15,0^\circ
 = Infallsvinkeln är 15,0°.
 d)
-# Vågsambandet: \(c=f\lambda\), lös ut \(f\)
+# Vågekvationen: \(c=f\lambda\), lös ut \(f\)
 $ f=\frac{3,00\cdot10^8}{632,8\cdot10^{-9}}\approx4,74\cdot10^{14}~Hz
 = Frekvensen är 474 THz.
 e)

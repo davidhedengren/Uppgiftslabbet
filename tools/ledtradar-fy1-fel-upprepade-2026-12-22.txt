@@ -347,7 +347,7 @@
 ? Vad är temperaturerna i kelvin? Hur hänger tryck och temperatur ihop när volymen är låst?
 
 ## 6.167
-? Hur många kelvin är −33,0 °C och 100 °C? Hur många gånger större blir trycket?
+? Hur många kelvin är −33,0 °C och 100 °C? Hur många gånger så stort blir trycket?
 
 ## 6.364
 ? Vad händer med volymen när trycket är detsamma och kelvintemperaturen fördubblas?
@@ -356,7 +356,7 @@
 ? Varför blir det fel att säga att temperaturen tredubblas? Vad är kvoten i kelvin?
 
 ## 6.523
-? Hur många kelvin är −20 °C? Hur många gånger större är sluttemperaturen?
+? Hur många kelvin är −20 °C? Hur många gånger så hög är sluttemperaturen?
 
 ## 6.286
 ? Skulle volymen öka eller minska om bara trycket ändrades? Vad gör den högre temperaturen?

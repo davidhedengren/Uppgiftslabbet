@@ -266,7 +266,7 @@
 ## 2.252
 ? Hur skrivs den andra termen som en potens? Vilket tecken får den efter två deriveringar?
 ## 2.258
-? Hur många gånger fler bakterier är det efter sex timmar? Vad är ökningen per timme i matematiska termer?
+? Hur många gånger så många bakterier är det efter sex timmar? Vad är ökningen per timme i matematiska termer?
 ## 2.259
 ? Vad har tangentens lutning med derivatan att göra? Vilken sorts ekvation blir det?
 ## 2.264

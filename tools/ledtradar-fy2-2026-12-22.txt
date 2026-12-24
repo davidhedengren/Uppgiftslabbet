@@ -67,6 +67,6 @@
 ## 4.478
 ? Har en foton med hög energi lång eller kort våglängd? Hur hör energin och våglängden ihop?
 ## 4.485
-? Hur många gånger högre frekvens har FM-sändaren? Vad betyder det för fotonernas energi?
+? Hur många gånger så hög frekvens har FM-sändaren? Vad betyder det för fotonernas energi?
 ## 4.495
 ? Hur hör en fotons energi ihop med våglängden? Hur räknar du om till elektronvolt?

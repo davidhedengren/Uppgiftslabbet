@@ -2,7 +2,7 @@
 ? Vilken rörelseenergi får protonerna? Hur hör våglängden ihop med farten?
 ?a Vilken rörelseenergi får protonerna av spänningen?
 ?b Vilken fart får protonerna? Hur hör våglängden ihop med farten?
-?c Hur många gånger större är atomen än våglängden?
+?c Hur många gånger så stor är atomen som våglängden?
 a)
 # Den elektriska energin blir rörelseenergi: \(eU=\dfrac{mv^2}{2}\), lös ut \(v\)
 $ v=\sqrt{\frac{2\cdot1,602\cdot10^{-19}\cdot2,0\cdot10^6}{1,673\cdot10^{-27}}}\approx1,957\cdot10^7~m/s

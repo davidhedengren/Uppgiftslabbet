@@ -290,7 +290,7 @@ En fjärdedel av intensiteten betyder att \(r^2\) är fyra gånger så stort. D�
 $ r=2\cdot3,0=6,0~m
 = Man ska gå till 6,0 m från källan.
 ## 2.331
-? Hur många gånger längre bort ligger Rodriguez? Hur mycket minskar intensiteten då?
+? Hur många gånger så långt bort ligger Rodriguez? Hur mycket minskar intensiteten då?
 # Effekten är densamma på alla avstånd: \(\dfrac{I_2}{I_1}=\left(\dfrac{r_1}{r_2}\right)^2\)
 $ \frac{I_2}{I_1}=\left(\frac{161}{4500}\right)^2\approx1,28\cdot10^{-3}
 # Skillnaden i ljudnivå: \(\Delta L=10\lg\dfrac{I_2}{I_1}\)

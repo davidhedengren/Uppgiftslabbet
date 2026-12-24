@@ -127,7 +127,7 @@ b: Vilket värde har \(n\)? Vad blir potensen?
 a: Vilken temperatur närmar sig kaffet? Hur stor är temperaturskillnaden i starten?
 b: Hur stor är temperaturskillnaden vid 50 °C jämfört med i starten?
 ## 4.485
-a: Hur många gånger fler bakterier finns det efter 8,0 h? Vilken ekvation ger det för \(k\)?
+a: Hur många gånger så många bakterier finns det efter 8,0 h? Vilken ekvation ger det för \(k\)?
 b: Vilken funktionstyp följer av att tillväxthastigheten är proportionell mot antalet? Vad är startvärdet?
 c: Hur många timmar är 1,0 dygn? Hur många perioder på 8,0 h är det?
 ## 4.487

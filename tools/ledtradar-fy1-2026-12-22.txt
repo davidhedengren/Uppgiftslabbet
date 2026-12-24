@@ -497,7 +497,7 @@
 ## 4.521
 ? Hur stor är friktionskraften precis när spisen börjar glida? Hur stor är normalkraften?
 ## 4.522
-? Hur många gånger tyngre blir lådan? Vad betyder det för friktionskraften?
+? Hur många gånger så tung blir lådan? Vad betyder det för friktionskraften?
 ## 4.526
 ?a Hur stor är friktionskraften när farten är konstant? Hur stor är normalkraften?
 ?b Hur stor är normalkraften? Hur stor ska dragkraften vara när farten är konstant?

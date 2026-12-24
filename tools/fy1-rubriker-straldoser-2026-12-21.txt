@@ -82,7 +82,7 @@ $ w_R=\frac{15}{1,5}=10
 ## 9.91
 ? Vad händer med dosen per timme när avståndet blir tre gånger så stort?
 ?a Vad händer med dosen per timme när avståndet blir tre gånger så stort?
-?b Hur många gånger mindre ska dosen per timme bli? Hur många gånger längre blir då avståndet?
+?b Hur många gånger mindre ska dosen per timme bli? Hur många gånger så långt blir då avståndet?
 ?c Vad påverkar hur mycket strålning kroppen tar emot?
 a)
 # Dosen avtar med avståndet i kvadrat: \(\dot H_2=\dot H_1\left(\frac{r_1}{r_2}\right)^2\)
@@ -165,8 +165,8 @@ $ H=20+4=24~mSv
 ## 9.96
 ? Vad händer med dosen per timme när avståndet fördubblas?
 ?a Vad händer med dosen per timme när avståndet fördubblas?
-?b Hur många gånger längre är avståndet nu?
-?c Hur många gånger mindre ska dosen per timme bli? Hur många gånger längre blir då avståndet?
+?b Hur många gånger så långt är avståndet nu?
+?c Hur många gånger mindre ska dosen per timme bli? Hur många gånger så långt blir då avståndet?
 a)
 # Dosen avtar med avståndet i kvadrat: \(\dot H_2=\dot H_1\left(\frac{r_1}{r_2}\right)^2\)
 $ \dot H=200\cdot\left(\frac{1,0}{2,0}\right)^2=50~µSv/h
@@ -328,7 +328,7 @@ $ \frac{50 000}{2 000}=25~µSv
 ## 9.374
 ? Hur hänger dos, dos per timme och tid ihop?
 ?a Hur stor ekvivalent dos ger gammastrålningen varje timme?
-?b Hur många gånger mindre ska dosen per timme bli? Hur många gånger längre blir då avståndet?
+?b Hur många gånger mindre ska dosen per timme bli? Hur många gånger så långt blir då avståndet?
 a)
 # Ekvivalent dos: \(H=w_R\cdot D\)
 Gammastrålning har viktfaktorn 1, så 1,25 mGy per timme ger 1,25 mSv per timme.

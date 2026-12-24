@@ -1,75 +1,75 @@
 ## 4.1
 ? Vilken fart har alla elektromagnetiska vågor i vakuum? Hur hör den ihop med frekvensen och våglängden?
-# Vågsambandet: \(c=f\lambda\), lös ut \(\lambda\)
+# Vågekvationen: \(c=f\lambda\), lös ut \(\lambda\)
 $ \lambda=\frac{3,00\cdot10^8}{100\cdot10^6}=3,00~m
 = Våglängden är 3,00 m. Frekvensområdet används för FM-radio.
 ## 4.22
 ? Hur stor del av en våglängd är det mellan två bukar i en stående våg?
 # Avståndet mellan två bukar är en halv våglängd: \(\dfrac{\lambda}{2}\)
 $ \lambda=2\cdot6,1=12,2~cm
-# Vågsambandet: \(c=f\lambda\)
+# Vågekvationen: \(c=f\lambda\)
 $ c=2,45\cdot10^9\cdot0,122\approx2,99\cdot10^8~m/s
 = Våglängden är 12,2 cm. Mätningen ger ljusfarten 2,99·10⁸ m/s.
 ## 4.53
 ? Hur hör ljusets fart, frekvens och våglängd ihop?
-# Vågsambandet: \(c=f\lambda\), lös ut \(f\)
+# Vågekvationen: \(c=f\lambda\), lös ut \(f\)
 $ f=\frac{3,00\cdot10^8}{550\cdot10^{-9}}\approx5,45\cdot10^{14}~Hz
 = Ljusets frekvens är 545 THz.
 ## 4.61
 ? Vilken fart har alla elektromagnetiska vågor i vakuum? Hur hör den ihop med frekvensen och våglängden?
-# Vågsambandet: \(c=f\lambda\), lös ut \(\lambda\)
+# Vågekvationen: \(c=f\lambda\), lös ut \(\lambda\)
 $ \lambda=\frac{3,00\cdot10^8}{150\cdot10^6}=2,0~m
 = Våglängden är 2,0 m.
 ## 4.62
 ? Vilken fart har alla elektromagnetiska vågor i vakuum? Hur hör den ihop med frekvensen och våglängden?
-# Vågsambandet: \(c=f\lambda\), lös ut \(\lambda\)
+# Vågekvationen: \(c=f\lambda\), lös ut \(\lambda\)
 $ \lambda=\frac{3,00\cdot10^8}{2400\cdot10^6}=0,125~m
 = Våglängden är 0,125 m.
 ## 4.63
 ? Hur hör signalens fart, frekvens och våglängd ihop?
-# Vågsambandet: \(c=f\lambda\), lös ut \(f\)
+# Vågekvationen: \(c=f\lambda\), lös ut \(f\)
 $ f=\frac{3,00\cdot10^8}{850\cdot10^{-9}}\approx3,53\cdot10^{14}~Hz
 = Frekvensen är 3,53·10¹⁴ Hz.
 ## 4.314
 ? Vilken fart har alla elektromagnetiska vågor i vakuum? Hur hör den ihop med frekvensen och våglängden?
-# Vågsambandet: \(c=f\lambda\), lös ut \(\lambda\)
+# Vågekvationen: \(c=f\lambda\), lös ut \(\lambda\)
 $ \lambda=\frac{3,00\cdot10^8}{3,0\cdot10^9}=0,10~m
 = Våglängden är 0,10 m.
 ## 4.315
 ? Vilken fart har alla elektromagnetiska vågor i vakuum? Hur hör den ihop med frekvensen och våglängden?
-# Vågsambandet: \(c=f\lambda\), lös ut \(f\)
+# Vågekvationen: \(c=f\lambda\), lös ut \(f\)
 $ f=\frac{3,00\cdot10^8}{600\cdot10^{-9}}=5,00\cdot10^{14}~Hz
 = Frekvensen är 5,00·10¹⁴ Hz.
 ## 4.316
 ? Vilken sorts strålning har längst våglängd? Hur hör våglängd och frekvens ihop?
-# Vågsambandet: \(c=f\lambda\)
+# Vågekvationen: \(c=f\lambda\)
 Alla elektromagnetiska vågor har samma fart i vakuum. Lång våglängd betyder därför låg frekvens.
 # Från lång till kort våglängd
 Radiovågor har längst våglängd. Sedan följer mikrovågor, infrarött, synligt ljus och ultraviolett.
 = Från lägst till högst frekvens: radio – mikrovåg – infrarött – synligt – ultraviolett.
 ## 4.334
 ? Vilken fart har alla elektromagnetiska vågor i vakuum? Hur hör den ihop med frekvensen och våglängden?
-# Vågsambandet: \(c=f\lambda\), lös ut \(\lambda\)
+# Vågekvationen: \(c=f\lambda\), lös ut \(\lambda\)
 $ \lambda=\frac{3,00\cdot10^8}{4,00\cdot10^7}=7,50~m
 = Våglängden är 7,50 m.
 ## 4.335
 ? Vilken fart har alla elektromagnetiska vågor i vakuum? Hur hör den ihop med frekvensen och våglängden?
-# Vågsambandet: \(c=f\lambda\), lös ut \(\lambda\)
+# Vågekvationen: \(c=f\lambda\), lös ut \(\lambda\)
 $ \lambda=\frac{3,00\cdot10^8}{2,45\cdot10^9}\approx0,122~m
 = Våglängden är 0,122 m.
 ## 4.336
 ? Vilken fart har alla elektromagnetiska vågor i vakuum? Hur hör den ihop med frekvensen och våglängden?
-# Vågsambandet: \(c=f\lambda\), lös ut \(\lambda\)
+# Vågekvationen: \(c=f\lambda\), lös ut \(\lambda\)
 $ \lambda=\frac{3,00\cdot10^8}{5,00\cdot10^{14}}=6,00\cdot10^{-7}~m
 = Våglängden är 6,00·10⁻⁷ m.
 ## 4.337
 ? Vilken fart har alla elektromagnetiska vågor i vakuum? Hur hör den ihop med frekvensen och våglängden?
-# Vågsambandet: \(c=f\lambda\), lös ut \(f\)
+# Vågekvationen: \(c=f\lambda\), lös ut \(f\)
 $ f=\frac{3,00\cdot10^8}{10\cdot10^{-9}}=3,0\cdot10^{16}~Hz
 = Frekvensen är 3,0·10¹⁶ Hz.
 ## 4.338
 ? Vilken fart har alla elektromagnetiska vågor i vakuum? Hur hör den ihop med frekvensen och våglängden?
-# Vågsambandet: \(c=f\lambda\), lös ut \(f\)
+# Vågekvationen: \(c=f\lambda\), lös ut \(f\)
 $ f=\frac{3,00\cdot10^8}{0,15\cdot10^{-9}}=2,0\cdot10^{18}~Hz
 = Frekvensen är 2,0·10¹⁸ Hz.
 ## GY25-FY2-TEK-01
@@ -83,7 +83,7 @@ Den går igenom mjukvävnad men fångas till stor del upp i ben. Skillnaden syns
 ? Hur stor del av en våglängd är det mellan två bukar i en stående våg?
 # Avståndet mellan två bukar är en halv våglängd: \(\dfrac{\lambda}{2}\)
 $ \lambda=2\cdot6,0=12,0~cm
-# Vågsambandet: \(c=f\lambda\)
+# Vågekvationen: \(c=f\lambda\)
 $ c=2,45\cdot10^9\cdot0,120=2,94\cdot10^8~m/s
 = Mätningen ger ljusets hastighet 2,94·10⁸ m/s.
 ## 4.447
@@ -95,7 +95,7 @@ a)
 $ T=\frac{1}{105,1\cdot10^6}\approx9,51\cdot10^{-9}~s
 = Radiovågornas period är 9,51·10⁻⁹ s.
 b)
-# Vågsambandet: \(c=f\lambda\), lös ut \(\lambda\)
+# Vågekvationen: \(c=f\lambda\), lös ut \(\lambda\)
 $ \lambda=\frac{3,00\cdot10^8}{105,1\cdot10^6}\approx2,85~m
 = Radiovågornas våglängd är 2,85 m.
 ## 4.448
@@ -183,7 +183,7 @@ $ \left(\frac{6,0}{2,0}\right)^2=9
 = Intensiteten är 9 gånger mindre.
 ## 4.541
 ? Hur lång är signalens våglängd? Hur stor del av den ska antennen vara?
-# Vågsambandet: \(c=f\lambda\), lös ut \(\lambda\)
+# Vågekvationen: \(c=f\lambda\), lös ut \(\lambda\)
 $ \lambda=\frac{3,00\cdot10^8}{900\cdot10^6}\approx0,333~m
 # Antennen är en fjärdedel av våglängden: \(\dfrac{\lambda}{4}\)
 $ \frac{0,333}{4}\approx0,083~m

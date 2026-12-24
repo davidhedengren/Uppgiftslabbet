@@ -2581,13 +2581,13 @@
 ? Vad ska 7 multipliceras med för att det ska bli 28?
 
 ## 0.801
-? I vilken av tabellerna är \(y\) lika många gånger större än \(x\) i varje kolumn?
+? I vilken av tabellerna är \(y\) lika många gånger så stort som \(x\) i varje kolumn?
 
 ## 0.802
 ? Hur mycket ris går det åt till en portion?
 
 ## 0.803
-? Hur många gånger större är \(y\) än \(x\) i den markerade punkten?
+? Hur många gånger så stort är \(y\) som \(x\) i den markerade punkten?
 
 ## 0.804
 ? Vad kostar 1 kg i butik A? Vad kostar 1 kg i butik B?
@@ -2596,7 +2596,7 @@
 ? Hur många gånger bredare blir fotot? Vad händer då med höjden?
 
 ## 0.830
-? Hur många gånger större är 13,5 än 3?
+? Hur många gånger så stort är 13,5 som 3?
 
 ## 0.831
 ? I vilken av tabellerna är kvoten mellan \(y\) och \(x\) hela tiden lika stor?
@@ -2698,7 +2698,7 @@
 ? Hur många procent får användas till nu? Hur långt räcker 20 %?
 
 ## 0.1259
-? Hur många gånger större får bredden bli? Hur många gånger större får höjden bli?
+? Hur många gånger så stor får bredden bli? Hur många gånger så stor får höjden bli?
 
 ## 0.1260
 ? Hur lång är sträckan? Hur lång tid tar den för Sam?
@@ -2719,7 +2719,7 @@
 ? Hur många gånger bredare blir bilden, från 12 cm till 15 cm?
 
 ## 0.1394
-? Hur många gånger större är mätarens värde än den verkliga halten?
+? Hur många gånger så stort är mätarens värde som den verkliga halten?
 
 ## 0.1395
 ? Hur många kartonger fyller varje linje på en minut? Vad blir det tillsammans?
@@ -2736,7 +2736,7 @@
 ## 7.01
 ? Hur mycket fisk är det i en portion? Hur mycket är det i 30?
 ?a Hur många portioner ska de 1,8 kg fisk fördelas på?
-?b Hur många gånger fler portioner är 30 än 12?
+?b Hur många gånger så många portioner är 30 som 12?
 
 ## 7.09
 ? Hur mycket koncentrat och vatten finns i den färdiga saften? Hur stor andel av varje är det som är kvar?
@@ -2771,7 +2771,7 @@
 ## 7.142
 ? Hur mycket potatis är det i en portion? Hur många portioner behövs i varje del?
 ?a Hur många portioner ska de 900 grammen räcka till?
-?b Hur många gånger fler portioner är 15 än 6?
+?b Hur många gånger så många portioner är 15 som 6?
 ?c Hur mycket är 10 gånger mängden till en portion?
 
 ## 7.143
@@ -2856,7 +2856,7 @@
 ? Hur många milligram ska barnet ha per kilogram? Vad väger barnet?
 
 ## 7.726
-? I vilken av tabellerna är \(y\) alltid lika många gånger större än \(x\)?
+? I vilken av tabellerna är \(y\) alltid lika många gånger så stort som \(x\)?
 
 ## 7.727
 ? Vad kostar 1 m av tyget? Vad kostar då 3,5 m?
@@ -5727,7 +5727,7 @@
 
 ## 4.142
 ? Vad ska 6 multipliceras med för att bli 9? Hur lång är \(\vec u\) jämfört med 25?
-?b Hur lång är \(\vec u\)? Hur lång är \(\vec v\)? Hur många gånger längre är den ena?
+?b Hur lång är \(\vec u\)? Hur lång är \(\vec v\)? Hur många gånger så lång är den ena som den andra?
 
 ## 4.156
 ? Vad är kvadraten på varje komponent? Vilken av summorna har ingen jämn rot?
@@ -6387,7 +6387,7 @@
 ?c Hur många centimeter är 3,5 gånger 25?
 
 ## 7.93
-? Hur många gånger större är den stora skyltens area? Vilket tal gånger sig självt ger det?
+? Hur många gånger så stor är den stora skyltens area? Vilket tal gånger sig självt ger det?
 
 ## 7.94
 ? Hur många centimeter är 4,6 m? Hur många gånger mindre är modellen?
@@ -7037,7 +7037,7 @@
 ? Vad händer med \(\frac Cx\) när \(x\) blir tre gånger så stort?
 
 ## 2.455
-? Hur många gånger större är 105 än 70? Vad blir det talet i kvadrat?
+? Hur många gånger så stort är 105 som 70? Vad blir det talet i kvadrat?
 
 ## 2.526
 ? Vad är \(3^3\)? Vad är dubbla det?

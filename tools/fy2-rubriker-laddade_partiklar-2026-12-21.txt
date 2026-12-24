@@ -40,7 +40,7 @@ $ T=\frac{2\pi\cdot1,67\cdot10^{-27}}{1,602\cdot10^{-19}\cdot1,5}\approx4,37\cdo
 $ f=\frac{1}{4,37\cdot10^{-8}}\approx2,3\cdot10^7~Hz
 = Omloppstiden beror inte på farten. Protonen gör 2,3·10⁷ varv per sekund.
 ## 3.45
-? Hur stor är den magnetiska kraften? Hur många gånger större är den än tyngdkraften?
+? Hur stor är den magnetiska kraften? Hur många gånger så stor som tyngdkraften är den?
 # Magnetisk kraft på en laddning vinkelrätt mot fältet: \(F=evB\)
 $ F=1,602\cdot10^{-19}\cdot3,0\cdot10^6\cdot0,25\approx1,20\cdot10^{-13}~N
 # Tyngdkraften: \(F_g=mg\)

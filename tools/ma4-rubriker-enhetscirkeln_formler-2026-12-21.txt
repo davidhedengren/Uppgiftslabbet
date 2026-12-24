@@ -31,6 +31,6 @@ $ v=45^\circ+n\cdot90^\circ
 $ \cos^2v=1-\left(\frac35\right)^2=\frac{16}{25}
 $ \cos v=\frac45
 Cosinus är positiv i första kvadranten.
-# Dubbla vinkeln: \(\sin2v=2\sin v\cos v\)
+# Dubbla vinkeln för sinus: \(\sin2v=2\sin v\cos v\)
 $ \sin2v=2\cdot\frac35\cdot\frac45=\frac{24}{25}
 = \(\sin2v=\frac{24}{25}\). Tecknet är positivt eftersom både \(\sin v\) och \(\cos v\) är positiva i första kvadranten.
