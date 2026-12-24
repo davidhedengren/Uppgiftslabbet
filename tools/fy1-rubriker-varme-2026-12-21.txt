@@ -179,7 +179,7 @@ $ m=\frac{E}{c\Delta T}=\frac{84 000}{4200\cdot20}=1,0~kg
 
 ## 7.13
 ? Hur stor massa har vattnet som används under duschen?
-?a Hur stor massa har vattnet, och hur mycket ökar temperaturen?
+?a Hur många grader ökar vattnets temperatur? Vilket samband ger energin?
 ?b Vad kostar en kilowattimme?
 ?c Hur många minuter kortare blir duschen varje dag?
 a)

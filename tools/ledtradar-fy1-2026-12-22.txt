@@ -70,7 +70,7 @@
 ## 3.386
 ? Vilka storheter är kända på varje sträcka? Accelerationen är densamma hela vägen.
 ?a Hur lång är hela sträckan AC? Hur långt hade bilen kommit med konstant fart?
-?b Vilken acceleration har bilen? Vilket samband klarar sig utan tiden?
+?b Vilket samband mellan fart, acceleration och sträcka klarar sig utan tiden?
 ?d Vilken acceleration har den andra bilen? Hur många m/s ökar farten?
 ## 3.387
 ? Vilken fart har bilen i B? Räkna på de två delsträckorna var för sig.
@@ -150,10 +150,10 @@
 ?d Hur stor kraft krävs för att ge 1 kg den accelerationen?
 ## 4.678
 ?a Hur många newton blir det på varje kilogram av Pelle?
-?b Vilken acceleration har Pelle? Vilken fart hade han från början?
+?b Vilken fart hade Pelle från början? Hur mycket ändras farten på 1,50 s?
 ## 4.679
 ?a Hur stor massa ska kraften 32 N accelerera?
-?b Vilken acceleration har cyklisten? Vilken fart hade cyklisten från början?
+?b Vilken fart hade cyklisten från början? Hur mycket ändras farten på 8,0 s?
 ## 4.680
 ?a Vilken kraft bromsar slalomåkaren? Hur hör den ihop med accelerationen?
 ?b Hur stor är retardationen? Vilket samband klarar sig utan tiden?
@@ -162,23 +162,23 @@
 ?b Hur stor acceleration får bollen? Hur länge varar sparken?
 ## 4.682
 ?b Hur många m/s ökar farten? Hur mycket blir det varje sekund?
-?c Hur stor är accelerationen? Hur hör den ihop med kraften?
+?c Hur hör accelerationen ihop med kraften? Vilken massa accelereras?
 ## 4.683
 ?b Hur lång tid tar inbromsningen? Hur mycket minskar farten under tiden?
-?c Hur stor är retardationen? Hur hör den ihop med kraften?
+?c Hur hör retardationen ihop med kraften? Åt vilket håll är kraften riktad?
 ## 4.684
 ?a Vad är farten i m/s? Vilket samband klarar sig utan tiden?
-?b Hur stor är retardationen? Hur hör den ihop med kraften?
+?b Hur hör retardationen ihop med kraften? Åt vilket håll är kraften riktad?
 ## 4.685
 ?a Hur stor kraft ger de två motorerna tillsammans?
 ?b Vilken fart hade planet från början? Hur mycket ökar den varje sekund?
 ?c Vilken fart hade planet från början? Hur beror sträckan då på tiden?
 ## 4.686
 ?b Hur många m/s ökar farten? Hur mycket blir det varje sekund?
-?c Hur stor är accelerationen? Hur hör den ihop med kraften?
+?c Hur hör accelerationen ihop med kraften? Vad är kraften i newton?
 ## 4.687
 ?a Vad är massan i kilogram? Hur hör den ihop med kraften och retardationen?
-?c Hur stor är retardationen? Vilket samband klarar sig utan tiden?
+?c Vilket samband mellan fart, acceleration och sträcka klarar sig utan tiden?
 ## 4.689
 ?a Vilken massa har en proton? Hur hör den ihop med kraften och accelerationen?
 ?b Vilken fart hade protonen från början? Hur beror sträckan då på tiden?
@@ -238,8 +238,8 @@
 ?a Vilken kraft är störst när hopparen accelererar nedåt? Hur stor är skillnaden?
 ?b Hur stor är den resulterande kraften när farten är konstant?
 ## 4.724
-?b Vilken acceleration har brandmannen? Vilket samband klarar sig utan tiden?
-?c Vilken fart har brandmannen vid golvet? På hur lång sträcka bromsas den bort?
+?b Vilken fart hade brandmannen från början? Vilket samband klarar sig utan tiden?
+?c På hur lång sträcka bromsas farten bort? Hur hör accelerationen ihop med kraftsumman?
 ## 4.726
 ? Hur stor acceleration ger kraften? Hur mycket ökar farten varje sekund?
 ## 4.727

@@ -113,7 +113,7 @@ $ 2\cdot\frac{\Delta T}{T}=\frac{2\cdot0,02}{1,79}\approx0,022=2,2\ \%
 ## 2.488
 ? Lamporna svänger som pendlar. Vilka storheter bestämmer perioden?
 ?a Lamporna svänger som pendlar. Vilka storheter bestämmer perioden?
-?b Hur lång tid tar en svängning? Hur många hinns med på en sekund?
+?b Hur många svängningar hinns med på en sekund?
 # Pendelns period: \(T=2\pi\sqrt{\dfrac{l}{g}}\)
 $ T=2\pi\sqrt{\frac{1,50}{9,82}}\approx2,46~s
 a)
@@ -141,7 +141,7 @@ $ 2,841348-2,834113=0,007235~s
 ## 2.492
 ? Hur lång tid tar en svängning? I vilket samband finns period och längd?
 ?a Hur lång tid tar en enda svängning?
-?b Vilken period har pendeln? Hur löser du ut längden ur formeln för perioden?
+?b Hur löser du ut längden ur formeln för perioden?
 a)
 # Perioden är tiden för en hel svängning
 $ T=\frac{32}{25}=1,28~s
@@ -252,7 +252,7 @@ $ 86 400-86 312,0=88,0~s
 ?a Vilka storheter bestämmer perioden för en pendel med små utslag?
 ?b Vilken komposant av tyngdkraften är riktad längs cirkelbågen?
 ?c Hur mycket högre är kulan vid 12° än i den lägsta punkten?
-?d Vilken fart har kulan i den lägsta punkten? Åt vilket håll är accelerationen riktad där?
+?d Vilka krafter verkar på kulan i den lägsta punkten? Åt vilket håll är accelerationen riktad där?
 a)
 # Pendelns period: \(T=2\pi\sqrt{\dfrac{l}{g}}\)
 $ T=2\pi\sqrt{\frac{0,85}{9,82}}\approx1,849~s

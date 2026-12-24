@@ -148,8 +148,8 @@ De kan kännas i kroppen och få fönster att skallra.
 ## 2.321
 ? Över vilken yta har effekten spridits på avståndet 4,3 m? Vad är lika på alla avstånd?
 ?a Över vilken yta har effekten spridits på avståndet 4,3 m?
-?b Vilken effekt har källan? Över vilken yta har den spridits på 3,1 m avstånd?
-?c Vilken effekt har källan? Hur många sekunder är en timme?
+?b Över hur stor yta har effekten spridits på 3,1 m avstånd?
+?c Hur hör energi och effekt ihop? Hur många sekunder är en timme?
 # Effekten sprids över ett klot: \(I=\dfrac{P}{4\pi r^2}\), lös ut \(P\)
 $ P=0,026\cdot4\pi\cdot4,3^2\approx6,04~W
 a)
@@ -165,8 +165,8 @@ $ E=6,04\cdot3600\approx22 000~J
 ## 2.322
 ? Vilken intensitet motsvarar 55 dB? Hur stor del av ljudet träffar trumhinnan?
 ?a Vilket samband finns mellan ljudnivå och intensitet?
-?b Vilken intensitet har ljudet? Hur stor effekt träffar trumhinnan?
-?c Hur mycket energi tar trumhinnan emot på en sekund? Hur många sekunder går det på ett år?
+?b Hur stor effekt träffar trumhinnan? Vad betyder enheten W/m²?
+?c Hur många sekunder behövs det för 1,0 J? Hur många sekunder går det på ett år?
 # Intensiteten: \(I=I_0\cdot10^{L/10}\)
 \(I_0=10^{-12}\) W/m² är hörtröskeln.
 $ I=10^{-12}\cdot10^{55/10}\approx3,16\cdot10^{-7}~W/m^2
@@ -211,7 +211,7 @@ $ r_2=\sqrt{6,19}\approx2,5~m
 ## 2.325
 ? Vilken intensitet motsvarar 20 dB? Hur stor area har trumhinnan?
 ?a Vilken intensitet motsvarar 20 dB? Hur stor area har trumhinnan?
-?b Hur mycket energi tar trumhinnan emot? Hur hör rörelseenergi och fart ihop?
+?b Hur hör rörelseenergi och fart ihop? Vad är 2,0 mg i kilogram?
 # Intensiteten: \(I=I_0\cdot10^{L/10}\)
 \(I_0=10^{-12}\) W/m² är hörtröskeln.
 $ I=10^{-12}\cdot10^{20/10}=10^{-10}~W/m^2
@@ -229,7 +229,7 @@ $ v=\sqrt{\frac{2\cdot5,54\cdot10^{-15}}{2,0\cdot10^{-6}}}\approx7,4\cdot10^{-5}
 ## 2.326
 ? Vilken intensitet motsvarar 110 dB? Hur stor area har trumhinnan?
 ?a Vilken intensitet motsvarar 110 dB? Hur stor area har trumhinnan?
-?b Hur mycket energi tar trumhinnan emot? Hur hör rörelseenergi och fart ihop?
+?b Hur hör rörelseenergi och fart ihop? Vad är 2,0 mg i kilogram?
 # Intensiteten: \(I=I_0\cdot10^{L/10}\)
 \(I_0=10^{-12}\) W/m² är hörtröskeln.
 $ I=10^{-12}\cdot10^{110/10}=0,10~W/m^2
@@ -330,7 +330,7 @@ $ 4\cdot4=16
 ? Kan man addera decibeltal? Vad behöver du räkna om ljudnivåerna till?
 ?a Vilken ljudnivå ger den starkaste maskinen? Vilken intensitet motsvarar den?
 ?b Kan man addera decibeltal? Vad behöver du räkna om ljudnivåerna till?
-?c Vilken är den totala intensiteten? Kan man addera decibeltal?
+?c Kan man addera decibeltal? Hur räknar du om en intensitet till ljudnivå?
 a)
 # Den starkaste maskinen ger 93 dB: \(I=I_0\cdot10^{L/10}\)
 \(I_0=10^{-12}\) W/m² är hörtröskeln.
@@ -371,7 +371,7 @@ $ L=50+46=96~dB
 ## 2.339
 ? Kan man addera decibeltal? Vad behöver du räkna om ljudnivåerna till?
 ?a Vilka intensiteter motsvarar 80,0 dB och 75,0 dB?
-?b Vilken är den totala intensiteten? Vilken ljudnivå motsvarar den?
+?b Vilken intensitet jämför man med? Hur räknar du om en intensitet till ljudnivå?
 # Räkna om ljudnivåerna: \(I=I_0\cdot10^{L/10}\)
 \(I_0=10^{-12}\) W/m² är hörtröskeln.
 $ I_1=10^{-12}\cdot10^{80,0/10}=1,00\cdot10^{-4}~W/m^2
@@ -477,8 +477,8 @@ I verkligheten dämpas ljudet av luft och mark, så det hörs inte så långt.
 ## 2.350
 ? Hur stor effekt går ut genom öppningarna? Över vilken yta sprids den sedan?
 ?a Vilken intensitet motsvarar 101 dB? Hur stor effekt går ut genom öppningarna?
-?b Hur stor effekt går ut genom öppningarna? Över vilken yta har den spridits 1,00 km bort?
-?c Vilken ljudnivå skulle det vara utan dämpning? Hur mycket dämpas ljudet på 1,00 km?
+?b Över hur stor yta har effekten spridits 1,00 km bort?
+?c Hur många decibel dämpas ljudet på 1,00 km?
 # Intensiteten i kyrkan: \(I=I_0\cdot10^{L/10}\)
 \(I_0=10^{-12}\) W/m² är hörtröskeln.
 $ I=10^{-12}\cdot10^{101/10}\approx0,0126~W/m^2

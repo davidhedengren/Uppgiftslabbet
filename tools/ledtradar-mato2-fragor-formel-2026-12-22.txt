@@ -173,7 +173,7 @@
 ## 1.194
 ? Vad blir \(\cos x\) när det står ensamt? Vilka två punkter på enhetscirkeln har den x-koordinaten?
 ## 1.529
-? Hur lång är signalens period? Hur många nollställen har cosinus på en period?
+? Hur stor är signalens period? Hur många nollställen har cosinus på en period?
 ## 1.203
 ? Vad händer om du samlar allt i ett led och skriver om \(\sin2x\)? Vilken faktor är gemensam?
 ## 1.204

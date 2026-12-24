@@ -149,7 +149,7 @@ LED = {
         },
         '2.370': {
             'a': 'Vilken grundton har röret? Vilka multipler av den är möjliga, och vilken är den första över 500 Hz?',
-            'b': 'Vilken grundton har röret? Vilka multipler av den är möjliga, och vilken är den sista under 1 500 Hz?',
+            'b': 'Vilka multipler av grundtonen är möjliga i ett halvöppet rör? Vilken är den sista under 1 500 Hz?',
         },
         '4.367': {
             'a': 'Hur stor är skillnaden mellan \\(\\frac{1}{1^2}\\) och \\(\\frac{1}{2^2}\\)? Vad ska den multipliceras med?',

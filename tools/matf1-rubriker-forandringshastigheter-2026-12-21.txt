@@ -385,9 +385,9 @@ $ -\sin v\cdot\frac{dv}{dt}=\frac{1}{13}\cdot\frac{dx}{dt}
 $ \sqrt{13^2-12^2}=5~m
 $ \sin v=\frac{5}{13}
 # Sätt in värdena
-$ -\frac{5}{13}\cdot\frac{dv}{dt}=\frac{5,0}{13}
-$ \frac{dv}{dt}=-1,0~rad/s
-= \(\frac{dv}{dt}=-1,0\) rad/s. Vinkeln minskar.
+$ -\frac{5}{13}\cdot\frac{dv}{dt}=\frac{0,50}{13}
+$ \frac{dv}{dt}=-0,10~rad/s
+= \(\frac{dv}{dt}=-0,10\) rad/s. Vinkeln minskar.
 ## 3.245
 ? Vilken trigonometrisk funktion ger ett samband mellan vinkeln, sträckan längs banan och avståndet 5,0 m?
 # Tangens ger sambandet mellan vinkeln och sträckan
@@ -924,9 +924,9 @@ $ y=\sqrt{25-3,0^2}=4,0~m
 Stegens längd är konstant, så högerledets derivata är 0.
 $ 2x\cdot\frac{dx}{dt}+2y\cdot\frac{dy}{dt}=0
 # Sätt in värdena
-$ 2\cdot3,0\cdot10+2\cdot4,0\cdot\frac{dy}{dt}=0
-$ \frac{dy}{dt}=-\frac{60}{8,0}=-7,5~m/s
-= \(\frac{dy}{dt}=-7,5\) m/s. Stegens övre ände rör sig nedåt.
+$ 2\cdot3,0\cdot1,0+2\cdot4,0\cdot\frac{dy}{dt}=0
+$ \frac{dy}{dt}=-\frac{6,0}{8,0}=-0,75~m/s
+= \(\frac{dy}{dt}=-0,75\) m/s. Stegens övre ände rör sig nedåt.
 ## 3.310
 ? Vilket samband ger de två hastigheterna? Vilken sida i triangeln kan man då bestämma?
 # Pythagoras sats
@@ -936,9 +936,9 @@ $ x^2+y^2=L^2
 Stegens längd är konstant, så högerledets derivata är 0.
 $ 2x\cdot\frac{dx}{dt}+2y\cdot\frac{dy}{dt}=0
 # Bestäm höjden på väggen
-Den övre änden glider nedåt, så \(\frac{dy}{dt}=-7,6\) m/s.
-$ 2\cdot1,8\cdot8,2+2y\cdot(-7,6)=0
-$ y=\frac{29,52}{15,2}\approx1,94~m
+Den övre änden glider nedåt, så \(\frac{dy}{dt}=-0,76\) m/s.
+$ 2\cdot1,8\cdot0,82+2y\cdot(-0,76)=0
+$ y=\frac{2,952}{1,52}\approx1,94~m
 # Beräkna stegens längd
 $ L\approx\sqrt{1,8^2+1,94^2}\approx2,6~m
 = Stegen är cirka 2,6 m lång.

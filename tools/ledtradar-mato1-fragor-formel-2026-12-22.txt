@@ -3656,7 +3656,7 @@
 ? Vad blir motorcykelns hastighet som funktion av tiden? Vad är den när \(t=2\)?
 
 ## 3.850
-? Vad blir tågets hastighet som funktion av tiden? Vad är den när \(t=3\)?
+? Vad blir motorcykelns hastighet som funktion av tiden? Vad är den när \(t=3\)?
 
 ## 3.939
 ? Hur får du skidåkarens hastighet av läget? Vad blir den när \(t=1\)?
@@ -3803,7 +3803,7 @@
 ? Vad är skillnaden mellan funktionsvärdena vid \(x=1{,}01\) och \(x=0{,}99\)? Blir den positiv eller negativ?
 
 ## 2.96
-? Hur långt har cyklisten kört vid \(t=1\) och vid \(t=3\)? Hur lång tid går det mellan dem?
+? Hur långt har bilen kört vid \(t=1\) och vid \(t=3\)? Hur lång tid går det mellan dem?
 
 ## 2.136
 ? Var är partikeln vid intervallets två ändpunkter? Vad är derivatan i en enda tidpunkt?
@@ -6934,7 +6934,7 @@
 ? Hur många gånger får flödet plats i volymen? Vad händer med \(x\)?
 
 ## 1.883
-? Vad ska det totala priset delas med? Vad händer då med nämnaren?
+? Vad ska den totala vikten delas med? Vad händer då med nämnaren?
 
 ## 1.884
 ? Vilken faktor finns i både täljaren och nämnaren? Vad blir kvar?

@@ -105,7 +105,7 @@ $ H=10\cdot0,45=4,5~mSv
 ? Du vet dosen för ett år. Hur får du dosen för en annan tid?
 ?a Hur stor blir dosen om samma dos kommer 40 år i rad?
 ?b Skriv dosen i mikrosievert. Hur många dygn ska den fördelas på?
-?c Hur stor är bakgrundsdosen för ett dygn?
+?c Vilka två stråldoser jämförs? Hur många gånger ryms den ena i den andra?
 a)
 # Total dos: \(H=\text{antal år}\cdot\text{årsdosen}\)
 $ H=40\cdot2,4=96~mSv
@@ -208,8 +208,8 @@ $ H=27,5\cdot1,25\approx34,4~µSv
 ## 9.98
 ? Skriv årsdosen i mikrosievert. Hur många dygn ska den fördelas på?
 ?a Skriv årsdosen i mikrosievert. Hur många dygn ska den fördelas på?
-?b Hur stor är bakgrundsdosen för ett dygn?
-?c Hur stor är bakgrundsdosen för ett dygn?
+?b Vilka två stråldoser jämförs? Hur många gånger ryms den ena i den andra?
+?c Vilka två stråldoser jämförs? Har de samma enhet?
 a)
 # Dosen per dygn: \(\frac{\text{årsdosen}}{365}\)
 Årsdosen 2,4 mSv är 2 400 µSv.

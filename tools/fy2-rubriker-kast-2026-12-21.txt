@@ -740,7 +740,7 @@ $ y=0,20+23,5\cdot\sin20^\circ\cdot0,815-\frac{9,82\cdot0,815^2}{2}\approx3,5~m
 ## 1.73
 ? Dela upp farten två gånger: först med höjdvinkeln och sedan med sidvinkeln. Vilken del bestämmer tiden till mållinjen?
 ?a Rita farten som hypotenusa. Vilken katet ligger längs marken?
-?b Vilken fart har bollen i markplanet? Vilken del av den är riktad rakt mot mållinjen?
+?b Vilken del av farten i markplanet är riktad rakt mot mållinjen? Vilken av komposanterna avgör tiden?
 ?c När når bollen mållinjen? Hur högt och hur långt åt sidan är den då?
 # Farten i markplanet: \(v_\text{plan}=v_0\cos18^\circ\)
 $ v_\text{plan}=22\cdot\cos18^\circ\approx20,92~m/s
@@ -840,7 +840,7 @@ Den klippta delen når 15 m från mittlinjen.
 ? Rita två rätvinkliga trianglar: en sedd från sidan och en sedd uppifrån. Vilken sida har de gemensam?
 ?a Rita farten som hypotenusa. Vilken katet är lodrät?
 ?b Rita farten som hypotenusa. Vilken katet ligger längs marken?
-?c Vilken fart har bollen i markplanet? Vilken katet är riktad längs mittlinjen?
+?c Rita farten i markplanet som hypotenusa. Vilken katet är riktad längs mittlinjen?
 a)
 # Lodrät komposant: \(v_{0y}=v_0\sin25^\circ\)
 $ v_{0y}=20\cdot\sin25^\circ\approx8,5~m/s
@@ -972,7 +972,7 @@ $ v=\sqrt{5,00^2+2\cdot9,82\cdot1,1}\approx6,8~m/s
 ## 1.119
 ? Hur mycket ändras hastigheten varje sekund?
 ?a Hur mycket har hastigheten minskat på 2,0 s?
-?b Vilken utgångsfart hade stenen? Hur mycket ändras hastigheten på 5,0 s?
+?b Hur mycket ändras hastigheten på 5,0 s? Vad betyder det om hastigheten blir negativ?
 a)
 # Hastighet: \(v=v_0-gt\), lös ut \(v_0\)
 $ v_0=v+gt
@@ -1001,7 +1001,7 @@ $ h=\frac{434}{2\cdot9,82}\approx22~m
 ? Rörelsen har två faser. Vilken acceleration har raketen i varje fas?
 ?a Vilken acceleration har raketen så länge motorn går?
 ?b Hur högt är raketen när bränslet tar slut? Vilken fart har den då?
-?c Hur högt når raketen? Vilken acceleration har den på vägen ned?
+?c Vilken fart har raketen i den högsta punkten? Vilken acceleration har den på vägen ned?
 a)
 # Fart vid konstant acceleration: \(v=at\)
 $ v=24,9\cdot4,00=99,6~m/s
@@ -1120,7 +1120,7 @@ $ x=5,3\cdot0,638\approx3,4~m
 ## 1.133
 ? Hur långt faller hopparen innan fallskärmen vecklas ut? Hur rör sig hopparen vågrätt under tiden?
 ?a Hur långt faller hopparen innan fallskärmen vecklas ut?
-?b Hur länge pågår det fria fallet? Vilken fart har hopparen vågrätt?
+?b Vilken fart har hopparen vågrätt? Ändras den farten under fallet?
 # Fallhöjden
 $ 910-150=760~m
 # Lodrätt är rörelsen fritt fall: \(h=\dfrac{gt^2}{2}\)

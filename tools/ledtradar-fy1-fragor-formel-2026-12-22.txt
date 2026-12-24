@@ -3295,7 +3295,7 @@
 
 ## 4.687
 ? Hur många m/s är 100 km/h? Hur många newton får varje kilogram?
-?b Hur stor är retardationen? Hur många m/s ska bromsas bort?
+?b Hur många m/s ska bromsas bort? Hur mycket minskar farten varje sekund?
 
 ## 4.688
 ? Hur mycket minskar farten varje sekund? Hur många kilogram ska bromsas?
@@ -6469,7 +6469,7 @@
 ? Hur ändras lägesenergin och rörelseenergin från A till C? Vad tar motståndet?
 
 ## 5.226
-?b Hur stort arbete gör kraften på kvasten? Vilket tecken har friktionens arbete?
+?b Hur stort arbete uträttar kraften på kvasten? Vilket tecken har friktionens arbete?
 
 ## 5.338
 ? Vad är 10 i kvadrat? Hur mycket är hälften av massan gånger det?
@@ -6493,7 +6493,7 @@
 ? Vad är 4,0 i kvadrat? Vilken massa ger då 24 J?
 
 ## 5.356
-? Hur stort arbete gör dragkraften? Hur stort är friktionens, och vilket tecken har det?
+? Hur stort arbete uträttar dragkraften? Hur stort är friktionens, och vilket tecken har det?
 
 ## 5.473
 ?c Hur mycket av 563 J är rörelseenergi?
@@ -6616,7 +6616,7 @@
 
 ## 5.517
 ?a Hur stor är friktionen? Hur stort är arbetet av båda krafterna tillsammans?
-?b Hur stort arbete gör dragkraften? Hur mycket av det blev rörelseenergi?
+?b Hur stort arbete uträttar dragkraften? Hur mycket av det blev rörelseenergi?
 
 ## 5.518
 ?a Hur högt kommer klossen med 5,0 m/s? Hur lång sträcka är det längs planet?
@@ -6637,13 +6637,13 @@
 ?b Hur mycket lägesenergi förlorar föremålet? Hur mycket av den tar luften?
 
 ## 5.538
-? Hur stort arbete gör repet längs golvet? Hur mycket ökar rörelseenergin?
+? Hur stort arbete uträttar repet längs golvet? Hur mycket ökar rörelseenergin?
 
 ## 5.539
 ? Hur ändras cyklistens lägesenergi och rörelseenergi? Hur mycket tar motståndet?
 
 ## 5.540
-? Hur stort arbete gör motorn på en minut? Vilka tre poster delas det på?
+? Hur stort arbete uträttar motorn på en minut? Vilka tre poster delas det på?
 
 ## 5.541
 ? Hur stor är friktionens arbete på 3,0 m? Hjälper eller bromsar tyngdkraften i varje fall?
@@ -6682,7 +6682,7 @@
 ?b Hur många meter sjunker Petra på 180 m väg? Hur mycket energi tar motståndet?
 
 ## 5.545
-? Hur stort arbete gör dragkraften, tyngdkraften och friktionen på 4,0 m?
+? Hur stort arbete uträttar dragkraften, tyngdkraften och friktionen på 4,0 m?
 
 ## 5.546
 ? Vad ska motorns arbete räcka till? Hur många joule uträttas varje sekund?
@@ -6690,7 +6690,7 @@
 ?b Hur många joule är 2,1 MJ?
 
 ## 5.548
-?b Hur stort arbete gör motorn på 10 s? Hur mycket är kvar till sträckan när farten har ökat?
+?b Hur stort arbete uträttar motorn på 10 s? Hur mycket är kvar till sträckan när farten har ökat?
 
 ## 5.549
 ? Hur mycket energi ger motorn på 10 s? Hur mycket blir lägesenergi och rörelseenergi?
@@ -6739,7 +6739,7 @@
 ? Hur stor är rörelseenergin vid 20 m/s? Hur stor var den vid 10 m/s?
 
 ## 5.710
-? Hur stort arbete gör kraften på 1,5 m? Vart tar energin vägen?
+? Hur stort arbete uträttar kraften på 1,5 m? Vart tar energin vägen?
 
 ## 5.711
 ? Hur mycket lägesenergi har varje kilogram överst? Vad blir den till?
@@ -6933,18 +6933,18 @@
 ? Vilka energier tillförs, och vilka försvinner? Vad är lika oavsett vägens form?
 
 ## 5.220
-? Hur stort arbete gör motorn på en minut? Hur mycket är kvar till höjden?
+? Hur stort arbete uträttar motorn på en minut? Hur mycket är kvar till höjden?
 
 ## 5.225
 ?b Hur många meter sjunker Petra? Vilket tecken har motståndets arbete?
 
 ## 5.238
-? Hur stort arbete gör dragkraften? Hur mycket går till höjden och friktionen?
+? Hur stort arbete uträttar dragkraften? Hur mycket går till höjden och friktionen?
 
 ## 5.239
 ? Hur många meter stiger bilen? Vilka tre poster ska motorn täcka?
 ?a Vad är sinus för en vinkel med tangens 0,225? Hur mycket högre upp kommer bilen?
-?b Hur stort arbete gör motorn varje sekund under de 50 s?
+?b Hur stort arbete uträttar motorn varje sekund under de 50 s?
 
 ## 5.240
 ? Hur stort är arbetet av båda krafterna? Hur många gånger större är rörelseenergin till slut?

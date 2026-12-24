@@ -213,7 +213,7 @@
 ## 4.453
 ? Vilken strålning tar kroppen emot från omgivningen? Hur får du energi ur effekt och tid?
 ## 4.454
-? Vilken form har trådens yta, och hur stor är den? Vad betyder det att tråden strålar 60 % av vad en svart kropp gör?
+? Vilken form har trådens yta, och hur stor är den? Vad betyder det att tråden strålar 60 % av vad en svartkropp gör?
 ## 4.455
 ? Vilka två temperaturer behövs, och i vilken enhet? Hur stor yta har en meter av röret?
 ## 4.456

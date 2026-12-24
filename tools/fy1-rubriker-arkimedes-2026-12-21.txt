@@ -1607,7 +1607,7 @@ $ t=\sqrt{\frac{2s}{a}}=\sqrt{\frac{2\cdot3,0}{8,72}}\approx0,83~s
 = 0,83 s.
 
 ## 6.502
-? Hur stort arbete gör den resulterande kraften på bollen under vattnet? Vad blir det för energi sedan?
+? Hur stort arbete uträttar den resulterande kraften på bollen under vattnet? Vad blir det för energi sedan?
 # Arkimedes princip: \(F_L=\rho Vg\)
 Bollens volym är \(\dfrac{4\pi\cdot0,10^3}{3}\approx0,00419\) m³.
 $ F_L=1000\cdot0,00419\cdot9,82\approx41,1~N

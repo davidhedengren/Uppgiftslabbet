@@ -127,7 +127,7 @@ $ I=\frac{10}{\pi\cdot(42,5\cdot10^3)^2}\approx1,8\cdot10^{-9}~W/m^2
 ## 4.499
 ? Hur stor effekt träffar en kvadratmeter segel? Hur stor acceleration ger kraften?
 ?a Hur stor effekt träffar en kvadratmeter segel?
-?b Hur stor kraft verkar på varje kvadratmeter? Vilken acceleration ger den?
+?b Vilken acceleration ger kraften? Hur många sekunder är 24 h?
 # Kraften vid reflektion: \(F=\dfrac{2P}{c}\)
 Effekten är 1,30 kW på en kvadratmeter.
 $ F=\frac{2\cdot1,30\cdot10^3}{3,00\cdot10^8}\approx8,67\cdot10^{-6}~N

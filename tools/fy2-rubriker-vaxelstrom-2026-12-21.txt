@@ -236,7 +236,7 @@ $ \hat u=12,7\cdot\frac{2500}{1100}\approx28,9~V
 ## 3.404
 ? Hur stor är vinkelhastigheten? Vilka storheter bestämmer toppvärdet?
 ?a Hur stor är vinkelhastigheten? Vilka storheter bestämmer toppvärdet?
-?b Hur stort är toppvärdet? Hur hör effektivvärdet ihop med det?
+?b Hur hör effektivvärdet ihop med toppvärdet?
 ?c Hur beror spänningen på hur snabbt spolen roterar?
 a)
 # Vinkelhastigheten: \(\omega=2\pi f\)
@@ -304,9 +304,9 @@ $ f=\frac{104}{2\pi}\approx16,6
 ## 3.407
 ? Hur stor är vinkelhastigheten när ett kvarts varv tar 0,335 s?
 ?a Hur många radianer är 90°? Vilka storheter bestämmer toppvärdet?
-?b Hur stort är spänningens toppvärde? Hur hör effektivvärdet ihop med det?
-?c Hur stort är spänningens toppvärde? Vilket samband finns mellan spänning, resistans och ström?
-?d Hur stort är strömmens toppvärde? Hur hör effektivvärdet ihop med det?
+?b Hur hör effektivvärdet ihop med toppvärdet?
+?c Vilket samband finns mellan spänning, resistans och ström?
+?d Hur hör effektivvärdet ihop med toppvärdet?
 # Vinkelhastigheten: \(\omega=\dfrac{\Delta v}{\Delta t}\)
 Vinkeln 90° är \(\dfrac{\pi}{2}\) radianer.
 $ \omega=\frac{\pi/2}{0,335}\approx4,69~rad/s

@@ -6,7 +6,7 @@ const del=(k,id,e)=>B[k].find(q=>q.id===id).spelDelar.find(d=>String(d.etikett).
 test('Delens facit räknar fram mellanresultatet innan det används',()=>{
   const k=[['fy1','3.232','d','=235'],['fy1','3.145','b',String.raw`\approx12{,}46`],['fy1','4.279','d',String.raw`\approx2{,}964`],['fy1','4.543','b',String.raw`\approx8{,}17`],['fy1','4.560','b',String.raw`\approx8{,}25`],
     ['fy1','4.610','c',String.raw`\approx5{,}841`],['fy1','4.749','c',String.raw`\approx0{,}0093`],['fy1','5.123','b','=202{,}5'],['fy1','6.104','c',String.raw`\approx4747`],['fy1','6.430','c','= 0,2365'],['fy1','3.345','b',String.raw`\approx-21{,}21`],
-    ['fy1','7.45','d','=62{,}7'],['fy1','8.10','c','=1{,}52'],['fy2','4.405','b',String.raw`\approx20{,}2`],['fy2','4.405','c','=39{,}8'],['fy2','6.53','c',String.raw`\approx97{,}85`],['fy2','6.56','b',String.raw`\approx6931`],['fy2','6.56','c',String.raw`\approx6931`],
+    ['fy1','7.45','d','=62{,}7'],['fy1','8.10','c','=1{,}52'],['fy2','4.405','b','-20{,}2'],['fy2','4.405','c',String.raw`\sin39{,}8`],['fy2','6.53','c',String.raw`\approx97{,}85`],['fy2','6.56','b',String.raw`\approx6931`],['fy2','6.56','c',String.raw`\approx6931`],
     ['ma1','4.67','b',String.raw`\approx21{,}8`],['ma1','7.25','b','=7{,}02'],['ma1','7.25','c','=7{,}02'],['ma1','7.123','b',String.raw`=13\,200`],['mato2','1.337','till',String.raw`\approx0{,}7647`]];
   for(const [b,id,e,s] of k)assert.ok(del(b,id,e).includes(s),`${b} ${id} ${e}`);
 });

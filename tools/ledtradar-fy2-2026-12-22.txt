@@ -33,7 +33,7 @@
 ## 2.395
 ? Hur stor del av en våglängd får plats på strängen i grundtonen?
 ?a Hur stor del av en våglängd får plats på strängen i grundtonen?
-?b Vilken våglängd har grundtonen? Hur hör den ihop med frekvensen och hastigheten?
+?b Hur hör våglängden och frekvensen ihop med hastigheten?
 ## 3.381
 ? Vilka enheter ska strömmen och radien ha i formeln?
 ## 4.422

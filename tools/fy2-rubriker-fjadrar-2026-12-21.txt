@@ -190,7 +190,7 @@ $ k=\frac{11,0\cdot9,82}{0,16}\approx675~N/m
 ## 2.440
 ? Hur hör kraft och hoptryckning ihop för en fjäder? Vilken kraft ger Stina?
 ?a Vilken kraft trycker ihop fjädern? Vilken enhet ska hoptryckningen ha?
-?b Vilken fjäderkonstant har vågen? Hur stor kraft motsvarar hoptryckningen 0,34 cm?
+?b Hur stor kraft motsvarar hoptryckningen 0,34 cm? Vilken kraft är den lika stor som?
 a)
 # Hookes lag: \(F=kx\), lös ut \(k\)
 Hoptryckningen är 0,79 cm = 0,0079 m.
@@ -299,7 +299,7 @@ $ E=\frac{4 000\cdot0,0500^2}{2}=5,00~J
 ## 2.449
 ? Vilken kraft verkar i senan när vikten hänger stilla? Vad vet du om kraften precis innan senan går av?
 ?a Vikten hänger stilla. Vad vet du då om de två krafterna på den?
-?b Vilken fjäderkonstant har senan? Hur hör kraft och förlängning ihop?
+?b Hur hör kraften och förlängningen ihop för en fjäder?
 ?c Hur mycket är senan förlängd precis innan den går av? Vilket samband ger energin?
 # Vikten hänger stilla: \(kx=mg\)
 Förlängningen är 1,23 cm = 0,0123 m.
@@ -364,7 +364,7 @@ $ v=\sqrt{\frac{2\cdot0,36}{0,100}}\approx2,7~m/s
 ? Hur beror energin på hur långt bågen spänns? Hur mycket av den får pilen?
 ?a Hur hör kraft och sträcka ihop enligt Hookes lag?
 ?b Vilken fjäderkonstant har bågen? Vilket samband ger energin?
-?c Hur mycket energi lagras i bågen? Hur stor del får pilen?
+?c Hur stor del av energin får pilen? Vilken sorts energi har pilen när den lämnar bågen?
 a)
 # Hookes lag: \(F=kx\), lös ut \(k\)
 $ k=\frac{300}{0,60}=500~N/m
@@ -480,7 +480,7 @@ $ x=\frac{7,00\cdot14,22}{415}\approx0,240~m
 ## 2.461
 ? Vad bevaras när kulan fastnar i klossen? Vad bevaras när klossen sedan trycker ihop fjädern?
 ?a Vad bevaras när kulan fastnar i klossen?
-?b Vilken fart har klossen direkt efter träffen? Vad blir rörelseenergin när klossen stannar?
+?b Vilken massa rör sig efter träffen? Vad har rörelseenergin blivit när klossen stannar?
 # Rörelsemängden bevaras: \(m_1v_1=(m_1+m_2)v\)
 $ v=\frac{0,00750\cdot495}{0,00750+1,76}\approx2,10~m/s
 a)

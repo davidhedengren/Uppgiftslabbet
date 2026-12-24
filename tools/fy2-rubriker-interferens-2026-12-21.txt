@@ -267,7 +267,7 @@ Bara 340 Hz och 1 020 Hz ger ett halvt antal våglängder.
 ## 2.162
 ? Hur långt i sidled är det från P till varje högtalare? Hur många våglängder är vägskillnaden?
 ?a Hur långt i sidled är det från P till varje högtalare?
-?b Hur stor är vägskillnaden? Hur stor del av en våglängd är den?
+?b Hur stor är vägskillnaden? Hur många våglängder är det?
 # Avstånden i sidled till högtalarna
 Högtalarna står 1,5 m från mittpunkten, åt var sitt håll.
 $ 1,5-0,50=1,0~m

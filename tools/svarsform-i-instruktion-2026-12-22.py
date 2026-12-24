@@ -30,7 +30,7 @@ TEXT = {
     'uppgifter2.js': {
         '4.13': [('Bestäm energin hos en foton med våglängden 500 nm. Ange svaret både i joule och i elektronvolt.',
                   'En foton har våglängden 500 nm. Bestäm dess energi i joule och i elektronvolt.')],
-        '6.9': [('</em>och läser', '</em> och läser'), ('Hur mycket längre bort från jorden hinner rymdskeppet under tiden? Ange svaret både enligt oss på jorden och enligt Pelle.',
+        '6.9': [('Hur mycket längre bort från jorden hinner rymdskeppet under tiden? Ange svaret både enligt oss på jorden och enligt Pelle.',
                                                        'Hur långt färdas skeppet i jordens system under läsningen? Hur långt rör sig jorden under samma läsning i Pelles system?')],
         '1.81': [(' Ange svaret också i km/h.', '')],
         **{i: [(' Ange svaret i mN.', '')] for i in ('3.571', '3.578')},

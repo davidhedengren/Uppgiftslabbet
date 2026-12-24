@@ -387,7 +387,7 @@ $ t=\frac{\pi}{6}\cdot\frac{0,900}{2\pi}=\frac{0,900}{12}=0,0750~s
 ## 2.466
 ? Vilka två storheter bestämmer perioden för en vikt i en fjäder?
 ?a Vilka två storheter bestämmer perioden för en vikt i en fjäder?
-?b Vilken period har svängningen? Hur många svängningar hinns med på en sekund?
+?b Hur lång tid tar en svängning? Hur många svängningar hinns med på en sekund?
 ?c Hur många radianer motsvarar en hel svängning?
 # Period i en fjäder: \(T=2\pi\sqrt{\dfrac{m}{k}}\)
 $ T=2\pi\sqrt{\frac{0,450}{55,2}}\approx0,567~s
@@ -421,7 +421,7 @@ $ \frac{T}{4}=\frac{0,929}{4}\approx0,232~s
 ## 2.472
 ? Vilket samband finns mellan frekvens, massa och fjäderkonstant? Vad är lika för flötet och flaskan?
 ?a Vilken vinkelfrekvens har flötet? Hur hör den ihop med massan och fjäderkonstanten?
-?b Vilken fjäderkonstant motsvarar vattnet? Vilken storhet är annorlunda för flaskan?
+?b Vilken storhet är annorlunda för flaskan? Hur påverkar den frekvensen?
 # Vinkelfrekvens: \(\omega=2\pi f\)
 $ \omega=2\pi\cdot3,0\approx18,85~rad/s
 # Vinkelfrekvens i en fjäder: \(\omega=\sqrt{\dfrac{k}{m}}\), lös ut \(k\)
@@ -569,7 +569,7 @@ $ A=\frac{2,00\cdot9,82}{165}\approx0,119~m
 ## 2.484
 ? Vilken kraft trycker ihop fjädringen när föraren sätter sig? Vilken massa svänger sedan?
 ?a Vilken kraft trycker ihop fjädringen 5,0 mm?
-?b Vilken fjäderkonstant har bilen? Vilken massa svänger?
+?b Vilken massa svänger? Hur beror perioden på massan?
 # Förarens tyngd trycker ihop fjädringen: \(kx=mg\)
 Hoptryckningen är 5,0 mm = 0,0050 m.
 $ k=\frac{66,0\cdot9,82}{0,0050}\approx129 600~N/m
@@ -922,7 +922,7 @@ $ 60\cdot2,465\approx148
 ? Vilken fart har vikten i startläget och i det nedre vändläget? Var ligger jämviktsläget?
 ?a Vilken fart har vikten i startläget? Var ligger jämviktsläget?
 ?b Hur mycket är fjädern förlängd i jämviktsläget? Vad vet du om krafterna där?
-?c Vilken fjäderkonstant har fjädern? Hur hör den ihop med perioden?
+?c Hur beror perioden på fjäderkonstanten och massan? Hur får du frekvensen ur perioden?
 a)
 # Startläget är det övre vändläget
 Vikten är stilla när den släpps. Avståndet mellan vändlägena är 20 cm, och amplituden är hälften.
@@ -1041,7 +1041,7 @@ b)
 ? Hur långt dras fjädern ut av kraften? Hur är energin fördelad 5,0 cm från jämviktsläget?
 ?a Hur långt dras fjädern ut av kraften?
 ?b Vilka två storheter bestämmer perioden?
-?c Hur stor är amplituden? Hur är energin fördelad 5,0 cm från jämviktsläget?
+?c I vilket läge är hela energin fjäderenergi? Hur är energin fördelad 5,0 cm från jämviktsläget?
 a)
 # Hookes lag: \(F=kx\), lös ut \(x\)
 Vikten släpps från vila, så startläget är ett vändläge.

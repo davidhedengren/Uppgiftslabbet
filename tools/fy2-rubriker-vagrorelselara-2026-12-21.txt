@@ -155,7 +155,7 @@ $ 17,17^\circ-11,26^\circ=5,91^\circ
 ## 4.423
 ? Vilket samband ger gitterkonstanten? Hur stort kan \(\sin\alpha\) vara som mest?
 ?a Vilket samband ger gitterkonstanten? Hur många ritsor får då plats på en millimeter?
-?b Hur stor är gitterkonstanten? Hur stort kan \(\sin\alpha\) vara som mest?
+?b Hur stort kan \(\sin\alpha\) vara som mest? Finns det maximum på båda sidor om mitten?
 # Gitterekvationen: \(d\sin\alpha=n\lambda\), lös ut \(d\)
 $ d=\frac{3\cdot500\cdot10^{-9}}{\sin32,0^\circ}\approx2,831\cdot10^{-6}~m
 a)
@@ -240,7 +240,7 @@ $ d=\frac{633\cdot10^{-9}\cdot3,0}{5,2\cdot10^{-3}}\approx3,7\cdot10^{-4}~m
 ## 4.433
 ? Hur stort kan \(\sin\alpha\) vara som mest? Vad betyder det för ordningen?
 ?a Hur stort kan \(\sin\alpha\) vara som mest? Vad betyder det för ordningen?
-?b Vilken vinkel har den högsta ordningen? Hur långt från mitten hamnar den på skärmen?
+?b Hur långt från mitten hamnar den högsta ordningen på skärmen? Behövs lika mycket plats på båda sidor?
 # Den högsta ordningen: \(\sin\alpha\) är högst 1 i \(d\sin\alpha=n\lambda\)
 $ n\leq\frac{1,50}{0,600}=2,5
 Den högsta ordningen är 2.

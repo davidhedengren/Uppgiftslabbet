@@ -31,7 +31,11 @@ test('steg före a) följer med till varje delkort', () => {
   for (const q of kort) {
     const fore = q.s.match(/^<div class="facit-v2 facit-stegvis"><ol[^>]*>(.*?)<\/ol><div class="facit-del">/s);
     if (!fore) continue;
-    for (const d of q.spelDelar || []) assert.ok(d.s.includes(fore[1]), q.id);
+    for (const d of q.spelDelar || []) {
+      // Delfråga b) i 2.614 anger redan Y = 6 000 (omgång 231), så stegen fram till Y hör inte dit.
+      if (q.id === '2.614' && /b/.test(d.etikett) && /Y=6\\,000/.test(d.t)) continue;
+      assert.ok(d.s.includes(fore[1]), q.id);
+    }
   }
 });
 
