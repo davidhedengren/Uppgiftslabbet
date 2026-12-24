@@ -3888,7 +3888,7 @@
 ?b Hur stor är friktionen när hastigheten är konstant? Hur stor är normalkraften?
 
 ## 4.30
-?b Hur stor är normalkraften på lådan? Vilket friktionstal har A?
+?b Hur stor är normalkraften på resväskan? Vilket friktionstal har A?
 ?d Vad är lika på de två underlagen? Hur många gånger större är 0,60 än 0,20?
 
 ## 4.44
@@ -3997,7 +3997,7 @@
 ? Vilken acceleration ger 1,00 km på 12 s? Vilken kraft från vägen kan ge den?
 
 ## 4.541
-? Vilken fart har lådan när kraften upphör? Hur långt glider den sedan?
+? Vilken fart har soffan när kraften upphör? Hur långt glider den sedan?
 
 ## 4.543
 ? Hur stor är friktionen? Vad ska fjädern räcka till utöver den?
@@ -4037,7 +4037,7 @@
 ## 4.551
 ? Trycker eller lyfter kraften i varje fall? Hur ändras då normalkraften?
 ?a Hur stor är kraften framåt? Hur stor är normalkraften när kraften också trycker nedåt?
-?b Hur mycket mindre blir normalkraften nu? Vilken massa har en låda med tyngdkraften 1000 N?
+?b Hur mycket mindre blir normalkraften nu? Vilken massa har en frys med tyngdkraften 1000 N?
 
 ## 4.552
 ? Vad är krafternas delar framåt tillsammans? Hur påverkar delarna uppåt och nedåt golvet?

@@ -10,7 +10,6 @@
 2.80 | Bestäm vilken temperatur mätningen motsvarar och bedöm om resultatet är fysiskt rimligt för ett vanligt klassrum. | Vilken temperatur motsvarar mätningen? Är den rimlig i ett vanligt klassrum?
 # ma1
 0.193 | Bestäm hur stort felet i summan högst kan vara och förklara varför. Ge ett exempel där det största felet uppstår. | Hur stort kan felet i summan högst bli? Förklara varför och ge ett exempel där det största felet uppstår.
-1.277 | Bestäm när alternativen är lika dyra och vilket som är billigast för alla andra tillåtna antal. Motivera. | För vilket antal enheter är alternativen lika dyra? Vilket är billigast för alla andra antal? Motivera.
 2.72 | Bestäm vilket värde som är fel och rätta det. | Vilket värde är fel, och vad ska det vara?
 6.141 | Bestäm när kalendrarna visar samma årtal enligt modellen. | När visar kalendrarna samma årtal enligt modellen?
 # mato1

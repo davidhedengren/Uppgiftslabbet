@@ -1537,7 +1537,7 @@
 ? Vad kostar varje abonnemang efter \(x\) samtalsminuter?
 
 ## 1.277
-? Vid vilket antal enheter är priserna lika? Vilket av dem ökar snabbast efter det?
+? Vid vilket antal kWh är priserna lika? Vilket av dem ökar snabbast efter det?
 
 ## 1.467
 ? Hur många elever är kvar om du tar bort de 4 extra flickorna?
@@ -7179,7 +7179,7 @@
 ?b Hur mycket är 10 % av 7,5 liter?
 
 ## 7.116
-? Vad är 12 delat med 4? Stämmer det för de 7 enheterna också?
+? Vad är 12 delat med 4? Stämmer det för de 7 hyllorna också?
 
 ## 7.117
 ? Hur mycket kan instrument A visa fel? Hur bred är toleransen?
@@ -7245,7 +7245,7 @@
 ? Hur många procent av användningarna blev fel i varje system?
 
 ## 5.228
-? Inträffar det exakt 30 händelser varje gång? Vad händer om försöket görs om många gånger?
+? Får exakt 30 personer biverkningen varje gång? Vad händer om försöket görs om många gånger?
 
 ## 5.229
 ? Hur många cyklar kan väntas bli skadade? Vad kostar de att laga?

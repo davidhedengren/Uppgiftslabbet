@@ -42,8 +42,8 @@
 8.485 | på varje föremål | på varje kula
 8.485 | får varje föremål | får varje kula
 # fy2
-2.314 | Ett föremål med massan 2,7 kg hänger i en fjäder med \(k=310\) N/m. När det är | En vikt med massan 2,7 kg hänger i en fjäder med \(k=310\) N/m. När den är
-2.314 | har föremålet | har vikten
+2.314 | Ett föremål med massan 2,7 kg hänger i en fjäder med \(k=310\) N/m. När det är | En ryggsäck med massan 2,7 kg hänger i en fjäder med \(k=310\) N/m. När den är
+2.314 | har föremålet | har ryggsäcken
 2.522 | Ett föremål med massan 1,8 kg | En blomkruka med massan 1,8 kg
 2.522 | När det är | När den är
 2.522 | har föremålet | har krukan

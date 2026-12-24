@@ -44,7 +44,7 @@ LED = {
         '3.1450': r'Vilken lutning har en linje som är parallell med \(x\)-axeln? Vilken av lösningarna har \(x\gt0\)?',
         '3.1455': r'Vad gäller för derivatan när antalet är störst? Hur många timmar efter kl. 08 är det?',
         '3.1464': r'Hur kan bredden och höjden skrivas med hörnets \(x\)-koordinat? Vad gäller för areans derivata när arean är störst?',
-        '3.1515': r'Vad gäller för derivatan när kostnaden är lägst? Frågar uppgiften efter antalet enheter eller kostnaden?',
+        '3.1515': r'Vad gäller för derivatan när kostnaden är lägst? Frågar uppgiften efter antalet cyklar eller kostnaden?',
         '3.1517': r'Vad gäller för derivatan när koncentrationen är som högst? Frågar uppgiften efter tiden eller koncentrationen?',
         '3.1518': r'Vad måste hända med derivatans tecken i en extrempunkt? Händer det när \(x\) passerar 0?',
         '4.150': r'Vilken vinkel i första kvadranten har sin punkt speglad i \(x\)-axeln här? Vilket tecken har \(y\)-koordinaten i fjärde kvadranten?',

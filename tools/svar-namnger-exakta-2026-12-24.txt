@@ -171,8 +171,6 @@
 3.230 | Den största volymen är \(288\pi\) cm³.
 3.288 | Arean är \(\dfrac{32}{3}\) areaenheter.
 3.289 | Arean är \(\dfrac1{12}\) a.e.
-3.393 | Den största volymen är \(288\pi\) cm³.
-3.402 | Punkterna är \(\left(-\sqrt{\tfrac52},\,\tfrac52\right)\) och \(\left(\sqrt{\tfrac52},\,\tfrac52\right)\).
 3.450 | Tråden måste vara minst \(24\sqrt2\) cm.
 3.464 | Integralens värde är \(2\pi\).
 3.646 | Arean är \(\dfrac16\) areaenheter.
@@ -335,7 +333,6 @@
 4.594 | Vinkeln är \(60^\circ\).
 4.598 | Argumentet är \(30^\circ\).
 6.02 | Perioden är \(\pi\) radianer.
-6.09 | Volymen är \(9\pi\) volymenheter.
 2.657 | Perioden är \(60^\circ\).
 2.676 | Grafen måste förskjutas minst \(180^\circ\).
 2.684 | Perioden är \(120^\circ\).

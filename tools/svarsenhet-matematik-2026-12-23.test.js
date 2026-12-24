@@ -17,7 +17,7 @@ const kortet = (kurs, id) => {
   const i = q.spelDelar.findIndex(d => d.etikett[0] === m[2]);
   return { s: q.spelDelar[i].s, enhet: q.svarEnhet[i], ratt: q.rättSvar[i], antal: q.svarEnhet.length, delar: q.spelDelar.length };
 };
-const ORD = { h: 'h|timmar|timme', min: 'min', liter: 'liter|l', '°C/h': '°C per timme', '°C/min': '°C(?: per |/)min', 'mg/dygn': 'mg per dygn', 'ton/vecka': 'ton per vecka', 'kr/enhet': 'kr per enhet' };
+const ORD = { h: 'h|timmar|timme', min: 'min', liter: 'liter|l', '°C/h': '°C per timme', '°C/min': '°C(?: per |/)min', 'mg/dygn': 'mg per dygn', 'ton/vecka': 'ton per vecka', 'kr/tält': 'kr(?: per |\\/)tält' };
 
 test('tabellen läses och varje kort har sin enhet', () => {
   assert.ok(TAB.length > 400, String(TAB.length));

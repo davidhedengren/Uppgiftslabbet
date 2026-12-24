@@ -57,8 +57,6 @@
 3.386 | Måtten är 10,5 m × 42 m.
 3.387 | Måtten är 16 m × 48 m.
 3.390 | Bredden är 10,5 cm.
-3.398 | Den största arean är 100 cm².
-3.401 | Den största arean är 32 areaenheter.
 3.408 | Den största arean är 833,33 m².
 3.432 | Sträckan är 140 m.
 3.437 | Den största arean är 162 cm².
