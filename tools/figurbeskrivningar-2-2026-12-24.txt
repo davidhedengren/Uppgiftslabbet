@@ -392,3 +392,255 @@ fy1 5.123 2ced366d04 | En låda på 45 kg dras uppför ett plan som lutar 15°. 
 fy1 5.129 2441f8eb4f | En vagn på 4,0 kg rullar åt höger mot en stillastående vagn på 2,0 kg.
 fy1 5.171 8b1f2bacff | En snowboardåkare i en backe som lutar 20°. Backens höjd är markerad med h.
 fy1 5.172 71a884a51f | En person hänger i ett rep under en bro. De första 18 m av repet är markerade, och sträckan därifrån ner till personen är markerad med ett frågetecken.
+mato1 4.02 1e1d29aaaf | Triangel ABC. Vinkeln C är 48°, sidan BC är 7 cm och sidan AC är 9 cm. Sidan AB har ett frågetecken.
+mato1 4.03 975859e87b | Triangel ABC. Vinkeln A är 48°, vinkeln B är 67° och sidan c (AB) är 120 m.
+mato1 4.08 e2c158be55 | Triangel ABC. Vinkeln A är 55°, vinkeln B är 72° och sidan c (AB) är 85 m.
+mato1 4.17 25feb08667 | Triangel ABC. Vinkeln C är 42°, sidan BC är 8 cm och sidan AC är 11 cm.
+mato1 4.32 fb3c5cb6ba | Triangel ABC. Vinkeln A är 40°, vinkeln B är 65° och sidan a (BC) är 7 cm. Sidan b (AC) har ett frågetecken.
+mato1 4.67 1c51ffcc67 | Triangel ABC. Vinkeln A är 38°, vinkeln B är 67° och sidan a (BC) är 7,2 cm. Sidan b (AC) har ett frågetecken.
+mato1 4.77 353fd72a8a | Triangel ABC. Vinkeln A är 52°, vinkeln B är 46° och sidan b (AC) är 8,4 cm. Sidan c (AB) har ett frågetecken.
+mato1 4.101 b39814cce8 | Triangel ABC. Vinkeln A är 41°, vinkeln B är 76° och sidan a (BC) är 6,8 cm. Sidan b (AC) har ett frågetecken.
+mato1 4.105 04cc3fc301 | Triangel ABC. Vinkeln B är 58°, vinkeln C är 69° och sidan c (AB) är 13 cm. Sidan b (AC) har ett frågetecken.
+mato1 4.106 dcc3865e63 | Triangel ABC. Vinkeln A är 51°, vinkeln B är 68° och sidan c (AB) är 80 m.
+mato1 4.107 d40fda513e | Triangel ABC. Vinkeln C är 90°, sidan BC är 10 cm och sidan AC är 6 cm. Sidan AB har ett frågetecken.
+mato1 4.109 3159c7d522 | Triangel ABC. Vinkeln A är 49°, vinkeln B är 58° och sidan a (BC) är 6,5 cm. Sidan c (AB) har ett frågetecken.
+mato1 4.111 0ff5d50092 | Triangel ABC. Vinkeln C är 28°, sidan BC är 7 cm och sidan AC är 13 cm. Sidan AB har ett frågetecken.
+mato1 4.113 7050be4943 | Triangel ABC. Vinkeln A är 42°, vinkeln B är 61° och sidan b (AC) är 9 cm. Sidan c (AB) har ett frågetecken.
+mato1 4.115 538b02c474 | Triangel ABC. Vinkeln C är 75°, sidan BC är 9,2 cm och sidan AC är 6,5 cm. Sidan AB har ett frågetecken.
+mato1 4.116 21ce8c89ee | Triangel ABC. Vinkeln C är 72°, sidan BC är 11 km och sidan AC är 8 km. Sidan AB har ett frågetecken.
+mato1 4.117 b9e81529d9 | Triangel ABC. Vinkeln A är 42°, vinkeln B är 71° och sidan a (BC) är 8 cm. Sidan b (AC) har ett frågetecken.
+mato1 4.125 e590620dfa | Triangel ABC. Vinkeln C är 42°, sidan BC är 11 cm och sidan AC är 8 cm.
+mato1 4.126 db4aeb52c3 | Triangel ABC. Vinkeln A är 40°, vinkeln B är 65° och sidan c (AB) är 100 m.
+mato1 4.284 3ebbf20705 | Triangel ABC. Vinkeln A är 48°, sidan AC är 5,2 cm och sidan AB är 7,4 cm. Sidan BC är markerad x.
+mato1 4.285 345f59f871 | Triangel ABC. Vinkeln A är 72°, sidan AC är 6 cm och sidan AB är 8,5 cm. Sidan BC är markerad x.
+mato1 4.286 3798c8a135 | Triangel ABC. Vinkeln A är 35°, sidan AC är 4,8 cm och sidan AB är 9,1 cm. Sidan BC är markerad x.
+mato1 4.287 59ae4f2ebf | Triangel ABC. Vinkeln C är 110°, sidan BC är 7,2 cm och sidan AC är 7,2 cm. Sidan AB är markerad x.
+mato1 4.288 2ac2cd2610 | Triangel ABC. Sidan BC är 7 cm, sidan AC är 5 cm och sidan AB är 8 cm. Vinkeln A är markerad v.
+mato1 4.289 70dcc39a15 | Triangel ABC. Sidan BC är 9 cm, sidan AC är 6,5 cm och sidan AB är 7,5 cm. Vinkeln A är markerad v.
+mato1 4.290 3b290648f2 | Triangel ABC. Vinkeln A är 35°, vinkeln B är 68° och sidan BC är 6,4 cm. Sidan AC är markerad x.
+mato1 4.291 6709c582a2 | Triangel ABC. Vinkeln A är 42°, vinkeln B är 83° och sidan BC är 7,2 cm. Sidan AC är markerad x.
+mato1 4.292 99a5b74330 | Triangel ABC. Vinkeln A är 40°, sidan AC är 6 cm och sidan AB är 9 cm.
+mato1 4.293 078d265659 | Triangel ABC. Vinkeln A är 65°, sidan AC är 5,5 cm och sidan AB är 8,2 cm.
+mato1 4.309 16d1d71308 | Triangel ABC. Vinkeln C är 60°, sidan BC är 10,0 cm och sidan AC är 7,0 cm. Sidan c (AB) har ett frågetecken.
+mato1 4.310 37bc2f8f73 | Triangel ABC. Vinkeln A är 40°, vinkeln B är 70° och sidan a (BC) är 8,0 cm. Sidan b (AC) har ett frågetecken.
+mato1 4.311 ae3d51413f | Triangel ABC. Vinkeln C är 35°, sidan BC är 12,0 cm och sidan AC är 9,0 cm.
+mato1 4.312 b7cee68c18 | Triangel ABC. Sidan BC är 5,0 cm, sidan AC är 7,0 cm och sidan AB är 8,0 cm. Vinkeln C är markerad v.
+mato1 4.315 6c5edc0424 | Triangel ABC. Vinkeln C är 73°, sidan BC är 55 m och sidan AC är 42 m.
+mato1 4.401 ad55683cc6 | Triangel ABC. Vinkeln A är 35°, sidan a (BC) är 8,0 cm och sidan b (AC) är 10,0 cm.
+mato1 4.402 b3d0b2bdbb | Triangel ABC. Vinkeln A är 40°, vinkeln B är 65° och sidan a (BC) är 12 cm. Sidan b (AC) har ett frågetecken.
+mato1 4.419 609ab947af | Triangel ABC. Vinkeln A är 44°, vinkeln B är 31°, sidan BC är 13,30 m och sidan AC är 9,86 m. Sidan c (AB) har ett frågetecken.
+mato1 4.420 b50c399014 | Triangel ABC. Vinkeln C är 105°, sidan BC är 13,3 cm och sidan AC är 9,86 cm.
+mato1 4.424 c03d05bea2 | Triangel ABC. Vinkeln A är 42°, vinkeln B är 120°, sidan BC är 5,1 cm och sidan AC är 6,6 cm.
+ma1 2.12 fab02f2cff | Grafen till f är en kurva genom (0, 2), (1, −1), (2, −1) och (3, 2).
+ma1 2.13 a67c706a29 | Grafen till f är uppbyggd av räta linjer mellan (−3, 5), (1, 1) och (5, 5).
+ma1 2.14 61c1b62529 | Grafen till f är en kurva genom (−1, −2), (0; 1,5), (1, 2), (2; 2,5) och (3, 6).
+ma1 2.56 6fba7f521f | Grafen till f är en kurva genom (−2, 2), (−1, −1), (0, −2), (1, −1) och (2, 2).
+ma1 2.57 eee74602ac | Grafen till f är en rät linje genom (−2, −1) och (5, 6). Grafen till g är en rät linje genom (−2, 7) och (5, 0).
+ma1 2.58 1a720fd9c2 | Grafen till f är en kurva genom (−2, 3), (−1, 0), (0, −1), (1, 0) och (2, 3).
+ma1 2.59 1957044374 | Grafen till f är en kurva genom (−2, −1), (0, 1) och (2, 3).
+ma1 2.60 5219a0bf0a | Grafen till f är en rät linje genom (−3, −2) och (4, 5).
+ma1 2.61 6240ee6bab | Grafen till f är en rät linje genom (−2, −5) och (2, 3).
+ma1 2.62 432ddec014 | Grafen till f är uppbyggd av räta linjer mellan (−4, 3), (0, −1) och (4, 3).
+ma1 2.65 6f69852b3c | Grafen till f är en rät linje genom (−3, 7) och (3, −5).
+ma1 2.245 88c476d8d3 | Grafen till f är en kurva genom (−2, 9), (−1, 4), (0, 1), (1, 0), (2, 1), (3, 4) och (4, 9).
+ma1 2.270 530168f317 | Grafen till f är en kurva genom (−2, 10), (−1, 5), (0, 2), (1, 1), (2, 2), (3, 5) och (4, 10).
+ma1 2.276 349491b191 | Grafen till f är uppbyggd av räta linjer mellan (−5, 8), (1, 2) och (5, 6). Grafen till g är uppbyggd av räta linjer mellan (−5, 4), (0, −1) och (5, 4).
+ma1 2.278 f536b71144 | Grafen till f är uppbyggd av räta linjer mellan (−4, 5), (0, 1) och (4, 5).
+ma1 2.280 2fa7f7f117 | Grafen till f är en rät linje genom (−2, 6) och (5, −1).
+ma1 2.283 bbbebd66b6 | Grafen till f är en rät linje genom (−4, −2) och (4, 6).
+ma1 2.286 514bbd0814 | Grafen till f är en kurva genom (−2, −2), (−1; 1,5), (0, 2), (1; 2,5) och (2, 6).
+ma1 2.288 0ceaff914f | Grafen till f är en kurva genom (−2, 6), (−1, 3), (0, 2), (1, 3) och (2, 6).
+ma1 2.290 3ca30bc156 | Grafen till f är en kurva genom (−2, 10), (−1, 5), (0, 2), (1, 1), (2, 2), (3, 5) och (4, 10).
+ma1 2.292 53ce40ad80 | Grafen till H är en kurva genom (0; 0,5), (1, 3), (2; 4,5), (3, 5), (4; 4,5), (5, 3) och (6; 0,5).
+ma1 2.296 bc953f4ac4 | Grafen till f är en rät linje genom (−1, −3) och (5, 9). Grafen till g är en rät linje genom (−2, 7) och (5, 0).
+ma1 2.297 795fb00f56 | Grafen till f är en rät linje genom (−2, −7) och (2, 5).
+ma1 2.298 98d06a755e | Grafen till f är uppbyggd av räta linjer mellan (−4, 2), (−2, 0), (1, 3) och (4, 0).
+ma1 2.301 4474d5c724 | Grafen till f är en kurva genom (−3, 8), (−2, 3), (−1, 0), (0, −1), (1, 0), (2, 3) och (3, 8).
+ma1 6.01 b86a1db4be | Kalkylblad med rubriken Medlemsantal. A1 År, B1 Antal medlemmar, C1 Förändring. A2 2025, B2 240, C2 tom. A3 2026, B3 264, C3 tom.
+ma1 6.08 515d3ceeea | Kalkylblad med rubriken Taxipriser. A1 Sträcka km, B1 Taxi A, C1 Taxi B. A2 0, B2 och C2 tomma. A3 5, B3 och C3 tomma. A4 10, B4 och C4 tomma. A5 15, B5 och C5 tomma.
+ma1 6.30 d565af7e99 | Kalkylblad. A1 År, B1 Kapital, C1 Räntesats. A2 0, B2 20 000 kr, C2 0,03. A3 1, C3 0,03, B3 tom. A4 2, C4 0,03, B4 tom.
+ma1 6.43 88d6c26ea1 | Kalkylblad med rubriken Försäljning. A1 Vara, B1 Pris, C1 Antal, D1 Intäkt. A2 Mugg, B2 79, C2 12, D2 tom. A3 T-shirt, B3 149, C3 8, D3 tom.
+ma1 6.44 79a0e643f6 | Kalkylblad med rubriken Skolresa. A1 Kostnad, B1 Antal, C1 Pris/st, D1 Summa. A2 Buss, B2 1, C2 6800, D2 tom. A3 Entré, B3 28, C3 95, D3 tom. A4 Lunch, B4 28, C4 85, D4 tom. A5 TOTALT, B5, C5 och D5 tomma.
+ma1 6.45 35dd5a4edf | Kalkylblad med rubriken Timlön. A1 Namn, B1 Timmar, C1 Timlön, D1 Lön. A2 Mira, B2 18, C2 145, D2 tom. A3 Omar, B3 23, C3 145, D3 tom.
+ma1 6.46 7f37967c26 | Kalkylblad med rubriken Värdeminskning. A1 År, B1 Värde, C1 Förändringsfaktor. A2 0, B2 15 000, C2 0,82. A3 1, C3 0,82, B3 tom. A4 2, C4 0,82, B4 tom. A5 3, C5 0,82, B5 tom.
+ma1 6.47 6145ee39eb | Kalkylblad med rubriken Rabatt. A1 Vara, B1 Ord. pris, C1 Rabatt, D1 Nytt pris. A2 Hörlurar, B2 800, C2 25 %, D2 tom. A3 Ryggsäck, B3 520, C3 10 %, D3 tom.
+ma1 6.48 af3e1e3f1d | Kalkylblad med rubriken Månadssparande. A1 Månad, B1 Saldo före ränta, C1 Ränta 0,4 %, D1 Saldo efter ränta. A2 0, B2 5 000, D2 5 000, C2 tom. A3 1, B3, C3 och D3 tomma. A4 2, B4, C4 och D4 tomma. A5 3, B5, C5 och D5 tomma.
+ma1 6.49 b0213111cc | Kalkylblad. A1 Vara, B1 Pris, C1 Antal, D1 Totalt. A2 Anteckningsbok, B2 45 kr, C2 6, D2 tom.
+ma1 6.51 55c614dd6e | Kalkylblad med rubriken Temperaturmätningar. A1 Dag, B1 Temp kl 8, C1 Temp kl 14, D1 Medel. A2 Mån, B2 8, C2 14, D2 tom. A3 Tis, B3 10, C3 16, D3 tom.
+ma1 6.52 31fc72647a | Kalkylblad med rubriken Mobilabonnemang. A1 GB, B1 Abonnemang A, C1 Abonnemang B, D1 Billigast. A2 0, B2, C2 och D2 tomma. A3 5, B3, C3 och D3 tomma. A4 10, B4, C4 och D4 tomma. A5 15, B5, C5 och D5 tomma. A6 20, B6, C6 och D6 tomma.
+ma1 6.138 9426a12d76 | Kalkylblad. A1 Månad, B1 Lånebelopp, C1 Räntesats, D1 Amortering, E1 Betalning. A2 1, B2 20 000 kr, C2 0,03, D2 1 000 kr, E2 tom.
+ma1 6.142 d4f5ea63ef | Kalkylblad. A1 Månad, B1 Lånebelopp, C1 Ränta, D1 Amortering. A2 1, B2 20 000 kr, C2 3 %, D2 1 000 kr. A3 2, D3 1 000 kr, B3 och C3 tomma.
+mato1 4.53 a133d2c431 | Rätvinklig triangel. Kateten mitt emot vinkeln v är 12 m och kateten intill v är 80 m.
+mato1 4.430 106af2cebc | Rätvinklig triangel med kateterna 9 cm och 12 cm. Hypotenusan c har ett frågetecken.
+mato1 4.431 b93f592ab0 | Rätvinklig triangel. Kateten mitt emot vinkeln v är 3 cm och hypotenusan är 5 cm.
+mato1 4.435 247aa1071c | Rätvinklig triangel. Kateten mitt emot vinkeln v är 6 cm och hypotenusan är 10 cm.
+mato1 4.436 8f1f7cc6aa | Rätvinklig triangel med kateterna 6 cm och 4 cm.
+mato1 4.438 1f4f6a2648 | Triangel med sidorna 8 cm och 5 cm och vinkeln 50° mellan dem.
+mato1 4.439 d47faeb418 | Rätvinklig triangel med en vinkel på 45°. Kateten mitt emot vinkeln är 4 m och kateten intill den är markerad x.
+mato1 4.443 7a45e10042 | Rätvinklig triangel med en vinkel på 30°. Kateten mitt emot vinkeln är 5 cm och hypotenusan b har ett frågetecken.
+mato1 4.449 5f4a168c38 | Rätvinklig triangel med en vinkel på 45°. Kateten mitt emot vinkeln är 6 m och kateten intill den är markerad x.
+mato1 4.450 14ac850227 | Triangel med sidorna 8 cm och 7 cm och vinkeln 120° mellan dem.
+mato1 4.451 fd3a9406b6 | Triangel med sidorna 8 cm och 5 cm och vinkeln 30° mellan dem.
+mato1 4.462 42152b0f42 | Triangel med sidorna 8 cm och 3 cm och vinkeln 40° mellan dem.
+mato1 4.463 bb1716d41b | Triangel med sidorna 9 cm och 12 cm och vinkeln 60° mellan dem. Den tredje sidan c har ett frågetecken.
+mato1 4.467 2a244df62b | Triangel med sidorna 4 cm och 3 cm och vinkeln 150° mellan dem.
+mato1 1.275 05895d99e8 | Grafen är en rät linje genom (−3, −2) och (4, 5). I punkten (1, 2) är det ett hål i grafen.
+mato1 1.277 a8967454e4 | Grafen består av två räta linjer som möts i origo. Den ena går från (−4, 4) till origo och den andra från origo till (4, 4).
+mato1 2.125 1a979610b3 | Grafen till f′ är en parabel som skär x-axeln i x = −1 och x = 1. Den lägsta punkten är (0, −1).
+mato1 2.407 faa6f79f0b | Grafen till f är en parabel genom (0, 2), P = (1, 1), (2, 2) och (3, 5). En streckad tangent är ritad i punkten P.
+mato1 3.297 e00dff0dc7 | Rektangel med sidorna x och 72/x. Inuti står arean 72 cm².
+mato1 3.342 877e2862d2 | Rektangel med sidorna x och 64/x. Inuti står arean 64 cm².
+mato1 3.398 923201ddae | Rektangel med sidorna x och 20 − x. Halva omkretsen är 20 cm.
+mato1 3.542 440be0cc67 | Flödet i liter per minut som funktion av tiden i minuter. Räta linjer går genom punkterna (0, 2), (2, 6), (4, 4) och (6, 0).
+mato1 3.543 2a46b9541f | Effekten i kW som funktion av tiden i sekunder. Räta linjer går genom punkterna (0, 0), (2, 12), (5, 12) och (7, 4).
+mato1 3.545 d04f476d2a | Flödet i liter per minut som funktion av tiden i minuter. Räta linjer går genom punkterna (0, 1), (1, 5), (3, 5) och (5, 2).
+mato1 3.781 c43e1ea35a | Grafen till f består av räta linjer genom punkterna (0, 0), (2, 4), (4, 0) och (6, −2).
+mato1 2.610 b2a0b268df | Grafen till f′ är en stigande rät linje som skär x-axeln i x = 2.
+mato1 2.617 390100df5c | Grafen till f′ är en parabel med en minimipunkt. Den skär x-axeln i x = −2 och x = 3.
+mato1 2.647 4b2e23dcc0 | Grafen till f′ är en parabel som ligger ovanför x-axeln och nuddar den i x = 1.
+mato1 2.655 30f24e34a7 | Grafen till f′ kommer nedifrån till vänster, skär x-axeln i x = −2, x = 0 och x = 3 och fortsätter uppåt till höger.
+mato1 3.1234 07d7e332fa | Grafen till f′ är en parabel genom (0, 3), (1, 0), (2, −1), (3, 0) och (4, 3).
+mato1 4.429 837daac0c1 | Enhetscirkel. En radie går till en punkt i andra kvadranten.
+mato1 4.434 8d057d247c | Enhetscirkel. En radie går rakt upp längs y-axeln.
+mato1 4.442 3ee42afcc9 | Enhetscirkel. En radie går till en punkt i första kvadranten, närmare x-axeln än y-axeln.
+mato1 4.445 f99fd9f061 | Enhetscirkel. En radie går åt vänster längs x-axeln.
+mato1 4.465 7e7e6d3dee | Enhetscirkel. En radie går till en punkt i andra kvadranten, närmare x-axeln än y-axeln.
+mato1 4.466 bdd12b3077 | Enhetscirkel. En radie går åt höger längs x-axeln.
+mato1 4.469 8d057d247c | Enhetscirkel. En radie går rakt upp längs y-axeln.
+mato1 4.470 bdd12b3077 | Enhetscirkel. En radie går åt höger längs x-axeln.
+mato1 4.471 d8cee1ea48 | Enhetscirkel. En radie går till en punkt i första kvadranten, närmare y-axeln än x-axeln.
+mato1 4.472 e8efc1590d | Enhetscirkel. En radie går åt vänster längs x-axeln.
+mato1 4.174 f1b0ca59d2 | Enhetscirkel med punkten P i fjärde kvadranten.
+mato1 4.183 622fea249a | Enhetscirkel med punkten P i andra kvadranten.
+mato1 4.314 051e532eb0 | Två vägar går från samma korsning, 12 km respektive 9 km. Vinkeln mellan dem är 68°.
+mato1 5.10 130fc7c1fe | Rektangulärt odlingsland längs en vägg. Sidan längs väggen är x m och sidorna ut från väggen är y m.
+mato1 1.919 118ef46e40 | En sträcka från start till en mellanpunkt är (x + 1)/5 km och en sträcka därifrån till mål är (2x − 1)/5 km.
+mato1 1.921 2bdce63059 | En sträcka från start till en mellanpunkt är 6 km och körs med farten x km/h. Sträckan därifrån till mål är 6 km och körs med farten 2x km/h.
+mato1 4.534 ca35d4898e | Triangel ABC. Vinkeln A är 35° och vinkeln B är 65°. Sidan a är mitt emot A och sidan b är mitt emot B.
+mato1 4.535 016f2f0917 | Triangel ABC. Vinkeln A är 45°, vinkeln B är 60° och vinkeln C är 75°.
+mato1 4.541 a8a9bfd2dd | Triangel ABC. Vinkeln A är 60°, vinkeln B är 80° och sidan AB är 10 cm. En streckad linje går från C till punkten D på AB.
+mato1 4.552 c040f21a77 | Triangel ABC. Sidan AB är 14 cm, sidan AC är 10 cm och sidan BC är 12 cm. En streckad linje går från C till mittpunkten M på AB.
+ma1 4.02 8f2d540f9b | Rätvinklig triangel. Hypotenusan är 11 m och bildar vinkeln 41° med den vågräta kateten x.
+ma1 4.13 edc0d51a0d | Två rätvinkliga trianglar med gemensam lodrät katet x. Den stora har hypotenusan 120 cm och vinkeln 28° mot marken. Den lilla har den vågräta kateten y och vinkeln 42°.
+ma1 4.17 89ec21ce4a | Cirkel med medelpunkten O. En rätvinklig triangel har radien r som hypotenusa. Den vågräta kateten är 6,2 cm och bildar vinkeln 24° med radien.
+ma1 4.18 802f295bd3 | Rätvinklig triangel. Den vågräta kateten är 14 m och den lodräta kateten är h. Vinkeln mot marken är 27°.
+ma1 4.40 2206c5960c | Ett torn med höjden h. Från två punkter på marken, 25 m från varandra, går linjer till tornets topp. Vinklarna mot marken är 31° och 47°.
+ma1 4.41 a6fb68e289 | Rätvinklig triangel. Kateten mitt emot vinkeln v är 5 och kateten intill v är 12.
+ma1 4.50 e5705d17a6 | Rätvinklig triangel. Hypotenusan är 9,0 m och vinkeln mot marken är 32°. Den lodräta kateten är h.
+ma1 4.64 0282d44135 | Två rätvinkliga trianglar med gemensam lodrät katet x. Den stora har hypotenusan 130 cm och vinkeln 30° mot marken. Den lilla har den vågräta kateten y och vinkeln 45°.
+ma1 4.177 d95f2fb8f2 | Rätvinklig triangel. Den vågräta kateten är 7,5 m och den lodräta kateten är h. Vinkeln mot marken är 18°.
+ma1 4.180 bfbe2a1e6d | Cirkel med medelpunkten O. En rätvinklig triangel har radien r som hypotenusa. Den vågräta kateten är 5,4 cm och bildar vinkeln 21° med radien.
+ma1 4.185 3597471003 | Cirkelformad tunnel med radien 10 m. Vägen är en vågrät linje 4 m under medelpunkten. Vinkeln v är mellan vägen och radien till vägens kant.
+ma1 5.70 864ee9fafc | Punktdiagram med punkterna (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7) och (9, 1).
+ma1 5.71 760d6ad159 | Punktdiagram med punkterna (1, 5), (2, 2), (3, 8), (4, 4), (5, 7), (6, 3), (7, 6) och (8, 5).
+ma1 5.73 76bcb5ecfe | Punktdiagram med 14 punkter. Punkten längst till vänster är högst och punkten längst till höger är lägst. Punkterna däremellan ligger nära en tänkt rät linje.
+ma1 5.75 17ff413185 | Punktdiagram med punkterna (1, 9), (2, 8), (3; 7,5), (4; 6,2), (5; 5,9), (6; 4,5), (7; 3,5) och (8; 2,8).
+ma1 5.150 d0d10a33b9 | Punktdiagram med punkterna (1, 2), (2, 3), (3; 3,5), (4, 5), (5; 5,2), (6; 6,5), (7, 7) och (8; 8,3).
+ma1 6.88 4a8d977396 | Rektangulär hage mot en vägg. De två sidorna ut från väggen är x och sidan mitt emot väggen är 40 − 2x.
+ma1 7.92 f5a9fb078b | Ritning av ett rum i skala 1:25. Väggen är 12,4 cm på ritningen.
+ma1 7.94 054fc73d53 | En bil sedd från sidan. Bilen är 4,6 m lång. Skalan är 1:20.
+ma1 7.99 aca3f1e6b4 | Ritning av ett garage i skala 1:50. Väggen är 8,6 cm på ritningen.
+ma1 7.101 5dd8033353 | En modellbil sedd från sidan. Modellen är 24 cm lång. Skalan är 1:18.
+ma1 7.207 20338eb807 | Ritning av ett hus i skala 1:100. Långsidan är 12 m i verkligheten. Längden på ritningen har ett frågetecken.
+ma1 7.411 50add54c43 | Ritning av ett rum i skala 1:50. Väggen är 12 cm på ritningen.
+ma1 7.415 c6bc34e809 | En modellbåt sedd från sidan. Modellen är 45 cm lång. Skalan är 1:20.
+ma1 8.12 6727b4440b | Rätvinklig triangel. Den vågräta kateten är 8,0 m och den lodräta kateten är h. Vinkeln mot marken är 25°.
+matf1 1.07 8c6fdec780 | Venndiagram i grundmängden U. Cirklarna A, B och C överlappar varandra så att det också finns ett område som ligger i alla tre.
+matf1 1.09 8c6fdec780 | Venndiagram i grundmängden U. Cirklarna A, B och C överlappar varandra så att det också finns ett område som ligger i alla tre.
+matf1 1.13 dbd797d2b3 | Venndiagram i grundmängden U. Cirklarna A, B och C överlappar varandra så att det också finns ett område som ligger i alla tre.
+matf1 1.165 dbd797d2b3 | Venndiagram i grundmängden U. Cirklarna A, B och C överlappar varandra så att det också finns ett område som ligger i alla tre.
+matf1 1.18 dbd797d2b3 | Venndiagram i grundmängden U. Cirklarna A, B och C överlappar varandra så att det också finns ett område som ligger i alla tre.
+matf1 3.27 f00ba4ac51 | Kvadrat med sidan s. En pil visar att sidan ökar med 0,6 cm/s.
+matf1 3.69 bf88343788 | Sfär med radien 3 cm.
+matf1 3.79 a002ef2401 | Cirkel med radien r. Bredvid står dr/dt = −0,12 m/s.
+matf1 3.98 78d9831896 | Cirkel med radien 5,0 cm.
+matf1 3.101 8683353c55 | Sfär med radien 2,0 cm.
+matf1 3.111 90bb318fe2 | Cylinder med radien 2 dm och vätskehöjden h.
+matf1 3.117 860dcb84cf | Cirkel med radien r.
+matf1 3.324 0444d8bb19 | Sensor vid avståndet 2 mm. Signalen är 7 V och förändringen är 3 V/mm.
+matf1 3.325 8eabf32dae | Soppan efter 10 minuter. Temperaturen är 50 °C och temperaturändringen är −2 °C/min.
+mato2 1.19 78c64fb063 | Enhetscirkel med punkten P i andra kvadranten. P har y-koordinaten 3/5. Vinkeln α går från positiva x-axeln till radien OP.
+mato2 1.121 0d41eb161a | Enhetscirkel med punkten P i andra kvadranten. P har y-koordinaten 3/5. Vinkeln v går från positiva x-axeln till radien OP.
+mato2 1.437 02a937c5e6 | Enhetscirkel med punkten P i andra kvadranten. P har x-koordinaten −√3/2 och y-koordinaten 1/2. Vinkeln v går från positiva x-axeln till radien OP.
+mato2 1.438 56acf2f3a0 | Enhetscirkel med punkten P i tredje kvadranten. P har x-koordinaten −1/2 och y-koordinaten −√3/2. Vinkeln v går från positiva x-axeln till radien OP.
+mato2 1.439 d1664cf248 | Enhetscirkel med punkten P i fjärde kvadranten. P har x-koordinaten √2/2 och y-koordinaten −√2/2. Vinkeln v går från positiva x-axeln till radien OP.
+mato2 1.267 056cc0927c | Enhetscirkel med punkten P i tredje kvadranten. P har x-koordinaten −3/5. Vinkeln v går från positiva x-axeln till radien OP.
+mato2 1.288 f7dbf67616 | Enhetscirkel med punkten P i tredje kvadranten. P har y-koordinaten −3/5. Vinkeln v går från positiva x-axeln till radien OP.
+mato2 1.441 3122a9e112 | Enhetscirkel med punkten P i andra kvadranten. P har x-koordinaten −3/5. Vinkeln v går från positiva x-axeln till radien OP.
+mato2 1.442 0c0090b7a5 | Enhetscirkel med punkten P i tredje kvadranten. P har x-koordinaten −5/13. Vinkeln v går från positiva x-axeln till radien OP.
+mato2 1.318 3f4dec13ee | Enhetscirkel med punkten P i fjärde kvadranten. P har x-koordinaten 3/5 och y-koordinaten y. Vinkeln v går från positiva x-axeln till radien OP.
+mato2 1.443 e77caa417d | Enhetscirkel med punkten P i fjärde kvadranten. P har x-koordinaten 8/17. Vinkeln v går från positiva x-axeln till radien OP.
+mato2 1.409 190eca4f28 | Enhetscirkel med punkten P i första kvadranten. P har y-koordinaten 5/13. Vinkeln α går från positiva x-axeln till radien OP.
+mato2 1.444 9a51c482d3 | Enhetscirkel med punkten P i andra kvadranten. P har x-koordinaten −7/25. Vinkeln v går från positiva x-axeln till radien OP.
+mato2 1.414 524348ab2a | Enhetscirkel med punkten P i första kvadranten. P har y-koordinaten 3/5. Vinkeln v går från positiva x-axeln till radien OP.
+mato2 1.415 e789fe745c | Enhetscirkel med punkten P i andra kvadranten. P har x-koordinaten −5/13. Vinkeln v går från positiva x-axeln till radien OP.
+mato2 1.416 f932ecf379 | Enhetscirkel med punkten P i fjärde kvadranten. P har y-koordinaten −8/17. Vinkeln v går från positiva x-axeln till radien OP.
+mato2 1.559 b874daa863 | Enhetscirkel med punkten P i tredje kvadranten. P har x-koordinaten −√3/2. Vinkeln θ går från positiva x-axeln till radien OP.
+mato2 1.643 eae6f3acad | Enhetscirkel med punkten P i första kvadranten. P har x-koordinaten 0,8. Vinkeln v går från positiva x-axeln till radien OP.
+mato2 3.77 dbe73d7da0 | Grafen till f(x) = 3(4 − x²)/16 från x = 0 till x = 2. Den sjunker hela vägen ner till x-axeln i x = 2.
+mato2 3.116 b4683c4f3e | Området under den räta linjen y = x + 1 från x = 0 till x = 2 är färgat.
+mato2 4.166 a45b952511 | Polynomdivision av 2x³ + 3x² − 8x − 12 med x + 2. Kvotens tre termer är rutorna A, B och C. Först subtraheras D, sedan återstår −x² − 8x. Därefter subtraheras E, sedan återstår −6x − 12. Till sist subtraheras F och resten är 0.
+mato2 4.172 a0ff9ede2f | Polynomdivision av x³ + 2x² − 5x + 1 med x − 2. Kvoten är x² plus ruta A gånger x plus ruta B. Först subtraheras x³ − 2x², sedan återstår 4x² − 5x. Därefter subtraheras 4x² − 8x, sedan återstår 3x + 1. Till sist subtraheras 3x − 6 och resten är ruta C.
+mato2 6.03 9f2c28a5e6 | Det komplexa talplanet. Punkten z har realdelen −3 och imaginärdelen 4.
+fy1 2.2 457d814ce2 | Två kuber av samma metall. Den lilla har sidan 2,0 cm och massan 84 g. Den stora har sidan 4,0 cm.
+fy1 2.137 1e81bc2f4b | Två lika stora kuber med sidan 6,0 cm, en av trä och en av aluminium.
+fy1 2.147 462ed1d19f | Två lika stora kuber, en av titan och en av aluminium.
+fy1 4.220 32e9a1ff55 | En vågrät underarm med en hantel i handen. Muskeln fäster 4,0 cm från armbågen och hantelns tyngdpunkt är 32 cm från armbågen.
+fy1 6.8 1c30c63782 | En punkt i vatten, 15 m under vattenytan.
+fy1 6.67 2cfbf2036c | En punkt i vatten, 6,5 m under vattenytan.
+fy1 6.70 f52f3f4da6 | En punkt i vatten, 30 m under vattenytan.
+fy1 6.128 b798adea98 | En luftbubbla i vatten, 12,0 m under vattenytan.
+fy1 6.10 c93db627fd | Hydraulisk press. Pumpkolven har radien 1,5 cm och trycks ner med 100 N. Lyftkolven har radien 5,0 cm. Kraften F på arbetsstycket har ett frågetecken.
+fy1 6.242 dddf2bfc36 | Hydraulisk press. Pumpkolven har diametern 2,0 cm och trycks ner med 120 N. Lyftkolven har diametern 8,0 cm. Kraften F på arbetsstycket har ett frågetecken.
+fy1 6.42 309773ac16 | Hydraulisk domkraft. Pumpkolven har arean 4,0 cm² och trycks ner 25 cm. Lyftkolven har arean 120 cm² och bär en bil som ska lyftas 15 cm.
+fy1 6.57 2caf577cf8 | Hydraulisk billyft. Pumpkolven har diametern 25 mm och trycks ner med 300 N. Lyftkolven har diametern 200 mm och bär en bil.
+fy1 6.58 876e9a2312 | Hydraulisk domkraft. Pumpkolven har diametern 20 mm och trycks ner 25 mm med 250 N. Lyftkolven har diametern 90 mm och bär en bil. Kraften F och sträckan s har frågetecken.
+fy1 6.102 4407bc2fda | Hydraulisk lyft. Pumpkolven har radien 1,0 cm och trycks ner med 687 N. Lyftkolven bär en bil och dess radie har ett frågetecken.
+fy1 6.240 7c8b1fda1f | Hydraulisk lyft. Pumpkolven har diametern 2,6 cm och trycks ner 30 mm. Lyftkolven har diametern 9,5 cm och bär en bil. Sträckan s som bilen lyfts har ett frågetecken.
+fy1 6.236 c8d6c8e6be | Hydraulisk lyft. Lyftkolven har arean 80 cm² och trycker lasten uppåt med 2400 N. Pumpkolven har arean 5,0 cm² och kraften F på den har ett frågetecken.
+fy1 6.238 f83d4210cd | Hydraulisk domkraft. Pumpkolven har diametern 2,2 cm och trycks ner med 120 N. Lyftkolven trycker lasten uppåt med 1920 N och dess diameter har ett frågetecken.
+fy1 6.298 4e4291f711 | Hydraulisk lyft. Pumpkolven har arean 3,0 cm² och trycks ner med 50 N. Lyftkolven har arean 24 cm². Kraften F på lasten har ett frågetecken.
+fy1 6.299 7d327bd8e6 | Hydraulisk lyft. Pumpkolven har arean 4,0 cm² och trycks ner 15 mm. Lyftkolven har arean 20 cm² och bär en last. Sträckan s som lasten lyfts har ett frågetecken.
+fy1 6.16 f7135e54fb | En ballong med 3,0 m³ varm luft bär en last.
+fy1 6.36 44853bbb5d | En ballong med 8,0 m³ helium bär utrustning.
+fy1 6.49 b3d84ee739 | En ballong med 520 m³ helium bär en korg med last.
+fy1 6.78 a1baf4fa23 | En heliumballong med radien 20 cm bär en last.
+fy1 6.282 49cc9c3806 | En ballong med 0,030 m³ gas bär en last.
+fy1 6.285 ded62a4778 | En heliumballong bär en last på 20,0 g. Ballongens volym har ett frågetecken.
+fy1 6.111 9cea8c4a20 | En planka på 2,4 kg flyter i vatten. En del av plankan är under vattenytan.
+fy1 7.2 2996d01df0 | Ett hus med 95 m² vägg och 18 m² fönster. Det är 20 °C inne och 2 °C ute.
+fy1 7.37 5e34839b30 | Energiflöden i en motor. Bränsle tillförs, 40 kW blir nyttig effekt och resten blir spillvärme.
+fy1 5.233 f6c2e13b2d | En fjäder med fjäderkonstanten 25,0 N/m är utdragen 0,450 m från sitt ospända läge av kraften F.
+fy1 5.341 81a57f3694 | En fjäder med fjäderkonstanten 80 N/m är utdragen 0,20 m från sitt ospända läge.
+fy1 5.355 bf01e3223b | En fjäder är utdragen 0,10 m från sitt ospända läge. Fjäderkonstanten k har ett frågetecken.
+fy2 2.17 33cec640d5 | Sinuskurva med tiden t på den horisontella axeln. Perioden T är markerad mellan två toppar.
+fy2 2.19 33cec640d5 | Sinuskurva med tiden t på den horisontella axeln. Perioden T är markerad mellan två toppar.
+fy2 2.20 33cec640d5 | Sinuskurva med tiden t på den horisontella axeln. Perioden T är markerad mellan två toppar.
+fy2 2.21 33cec640d5 | Sinuskurva med tiden t på den horisontella axeln. Perioden T är markerad mellan två toppar.
+fy2 2.27 33cec640d5 | Sinuskurva med tiden t på den horisontella axeln. Perioden T är markerad mellan två toppar.
+fy2 2.48 33cec640d5 | Sinuskurva med tiden t på den horisontella axeln. Perioden T är markerad mellan två toppar.
+fy2 2.46 afabcad9fd | Sinuskurva med sträckan x på den horisontella axeln. Våglängden λ är markerad mellan två toppar.
+fy2 2.47 afabcad9fd | Sinuskurva med sträckan x på den horisontella axeln. Våglängden λ är markerad mellan två toppar.
+fy2 2.71 afabcad9fd | Sinuskurva med sträckan x på den horisontella axeln. Våglängden λ är markerad mellan två toppar.
+fy2 2.106 afabcad9fd | Sinuskurva med sträckan x på den horisontella axeln. Våglängden λ är markerad mellan två toppar.
+fy2 2.109 afabcad9fd | Sinuskurva med sträckan x på den horisontella axeln. Våglängden λ är markerad mellan två toppar.
+fy2 2.113 afabcad9fd | Sinuskurva med sträckan x på den horisontella axeln. Våglängden λ är markerad mellan två toppar.
+fy2 1.67 0cc84fa972 | Början av bollens bana från marken mot en mur. Målet är 23 m från bollen och ribban är 2,44 m upp. Höjdskalan är förstorad.
+fy2 1.71 bea44140ec | En boll sparkas med farten v₀ i vinkeln θ mot en mur. Målet är 23 m från bollen och ribban är 2,44 m upp. Höjdskalan är förstorad.
+fy2 1.74 1a258a020c | Början av bollens bana från en punkt ovanför marken. Målet är 24 m från bollen och ribban är 2,44 m upp. Höjdskalan är förstorad.
+fy2 6.329 d9222fa390 | Ett rymdskepp rör sig åt höger med farten 0,80c. I skeppet är det 1,0 s mellan hjärtslagen.
+fy2 3.517 61ddfd1cc0 | Tabell med mätningar med samma stav. Vid 1,0 m/s är spänningen 50 mV, vid 2,0 m/s är den 100 mV och vid 3,0 m/s är den 150 mV.
+mato1 2.85 d00af8554e | Grafen till f kommer nedifrån, går genom (−1, 2), (0, 0) och (1, −2) och fortsätter uppåt.
+mato1 2.90 dd64aa42be | Grafen till f kommer uppifrån, går genom (−1, −2), (0, 0) och (1, 2) och fortsätter nedåt.
+mato1 2.95 cb58ab7a18 | Grafen till f kommer uppifrån, går genom (−2, 0), (−1,4; −4), (0, 0), (1,4; −4) och (2, 0) och fortsätter uppåt.
+mato1 2.100 2e86560302 | Grafen till f kommer nedifrån, går genom (−2, 0), (−1,4; 4), (0, 0), (1,4; 4) och (2, 0) och fortsätter nedåt.
+mato1 2.105 817b22fd28 | Grafen till f kommer nedifrån, går genom (0, 0), (1, −2), (2, −4) och (3, 0) och fortsätter uppåt.
+mato1 2.110 e7b6bf8015 | Grafen till f kommer nedifrån, går genom (−3, 0), (−2, 4), (−1, 2) och (0, 0) och fortsätter uppåt.
+mato1 2.115 5525899a7c | Grafen till f är en parabel genom (−1, 6), (0, 1), (1, −2), (2, −3) och (3, −2).
+mato1 2.120 54f7318069 | Grafen till f är en parabel genom (−1, 0), (0, 3), (1, 4), (2, 3) och (3, 0).
+mato1 2.165 e076c51688 | Grafen till f kommer uppifrån, går genom (−2, 0), (−1,4; −4), (0, 0), (1,4; −4) och (2, 0) och fortsätter uppåt.
+mato1 2.170 9cc26be6e7 | Grafen till f kommer nedifrån, går genom (−1, 2), (0, 0) och (1, −2) och fortsätter uppåt.
+mato1 2.175 75744c3fdf | Grafen till f kommer nedifrån, går genom (−2, 0), (−1,4; 4), (0, 0), (1,4; 4) och (2, 0) och fortsätter nedåt.
+mato1 2.180 ae19e837f8 | Grafen till f kommer nedifrån, går genom (−1, −1), (0, 0) och (1, 1) och fortsätter uppåt. Den är flack nära origo.
+mato1 3.155 94afbe3de6 | Grafen till f är en rät linje från (0, −2) till (5, 3). Den skär x-axeln i x = 2.
+fy1 9.70 a143941393 | Diagram över bindningsenergin per nukleon i MeV mot masstalet A. Kurvan går från (2; 1,1) brant upp till (4; 7,1) och sedan genom (12; 7,7), (26; 8,5), (56; 8,8), (100; 8,5), (150; 8,2) och (238; 7,6).
