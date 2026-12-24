@@ -573,7 +573,7 @@ $ E_k=5,0\cdot1,602\cdot10^{-19}=8,01\cdot10^{-19}~J
 $ v=\sqrt{\frac{2\cdot8,01\cdot10^{-19}}{9,109\cdot10^{-31}}}\approx1,33\cdot10^6~m/s
 # Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(B\)
 $ B=\frac{mv}{er}=\frac{9,109\cdot10^{-31}\cdot1,33\cdot10^6}{1,602\cdot10^{-19}\cdot0,045}\approx1,7\cdot10^{-4}~T
-= Flödestätheten är 0,00017 T.
+= Flödestätheten är \(1,7\cdot10^{-4}\) T.
 ## 3.324
 ? Hur beror banradien på farten när fältet är detsamma?
 ?a Hur beror banradien på farten när fältet är detsamma?
@@ -615,7 +615,7 @@ $ \frac{(7,67-5,54)\cdot10^{-20}}{1,602\cdot10^{-19}}\approx0,133~eV
 $ v=\sqrt{\frac{2\cdot1,602\cdot10^{-19}\cdot154}{9,109\cdot10^{-31}}}\approx7,36\cdot10^6~m/s
 # Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(B\)
 $ B=\frac{mv}{er}=\frac{9,109\cdot10^{-31}\cdot7,36\cdot10^6}{1,602\cdot10^{-19}\cdot0,193}\approx2,17\cdot10^{-4}~T
-= Flödestätheten är 0,000217 T.
+= Flödestätheten är \(2,17\cdot10^{-4}\) T.
 ## 3.327
 ? Vilken fart får jonen av spänningen? Vilken kraft håller den i cirkelbanan?
 # Fältets arbete blir rörelseenergi: \(eU=\dfrac{mv^2}{2}\), lös ut \(v\)
@@ -721,7 +721,7 @@ $ T=\frac{2\pi\cdot5,24\cdot10^{-5}}{2,12\cdot10^6}\approx1,55\cdot10^{-10}~s
 # Längs fältet är hastigheten konstant: \(s=vT\)
 $ v_{\text{längs}}=3,0\cdot10^6\cdot\cos45^\circ\approx2,12\cdot10^6~m/s
 $ s=2,12\cdot10^6\cdot1,55\cdot10^{-10}\approx3,3\cdot10^{-4}~m
-= Avståndet mellan två varv är 0,00033 m.
+= Avståndet mellan två varv är \(3,3\cdot10^{-4}\) m.
 ## 3.484
 ? Vilken laddning har elektronen? Vilka storheter bestämmer kraften?
 # Magnetisk kraft på en laddning vinkelrätt mot fältet: \(F=evB\)

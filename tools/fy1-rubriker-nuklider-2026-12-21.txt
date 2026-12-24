@@ -110,7 +110,7 @@ $ \frac{2,224}{2}=1,112~MeV
 ?c Hur många nukleoner ska dela på energin?
 a)
 # Bindningsenergi: \(E_b=\Delta m\cdot931,5\ \mathrm{MeV/u}\), lös ut \(\Delta m\)
-$ \Delta m=\frac{492}{931,5}\approx0,5282~u
+$ \Delta m=\frac{492}{931,5}\approx0,52818~u
 b)
 # Från u till kilogram: \(1\ \mathrm u=1,66054\cdot10^{-27}\ \mathrm{kg}\)
 Massdefekten är 0,52818 u.

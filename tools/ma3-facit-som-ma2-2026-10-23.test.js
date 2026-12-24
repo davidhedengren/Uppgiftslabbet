@@ -54,7 +54,7 @@ test('Runda 5: lösningsmängder, delvis självrättade delar och handräknade m
  assert.equal(svar(q('4.31').s),'\\(x=30^\\circ\\) eller \\(x=150^\\circ\\)');
  assert.equal(svar(q('4.165').s),'\\(\\cos v=\\dfrac{3}{5}\\), \\(\\sin v=\\dfrac{4}{5}\\)');
  // 1.19 har sedan FACIT_RUBRIKER_2026-10-27 ett delfacit per del, var och en med egen svarsrad.
- assert.match(q('1.19').s,/Svar:<\/strong> Gränsvärdet är 3\.<\/p>[\s\S]*Svar:<\/strong> \\\(f\(2\)=1\\\)<\/p>[\s\S]*Svar:<\/strong> Nej, gränsvärdet 3 är inte lika med/);
+ assert.match(q('1.19').s,/Svar:<\/strong> Gränsvärdet är 3\.<\/p>[\s\S]*Svar:<\/strong> \\\(f\(2\)=1\\\)\.?<\/p>[\s\S]*Svar:<\/strong> Nej, gränsvärdet 3 är inte lika med/);
  assert.equal(svar(q('4.264').s),'\\((0,\\,5)\\)');
  assert.match(svar(q('1.205').s),/\\dfrac\{\(x-1\)\^2\}\{\(x\+3\)\^2\}.*x=-5.*x=-3.*x=-2.*x=1/);
  // 1.205: nämnarna och divisorns täljare ger -5, -3, -2 och 1 som förbjudna värden.

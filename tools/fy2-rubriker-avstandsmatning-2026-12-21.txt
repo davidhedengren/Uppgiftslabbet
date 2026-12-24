@@ -56,11 +56,11 @@ $ d=62000\cdot3,26\approx2,02\cdot10^5~\text{ljusår}
 ?b Hur stort är avståndet i parsec? Hur många meter är en parsec?
 a)
 # Avståndet ur parallaxen: \(d=\dfrac{1}{p}\)
-$ d=\frac{1}{0,393}\approx2,54~pc
+$ d=\frac{1}{0,393}\approx2,5445~pc
 = Avståndet är 2,54 pc.
 b)
 # Räkna om till meter: \(1~\text{pc}=3,086\cdot10^{16}~\text{m}\)
-$ d=2,545\cdot3,086\cdot10^{16}\approx7,85\cdot10^{16}~m
+$ d=2,5445\cdot3,086\cdot10^{16}\approx7,85\cdot10^{16}~m
 = Avståndet är 7,85·10¹⁶ m.
 ## 5.21
 ? Blir antalet parsec större eller mindre än antalet ljusår? Hur hör avståndet ihop med parallaxen?

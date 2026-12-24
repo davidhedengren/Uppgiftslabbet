@@ -25,8 +25,8 @@ test('de namngivna exakta svaren ligger i bankerna',()=>{
     if(!rad.trim()) continue;
     const [id,ny]=rad.split(' | '),m=id.match(/^([\d.]+)([a-z]?)$/),q=BANK[kurs].find(x=>x.id===m[1]);
     const nr=m[2]?m[2].charCodeAt(0)-97:0;
-    assert.equal(svar(q.s)[nr],ny,`${kurs} ${id}`); n++;
-    if(m[2]){const d=(q.spelDelar||[]).find(x=>x.etikett.startsWith(m[2])); if(d&&svar(d.s).length===1) assert.equal(svar(d.s)[0],ny,`${kurs} ${id} (del)`);}
+    assert.equal(svar(q.s)[nr]?.replace(/\.$/,""),ny.replace(/\.$/,""),`${kurs} ${id}`); n++;
+    if(m[2]){const d=(q.spelDelar||[]).find(x=>x.etikett.startsWith(m[2])); if(d&&svar(d.s).length===1) assert.equal(svar(d.s)[0].replace(/\.$/,""),ny.replace(/\.$/,""),`${kurs} ${id} (del)`);}
   }
   assert.ok(n>250);
 });

@@ -57,7 +57,7 @@ test('svarsraderna säger vad talet är', () => {
   assert.deepEqual(rader('uppgifterma1.js', '7.779'), ['23 kartonger']);
   assert.deepEqual(rader('uppgiftermatf1.js', '1.167').slice(1), ['44 element.', '32 element.']);
   assert.deepEqual(rader('uppgiftermatf1.js', '1.172'), ['734 tal.', '266 tal.']);
-  assert.deepEqual(rader('uppgiftermato1.js', '1.920'), ['1,5 gånger så mycket']);
-  assert.deepEqual(rader('uppgiftermato1.js', '1.931'), ['Minst 2 gånger']);
+  assert.deepEqual(rader('uppgiftermato1.js', '1.920'), ['1,5 gånger så mycket.']);
+  assert.deepEqual(rader('uppgiftermato1.js', '1.931'), ['Minst 2 gånger.']);
   assert.deepEqual(rader('uppgiftermato1.js', '3.734'), ['Den minsta ökningen är cirka 1,467 kg/år och den största är 6,51 kg/år.']);
 });

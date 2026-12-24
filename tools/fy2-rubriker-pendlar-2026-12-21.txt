@@ -53,7 +53,7 @@ $ g=\frac{4\pi^2\cdot0,72}{1,704^2}\approx9,79~m/s^2
 ? Hur ändras periodtiden när pendeln blir längre? Hur många svängningar hinns då med på ett dygn?
 # Periodtiden är proportionell mot \(\sqrt{l}\)
 Pendeln blir 1,0020 gånger så lång.
-$ \frac{T_2}{T_1}=\sqrt{1,0020}\approx1,000999
+$ \frac{T_2}{T_1}=\sqrt{1,0020}\approx1,0009995
 # Tiden som klockan visar på ett dygn
 Ett dygn är 86 400 s. Klockan går långsammare när periodtiden är längre.
 $ \frac{86 400}{1,0009995}\approx86 313,7~s

@@ -5,6 +5,7 @@ a)
 Räkna verktygets riktning som positiv.
 $ 0=90u+3,0\cdot4,0
 # Lös ut \(u\)
+$ 90u=-12
 $ u=\frac{-12}{90}\approx-0,133~m/s
 Minustecknet betyder att hon rör sig mot stationen.
 = 0,133 m/s mot stationen.
@@ -53,6 +54,7 @@ a)
 Räkna uppåt som positivt. Raketen har massan 0,15 kg när vattnet har lämnat den.
 $ 0=0,15u+0,60\cdot(-14)
 # Lös ut \(u\)
+$ 0,15u=8,4
 $ u=\frac{8,4}{0,15}=56~m/s
 b)
 # Vattnets hastighet mätt från marken
@@ -61,6 +63,7 @@ Raketen rör sig uppåt med farten \(u\). Vattnet rör sig 14 m/s långsammare u
 $ 0=0,15u+0,60(u-14)
 $ 0=0,75u-8,4
 # Lös ut \(u\)
+$ 0,75u=8,4
 $ u=\frac{8,4}{0,75}=11,2~m/s
 c)
 # En fart mäts alltid från något
@@ -80,6 +83,7 @@ c)
 # Rörelsemängden bevaras: \(m_1v_1+m_2v_2=(m_1+m_2)u\)
 $ 6,0\cdot4,0=(6,0+2,0)u
 # Lös ut \(u\)
+$ 24=8,0u
 $ u=\frac{24}{8,0}=3,0~m/s
 = 3,0 m/s åt höger.
 
@@ -87,6 +91,7 @@ $ u=\frac{24}{8,0}=3,0~m/s
 # Rörelsemängden bevaras: \(m_1v_1+m_2v_2=(m_1+m_2)u\)
 $ 2,5\cdot4,0+4,0\cdot1,8=(2,5+4,0)u
 # Lös ut \(u\)
+$ 17,2=6,5u
 $ u=\frac{17,2}{6,5}\approx2,65~m/s
 Farten ligger mellan vagnarnas farter före krocken, vilket är rimligt.
 = 2,65 m/s åt höger.
@@ -157,6 +162,7 @@ b)
 # Rörelsemängden bevaras: \(m_1v_1+m_2v_2=(m_1+m_2)u\), höger positivt
 $ 1,5\cdot0,90+4,0\cdot(-0,40)=(1,5+4,0)u
 # Lös ut \(u\)
+$ -0,25=5,5u
 $ u=\frac{-0,25}{5,5}\approx-0,0455~m/s
 Minustecknet betyder att vagnarna rullar åt vänster.
 
@@ -184,6 +190,7 @@ Dubbelt så mycket gas med samma fart, 8,0 kg, eller lika mycket gas med dubbelt
 Den andra vagnen rullar åt vänster, så dess hastighet är −3,0 m/s.
 $ 3,0\cdot5,0+2,0\cdot(-3,0)=(3,0+2,0)u
 # Lös ut \(u\)
+$ 9,0=5,0u
 $ u=\frac{9,0}{5,0}=1,8~m/s
 = 1,8 m/s åt höger.
 
@@ -194,6 +201,7 @@ a)
 Kulans massa är 15 g = 0,015 kg. Blocket ligger stilla.
 $ 0,015\cdot320=(0,015+1,5)u
 # Lös ut \(u\)
+$ 4,8=1,515u
 $ u=\frac{4,8}{1,515}\approx3,17~m/s
 b)
 # Friktionen bromsar: \(F_f=\mu mg\) och \(\dfrac{mv^2}{2}=F_fs\)
@@ -236,6 +244,7 @@ $ v=\frac{p}{m}=\frac{-20,0}{55}\approx-0,364~m/s
 Den andra vagnen rullar åt vänster, så dess hastighet är −3,0 m/s.
 $ 1,8\cdot8,0+1,0\cdot(-3,0)=(1,8+1,0)u
 # Lös ut \(u\)
+$ 11,4=2,8u
 $ u=\frac{11,4}{2,8}\approx4,07~m/s
 = 4,07 m/s åt höger.
 
@@ -247,6 +256,7 @@ b)
 # Rörelsemängden bevaras och är noll från början: \(0=m_1u_1+m_2u_2\)
 $ 0=55\cdot1,2+70u
 # Lös ut \(u\)
+$ 70u=-66
 $ u=\frac{-66}{70}\approx-0,943~m/s
 Minustecknet betyder att den tyngre åkaren glider åt motsatt håll.
 c)
@@ -263,6 +273,7 @@ b)
 # Rörelsemängden bevaras: \(m_1v_1+m_2v_2=(m_1+m_2)u\)
 $ 2,0\cdot3,0=(2,0+4,0)u
 # Lös ut \(u\)
+$ 6,0=6,0u
 $ u=\frac{6,0}{6,0}=1,0~m/s
 = 1,0 m/s åt höger.
 
@@ -305,6 +316,7 @@ a)
 # Rörelsemängden bevaras och är noll från början: \(0=m_1u_1+m_2u_2\), höger positivt
 $ 0=2,5u_1+1,5\cdot6,0
 # Lös ut \(u_1\)
+$ 2,5u_1=-9,0
 $ u_1=\frac{-9,0}{2,5}=-3,6~m/s
 Minustecknet betyder att vagnen rullar åt vänster.
 = −3,6 m/s, alltså 3,6 m/s åt vänster.
@@ -395,7 +407,7 @@ Om \(u_1=0\) och \(u_2=2,4\) m/s har vagn 1 stannat och vagn 2 rullar iväg. Vag
 a)
 # Energiprincipen: \(\dfrac{mv^2}{2}=mgh\) ger \(v=\sqrt{2gh}\)
 Klossen svänger upp 12 cm = 0,12 m.
-$ v=\sqrt{2\cdot9,82\cdot0,12}\approx1,54~m/s
+$ v=\sqrt{2\cdot9,82\cdot0,12}\approx1,535~m/s
 b)
 # Rörelsemängden bevaras i träffen: \(m_1v_1=(m_1+m_2)u\)
 Kulans massa är 8,0 g = 0,0080 kg. Farten efter träffen är 1,535 m/s enligt a).
@@ -439,6 +451,7 @@ Bilarnas plåt deformeras och blir varm. En liten del av energin blir ljud.
 # Rörelsemängden bevaras och är noll från början: \(0=m_1u_1+m_2u_2\), höger positivt
 $ 0=70u+2,0\cdot8,0
 # Lös ut \(u\)
+$ 70u=-16
 $ u=\frac{-16}{70}\approx-0,229~m/s
 Minustecknet betyder att vagnen rullar åt vänster.
 = −0,229 m/s, alltså 0,229 m/s åt vänster.
@@ -493,6 +506,7 @@ a)
 Räkna kulans riktning som positiv. Kulans massa är 9,5 g = 0,0095 kg.
 $ 0=4,2u+0,0095\cdot780
 # Lös ut \(u\)
+$ 4,2u=-7,41
 $ u=\frac{-7,41}{4,2}\approx-1,76~m/s
 Minustecknet betyder att geväret rör sig bakåt.
 = 1,76 m/s.
@@ -511,6 +525,7 @@ Geväret ska förlora lika stor rörelsemängd, så impulsen är densamma. Dubbe
 # Rörelsemängden bevaras: \(m_1v_1+m_2v_2=(m_1+m_2)u\)
 $ 0,40\cdot5,0=(0,40+0,60)u
 # Lös ut \(u\)
+$ 2,0=1,00u
 $ u=\frac{2,0}{1,00}=2,0~m/s
 = 2,0 m/s.
 
@@ -519,6 +534,7 @@ $ u=\frac{2,0}{1,00}=2,0~m/s
 Den andra vagnen rullar åt vänster, så dess hastighet är −1,0 m/s.
 $ 1,2\cdot4,0+0,80\cdot(-1,0)=(1,2+0,80)u
 # Lös ut \(u\)
+$ 4,0=2,0u
 $ u=\frac{4,0}{2,0}=2,0~m/s
 = 2,0 m/s åt höger.
 
@@ -536,6 +552,7 @@ a)
 # Rörelsemängden bevaras och är noll från början: \(0=m_1u_1+m_2u_2\), höger positivt
 $ 0=60u+2,6\cdot11
 # Lös ut \(u\)
+$ 60u=-28,6
 $ u=\frac{-28,6}{60}\approx-0,477~m/s
 Minustecknet betyder att vagnen rullar åt vänster.
 b)
@@ -545,6 +562,7 @@ Personen har hastigheten \(u\). Ryggsäcken rör sig 11 m/s snabbare åt höger 
 $ 0=60u+2,6(u+11)
 $ 0=62,6u+28,6
 # Lös ut \(u\)
+$ 62,6u=-28,6
 $ u=\frac{-28,6}{62,6}\approx-0,457~m/s
 c)
 # Jämför ryggsäckens rörelsemängd: \(p=mv\)
@@ -555,6 +573,7 @@ I b) rör sig personen åt vänster medan ryggsäcken kastas. Mätt från marken
 Vagnarna står stilla efter krocken, så den totala rörelsemängden är noll.
 $ 0,60\cdot5,5+0,90v_2=0
 # Lös ut \(v_2\)
+$ 0,90v_2=-3,3
 $ v_2=\frac{-3,3}{0,90}\approx-3,67~m/s
 Minustecknet betyder att vagnen rullade åt vänster.
 
@@ -562,6 +581,7 @@ Minustecknet betyder att vagnen rullade åt vänster.
 # Rörelsemängden bevaras och är noll från början: \(0=m_1u_1+m_2u_2\), framåt positivt
 $ 0=60u+0,15\cdot18
 # Lös ut \(u\)
+$ 60u=-2,7
 $ u=\frac{-2,7}{60}=-0,045~m/s
 Minustecknet betyder att personen glider bakåt.
 = −0,045 m/s, alltså 0,045 m/s bakåt.
@@ -596,6 +616,7 @@ Den första vagnen har störst massa och fortsätter framåt.
 Personen glider bakåt, så hastigheten är −0,080 m/s.
 $ 0=75\cdot(-0,080)+0,25u
 # Lös ut \(u\)
+$ 0,25u=6,0
 $ u=\frac{6,0}{0,25}=24~m/s
 = 24 m/s.
 
@@ -626,6 +647,7 @@ Bollarnas farter kan ändras, men summan av deras rörelseenergier är densamma.
 Massorna kan stå kvar i ton, eftersom enheten är densamma i båda leden.
 $ 92\cdot1,3+65\cdot0,80=(92+65)u
 # Lös ut \(u\)
+$ 171,6=157u
 $ u=\frac{171,6}{157}\approx1,09~m/s
 = 1,09 m/s.
 
@@ -635,6 +657,7 @@ $ u=\frac{171,6}{157}\approx1,09~m/s
 Den första spelaren springer åt vänster, så hastigheten är −2,5 m/s.
 $ 110\cdot(-2,5)+82\cdot5,0=(110+82)u
 # Lös ut \(u\)
+$ 135=192u
 $ u=\frac{135}{192}\approx0,703~m/s
 = 0,703 m/s åt höger.
 
@@ -666,17 +689,20 @@ a)
 # Rörelsemängden bevaras: \(m_1v_1+m_2v_2=(m_1+m_2)u\), bort från bryggan positivt
 $ 75,0\cdot5,0+110\cdot0=(75,0+110)u
 # Lös ut \(u\)
+$ 375=185u
 $ u=\frac{375}{185}\approx2,03~m/s
 b)
 # Rörelsemängden bevaras: \(m_1v_1+m_2v_2=(m_1+m_2)u\), bort från bryggan positivt
 Båten rör sig mot bryggan, så dess hastighet är −2,0 m/s.
 $ 75,0\cdot5,0+110\cdot(-2,0)=(75,0+110)u
 # Lös ut \(u\)
+$ 155=185u
 $ u=\frac{155}{185}\approx0,838~m/s
 c)
 # Rörelsemängden bevaras: \(m_1v_1+m_2v_2=(m_1+m_2)u\), bort från bryggan positivt
 $ 75,0\cdot5,0+110\cdot2,0=(75,0+110)u
 # Lös ut \(u\)
+$ 595=185u
 $ u=\frac{595}{185}\approx3,22~m/s
 
 ## 5.406
@@ -685,6 +711,7 @@ $ u=\frac{595}{185}\approx3,22~m/s
 Skriv B:s massa som \(14,5\cdot10^{12}\) kg. Då kan \(10^{12}\) förkortas bort. Farterna kan stå kvar i km/s.
 $ 7,5\cdot3,3+14,5\cdot(-1,4)=(7,5+14,5)u
 # Lös ut \(u\)
+$ 4,45=22,0u
 $ u=\frac{4,45}{22,0}\approx0,202~km/s
 0,202 km/s = 202 m/s.
 = 202 m/s i A:s riktning.
@@ -694,6 +721,7 @@ $ u=\frac{4,45}{22,0}\approx0,202~km/s
 # Rörelsemängden bevaras: \(m_1v_1+m_2v_2=(m_1+m_2)u\) när den fjärde vagnen kopplas på
 Alla vagnar har samma massa \(m\), som förkortas bort.
 $ 3\cdot2,0+1\cdot4,0=4u
+$ 10=4u
 $ u=\frac{10}{4}=2,5~m/s
 # Rörelsemängden bevaras när den femte vagnen kopplas på
 Den femte vagnen står stilla.
@@ -705,6 +733,7 @@ $ u=\frac{10}{5}=2,0~m/s
 ? Räkna först ut vilken fart fiskarna får tillsammans.
 # Rörelsemängden bevaras: \(m_1v_1+m_2v_2=(m_1+m_2)u\)
 $ 15,0\cdot1,10=(15,0+4,5)u
+$ 16,5=19,5u
 $ u=\frac{16,5}{19,5}\approx0,8462~m/s
 # Rörelseenergi: \(E_k=\dfrac{mv^2}{2}\)
 Före:
@@ -720,6 +749,7 @@ $ 9,075-6,981\approx2,09~J
 Gruset faller rakt ner och har ingen fart längs spåret. Massorna kan stå kvar i ton.
 $ 10\cdot2,00+4,0\cdot0=(10+4,0)u
 # Lös ut \(u\)
+$ 20,0=14,0u
 $ u=\frac{20,0}{14,0}\approx1,43~m/s
 
 ## 5.410
@@ -778,6 +808,7 @@ b)
 Per står stilla. Snöbollens massa är 45 g = 0,045 kg.
 $ 0,045\cdot30,0=(60,0+0,045)u
 # Lös ut \(u\)
+$ 1,35=60,045u
 $ u=\frac{1,35}{60,045}\approx0,0225~m/s
 = 0,0225 m/s.
 
@@ -789,6 +820,7 @@ $ p=250\cdot0,85=212,5~kg·m/s
 # Rörelsemängden bevaras när Karl landar: \(p=(m_1+m_2)u\)
 $ 212,5=(82+250)u
 # Lös ut \(u\)
+$ 212,5=332u
 $ u=\frac{212,5}{332}\approx0,640~m/s
 
 ## 5.415
@@ -827,6 +859,7 @@ a)
 Efter krocken har A hastigheten −0,12 m/s.
 $ 0,25v_1=0,25\cdot(-0,12)+0,35\cdot0,65
 # Lös ut \(v_1\)
+$ 0,25v_1=0,1975
 $ v_1=\frac{0,1975}{0,25}=0,79~m/s
 = 0,79 m/s.
 b)
@@ -848,6 +881,7 @@ a)
 Bollens massa är 400 g = 0,400 kg. Du står stilla från början.
 $ 0,400\cdot20,0=(0,400+70)u
 # Lös ut \(u\)
+$ 8,0=70,4u
 $ u=\frac{8,0}{70,4}\approx0,114~m/s
 = 0,114 m/s.
 b)
@@ -885,6 +919,7 @@ $ v=\sqrt{2\cdot9,82\cdot5,0}\approx9,910~m/s
 # Rörelsemängden bevaras när ryggsäcken plockas upp: \(m_1v_1+m_2v_2=(m_1+m_2)u\)
 Ryggsäcken ligger stilla.
 $ 65,0\cdot9,910=(65,0+20,0)u
+$ 644,15=85,0u
 $ u=\frac{644,15}{85,0}\approx7,578~m/s
 # Energiprincipen vid stupet: \(\dfrac{mv^2}{2}=\dfrac{mu^2}{2}+mgh\)
 Massan förkortas bort.
@@ -944,6 +979,7 @@ a)
 Den första åkaren glider åt vänster, så hastigheten är −2,00 m/s.
 $ 70\cdot(-2,00)+65\cdot2,50=(70+65)u
 # Lös ut \(u\)
+$ 22,5=135u
 $ u=\frac{22,5}{135}\approx0,167~m/s
 = 0,167 m/s åt höger.
 b)
@@ -1033,6 +1069,7 @@ a)
 Spikens massa är 50 g = 0,050 kg.
 $ 0,40\cdot4,5=(0,40+0,050)u
 # Lös ut \(u\)
+$ 1,8=0,45u
 $ u=\frac{1,8}{0,45}=4,0~m/s
 = 4,0 m/s.
 b)
@@ -1056,12 +1093,14 @@ a)
 # Rörelsemängden bevaras: \(m_1v_1+m_2v_2=(m_1+m_2)u\)
 $ 2,0\cdot4,0+3,0\cdot2,5=(2,0+3,0)u
 # Lös ut \(u\)
+$ 15,5=5,0u
 $ u=\frac{15,5}{5,0}=3,1~m/s
 = 3,1 m/s.
 b)
 # Rörelsemängden bevaras: \(m_1v_1+m_2v_2=m_1u_1+m_2u_2\)
 Räkna R:s första riktning som positiv. Efter krocken har R hastigheten \(-u\) och S hastigheten \(u\).
 $ 5,0\cdot3,1=5,0\cdot(-u)+15,0u
+$ 15,5=10,0u
 $ u=\frac{15,5}{10,0}=1,55~m/s
 # Konstant fart: \(s=vt\)
 Vagnarna rullar åt var sitt håll. Avståndet växer med 2 · 1,55 = 3,10 m/s.
@@ -1092,6 +1131,7 @@ $ u_A=\frac{31-1,8}{5,0}=5,84~m/s
 $ v=\sqrt{2\cdot9,82\cdot6,0}\approx10,86~m/s
 # Rörelsemängden bevaras i krocken: \(m_1v_1+m_2v_2=(m_1+m_2)u\)
 $ 4,0\cdot10,86=(4,0+1,0)u
+$ 43,42=5,0u
 $ u=\frac{43,42}{5,0}\approx8,684~m/s
 # Tidlösa formeln: \(v^2=v_0^2+2as\)
 Klossarna stannar på 20 cm = 0,20 m. Räkna ut accelerationens storlek.
@@ -1108,6 +1148,7 @@ a)
 # Rörelsemängden bevaras: \(m_1v_1+m_2v_2=(m_1+m_2)u\)
 $ 80\cdot6,0=(80+40)u
 # Lös ut \(u\)
+$ 480=120u
 $ u=\frac{480}{120}=4,0~m/s
 = 4,0 m/s.
 b)
@@ -1148,6 +1189,7 @@ a)
 Massorna är 22,5 g = 0,0225 kg och 200 g = 0,200 kg.
 $ 0,0225\cdot30=(0,0225+0,200)u
 # Lös ut \(u\)
+$ 0,675=0,2225u
 $ u=\frac{0,675}{0,2225}\approx3,03~m/s
 b)
 # Rörelseenergi: \(E_k=\dfrac{mv^2}{2}\)
@@ -1272,6 +1314,7 @@ $ 0,2062-0,1169=0,0893~J
 ? Räkna först ut farten efter krocken. Använd sedan energiprincipen i backen.
 # Rörelsemängden bevaras: \(m_1v_1+m_2v_2=(m_1+m_2)u\)
 $ 5,00\cdot12,0=(5,00+5,00)u
+$ 60,0=10,00u
 $ u=\frac{60,0}{10,00}=6,00~m/s
 # Energiprincipen: \(\dfrac{mv^2}{2}=mgh\) ger \(h=\dfrac{v^2}{2g}\)
 $ h=\frac{6,00^2}{2\cdot9,82}\approx1,83~m
@@ -1280,6 +1323,7 @@ $ h=\frac{6,00^2}{2\cdot9,82}\approx1,83~m
 ? Dela upp åkturen i fyra delar: hoppet upp på pulkan, första backen, Juan och andra backen.
 # Rörelsemängden bevaras när Gabriel hoppar upp: \(m_1v_1+m_2v_2=(m_1+m_2)u\)
 $ 50,0\cdot4,00=(50,0+5,00)u
+$ 200=55,0u
 $ u=\frac{200}{55,0}\approx3,636~m/s
 # Energiprincipen på vägen ner: \(\dfrac{mv_1^2}{2}+mgh=\dfrac{mv_2^2}{2}\)
 Massan förkortas bort.
@@ -1296,6 +1340,7 @@ $ v=\sqrt{5,048^2+2\cdot9,82\cdot15,0}\approx17,9~m/s
 # Rörelsemängden bevaras i träffen: \(m_1v_1+m_2v_2=(m_1+m_2)u\)
 Kulans massa är 25,0 g = 0,0250 kg.
 $ 0,0250\cdot230=(0,0250+1,40)u
+$ 5,75=1,425u
 $ u=\frac{5,75}{1,425}\approx4,035~m/s
 # Energiprincipen: \(\dfrac{mv^2}{2}=mgh\) ger \(h=\dfrac{v^2}{2g}\)
 $ h=\frac{4,035^2}{2\cdot9,82}\approx0,829~m
@@ -1311,6 +1356,7 @@ $ p=1,420-0,6325=0,7875~kg·m/s
 Den andra klossen har massan 1530 g = 1,530 kg.
 $ 0,7875=(0,00400+1,530)u
 # Lös ut \(u\)
+$ 0,7875=1,534u
 $ u=\frac{0,7875}{1,534}\approx0,513~m/s
 
 ## 5.453
@@ -1349,6 +1395,7 @@ Delarna får lika stora rörelsemängder \(p\) åt motsatta håll.
 # Rörelseenergi: \(E_k=\dfrac{mv^2}{2}=\dfrac{p^2}{2m}\)
 När \(p\) är lika stor får den lättare delen 1,5 gånger så stor rörelseenergi som den tyngre. Kalla den tyngre delens energi \(E\).
 $ 1,5E+E=5500
+$ 2,5E=5500
 $ E=\frac{5500}{2,5}=2200~J
 # Den lättare delens energi
 $ 1,5\cdot2200=3300~J
@@ -1384,6 +1431,7 @@ $ v=\sqrt{2\cdot9,82\cdot5,0}\approx9,910~m/s
 # Rörelsemängden bevaras i fångsten: \(m_1v_1+m_2v_2=(m_1+m_2)u\)
 Skurken står stilla.
 $ 80,0\cdot9,910=(80,0+70,0)u
+$ 792,8=150u
 $ u=\frac{792,8}{150}\approx5,285~m/s
 # Energiprincipen på vägen upp: \(\dfrac{mv^2}{2}=mgh\) ger \(h=\dfrac{v^2}{2g}\)
 $ h=\frac{5,285^2}{2\cdot9,82}\approx1,42~m
@@ -1415,6 +1463,7 @@ b)
 Kulans massa är 5,00 g = 0,00500 kg.
 $ 0,00500v_1=(0,00500+1,000)\cdot0,991
 # Lös ut \(v_1\)
+$ 0,00500v_1=0,995955
 $ v_1=\frac{0,995955}{0,00500}\approx199~m/s
 
 ## 5.461
@@ -1425,6 +1474,7 @@ a)
 # Rörelsemängden bevaras i träffen: \(m_1v_1=(m_1+m_2)u\)
 Kulans massa är 12,0 g = 0,0120 kg.
 $ 0,0120\cdot380=(0,0120+6,00)u
+$ 4,56=6,012u
 $ u=\frac{4,56}{6,012}\approx0,7585~m/s
 # Energiprincipen: \(\dfrac{mv^2}{2}=mgh\) ger \(h=\dfrac{v^2}{2g}\)
 $ h=\frac{0,7585^2}{2\cdot9,82}\approx0,0293~m
@@ -1432,6 +1482,7 @@ b)
 # Rörelsemängden bevaras i träffen: \(m_1v_1=(m_1+m_2)u\)
 Kulans massa är 12,0 g = 0,0120 kg.
 $ 0,0120\cdot380=(0,0120+6,00)u
+$ 4,56=6,012u
 $ u=\frac{4,56}{6,012}\approx0,7585~m/s
 # Rörelseenergi: \(E_k=\dfrac{mv^2}{2}\)
 $ E_k=\frac{6,012\cdot0,7585^2}{2}\approx1,73~J
@@ -1444,6 +1495,7 @@ $ v=\sqrt{2\cdot9,82\cdot0,650}\approx3,573~m/s
 Kulans massa är 10,0 g = 0,0100 kg.
 $ 0,0100v_1=(0,0100+2,50)\cdot3,573
 # Lös ut \(v_1\)
+$ 0,0100v_1=8,968
 $ v_1=\frac{8,968}{0,0100}\approx897~m/s
 
 ## 5.463
@@ -1468,6 +1520,7 @@ a)
 # Rörelsemängden bevaras i träffen: \(m_1v_1=(m_1+m_2)u\)
 Kulans massa är 28 g = 0,028 kg.
 $ 0,028\cdot190=(0,028+3,1)u
+$ 5,32=3,128u
 $ u=\frac{5,32}{3,128}\approx1,701~m/s
 # Energiprincipen: \(\dfrac{mv^2}{2}=mgh\) ger \(h=\dfrac{v^2}{2g}\)
 $ h=\frac{1,701^2}{2\cdot9,82}\approx0,147~m
@@ -1488,12 +1541,14 @@ $ v=\sqrt{2\cdot0,200\cdot9,82\cdot0,230}\approx0,9505~m/s
 Kulans massa är 5,00 g = 0,00500 kg.
 $ 0,00500v_1=(0,00500+1,20)\cdot0,9505
 # Lös ut \(v_1\)
+$ 0,00500v_1=1,1454
 $ v_1=\frac{1,1454}{0,00500}\approx229~m/s
 
 ## 5.466
 ? Räkna först ut farten efter träffen. Använd sedan energiprincipen uppför planet.
 # Rörelsemängden längs planet bevaras i träffen: \(m_1v_1+m_2v_2=(m_1+m_2)u\)
 $ 1,1\cdot9,50=(1,1+2,0)u
+$ 10,45=3,1u
 $ u=\frac{10,45}{3,1}\approx3,371~m/s
 # Energiprincipen: \(\dfrac{mv^2}{2}=mgh\) ger \(h=\dfrac{v^2}{2g}\)
 $ h=\frac{3,371^2}{2\cdot9,82}\approx0,5786~m
@@ -1589,6 +1644,7 @@ Den totala rörelsemängden är lika stor efter krocken.
 # Rörelsemängden bevaras: \(m_1v_1+m_2v_2=(m_1+m_2)u\)
 $ 1,0\cdot4,0=(1,0+1,0)u
 # Lös ut \(u\)
+$ 4,0=2,0u
 $ u=\frac{4,0}{2,0}=2,0~m/s
 
 ## 5.631

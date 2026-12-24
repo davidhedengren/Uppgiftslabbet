@@ -221,7 +221,7 @@ $ R=220+330=550~Ω
 b)
 # Ohms lag: \(I=\dfrac{U}{R}\)
 Ersättningsresistansen är 550 Ω.
-$ I=\frac{9,0}{550}\approx0,0164~A
+$ I=\frac{9,0}{550}\approx0,01636~A
 = 0,0164 A, alltså 16,4 mA.
 c)
 # Ohms lag: \(U=RI\) för varje resistor

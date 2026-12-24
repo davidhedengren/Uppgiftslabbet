@@ -29,6 +29,7 @@ $ B=2\cdot2,67\cdot10^{-5}\approx5,3\cdot10^{-5}~T
 Kalla avståndet från den svagare ledaren för \(x\) cm. Avståndet till den andra är då \(20-x\).
 $ \frac{6,0}{x}=\frac{10,0}{20-x}
 $ 6,0(20-x)=10,0x
+$ 16x=120
 $ x=\frac{120}{16}=7,5~cm
 # Fältens riktningar
 Mellan ledarna är fälten motsatt riktade och kan ta ut varandra. Utanför ledarna pekar båda fälten åt samma håll, så där kan fältet inte bli noll.
@@ -75,6 +76,7 @@ Bara där kan fälten bli lika stora.
 Avståndet till den högra ledaren är \(x\) cm och till den vänstra \(10+x\).
 $ \frac{6,0}{10+x}=\frac{1,5}{x}
 $ 6,0x=1,5(10+x)
+$ 4,5x=15
 $ x=\frac{15}{4,5}\approx3,3~cm
 = Avståndet x är 3,3 cm. Mellan ledarna pekar fälten åt samma håll, så nollpunkten måste ligga utanför.
 ## 3.145
@@ -197,6 +199,7 @@ Strömmarna går åt samma håll. Fältet är noll där de två fälten är lika
 Kalla avståndet från ledaren med 8,0 A för \(x\) cm. Avståndet till den andra är då \(10-x\).
 $ \frac{8,0}{x}=\frac{12}{10-x}
 $ 8,0(10-x)=12x
+$ 20x=80
 $ x=\frac{80}{20}=4,0~cm
 = Fältet är noll 4,0 cm från ledaren med strömmen 8,0 A.
 ## 3.367
@@ -228,7 +231,7 @@ $ B=\frac{4\pi\cdot10^{-7}\cdot4,0\cdot10^{-10}}{2\pi\cdot1,5}\approx5,3\cdot10^
 $ I=\frac{9,0}{0,75}=12~A
 # Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\)
 $ B=\frac{4\pi\cdot10^{-7}\cdot12}{2\pi\cdot0,020}=1,2\cdot10^{-4}~T
-= Flödestätheten är 0,00012 T.
+= Flödestätheten är \(1,2\cdot10^{-4}\) T.
 ## 3.373
 ? Hur stort är fältet från den ena ledaren vid den andra? Vilken kraft ger det fältet?
 ?a Hur stort är fältet från den ena ledaren vid den andra? Vilken kraft per meter ger det fältet?

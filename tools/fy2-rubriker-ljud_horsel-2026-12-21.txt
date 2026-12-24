@@ -442,6 +442,7 @@ $ \frac{I_1}{I_2}=10^{(80-60)/10}=100
 $ \frac{r_2}{r_1}=\sqrt{100}=10
 # Avstånden är tillsammans 36 m
 $ r_1+10r_1=36
+$ 11r_1=36
 $ r_1=\frac{36}{11}\approx3,27~m
 a)
 = Den som hör 80 dB står 3,3 m från högtalaren.

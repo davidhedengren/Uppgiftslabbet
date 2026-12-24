@@ -110,6 +110,7 @@ $ \frac{4,0}{x^2}=\frac{9,0}{(20-x)^2}
 # Dra roten ur båda leden
 $ \frac{2}{x}=\frac{3}{20-x}
 $ 2(20-x)=3x
+$ 5x=40
 $ x=\frac{40}{5}=8,0~cm
 # Fälten utanför laddningarna
 Där pekar båda fälten åt samma håll, bort från laddningarna. De kan därför inte ta ut varandra.

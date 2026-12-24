@@ -599,6 +599,7 @@ $ s=5\cdot120=600~m
 Räkna pulkans riktning som positiv.
 $ F\cdot0,50=0-35\cdot1,5
 # Lös ut \(F\)
+$ 0,50F=-52,5
 $ F=\frac{-52,5}{0,50}=-105~N
 Minustecknet betyder att kraften är riktad mot rörelsen.
 
@@ -616,6 +617,7 @@ $ m=\frac{I}{\Delta v}=\frac{4,0}{24}\approx0,167~kg
 Räkna klotets riktning som positiv.
 $ F\cdot0,018=0-5,9\cdot8,9
 # Lös ut \(F\)
+$ 0,018F=-52,51
 $ F=\frac{-52,51}{0,018}\approx-2920~N
 Minustecknet betyder att kraften är riktad mot rörelsen.
 = 2 920 N mot rörelsen.

@@ -31,6 +31,7 @@ $ v_{0y}=21\cdot\sin37^\circ\approx12,6~m/s
 # Lodrät hastighet: \(v_y=v_{0y}-gt\)
 I den högsta punkten är den lodräta hastigheten noll.
 $ 0=13-9,82t
+$ 9,82t=13
 $ t=\frac{13}{9,82}\approx1,3~s
 = Bollen är som högst efter cirka 1,3 s.
 ## 1.19
@@ -483,14 +484,14 @@ $ v=\sqrt{14^2+9,40^2}\approx17~m/s
 # Lodrät komposant: \(v_{0y}=v_0\sin\theta\)
 $ v_{0y}=28\cdot\sin65^\circ\approx25,4~m/s
 # Högst upp är \(v_y=0\): \(t=\dfrac{v_{0y}}{g}\)
-$ t=\frac{25,4}{9,82}\approx2,58~s
+$ t=\frac{25,4}{9,82}\approx2,585~s
 a)
 # Största höjden: \(h=\dfrac{v_{0y}^2}{2g}\)
 $ h=\frac{25,4^2}{2\cdot9,82}\approx33~m
 = Raketen är som högst efter cirka 2,6 s, på höjden 33 m.
 b)
 # Vägen upp och vägen ned tar lika lång tid
-$ 2\cdot2,58\approx5,2~s
+$ 2\cdot2,585\approx5,2~s
 = Hela flygtiden är cirka 5,2 s.
 c)
 # Hela flygtiden är dubbla stigtiden

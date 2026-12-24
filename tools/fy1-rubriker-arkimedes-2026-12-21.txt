@@ -254,6 +254,7 @@ $ m=\frac{6,921}{0,912}\approx7,59~g
 b)
 # Samma ekvation utan betet
 $ 9,98+0,0880m=3,0+m
+$ 0,912m=6,98
 $ m=\frac{6,98}{0,912}\approx7,65~g
 # Relativt fel: \(\dfrac{\text{skillnaden}}{\text{rätt värde}}\)
 Utan avrundning är massorna 7,654 g och 7,588 g.
@@ -928,6 +929,7 @@ $ \frac{748,5}{1025}\approx0,730
 Höljet och lasten har tillsammans massan 24,0 g = 0,0240 kg.
 $ (1,20-0,18)V=0,0240
 # Lös ut \(V\)
+$ 1,02V=0,0240
 $ V=\frac{0,0240}{1,02}\approx0,0235~m^3
 
 ## 6.140
@@ -1651,6 +1653,7 @@ $ F_L=\frac{1,29}{2700}mg\approx0,000478mg
 # Kraftjämvikt: \(F_N+F_L=mg\)
 Vågen visar 4,0000 kg, så normalkraften är 4,0000g. Dela med g.
 $ 4,0000=m-0,000478m
+$ 4,0000=0,999522m
 $ m=\frac{4,0000}{0,999522}\approx4,0019~kg
 b)
 # Klotets volym: \(V=\dfrac{4\pi r^3}{3}\)
@@ -1667,11 +1670,13 @@ $ F_L=1,29\cdot4,189\cdot9,82\approx53,1~N
 a)
 # Svävar stilla: \((\rho_\text{luft}-\rho_\text{He})V=m_\text{hölje}+m_\text{last}\)
 $ (1,29-0,179)V=10+180
+$ 1,111V=190
 $ V=\frac{190}{1,111}\approx171~m^3
 = 171 m³.
 b)
 # Svävar stilla: \((\rho_\text{luft}-\rho_\text{vätgas})V=m_\text{hölje}+m_\text{last}\)
 $ (1,29-0,090)V=10+180
+$ 1,20V=190
 $ V=\frac{190}{1,20}\approx158~m^3
 = 158 m³.
 c)

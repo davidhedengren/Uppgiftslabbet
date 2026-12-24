@@ -512,6 +512,7 @@ $ 2,5\cdot3,0=7,5~m
 # Avståndet till den ena högtalaren är \(x\) och till den andra \(8,0-x\)
 $ (8,0-x)-x=7,5
 $ 2x=8,0-7,5
+$ 2x=0,5
 $ x=\frac{0,5}{2}=0,25~m
 = Noden ligger 0,25 m från högtalaren.
 ## 2.354
