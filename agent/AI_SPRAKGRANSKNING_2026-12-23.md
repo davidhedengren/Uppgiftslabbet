@@ -148,6 +148,23 @@ i kapitlet håller sig under 240 tecken (`ai-speltrad-kortare-2026-12-01`).
 - Lämnat med flit: ”Roten” och ”Grenen till A” i spelträdens facit, och ”Räkna stegen” och ”Summera kostnaderna” i
   labyrinterna. Rubrikerna följer trädets eller vägens delar och säger vad steget gör.
 
+## Omgång 12: beslutsträd som figurer, SCEN-uppgifternas återkoppling (klar, 2026-12-25)
+
+- Beslutsträdsområdet hade inga figurer: apträdet i 4.112–4.117 stod som tre numrerade regler och huspristrädet i
+  4.118–4.121 som en mening. Båda är nu ritade som träd (frågor i blå rutor, löv i gula, Ja/Nej på grenarna), apträdet
+  så som det ser ut i lärarens presentation ”Beslutsträd med apor”. `tools/sprak/ai_beslutstrad_figur_2026-12-25.py`;
+  `granska-svg` ger inga fynd för figurerna, och de är kontrollerade i Kunskapsgymmet på mobil. Facitrubrikerna ”Följ
+  vägen till fråga 2/3” hänvisade till den gamla numreringen och säger nu vilken fråga det gäller.
+- Kommentarerna till rätt svar i 4.112–4.115 var mallmässiga (”Trädet ger det svaret efter 1 fråga.”, ”Du har all
+  information fram till och med fråga 1.”) och beskriver nu apans väg.
+- 4.142–4.149: rubrikerna ”Svaren med gränsen 50 % (bara högre än 50 % ger ”spam”)” och ”Jämför med den sista kolumnen
+  i tabellen” heter ”Bara över 50 % ger ”spam”” och ”Jämför med kolumnen ”Är spam”” (`ai_sannolikhet_klass`).
+- Ledtrådar som eleverna ser i Kunskapsgymmet och som var identiska på flera kort (4.112–4.115, 4.118–4.120, 4.134/4.139,
+  4.148/4.149) är nu egna för varje kort. Övriga upprepade ledtrådar sitter på huvuduppgifter vars delkort har egna
+  ledtrådar, och visas därför inte.
+- 0.06 hade två ”Motivera”; b) är nu ”Kan man följa en algoritm utan dator, och i så fall hur?”.
+- Test: `tools/ai-scen-2026-12-23.test.js` kräver en figur per beslutsträd och inga hänvisningar till numrerade frågor.
+
 ## Lägestabell
 
 | Område | Läst | Åtgärdat | Kvar |

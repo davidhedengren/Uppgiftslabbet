@@ -54,3 +54,13 @@ test('SCEN – strikt gräns vid 50 %, även i jämförelsen med facit', () => {
   assert.equal(answer(150),[45,60,70,90].filter(p=>p>50 && p<=70).length);
   assert.equal(answer(151),[40,50,80].filter(p=>p>30 && p<=50).length);
 });
+
+test('SCEN – beslutsträden är ritade, och facit hänvisar inte till numrerade frågor', () => {
+  for (let n=112; n<=121; n++) {
+    const t = task(n);
+    assert.equal((t.t.match(/<svg/g)||[]).length, 1, t.id);
+    assert.ok(!/gå till fråga|[Ff]råga \d/.test(t.t + t.s + JSON.stringify(t.alternativ||[])), t.id);
+  }
+  assert.match(task(112).t, /aria-label="Beslutsträd\. Är munnen öppen\?/);
+  assert.match(task(118).t, /aria-label="Beslutsträd\. Är ytan under 80 m²\?/);
+});

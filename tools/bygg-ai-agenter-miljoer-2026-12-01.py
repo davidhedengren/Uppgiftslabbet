@@ -436,7 +436,7 @@ def algoritmer_och_agenter():
                 'Algoritmer fanns långt före datorerna, till exempel för division.')],
             [step('Algoritmer på papper', 'En algoritm är en beskrivning av steg. Den går att följa med penna och '
                   'papper, även om det tar längre tid.')],
-            'Har du själv följt en algoritm utan dator?', papper='Kan man följa en algoritm utan dator? Motivera.'),
+            'Har du själv följt en algoritm utan dator?', papper='Kan man följa en algoritm utan dator, och i så fall hur?'),
     ], 'Skilj på idén (algoritmen) och dess genomförande (programmet).', ['begrepp']))
 
     AGENT = 'något som uppfattar sin miljö med sensorer och påverkar den med aktuatorer'

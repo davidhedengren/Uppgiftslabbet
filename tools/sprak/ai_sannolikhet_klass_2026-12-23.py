@@ -36,7 +36,7 @@ KLASS = {
     '4.138': ('En klädbutiks modell räknar ut att sannolikheten för att en ny kund handlar igen är 0,45.', '0,45', 0.45, 0.5,
               'handlar igen', 'handlar inte igen', 'Vilket svar ger modellen?', 'Vilket tal är störst, 0,45 eller 0,5?'),
     '4.139': ('En odlingsapp räknar ut att sannolikheten för att ett frö gror är 0,5.', '0,5', 0.5, 0.5,
-              'gror', 'gror inte', 'Vilket svar ger appen?', 'Räcker det att sannolikheten är lika stor som gränsen?'),
+              'gror', 'gror inte', 'Vilket svar ger appen?', 'Läs villkoret noga. Vad krävs för svaret ”gror”?'),
 }
 
 
@@ -95,7 +95,7 @@ JMF = {
               'Tabellen visar fem rutor.',
               'Ruta', 'Sannolikhet (%)', 'Visar en bil', [10, 90, 70, 20, 60], ['ja', 'nej', 'ja', 'nej', 'ja'],
               'Hur stor är appens träffsäkerhet?', 'acc',
-              'Träffsäkerheten är andelen rätta svar av alla svar.'),
+              'Bestäm appens svar för varje ruta och jämför med den sista kolumnen.'),
 }
 
 
@@ -123,7 +123,7 @@ def jmfuppgift(id_, u):
         return s[0] if len(s) == 1 else ', '.join(s[:-1]) + ' och ' + s[-1]
 
     svarsrad = ', '.join(f'{x} % → ”{ord_}”' if x > 50 else f'{x} % → inte ”{ord_}”' for x in p)
-    steg = [(f'Svaren med gränsen 50 % (bara högre än 50 % ger ”{ord_}”)', svarsrad + '.')]
+    steg = [(f'Bara över 50 % ger ”{ord_}”', svarsrad + '.')]
     if typ == 'ratt':
         v, txt = len(ratt), f'Svaret stämmer för {sm} {lista(ratt)}.'
     elif typ == 'fel':
@@ -137,7 +137,7 @@ def jmfuppgift(id_, u):
     else:
         v = round(100 * len(ratt) / n)
         txt = f'Svaret stämmer för {sm} {lista(ratt)}: {len(ratt)} av {n} rätt. {len(ratt)}/{n} = {v} %.'
-    steg.append(('Jämför med den sista kolumnen i tabellen', txt))
+    steg.append((f'Jämför med kolumnen ”{rad}”', txt))
     assert u['rättSvar'] == v, (id_, u['rättSvar'], v)
     u['s'] = facit(steg, f'{v} %' if typ == 'acc' else str(v))
     if typ == 'acc':
