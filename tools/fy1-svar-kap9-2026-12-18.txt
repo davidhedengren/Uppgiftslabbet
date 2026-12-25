@@ -20,7 +20,7 @@
 9.18 | 432 000 s. | 1,6·10^-6 s⁻¹. | 1,25·10^9 kärnor.
 9.19 | 1,08·10^22 atomer. | 3,77·10^22 atomer.
 9.20 | 0,030377 u. | 7,07 MeV per nukleon.
-9.21 | 6 elektroner. | $+2e\approx+3{,}2\cdot10^{-19}$ C. | Nej. Kärnan har fortfarande 8 protoner och 8 neutroner.
+9.21 | 6 elektroner. | $+2e\approx+3{,}2\cdot10^{-19}$ C. | Kärnan är oförändrad, med 8 protoner och 8 neutroner.
 9.22 | 1,66054·10^-27 kg och 931,5 MeV. | 4,98162·10^-29 kg och 27,95 MeV. | 6,64648·10^-27 kg och ungefär 3 728 MeV.
 9.23 | En positron och en neutrino. | En heliumkärna. | En elektron och en antineutrino. | En foton.
 9.24 | Masstalet är 94. | Atomnumret är 38. | Neutronerna kan klyva nya urankärnor, som i sin tur skickar ut nya neutroner.

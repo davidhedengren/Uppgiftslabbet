@@ -361,10 +361,10 @@ $ h=5,0\tan\theta
 # Derivera med avseende på tiden med kedjeregeln
 $ \frac{dh}{dt}=\frac{5,0}{\cos^2\theta}\cdot\frac{d\theta}{dt}
 # Skriv vinkelhastigheten i radianer per sekund
-$ \frac{d\theta}{dt}=25\cdot\frac{\pi}{180}\approx0,436
+$ \frac{d\theta}{dt}=2,5\cdot\frac{\pi}{180}\approx0,0436
 # Sätt in \(\theta=39^\circ\)
-$ \frac{dh}{dt}\approx\frac{5,0}{\cos^239^\circ}\cdot0,436\approx3,6
-= Raketens fart är cirka 3,6 km/s.
+$ \frac{dh}{dt}\approx\frac{5,0}{\cos^239^\circ}\cdot0,0436\approx0,36
+= Raketens fart är cirka 0,36 km/s.
 ## 3.527
 ? Uttryck avståndet \(x\) längs stranden med vinkeln \(\theta\). Hur många radianer per sekund är 12 varv per minut?
 # Tangens ger avståndet längs stranden i km

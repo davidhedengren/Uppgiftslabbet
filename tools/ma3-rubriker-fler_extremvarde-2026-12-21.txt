@@ -2,7 +2,7 @@
 # Lös \(V'(x)=0\)
 $ V'(x)=-4x+48
 $ -4x+48=0\quad\Leftrightarrow\quad x=12
-# Max om \(V''(x)\lt0\)
+# Maximipunkt om \(V''(x)\lt0\)
 $ V''(x)=-4\lt0
 # Beräkna den största vinsten
 $ V(12)=-2\cdot12^2+48\cdot12-100=188
@@ -17,7 +17,7 @@ $ S(x)=x+\frac{64}{x}
 $ S'(x)=1-\frac{64}{x^2}
 $ x^2=64\quad\Rightarrow\quad x=8
 Den negativa lösningen passar inte, eftersom talen är positiva.
-# Min om \(S''(x)\gt0\)
+# Minimipunkt om \(S''(x)\gt0\)
 $ S''(x)=\frac{128}{x^3}\gt0\ \text{ för }\ x\gt0
 # Beräkna det andra talet
 $ \frac{64}{8}=8
@@ -25,7 +25,7 @@ $ \frac{64}{8}=8
 # Lös \(V'(x)=0\)
 $ V'(x)=-6x+180
 $ -6x+180=0\quad\Leftrightarrow\quad x=30
-# Max om \(V''(x)\lt0\)
+# Maximipunkt om \(V''(x)\lt0\)
 $ V''(x)=-6\lt0
 # För vilka \(x\) är modellen rimlig?
 Antalet enheter kan inte vara negativt. När \(x\) är mycket stort ger modellen en enorm förlust, till exempel \(V(1000)=-2\,821\,200\) kr. Modellen gäller därför bara i ett begränsat intervall.
@@ -33,7 +33,7 @@ Antalet enheter kan inte vara negativt. När \(x\) är mycket stort ger modellen
 # Lös \(h'(t)=0\)
 $ h'(t)=-10t+18
 $ -10t+18=0\quad\Leftrightarrow\quad t=1,8
-# Max om \(h''(t)\lt0\)
+# Maximipunkt om \(h''(t)\lt0\)
 $ h''(t)=-10\lt0
 # Beräkna den största höjden
 $ h(1,8)=-5\cdot1,8^2+18\cdot1,8+1,5=17,7
@@ -47,7 +47,7 @@ $ P(x)=x(10-x)(10-2x)=2x^3-30x^2+100x
 $ P'(x)=6x^2-60x+100
 $ x^2-10x+\frac{50}{3}=0\quad\Rightarrow\quad x=5\pm\sqrt{25-\frac{50}{3}}=5\pm\frac{5}{\sqrt3}
 Bara \(x=5-\frac{5}{\sqrt3}\approx2,11\) ligger i intervallet.
-# Max om \(P''(x)\lt0\)
+# Maximipunkt om \(P''(x)\lt0\)
 $ P''(x)=12x-60
 $ P''(2,11)\approx-34,7\lt0
 # Beräkna det större talet
@@ -98,7 +98,7 @@ $ T(x)=x(12-x)(2x-12)=-2x^3+36x^2-144x
 $ T'(x)=-6x^2+72x-144
 $ x^2-12x+24=0\quad\Rightarrow\quad x=6\pm\sqrt{36-24}=6\pm2\sqrt3
 Bara \(x=6+2\sqrt3\approx9,46\) ligger i intervallet.
-# Max om \(T''(x)\lt0\)
+# Maximipunkt om \(T''(x)\lt0\)
 $ T''(x)=-12x+72
 $ T''(9,46)\approx-41,5\lt0
 # Beräkna det mindre talet
@@ -120,7 +120,7 @@ $ I(x)=(240-10x)(500+25x)=-250x^2+1000x+120\,000
 # Lös \(I'(x)=0\)
 $ I'(x)=-500x+1000
 $ -500x+1000=0\quad\Leftrightarrow\quad x=2
-# Max om \(I''(x)\lt0\)
+# Maximipunkt om \(I''(x)\lt0\)
 $ I''(x)=-500\lt0
 # Beräkna priset
 $ 240-10\cdot2=220
@@ -133,7 +133,7 @@ $ D(x)=(x-0)^2+(x^2+2-6)^2=x^2+(x^2-4)^2=x^4-7x^2+16
 # Lös \(D'(x)=0\)
 $ D'(x)=4x^3-14x=2x(2x^2-7)
 $ x=0\ \text{ eller }\ x=\pm\sqrt{3,5}\approx\pm1,87
-# Max om \(D''(x)\lt0\), min om \(D''(x)\gt0\)
+# Maximipunkt om \(D''(x)\lt0\), minimipunkt om \(D''(x)\gt0\)
 $ D''(x)=12x^2-14
 $ D''(0)=-14\lt0
 $ D''(\pm\sqrt{3,5})=42-14=28\gt0
@@ -149,7 +149,7 @@ $ P(x)=(2x-8)\cdot x(8-x)=-2x^3+24x^2-64x
 $ P'(x)=-6x^2+48x-64
 $ x^2-8x+\frac{32}{3}=0\quad\Rightarrow\quad x=4\pm\sqrt{16-\frac{32}{3}}=4\pm\frac{4}{\sqrt3}
 Bara \(x=4+\frac{4}{\sqrt3}\approx6,31\) ligger i intervallet.
-# Max om \(P''(x)\lt0\)
+# Maximipunkt om \(P''(x)\lt0\)
 $ P''(x)=-12x+48
 $ P''(6,31)\approx-27,7\lt0
 # Beräkna det mindre talet

@@ -6283,7 +6283,7 @@
 
 ## 5.574
 ?a Hur stor del av tyngdkraften drar cyklisten nedför? Vad är luftmotståndet lika stort som?
-?b Hur stort är luftmotståndet vid 2,0 m/s? Hur mycket drar backen bakåt?
+?b Hur stort är luftmotståndet vid 5,0 m/s? Hur mycket drar backen bakåt?
 
 ## 5.575
 ?a Hur många joule uträttar Leif på varje meter?

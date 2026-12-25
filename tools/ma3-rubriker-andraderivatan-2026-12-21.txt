@@ -4,7 +4,7 @@ $ 3x^2-12x+9=0\quad\Leftrightarrow\quad x^2-4x+3=0
 $ x=2\pm\sqrt{4-3}=2\pm1
 # Derivera en gång till
 $ f''(x)=6x-12
-# Max om \(f''(x)\lt0\), min om \(f''(x)\gt0\)
+# Maximipunkt om \(f''(x)\lt0\), minimipunkt om \(f''(x)\gt0\)
 $ f''(1)=6-12=-6\lt0
 $ f''(3)=18-12=6\gt0
 ## 2.175
@@ -39,7 +39,7 @@ a)
 Grafen har en maximipunkt och en minimipunkt.
 = \(g'\) har två nollställen.
 b)
-# \(g''(x)\) byter tecken mellan max och min
+# \(g''(x)\) byter tecken mellan maximipunkten och minimipunkten
 Kring maximipunkten böjer grafen nedåt, så \(g''(x)\lt0\). Kring minimipunkten böjer den uppåt, så \(g''(x)\gt0\). Någonstans däremellan är andraderivatan noll.
 = \(g''\) har minst ett nollställe.
 c)
@@ -74,7 +74,7 @@ Till höger om \(y\)-axeln böjer grafen uppåt. Där ökar lutningen hela tiden
 # Möjliga extrempunkter: \(f'(x)=0\)
 $ f'(x)=3x^2-12x+9
 $ x^2-4x+3=0\quad\Rightarrow\quad x=2\pm\sqrt{4-3}=2\pm1
-# Max om \(f''(x)\lt0\), min om \(f''(x)\gt0\)
+# Maximipunkt om \(f''(x)\lt0\), minimipunkt om \(f''(x)\gt0\)
 $ f''(x)=6x-12
 $ f''(1)=6-12=-6\lt0
 $ f''(3)=18-12=6\gt0
@@ -86,7 +86,7 @@ $ f(3)=27-54+27=0
 # Möjliga extrempunkter: \(f'(x)=0\)
 $ f'(x)=4x^3-16x=4x(x^2-4)
 Derivatan är noll för \(x=0\) och \(x=\pm2\).
-# Max om \(f''(x)\lt0\), min om \(f''(x)\gt0\)
+# Maximipunkt om \(f''(x)\lt0\), minimipunkt om \(f''(x)\gt0\)
 $ f''(x)=12x^2-16
 $ f''(0)=-16\lt0
 $ f''(\pm2)=48-16=32\gt0
@@ -103,7 +103,7 @@ Punkten är \((4, 7)\).
 # Möjliga extrempunkter: \(f'(x)=0\)
 $ f'(x)=3x^2-12x+9
 $ x^2-4x+3=0\quad\Rightarrow\quad x=2\pm\sqrt{4-3}=2\pm1
-# Max om \(f''(x)\lt0\), min om \(f''(x)\gt0\)
+# Maximipunkt om \(f''(x)\lt0\), minimipunkt om \(f''(x)\gt0\)
 $ f''(x)=6x-12
 $ f''(1)=6-12=-6\lt0
 $ f''(3)=18-12=6\gt0
@@ -122,7 +122,7 @@ Där har \(f\) en minimipunkt. Det finns alltså exakt en extrempunkt för \(x\g
 # Möjliga extrempunkter: \(f'(x)=0\)
 $ f'(x)=4x^3-4x=4x(x^2-1)
 Derivatan är noll för \(x=0\) och \(x=\pm1\).
-# Max om \(f''(x)\lt0\), min om \(f''(x)\gt0\)
+# Maximipunkt om \(f''(x)\lt0\), minimipunkt om \(f''(x)\gt0\)
 $ f''(x)=12x^2-4
 $ f''(0)=-4\lt0
 $ f''(\pm1)=12-4=8\gt0

@@ -1135,7 +1135,7 @@
 ? Vilka två punkter på tangenten ligger i rutnätets hörn? Lutar den uppåt eller nedåt?
 
 ## 1.1229
-? Vad blir \(f(1+h)-f(1)\) när du utvecklar det? Vad händer när du delar med \(h\)?
+? Vad är \(y\) när \(x=1+h\)? Hur mycket har \(y\) ändrats från \(x=1\)? Vad händer när du delar med \(h\)?
 
 ## 1.1230
 ? Vad är \(\sqrt1\) och \(\sqrt9\)? Hur stor är ändringen i \(x\)?
@@ -1177,7 +1177,7 @@
 ? Vad blir \((-1+h)^2\) när du utvecklar det? Vilka termer tar ut varandra?
 
 ## 1.1548
-? Vad är \(f(2)\) och \(f(4)\)? Hur stor är ändringen i \(x\)?
+? Vad är \(y\) när \(x=2\) och när \(x=4\)? Hur stor är ändringen i \(x\)?
 
 ## 1.1550
 ? Vad blir \(f(2+h)\) när du utvecklar det? Vad närmar sig kvoten när \(h\) går mot 0?
@@ -1195,7 +1195,7 @@
 ? Vilken lutning har tangenten där \(x=5\)? Hur kan du faktorisera täljaren i sekantens lutning?
 
 ## 1.1631
-? Vad är \(f(3)\) och \(f(6)\)? Hur stor är ändringen i \(x\)?
+? Vad är \(y\) när \(x=3\) och när \(x=6\)? Hur stor är ändringen i \(x\)?
 
 ## 1.1632
 ? Genom vilket rutkryss till vänster om \(P\) går linjen? Hur mycket ändras \(y\) därifrån till \(P\)?
@@ -2304,7 +2304,7 @@
 ?a Vilket tal multiplicerar du med när exponenten är en konstant gånger \(x\)?
 
 ## 2.60
-? Vad är \(f(0)\) och \(f'(0)\)? Hur får du tangentens ekvation av dem?
+? Kalla funktionen \(f(x)\). Vad är \(f(0)\) och \(f'(0)\)? Hur får du tangentens ekvation av dem?
 
 ## 2.64
 ? Vad är \(f(2)\) och \(f'(2)\)? Hur får du tangentens ekvation av dem?
@@ -2522,7 +2522,7 @@
 ? Hur många stängselsträckor har längden \(x\), och hur många har längden \(y\)?
 
 ## 3.149
-? Hur skriver du \(h\) med hjälp av \(r\) och \(V_0\)? Vad säger \(A'(r)=0\) om \(V_0\)?
+? Hur skriver du \(h\) med hjälp av \(r\) och \(V_0\)? Vad blir \(V_0\) när areans derivata är 0?
 
 ## 3.153
 ? Hur hög är rektangeln när bredden är \(x\)?
@@ -2741,7 +2741,7 @@
 ? Hur stor är intäkten för \(x\) kilo? Hur får du vinsten av den och kostnaden?
 
 ## 3.1065
-? Hur lång är sidan längs stranden om de andra två är \(x\)? Vad är arean när \(A'(x)=0\)?
+? Hur lång är sidan längs stranden om de andra två är \(x\)? Vad är arean när dess derivata är 0?
 
 ## 3.1076
 ? Vad blir kostnaden per affisch för var och en av de fyra storlekarna?
@@ -4971,10 +4971,10 @@
 ? Vilken funktion har derivatan \(3x^2\)? Vad är den vid de två gränserna?
 
 ## 3.11
-? Vilken funktion har derivatan \(2x+1\)? Vad är \(F(4)\) och \(F(1)\)?
+? Vilken funktion \(F\) har derivatan \(2x+1\)? Vad är \(F(4)\) och \(F(1)\)?
 
 ## 3.17
-? Vilken funktion har derivatan \(x^3-2x\)? Vad är \(F(2)\) och \(F(0)\)?
+? Vilken funktion \(F\) har derivatan \(x^3-2x\)? Vad är \(F(2)\) och \(F(0)\)?
 
 ## 3.29
 ? Ligger området ovanför eller under \(x\)-axeln? Vilken integral ger då arean?
@@ -5001,22 +5001,22 @@
 ? Vad blir exponenten när du ökar den med 1? Vad ska du dela med?
 
 ## 3.95
-? Vilken funktion har derivatan \(2x-1\)? Vad blir \(F(-1)\)?
+? Vilken funktion \(F\) har derivatan \(2x-1\)? Vad blir \(F(-1)\)?
 
 ## 3.101
-? Vilken funktion har derivatan \(x+1\)? Vad är \(F(2)\) och \(F(0)\)?
+? Vilken funktion \(F\) har derivatan \(x+1\)? Vad är \(F(2)\) och \(F(0)\)?
 
 ## 3.107
 ? Vilken funktion har derivatan \(x^2\)? Vad är den när \(x=3\) och när \(x=1\)?
 
 ## 3.113
-? Vilken funktion har derivatan \(2x+3\)? Vad blir \(F(-2)\)?
+? Vilken funktion \(F\) har derivatan \(2x+3\)? Vad blir \(F(-2)\)?
 
 ## 3.119
 ? Vilken funktion har varje term som derivata? Vad är summan vid de två gränserna?
 
 ## 3.123
-? Vilken funktion har derivatan \(2x+1\)? Vad är \(F(3)\) och \(F(0)\)?
+? Vilken funktion \(F\) har derivatan \(2x+1\)? Vad är \(F(3)\) och \(F(0)\)?
 
 ## 3.131
 ? Vad blir uttrycket när du multiplicerar in \(x\)? Vilken funktion har det som derivata?
@@ -5073,13 +5073,13 @@
 ? Vilken av graferna ligger överst? Vilken funktion ska du då integrera?
 
 ## 3.315
-? Vilken funktion har derivatan \(2x+1\)? Vad är \(F(4)\) och \(F(0)\)?
+? Vilken funktion \(F\) har derivatan \(2x+1\)? Vad är \(F(4)\) och \(F(0)\)?
 
 ## 3.317
-? Vilken funktion har varje term som derivata? Vad är \(F(2)\) och \(F(0)\)?
+? Vilken funktion \(F\) har derivatan \(3x^2-2x+1\)? Vad är \(F(2)\) och \(F(0)\)?
 
 ## 3.318
-? Vilken funktion har derivatan \(4x-5\)? Vad blir \(F(-1)\), och vilket tecken får det när du subtraherar?
+? Vilken funktion \(F\) har derivatan \(4x-5\)? Vad blir \(F(-1)\), och vilket tecken får det när du subtraherar?
 
 ## 3.319
 ? Ligger hela området ovanför \(x\)-axeln? Vilken funktion har derivatan \(x+2\)?
@@ -5189,13 +5189,13 @@
 ? Vilken av graferna ligger överst, till exempel för \(x=2\)? Vilken funktion ska du då integrera?
 
 ## 3.623
-? Vilken funktion har derivatan \(2x+3\)? Vad är \(F(4)\) och \(F(0)\)?
+? Vilken funktion \(F\) har derivatan \(2x+3\)? Vad är \(F(4)\) och \(F(0)\)?
 
 ## 3.624
-? Vilken funktion har derivatan \(x^2+1\)? Vad är \(F(3)\) och \(F(0)\)?
+? Vilken funktion \(F\) har derivatan \(x^2+1\)? Vad är \(F(3)\) och \(F(0)\)?
 
 ## 3.625
-? Vilken funktion har derivatan \(3x^2-4x\)? Vad är \(F(2)\) och \(F(1)\)?
+? Vilken funktion \(F\) har derivatan \(3x^2-4x\)? Vad är \(F(2)\) och \(F(1)\)?
 
 ## 3.627
 ? Vilken funktion har derivatan \(e^x\)? Vad är den vid de två gränserna?
@@ -5222,10 +5222,10 @@
 ? Vad får du när du deriverar en integral med avseende på dess övre gräns? Vad blir det när \(x=3\)?
 
 ## 3.714
-? Vilken funktion har derivatan \(2x+1\)? Vad är \(F(3)\) och \(F(1)\)?
+? Vilken funktion \(F\) har derivatan \(2x+1\)? Vad är \(F(3)\) och \(F(1)\)?
 
 ## 3.715
-? Vilken funktion har derivatan \(3x^2-2x\)? Vad är \(F(2)\) och \(F(0)\)?
+? Vilken funktion \(F\) har derivatan \(3x^2-2x\)? Vad är \(F(2)\) och \(F(0)\)?
 
 ## 3.716
 ? Vad är \(F'(x)\) enligt integralkalkylens huvudsats? Var byter den tecken?
@@ -5240,7 +5240,7 @@
 ? Vilken funktion har derivatan \(6x^2\)? Vad är den när \(x=2\) och när \(x=1\)?
 
 ## 3.738
-? Vilken funktion har derivatan \(2x+3\)? Vad blir \(F(-1)\)?
+? Vilken funktion \(F\) har derivatan \(2x+3\)? Vad blir \(F(-1)\)?
 
 ## 3.763
 ? Vilken funktion har derivatan \(3x^2\)? Vad är den när \(x=2\) och när \(x=1\)?
@@ -5249,10 +5249,10 @@
 ? Vad ska \(2x^3\) delas med? Vad är \(3^3\)?
 
 ## 3.765
-? Vilken funktion har derivatan \(6x^2-4x\)? Vad är \(F(2)\) och \(F(1)\)?
+? Vilken funktion \(F\) har derivatan \(6x^2-4x\)? Vad är \(F(2)\) och \(F(1)\)?
 
 ## 3.766
-? Vilken funktion har derivatan \(3x^2+2x-1\)? Vad är \(F(2)\) och \(F(0)\)?
+? Vilken funktion \(F\) har derivatan \(3x^2+2x-1\)? Vad är \(F(2)\) och \(F(0)\)?
 
 ## 3.775
 ? Vad är derivatan i maximipunkten, och vad ger det för \(a\)? Var skär grafen då \(x\)-axeln?
@@ -5288,7 +5288,7 @@
 ? Vilken figur bildar området under linjen \(y=12\)? Hur bred är den?
 
 ## 3.839
-? Vilken funktion har derivatan \(2x+3\)? Vad är \(F(4)\) och \(F(0)\)?
+? Vilken funktion \(F\) har derivatan \(2x+3\)? Vad är \(F(4)\) och \(F(0)\)?
 
 ## 3.846
 ? Vilken funktion har derivatan \(x^2\)? Vad är \(3^3\)?
@@ -5309,7 +5309,7 @@
 ? Hur ligger området till vänster om origo jämfört med det till höger? Vilket tecken får varje del?
 
 ## 3.946
-? Vilken funktion har derivatan \(2x+3\)? Vad är \(F(3)\) och \(F(0)\)?
+? Vilken funktion \(F\) har derivatan \(2x+3\)? Vad är \(F(3)\) och \(F(0)\)?
 
 ## 3.948
 ? Vilken funktion har derivatan \(x^2\)? Vad är \(6^3\)?
@@ -5375,7 +5375,7 @@
 ? Vilka gränser har integralen som ger arean? Vilken ekvation får du när arean är 24?
 
 ## 3.1028
-? Vilken funktion har derivatan \(6x+3\)? Vad är \(F(4)\) och \(F(0)\)?
+? Vilken funktion \(F\) har derivatan \(6x+3\)? Vad är \(F(4)\) och \(F(0)\)?
 
 ## 3.1029
 ? Hur hög är linjen när \(x=1\) och när \(x=5\)? Vilken figur bildar området?
@@ -5490,7 +5490,7 @@
 ? Hur hög är linjen när \(x=1\) och när \(x=4\)? Vilken figur bildar området?
 
 ## 3.966
-? Vilken funktion har derivatan \(4x+5\)? Vad är \(F(4)\) och \(F(0)\)?
+? Vilken funktion \(F\) har derivatan \(4x+5\)? Vad är \(F(4)\) och \(F(0)\)?
 
 ## 3.967
 ? Vad betyder arean under grafen här? Vilka enkla figurer kan du dela in den i?

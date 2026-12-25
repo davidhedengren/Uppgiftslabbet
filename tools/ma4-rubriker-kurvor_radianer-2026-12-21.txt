@@ -274,26 +274,26 @@ Ett halvt varv är \(180^\circ\), det vill säga \(\pi\) radianer.
 I intervallet sker det bara för \(90^\circ\), som är \(\frac\pi2\) radianer.
 = \(x=\frac\pi2\).
 ## 1.13
-# Amplituden är halva skillnaden mellan max och min
+# Amplituden är halva skillnaden mellan det största och det minsta värdet
 $ A=\frac{5-1}{2}=2
-# Medellinjen ligger mitt emellan max och min
+# Medellinjen ligger mitt emellan det största och det minsta värdet
 $ B=\frac{5+1}{2}=3
-# Från max till nästa min är en halv period
+# Från en maximipunkt till nästa minimipunkt är en halv period
 $ \frac{5\pi}{6}-\frac\pi3=\frac\pi2
 Hela perioden är \(\pi\).
 $ k=\frac{2\pi}{\pi}=2
-# Sinus har sitt max där vinkeln är \(\frac\pi2\)
+# Sinus är störst när vinkeln är \(\frac\pi2\)
 $ 2\cdot\frac\pi3+v=\frac\pi2\quad\Leftrightarrow\quad v=-\frac\pi6
 = \(A=2\), \(k=2\), \(v=-\frac\pi6\) och \(B=3\).
 ## 1.14
-# Amplituden är halva skillnaden mellan max och min
+# Amplituden är halva skillnaden mellan det största och det minsta värdet
 $ A=\frac{3-(-1)}{2}=2
-# Medellinjen ligger mitt emellan max och min
+# Medellinjen ligger mitt emellan det största och det minsta värdet
 $ B=\frac{3+(-1)}{2}=1
 # Perioden är avståndet mellan två minimipunkter
 Det är \(\pi\) i grafen.
 $ k=\frac{2\pi}{\pi}=2
-# Sinus har sitt min där vinkeln är \(-\frac\pi2\)
+# Sinus är minst när vinkeln är \(-\frac\pi2\)
 Grafen har en minimipunkt för \(x=0\).
 $ 2\cdot0+v=-\frac\pi2\quad\Leftrightarrow\quad v=-\frac\pi2
 = \(A=2\), \(k=2\), \(v=-\frac\pi2\) och \(B=1\).
@@ -361,9 +361,9 @@ Det står minus framför cosinus, så det minsta värdet fås när \(\cos(3x)=1\
 $ 5-2\cdot1=3
 = Det minsta värdet är 3.
 ## 1.37
-# Amplituden är halva skillnaden mellan max och min
+# Amplituden är halva skillnaden mellan det största och det minsta värdet
 $ \frac{3-(-1)}{2}=2
-# Medellinjen ligger mitt emellan max och min
+# Medellinjen ligger mitt emellan det största och det minsta värdet
 $ \frac{3+(-1)}{2}=1
 # Fasförskjutningen: där grafen passerar medellinjen uppåt
 \(\sin x\) passerar sin medellinje uppåt för \(x=0\). Den här grafen gör det för \(x=\frac\pi3\), så den är förskjuten \(\frac\pi3\) åt höger.
@@ -541,7 +541,7 @@ $ x_3\approx6,058
 \(f(x)\) är högst 3. Linjen når höjden 3 när \(x\approx7,14\), och mellan 6,058 och 7,14 ligger linjen över kurvan.
 ## 1.53
 a)
-# Amplituden och medellinjen ur max och min
+# Amplituden och medellinjen ur det största och det minsta värdet
 $ A=\frac{5-(-1)}{2}=3
 $ B=\frac{5+(-1)}{2}=2
 # Perioden är avståndet mellan två maximipunkter
@@ -558,9 +558,9 @@ $ \frac x2\approx2,3005\quad\Leftrightarrow\quad x\approx4,601
 $ \frac x2\approx2\pi-2,3005\approx3,9827\quad\Leftrightarrow\quad x\approx7,965
 = \(x\approx4,601\) och \(x\approx7,965\).
 ## 1.54
-# Amplituden är halva skillnaden mellan max och min
+# Amplituden är halva skillnaden mellan det största och det minsta värdet
 $ A=\frac{5,5-1,5}{2}=2
-# Medellinjen ligger mitt emellan max och min
+# Medellinjen ligger mitt emellan det största och det minsta värdet
 $ B=\frac{5,5+1,5}{2}=3,5
 # Perioden 8,0 s ger \(k=\frac{2\pi}{T}\)
 $ k=\frac{2\pi}{8}=\frac\pi4
@@ -580,11 +580,11 @@ $ \frac{2\pi}{\frac\pi3}=6
 = Medellinjen är \(y=2\) och perioden är 6.
 ## 1.59
 a)
-# Amplituden är halva skillnaden mellan max och min
+# Amplituden är halva skillnaden mellan det största och det minsta värdet
 $ \frac{5-(-1)}{2}=3
 = Amplituden är 3.
 b)
-# Medellinjen ligger mitt emellan max och min
+# Medellinjen ligger mitt emellan det största och det minsta värdet
 $ \frac{5+(-1)}{2}=2
 = \(y=2\).
 c)
@@ -623,19 +623,19 @@ $ -2+4=2
 $ -2-4=-6
 = Det största värdet är 2 och det minsta är \(-6\).
 ## 1.74
-# Amplituden och medellinjen ur max och min
+# Amplituden och medellinjen ur det största och det minsta värdet
 $ A=\frac{7-(-1)}{2}=4
 $ B=\frac{7+(-1)}{2}=3
 # Var passerar grafen medellinjen uppåt?
 \(f(0)=3\) ligger på medellinjen, och grafen växer där. Det gör också \(4\sin x+3\) för \(x=0\). Därför fungerar \(v=0\).
 ## 1.77
-# Amplituden och medellinjen ur max och min
+# Amplituden och medellinjen ur det största och det minsta värdet
 $ A=\frac{5-1}{2}=2
 $ B=\frac{5+1}{2}=3
 # Perioden är avståndet mellan två maximipunkter
 $ \frac{7\pi}{3}-\frac\pi3=2\pi
 $ k=\frac{2\pi}{2\pi}=1
-# Cosinus har sitt max där vinkeln är 0
+# Cosinus är störst när vinkeln är 0
 Maximipunkten för \(x=\frac\pi3\) ger \(c=\frac\pi3\).
 ## 1.84
 # Läs av konstanterna i \(y=A\sin(kx)+B\) och \(y=A\cos(kx)+B\)
@@ -697,22 +697,22 @@ c)
 $ k=\frac{2\pi}{4\pi}=\frac12
 = Till exempel \(y=2\sin\frac x2\).
 ## 1.100
-# Amplituden är halva skillnaden mellan max och min
+# Amplituden är halva skillnaden mellan det största och det minsta värdet
 $ A=\frac{5-1}{2}=2
-# Medellinjen ligger mitt emellan max och min
+# Medellinjen ligger mitt emellan det största och det minsta värdet
 $ B=\frac{5+1}{2}=3
-# Från medellinjen till max är en fjärdedels period
+# Från medellinjen till en maximipunkt är en fjärdedels period
 Kurvan passerar medellinjen uppåt för \(x=0\) och har maximum för \(x=\frac\pi4\). Perioden är \(4\cdot\frac\pi4=\pi\).
 $ k=\frac{2\pi}{\pi}=2
 = \(A=2\), \(k=2\) och \(B=3\), alltså \(f(x)=2\sin(2x)+3\).
 ## 1.105
-# Amplituden och medellinjen ur max och min
+# Amplituden och medellinjen ur det största och det minsta värdet
 $ A=\frac{7-(-1)}{2}=4
 $ B=\frac{7+(-1)}{2}=3
 # Perioden är avståndet mellan två maximipunkter
 $ \frac{7\pi}{6}-\frac\pi6=\pi
 $ k=\frac{2\pi}{\pi}=2
-# Cosinus har sitt max där vinkeln är 0
+# Cosinus är störst när vinkeln är 0
 Maximipunkten för \(x=\frac\pi6\) ger \(c=\frac\pi6\).
 = \(A=4\), \(k=2\), \(c=\frac\pi6\) och \(B=3\), alltså \(f(x)=4\cos\left(2\left(x-\frac\pi6\right)\right)+3\).
 ## 1.333
@@ -737,9 +737,9 @@ d)
 $ 1-3=-2
 = Det minsta värdet är \(-2\).
 ## 1.137
-# Medellinjen ligger mitt emellan max och min
+# Medellinjen ligger mitt emellan det största och det minsta värdet
 $ B=\frac{3+(-1)}{2}=1
-# Amplituden är halva skillnaden mellan max och min
+# Amplituden är halva skillnaden mellan det största och det minsta värdet
 $ |A|=\frac{3-(-1)}{2}=2
 Grafen har ett minimum för \(x=0\), där \(\cos0=1\). Därför är \(A\) negativt, \(A=-2\).
 # Perioden är avståndet mellan två minimipunkter
@@ -754,7 +754,7 @@ Amplituden är 3 och medellinjen är \(y=2\).
 $ \frac{2\pi}{\frac12}=4\pi
 = Amplituden är 3, medellinjen är \(y=2\) och perioden är \(4\pi\).
 b)
-# Cosinus har sitt max där vinkeln är \(2n\pi\)
+# Cosinus är störst när vinkeln är \(2n\pi\)
 $ \frac x2-\frac\pi3=2n\pi\quad\Leftrightarrow\quad x=\frac{2\pi}{3}+4n\pi
 \(n=0\) ger det minsta positiva värdet.
 = \(x=\frac{2\pi}{3}\).
@@ -764,7 +764,7 @@ $ 2-3=-1
 $ 2+3=5
 = \(-1\le f(x)\le5\).
 ## 1.152
-# Cosinus har sitt max där vinkeln är \(2n\pi\)
+# Cosinus är störst när vinkeln är \(2n\pi\)
 Sätt in \(x=\frac\pi8\).
 $ 2\cdot\frac\pi8+c=2n\pi\quad\Leftrightarrow\quad c=-\frac\pi4+2n\pi
 # Välj det värde som ligger i intervallet
@@ -791,7 +791,7 @@ $ T=\frac{2\pi}{2}=\pi
 Två hela perioder ryms i intervallet.
 # Markera topparna och dalarna och rita kurvan
 [F]
-Max för \(\frac\pi4\) och \(\frac{5\pi}{4}\). Min för \(\frac{3\pi}{4}\) och \(\frac{7\pi}{4}\). Kurvan skär \(x\)-axeln för \(0\), \(\frac\pi2\), \(\pi\), \(\frac{3\pi}{2}\) och \(2\pi\).
+Kurvan är högst för \(\frac\pi4\) och \(\frac{5\pi}{4}\). Den är lägst för \(\frac{3\pi}{4}\) och \(\frac{7\pi}{4}\). Kurvan skär \(x\)-axeln för \(0\), \(\frac\pi2\), \(\pi\), \(\frac{3\pi}{2}\) och \(2\pi\).
 ## 1.180
 # Bestäm amplitud, period och medellinje
 Amplituden är 1 och medellinjen är \(x\)-axeln.
@@ -799,26 +799,26 @@ $ T=\frac{2\pi}{\frac12}=4\pi
 En hel period ryms i intervallet.
 # Markera topparna och dalarna och rita kurvan
 [F]
-Max för \(0\) och \(4\pi\), min för \(2\pi\). Kurvan skär \(x\)-axeln för \(\pi\) och \(3\pi\).
+Kurvan är högst för \(0\) och \(4\pi\) och lägst för \(2\pi\). Kurvan skär \(x\)-axeln för \(\pi\) och \(3\pi\).
 ## 1.181
 # Bestäm amplitud, period och medellinje
 Amplituden är 2, medellinjen är \(x\)-axeln och perioden är \(2\pi\).
 # Markera topparna och dalarna och rita kurvan
 [F]
-Max 2 för \(\frac\pi2\) och min \(-2\) för \(\frac{3\pi}{2}\). Kurvan skär \(x\)-axeln för \(0\), \(\pi\) och \(2\pi\).
+Största värdet är 2 för \(\frac\pi2\) och minsta värdet är \(-2\) för \(\frac{3\pi}{2}\). Kurvan skär \(x\)-axeln för \(0\), \(\pi\) och \(2\pi\).
 ## 1.182
 # Bestäm amplitud, period och medellinje
 Amplituden är 2, medellinjen är \(y=1\) och perioden är \(2\pi\).
 # Markera topparna och dalarna och rita kurvan
 [F]
-Max \(1+2=3\) för \(0\) och \(2\pi\). Min \(1-2=-1\) för \(\pi\).
+Största värdet är \(1+2=3\) för \(0\) och \(2\pi\). Minsta värdet är \(1-2=-1\) för \(\pi\).
 ## 1.183
 # Bestäm amplitud, period och medellinje
 Amplituden är 1, medellinjen är \(x\)-axeln och perioden är \(2\pi\).
 Kurvan är \(y=\sin x\) flyttad \(\frac\pi3\) åt höger.
 # Markera topparna och dalarna och rita kurvan
 [F]
-Max för \(\frac{5\pi}{6}\) och min för \(\frac{11\pi}{6}\). Kurvan skär \(x\)-axeln för \(\frac\pi3\) och \(\frac{4\pi}{3}\).
+Kurvan är högst för \(\frac{5\pi}{6}\) och lägst för \(\frac{11\pi}{6}\). Kurvan skär \(x\)-axeln för \(\frac\pi3\) och \(\frac{4\pi}{3}\).
 ## 1.184
 # Bestäm amplitud, period och medellinje
 Amplituden är 2 och medellinjen är \(x\)-axeln.
@@ -826,7 +826,7 @@ $ T=\frac{2\pi}{2}=\pi
 Minustecknet speglar kurvan, så den börjar i ett minimum.
 # Markera topparna och dalarna och rita kurvan
 [F]
-Min \(-2\) för \(0\), \(\pi\) och \(2\pi\). Max 2 för \(\frac\pi2\) och \(\frac{3\pi}{2}\).
+Minsta värdet är \(-2\) för \(0\), \(\pi\) och \(2\pi\). Största värdet är 2 för \(\frac\pi2\) och \(\frac{3\pi}{2}\).
 ## 1.185
 # Bestäm amplitud, period och medellinje
 Amplituden är 3 och medellinjen är \(y=-1\).
@@ -834,14 +834,14 @@ $ T=\frac{2\pi}{\frac12}=4\pi
 En hel period ryms i intervallet.
 # Markera topparna och dalarna och rita kurvan
 [F]
-Max \(-1+3=2\) för \(\pi\) och min \(-1-3=-4\) för \(3\pi\). Kurvan skär medellinjen för \(0\), \(2\pi\) och \(4\pi\).
+Största värdet är \(-1+3=2\) för \(\pi\) och minsta värdet är \(-1-3=-4\) för \(3\pi\). Kurvan skär medellinjen för \(0\), \(2\pi\) och \(4\pi\).
 ## 1.186
 # Bestäm amplitud, period och medellinje
 Amplituden är 2, medellinjen är \(y=1\) och perioden är \(2\pi\).
 Kurvan är \(y=1+2\cos x\) flyttad \(\frac\pi4\) åt vänster.
 # Markera topparna och dalarna och rita kurvan
 [F]
-Min \(1-2=-1\) för \(\frac{3\pi}{4}\) och max \(1+2=3\) för \(\frac{7\pi}{4}\).
+Minsta värdet är \(1-2=-1\) för \(\frac{3\pi}{4}\) och största värdet är \(1+2=3\) för \(\frac{7\pi}{4}\).
 ## 1.187
 # Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
 $ \frac{2\pi}{2}=\pi
@@ -863,13 +863,13 @@ Amplituden är 2, medellinjen är \(x\)-axeln och perioden är \(2\pi\).
 Minustecknet speglar cosinuskurvan i \(x\)-axeln.
 # Markera topparna och dalarna och rita kurvan
 [G 1.221]
-Min \(-2\) för \(0\) och \(2\pi\). Max 2 för \(\pi\).
+Minsta värdet är \(-2\) för \(0\) och \(2\pi\). Största värdet är 2 för \(\pi\).
 ## 1.222
 # Bestäm amplitud, period och medellinje
 Amplituden är 3, medellinjen är \(y=-1\) och perioden är \(2\pi\).
 # Markera topparna och dalarna och rita kurvan
 [G 1.222]
-Max \(-1+3=2\) för \(0\) och \(2\pi\). Min \(-1-3=-4\) för \(\pi\).
+Största värdet är \(-1+3=2\) för \(0\) och \(2\pi\). Minsta värdet är \(-1-3=-4\) för \(\pi\).
 ## 1.223
 ? Den ena tvåan ändrar amplituden och den andra perioden. Vilken gör vad?
 # Bestäm amplitud, period och medellinje
@@ -877,7 +877,7 @@ Amplituden är 2 och medellinjen är \(x\)-axeln.
 $ T=\frac{2\pi}{2}=\pi
 # Markera topparna och dalarna och rita kurvan
 [G 1.223]
-Max 2 för \(\frac\pi4\) och min \(-2\) för \(\frac{3\pi}{4}\). Sedan upprepas kurvan.
+Största värdet är 2 för \(\frac\pi4\) och minsta värdet är \(-2\) för \(\frac{3\pi}{4}\). Sedan upprepas kurvan.
 = Kurvan har perioden \(\pi\) och medellinjen \(y=0\). Det största värdet är 2 och det minsta är \(-2\).
 ## 1.224
 ? Perioden är \(\frac{2\pi}{k}\). Vad är \(k\) här, och var börjar en cosinuskurva?
@@ -885,14 +885,14 @@ Max 2 för \(\frac\pi4\) och min \(-2\) för \(\frac{3\pi}{4}\). Sedan upprepas 
 Amplituden är 2, medellinjen är \(x\)-axeln och perioden är \(\frac{2\pi}{3}\).
 # Markera topparna och dalarna och rita kurvan
 [G 1.224]
-Max 2 för \(0\) och \(\frac{2\pi}{3}\). Min \(-2\) för \(\frac\pi3\). Sedan upprepas kurvan.
+Största värdet är 2 för \(0\) och \(\frac{2\pi}{3}\). Minsta värdet är \(-2\) för \(\frac\pi3\). Sedan upprepas kurvan.
 ## 1.225
 # Bestäm amplitud, period och medellinje
 Amplituden är 2, medellinjen är \(y=1\) och perioden är \(2\pi\).
 Minustecknet speglar sinuskurvan i medellinjen.
 # Markera topparna och dalarna och rita kurvan
 [G 1.225]
-Min \(1-2=-1\) för \(\frac\pi2\) och max \(1+2=3\) för \(\frac{3\pi}{2}\).
+Minsta värdet är \(1-2=-1\) för \(\frac\pi2\) och största värdet är \(1+2=3\) för \(\frac{3\pi}{2}\).
 ## 1.226
 # Bestäm amplitud, period och medellinje
 Amplituden är 1 och medellinjen är \(y=2\).
@@ -900,28 +900,28 @@ $ T=\frac{2\pi}{2}=\pi
 Minustecknet gör att kurvan börjar i ett minimum.
 # Markera topparna och dalarna och rita kurvan
 [G 1.226]
-Min \(2-1=1\) för \(0\) och \(\pi\). Max \(2+1=3\) för \(\frac\pi2\).
+Minsta värdet är \(2-1=1\) för \(0\) och \(\pi\). Största värdet är \(2+1=3\) för \(\frac\pi2\).
 ## 1.227
 # Bestäm amplitud, period och medellinje
 Amplituden är 3, medellinjen är \(x\)-axeln och perioden är \(2\pi\).
 Kurvan är \(y=3\sin x\) flyttad \(\frac\pi2\) åt höger.
 # Markera topparna och dalarna och rita kurvan
 [G 1.227]
-Min \(-3\) för \(0\) och max 3 för \(\pi\). Kurvan skär \(x\)-axeln för \(\frac\pi2\) och \(\frac{3\pi}{2}\).
+Minsta värdet är \(-3\) för \(0\) och största värdet är 3 för \(\pi\). Kurvan skär \(x\)-axeln för \(\frac\pi2\) och \(\frac{3\pi}{2}\).
 ## 1.228
 # Bestäm amplitud, period och medellinje
 Amplituden är 2, medellinjen är \(y=1\) och perioden är \(2\pi\).
 Kurvan är \(y=2\cos x+1\) flyttad \(\frac\pi3\) åt vänster.
 # Markera topparna och dalarna och rita kurvan
 [G 1.228]
-Min \(1-2=-1\) för \(\frac{2\pi}{3}\) och max \(1+2=3\) för \(\frac{5\pi}{3}\).
+Minsta värdet är \(1-2=-1\) för \(\frac{2\pi}{3}\) och största värdet är \(1+2=3\) för \(\frac{5\pi}{3}\).
 ## 1.229
 # Bestäm amplitud, period och medellinje
 Amplituden är 1 och medellinjen är \(x\)-axeln.
 $ T=\frac{2\pi}{\frac12}=4\pi
 # Markera topparna och dalarna och rita kurvan
 [G 1.229]
-Max 1 för \(\pi\) och min \(-1\) för \(3\pi\). Kurvan skär \(x\)-axeln för \(0\), \(2\pi\) och \(4\pi\).
+Största värdet är 1 för \(\pi\) och minsta värdet är \(-1\) för \(3\pi\). Kurvan skär \(x\)-axeln för \(0\), \(2\pi\) och \(4\pi\).
 ## 1.230
 ? Bryt ut 2 ur \(2x-\pi\). Hur långt är kurvan flyttad i sidled?
 # Bestäm amplitud, period och medellinje
@@ -930,7 +930,7 @@ $ T=\frac{2\pi}{2}=\pi
 Vinkeln är \(2x-\pi=2\left(x-\frac\pi2\right)\), så kurvan är flyttad \(\frac\pi2\) åt höger.
 # Markera topparna och dalarna och rita kurvan
 [G 1.230]
-Min \(1-2=-1\) för \(0\) och \(\pi\). Max \(1+2=3\) för \(\frac\pi2\).
+Minsta värdet är \(1-2=-1\) för \(0\) och \(\pi\). Största värdet är \(1+2=3\) för \(\frac\pi2\).
 ## 1.231
 # Bestäm amplitud, period och medellinje
 Amplituden är 3 och medellinjen är \(y=2\).
@@ -938,7 +938,7 @@ $ T=\frac{2\pi}{2}=\pi
 Minustecknet speglar sinuskurvan i medellinjen.
 # Markera topparna och dalarna och rita kurvan
 [G 1.231]
-Min \(2-3=-1\) för \(\frac\pi4\) och max \(2+3=5\) för \(\frac{3\pi}{4}\). Sedan upprepas kurvan.
+Minsta värdet är \(2-3=-1\) för \(\frac\pi4\) och största värdet är \(2+3=5\) för \(\frac{3\pi}{4}\). Sedan upprepas kurvan.
 ## 1.232
 ? Rita medellinjen först. Hur långt över och under den når kurvan?
 # Bestäm amplitud, period och medellinje
@@ -946,7 +946,7 @@ Amplituden är 4 och medellinjen är \(y=-2\).
 $ T=\frac{2\pi}{\frac12}=4\pi
 # Markera topparna och dalarna och rita kurvan
 [G 1.232]
-Max \(-2+4=2\) för \(0\) och \(4\pi\). Min \(-2-4=-6\) för \(2\pi\).
+Största värdet är \(-2+4=2\) för \(0\) och \(4\pi\). Minsta värdet är \(-2-4=-6\) för \(2\pi\).
 ## 1.276
 # Bestäm amplitud, period och medellinje
 Amplituden är 2 och medellinjen är \(y=-1\).
@@ -954,7 +954,7 @@ $ T=\frac{2\pi}{2}=\pi
 Två hela perioder ryms i intervallet.
 # Markera topparna och dalarna och rita kurvan
 [G 1.276]
-Max \(-1+2=1\) för \(0\), \(\pi\) och \(2\pi\). Min \(-1-2=-3\) för \(\frac\pi2\) och \(\frac{3\pi}{2}\).
+Största värdet är \(-1+2=1\) för \(0\), \(\pi\) och \(2\pi\). Minsta värdet är \(-1-2=-3\) för \(\frac\pi2\) och \(\frac{3\pi}{2}\).
 ## 1.296
 # Bestäm amplitud, period och medellinje
 Amplituden är 1 och medellinjen är \(x\)-axeln.
@@ -962,8 +962,8 @@ $ T=\frac{2\pi}{2}=\pi
 Två hela perioder ryms i intervallet.
 # Markera topparna och dalarna och rita kurvan
 [G 1.296]
-Max för \(0\), \(\pi\) och \(2\pi\). Min för \(\frac\pi2\) och \(\frac{3\pi}{2}\). Kurvan skär \(x\)-axeln för \(\frac\pi4\), \(\frac{3\pi}{4}\), \(\frac{5\pi}{4}\) och \(\frac{7\pi}{4}\).
-= Kurvan har perioden \(\pi\) och amplituden 1. Den har max för \(x=0\), \(x=\pi\) och \(x=2\pi\) och min för \(x=\frac\pi2\) och \(x=\frac{3\pi}{2}\).
+Kurvan är högst för \(0\), \(\pi\) och \(2\pi\). Den är lägst för \(\frac\pi2\) och \(\frac{3\pi}{2}\). Kurvan skär \(x\)-axeln för \(\frac\pi4\), \(\frac{3\pi}{4}\), \(\frac{5\pi}{4}\) och \(\frac{7\pi}{4}\).
+= Kurvan har perioden \(\pi\) och amplituden 1. Den är högst för \(x=0\), \(x=\pi\) och \(x=2\pi\) och lägst för \(x=\frac\pi2\) och \(x=\frac{3\pi}{2}\).
 ## 1.295
 # Dubbla alla \(y\)-värden
 [G 1.295]
@@ -978,7 +978,7 @@ $ x_2\approx10,256
 Den är cirka 1,483 i båda punkterna.
 = \((0,216;\ 1,483)\) och \((10,256;\ 1,483)\).
 ## 1.545
-# Cosinus har sitt max där vinkeln är 0
+# Cosinus är störst när vinkeln är 0
 $ B(x-c)=0\quad\Leftrightarrow\quad x=c
 Maximum ligger för \(x=1\), så \(c=1\). Perioden och medellinjen behövs inte för att bestämma \(c\).
 ## 1.335
@@ -989,9 +989,9 @@ $ x\approx0,680
 $ h(0,680)\approx1,661
 = Det största värdet är cirka 1,661 och antas för \(x\approx0,680\).
 ## 1.269
-# Medellinjen ligger mitt emellan max och min
+# Medellinjen ligger mitt emellan det största och det minsta värdet
 $ d=\frac{7+(-1)}{2}=3
-# Amplituden är halva skillnaden mellan max och min
+# Amplituden är halva skillnaden mellan det största och det minsta värdet
 $ a=\frac{7-(-1)}{2}=4
 # Perioden \(\pi\) ger \(b=\frac{2\pi}{T}\)
 $ b=\frac{2\pi}{\pi}=2
@@ -1026,9 +1026,9 @@ $ -1+3=2
 $ -1-3=-4
 = Det största värdet är 2 och det minsta är \(-4\).
 ## 1.292
-# Medellinjen ligger mitt emellan max och min
+# Medellinjen ligger mitt emellan det största och det minsta värdet
 $ m=\frac{7+1}{2}=4
-# Amplituden är halva skillnaden mellan max och min
+# Amplituden är halva skillnaden mellan det största och det minsta värdet
 $ |A|=\frac{7-1}{2}=3
 \(f(0)=A+m=7\) visar att \(A\) är positivt, så \(A=3\).
 # Perioden \(4\pi\) ger \(k=\frac{2\pi}{T}\)
@@ -1058,16 +1058,16 @@ $ f(x)=4\sin(kx)+1
 $ k=\frac{2\pi}{6\pi}=\frac13
 = \(f(x)=4\sin\frac x3+1\).
 ## 1.309
-# Medellinjen ligger mitt emellan max och min
+# Medellinjen ligger mitt emellan det största och det minsta värdet
 $ a=\frac{11+3}{2}=7
-# Amplituden är halva skillnaden mellan max och min
+# Amplituden är halva skillnaden mellan det största och det minsta värdet
 $ |b|=\frac{11-3}{2}=4
 # Perioden för \(\sin(kx)\) och \(\cos(kx)\) är \(\frac{2\pi}{k}\)
 $ \frac{2\pi}{\frac\pi6}=12
 ## 1.322
-# Medellinjen ligger mitt emellan max och min
+# Medellinjen ligger mitt emellan det största och det minsta värdet
 $ a=\frac{3+(-1)}{2}=1
-# Amplituden är halva skillnaden mellan max och min
+# Amplituden är halva skillnaden mellan det största och det minsta värdet
 $ b=\frac{3-(-1)}{2}=2
 Grafen börjar i ett maximum, så \(b\) är positivt.
 # Perioden är avståndet mellan två maximipunkter

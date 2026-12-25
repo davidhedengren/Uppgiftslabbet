@@ -39,7 +39,7 @@ $ I=\frac{0,050}{4\pi\cdot4,0^2}\approx2,5\cdot10^{-4}~W/m^2
 ? Mellan vilka frekvenser kan en ung människa höra?
 # Människan hör ungefär mellan 20 Hz och 20 kHz
 15 kHz ligger inom området. 25 kHz ligger över gränsen och är ultraljud.
-= Ljudet med frekvensen 15 kHz ligger inom hörselområdet.
+= En ung person kan höra tonen på 15 kHz men inte den på 25 kHz.
 ## 2.102
 ? Kan man ta medelvärdet av decibeltal? Vad behöver du räkna om ljudnivåerna till först?
 # Räkna om ljudnivåerna till intensitet: \(\dfrac{I}{I_0}=10^{L/10}\)

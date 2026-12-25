@@ -34,7 +34,7 @@ $ I=\frac{2\pi\cdot0,050\cdot9,81\cdot10^{-6}}{4\pi\cdot10^{-7}}\approx2,5~A
 Inne i magneten går de tillbaka från sydpol till nordpol.
 # Varje bit är en hel magnet
 Magnetiska poler finns alltid i par.
-= Utanför magneten pekar fältlinjerna från nordpolen till sydpolen. Nej, varje bit får både en nordpol och en sydpol.
+= Utanför magneten pekar fältlinjerna från nordpolen till sydpolen. Varje bit får både en nordpol och en sydpol.
 ## 3.38
 ? Hur många tesla är jordens magnetfält? Vad händer med järn i ett starkt magnetfält?
 # Jämför fälten i samma enhet
