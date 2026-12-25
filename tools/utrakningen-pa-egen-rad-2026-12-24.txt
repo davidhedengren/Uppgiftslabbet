@@ -2,35 +2,35 @@
 1.183 | Kvadratkomplettera för att få | \[(x-3)^2=3\] ¶ \[x=3\pm\sqrt{3}\]
 1.183 | Beräkna \(y\)-koordinaten till varje rot | Använd det enklare uttrycket \(g(x)=2x-1\). ¶ \[g(3-\sqrt{3})=5-2\sqrt{3}\] ¶ \[g(3+\sqrt{3})=5+2\sqrt{3}\]
 3.967 | De sista två minuterna | Flödet är 4 liter per minut. ¶ \[2\cdot4=8\ \text{liter}\]
-3.1016 | Arean under de två linjestyckena | Varje minut ger en parallelltrapets med bredden 1. ¶ \[\frac{2+6}{2}=4\ \text{liter}\] ¶ \[\frac{6+4}{2}=5\ \text{liter}\]
+3.1016 | Arean under de två linjestyckena | Varje minut ger en parallelltrapets med bredden 1. ¶ \[\dfrac{2+6}{2}=4\ \text{liter}\] ¶ \[\dfrac{6+4}{2}=5\ \text{liter}\]
 3.1019 | Använd tangentens lutning | Tangenten ger ökningen på en halv timme. ¶ \[0{,}2\cdot0{,}5=0{,}1\ \text{m}\]
 3.1030 | Energi för de två halvtimmarna | \[6\cdot0{,}5+2\cdot0{,}5=4\ \text{kWh}\]
 3.1058 | Vinsten är | \[V(x)=-x^2+140x-900\] ¶ Funktionen gäller för \(0\le x\le60\).
 3.1077 | Minimera kvadraten på intervallet | På intervallet \(2\le p\le4\) ligger 4 närmast 5. Där blir förlusten per kilometer minst. ¶ \[2(4-5)^2+30=32\ \text{kJ}\]
 3.1080 | Tillväxtfaktorn är | Modellen ger antalet bakterier efter fyra timmar. ¶ \[120\cdot1{,}10^4\approx176\]
 3.1114 | Minimera energin på det tillåtna intervallet | \[E(x)=3x^2+2(80-x)^2+300\] ¶ \[E'(x)=10x-320\] ¶ Derivatan är positiv på hela det tillåtna intervallet. Mer produktion i första passet höjer därför energibehovet.
-4.547 | Samla alla termer med \(x\) på samma sida | Multiplicera korsvis och använd att \(\sin30^\circ=\dfrac{1}{2}\). ¶ \[(x+2)\sin80^\circ=2x\cdot\frac12=x\]
+4.547 | Samla alla termer med \(x\) på samma sida | Multiplicera korsvis och använd att \(\sin30^\circ=\dfrac{1}{2}\). ¶ \[(x+2)\sin80^\circ=2x\cdot\dfrac12=x\]
 4.549 | Välj roten som ger positiva sidlängder | \[(x+8)(x-5)=0\] ¶ Roten −8 ger negativa längder, så \(x=5\). Sidorna blir 5, 8 och 7 cm.
-4.566 | Beräkna det positiva avståndet | \[AH=-10\cdot\left(-\frac{19}{35}\right)=\frac{38}{7}\approx5{,}43\ \text{cm}\] ¶ Avståndet är positivt, trots att \(\cos A\) är negativt.
-1.1103 | Förkorta med \(h\) | \[\frac{h(h+2)}{h}=h+2,\quad h\ne0\]
-1.1111 | Sätt ändringskvoten lika med | Punkterna är olika, så \(h\ne0\). ¶ \[\frac{-7h-h^2}{h}=-7-h\] ¶ \[-7-h=-9\quad\Rightarrow\quad h=2\]
-1.1113 | Ta bort \(x^2\) ur båda leden | \[2x-3=4x\] ¶ \[2x=-3\quad\Rightarrow\quad x=-\frac32\] ¶ Det finns en enda lösning.
+4.566 | Beräkna det positiva avståndet | \[AH=-10\cdot\left(-\dfrac{19}{35}\right)=\dfrac{38}{7}\approx5{,}43\ \text{cm}\] ¶ Avståndet är positivt, trots att \(\cos A\) är negativt.
+1.1103 | Förkorta med \(h\) | \[\dfrac{h(h+2)}{h}=h+2,\quad h\ne0\]
+1.1111 | Sätt ändringskvoten lika med | Punkterna är olika, så \(h\ne0\). ¶ \[\dfrac{-7h-h^2}{h}=-7-h\] ¶ \[-7-h=-9\quad\Rightarrow\quad h=2\]
+1.1113 | Ta bort \(x^2\) ur båda leden | \[2x-3=4x\] ¶ \[2x=-3\quad\Rightarrow\quad x=-\dfrac32\] ¶ Det finns en enda lösning.
 1.1116 | \(B\) uppfyller | \[B^3-2=25\] ¶ \[B^3=27\quad\Rightarrow\quad B=3\]
 1.1117 | Hela \(f(a)\) dubbleras i | Dra bort \(2(a^2-1)\) från \(6a+1\). ¶ \[6a+1-2(a^2-1)\] ¶ \[=-2a^2+6a+3\]
 1.1122 | Kvadreringsregeln ger | \[\begin{aligned}&p(a+h)=3a^2+6ah+3h^2\\&\quad-2a-2h+1\end{aligned}\] ¶ \[\begin{aligned}&p(a-h)=3a^2-6ah+3h^2\\&\quad-2a+2h+1\end{aligned}\]
-1.1124 | \(f(2+h)-f(2)=\frac6{2+h}-3\) | Skriv 3 med samma nämnare. ¶ \[\frac{6-3(2+h)}{2+h}=\frac{-3h}{2+h}\]
-1.1124 | Dela differensen med \(h\) | \[\frac{-3h}{h(2+h)}=-\frac{3}{2+h}\] ¶ Förkortningen kräver \(h\ne0\). Vid \(h=-2\) skulle \(f(2+h)\) sakna värde.
+1.1124 | \(f(2+h)-f(2)=\dfrac6{2+h}-3\) | Skriv 3 med samma nämnare. ¶ \[\dfrac{6-3(2+h)}{2+h}=\dfrac{-3h}{2+h}\]
+1.1124 | Dela differensen med \(h\) | \[\dfrac{-3h}{h(2+h)}=-\dfrac{3}{2+h}\] ¶ Förkortningen kräver \(h\ne0\). Vid \(h=-2\) skulle \(f(2+h)\) sakna värde.
 1.1125 | Utveckla \((-1+h)^3\) | \[(-1+h)^3=-1+3h-3h^2+h^3\] ¶ Dra bort \(f(-1)=-1\). ¶ \[3h-3h^2+h^3\]
-1.1125 | Dividera med steget \(h\) | För \(h\ne0\) blir sekantens lutning: ¶ \[\frac{3h-3h^2+h^3}{h}=3-3h+h^2\] ¶ När \(h\) går mot noll går både \(-3h\) och \(h^2\) mot noll.
-1.1126 | Beräkna \(\frac{f(2+h)-f(2)}h\) | \[f(2)=2\] ¶ \[f(2+h)=2+5h+2h^2\] ¶ För \(h\gt0\) blir kvoten: ¶ \[\frac{5h+2h^2}{h}=5+2h\]
-1.1127 | Förenkla \(\frac{f(a+h)-f(a)}h\) | \[\begin{aligned}&(a+h)^2+a+h-(a^2+a)\\&=2ah+h^2+h\end{aligned}\] ¶ Dividera med \(h\ne0\). ¶ \[\frac{2ah+h^2+h}{h}=2a+h+1\]
-1.1127 | Sätt gränsvärdet \(2a+1\) lika med | När \(h\) går mot noll återstår \(2a+1\). ¶ \[2a+1=2\quad\Rightarrow\quad a=\frac12\]
-1.1128 | Ändringskvoten ger | \[\frac{f(4)-f(0)}{4}=\frac{16p+4q}{4}=4p+q\] ¶ \[4p+q=3\quad\Rightarrow\quad q=3-4p\]
+1.1125 | Dividera med steget \(h\) | För \(h\ne0\) blir sekantens lutning: ¶ \[\dfrac{3h-3h^2+h^3}{h}=3-3h+h^2\] ¶ När \(h\) går mot noll går både \(-3h\) och \(h^2\) mot noll.
+1.1126 | Beräkna \(\dfrac{f(2+h)-f(2)}h\) | \[f(2)=2\] ¶ \[f(2+h)=2+5h+2h^2\] ¶ För \(h\gt0\) blir kvoten: ¶ \[\dfrac{5h+2h^2}{h}=5+2h\]
+1.1127 | Förenkla \(\dfrac{f(a+h)-f(a)}h\) | \[\begin{aligned}&(a+h)^2+a+h-(a^2+a)\\&=2ah+h^2+h\end{aligned}\] ¶ Dividera med \(h\ne0\). ¶ \[\dfrac{2ah+h^2+h}{h}=2a+h+1\]
+1.1127 | Sätt gränsvärdet \(2a+1\) lika med | När \(h\) går mot noll återstår \(2a+1\). ¶ \[2a+1=2\quad\Rightarrow\quad a=\dfrac12\]
+1.1128 | Ändringskvoten ger | \[\dfrac{f(4)-f(0)}{4}=\dfrac{16p+4q}{4}=4p+q\] ¶ \[4p+q=3\quad\Rightarrow\quad q=3-4p\]
 1.1628 | Fall 2: andragradsfaktorn har två olika rötter | En av dem måste vara 2. Sätt in \(x=2\). ¶ \[4+2a+9=0\quad\Rightarrow\quad a=-6{,}5\] ¶ Faktorn blir \((x-2)(x-4{,}5)\), så även här finns ett nytt nollställe.
 3.1216 | Bestäm konstanten i \(F\) med | Alla primitiva funktioner har formen \(3x^2-4x+C\). ¶ \[3\cdot0^2-4\cdot0+C_F=2\] ¶ \[C_F=2\]
 3.1216 | Bestäm konstanten i \(G\) med | \[3\cdot1^2-4\cdot1+C_G=5\] ¶ \[C_G=6\]
 3.1216 | De gemensamma \(x\)-termerna tar ut varandra | \[F(x)-G(x)=2-6=-4\] ¶ Skillnaden är densamma för alla \(x\), även för \(x=3\).
-3.1229 | Multiplicera rottermerna med | \[\begin{aligned}&\sqrt{x}\,(x+2)-\frac{x+2}{\sqrt{x}}\\&=x^{3/2}+2x^{1/2}-x^{1/2}-2x^{-1/2}\end{aligned}\] ¶ Samla termer med samma exponent. ¶ \[f(x)=x^{3/2}+x^{1/2}-2x^{-1/2}\]
+3.1229 | Multiplicera rottermerna med | \[\begin{aligned}&\sqrt{x}\,(x+2)-\dfrac{x+2}{\sqrt{x}}\\&=x^{3/2}+2x^{1/2}-x^{1/2}-2x^{-1/2}\end{aligned}\] ¶ Samla termer med samma exponent. ¶ \[f(x)=x^{3/2}+x^{1/2}-2x^{-1/2}\]
 2.1216 | Räkna heltalen mellan rötterna | Produkten är negativ när \(x\) ligger mellan 3 och 5. ¶ \[3\lt x\lt5\] ¶ Endast heltalet 4 ligger i intervallet.
 3.1600 | Bestäm den undre arean | Subtrahera den andra ekvationen från den första. ¶ \[2B=14\quad\Rightarrow\quad B=7\]
 # mato2
@@ -40,8 +40,8 @@
 4.644 | Skilj realdel från imaginärdel | \[\begin{aligned}&2a-ai+2i-i^2\\&=(2a+1)+(2-a)i\end{aligned}\]
 4.644 | Använd axelns egenskap | På den imaginära axeln är realdelen noll. ¶ \[2a+1=0\quad\Rightarrow\quad a=-0{,}5\]
 4.646 | Kvadrera talen var för sig | \[(3i)^2=-9\] ¶ \[(bi)^2=-b^2\] ¶ Villkoret blir då: ¶ \[-9-b^2=-25\]
-4.658 | Gör nämnaren reell | Förläng med \(1+i\). Nämnaren blir 2. ¶ \[\frac{(3+ai)(1+i)}{2}=\frac{(3-a)+(3+a)i}{2}\]
-4.658 | Låt realdelen bli noll | \[\frac{3-a}{2}=0\quad\Rightarrow\quad a=3\] ¶ Kvoten blir då \(3i\).
+4.658 | Gör nämnaren reell | Förläng med \(1+i\). Nämnaren blir 2. ¶ \[\dfrac{(3+ai)(1+i)}{2}=\dfrac{(3-a)+(3+a)i}{2}\]
+4.658 | Låt realdelen bli noll | \[\dfrac{3-a}{2}=0\quad\Rightarrow\quad a=3\] ¶ Kvoten blir då \(3i\).
 4.661 | Jämför de övriga reella termerna | I produkten med konjugatet: ¶ \[2i\cdot(-4i)=8\] ¶ I produkten med \(w\): ¶ \[2i\cdot4i=-8\] ¶ Skillnaden mellan realdelarna: ¶ \[8-(-8)=16\]
 3.537 | Den givna punkten bestämmer höjdförskjutningen | \[\ln(3-2)+b=4\] ¶ \[b=4\] ¶ Här används att \(\ln1=0\).
 # matf1
@@ -51,40 +51,40 @@
 1.379 | Fem möjliga inledningar | Till varje bokstav hör \(8\cdot4=32\) kombinationer av siffra och färg. ¶ \[5\cdot32=160\]
 1.381 | Räkna valen för en papperssort | Sju motiv finns i tre storlekar. ¶ \[7\cdot3=21\]
 1.544 | Räkna de möjliga valen | De två faktorerna kan väljas på 6 sätt. ¶ \[\binom42=6\] ¶ Konstanttermen: ¶ \[6\cdot4=24\]
-1.559 | Jämför med alla utfall | Fem oberoende kast ger 32 lika sannolika följder. ¶ \[2^5=32\] ¶ \[P=\frac{1+5}{32}=\frac{3}{16}\]
+1.559 | Jämför med alla utfall | Fem oberoende kast ger 32 lika sannolika följder. ¶ \[2^5=32\] ¶ \[P=\dfrac{1+5}{32}=\dfrac{3}{16}\]
 1.664 | Fyll platserna från vänster | På den första platsen kan vem som helst av de fem sitta. Sedan återstår fyra personer att välja mellan, därefter tre, två och en. ¶ \[5\cdot4\cdot3\cdot2\cdot1=120\]
 1.809 | Välj de två övriga bilderna | Två av tre landskapsbilder kan väljas på tre sätt. Multiplikationsprincipen ger antalet urval. ¶ \[4\cdot3=12\]
 1.814 | Lägg ihop fallen | Fallen är åtskilda och täcker alla tillåtna urval. ¶ \[40+60=100\]
-3.360 | Beräkna sekantens värde | \[k=\frac{40-0}{10}=4\ \text{Wh/min}\] ¶ Sekantens värde efter sex minuter: ¶ \[4\cdot6=24\ \text{Wh}\]
+3.360 | Beräkna sekantens värde | \[k=\dfrac{40-0}{10}=4\ \text{Wh/min}\] ¶ Sekantens värde efter sex minuter: ¶ \[4\cdot6=24\ \text{Wh}\]
 3.360 | Jämför båda tangentvärdena | Tangenten vid starten: ¶ \[7\cdot6=42\ \text{Wh}\] ¶ Tangenten vid tio minuter: ¶ \[40+2(6-10)=32\ \text{Wh}\] ¶ Av de två övre gränserna är 32 den snävare.
-3.361 | Skriv arean som en funktion av | \[\begin{aligned}&A(k)=\int_0^{\sqrt k}(k-x^2)\,dx\\&\quad+\int_{\sqrt k}^2(x^2-k)\,dx\end{aligned}\] ¶ Den första integralen är \(\dfrac{2k^{3/2}}{3}\) och den andra är \(\dfrac{8}{3}-2k+\dfrac{2k^{3/2}}{3}\). ¶ \[A(k)=\frac{8}{3}-2k+\frac{4k^{3/2}}{3}\]
-4.676 | Pröva rad B | Från 64 till 48 är faktorn \(\frac{3}{4}\). Värdet efter ytterligare två minuter: ¶ \[48\cdot\frac{3}{4}\cdot\frac{3}{4}=27\] ¶ I de andra raderna följer det tredje värdet inte den faktor som de två första värdena bestämmer.
+3.361 | Skriv arean som en funktion av | \[\begin{aligned}&A(k)=\int_0^{\sqrt k}(k-x^2)\,dx\\&\quad+\int_{\sqrt k}^2(x^2-k)\,dx\end{aligned}\] ¶ Den första integralen är \(\dfrac{2k^{3/2}}{3}\) och den andra är \(\dfrac{8}{3}-2k+\dfrac{2k^{3/2}}{3}\). ¶ \[A(k)=\dfrac{8}{3}-2k+\dfrac{4k^{3/2}}{3}\]
+4.676 | Pröva rad B | Från 64 till 48 är faktorn \(\dfrac{3}{4}\). Värdet efter ytterligare två minuter: ¶ \[48\cdot\dfrac{3}{4}\cdot\dfrac{3}{4}=27\] ¶ I de andra raderna följer det tredje värdet inte den faktor som de två första värdena bestämmer.
 4.677 | Ändra proportionalitetskonstanten | Låt \(t\) vara tiden från pumpstart. ¶ \[m^{\prime}=-0{,}4m\] ¶ \[m(t)=60e^{-0{,}4t}\]
-4.677 | Lös exponentialekvationen | \[60e^{-0{,}4t}=15\] ¶ \[t=\frac{\ln4}{0{,}4}\approx3{,}5\ \text{timmar}\]
+4.677 | Lös exponentialekvationen | \[60e^{-0{,}4t}=15\] ¶ \[t=\dfrac{\ln4}{0{,}4}\approx3{,}5\ \text{timmar}\]
 # fy1
-3.955 | Bestäm stoppsträckan ur diagrammet | Sträckan är arean under grafen: en rektangel och en triangel. ¶ \[12\cdot2{,}0=24\ \mathrm{m}\] ¶ \[\frac{12\cdot6{,}0}{2}=36\ \mathrm{m}\] ¶ \[s=24+36=60\ \mathrm{m}\]
+3.955 | Bestäm stoppsträckan ur diagrammet | Sträckan är arean under grafen: en rektangel och en triangel. ¶ \[12\cdot2{,}0=24\ \mathrm{m}\] ¶ \[\dfrac{12\cdot6{,}0}{2}=36\ \mathrm{m}\] ¶ \[s=24+36=60\ \mathrm{m}\]
 3.955 | Bestäm den nya bromssträckan | Nu börjar bromsningen efter \(2{,}0+1{,}5=3{,}5\) s. Så långt har bilen då rullat: ¶ \[12\cdot3{,}5=42\ \mathrm{m}\] ¶ Resten av stoppsträckan är bromssträcka. ¶ \[60-42=18\ \mathrm{m}\]
-3.955 | Använd \(a=\dfrac{\Delta v}{\Delta t}\) | Vid jämn inbromsning är medelfarten 6,0 m/s. ¶ \[\Delta t=\frac{18}{6{,}0}=3{,}0\ \mathrm{s}\] ¶ \[a=\frac{0-12}{3{,}0}=-4{,}0\ \mathrm{m/s^2}\] ¶ Frågan gäller beloppet.
-3.956 | Hitta givarens fel | På båda de räta delarna är den registrerade medelhastigheten densamma. ¶ \[\frac{-2+4}{2}=1\ \mathrm{m/s}\] ¶ Givaren visar alltså 1 m/s för mycket.
-3.956 | Korrigera grafen och summera sträckorna | De verkliga hastigheterna är −3, 3 och −3 m/s vid 0, 4 och 8 s. Vagnen vänder vid 2 och 6 s. Sträckorna är trianglarnas areor. ¶ \[\frac{2\cdot3}{2}+\frac{4\cdot3}{2}+\frac{2\cdot3}{2}=3+6+3=12\ \mathrm{m}\]
+3.955 | Använd \(a=\dfrac{\Delta v}{\Delta t}\) | Vid jämn inbromsning är medelfarten 6,0 m/s. ¶ \[\Delta t=\dfrac{18}{6{,}0}=3{,}0\ \mathrm{s}\] ¶ \[a=\dfrac{0-12}{3{,}0}=-4{,}0\ \mathrm{m/s^2}\] ¶ Frågan gäller beloppet.
+3.956 | Hitta givarens fel | På båda de räta delarna är den registrerade medelhastigheten densamma. ¶ \[\dfrac{-2+4}{2}=1\ \mathrm{m/s}\] ¶ Givaren visar alltså 1 m/s för mycket.
+3.956 | Korrigera grafen och summera sträckorna | De verkliga hastigheterna är −3, 3 och −3 m/s vid 0, 4 och 8 s. Vagnen vänder vid 2 och 6 s. Sträckorna är trianglarnas areor. ¶ \[\dfrac{2\cdot3}{2}+\dfrac{4\cdot3}{2}+\dfrac{2\cdot3}{2}=3+6+3=12\ \mathrm{m}\]
 5.887 | Bestäm dragkraften i början och i slutet | Vid långsam rörelse balanserar dragkraften tyngden av den hängande delen. ¶ \[F_1=20{,}0\cdot1{,}20=24{,}0\ \mathrm{N}\] ¶ \[F_2=20{,}0\cdot0{,}40=8{,}0\ \mathrm{N}\]
-5.887 | Bestäm medelkraften | Kedjan har samma tyngd per meter överallt. Kraften minskar därför linjärt med den indragna sträckan. ¶ \[F_\text{medel}=\frac{24{,}0+8{,}0}{2}=16\ \mathrm{N}\]
+5.887 | Bestäm medelkraften | Kedjan har samma tyngd per meter överallt. Kraften minskar därför linjärt med den indragna sträckan. ¶ \[F_\text{medel}=\dfrac{24{,}0+8{,}0}{2}=16\ \mathrm{N}\]
 7.13 | Vattnets massa | Duschen ger 12 liter per minut i 8 minuter, och 1 liter vatten väger 1 kg. ¶ \[m=12\cdot8=96\ \mathrm{kg}\]
 7.152 | Vattnets massa | Duschen ger 9,0 liter per minut i 6 minuter, och 1 liter vatten väger 1 kg. ¶ \[m=9{,}0\cdot6=54\ \mathrm{kg}\]
-8.985 | Beräkna strömgränserna med \(P=RI^2\) | Lös ut \(I=\sqrt{\dfrac{P}{R}}\). Först resistorn på 100 Ω, sedan den på 400 Ω. ¶ \[I_1=\sqrt{\frac{0{,}25}{100}}=0{,}050\ \mathrm{A}\] ¶ \[I_2=\sqrt{\frac{0{,}64}{400}}=0{,}040\ \mathrm{A}\]
+8.985 | Beräkna strömgränserna med \(P=RI^2\) | Lös ut \(I=\sqrt{\dfrac{P}{R}}\). Först resistorn på 100 Ω, sedan den på 400 Ω. ¶ \[I_1=\sqrt{\dfrac{0{,}25}{100}}=0{,}050\ \mathrm{A}\] ¶ \[I_2=\sqrt{\dfrac{0{,}64}{400}}=0{,}040\ \mathrm{A}\]
 8.985 | Använd \(U=I(R_1+R_2)\) | \[U=0{,}040\cdot(100+400)=20\ \mathrm{V}\]
 8.986 | Använd att polspänningen är densamma | Kalla polspänningen \(U\), mätt i volt. ¶ \[U-3=1{,}5(U-6)\] ¶ \[6=0{,}5U\] ¶ \[U=12\ \mathrm{V}\]
-8.988 | Använd \(F_e=|q|E\) | Massan är 0,00020 kg och fältstyrkan 30 000 N/C. ¶ \[|q|=\frac{mg\tan37^\circ}{E}\] ¶ \[|q|=\frac{0{,}00020\cdot9{,}82\cdot\tan37^\circ}{30\,000}\approx4{,}9\cdot10^{-8}\ \mathrm{C}\] ¶ Det är 49 nC, och laddningen är negativ.
-8.989 | Jämför fältstyrkorna med | Låt \(x\) vara avståndet i cm till den positiva laddningen. Avståndet till den negativa är \(x+20\). Gemensamma faktorer förkortas bort. ¶ \[\frac{4}{x^2}=\frac{9}{(x+20)^2}\]
-8.989 | Ta kvadratroten av båda leden | Avstånden är positiva. ¶ \[\frac{2}{x}=\frac{3}{x+20}\] ¶ \[2(x+20)=3x\] ¶ \[x=40\ \mathrm{cm}\]
+8.988 | Använd \(F_e=|q|E\) | Massan är 0,00020 kg och fältstyrkan 30 000 N/C. ¶ \[|q|=\dfrac{mg\tan37^\circ}{E}\] ¶ \[|q|=\dfrac{0{,}00020\cdot9{,}82\cdot\tan37^\circ}{30\,000}\approx4{,}9\cdot10^{-8}\ \mathrm{C}\] ¶ Det är 49 nC, och laddningen är negativ.
+8.989 | Jämför fältstyrkorna med | Låt \(x\) vara avståndet i cm till den positiva laddningen. Avståndet till den negativa är \(x+20\). Gemensamma faktorer förkortas bort. ¶ \[\dfrac{4}{x^2}=\dfrac{9}{(x+20)^2}\]
+8.989 | Ta kvadratroten av båda leden | Avstånden är positiva. ¶ \[\dfrac{2}{x}=\dfrac{3}{x+20}\] ¶ \[2(x+20)=3x\] ¶ \[x=40\ \mathrm{cm}\]
 2.378 | Tre B och ett A innehåller lika mycket mörkt mineral | Tre prov B innehåller 90 g mörka korn och 270 g ljusa. Tar vi bort mängderna i ett prov A försvinner alla mörka korn. Kvar blir bara ljusa korn. ¶ \[m=270-30=240\ \mathrm{g}\]
 8.813 | Räkna ut det återstående arbetet | De första två sträckorna ger tillsammans: ¶ \[12-5=7\ \text{µJ}\] ¶ På den sista sträckan måste arbetet därför vara −7 µJ.
 # fy2
 3.571 | Kraft på en vinkelrät ledare | Räkna i SI-enheter. ¶ \[F=0{,}038\cdot3{,}4\cdot0{,}095\approx0{,}0123\ \mathrm{N}\] ¶ Ström åt höger och fält in i pappret ger kraft uppåt.
-3.571 | Lös ut strömmen | Den önskade kraften är 0,021 N. ¶ \[I=\frac{0{,}021}{0{,}038\cdot0{,}095}\approx5{,}82\ \mathrm{A}\]
+3.571 | Lös ut strömmen | Den önskade kraften är 0,021 N. ¶ \[I=\dfrac{0{,}021}{0{,}038\cdot0{,}095}\approx5{,}82\ \mathrm{A}\]
 3.579 | Magnetisk kraft i varje zon | Vänster zon ger kraft uppåt, höger zon ger kraft nedåt. ¶ \[F_1=0{,}030\cdot3{,}0\cdot0{,}12=0{,}0108\ \mathrm{N}\] ¶ \[F_2=0{,}020\cdot3{,}0\cdot0{,}080=0{,}0048\ \mathrm{N}\]
 3.579 | Resultant: | Kraften uppåt är störst. ¶ \[F=10{,}8-4{,}8=6{,}0\ \mathrm{mN}\]
-6.1 | Megaprefixet ger | 150 Mm/s är 150 miljoner meter per sekund. Jämför med ljusfarten. ¶ \[\frac{v}{c}=\frac{1{,}50\cdot10^8}{3{,}00\cdot10^8}=0{,}500\]
-6.44 | Fartkvot och gammafaktor | \[\frac{v}{c}=\frac{2{,}7\cdot10^8}{3{,}0\cdot10^8}=0{,}90\] ¶ \[\gamma=\frac{1}{\sqrt{1-0{,}90^2}}\approx2{,}294\]
+6.1 | Megaprefixet ger | 150 Mm/s är 150 miljoner meter per sekund. Jämför med ljusfarten. ¶ \[\dfrac{v}{c}=\dfrac{1{,}50\cdot10^8}{3{,}00\cdot10^8}=0{,}500\]
+6.44 | Fartkvot och gammafaktor | \[\dfrac{v}{c}=\dfrac{2{,}7\cdot10^8}{3{,}0\cdot10^8}=0{,}90\] ¶ \[\gamma=\dfrac{1}{\sqrt{1-0{,}90^2}}\approx2{,}294\]
 6.44 | Neutronens rörelseenergi | Neutronens viloenergi är cirka 940 MeV. ¶ \[\begin{aligned}K&\approx(2{,}294-1)\cdot940\\&\approx1\,216\ \mathrm{MeV}\end{aligned}\]
-2.101 | Klotytans area | Avståndet blir fyra gånger så stort. ¶ \[\frac{8{,}0}{2{,}0}=4\] ¶ Samma ljudeffekt fördelas då över en 16 gånger så stor yta. ¶ \[4^2=16\] ¶ Intensiteten blir därför \(\frac{1}{16}\) av den tidigare.
+2.101 | Klotytans area | Avståndet blir fyra gånger så stort. ¶ \[\dfrac{8{,}0}{2{,}0}=4\] ¶ Samma ljudeffekt fördelas då över en 16 gånger så stor yta. ¶ \[4^2=16\] ¶ Intensiteten blir därför \(\dfrac{1}{16}\) av den tidigare.

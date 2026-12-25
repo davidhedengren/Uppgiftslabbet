@@ -29,7 +29,7 @@ RATT = {
         '9.251': '1 Bq är ett sönderfall per sekund.',
         '9.256': 'Alfapartiklar har stor massa och laddningen +2e. De förlorar sin energi på en mycket kort sträcka.',
         '9.258': 'På dubbla avståndet från en liten källa blir strålningen ungefär en fjärdedel så stark.',
-        '9.445': r'udd ger laddningen \(\tfrac23e-\tfrac13e-\tfrac13e=0\), så partikeln är oladdad.',
+        '9.445': r'udd ger laddningen \(\dfrac23e-\dfrac13e-\dfrac13e=0\), så partikeln är oladdad.',
         '9.777': 'Neutrinon består inte av kvarkar och påverkas inte av den elektriska kraften.',
         '9.295': 'En liten del av allt väte i havsvattnet är deuterium. Därför räcker tillgången mycket länge.',
         '9.299': 'Med halveringstiden 6 timmar är bara en sextondel av aktiviteten kvar efter ett dygn. Patienten bestrålas då under kortare tid.',

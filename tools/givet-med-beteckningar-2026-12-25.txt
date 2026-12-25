@@ -1,0 +1,74 @@
+# id | ny text. Matematik skrivs med $…$ och svenskt decimalkomma; ~enhet blir rak enhet efter ett mellanrum.
+## fy1
+2.18 | $m_{Cu}=200~g$, $m_{Zn}=100~g$, $\rho_{Cu}=8,96~g/cm^3$, $\rho_{Zn}=7,13~g/cm^3$. Sökt: mässingens densitet $\rho$.
+2.27 | $m=1,0~g$, $\rho=19,3~g/cm^3$, $A=0,50~m^2$. Sökt: foliens tjocklek $t$.
+2.117 | $V_y=30,0~cm^3$, $m=88,0~g$, $\rho=4,51~g/cm^3$. Luftens massa försummas. Sökt: hålrummets volym $V_h$.
+2.119 | $l=12~cm$, $b=5,0~cm$, $h=2,0~cm$, $\rho=2,70~g/cm^3$. Sökt: massan $m$.
+2.122 | $l=20~cm$, $b=10~cm$, $m=340~g$, $\rho=8,50~g/cm^3$. Sökt: tjockleken $t$.
+2.123 | $m=81,8~g$, $\rho=11,3~g/cm^3$. Sökt: klotets diameter $d$.
+2.124 | $l=40~cm$, $b=30~cm$, $h=5,0~mm$, $m=708~g$. Sökt: densiteten $\rho$ i g/cm³.
+2.126 | $m=33,4~g$, $\rho=19,3~g/cm^3$. Sökt: kubens sidlängd $a$.
+2.127 | $l=2,0~m$, $b=20~mm$, $h=5,0~mm$, $m=0,54~kg$. Sökt: densiteten $\rho$ i kg/m³.
+2.129 | $L=10~m$, $m=0,158~kg$, $\rho=8960~kg/m^3$. Sökt: trådens diameter $d$.
+2.130 | $l=0,60~m$, $b=0,40~m$, $h=3,0~cm$, $\rho=2700~kg/m^3$. Sökt: massan $m$.
+2.134 | $m=113,1~g$, $\rho=2,70~g/cm^3$. Sökt: kulans radie $r$.
+2.136 | $l=30~cm$, $t=2,0~mm$, $m=471~g$, $\rho=7,85~g/cm^3$. Sökt: bredden $b$.
+2.141 | $R=3,0~cm$, $r=2,5~cm$, $\rho=8,96~g/cm^3$. Sökt: massan $m$.
+2.142 | $V_1=180~cm^3$, $\rho_1=1,20~g/cm^3$, $V_2=120~cm^3$, $\rho_2=0,80~g/cm^3$, $V_{tot}=300~cm^3$. Sökt: blandningens densitet $\rho$.
+2.144 | $\dfrac{V_{under}}{V_{hela}}=0,72$ och $\rho_v=1,00~g/cm^3$. Sökt: blockets densitet $\rho_f$.
+2.148 | $m=125~g$, $V=2,5$ liter. Sökt: densiteten $\rho$ i kg/m³.
+2.149 | $\rho_f=0,60~g/cm^3$, $\rho_v=1,00~g/cm^3$. Sökt: andelen $\dfrac{V_{under}}{V_{hela}}$.
+2.150 | $\rho_f=0,917~g/cm^3$, $\rho_v=1,00~g/cm^3$. Sökt: andelen av volymen ovanför ytan.
+2.151 | $\rho_f=0,75~g/cm^3$ och $\dfrac{V_{under}}{V_{hela}}=0,60$. Sökt: vätskans densitet $\rho_v$.
+2.166 | $l=6,0~m$, $b=4,3~m$, $h=2,6~m$, $\rho=1,30~kg/m^3$. Sökt: luftens massa $m$.
+2.176 | $V_{Au}=45~cm^3$, $\rho_{Au}=19,3~g/cm^3$, $\rho_{Al}=2,70~g/cm^3$. Massorna är lika. Sökt: $V_{Al}$.
+2.289 | $\dfrac{V_{under}}{V_{hela}}=0,80$ och $\rho_v=1,00~g/cm^3$. Sökt: träbitens densitet $\rho_f$.
+5.282 | $m=0,45~kg$, $v_0=18~m/s$, $v=0$. Positiv riktning: åt höger. Sökt: impulsen $I$.
+6.224 | $F=500~N$, $A=0,030~m^2$. Sökt: trycket $p$ i kPa.
+6.233 | $F=600~N$, $A=0,045~m^2$. Sökt: trycket $p$ i kPa.
+6.295 | $F=360~N$ och $A=120~cm^2=0,0120~m^2$, eftersom 1 m² är 10 000 cm². Sökt: trycket $p$ i kPa.
+8.253 | $U_p=8,0~V$, $R_1=5,0~\Omega$, $R_2=R_3=8,0~\Omega$. Sökt: källans spänning $U$.
+5.329 | $P=600~W$, $t=5,0~min$. Sökt: energin $E$ i joule.
+4.321 | $\alpha=27^\circ$. Kartongen är precis på gränsen till att glida. Sökt: vilofriktionstalet $\mu$.
+4.581 | $\alpha=38^\circ$. Bilen är precis på gränsen till att glida. Sökt: vilofriktionstalet $\mu$.
+4.1200 | $\alpha=21^\circ$. Mobilen är precis på gränsen till att glida. Sökt: vilofriktionstalet $\mu$.
+4.486 | $m=8,0~kg$, $\alpha=20^\circ$. Sökt: normalkraften $N$.
+4.487 | $\alpha=15^\circ$. Sökt: accelerationen $a$ nedför banan.
+5.787 | $F=60~N$, $s=50~m$, $\alpha=30^\circ$. Sökt: arbetet $W$.
+5.790 | $m=65~kg$, $h=120~m$. Sökt: lyftarbetet $W$.
+5.793 | $m=30~kg$, $h=2,2~m$. Sökt: tyngdkraftens arbete $W$.
+5.796 | $k=500~N/m$, $x_1=4,0~cm=0,040~m$, $x_2=10~cm=0,10~m$. Sökt: arbetet $W$.
+5.769 | $P=6,0~kW$, $t=2,5~h$. Priset är 1,80 kr per kWh. Sökt: elkostnaden.
+5.771 | $P=180~W$, $v=9,0~m/s$. Sökt: den totala motståndskraften $F$.
+5.808 | $m=75~kg$, $v_0=15~m/s$, $v=0$, $\Delta t=0,15~s$. Sökt: medelkraften $F$.
+5.810 | $m=0,60~kg$. Positiv riktning: ut från väggen. Sökt: impulsen $I$.
+5.812 | $m=2,0~kg$, $v_0=1,5~m/s$, $F=4,0~N$, $\Delta t=0,50~s$. Sökt: farten $v$ efter knuffen.
+5.813 | $m=1\,200~kg$, $F=300~N$, $v_0=0$, $v=5,0~m/s$. Sökt: tiden $\Delta t$.
+5.814 | $m=70~kg$, $h=1,25~m$, $\Delta t=0,25~s$. Positiv riktning: uppåt. Sökt: medelkraften $F$ från marken.
+4.1153 | $F_{drag}=48~kN$ framåt, $F_{luft}=30~kN$ bakåt. Farten är konstant, och värdet 90 km/h behövs inte. Sökt: rullmotståndet $F_{rull}$.
+9.791 | $P_{tillförd}=2\,900~MW$, $P_{nyttig}=1\,000~MW$. Sökt: verkningsgraden $\eta$.
+9.819 | $E=2,5~eV$. Sökt: våglängden $\lambda$.
+5.847 | Positiv riktning åt höger. Snöbollen: $m_1=0,50~kg$, $v_1=+10~m/s$. Pulkan: $m_2=3,0~kg$, $v_2=-1,0~m/s$. Efteråt rör de sig tillsammans. Sökt: hastigheten $u$.
+## fy2
+2.196 | $\Delta L=20~dB$. Sökt: kvoten $\dfrac{I_2}{I_1}$, där $I_2$ är den högre intensiteten.
+2.197 | $\Delta L=35~dB$. Sökt: kvoten $\dfrac{I_2}{I_1}$, där $I_2$ är intensiteten i verkstaden.
+2.337 | Två smällare ger totalt 85 dB. Sökt: ljudnivån $L$ från en smällare.
+2.341 | Fyra motorer ger totalt 140 dB. Sökt: ljudnivån $L$ från en motor.
+3.121 | $C=47~\mu F=47\cdot10^{-6}~F$, $U=24~V$. Sökt: energin $W$.
+3.350 | $U=4,5~kV=4\,500~V$, $E=3,0~MV/m=3,0\cdot10^6~V/m$. Avståndet är 2,0 mm från början. Sökt: minskningen $\Delta d$.
+3.564 | $q=2,0~\mu C=2,0\cdot10^{-6}~C$, $F=3,6~N$. Sökt: avståndet $r$ mellan kulornas centrum.
+3.565 | $q=5,0~\mu C$, $U=120~V$. Sökt: fältets arbete $W$.
+5.45 | $d=340~Mpc$, $H_0=70~km/(s\cdot Mpc)$. Sökt: farten $v$ bort från oss.
+5.60 | $d=180~Mpc$, $H_0=70~km/(s\cdot Mpc)$. Sökt: farten $v$ bort från oss.
+5.316 | $d=90~Mpc$, $H_0=70~km/(s\cdot Mpc)$. Sökt: farten $v$ bort från oss.
+5.332 | $d=16,5~Mpc$, $H_0=70~km/(s\cdot Mpc)$. Sökt: farten $v$ bort från oss.
+5.333 | $d=100~Mpc$, $H_0=70~km/(s\cdot Mpc)$. Sökt: farten $v$ bort från oss.
+5.334 | $d=450~Mpc$, $H_0=70~km/(s\cdot Mpc)$. Sökt: farten $v$ bort från oss.
+5.58 | $v=3\,500~km/s$, $H_0=70~km/(s\cdot Mpc)$. Sökt: avståndet $d$.
+5.59 | $v=14\,000~km/s$, $H_0=70~km/(s\cdot Mpc)$. Sökt: avståndet $d$.
+5.317 | $v=7\,000~km/s$, $H_0=70~km/(s\cdot Mpc)$. Sökt: avståndet $d$.
+5.335 | $v=9\,100~km/s$, $H_0=70~km/(s\cdot Mpc)$. Sökt: avståndet $d$.
+5.336 | $v=21\,000~km/s$, $H_0=70~km/(s\cdot Mpc)$. Sökt: avståndet $d$.
+5.63 | $d=250~pc$, $M=+4,0$. Sökt: den apparenta magnituden $m$, alltså hur ljus stjärnan ser ut från jorden.
+5.425 | $d=40~pc$, $m=+7,0$. Sökt: den absoluta magnituden $M$, alltså magnituden på avståndet 10 pc.
+5.426 | $d=500~pc$, $M=-2,0$. Sökt: den apparenta magnituden $m$, alltså hur ljus stjärnan ser ut från jorden.

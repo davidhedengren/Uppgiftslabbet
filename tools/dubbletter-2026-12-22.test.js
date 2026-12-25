@@ -8,7 +8,7 @@ const las = f => { const s = fs.readFileSync(path.join(__dirname, '..', f), 'utf
 const BANKER = ['uppgifter.js', 'uppgifter2.js', 'uppgifterma1.js', 'uppgiftermatf1.js', 'uppgiftermato1.js', 'uppgiftermato2.js'];
 // Kort med samma text men olika figurer är olika uppgifter, så figuren får bli kvar i jämförelsen.
 const norm = h => String(h || '').replace(/<(?!\/?(svg|path|line|circle|polyline|polygon|rect|text|ellipse)\b)[^>]+>/g, '').replace(/&nbsp;/g, '')
-  .replace(/&lt;|\\lt/g, '<').replace(/&gt;|\\gt/g, '>').replace(/\\[dt]frac/g, '\\frac').replace(/\{,\}/g, ',')
+  .replace(/&lt;|\\lt/g, '<').replace(/&gt;|\\gt/g, '>').replace(/\\[dt]?frac/g, '\\frac').replace(/\{,\}/g, ',')
   .replace(/\\displaystyle|\\left|\\right|\\[,;!]/g, '').replace(/\\[[\]()]/g, '').replace(/[\s{}~.:;?]/g, '').toLowerCase();
 
 test('ingen uppgift är samma som en annan med annan uppställning', () => {

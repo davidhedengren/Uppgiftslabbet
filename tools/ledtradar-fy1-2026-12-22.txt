@@ -7,7 +7,7 @@
 ## 3.370
 ? Vilka storheter är kända i varje del? Vilket samband innehåller dem och den du söker?
 ?a Tiden är inte känd. Vilket samband klarar sig utan den?
-?b Vilken medelfart har elektronerna under fartökningen?
+?b Vilken medelfart har elektronen medan farten ökar?
 ?c Vad är farten i m/s? Tiden är inte känd, så vilket samband passar?
 ## 3.372
 ? Vilken fart har bilen i början och i slutet av inbromsningen?

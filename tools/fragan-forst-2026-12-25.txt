@@ -1,0 +1,58 @@
+# kurs id | gammal text | ny text
+fy1 3.233 | norrut genom luften: hur långt | norrut genom luften, hur långt
+ma1 1.88 | I likheten \(18x^2+6x=6x(3x+1)\), vad är den utbrutna faktorn? | Vilken faktor är utbruten i likheten \(18x^2+6x=6x(3x+1)\)?
+ma1 1.252 | För \(x=2\) och \(y=3\), bestäm värdet av \(x^2y-xy^2\). | Bestäm värdet av \(x^2y-xy^2\) då \(x=2\) och \(y=3\).
+ma1 2.241 | I funktionen \(y=200\cdot1{,}05^x\), vilket är startvärdet? | Vilket startvärde har funktionen \(y=200\cdot1{,}05^x\)?
+ma1 2.279 | För funktionen \(f(x)=3x+2\), vilken variabel är oberoende variabel? | Vilken variabel är oberoende i funktionen \(f(x)=3x+2\)?
+ma1 2.320 | För den linjära funktionen \(f(x)=4x-7\), bestäm riktningskoefficienten \(k\). | Bestäm riktningskoefficienten \(k\) för den linjära funktionen \(f(x)=4x-7\).
+ma1 2.321 | För den linjära funktionen \(g(x)=-3x+5\), bestäm \(m\)-värdet. | Bestäm \(m\)-värdet för den linjära funktionen \(g(x)=-3x+5\).
+ma1 2.322 | För den linjära funktionen \(h(x)=8+0{,}5x\), bestäm riktningskoefficienten \(k\). | Bestäm riktningskoefficienten \(k\) för den linjära funktionen \(h(x)=8+0{,}5x\).
+ma1 2.323 | För \(p(x)=-2x-6\): hur mycket förändras funktionsvärdet när \(x\) ökar med 3? | En linjär funktion är \(p(x)=-2x-6\). Hur mycket förändras funktionsvärdet när \(x\) ökar med 3?
+ma1 2.324 | För \(y=7-4x\): hur mycket förändras \(y\) när \(x\) ökar med 2,5? | En linje har ekvationen \(y=7-4x\). Hur mycket förändras \(y\) när \(x\) ökar med 2,5?
+ma1 2.325 | För den linjära funktionen \(y=3x\), bestäm \(m\)-värdet. | Bestäm \(m\)-värdet för den linjära funktionen \(y=3x\).
+ma1 2.368 | I modellen \(N(t)=35\cdot1{,}18^t\), vad betyder talet 35? | Vad betyder talet 35 i modellen \(N(t)=35\cdot1{,}18^t\)?
+ma1 3.250 | För ett lån på 20 000 kr under ett år, vilket alternativ ger lägst kostnad om vi bortser från amortering under året? | Du ska låna 20 000 kr i ett år och betalar inte av något på lånet under året. Vilket av lånen kostar minst?
+ma1 2.862 | När \(x=-2\), vad är då \(y\) i \(y=4x+1\)? | En linje har ekvationen \(y=4x+1\). Vad är \(y\) när \(x=-2\)?
+matf1 1.122 | Om alla orden ordnas i bokstavsordning, vilket nummer får ordet | Alla orden ordnas i bokstavsordning. Vilket nummer får ordet
+matf1 2.302 | För att bevisa att det finns oändligt många primtal med motsägelsebevis, vilket antagande startar man med? | Man vill bevisa med ett motsägelsebevis att det finns oändligt många primtal. Vilket antagande startar man med?
+matf1 3.159 | <p>För \(a>0\), bestäm värdet av</p> | <p>Låt \(a>0\). Bestäm värdet av</p>
+matf1 3.224 | För \(t\gt0\), bestäm \(t\) exakt så att | Bestäm \(t\gt0\) exakt så att
+matf1 4.328 | För differentialekvationen \(y'=3x^2-4\), bestäm lösningskurvornas lutning när \(x=4\). | Vilken lutning har lösningskurvorna till differentialekvationen \(y'=3x^2-4\) när \(x=4\)?
+matf1 4.88 | I differentialekvationen \(T^{\prime}=-0{,}2(T-20)\), vilken storhet är den beroende variabeln? | Vilken storhet är den beroende variabeln i differentialekvationen \(T^{\prime}=-0{,}2(T-20)\)?
+matf1 4.351 | För \(y'=x^2-3\), bestäm lösningskurvornas lutning när \(x=4\). | Bestäm lutningen hos lösningskurvorna till \(y'=x^2-3\) när \(x=4\).
+matf1 4.20 | För differentialekvationen \(y'=x-y\), bestäm riktningsfältets lutning i punkterna | Ett riktningsfält hör till differentialekvationen \(y'=x-y\). Bestäm fältets lutning i punkterna
+matf1 4.57 | För differentialekvationen \(y'=x+y\), vilken lutning har lösningskurvan i punkten \((1,2)\)? | Vilken lutning har lösningskurvan till differentialekvationen \(y'=x+y\) i punkten \((1,2)\)?
+matf1 2.571 | Om ett heltal inte är delbart med 3, vilka två former räcker det att undersöka? | Ett heltal är inte delbart med 3. Vilka två former räcker det att undersöka?
+matf1 4.494 | För \(P'=2{,}0P\left(1-\dfrac{P}{160}\right)\), hur stor | En population \(P\) växer enligt \(P'=2{,}0P\left(1-\dfrac{P}{160}\right)\). Hur stor
+matf1 4.495 | För \(P'=2{,}0P\left(1-\dfrac{P}{160}\right)\), vilket annat populationsvärde än 40 ger samma tillväxthastighet? | En population \(P\) växer enligt \(P'=2{,}0P\left(1-\dfrac{P}{160}\right)\). Den växer lika snabbt vid \(P=40\) som vid ett annat värde på \(P\). Bestäm det värdet.
+matf1 4.498 | För \(P'=0{,}12P\left(1-\dfrac{P}{500}\right)\), hur stor | En population \(P\) växer enligt \(P'=0{,}12P\left(1-\dfrac{P}{500}\right)\). Hur stor
+matf1 4.513 | För modellen \(v'=9{,}82-0{,}50v\) med \(v(0)=0\), vilken av följande funktioner är lösningen? | Vilken funktion är lösningen till modellen \(v'=9{,}82-0{,}50v\) med \(v(0)=0\)?
+matf1 4.580 | För differentialekvationen \(y'=3x-y\): vilken lutning har lösningskurvan genom punkten \((2,\ 1)\)? | En lösningskurva till differentialekvationen \(y'=3x-y\) går genom punkten \((2,\ 1)\). Vilken lutning har kurvan där?
+matf1 4.675 | När \(f(x)=20\), vilket värde har då \(g(x)\)? | Vilket värde har \(g(x)\) när \(f(x)=20\)?
+mato1 4.256 | För uttrycket \(Z=3x+ky\), bestäm det värde på \(k\) där hela kanten mellan \((4,6)\) och \((0,10)\) ger samma värde på \(Z\). | Målfunktionen är \(Z=3x+ky\). Bestäm \(k\) så att \(Z\) har samma värde längs hela kanten mellan \((4,6)\) och \((0,10)\).
+mato1 4.265 | För \(Z=5x+2y\), bestäm a) | Målfunktionen är \(Z=5x+2y\). Bestäm a)
+mato1 2.1926 | För funktionen \(f(x)=a^x\), där \(a\gt1\), är tangentens lutning i \(x=2\) dubbelt så stor som i \(x=0\). | Grafen till \(f(x)=a^x\), där \(a\gt1\), har dubbelt så stor lutning i \(x=2\) som i \(x=0\).
+mato2 1.333 | För \(f(x)=1{,}8\sin(1{,}3x+0{,}4)+0{,}7\), bestäm de två minsta positiva värdena på \(x\) som uppfyller \(f(x)=2\). | Bestäm de två minsta positiva värdena på \(x\) som ger \(f(x)=2\) då \(f(x)=1{,}8\sin(1{,}3x+0{,}4)+0{,}7\).
+mato2 2.493 | För \(f(x)=x^4-2x^2+7\), bestäm \(f'(-1)\). | Bestäm \(f'(-1)\) då \(f(x)=x^4-2x^2+7\).
+mato2 2.35 | För \(f(x)=(1+x^2)^4\), bestäm tangentens lutning vid \(x=1\). | Grafen till \(f(x)=(1+x^2)^4\) har en tangent i punkten där \(x=1\). Bestäm tangentens lutning.
+mato2 2.112 | För \(h(x)=f(g(x))\), bestäm \(h'(1)\). | Låt \(h(x)=f(g(x))\). Bestäm \(h'(1)\).
+mato2 2.478 | För \(f(x)=\ln(x^2+4)\), bestäm tangentens lutning i punkten där \(x=2\). | Vilken lutning har grafen till \(f(x)=\ln(x^2+4)\) i punkten där \(x=2\)?
+mato2 2.482 | För \(f(x)=e^{2\sin x}\), bestäm \(f'\left(\dfrac{\pi}{6}\right)\) exakt. | Bestäm \(f'\left(\dfrac{\pi}{6}\right)\) exakt då \(f(x)=e^{2\sin x}\).
+mato2 2.486 | För \(f(x)=\ln x\), bestäm om funktionen är konkav uppåt eller nedåt för \(x&gt;0\). | Är grafen till \(f(x)=\ln x\) konkav uppåt eller nedåt för \(x&gt;0\)?
+mato2 2.201 | För \(f(x)=x^3-3x^2-9x+5\), bestäm alla maximi- och minimipunkter. | Bestäm alla maximi- och minimipunkter till \(f(x)=x^3-3x^2-9x+5\).
+mato2 2.496 | För funktionen \(f(x)=\dfrac{x^2+2}{x-1}\), bestäm den sneda asymptoten och avgör om grafen kan skära denna asymptot. | Bestäm den sneda asymptoten till grafen av \(f(x)=\dfrac{x^2+2}{x-1}\). Kan grafen skära asymptoten?
+mato2 2.570 | För \(f(x)=xe^{-x/2}\): bestäm maximipunktens koordinater och \(x\)-koordinaten för inflexionspunkten. | Grafen till \(f(x)=xe^{-x/2}\) har en maximipunkt och en inflexionspunkt. Bestäm maximipunktens koordinater och inflexionspunktens \(x\)-koordinat.
+mato2 4.542 | Med normalfördelningen (\(\sigma=1{,}5\) år): bestäm \(a\) | Anta att livslängden är normalfördelad med \(\sigma=1{,}5\) år. Bestäm \(a\)
+mato2 4.50 | För \(z=5-12i\), bestäm | Låt \(z=5-12i\). Bestäm
+mato2 4.73 | För \(z=-3+4i\), bestäm | Låt \(z=-3+4i\). Bestäm
+mato2 4.308 | För \(z=-4+3i\), bestäm | Låt \(z=-4+3i\). Bestäm
+mato2 4.132 | För varje tal, bestäm konjugatet och absolutbeloppet. | Bestäm talets konjugat och absolutbelopp.
+mato2 4.322 | Av talen \(z,z^2,\ldots,z^{12}\), vilket ligger närmast | Vilket av talen \(z,z^2,\ldots,z^{12}\) ligger närmast
+mato2 2.724 | För funktionen \(f(x)=0{,}2x+\sin x\), bestäm största och minsta värde i | Bestäm det största och det minsta värdet av \(f(x)=0{,}2x+\sin x\) i
+mato2 2.725 | För funktionen \(f(x)=x^2+3\cos x\), bestäm största och minsta värde i | Bestäm det största och det minsta värdet av \(f(x)=x^2+3\cos x\) i
+mato2 2.727 | För \(f(x)=e^{-x^2}\), bestäm var tangenten till grafen har lutningen \(-0{,}5\) för \(x&gt;0\). | För vilka \(x&gt;0\) har grafen till \(f(x)=e^{-x^2}\) lutningen \(-0{,}5\)?
+mato2 2.728 | För funktionen \(f(x)=\dfrac{x}{4} + \sqrt{x + 4}\), bestäm största och minsta värde i | Bestäm det största och det minsta värdet av \(f(x)=\dfrac{x}{4}+\sqrt{x+4}\) i
+mato2 2.729 | För funktionen \(f(x)=0{,}1 x + \ln{\left(x + 3 \right)}\), bestäm största och minsta värde i | Bestäm det största och det minsta värdet av \(f(x)=0{,}1x+\ln(x+3)\) i
+mato2 2.195 | För \(f(x)=\sin(x^2)\), bestäm \(f'(0)\). | Bestäm \(f'(0)\) då \(f(x)=\sin(x^2)\).
+mato2 2.195 | För \(g(x)=e^{2x+1}\), bestäm \(g'(0)\). | Bestäm \(g'(0)\) då \(g(x)=e^{2x+1}\).
+mato2 2.195 | För \(h(x)=\ln(1+x^2)\), bestäm \(h'(1)\). | Bestäm \(h'(1)\) då \(h(x)=\ln(1+x^2)\).

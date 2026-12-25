@@ -62,7 +62,7 @@ for kurs in ('fy1', 'ma1', 'mato1', 'mato2'):
     k.spara('--skriv' in sys.argv)
 
 # Lådprincipen: rubriken "Lägg till ett föremål" stod även när uppgiften handlar om personer eller kort.
-ORD = {'matf1': [('<p class="facit-rubrik">Lägg till ett föremål</p>', '<p class="facit-rubrik">En till än i det värsta fallet räcker</p>')],
+ORD = {'matf1': [('<p class="facit-rubrik">Lägg till ett föremål</p>', '<p class="facit-rubrik">Nu är alla lådor fulla, så nästa räcker</p>')],
        'fy1': [(r'\[m=\frac{33{,}68}{11{,}22}\approx3\ \mathrm{kg}\]', r'\[m=\frac{33{,}68}{11{,}22}\approx3{,}0\ \mathrm{kg}\]'), ('<strong>Svar:</strong> 3 kg.', '<strong>Svar:</strong> 3,0 kg.')],
        'mato1': [('<strong>Svar:</strong> 4</p>', r'<strong>Svar:</strong> \(x=4\)</p>')]}
 BARA = {'fy1': ['4.663'], 'mato1': ['1.424']}

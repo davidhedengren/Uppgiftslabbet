@@ -107,7 +107,7 @@ test('svaren räknas om', () => {
 
 test('flervalens rätta svar', () => {
   const ratt = (id) => Q(id).alternativ.find((a) => a.ratt).txt;
-  assert.match(ratt('1.1498'), /\\infty\}\\frac\{5\}\{x\}/);
+  assert.match(ratt('1.1498'), /\\infty\}\\d?frac\{5\}\{x\}/);
   assert.match(ratt('1.1503'), /frac00/);
   assert.match(ratt('1.1516'), /gränsvärde saknas/);
 });

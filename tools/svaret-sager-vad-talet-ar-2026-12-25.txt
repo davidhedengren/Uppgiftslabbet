@@ -1,0 +1,57 @@
+# kurs id[del] | svarsrad utan "Svar:"
+matf1 2.423 | Den sextonde termen är 66.
+matf1 1.536 | 10 ska multipliceras med 4.
+matf1 2.552 | Det största talet är 144.
+matf1 2.670 | Talet är 726.
+matf1 2.671 | Talet 53 är ett primtal.
+matf1 2.680 | Det minsta talet är 2.
+matf1 4.495 | \(P=120\).
+matf1 4.649 | Lösningarna närmar sig värdet 1,5.
+matf1 2.713 | Siffran är 5.
+matf1 2.718 | Det minsta primtalet är 59.
+matf1 2.722 | Talet är 12.
+matf1 2.730 | Summan måste vara minst 5.
+matf1 2.731 | \(b=7\).
+mato1 1.121 | Gränsvärdet är 8.
+mato1 1.280 | Funktionen närmar sig 0,25.
+mato1 2.25b | \(f'(3)\approx6{,}1\)
+mato1 2.242a | \(k=2\)
+mato1 3.251b | Den totala geometriska arean är 8 areaenheter.
+mato1 3.287 | Integralens värde är 1,47.
+mato1 3.440 | Det största avståndet är 5 längdenheter.
+mato1 3.596 | Stammen är 700 djur efter 4 år.
+mato1 4.257 | Den minsta kostnaden är 35,4.
+mato1 4.302 | Värdet är 12 större i \((2,6)\).
+mato1 1.478 | Uttrycket får värdet 6.
+mato1 1.512 | \(f(x)\) ökar med 12.
+mato1 1.520 | \(P(t)\) närmar sig 100.
+mato1 1.521 | Populationen närmar sig 80 bävrar.
+mato1 2.621 | Intervallet har längden 4.
+mato1 2.650 | \(y\)-koordinaten är 0.
+mato1 2.659 | \(s'(3)\approx6\)
+mato1 2.719 | Derivatan byter inte tecken vid \(x=-1\).
+mato1 2.742 | \(y\)-koordinaten är \(-4\).
+mato1 3.895 | Produkten kan högst bli 400.
+mato1 4.458 | \(Z\) förändras med \(-2\).
+mato1 1.538 | Uttrycket får värdet 5.
+mato1 3.1066 | \(y\)-koordinaten är 6.
+mato1 1.555 | Talet framför \(x\) är 6.
+mato1 1.564 | Den positiva lösningen är \(x=3\).
+mato1 3.1139 | \(a=5\)
+mato1 3.1171 | Vattennivån var som högst vid \(t=6\).
+mato1 2.1134 | \(y\)-koordinaten är 6.
+mato1 2.1213 | P motsvarar talet 316,2.
+mato1 3.1272b | Det lokala minimivärdet är \(-27\).
+mato1 2.1500 | Produkten av lutningarna är \(-1\).
+mato1 2.1613 | Lutningen är 12 större för grafen till \(f\).
+mato1 1.877 | Talet i rutan är 5.
+mato2 4.476 | Radien är 3.
+mato2 1.646 | \(\cos90^\circ=0\)
+mato2 4.580 | Rektanglarna ger uppskattningen 1,75.
+mato2 2.673 | \(g(120^\circ)=1\)
+mato2 4.634 | Mittpunkten har realdelen −3.
+mato2 4.638 | \(P(1)=-2\).
+mato2 4.643 | \(n=45\).
+mato2 4.648 | Imaginärdelen är −1.
+mato2 4.657 | Talens produkt är 25.
+mato2 4.660 | \(z\) har realdelen 2.

@@ -33,7 +33,7 @@ LED = {
             'a': 'Vilka tre mått bestämmer volymen?',
             'b': 'Hur stor är volymen i kubikmeter? Hur många liter ryms i en kubikmeter?',
         },
-        '2.117': {'': 'Hur stor volym upptar 88,0 g titan? Vad finns i resten av den yttre volymen?'},
+        '2.117': {'': 'Hur stor volym har 88,0 g titan? Vad finns i resten av den yttre volymen?'},
         '2.162': {'a': 'Vilken volym har plåten när alla mått är i meter? Vilken densitet har stål?'},
         '2.173': {
             'a': 'Hur mycket ökar massan när volymen ökar med 1 cm³? Var ser du det i diagrammet?',
@@ -152,9 +152,9 @@ LED = {
             'b': 'Vilka multipler av grundtonen är möjliga i ett halvöppet rör? Vilken är den sista under 1 500 Hz?',
         },
         '4.367': {
-            'a': 'Hur stor är skillnaden mellan \\(\\frac{1}{1^2}\\) och \\(\\frac{1}{2^2}\\)? Vad ska den multipliceras med?',
-            'c': 'Hur stor är skillnaden mellan \\(\\frac{1}{2^2}\\) och \\(\\frac{1}{3^2}\\)? Är linjens våglängd längre än i Lymanserien?',
-            'd': 'Hur stor är skillnaden mellan \\(\\frac{1}{3^2}\\) och \\(\\frac{1}{4^2}\\)? Är fotonens energi större eller mindre än i Balmerserien?',
+            'a': 'Hur stor är skillnaden mellan \\(\\dfrac{1}{1^2}\\) och \\(\\dfrac{1}{2^2}\\)? Vad ska den multipliceras med?',
+            'c': 'Hur stor är skillnaden mellan \\(\\dfrac{1}{2^2}\\) och \\(\\dfrac{1}{3^2}\\)? Är linjens våglängd längre än i Lymanserien?',
+            'd': 'Hur stor är skillnaden mellan \\(\\dfrac{1}{3^2}\\) och \\(\\dfrac{1}{4^2}\\)? Är fotonens energi större eller mindre än i Balmerserien?',
         },
         '4.398': {
             'b': 'Vilken sida av brytningslagen känner du? Blir vinkeln i sirapen större eller mindre än 42,0°?',

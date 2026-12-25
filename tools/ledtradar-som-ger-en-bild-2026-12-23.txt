@@ -165,7 +165,7 @@
 4.180 Vilken sida i den rätvinkliga triangeln är radien? Ligger 5,4 cm mitt emot vinkeln eller intill den?
 4.183a Diagonalen delar kvadraten i två lika trianglar. Hur långa är kateterna? Hur förenklas roten?
 4.183b Hur långa är båda kateterna i en likbent rätvinklig triangel? Hur kan roten förenklas?
-4.186 Vilka katetlängder kan ge \(\tan v=\frac5{12}\)? Vad händer med förhållandet om alla sidor blir dubbelt så långa?
+4.186 Vilka katetlängder kan ge \(\tan v=\dfrac5{12}\)? Vad händer med förhållandet om alla sidor blir dubbelt så långa?
 4.199 Vilken sida måste vara hypotenusa om triangeln är rätvinklig? Stämmer Pythagoras sats då?
 4.200 Grindens höjd och ribban är två sidor i en rätvinklig triangel. Vilken av dem är hypotenusan?
 4.204 Vilken sida i triangeln är linan? Blir avståndet längs marken längre eller kortare än den?

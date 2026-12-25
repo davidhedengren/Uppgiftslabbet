@@ -246,7 +246,7 @@
 ?c Cyklisten stannar till slut. Vilket samband binder ihop farten 12 m/s och sträckan 32 m?
 
 ## 3.370
-?a Vilken fart har elektronerna från början? Hur många meter är 15 cm?
+?a Vilken fart har elektronen från början? Hur många meter är 15 cm?
 
 ## 3.380
 ?c Du känner farten i A, accelerationen och sträckan. Vilket samband innehåller just dem och slutfarten?

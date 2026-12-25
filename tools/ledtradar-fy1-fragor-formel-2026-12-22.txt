@@ -1819,7 +1819,7 @@
 ? Hur långt kör cyklisten innan bromsen tar? Vad händer med de två delarna när farten fördubblas?
 
 ## 3.64
-? Vad är medelfarten under inbromsningen? Hur lång tid tar det då att åka 4,0 m?
+? Vilken är slutfarten? Vilket samband innehåller farter, acceleration och sträcka?
 ?a Vilken är slutfarten? Vilket samband innehåller farter, acceleration och sträcka?
 ?b Vad är medelfarten under inbromsningen? Hur många gånger går den i 4,0?
 

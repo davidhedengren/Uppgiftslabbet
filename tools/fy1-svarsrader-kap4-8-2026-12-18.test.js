@@ -77,7 +77,7 @@ test('stickprov, räknade för sig', () => {
   nara(t(svar('8.157', 1)), 885 / 30);
   nara(t(svar('8.482', 0)), 0.0075 * 9.82 + 8.99e9 * 32e-9 * 58e-9 / 0.02 ** 2);
   assert.equal(rader(Q['8.31'].s).length, 3);
-  assert.match(svar('6.123', 1), /\\rho=\\frac\{pM\}\{RT\}/);
+  assert.match(svar('6.123', 1), /\\rho=\\d?frac\{pM\}\{RT\}/);
   assert.match(svar('8.21', 0), /stöter bort/);
   assert.match(svar('8.23', 0), /dras mot/);
 });

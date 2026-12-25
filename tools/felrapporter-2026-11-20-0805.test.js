@@ -43,7 +43,7 @@ test('Ma1 0.825: facit visar att 15:31 också kan skrivas som bråk', () => {
   const q = ma1('0.825');
   assert.equal(q.rättSvar, '15:31');
   assert.equal(7500 / 15500, 15 / 31);
-  assert.match(q.s, /\\tfrac\{15\}\{31\}/);
+  assert.match(q.s, /\\[dt]?frac\{15\}\{31\}/);
 });
 
 test('Ma1 0.1004: ordningen för avrundningen står i frågan', () => {

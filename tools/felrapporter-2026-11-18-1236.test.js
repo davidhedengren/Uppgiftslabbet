@@ -55,8 +55,8 @@ test('Ma4 cirkelsektorn: längder och areor med π godtar både exakt svar och n
 
 test('Ma4 1.424: facit visar formelbladets 1/√2 och √2/2', () => {
   const t = q(ma4, '1.424');
-  assert.match(t.s, /Formelbladet: \\\(\\cos45\^\\circ=\\tfrac\{1\}\{\\sqrt2\}\\\)/);
-  assert.match(t.s, /Svar:<\/strong> \\\(\\frac\{1\}\{\\sqrt2\}\\\), som också kan skrivas/);
+  assert.match(t.s, /Formelbladet: \\\(\\cos45\^\\circ=\\[dt]?frac\{1\}\{\\sqrt2\}\\\)/);
+  assert.match(t.s, /Svar:<\/strong> \\\(\\d?frac\{1\}\{\\sqrt2\}\\\), som också kan skrivas/);
   assert.equal(t.rättSvar, 'sqrt(2)/2'); assert.equal(t.svarFormat, 'uttryck');
 });
 

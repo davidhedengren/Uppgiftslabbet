@@ -797,3 +797,314 @@ fy1 4.998 ea53f801ed | Friläggning av hinken på 18 kg. Repkraften pekar uppåt
 fy1 4.999 50216be187 | Friläggning av den hängande vikten på 2,0 kg. Snörkraften pekar uppåt och tyngdkraften nedåt.
 fy1 4.1001 57d0056a40 | Friläggning av klossarna m och 3m, var för sig. På båda pekar snörkraften uppåt och tyngdkraften nedåt.
 fy1 8.897 ad65823ab5 | Tre bilder av samma två kulor med laddningarna +2 nC och −6 nC. Bild 1 har lika långa pilar inåt. Bild 2 har olika långa pilar inåt. Bild 3 har lika långa pilar utåt.
+ma1 2.18 a66ef86ec4 | Spridningsdiagram med vikt på den vågräta axeln och pris på den lodräta. Tolv punkter ligger nära en stigande rät linje.
+ma1 2.51 236c6e241f | Rät linje genom punkterna (1, −1) och (4, 5).
+ma1 2.83 aeb7fffc93 | Parabel som öppnar sig uppåt, ritad för x från −5 till 7. Axlarna är graderade i hela tal.
+ma1 2.114 2705c99a72 | Rät linje genom punkterna (1, 2) och (3, −2).
+ma1 2.233 8c880c3450 | Funktionsmaskin. Talet x sätts in i f(x) = 4x − 7, och ut kommer f(x).
+ma1 4.48 589b47cbf1 | Rätvinklig triangel med hypotenusan 3,0. En av de spetsiga vinklarna är 35°.
+ma1 4.169 1cb4cbe966 | Rätvinklig triangel där skuggan på 24 m är den vågräta kateten och flaggstångens höjd h den lodräta. Vinkeln vid skuggans spets är 11,5°.
+ma1 4.67 6a3c616815 | Rätvinklig triangel med den vågräta kateten 2,5 och den lodräta kateten 1. Takvinkeln v ligger mellan taket och den vågräta kateten.
+ma1 4.74 af8afabaf7 | Den lilla cirkeln med medelpunkten m och den stora med medelpunkten M. Triangeln PmM har rät vinkel vid m, och båda kateterna är r.
+ma1 4.99 847b3c07ef | Tre vektorer i ett koordinatsystem. Vektorn a går från (1, 1) till (4, 2), b från (1, 4) till (5, 6) och c från (6, 5) till (4, 3).
+ma1 4.158 cd0f847f36 | Tre vektorer i ett koordinatsystem. Vektorn u går från (1, 1) till (2, 4), v från (5, 5) till (3, 6) och w från (1, 1) till (5, 5).
+ma1 4.101 43409424f7 | Tre vektorer i ett koordinatsystem. Vektorn u går från origo till (3, 2), v från (5, 1) till (2, 5) och w från (1, 6) till (5, 6).
+ma1 4.119 4be54ad305 | En liten cirkel med radien r inuti en kvadrat som ligger inuti en större cirkel. Området mellan cirklarna är skuggat.
+ma1 4.139 073e51a49e | Vektorn v = (4, 3) ritad från origo i ett rutnät.
+ma1 4.168 bde5b062f0 | Ett borrhål som går snett nedåt från markytan. Vinkeln mot lodlinjen är 12° och djupet är 140 m.
+ma1 4.187 5aa7cccddb | Vektorerna u och v ritade från origo i ett rutnät. Vektorn u pekar åt höger och lite uppåt, och v pekar uppåt och lite åt vänster.
+ma1 5.57 c4c9849204 | Punktdiagram med mätning 1 på den vågräta axeln och mätning 2 på den lodräta. Åtta punkter ligger nära en stigande linje, från (1, 3) till (8, 7).
+ma1 6.23 2c66411d68 | Stapeldiagram där axeln börjar vid 94. Stapel A når 96 och stapel B 100, så stapel B är tre gånger så hög.
+ma1 6.24 96157a7950 | Stapeldiagram över kaffepriset där axeln börjar vid 98 kr. Stapeln för januari når 100 kr och stapeln för juni 102 kr.
+ma1 6.90 c7643c66e2 | Tre lika stora rektanglar ordnade som ett L. Två ligger bredvid varandra och den tredje ovanpå den vänstra. Bredden är a och höjden b.
+ma1 6.118 d44722aa39 | Tabell. Område A har startvärdet 24 000 och ändras med +1,0 % per år. Område B har startvärdet 16 000 och ändras med +3,5 % per år.
+ma1 6.123 61fb4bc8f1 | En månadsbudget på 24 000 kr uppdelad i fyra delar: boende 9 000 kr, mat 3 600 kr, resor 1 800 kr och det som är kvar.
+ma1 7.12 26820227ea | Ritning i skala 1:100 av ett rektangulärt rum som är 6,0 cm brett och 4,0 cm högt på ritningen.
+ma1 7.95 023334dc88 | Ritning i skala 1:50 av ett rum som är 8,4 cm brett och 6,2 cm högt på ritningen. Ett fast skåp står i ett hörn.
+ma1 7.26 a735d43370 | En ritning i skala 1:50 förminskas till 80 % när den skrivs ut.
+ma1 7.118 4d6a9e2f3b | Kalkylblad. Rad 2: antal 12, pris 85, delsumma =B2*C2 och slutkostnad =D2*(1+$H$1)*(1+$H$2). Rad 3: antal 8, pris 120, delsumma =B3*C3 och slutkostnad =D3*(1+$H$2)*(1+$H$2). H1 är 0,08 för spill och H2 är 0,25 för moms.
+fy2 2.86 b8d84adee1 | Stående våg i en öppen pipa. Det är buk i båda ändarna och en nod i mitten.
+fy2 2.128 ae5fe6bcb5 | Stående våg i en öppen pipa. Från vänster: buk, nod, buk, nod, buk.
+fy2 2.127 7ae60dc022 | Stående våg i en pipa som är stängd till vänster och öppen till höger. Det är en nod vid den stängda änden och en buk vid den öppna.
+fy2 2.129 10d82407f7 | Stående våg i en pipa som är stängd till vänster och öppen till höger. Från vänster: nod, buk, nod, buk.
+fy2 2.130 17401fadfb | Stående våg i en pipa som är stängd till vänster och öppen till höger. Från vänster: nod, buk, nod, buk, nod, buk.
+fy2 2.189 69b17d3a14 | En sträng med längden L är fast i båda ändar och svänger i en stående våg med fyra bukar.
+fy2 2.190 d52756519c | En tråd med längden L är fast i båda ändar och svänger i en stående våg med tre bukar.
+fy2 2.191 ba37c71015 | Ett gummiband med längden L är fast i båda ändar och svänger i en stående våg med fem bukar.
+fy2 2.1 b62e2cfe33 | En vågrät fjäder är utdragen sträckan x från läget x = 0. I änden sitter massan m.
+fy2 2.5 15cde84755 | En vågrät fjäder är hoptryckt sträckan x från läget x = 0. I änden sitter massan m.
+fy2 2.3 6f3bc76d61 | En fjäder hänger lodrätt med massan m i nederänden. Förlängningen x är markerad från läget x = 0.
+fy2 2.16 eec83cb83c | Massan m svänger fram och tillbaka i en vågrät fjäder. Utslaget x är markerat från läget x = 0.
+fy2 2.24 30dd0d246b | Massan m svänger upp och ner i en lodrät fjäder. Utslaget x är markerat från läget x = 0.
+fy2 2.28 71a9865909 | Läget som funktion av tiden. Kurvan börjar i +6 cm vid t = 0, når −6 cm vid 0,4 s och är tillbaka i +6 cm vid 0,8 s. En streckad linje är ritad vid +3,0 cm.
+fy2 2.76 c0f9758622 | Resonansrör med vatten. Vattenytan är markerad 16,8 cm och 53,3 cm från rörets öppna ände, där en stämgaffel hålls.
+fy1 2.327 e9c564cd41 | Tre lika stora provbitar. A väger 25 g, B 80 g och C 60 g.
+fy1 8.489 537111b87b | En plastkula med okänd laddning 1,0 cm rakt ovanför en glaskula med laddningen +20 nC. Kraften på glaskulan är 0,018 N nedåt.
+fy1 8.525 f99c23cfcd | Samma batteri i två försök. Med en yttre resistor på 5,0 Ω är polspänningen 10,0 V, och med 3,0 Ω är den 9,0 V.
+mato1 2.1162 4fd0c364ee | Två växande exponentialkurvor genom (0, 6). Kurvan g växer brantare än kurvan f.
+mato1 4.536 49153df766 | Triangel ABC där vinkeln A är 30°, sidan AC är 12 cm och sidan BC är 8 cm. Vinkeln B är spetsig i figuren.
+mato1 4.546 dbe33cbe3d | Triangel ABC där vinkeln A är 50°, sidan AC är 13 cm och sidan BC är 10 cm.
+fy1 8.144 87ac667830 | Punkter med givna potentialer. Resistorn är mellan A och B.
+fy1 8.518 0b0a0bf16a | Tre identiska kulor med +12, −4 och 0 nC. Kontaktordning AB, BC, CA.
+fy1 2.341 de7c95aad1 | Tågets front är vid brons början. Hela tåget ska passera.
+fy2 1.9 9967c790e3 | Bil på ett brokrön. Krönets mittpunkt ligger under vägbanan.
+fy2 1.10 1d5d10a895 | Vagn med passagerare i botten av en dal. Banans mittpunkt ligger ovanför.
+fy2 2.49 d17ec36794 | Transversell våg åt höger. En punkt ligger exakt på en vågtopp.
+fy2 2.57 e0b35cdb6d | Vågmönster åt höger. Punkten ligger på en flank som lutar uppåt åt höger.
+fy2 2.61 40b4433aeb | Puls på en lina med rutnät. Pulsen flyttas tre rutor på 3,0 s.
+fy2 2.63 f0ae5acc84 | Två pulser på väg mot varandra. Elongationerna adderas.
+fy2 2.65 ac0d3b40e4 | Stående våg med fyra bukar. Noderna är markerade.
+fy2 2.72 3180ac6d2a | Utsänd puls och återvändande eko. Ljudet färdas sträckan 2d.
+fy2 2.73 5cdb7bfb35 | Öppet rör i grundtonen. Längden är 0,68 m.
+fy2 2.74 a04921cd87 | Halvöppet rör i grundtonen. Längden är 0,40 m.
+fy2 2.78 6ad1683c9c | Två högtalare i fas. Avståndet till den ena högtalaren söks.
+fy2 2.85 68abe8e2bb | Två högtalare i fas. Första minimum i punkten P.
+fy2 2.124 a6c5cace00 | Två källor i motfas. Avstånden till P är 4,20 m och 5,10 m.
+fy2 2.162 d416eda4c7 | Mätlinje i en aula framför två högtalare. Punkten P ligger 0,50 meter från mittpunkten M.
+fy2 2.163 311ded4c57 | Mätlinje vid en utomhusbio framför två högtalare. Punkten P ligger 1,0 meter från M.
+fy2 2.164 df69fc2ab5 | Mätlinje i en vågbassäng framför två vågkällor. Punkten P ligger 0,50 meter från M.
+fy2 2.165 e8ce5485f9 | Mätlinje i en idrottshall framför två högtalare. Punkten P ligger 0,75 meter från M.
+fy2 2.166 2a221a4baa | Mätlinje i en färjeterminal framför två högtalare. Punkten P ligger 1,0 meter från M.
+fy2 2.167 7c2880b602 | Mätlinje i en konsertsal framför två högtalare. Det första minimumet P ligger 0,80 meter från M.
+fy2 2.168 04e7d09403 | Mätlinje framför två sirener. Det första maximumet utanför M ligger 0,60 meter från M.
+fy2 2.169 6d04a24cab | Mätlinje i en lagerhall framför två högtalare. Punkten P ligger 1,5 meter från M.
+fy2 2.170 51d82a015f | Mätlinje i ett akustiklaboratorium. Avståndet x från M till det första minimumet P ska bestämmas.
+fy2 3.516 368812e638 | Stav PQ i magnetfält in i bilden. Rörelsen är åt höger. B = 0,40 T och v = 3,0 m/s.
+fy2 3.524 1cc750f738 | Stav PQ i magnetfält in i bilden. Rörelsen är åt höger. B = 0,80 T och R = 2,0 Ω.
+ma1 1.1680 5770fe55c8 | Jacka och väska har olika rabatter. Kupongen dras av sist.
+ma1 1.1682 8253636273 | En kabel kapas till en lång och fem korta kablar. Två meter kasseras.
+matf1 3.52 2f05687bc9 | Rektangel med bas på x-axeln och övre hörn på parabeln y = 9 − x². En möjlig rektangel visas. Dess bredd är inte bestämd.
+matf1 3.83 452164833f | Rektangel med bas på x-axeln och övre hörn på parabeln y = 12 − x². En möjlig rektangel visas. Dess bredd är inte bestämd.
+matf1 1.807 8aa7ee4d01 | En urna med lappar 1 till 40. Fyra valda tal sorteras. Det andra är 8.
+mato1 4.448 e22d70046c | Två punkter på enhetscirkeln har samma y-koordinat, en halv. Den högra har vinkeln 30 grader. Den vänstra vinkeln är okänd.
+mato1 2.1136 3e008c2f6f | Grafen till en exponentialfunktion med två markerade punkter: P med y-koordinaten 2 och Q med y-koordinaten 6. I båda punkterna är en streckad tangent ritad. Tangenten i Q är brantare.
+mato1 1.891 0c287db5c1 | Tryckeri A tar 15 kronor i startavgift och 4 kronor per affisch. B tar 8 kronor och 1 krona per affisch.
+mato1 1.955 989cb95aad | Portokostnad med hopp efter två kilogram. Den första delen slutar med fylld punkt. Nästa börjar med öppen punkt.
+fy2 2.18 4e965d5eb4 | Läge-tid-diagram för en harmonisk svängning. Kurvan börjar i 0 vid t = 0, når 6 cm vid 0,3 s och −6 cm vid 0,9 s och når 6 cm igen vid 1,5 s.
+fy2 3.221 ab03c54b0b | En spole sedd rakt framifrån. Den synliga änden är märkt N, och punkten P är i spolens mitt.
+fy2 3.222 a9f7e3f616 | En spole sedd rakt framifrån. Den synliga änden är märkt S, och punkten P är i spolens mitt.
+fy2 3.223 c384c7a933 | En strömslinga sedd rakt framifrån. Den synliga sidan är märkt N, och punkten P är i slingans mitt.
+fy2 3.224 d880b37444 | En strömslinga sedd rakt framifrån. Den synliga sidan är märkt S, och punkten P är i slingans mitt.
+fy2 3.229 5fd27f9abe | En stångmagnet med N till vänster och S till höger. Punkten P ligger till vänster om magneten.
+fy1 2.92 1c85e8556f | Åtta mätpunkter med volymen i cm³ först och massan i g sedan: (2,9; 11,2), (5,5; 13,1), (8,4; 19,4), (11,3; 32,9), (14,2; 37,5), (17; 49,5), (19,9; 50,6) och (22,6; 61,7).
+fy1 2.93 b230442595 | Åtta mätpunkter med volymen i cm³ först och massan i g sedan: (1,7; 14,8), (3,2; 17,1), (4,9; 39,7), (6,6; 43,6), (8,3; 53,5), (9,9; 73,6), (11,6; 79) och (13,2; 94,2).
+fy1 2.94 fe98b23b07 | Åtta mätpunkter med volymen i cm³ först och massan i g sedan: (4,8; 1,9), (9,2; 8,9), (14; 13,4), (18,8; 14,1), (23,6; 19,6), (28,4; 20,4), (33,2; 27,7) och (37,6; 29,8).
+fy1 2.95 730789f409 | Åtta mätpunkter med volymen i cm³ först och massan i g sedan: (3,4; 12,4), (6,4; 14), (9,8; 20,7), (13,2; 35,7), (16,5; 40,2), (19,9; 53,9), (23,2; 54,4) och (26,3; 66,5).
+fy1 2.96 764af40083 | Åtta mätpunkter med volymen i cm³ först och massan i g sedan: (2,9; 16,5), (5,5; 18,4), (8,4; 44,3), (11,3; 47,7), (14,2; 58,3), (17; 81,7), (19,9; 86,9) och (22,6; 104).
+fy1 2.97 7f623da66c | Åtta mätpunkter med volymen i cm³ först och massan i g sedan: (2,4; 10,1), (4,6; 42,6), (7; 64,4), (9,4; 69,1), (11,8; 95,5), (14,2; 100), (16,6; 135) och (18,8; 146).
+fy1 2.98 b22d7d1820 | Åtta mätpunkter med volymen i cm³ först och massan i g sedan: (9,6; 20,2), (18,4; 22,2), (28; 32,6), (37,6; 57,4), (47,2; 64,3), (56,8; 86,7), (66,4; 86,6) och (75,2; 107).
+fy1 2.99 70781a1ab7 | Åtta mätpunkter med volymen i cm³ först och massan i g sedan: (1; 10,7), (1,8; 10,9), (2,8; 27,8), (3,8; 29,8), (4,7; 35,8), (5,7; 51,3), (6,6; 53,7) och (7,5; 64,4).
+fy1 2.100 fa8299d759 | Åtta mätpunkter med volymen i cm³ först och massan i g sedan: (7,2; 3,8), (13,8; 16,4), (21; 24,8), (28,2; 26,6), (35,4; 36,8), (42,6; 38,5), (49,8; 51,9) och (56,4; 56).
+fy1 2.101 6f7b2a08d6 | Mätpunkter för två metaller, med volymen i cm³ först och massan i g sedan. A: (2,9; 11,7), (5,5; 12,8), (8,4; 18,9), (11,3; 33,2), (14,2; 37,3), (17, 50), (19,9; 50,1) och (22,6; 61,8). B: (2,9; 7,3), (5,5; 5,1), (8,4; 18,6), (11,3; 17,1), (14,2; 20,4), (17; 32,4), (19,9; 32,1) och (22,6; 39,9).
+fy1 2.102 6cf0d68518 | Åtta mätpunkter med volymen i cm³ först och massan i g sedan: (2,4; 8,5), (4,6; 8,7), (7; 22,7), (9,4; 23,5), (11,8; 28,6), (14,2; 41,4), (16,6; 43,3) och (18,8; 52). Punkten P är (12, 44).
+fy1 2.103 7a3e987ecc | Åtta mätpunkter med volymen i cm³ först och massan i g sedan: (0; 52,9), (10; 72,9), (22, 85), (34; 83,8), (46; 99,5), (58; 98,3), (70; 120) och (80; 123).
+fy1 2.104 f8aa3694bb | Åtta mätpunkter med volymen i cm³ först och massan i g sedan: (1,2; 24,1), (2,3; 27,2), (3,5; 40,1), (4,7; 69,3), (5,9; 78,2), (7,1; 105), (8,3; 106) och (9,4; 129).
+fy1 2.105 f21d2c5c04 | Åtta mätpunkter med volymen i cm³ först och massan i g sedan: (6; 61,1), (11,5; 68,3), (17,5; 164), (23,5; 176), (29,5; 215), (35,5; 303), (41,5; 322) och (47; 384). Punkten P är (50; 280).
+fy1 2.106 3948798a0f | Åtta mätpunkter med volymen i cm³ först och massan i g sedan: (6; 26,5), (11,5; 115), (17,5; 174), (23,5; 186), (29,5; 257), (35,5; 269), (41,5; 363) och (47; 392).
+fy1 3.442 a19e98529f | Hastigheten i m/s mot tiden i sekunder. Grafen för A är en rät linje från (0, 2) till (4, 10). Grafen för B är en rät linje från (0, 6) till (4, 14).
+fy1 3.443 749183df7a | Hastigheten i m/s mot tiden i sekunder. Grafen är en rät linje från (0, 12) till (4, 0).
+fy1 3.444 d64c46ce11 | Hastigheten i m/s mot tiden i sekunder. Grafen är en rät linje från (0, −4) till (4, 4).
+ma1 2.05 4b3cee2cfb | Grafen till f är en kurva genom (−2, 9), (−1, 4), (0, 1), (1, 0), (2, 1), (3, 4) och (4, 9). Den streckade linjen y = 4 är också ritad.
+ma1 2.07 5e72495887 | Linjen L går genom (0, 1) och (1, 3).
+ma1 2.17 c4776adde6 | Grafen till f går genom (0, 3) och (1, 5).
+ma1 2.27 a3d131e1ed | Grafen till f består av räta sträckor mellan (−4, 0), (−3, 1), (−1, 3), (1, 1), (2, −1), (4, 1) och (5, 2).
+ma1 2.28 0c7e370fdf | Grafen till f är en rät linje genom (0, 3) och (2, 7). Den streckade linjen y = 5 är också ritad.
+ma1 2.52 93c5fe799f | Grafen till f består av räta sträckor mellan (−4, 0), (−2, 4), (0, 1), (2, 4) och (4, 0). Den streckade linjen y = 2 är också ritad.
+ma1 2.96 6149ddfdce | Grafen till f är en rät linje genom (0, 1) och (1, 3). Den streckade linjen y = 9 är också ritad.
+ma1 2.97 02e18fcf35 | Grafen till f är en kurva genom (−1, 4), (0, 1), (1, 0), (2, 1), (3, 4) och (4, 9). Grafen till g är en rät linje genom (−1, 0) och (1, 2).
+ma1 2.99 7a9848b3af | Grafen till f består av räta sträckor mellan (−4, 0), (−2, 4), (0, 1), (3, 4) och (4, 0).
+ma1 2.100 0a90be6ea8 | Grafen till f är en rät linje genom (0, 1) och (1, 2). Grafen till g är en rät linje genom (0, 5) och (1, 4).
+ma1 2.101 f5ea98517a | Grafen till f består av räta sträckor mellan (−4, 0), (−2, 4), (0, −2), (2, 4) och (4, 0).
+ma1 2.103 73947ca493 | Grafen till f är en kurva som börjar i (−4, 18), sjunker genom (−1, 9) till den lägsta punkten (2, 6) och stiger genom (5, 9). Den streckade linjen y = 9 är också ritad.
+ma1 2.122 8d33fd42f0 | Linjen L går genom (0, −1) och (1, 1). Punkten P = (2, 3) är markerad.
+ma1 2.136 ac9199b70a | Grafen till f är en rät linje genom (0, 3) och (2, 4). Grafen till g är en rät linje genom (0; 1,5) och (1; 0,5).
+ma1 2.137 12cead6fbf | Grafen till f består av räta sträckor mellan (−4, 1), (−2, 4), (0, −2), (3, 3) och (5, 0).
+ma1 2.138 3d0310a0d3 | Grafen till f är en rät linje genom (0, 1) och (1, 3). Grafen till g är en rät linje genom (0, 8) och (1, 7).
+ma1 2.139 ca82ef0036 | Grafen till f består av räta sträckor mellan (−4, 0), (−2, 3), (0, −1), (2, 3) och (4, 0).
+ma1 2.140 3a383e2a34 | Grafen till f är en rät linje genom (0, 4) och (1, 3).
+ma1 2.141 d308364f4c | Grafen till f är en kurva genom (−2, −5), (−1, 0), (0, 3), (1, 4), (2, 3), (3, 0) och (4, −5).
+ma1 2.143 f4f6da0d27 | Grafen till f är en rät linje genom (0, 6) och (1, 5). Grafen till g är en rät linje genom (0, 0) och (2, 1).
+ma1 2.144 b29f6d4ebe | Grafen till f består av räta sträckor mellan (−4, −2), (−3, 0), (−1, 3), (1, 0), (2, −2), (4, 0) och (5, 2).
+ma1 2.145 b2998ba474 | Grafen till f består av räta sträckor mellan (−3, 2), (−1, −2), (1, 2) och (3, −2).
+ma1 2.160 aaa3db469b | Linjen L går genom (0, 0) och (2, 1).
+ma1 2.164 c279688aa4 | Linjen L går genom (0, 2) och (2, 1). Punkten P = (−2, −1) är markerad.
+ma1 2.177 50e1d5528e | Linjen L går genom (0, −1) och (2, 0).
+ma1 2.185 e8e4caa2aa | Linjen L går genom (0, 2) och (1, 1).
+ma1 2.206 0ee33eb70d | Linjen L går genom (0, 2) och (1, 1).
+ma1 2.209 18b3600b96 | Linjen A går genom (0, 2) och (1, 3). Linjen B går genom (0, −2) och (1, −1).
+ma1 2.210 148e83975c | Linjen A går genom (0, 1) och (1, 2). Linjen B går genom (0, 4) och (1, 2).
+ma1 2.211 f6c084f023 | Linjen L går genom (0, 3) och (1, 3).
+ma1 2.253 e5a91afd35 | Grafen till en stigande exponentialfunktion. Den går genom (0, 3) och är nära (3; 5,9) och (7; 14,3).
+ma1 2.458 620537a1f9 | Grafen till f är en rät linje genom (0, −1) och (1, 1). Den streckade linjen y = 5 är också ritad.
+ma1 2.459 2a45a09dd9 | Grafen till f är en rät linje genom (0, 4) och (1, 3). Den streckade linjen y = 1 är också ritad.
+ma1 2.460 6df2d4af4a | Grafen till f är en rät linje genom (0, 1) och (2, 2). Den streckade linjen y = 3 är också ritad.
+ma1 2.461 546360336c | Grafen till f är en rät linje genom (0, −2) och (1, 1). Den streckade linjen y = −5 är också ritad.
+ma1 2.462 c27ab36ff8 | Grafen till f är en rät linje genom (0, 3) och (1, 1). Den streckade linjen y = −1 är också ritad.
+ma1 2.463 5642c6c464 | Grafen till f är en rät linje genom (0, 2) och (1, 3).
+ma1 2.464 ad9ab432e2 | Grafen till f är en rät linje genom (0, 1) och (1, 2). Grafen till g är en rät linje genom (0, 5) och (1, 4).
+ma1 2.465 206fc44874 | Grafen till f är en rät linje genom (0, −3) och (1, −1). Grafen till g är en rät linje genom (0, 3) och (1, 2).
+ma1 2.466 5340e8007e | Grafen till f är en rät linje genom (0, 2) och (2, 3). Grafen till g är en rät linje genom (0, −1) och (1, −2).
+ma1 2.467 d6a102da73 | Grafen till f är en rät linje genom (0, 1) och (1, −1). Grafen till g är en rät linje genom (0, 4) och (1, 5).
+ma1 2.468 c7c81e7795 | Grafen till f är en rät linje genom (0, 0) och (1, 3). Grafen till g är en rät linje genom (0, 4) och (1, 5).
+ma1 2.469 945ebe1282 | Grafen till f är en rät linje genom (0, −6) och (1, −4).
+ma1 2.470 d5ff169018 | Grafen till f är en rät linje genom (0, −2) och (1, −3).
+ma1 2.471 b92e65c126 | Grafen till f är en kurva genom (−2, 8), (−1, 3), (0, 0), (1, −1), (2, 0), (3, 3) och (4, 8). Den streckade linjen y = 3 är också ritad.
+ma1 2.472 3c89b83f00 | Grafen till f är en kurva genom (−2, 0), (−1, 3), (0, 4), (1, 3) och (2, 0). Den streckade linjen y = 3 är också ritad.
+ma1 2.473 eb755c2220 | Grafen till f är en kurva genom (−3, 8), (−2, 3), (−1, 0), (0, −1), (1, 0), (2, 3) och (3, 8). Den streckade linjen y = 3 är också ritad.
+ma1 2.477 fa7c240ba7 | Linjen går genom (0, −1) och (1, 1).
+ma1 2.478 1defa8aa0f | Linjen går genom (0, 3) och (1, 2).
+ma1 2.479 666eafcb98 | Linjen går genom (0, 2) och (2, 3).
+ma1 4.07 e067e0e44c | Vektorerna u = (4, 1) och v = (−1, 3) ritade från origo.
+ma1 4.09 428ee7f06d | Vektorn v = (3, −2) ritad från origo.
+ma1 4.25 89665b66e8 | Vektorerna u = (3, −1) och v = (−2, 4) ritade från origo.
+ma1 4.28 bda78be66c | Vektorerna u = (3, −2) och w = (−12, 8) ritade från origo.
+ma1 4.93 47e6be43ab | Vektorn u = (5, 4) ritad från origo.
+ma1 4.105 e3882e5f6e | Vektorerna u = (2, 5) och v = (−3, 1) ritade från origo.
+ma1 4.106 3e0523a89d | Vektorerna u = (4, −2) och v = (−1, 5) ritade från origo.
+ma1 4.108 deef169be5 | Vektorerna u = (3, 5) och v = (2, −1) ritade från origo.
+ma1 4.109 1e1a8850e5 | Vektorerna u = (3, 2) och v = (−1, 4) ritade från origo.
+ma1 4.110 d7de1a85ff | Vektorn u = (3, 4) ritad från origo.
+ma1 4.113 6374da05b2 | Vektorn u = (−2, 5) ritad från origo.
+ma1 4.123 c78dea143f | Vektorerna u = (2, −3), v = (−5, 4) och w = (1, 6) ritade från origo.
+ma1 4.124 94757b8277 | Vektorerna u = (4, −3) och v = (−1, 5) ritade från origo.
+ma1 4.126 8acfd267a3 | Vektorerna u = (−2, 1) och v = (2, −3) ritade från origo.
+ma1 4.127 a36ee258a0 | Vektorerna u = (6, −2) och v = (1, 2) ritade från origo.
+ma1 4.132 83fb6e6819 | Vektorerna u = (5, −2) och v = (−3, 6) ritade från origo.
+ma1 4.142 60b6eaa976 | Vektorerna u = (6, 8) och v = (9, 12) ritade från origo.
+ma1 4.143 091698a61c | Vektorn v = (3, −4) ritad från origo.
+ma1 4.147 e54eea8521 | Vektorn v = (5, −2) ritad från origo.
+ma1 4.150 0f70332248 | Vektorn u = (2, −3) ritad från origo.
+ma1 4.151 afa19ec4bf | Vektorn v = (2, −3) ritad från origo.
+ma1 4.163 e57c71de29 | Vektorerna a = (−4, 2) och b = (1, 6) ritade från origo.
+ma1 4.164 a139c8d5ce | Vektorerna u = (2, 1) och w = (6, −2) ritade från origo.
+ma1 4.235 9821075e87 | Vektorerna a = (3, 1), b = (−2, 4) och c = (1, −3) ritade från origo.
+ma1 4.238 f4f4f0a2bd | Vektorerna u = (2, 3), v = (−5, 1) och w = (4, −6) ritade från origo.
+ma1 4.482 03f6caa7ca | Vektorerna u = (2, 3) och v = (4, 1) ritade från origo.
+ma1 4.483 9d9a0979fd | Vektorerna u = (5, −2) och v = (−1, 6) ritade från origo.
+ma1 4.484 0b8eb60ff6 | Vektorerna u = (7, 4) och v = (2, 9) ritade från origo.
+ma1 4.485 3b93df3161 | Vektorerna u = (−3, 0) och v = (4, −5) ritade från origo.
+ma1 4.486 da71d71284 | Vektorerna u = (1, 2) och v = (3, −1) ritade från origo.
+ma1 4.487 36d7bad9cc | Vektorerna u = (4, −3) och v = (1, 2) ritade från origo.
+ma1 4.488 4a52233a89 | Vektorerna u = (−2, 5) och v = (3, 3) ritade från origo.
+ma1 4.489 f099bc75dd | Vektorerna u = (6, 1) och v = (−2, 4) ritade från origo.
+ma1 4.493 c1461dc4b9 | Vektorn v = (3, 4) ritad från origo.
+ma1 4.494 6678fa779e | Vektorn v = (−6, 8) ritad från origo.
+ma1 4.495 24a84ad556 | Vektorn v = (5, 12) ritad från origo.
+ma1 4.496 667eb9641e | Vektorn v = (−8, −15) ritad från origo.
+ma1 4.497 be576f0251 | Vektorn v = (0, −7) ritad från origo.
+ma1 4.498 f26a02c6a3 | Vektorn v = (9, 12) ritad från origo.
+ma1 4.506 6660d1ba43 | Vektorerna u = (1, 3) och v = (2, 1) ritade från origo.
+ma1 4.507 c70d066147 | Vektorerna u = (5, −2) och v = (−2, −2) ritade från origo.
+ma1 4.516 8349ed7acc | Vektorerna u = (4, 0) och v = (−1, 2) ritade från origo.
+ma1 4.517 341922026c | Vektorerna u = (2, −3) och v = (1, 1) ritade från origo.
+ma1 4.518 a6fbc4698b | Vektorerna u = (−2, 1) och v = (0, 5) ritade från origo.
+mato1 2.06 b1c77321c6 | Grafen till f. Punkten där x = 2 är markerad.
+mato1 2.11 14d890a0ed | Grafen till f. Punkten där x = 1 är markerad.
+mato1 2.15 19ec869c17 | Grafen till f. Punkten där x = 0 är markerad.
+mato1 2.19 377fd3610f | Grafen till f. Punkten där x = 2 är markerad.
+mato1 2.23 e2a40e3109 | Grafen till f. Punkten där x = 1 är markerad.
+mato1 2.55 9358ef40ee | Grafen till f. Punkten där x = −1 är markerad.
+mato1 2.59 9e96d92813 | Grafen till f. Punkten P, där grafen skär y-axeln, är markerad.
+mato1 2.63 b5b9dd8bc5 | Grafen till f. Punkten där x = 1 är markerad.
+mato1 2.67 b002664ebd | Grafen till f. Punkten där x = 2 är markerad.
+mato1 2.71 ba145c9d54 | Grafen till f. Punkten där x = −1 är markerad.
+mato1 2.75 91c6538d16 | Grafen till f. Punkten där grafen skär y-axeln är markerad.
+mato1 2.79 906b68dd70 | Grafen till f. Punkten där x = 1 är markerad.
+mato1 2.83 3ba8294967 | Grafen med punkten där x = 2 markerad.
+mato1 2.88 c39c16ec77 | Grafen till f. Punkten där x = 1 är markerad.
+mato1 2.93 4e23b3d63c | Grafen till f. Punkten där x = 1 är markerad.
+mato1 2.98 ca31478d59 | Grafen till f. Punkten där x = −1 är markerad.
+mato1 2.103 968ff2e4e7 | Grafen till f. Punkten där x = 2 är markerad.
+mato1 2.108 c85bf969ed | Grafen till f. Punkten där x = 1 är markerad.
+mato1 2.118 e77afcc9c4 | Grafen till f. Punkten där x = 1 är markerad.
+mato1 2.123 358899682d | Grafen till f. Punkten där x = 4 är markerad.
+mato1 2.128 636178ecac | Grafen till f. Punkten där x = 2 är markerad.
+mato1 2.133 5d33d7c29a | Grafen till f. Punkten där x = 3 är markerad.
+mato1 2.148 9204b732ce | Grafen till f. Punkten där x = 1 är markerad.
+mato1 2.171 e5c2afd5f2 | Grafen till f. Punkten där x = 2 är markerad.
+mato1 2.215 0de1e86827 | Grafen till f. Punkten där x = 2 är markerad.
+mato1 2.255 2f12f22d67 | Grafen till f. Punkten där x = 0 är markerad.
+mato1 2.261 ebe2461ba0 | Grafen till f. Punkten där x = 2 är markerad.
+mato1 2.400 2c871e5615 | Grafen till f. Punkten där x = 1 är markerad.
+mato1 2.401 65526f6341 | Grafen till f. Punkten där x = 2 är markerad.
+mato1 2.402 58b1abc332 | Grafen till f(x) = x³ − 2x.
+mato1 2.403 bbd85582a5 | Grafen till f. Punkten där x = 1 är markerad.
+mato1 2.404 f12724b0fe | Grafen till f. Punkten där x = −1 är markerad.
+mato1 2.426 1d05be5969 | Grafen till f. Punkten där x = 1 är markerad.
+mato1 3.99 d069648f5a | Grafen till f. Punkten där x = 2 är markerad.
+mato1 3.204 2b23b30f2d | Grafen till f. Punkten där x = 1 är markerad.
+mato1 3.506 5c3747472e | Hastigheten i m/s mot tiden i sekunder. Grafen består av räta sträckor mellan (0, 2), (1, 3), (2, 4) och (3, 5).
+mato1 3.541 f9424a7e17 | Hastigheten i m/s mot tiden i sekunder. Grafen består av räta sträckor mellan (0, 0), (1, 4), (3, 8) och (5, 8).
+mato1 3.544 a0206fc888 | Hastigheten i m/s mot tiden i sekunder. Grafen består av räta sträckor mellan (0, 3), (2, 3), (4, 7) och (6, 5).
+mato1 3.556 e815cd4f3e | Hastigheten i m/s mot tiden i sekunder. Grafen består av räta sträckor mellan (0, 2), (2, 4), (4, 0) och (6, −2).
+mato1 2.546 2dd652453c | Grafen till f. Punkten där x = 2 är markerad.
+mato1 2.580 63743b2701 | Grafen till f. Punkten där x = 3 är markerad.
+mato1 2.583 541542085d | Grafen med punkten där x = −2 markerad.
+mato1 2.616 7cae88aca4 | Grafen med punkten där x = 1 markerad.
+mato1 2.629 2fd490f659 | Grafen med punkten där x = 3 markerad.
+mato1 2.630 dbd63194fb | Grafen med punkten där x = −2 markerad.
+mato1 2.651 d9b864a765 | Grafen med punkten där x = 1 markerad.
+mato1 2.652 acaad1b9d9 | Grafen med punkten där x = 2 markerad.
+mato1 2.703 854be58136 | Grafen till f. Punkten där x = 1 är markerad.
+mato1 2.706 a578f9bffd | Grafen med punkten där x = 5 markerad.
+mato1 2.743 3ca3d347b1 | Grafen med punkten där x = −1 markerad.
+mato1 3.871 6a777d8bee | Grafen till f. Punkten där x = 2 är markerad.
+mato1 3.1034 968965c09d | Grafen med punkten där x = 4 markerad.
+mato1 3.1035 88b83b4429 | Grafen med punkten där x = 0 markerad.
+mato1 3.1066 9374ffb451 | Grafen med punkten där x = 0 markerad.
+mato1 3.1067 6733ecfe99 | Grafen med punkten där x = 0 markerad.
+mato1 2.764 850c9d020c | Grafen till f. Punkten där x = 3 är markerad.
+mato1 3.1082 6b8c5f7c25 | Grafen till f. Punkten där x = −1 är markerad.
+mato1 3.1089 62f39211fb | Grafen till f. Punkten där x = 1 är markerad.
+mato1 3.1090 30e9a868c6 | Grafen med punkten där x = −2 markerad.
+mato1 3.1093 5f8bd388c8 | Grafen till f. Punkten där x = 3 är markerad.
+mato1 3.1094 47ea0d2ce8 | Grafen till f. Punkten där x = 2 är markerad.
+mato2 2.232 319718bb15 | Graf i två delar på var sin sida om asymptoten x = 1. Den vänstra delen har sin högsta punkt nära (0, −2) och den högra sin lägsta punkt nära (2, 8).
+mato2 2.420 25d7aae163 | Grafen till f(x) = eˣ − 3. Den går genom (0, −2) och skär den positiva x-axeln en gång.
+mato2 2.421 76aa02e511 | Grafen till f(x) = ln(x − 2). Den stiger hela tiden och skär x-axeln en gång.
+mato2 4.151 c75dbf7976 | Komplexa talplanet. z₁ ligger i (−3, 2) och z₂ ligger i (2, −2).
+mato2 4.152 b3ec837a1a | Komplexa talplanet. z₁ ligger i (2, 1) och z₂ ligger i (−1, 2).
+mato2 4.155 82b7f7c922 | Komplexa talplanet. z₁ ligger i (2, 4) och z₂ ligger i (−3, 0).
+mato2 4.63 fe2df02969 | Komplexa talplanet. z₁ ligger i (−3, 2) och z₂ ligger i (2, −4).
+mato2 4.153 53b16164a7 | Komplexa talplanet. z₁ ligger i (−2, −4) och z₂ ligger i (3, 3).
+mato2 4.154 e151059955 | Komplexa talplanet. z₁ ligger i (1, −3) och z₂ ligger i (−4, −4).
+fy1 2.8 c76b3e9c5f | Massa i gram mot volym i cm³ för fem metallbitar. Mätpunkterna är (5, 31), (9, 63), (11, 98), (15, 108) och (18, 155). Den anpassade linjen går genom (0, 0) och (20, 160).
+fy1 2.39 c66eaf8cf6 | Massa i gram mot volym i cm³. Mätpunkterna är (6, 15), (11, 26), (17, 30), (22, 48) och (27, 51). Den anpassade linjen går genom (0, 0) och (30, 60).
+fy1 2.171 6beb29d060 | Massa i gram mot volym i cm³ för sex träklossar. Mätpunkterna är (70, 20), (130, 60), (170, 76), (240, 85), (330, 116) och (370, 164). Den anpassade linjen går genom (0, 0) och (400, 160).
+fy1 2.172 4fac3e97be | Massa i gram mot volym i cm³ för fem mängder olja. Mätpunkterna är (40, 45), (90, 66), (130, 131), (170, 165) och (220, 185). Den anpassade linjen går genom (0, 0) och (250, 225).
+fy1 2.174 70d738b53d | Massa i gram mot volym i cm³. Fem mätpunkter är (9, 47), (17, 98), (23, 182), (38, 249) och (46, 356). Den anpassade linjen går genom (0, 0) och (50, 360). Punkten P = (30, 268) ligger tydligt ovanför linjen.
+fy1 2.404 eceac5901c | Massan m i gram mot volymen V i cm³ för två material A och B. Linjen A går genom (0, 0) och (10, 80). Linjen B går genom (0, 0) och (10, 30).
+fy1 3.266 2d5d27ce8f | Bilens acceleration i m/s² mot tiden i sekunder. Grafen är en vågrät linje vid 2 från 0 s till 5 s.
+fy1 4.857 65db60a75b | Kraften i newton mot förlängningen i meter. Linje A går genom (0, 0) och (0,08; 6). Linje B går genom (0, 0) och (0,10; 3).
+ma1 8.05 c1ad46a604 | Grafen till f är en rät linje genom (0, 1) och (1, 3) i ett rutnät.
+ma1 8.13 8725b1977e | Robotens start i origo, mellanstoppet i (4, −1) och slutpunkten i (2, 4).
+mato1 1.04 6a34d14aec | Parabel genom (−2, 4), (−1, 1), (0, 0), (1, 1) och (2, 4). Den ena linjen möter parabeln bara i (1, 1). Den andra linjen skär parabeln i (−1, 1) och (2, 4).
+mato1 1.07 31584147e3 | Grafen till en tredjegradsfunktion. Den skär x-axeln i −2, 1 och 3 och y-axeln i 3.
+mato1 1.222 84a648b8ff | Grafen till g kommer nedifrån, skär x-axeln vid x = −2, stiger och vänder, sjunker till x-axeln vid x = 3 utan att skära den och stiger sedan.
+mato1 2.57 91035e86c8 | Grafen till f är en parabel med sin högsta punkt i (0, 4). Punkten A ligger till vänster om toppen, B i toppen och C till höger om den.
+mato1 2.216 166f94bc38 | Grafen till f′ är en parabel genom (−2, 0), (0, 4) och (2, 0). Den ligger ovanför x-axeln mellan −2 och 2.
+mato1 2.266 f8cef7b425 | Grafen till f′ är en parabel genom (−2, 5), (−1, 0), (1, −4), (3, 0) och (4, 5).
+mato1 2.268 fd7862aa43 | Grafen till g har en topp nära x = 0 och en dal vid x = 3, där den når x-axeln. Den skär x-axeln vid x = −2.
+mato1 3.221 4875f4e193 | Grafen till f′ är en parabel genom (−2, 4), (−1, 0), (0, −2), (1, −2), (2, 0) och (3, 4).
+mato1 3.233 538a4a21d0 | Grafen till f′ är en parabel med sin högsta punkt i (0, 4). Den skär x-axeln vid x = −2 och x = 2.
+mato1 3.245 86802b69d3 | Grafen till f′ kommer nedifrån och skär x-axeln vid x = −2, x = 0 och x = 2.
+mato1 3.256 f03b4e93aa | Grafen till Q′ består av räta sträckor mellan (0, 4), (2, 4), (4, 1) och (6, 1).
+mato1 3.322 19e33744eb | Grafen till f′ består av räta sträckor mellan (0, 0), (2, 2) och (4, −2).
+mato1 3.327 3da88f2581 | Laddningshastigheten q i procentenheter per timme mot tiden i timmar. Grafen består av räta sträckor mellan (0, 2), (2, 6) och (4, 6).
+mato1 3.328 de75016294 | Hissens hastighet i m/s mot tiden i sekunder. Grafen består av räta sträckor mellan (0, 0), (2, 2), (4, 0) och (6, −1).
+mato1 3.351 3c95112ced | Tre likadana parabler på olika höjd. De har sina lägsta punkter i (0, 3), (0, 0) och (0, −2).
+mato1 3.780 d8cf250673 | Grafen till f′ är en parabel genom (−3, 4), (−2, 0), (−1, −2), (0, −2), (1, 0) och (2, 4).
+mato1 1.862 f792b2341f | En U-formad kurva med sin lägsta punkt i (3, 1) och en horisontell sekant genom A = (1, 5) och B = (5, 5).
+mato1 3.1237 be9dc98293 | Den blå grafen visar f′ och är en rät linje från (0, 6) till (6, 0). Den orange grafen visar g′ och är en horisontell linje vid 3.
+mato1 3.1242 1534bdf32e | Grafen till f′ är en rät linje från (0, 2) till (4, −2).
+mato1 3.1243 1fecfb2b7e | Grafen till f′ består av räta sträckor mellan (0, 0), (1, 3), (2, 0), (3, −1) och (4, 0).
+mato1 3.1245 8e43ee63e3 | Grafen till K′, i tusen kronor per ton, är en rät linje från (0, 2) till (10, 7).
+mato1 3.1283 5b0b0d5ebf | Temperaturen i °C mot tiden i timmar. Den sjunker längs en rät linje från 21 vid t = 0 till 18 vid t = 3 och stiger sedan längs en rät linje till 21 vid t = 5.
+mato1 1.1415 b168a68778 | Grafen till p är en parabel genom (−2, 3), (−1, 0), (0, −1), (1, 0) och (2, 3). Grafen till q är en rät linje genom (0, 3) och (1, 2).
+mato1 5.04 5529c0df7c | Grafen till f och tangenten i punkten där x = 3. Tangenten går genom de markerade punkterna (1, 2) och (5, 10).
+mato1 2.1241 65e2ecc05b | Vattenvolym i tusen liter mot tiden i timmar. Den orange tangenten vid 2 h går genom (1; 3,2) och (3, 2).
+mato2 3.25 46e9674165 | Grafen till f består av räta sträckor mellan (−1, 0), (0, 2), (2, 0) och (3, −2).
+mato2 4.562 0292fbea2a | Komplexa talplanet med två markerade punkter, (2, 3) och (2, −3).
+mato1 1.1213 7358c4ea06 | Graf över sträcka i km mot tid i minuter. Kurvan går genom (10; 1,6) och (30; 7,2).
+mato1 1.1223 415aee6c9c | Graf med punkterna A (0, 4), B (2; 4,6) och C (5; 3,25)
+mato1 4.938 36e0b0292d | Punkter (n, aₙ) för de fyra första termerna: (1, 2), (2, 3), (3; 4,5) och (4; 6,75).

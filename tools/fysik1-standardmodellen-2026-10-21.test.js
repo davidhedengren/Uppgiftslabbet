@@ -16,6 +16,6 @@ test('Begreppsval och förklaringar följer den markerade bilden',()=>{
  assert.match(q('9.450').t,/proton i en atomkärna/);assert.match(q('9.446').s,/Elektronen tar med sig \\\(-e\\\)/);
 });
 test('Kvarkladdningar finns i facit men inte som formelsamlingsledningar i frågorna',()=>{
- for(const id of ['GY25-FY1-STD-02','9.261','9.262','9.263','9.264','9.265','9.329']){const p=q(id);for(const text of [p.t,p.spelIntro||'',...(p.spelDelar||[]).map(d=>d.t)])assert.doesNotMatch(text,/laddningen [+-]?[−+]?2\/3|laddningen [−-]1\/3|\\frac\{?2\}?\{?3/);assert.match(p.s,/(2\/3|\\frac23|\\frac\{2\}\{3\})/);}
+ for(const id of ['GY25-FY1-STD-02','9.261','9.262','9.263','9.264','9.265','9.329']){const p=q(id);for(const text of [p.t,p.spelIntro||'',...(p.spelDelar||[]).map(d=>d.t)])assert.doesNotMatch(text,/laddningen [+-]?[−+]?2\/3|laddningen [−-]1\/3|\\d?frac\{?2\}?\{?3/);assert.match(p.s,/(2\/3|\\d?frac23|\\d?frac\{2\}\{3\})/);}
  for(const p of q('9.329').spelDelar){assert.match(p.t,/tre kvarkar av typerna u och d/);assert.match(p.t,/laddningen/);assert.doesNotMatch(p.t,/heltal/);assert.doesNotMatch(p.t,/föregående|svaret ovan/);}
 });

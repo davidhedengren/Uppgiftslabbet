@@ -1,7 +1,7 @@
 # ma1
 1.20c | Uttrycken \(E(a)\) och \(F(a)\) har samma värde när \(a=6\). Bestäm det värdet.
 2.12b | I grafen är \(f(0)=2\). Bestäm \(f(f(0))\).
-2.16b | Kostnadsfunktionen är \(K(n)=38n+60\). Gör en tabell för \(n=0,3,8\).
+2.16b | Kostnadsfunktionen är \(K(n)=38n+60\). Gör en tabell för \(n=0\), \(n=3\) och \(n=8\).
 2.23b | Konstanten \(a\) är 3, så \(f(x)=3x+5\). Bestäm alla \(x\) som uppfyller \(f(f(x))=17\).
 2.54b | Basen kan skrivas som \(b(h)=\dfrac{60}{h}\). Den ska vara minst 2 m, och höjden ska vara minst 1 m. Vilken definitionsmängd har funktionen \(b(h)\)?
 2.82b | Vinkeln \(y\) är en funktion av \(x\): \(y=155-2x\). Bestäm funktionens definitionsmängd och värdemängd om alla vinklar ska vara positiva.

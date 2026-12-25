@@ -66,7 +66,7 @@ test('integral_area: svaren räknas om',()=>{
   const b=get('3.1254').rättSvar,G=x=>x**4/4+5*x;nara(G(b)-G(-b),130,'3.1254');
   assert.equal(get('3.1255').rättSvar,(12*6-36));
   assert.equal(get('3.1256').rättSvar,2+3);
-  assert.equal(get('3.1257').alternativ.find(a=>a.ratt).txt,'\\(\\int_0^1x^3\\,dx\\) &lt; \\(\\int_0^1x^2\\,dx\\) &lt; \\(\\int_0^1x\\,dx\\)');
+  assert.equal(get('3.1257').alternativ.find(a=>a.ratt).txt,'\\(\\displaystyle \\int_0^1x^3\\,dx\\) &lt; \\(\\displaystyle \\int_0^1x^2\\,dx\\) &lt; \\(\\displaystyle \\int_0^1x\\,dx\\)');
 });
 test('areasatsen: svaren räknas om',()=>{
   const sin=v=>Math.sin(v*Math.PI/180),ar=(a,b,v)=>a*b*sin(v)/2;
