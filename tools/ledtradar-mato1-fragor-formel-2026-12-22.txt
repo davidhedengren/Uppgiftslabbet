@@ -3527,7 +3527,7 @@
 ? Vad händer med tecknen när hela \((5+h)^2\) dras bort? Vad är \(f(5)\)?
 
 ## 2.1646
-? Hur långt rullar cyklisten från \(t=2\) till \(t=2+h\)? Vad blir medelfarten när \(h\) går mot 0?
+? Hur långt åker skidåkaren från \(t=2\) till \(t=2+h\)? Vad blir medelfarten när \(h\) går mot 0?
 
 ## 2.1647
 ? Hur mycket ändras funktionsvärdet mellan de två punkterna? Hur stor är ändringen i \(x\)?
@@ -3665,7 +3665,7 @@
 ? Hur får du pulkans hastighet av läget? Vad blir den när \(t=1\)?
 
 ## 3.941
-? Hur får du bobens hastighet av läget? Vad blir den när \(t=3\)?
+? Hur får du dragsterns hastighet av läget? Vad blir den när \(t=3\)?
 
 ## 3.952
 ? Vad är derivatan av temperaturen? Vad blir den när \(t=2\)?

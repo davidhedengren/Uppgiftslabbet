@@ -1150,7 +1150,7 @@
 ## 4.533
 ? Vilken funktion har derivatan \(3x^2\)? Vilka gränser gäller?
 ## 4.534
-? Vilka gränser motsvarar "högst 3", och vilka motsvarar "minst 2"?
+? Vilka gränser motsvarar ”högst 3”, och vilka motsvarar ”minst 2”?
 ?a Vilka värden på \(x\) är högst 3? Vilka gränser får integralen?
 ?b Vilka värden på \(x\) är minst 2? Är det enklare att räkna ut sannolikheten för de andra?
 ## 4.535

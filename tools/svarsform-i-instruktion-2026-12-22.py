@@ -97,7 +97,7 @@ DELAR = {
                           {'1.696': ('c', 'Svara med ett heltal.'), '1.708': ('cd', 'Svara med ett heltal.'), '1.725': ('b', 'Svara med ett heltal.'),
                            '1.728': ('c', 'Svara med ett heltal.')},
                           {'2.699': ('b', 'Avrunda till två värdesiffror.')}],
-    'uppgiftermato1.js': [{'2.25': ('a', 'Svara med f, a och h.')}],
+    'uppgiftermato1.js': [{'2.25': ('a', 'Svara med \\\\(f\\\\), \\\\(a\\\\) och \\\\(h\\\\).')}],
     'uppgiftermato2.js': [{'1.487': ('b', 'Svara exakt.'), '2.282': (['negativ', 'positiv'], 'Avrunda till tre decimaler.'),
                            '2.109': ('abcd', 'Skriv den vågräta asymptotens \\\\(y\\\\)-värde.')}],
 }

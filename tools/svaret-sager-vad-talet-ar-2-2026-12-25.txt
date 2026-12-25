@@ -1,0 +1,46 @@
+# kurs id[del] | svarsrad utan "Svar:"
+ma1 0.195 | Överslaget ger 600.
+ma1 0.196 | Överslaget ger 300.
+ma1 0.198 | Överslaget ger 4 000.
+ma1 0.199 | Överslaget ger 20.
+ma1 0.732 | Överslaget ger 1 000.
+ma1 0.733 | Överslaget ger 1 000.
+ma1 0.734 | Överslaget ger 40.
+ma1 0.735 | Överslaget ger 30.
+ma1 0.736 | Överslaget ger 2 000.
+ma1 0.737 | Överslaget ger 30.
+ma1 0.738 | Överslaget ger 600.
+ma1 0.739 | Överslaget ger 1 000.
+ma1 0.916 | Överslaget ger 15.
+ma1 0.925 | Överslaget ger 20.
+ma1 0.1007 | Överslaget ger 200.
+ma1 0.778 | Andelen är 0,4.
+ma1 0.959 | Andelen är 0,25.
+ma1 0.1207 | Andelen är \(\dfrac{13}{20}\).
+ma1 0.909 | Kims svar skiljer 3,84 från det exakta svaret.
+ma1 0.975 | Skillnaden är 100.
+ma1 0.1069 | Summan av talens kvadrater är 25.
+ma1 0.1394 | Den verkliga halten är 60.
+ma1 1.20c | Värdet är 16.
+ma1 1.80 | \(x=11\)
+ma1 1.205 | Värdet ökar med 18.
+ma1 1.443 | Personens BMI är cirka 22,2.
+ma1 1.1177 | \(A\) är 17 större än \(B\).
+ma1 1.1366 | Lisa tänkte på talet 7.
+ma1 1.1524 | Lina tänkte på talet 15.
+ma1 2.75 | \(y\) ökar med 3.
+ma1 2.323 | Funktionsvärdet förändras med \(-6\).
+ma1 2.324 | \(y\) förändras med \(-10\).
+ma1 2.813 | Lo börjar med talet 7.
+ma1 2.821 | Lin får summan 11.
+ma1 3.40a | Förändringsfaktorn är 1,024.
+ma1 3.88a | Förändringsfaktorn är 1,028.
+ma1 3.222 | Befolkningen är 19 467 efter de två förändringarna.
+ma1 3.609 | Förändringsfaktorn är 1,25.
+ma1 4.186a | Hypotenusan är 13.
+ma1 5.05a | Summan 8 är mest sannolik.
+ma1 5.235 | Leo har glömt talet 6.
+ma1 5.490 | Risken är cirka 0,0005.
+ma1 7.507 | BMI är 25.
+ma1 7.514 | C2 visar 525.
+ma1 7.778 | Säkerhetsfaktorn är 5.
