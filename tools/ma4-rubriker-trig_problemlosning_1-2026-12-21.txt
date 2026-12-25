@@ -141,12 +141,12 @@ $ x=30^\circ\quad\text{eller}\quad x=150^\circ
 # Intervallet innehåller två varv
 $ x=390^\circ\quad\text{eller}\quad x=510^\circ
 ## 1.692
-? När passerar gondolen höjden 14 m? Ställ upp en ekvation och lös ut cosinus.
+? När passerar stolen höjden 14 m? Ställ upp en ekvation och lös ut cosinus.
 # Bestäm när höjden är 14 m
 $ 10-8\cos(30^\circ\cdot t)=14
 $ \cos(30^\circ\cdot t)=-0,5
 $ 30^\circ\cdot t=120^\circ\quad\text{eller}\quad30^\circ\cdot t=240^\circ
 $ t=4\quad\text{eller}\quad t=8
 # Beräkna tiden mellan passagerna
-Mellan \(t=4\) och \(t=8\) är gondolen högre än 14 m.
+Mellan \(t=4\) och \(t=8\) är stolen högre än 14 m.
 $ 8-4=4~s

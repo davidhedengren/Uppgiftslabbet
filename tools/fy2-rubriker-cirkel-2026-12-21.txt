@@ -742,23 +742,23 @@ Ett varv är \(2\pi\) radianer och ett dygn är 86 400 s.
 $ \frac{0,4432}{2\pi}\cdot86 400\approx6 090
 = Stationen roterar cirka 6 100 varv per dygn.
 ## 1.110
-? Hur lång sträcka åker Kalle på ett varv? Åt vilket håll ligger hjulets mitt i den högsta och den lägsta punkten?
+? Hur lång sträcka åker Kalle på ett varv? Åt vilket håll ligger cirkelns mitt i den högsta och den lägsta punkten?
 ?a Hur lång sträcka åker Kalle på ett varv?
-?b Åt vilket håll ligger hjulets mitt när Kalle är högst upp?
-?c Åt vilket håll ligger hjulets mitt när Kalle är längst ned?
+?b Åt vilket håll ligger cirkelns mitt när Kalle är högst upp?
+?c Åt vilket håll ligger cirkelns mitt när Kalle är längst ned?
 a)
 # Tiden för ett varv: \(T=\dfrac{2\pi r}{v}\)
 $ T=\frac{2\pi\cdot10}{6,1}\approx10,3~s
 = Perioden är cirka 10 s.
 b)
 # Newtons andra lag mot mitten: \(mg-F_N=\dfrac{mv^2}{r}\)
-Högst upp ligger hjulets mitt under Kalle.
+Högst upp ligger cirkelns mitt under Kalle.
 $ F_N=mg-\frac{mv^2}{r}
 $ F_N=80\cdot9,82-\frac{80\cdot6,1^2}{10}\approx488~N
 = Normalkraften är cirka 490 N.
 c)
 # Newtons andra lag mot mitten: \(F_N-mg=\dfrac{mv^2}{r}\)
-Längst ned ligger hjulets mitt ovanför Kalle.
+Längst ned ligger cirkelns mitt ovanför Kalle.
 $ F_N=mg+\frac{mv^2}{r}
 $ F_N=80\cdot9,82+\frac{80\cdot6,1^2}{10}\approx1 083~N
 = Normalkraften är cirka 1,1 kN.

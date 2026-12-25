@@ -194,7 +194,7 @@ Division med \(a-b\) är alltså division med 0. Det är inte tillåtet.
 # Undersök siffersumman
 Kalla siffran \(x\).
 $ 4+7+x+2=13+x
-Den närmaste multipeln av 9 är 18.
+Siffran \(x\) är mellan 0 och 9, så summan är mellan 13 och 22. Där är 18 den enda multipeln av 9.
 $ 13+x=18
 $ x=5
 # Kontrollera

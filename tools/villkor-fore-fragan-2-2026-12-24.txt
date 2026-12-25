@@ -45,13 +45,8 @@
 2.144 | Figuren visar hela grafen. | Lös ekvationen
 2.145 | Figuren visar hela grafen. | Lös ekvationen
 2.458 | Den streckade linjen markerar \(y=5\). | Lös ekvationen | Figuren visar grafen till \(f\) och den streckade linjen \(y=5\).
-2.459 | Den streckade linjen markerar \(y=1\). | Lös ekvationen | Figuren visar grafen till \(f\) och den streckade linjen \(y=1\).
-2.460 | Den streckade linjen markerar \(y=3\). | Lös ekvationen | Figuren visar grafen till \(f\) och den streckade linjen \(y=3\).
 2.461 | Den streckade linjen markerar \(y=-5\). | Lös ekvationen | Figuren visar grafen till \(f\) och den streckade linjen \(y=-5\).
-2.462 | Den streckade linjen markerar \(y=-1\). | Lös ekvationen | Figuren visar grafen till \(f\) och den streckade linjen \(y=-1\).
 2.471 | Den streckade linjen är \(y=3\). | Lös ekvationen | Figuren visar grafen till \(f\) och den streckade linjen \(y=3\).
-2.472 | Den streckade linjen är \(y=3\). | Lös ekvationen | Figuren visar grafen till \(f\) och den streckade linjen \(y=3\).
-2.473 | Den streckade linjen är \(y=3\). | Lös ekvationen | Figuren visar grafen till \(f\) och den streckade linjen \(y=3\).
 2.160 | Skärningspunkterna får ligga på de positiva eller de negativa axelhalvorna. | Bestäm alla möjliga
 4.79 | Räkna som om snöret hålls vid marken. | Hur högt flyger
 7.45 | Anta att ingen gas förbrukas mellan fogarna. | Hur många hela fogar | Ingen gas förbrukas mellan fogarna.
