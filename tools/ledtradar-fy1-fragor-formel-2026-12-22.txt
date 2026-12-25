@@ -8861,7 +8861,7 @@
 ? Hur många grader svalnar det varma vattnet till T? Vilken av massorna är störst?
 
 ## 7.250
-? Hur stor energi per grad har kopparn jämfört med vattnet? Hamnar T närmast 20 eller 100?
+? Hur stor energi per grad har kopparn jämfört med vattnet? Hamnar sluttemperaturen närmast 20 °C eller 100 °C?
 
 ## 7.251
 ? Hur mycket energi får vattnet? Hur mycket ger plattan på 5,0 minuter?

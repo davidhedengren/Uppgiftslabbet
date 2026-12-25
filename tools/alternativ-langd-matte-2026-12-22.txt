@@ -258,7 +258,7 @@
 1.1516
 1>Nej, gränsvärde saknas
 4.600
-2>Sinussatsen med vinkeln C
+2>Sinussatsen med vinkeln \(C\)
 2#Vinkelsumman ger först \(C=75^\circ\).
 1.954
 1>Nej, andra funktioner kan ge samma tabellvärden.

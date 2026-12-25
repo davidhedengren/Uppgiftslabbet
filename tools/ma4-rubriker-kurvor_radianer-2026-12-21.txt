@@ -451,9 +451,9 @@ $ R=\sqrt{5^2+12^2}=13
 = \(R=13\).
 b)
 # Dela ekvationerna: \(\tan v=\frac ba\)
-$ \tan v=\frac{12}{5}\quad\Rightarrow\quad v=\arctan\frac{12}{5}\approx1,176
+$ \tan v=\frac{12}{5}\quad\Rightarrow\quad v=\tan^{-1}\left(\frac{12}{5}\right)\approx1,176
 Både \(\cos v\) och \(\sin v\) är positiva, så \(v\) ligger i första kvadranten.
-= \(v=\arctan\frac{12}{5}\approx1,176\).
+= \(v=\tan^{-1}\left(\frac{12}{5}\right)\approx1,176\).
 c)
 # Sinus varierar mellan \(-1\) och 1
 \(13\sin(x+v)\) varierar mellan \(-13\) och 13.
@@ -467,11 +467,11 @@ $ R\cos v=5
 $ R\sin v=12
 # Bestäm \(R\) och \(v\)
 $ R=\sqrt{5^2+12^2}=13
-$ \tan v=\frac{12}{5}\quad\Rightarrow\quad v=\arctan\frac{12}{5}\approx1,176
+$ \tan v=\frac{12}{5}\quad\Rightarrow\quad v=\tan^{-1}\left(\frac{12}{5}\right)\approx1,176
 $ 5\sin x-12\cos x=13\sin(x-v)
 # Störst värde när \(\sin(x-v)=1\)
 $ x-v=\frac\pi2+2n\pi\quad\Leftrightarrow\quad x=v+\frac\pi2+2n\pi\approx2,747+2n\pi
-= Det största värdet är 13. Det antas för \(x=\arctan\frac{12}{5}+\frac\pi2+2n\pi\approx2,747+2n\pi\).
+= Det största värdet är 13. Det antas för \(x=\tan^{-1}\left(\frac{12}{5}\right)+\frac\pi2+2n\pi\approx2,747+2n\pi\).
 ## 1.549
 ? Skriv uttrycket som \(R\sin(x-v)\). Utveckla med additionsformeln och jämför koefficienterna framför \(\sin x\) och \(\cos x\).
 # Skriv som \(R\sin(x-v)\) med additionsformeln
@@ -553,7 +553,7 @@ b)
 # Lös \(3\cos\frac x2+2=0\)
 $ \cos\frac x2=-\frac23
 # Två fall: \(v\) och \(2\pi-v\)
-\(\arccos\left(-\frac23\right)\approx2,3005\). När \(0\le x\le4\pi\) ligger \(\frac x2\) mellan 0 och \(2\pi\).
+\(\cos^{-1}\left(-\frac23\right)\approx2,3005\). När \(0\le x\le4\pi\) ligger \(\frac x2\) mellan 0 och \(2\pi\).
 $ \frac x2\approx2,3005\quad\Leftrightarrow\quad x\approx4,601
 $ \frac x2\approx2\pi-2,3005\approx3,9827\quad\Leftrightarrow\quad x\approx7,965
 = \(x\approx4,601\) och \(x\approx7,965\).

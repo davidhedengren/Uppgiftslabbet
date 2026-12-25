@@ -102,7 +102,7 @@ $ b=2
 ## 2.608
 ? Använd \(\tan^{-1}\) på räknaren. När upprepar sig tangenskurvan?
 # Bestäm en lösning med räknaren
-$ x=\tan^{-1}2\approx63,4^\circ
+$ x=\tan^{-1}(2)\approx63,4^\circ
 # Tangens har perioden \(180^\circ\)
 $ x\approx63,4^\circ+180^\circ=243,4^\circ
 Figuren visar att linjen skär kurvan två gånger i intervallet.
@@ -127,7 +127,7 @@ De ligger vid \(x=-90^\circ\) och \(x=90^\circ\), inte vid \(x=0^\circ\), där \
 $ 5\tan v=12
 $ \tan v=2,4
 # Bestäm vinkeln med räknaren
-$ v=\tan^{-1}2,4\approx67,4^\circ
+$ v=\tan^{-1}(2,4)\approx67,4^\circ
 = \(v\approx67,4^\circ\).
 ## 2.612
 ? Vad säger asymptoten om perioden? Sätt sedan in punkten.

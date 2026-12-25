@@ -1,0 +1,336 @@
+# Omgång 340. Stycket som börjar med "- …" i facit ersätts av raderna under: "+ text" eller "$ formel".
+## ma1 6.49
+- Med värdena i bladet
++ Med värdena i bladet ger den
+$ 45\cdot6=270\ \text{kr}
+## ma1 6.138
+- Med värdena i bladet
++ Med värdena i bladet ger den
+$ 20\,000\cdot0{,}03+1\,000=1\,600\ \text{kr}
+## ma1 6.142
+- Med värdena i bladet
++ Med värdena i bladet ger den
+$ 20\,000-1\,000=19\,000\ \text{kr}
+## ma1 6.450
+- Den visar 1
++ Med värdena i bladet ger den
+$ 1\,240+980+1\,115+1\,302=4\,637\ \text{kr}
+## ma1 2.649
+- Efter fyra dygn blir
+$ 80-4\cdot2=72\ \text{mm}
+## ma1 2.806
+- Mira är 200 m hemifrån
++ Mira är 200 m hemifrån vid \(x=2\) på vägen ut och \(x=9{,}5\) på vägen hem.
+$ 9{,}5-2=7{,}5
+## ma1 2.812
+- Kärlen innehåller 3 liter
++ Varje kärl innehåller 3 liter.
+$ 3+3=6
+## ma1 2.813
+- Max får först
+$ 4+6=10
+$ 2\cdot10=20
+- Före den sista additionen
++ Lo adderade sist, så dra först bort 6. Halvera sedan.
+$ 20-6=14
+$ \frac{14}{2}=7
+## ma1 2.819
+- Grafen passerar höjden 4
++ Grafen passerar höjden 4 vid 1 minut och vid 5 minuter.
+$ 5-1=4
+- Nästa gång går grafen
++ Nästa gång går grafen över 4 liter vid 7 minuter. Den når 4 liter igen vid 11 minuter.
+$ 11-7=4
+- Totalt blir det
+$ 4+4=8
+## matf1 1.486
+- Summan
++ Summan av de två grupperna räknar dem som spelar båda sporterna två gånger. Dra därför bort de fem en gång.
+$ 18+11-5=24
+## matf1 1.487
+- Av torsdagens 15 sångare
++ Av torsdagens 15 sångare var sju där på måndagen.
+$ 15-7=8
+- \(24+8=32\)
+$ 24+8=32
+## matf1 1.488
+- Alla 30 som lånar en bok
++ Alla 30 som lånar en bok ska räknas med. Av de 17 som lånar film är det bara de som inte lånar en bok som tillkommer.
+$ 17-9=8
+$ 30+8=38
+## matf1 1.810
+- Att välja fyra av sex
++ Att välja fyra av sex är samma sak som att lämna två av sex.
+$ \frac{6\cdot5}{2}=15
+## matf1 1.811
+- \(\dbinom{10}{3}=120\)
+$ \binom{10}{3}=120
+- Om båda de särskilda
++ Om båda de särskilda låtarna är med finns åtta val för den tredje.
+$ 120-8=112
+## matf1 1.812
+- Sju bodar ger
+$ \frac{7\cdot6}{2}=21
+- Det finns sex mellanrum
++ Det finns sex mellanrum i raden och ett grannpar vid varje mellanrum. Dra bort dem.
+$ 21-6=15
+## matf1 1.813
+- Om sex prover återstår
++ Sex prover bildar 15 par. Antalet par växer när fler prover läggs till, så sex är det enda möjliga antalet.
+$ \frac{6\cdot5}{2}=15
+- I lådan finns
+$ 6+1=7
+## matf1 1.818
+- Det minsta är −1
++ Det minsta är −1 och det största är 5. Avståndet mellan dem är
+$ 5-(-1)=6
+## matf1 1.819
+- Sju böcker finns på minst
++ Sju böcker finns på minst en lista. Tillsammans har listorna fler rader än så, eftersom de gemensamma böckerna står på båda.
+$ 5+4=9
+$ 9-7=2
+- Av de sju böckerna
++ De andra böckerna står på exakt en lista.
+$ 7-2=5
+## matf1 1.493
+- Det finns 30 multiplar
++ Det finns 30 multiplar av 4 och 20 av 6. De tio multiplarna av 12 ingår i båda grupperna.
+$ 30+20-10=40
+- Av de 120 talen
++ Resten av de 120 talen är omarkerade.
+$ 120-40=80
+## matf1 2.722
+- Kongruent med 0 modulo 13
++ Kongruent med 0 modulo 13 betyder delbart med 13. Nästa multipel efter 79 är
+$ 7\cdot13=91
+- Skillnaden är
+$ 91-79=12
+## matf1 2.723
+- 17 + 7 = 24
+$ 17+7=24
++ Klockan visar alltså 00.00.
+## mato1 3.316
+- Panel B ger
++ Så mycket mer ger panel B under de fyra timmarna.
+$ 4\cdot0{,}3=1{,}2\ \text{kWh}
+- Av B:s försprång
++ På förmiddagen gav panel A mer. Dra bort den skillnaden.
+$ 1{,}2-0{,}8=0{,}4\ \text{kWh}
+## mato1 3.965
+- Under 30 minuter cyklar Kim
++ Kim cyklar i 30 minuter. Under stoppet är farten noll och ingen sträcka tillkommer.
+$ 18\cdot\frac{30}{60}=9\ \text{km}
+- Medelfarten för alla 40
++ Medelfarten för alla 40 minuter blir lägre.
+$ \frac{9}{40/60}=13{,}5\ \text{km/h}
+## mato1 3.1019
+- Nivån blir
+$ 1{,}4+0{,}1=1{,}5\ \text{m}
+## mato1 3.1042
+- \(\displaystyle \int_0^6
+$ \int_0^6 2t\,dt=\left[t^2\right]_0^6=36\ \text{liter}
++ Från början fanns 70 liter.
+$ 70+36=106\ \text{liter}
+- Efter att tanken blivit full
++ Tanken rymmer 100 liter. Resten har runnit över kanten.
+$ 106-100=6\ \text{liter}
+## mato1 3.1083
+- Tangenten ger
+$ 80+5\cdot4=100\ \text{liter}
+## mato1 3.1108
+- \(\dfrac{12}{4}=3\)
+$ \frac{12}{4}=3\ \text{kW}
++ Med samma medeleffekt i 24 timmar skulle förbrukningen bli
+$ 3\cdot24=72\ \text{kWh}
+## mato1 3.1117
+- Om sträckan uppåt är
++ Om sträckan uppåt är \(u\) meter gäller
+$ u-4=6\quad\Rightarrow\quad u=10
+- Lägg ihop båda
+$ 10+4=14\ \text{m}
+## mato1 2.1245
+- Volymens förändringshastighet är inflödet
++ Volymens förändringshastighet är inflödet minus utflödet. Den är som minst när utflödet är störst.
+$ 5-4=1\ \text{liter/min}
+$ 5-2=3\ \text{liter/min}
+- Lägg till startvolymen
+$ 50+10=60\ \text{liter}
+$ 50+30=80\ \text{liter}
++ Båda gränserna är möjliga om utflödet håller sig vid sin gräns hela tiden.
+## mato1 2.1246
+- Vinsten är intäkt minus
++ Så mycket ökar vinsten per extra vara vid 100 varor.
+$ 120-85=35\ \text{kr}
+- Tre extra varor ger
+$ 35\cdot3=105\ \text{kr}
++ Det är ökningen, inte den totala vinsten.
+## mato1 2.1251
+- Derivatan är
+$ K'(x)=0{,}4x+30
+$ K'(50)=0{,}4\cdot50+30=50
++ Kostnaden ökar alltså med cirka 50 kr per vara. Ökningen är tio varor.
+$ 50\cdot10=500\ \text{kr}
+- Skillnaden är
+$ 520-500=20\ \text{kr}
+## mato1 2.1256
+- På 20 minuter
++ 20 minuter är en tredjedels timme.
+$ \frac{90}{3}=30\ \text{km}
+- Uppskattad bränslemängd
+$ 0{,}06\cdot30=1{,}8\ \text{liter}
++ Grafens höjd 12 liter är vad bilen redan har förbrukat, inte hur fort bränslet går åt.
+## mato1 3.913
+- Efter \(x\) höjningar
++ Efter \(x\) höjningar är intäkten
+$ I(x)=(100+10x)(200-10x)
+$ I(x)=20\,000+1000x-100x^2
+- Derivatan \(1000-200x\)
+$ I'(x)=1000-200x=0\quad\Rightarrow\quad x=5
++ Derivatan byter från positiv till negativ vid \(x=5\), så intäkten är störst efter fem höjningar.
+$ 100+5\cdot10=150\ \text{kr}
+## mato1 3.1088
+- En numerisk beräkning ger
++ Räkna ut integralen med ett digitalt verktyg.
+$ \int_0^3\left(6+4e^{-t^2}\right)\,dt\approx21{,}545\ \text{liter}
+- Skillnaden är
+$ 30-21{,}545\approx8{,}5\ \text{liter}
++ Uppskattningen blev för stor, eftersom startflödet är det högsta flödet under de tre minuterna.
+## mato1 1.953
+- Minsta \(g\)-värdet är
++ Först det minsta och sedan det största \(g\)-värdet:
+$ 3-2\cdot5=-7
+$ 3-2\cdot(-2)=7
+## mato1 1.1107
+- Det ska vara
+$ k-2=1\quad\Rightarrow\quad k=3
++ Då blir det största värdet \(3-(-2)=5\), som önskat.
+## mato1 1.1111
+- Startvärdet är
+$ f(2)=2
+$ f(2+h)=12-3(2+h)-(2+h)^2=2-7h-h^2
+$ f(2+h)-f(2)=-7h-h^2
+- Steget är två enheter
++ Steget är två enheter åt höger från startpunkten.
+$ 2+2=4
+## mato1 1.1122
+- De gemensamma termerna
++ De gemensamma termerna tar ut varandra.
+$ 6ah-(-6ah)-2h-2h=12ah-4h
+## mato1 2.1291
+- Volymen behöver öka
++ Så mycket behöver volymen öka:
+$ 350-320=30\ \text{ml}
++ Dela med tangentens lutning.
+$ \frac{30}{6}=5\ \text{minuter}
+- Lägg de fem minuterna
++ 15 minuter har redan gått.
+$ 15+5=20\ \text{minuter}
+## mato1 3.1277
+- Båda antalen ger
++ Båda antalen ligger 5 från 25.
+$ 1\,900-4\cdot5^2=1\,800\ \text{kr}
++ Med den hyran blir resultatet noll.
+## mato1 3.1279
+- \(V'(x)=72-4x\)
+$ V'(x)=72-4x=0\quad\Rightarrow\quad x=18
++ Derivatan är positiv fram till 18 och negativ därefter. Den första gränsen ger därför högst vinst vid 14 lådor, den andra vid 18.
+- \(V(14)=316\)
++ Vinsterna är \(V(14)=316\) kr och \(V(18)=348\) kr.
+$ 348-316=32\ \text{kr}
+## mato1 3.1598
+- Det krävs att
+$ 68-2(t-3)^2\gt36
+$ (t-3)^2\lt16
+$ -1\lt t\lt7
++ Under mätningen gäller detta från start fram till \(t=7\).
+- Båda villkoren är uppfyllda
++ Båda villkoren är uppfyllda från timme 3 till timme 7.
+$ 7-3=4
+## mato1 1.1624
+- Kvar blir sträckorna
++ Kvar blir sträckorna från 1 till 2,5 och från 5,5 till 11.
+$ (2{,}5-1)+(11-5{,}5)=7\ \text{km}
+## mato1 3.1243
+- Förändringen i \(f\)
++ Förändringen i \(f\) är integralen av \(f'\), alltså arean mellan grafen och axeln.
+$ \frac{2\cdot3}{2}=3
+- Den negativa triangeln
+$ \frac{2\cdot1}{2}=1
++ Arean ligger under axeln och bidrar med −1.
+$ 3-1=2
+## mato2 1.440
+- Från positiva
++ Från positiva \(x\)-axeln är det tre kvarts varv moturs dit.
+$ 3\cdot90^\circ=270^\circ
+## mato2 4.633
+- Punkterna ligger på samma
++ Punkterna ligger på samma lodräta linje.
+$ 3-(-3)=6
+## fy1 2.380
+- A ska släppas av
+$ 18-4{,}0=14\ \mathrm{km}
++ Då går båda grupperna 4 km och åker 14 km.
+## fy1 4.1005
+- De högerriktade
++ Den vänsterriktade kraften är lika stor som de två högerriktade tillsammans.
+$ 18+7=25\ \mathrm{N}
+## fy1 6.566
+- Med lodräta sidor
++ Sidorna är lodräta, så volymökningen är arean gånger det extra djupet.
+$ 3{,}0\cdot0{,}040=0{,}120\ \mathrm{m^3}
+- Ökningen i lyftkraft
++ Den ökade lyftkraften bär lasten. Lastens massa är därför lika stor som massan av det extra undanträngda vattnet.
+$ 1\,000\cdot0{,}120=120\ \mathrm{kg}
+## fy1 8.812
+- Utgå från potentialen
++ Utgå från potentialen i Q.
+$ 8{,}0-3{,}0=5{,}0\ \mathrm{V}
+## fy1 8.815
+- B ligger
++ Så mycket högre än A ligger B:
+$ 4-(-6)=10\ \mathrm{V}
+## fy1 8.817
+- På 3,0 cm
++ Potentialen sjunker med 6,0 V per centimeter.
+$ 3{,}0\cdot6{,}0=18\ \mathrm{V}
+$ 20-18=2\ \mathrm{V}
+## fy1 9.587
+- Med testföremålet
++ Med testföremålet och utan det, alltså bara bakgrunden:
+$ \frac{960}{40}=24\ \text{pulser/s}
+$ \frac{90}{30}=3\ \text{pulser/s}
++ Föremålets bidrag är skillnaden.
+$ 24-3=21\ \text{pulser/s}
+- Under 120 s väntas
+$ 21\cdot120=2\,520
+## fy1 9.588
+- Bakom A saknas
++ Jämför antalet fotoner som saknas med referensens 1 200. Först A och sedan B:
+$ \frac{1\,200-900}{1\,200}=0{,}25
+$ \frac{1\,200-600}{1\,200}=0{,}50
+- Skillnaden är
++ Skillnaden mellan 50 % och 25 % är 25 procentenheter.
+## fy1 3.954
+- A hinner
++ A har konstant hastighet.
+$ s_A=4{,}0\cdot4{,}0=16\ \mathrm{m}
++ B:s hastighet ökar jämnt från 0 till 4,0 m/s, så medelhastigheten är 2,0 m/s.
+$ s_B=2{,}0\cdot4{,}0=8{,}0\ \mathrm{m}
+$ s_A-s_B=16-8{,}0=8{,}0\ \mathrm{m}
+- På 10 s hinner A 40 m
++ På 10 s hinner cyklisterna
+$ s_A=4{,}0\cdot10=40\ \mathrm{m}
+$ s_B=\frac{6\cdot6}{2}+4\cdot6=42\ \mathrm{m}
++ B ligger då bara 2 m före. Det största avståndet är alltså 8,0 m.
+## fy1 5.886
+- Under de första och sista
++ Under de första och sista två metrarna är medelkraften 20 N. Däremellan är den 30 N.
+$ 20\cdot2+30\cdot2+20\cdot2=140\ \mathrm{J}
+- Friktionens arbete är
++ Friktionen är riktad mot rörelsen, så dess arbete är negativt.
+$ -10\cdot6=-60\ \mathrm{J}
+$ \Delta E_k=140-60=80\ \mathrm{J}
++ Från början är rörelseenergin
+$ \frac{2{,}0\cdot1{,}0^2}{2}=1{,}0\ \mathrm{J}
+- Slutenergin är 81 J
++ Till sist är rörelseenergin 80 + 1,0 = 81 J. Lös ut \(v\) ur \(E_k=\dfrac{mv^2}{2}\).

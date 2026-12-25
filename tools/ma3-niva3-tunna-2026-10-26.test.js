@@ -145,7 +145,7 @@ test('trig_tillampningar: svaren räknas om',()=>{
   const D=DEG(Math.acos((35**2+25**2-50**2)/(2*35*25)));inom(get('4.597'),0,600+0.5*35*25*SIN(D));
   inom(get('4.598'),0,5*SIN(30)/SIN(40));
   inom(get('4.599'),0,2000*SIN(50)/SIN(95)*SIN(35));
-  assert.equal(get('4.600').alternativ.find(a=>a.ratt).txt,'Sinussatsen med vinkeln C');
+  assert.equal(get('4.600').alternativ.find(a=>a.ratt).txt,'Sinussatsen med vinkeln \\(C\\)');
 });
 test('kap 1 omgång 3: svaren räknas om',()=>{
   for(const x of [-2,0.5,3])nara((x+3)**2-(x-3)**2,12*x,'1.985');assert.equal(get('1.985').rättSvar,'12x');

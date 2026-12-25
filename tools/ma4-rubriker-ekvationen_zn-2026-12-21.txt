@@ -492,7 +492,7 @@ Alla lösningar ligger på samma cirkel, och vinkeln mellan två grannar är all
 # Skriv högerledet i polär form
 $ |3-4i|=\sqrt{3^2+(-4)^2}=5
 Punkten ligger i fjärde kvadranten.
-$ v=-\arctan\frac43\approx-0,9273
+$ v=-\tan^{-1}\left(\frac43\right)\approx-0,9273
 # Bestäm rötternas absolutbelopp och argument
 $ r=\sqrt[7]{5}\approx1,2585
 $ v\approx\frac{-0,9273+2\pi k}{7}

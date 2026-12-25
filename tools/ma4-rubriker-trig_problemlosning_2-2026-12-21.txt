@@ -6,7 +6,7 @@ $ x=8\tan v
 b)
 # Sätt in \(x=12\) i sambandet \(x=8\tan v\)
 $ 12=8\tan v
-$ v=\arctan1,5\approx0,9828
+$ v=\tan^{-1}(1,5)\approx0,9828
 # Vinkeln ökar med \(\frac{\pi}{12}\) rad/s: \(v=\frac{\pi}{12}t\)
 $ t=\frac{12v}{\pi}\approx\frac{12\cdot0,9828}{\pi}\approx3,75
 ## 1.55
@@ -89,13 +89,13 @@ $ x=12\tan v
 b)
 # Sätt in \(x=20\) och lös ut vinkeln
 $ \tan v=\frac{20}{12}=\frac53
-$ v=\arctan\frac53\approx59,0^\circ
+$ v=\tan^{-1}\left(\frac53\right)\approx59,0^\circ
 ## 1.336
 a)
 # Sätt \(d(t)=3,4\) och lös ut sinus
 $ 2,8+1,1\sin\left(\frac{\pi}{6}(t-1,5)\right)=3,4
 $ \sin\left(\frac{\pi}{6}(t-1,5)\right)=\frac{6}{11}
-# Lös ekvationen: \(v_1=\arcsin\frac{6}{11}\) och \(v_2=\pi-v_1\)
+# Lös ekvationen: \(v_1=\sin^{-1}\left(\frac{6}{11}\right)\) och \(v_2=\pi-v_1\)
 $ v_1\approx0,5769,\qquad v_2\approx2,5647
 $ t_1=1,5+\frac{6v_1}{\pi}\approx2,602
 $ t_2=1,5+\frac{6v_2}{\pi}\approx6,398
@@ -142,7 +142,7 @@ $ 2\le t\le4\quad\text{och}\quad12\le t\le14
 $ 1,8+0,65\sin(0,9t-0,4)\ge2,20
 $ \sin(0,9t-0,4)\ge\frac{0,40}{0,65}=\frac{8}{13}
 # Bestäm vinklarna i ett varv
-$ v_1=\arcsin\frac{8}{13}\approx0,663
+$ v_1=\sin^{-1}\left(\frac{8}{13}\right)\approx0,663
 $ v_2=\pi-v_1\approx2,479
 Olikheten gäller mellan \(v_1\) och \(v_2\).
 # Jämför med ett helt varv, \(2\pi\)
@@ -163,7 +163,7 @@ b)
 $ 19+16\sin\frac{\pi t}{20}=30
 $ \sin\frac{\pi t}{20}=\frac{11}{16}
 # Första lösningen
-$ \frac{\pi t}{20}=\arcsin\frac{11}{16}\approx0,7581
+$ \frac{\pi t}{20}=\sin^{-1}\left(\frac{11}{16}\right)\approx0,7581
 $ t\approx\frac{20\cdot0,7581}{\pi}\approx4,83
 = Efter cirka 4,83 s.
 ## 1.486
@@ -182,7 +182,7 @@ $ x=20\tan35^\circ\approx14,0
 c)
 # Sätt in \(x=30\) och lös ut vinkeln
 $ \tan v=\frac{30}{20}=1,5
-$ v=\arctan1,5\approx56,3^\circ
+$ v=\tan^{-1}(1,5)\approx56,3^\circ
 ## 1.487
 a)
 # Skillnaden är dubbla amplituden
@@ -202,7 +202,7 @@ $ 1,5\cos u=\frac{\sqrt3}{2}\cos u+\frac12\sin u
 # Samla \(\cos u\) och dela med \(\cos u\)
 $ (3-\sqrt3)\cos u=\sin u
 $ \tan u=3-\sqrt3
-$ u=\arctan(3-\sqrt3)\approx0,903
+$ u=\tan^{-1}(3-\sqrt3)\approx0,903
 # Lös ut \(t\) ur \(u=\frac{\pi t}{6}\)
 $ t=\frac{6u}{\pi}\approx1,72
 = Modellerna ger samma nivå första gången efter cirka 1,72 h.
@@ -223,7 +223,7 @@ $ 12,4+5,2\sin\left(\frac{2\pi}{365}(t-80)\right)=16
 $ \sin\left(\frac{2\pi}{365}(t-80)\right)=\frac{3,6}{5,2}\approx0,6923
 [G 1.337]
 a)
-# Första lösningen: \(v_1=\arcsin0,6923\)
+# Första lösningen: \(v_1=\sin^{-1}(0,6923)\)
 $ v_1\approx0,7647
 $ t_1=80+\frac{365v_1}{2\pi}\approx124,4
 = Från dag 124.
@@ -343,7 +343,7 @@ $ t=7
 # Sätt \(h(t)=20\) och lös ut cosinus
 $ 14+11\cos\left(\frac{\pi}{18}(t-5)\right)=20
 $ \cos\left(\frac{\pi}{18}(t-5)\right)=\frac{6}{11}
-# Första lösningen: \(v_1=\arccos\frac{6}{11}\)
+# Första lösningen: \(v_1=\cos^{-1}\left(\frac{6}{11}\right)\)
 $ v_1\approx0,9939
 $ t_1=5+\frac{18v_1}{\pi}\approx10,69
 # Andra lösningen: \(v_2=2\pi-v_1\)
@@ -627,7 +627,7 @@ $ 4+1,5=5,5
 # Sätt \(T(t)=22\) och lös ut sinus
 $ 18+7\sin\left(\frac{\pi t}{12}\right)=22
 $ \sin\left(\frac{\pi t}{12}\right)=\frac47
-# Lös ekvationen: \(v_1=\arcsin\frac47\) och \(v_2=\pi-v_1\)
+# Lös ekvationen: \(v_1=\sin^{-1}\left(\frac47\right)\) och \(v_2=\pi-v_1\)
 $ v_1\approx0,6082,\qquad v_2\approx2,5333
 $ t_1=\frac{12v_1}{\pi}\approx2,32
 $ t_2=\frac{12v_2}{\pi}\approx9,68
