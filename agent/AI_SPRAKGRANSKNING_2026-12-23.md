@@ -165,6 +165,22 @@ i kapitlet håller sig under 240 tecken (`ai-speltrad-kortare-2026-12-01`).
 - 0.06 hade två ”Motivera”; b) är nu ”Kan man följa en algoritm utan dator, och i så fall hur?”.
 - Test: `tools/ai-scen-2026-12-23.test.js` kräver en figur per beslutsträd och inga hänvisningar till numrerade frågor.
 
+## Omgång 13: facit i kapitel 0, rubriken för beskurna löv (klar, 2026-12-25)
+
+- 17 uppgifter i kapitel 0 utan deluppgifter (0.04, 0.33–0.44, 0.55, 0.56, 0.65, 0.66) hade ändå ett ensamt ”a)” i
+  huvudfacit. Ramen är borttagen.
+- 0.04: svarsraden citerade Kunskapsgymmets långa alternativtexter (”Instruktionen för att ställa upp …”) i stället för
+  orden i pappersfrågan. Nu: ”Uppställd multiplikation, BFS i en labyrint och receptet.”
+- 0.33, 0.34, 0.55 och 0.56 har bokstaven i rubriken (”1. Stokastisk: C”), som 0.35–0.37, och 0.55/0.56 har hela
+  meningar (”Vägkostnaden är antalet drag.”) i stället för fragment. Samma steglista i huvudfacit och delkort.
+  `tools/sprak/ai_kap0_facit_2026-12-25.py`.
+- Alfa–beta: rubriken ”Löv som aldrig utvärderas: 2 st” (132 steg) heter ”Två löv utvärderas aldrig”, ”Ett löv …”
+  i singular. Antalet i rubriken är kontrollerat mot löven i steget. `tools/sprak/ai_lov_rubrik_2026-12-25.py`, och
+  `bygg-ai-speltrad-nivaer-2026-11-23.py` skriver samma rubrik.
+- Kontrollerat utan ändring: delkortens frågor (samma frågetyp återkommer i olika uppgifter, som i en lärobok) och
+  huvudfacit vars svarsrad är samma mening som det rätta alternativet (öppna frågor, svaret är rimligt på papper).
+- Test: `tools/ai-sprak-omgang13-2026-12-25.test.js`.
+
 ## Lägestabell
 
 | Område | Läst | Åtgärdat | Kvar |

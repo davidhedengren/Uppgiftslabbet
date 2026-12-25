@@ -570,7 +570,7 @@ def besk_uppgift(id_, ktx, qv, v, rm, tn):
             rader = [f'Grenen till {k["name"]} undersöks inte alls.']
         steg.append(step(f'Grenen till {k["name"]}', *rader))
     steg.append(step('Roten', T.node_line('R', notes['R']), ktx['tolk'](val_)))
-    steg.append(step(f'Löv som aldrig utvärderas: {len(pr)} st', ', '.join(pr) + '.',
+    steg.append(step(['Ett', 'Två', 'Tre', 'Fyra', 'Fem', 'Sex', 'Sju', 'Åtta', 'Nio'][len(pr) - 1] + ' löv utvärderas aldrig', ', '.join(pr) + '.',
                      figur(r, rm, 'Spelträdet med värden och beskurna grenar.', varden=ab_varden(notes), beskurna=beskurna)))
     s = facit(steg, ', '.join(pr) + '.')
     ledtrad = led_beskarning(r, ktx, tn)
