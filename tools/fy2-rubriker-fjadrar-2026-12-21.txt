@@ -257,7 +257,7 @@ $ V=\frac{0,2419}{7 870}\approx3,07\cdot10^{-5}~m^3
 # Klotets volym: \(V=\dfrac{4\pi r^3}{3}\), lös ut \(r\)
 $ r=\sqrt[3]{\frac{3V}{4\pi}}
 $ r=\sqrt[3]{\frac{3\cdot3,07\cdot10^{-5}}{4\pi}}\approx0,0194~m
-= Klotets radie är 0,0194 m, alltså 1,94 cm.
+= Klotets radie är 1,94 cm.
 ## 2.446
 ? Hur hör belastning och hoptryckning ihop? Hur stor är bagagets massa jämfört med familjens?
 ?a Vilken kraft trycker ihop fjädringen? Vilken enhet ska hoptryckningen ha?
@@ -280,7 +280,7 @@ $ k=\frac{3,15\cdot9,82}{0,0140}\approx2 210~N/m
 # Energin i en fjäder: \(E=\dfrac{kx^2}{2}\), lös ut \(x\)
 $ x=\sqrt{\frac{2E}{k}}
 $ x=\sqrt{\frac{2\cdot10,0}{2 210}}\approx0,0951~m
-= Fjädern är förlängd 0,0951 m, alltså 9,51 cm.
+= Fjädern är förlängd 9,51 cm.
 ## 2.448
 ? Vad behöver du veta om fjädern för att bestämma energin? Spelar det roll om den dras ut eller trycks ihop?
 ?a Vilken fjäderkonstant har fjädern?
@@ -467,7 +467,7 @@ $ v=\sqrt{\frac{50,0\cdot0,150^2}{0,0020}}\approx24~m/s
 Fjäderkraften är då lika stor som den största friktionskraften.
 $ x=\frac{\mu mg}{k}
 $ x=\frac{0,74\cdot0,80\cdot9,82}{59}\approx0,099~m
-= Klossen kan dras ut högst 0,099 m, alltså 9,9 cm.
+= Klossen kan dras ut högst 9,9 cm.
 ## 2.460
 ? Vilken acceleration har lådan? Vilken kraft ger den accelerationen?
 # Accelerationen: \(s=\dfrac{at^2}{2}\), lös ut \(a\)

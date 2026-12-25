@@ -1,6 +1,6 @@
 'use strict';
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
-const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../uppgifter.js'),'utf8'),c);
+const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../uppgifter.js'),'utf8'),c);require('./grundenheter.js')(c.window.BANK,'fy1');
 const q=id=>c.window.BANK.find(x=>x.id===id),g=9.82,sin=d=>Math.sin(d*Math.PI/180),cos=d=>Math.cos(d*Math.PI/180),asin=v=>Math.asin(v)*180/Math.PI,atan=v=>Math.atan(v)*180/Math.PI;
 const degrees=v=>v*180/Math.PI;
 // Givna värden har lästs från frågorna; uttrycken läser aldrig rättSvar eller facit.
@@ -123,7 +123,7 @@ test('Alla 171 numeriska slutsvar i lösningsförslagen stämmer med beräkninga
  for(const[id,expected]of cases){const t=q(id),vs=Array.isArray(expected)?expected:[expected];
   vs.forEach((v,i)=>{const part=t.spelDelar?t.spelDelar[i]:t,cardId=t.spelDelar?id+String.fromCharCode(97+i):id;
    const math=[...part.s.matchAll(/\\\[([\s\S]*?)\\\]|\\\(([\s\S]*?)\\\)/g)].map(x=>x[1]||x[2]).join(' ').replace(/(\d)\\,(?=\d{3}(?!\d))/g,'$1');const hits=[...math.matchAll(/(?:\\approx|=)\s*([-+]?\d+(?:\{,\}\d+)?)(?:\\cdot10\^\{?([-+]?\d+)\}?)?/g)];
-   const last=hits.at(-1),shown=last?Number(last[1].replace('{,}','.'))*10**Number(last[2]||0):NaN;
+   const last=hits.at(-1),shown=last?Number(last[1].replace('{,}','.'))*10**Number(last[2]||0)*(t.grundfaktor?.[i]??1):NaN;
    const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;
    assert.ok(Number.isFinite(shown),`Ingen kontrollerbar slutsiffra i ${cardId}`);
    assert.ok(Math.abs(shown-v)<=tol+Number.EPSILON*32*Math.max(Math.abs(v),Math.abs(shown)),`${cardId}: facit visar ${shown}, fysisk beräkning ${v} ± ${tol}`);checked++;

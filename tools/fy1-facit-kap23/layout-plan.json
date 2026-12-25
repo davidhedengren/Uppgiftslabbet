@@ -300,8 +300,8 @@
   },
   {
     "id": "3.216",
-    "old": "a_m=\\frac{30-(-30)}{0{,}0047}=\\frac{60}{0{,}0047}\\approx+12\\,765{,}96\\ \\mathrm{m/s^2}",
-    "new": "\\begin{aligned}a_m&=\\frac{30-(-30)}{0{,}0047}\\\\&=\\frac{60}{0{,}0047}\\\\&\\approx+12\\,765{,}96\\ \\mathrm{m/s^2}\\end{aligned}"
+    "old": "a_m=\\frac{30-(-30)}{0{,}0047}=\\frac{60}{0{,}0047}\\approx1{,}3\\cdot10^4\\ \\mathrm{m/s^2}",
+    "new": "\\begin{aligned}a_m&=\\frac{30-(-30)}{0{,}0047}\\\\&=\\frac{60}{0{,}0047}\\\\&\\approx1{,}3\\cdot10^4\\ \\mathrm{m/s^2}\\end{aligned}"
   },
   {
     "id": "3.222",

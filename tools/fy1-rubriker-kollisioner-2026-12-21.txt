@@ -1078,12 +1078,12 @@ Hammaren och spiken har tillsammans massan 0,40 + 0,050 = 0,45 kg och stannar.
 $ 120\cdot\Delta t=0,45\cdot4,0
 # Lös ut \(\Delta t\)
 $ \Delta t=\frac{1,8}{120}=0,015~s
-= 0,015 s, alltså 15 ms.
+= 15 ms.
 c)
 # Sträcka med medelhastighet: \(s=\tfrac{v_0+v}{2}\cdot t\)
 Farten minskar från 4,0 m/s till 0 på 15 ms = 0,015 s.
 $ s=\frac{4,0+0}{2}\cdot0,015=0,030~m
-= 0,030 m, alltså 3,0 cm.
+= 3,0 cm.
 
 ## 5.434
 ? Räkna på en krock i taget.

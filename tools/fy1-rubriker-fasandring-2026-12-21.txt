@@ -222,7 +222,7 @@ Isen smälter, och smältvattnet värms från 0 °C till 5 °C.
 $ E=334m+4,18\cdot m\cdot5=354,9m
 # Värmebalans: \(E_\text{avgiven}=E_\text{upptagen}\), lös ut \(m\)
 $ m=\frac{20,9}{354,9}\approx0,0589~kg
-= 0,059 kg, alltså 59 g.
+= 59 g.
 
 ## 7.99
 ? Isen går igenom tre steg innan vattnet är 30 °C. Vilka?
@@ -789,12 +789,12 @@ Massan är densamma. Smältningen tar upp lika mycket energi som frysningen avge
 a)
 # Smältning: \(E=l_s m\)
 $ E=397\cdot1,2\approx476~kJ
-= 476 kJ, alltså 476 000 J.
+= 476 kJ.
 b)
 # Kondensation avger energi: \(E=l_å m\)
 Massan är 25 g = 0,025 kg.
 $ E=840\cdot0,025=21~kJ
-= 21 kJ, alltså 21 000 J.
+= 21 kJ.
 
 ## 7.191
 ? Varje del har två steg: en temperaturändring och en fasändring.
@@ -809,7 +809,7 @@ $ E_1=0,45\cdot0,055\cdot1513\approx37,4~kJ
 $ E_2=276\cdot0,055\approx15,2~kJ
 # Lägg ihop
 $ E=37,4+15,2=52,6~kJ
-= 52,6 kJ, alltså 52 600 J.
+= 52,6 kJ.
 b)
 # Värm isen: \(E=cm\Delta T\)
 Massan är 0,018 kg.
@@ -818,7 +818,7 @@ $ E_1=2,2\cdot0,018\cdot18\approx0,71~kJ
 $ E_2=334\cdot0,018\approx6,01~kJ
 # Lägg ihop
 $ E=0,71+6,01=6,72~kJ
-= 6,72 kJ, alltså 6 720 J.
+= 6,72 kJ.
 c)
 # Energi för ett kilogram: \(c\Delta T+l_å\)
 Temperaturen ökar med 100 − 21 = 79 K.
@@ -826,7 +826,7 @@ $ 4,18\cdot79+2260\approx2590~kJ/kg
 # Vattnets massa: energin delad med energin per kilogram
 Energin är 0,10 MJ = 100 kJ.
 $ m=\frac{100}{2590}\approx0,0386~kg
-= 0,0386 kg, alltså 38,6 g.
+= 38,6 g.
 
 ## 7.192
 ? Isen går igenom fem steg innan ångan är 110 °C. Vilka?
@@ -843,7 +843,7 @@ $ E_4=2260\cdot0,0400=90,4~kJ
 $ E_5=2,08\cdot0,0400\cdot10\approx0,83~kJ
 # Lägg ihop
 $ E=0,88+13,36+16,72+90,4+0,83\approx122~kJ
-= 122 kJ, alltså 122 000 J.
+= 122 kJ.
 
 ## 7.193
 ? Hur mycket energi kräver ett kilogram syre?
@@ -931,7 +931,7 @@ Effekten är 4180 · 0,250 · 80/105 ≈ 796 W.
 $ E=796\cdot15=11 940~J
 # Förångning: \(E=l_å m\), lös ut \(m\)
 $ m=\frac{11 940}{2 260 000}\approx0,0053~kg
-= 0,0053 kg, alltså 5,3 g.
+= 5,3 g.
 
 ## 7.199
 ? Isen ska först smälta. Vad händer sedan med smältvattnet?
@@ -941,7 +941,7 @@ $ E_1=334\cdot5,0=1670~kJ
 $ E_2=4,18\cdot5,0\cdot30=627~kJ
 # Lägg ihop
 $ E=1670+627=2297~kJ
-= 2,30 MJ, alltså 2 300 000 J.
+= 2,30 MJ.
 
 ## 7.200
 ? Hur mycket energi förs bort innan vattnet börjar frysa?
@@ -961,7 +961,7 @@ $ E_k=\frac{64\cdot7,5^2}{2}=1800~J
 $ E=\frac{1800}{2}=900~J
 # Smältning: \(E=l_s m\), lös ut \(m\)
 $ m=\frac{900}{334 000}\approx0,00269~kg
-= 0,00269 kg, alltså 2,69 g.
+= 2,69 g.
 
 ## 7.202
 ? Hur stor massa har isen, och hur stor effekt tar den upp?
@@ -1006,7 +1006,7 @@ Massan är 0,055 kg.
 $ E_k=\frac{0,055\cdot250^2}{2}\approx1719~J
 # Smältning: \(E=l_s m\), lös ut \(m\)
 $ m=\frac{1719}{334 000}\approx0,00515~kg
-= 0,00515 kg, alltså 5,15 g.
+= 5,15 g.
 
 ## 7.206
 ? Vad ska rörelseenergin räcka till? Räkna på ett kilogram bly.
@@ -1026,7 +1026,7 @@ $ v=\sqrt{2\cdot62 910}\approx355~m/s
 # Lös ut \(h\)
 Massan förkortas bort. Smältvärmet är 334 000 J/kg.
 $ h=\frac{l_s}{g}=\frac{334 000}{9,82}\approx34 000~m
-= 34 000 m, alltså 34 km.
+= 34 km.
 
 ## 7.208
 ? Effekten är densamma hela tiden. Vilken del kräver mest energi per kilogram?
@@ -1037,7 +1037,7 @@ $ 4,18\cdot100=418~kJ/kg
 # Samma effekt: tiden är proportionell mot energin
 Uppvärmningen tog 120 s.
 $ t=120\cdot\frac{2260}{418}\approx649~s
-= 649 s, alltså cirka 11 minuter.
+= 10,8 minuter.
 
 ## 7.209
 ? Vattnet avger energi i två steg. Vilka?
@@ -1123,7 +1123,7 @@ $ F=0,55\cdot3,0\cdot9,82\approx16,2~N
 $ W=16,2\cdot15=243~J
 # Smältning: \(E=l_s m\), lös ut \(m\)
 $ m=\frac{243}{334 000}\approx0,000728~kg
-= 0,000728 kg, alltså 0,728 g.
+= 0,728 g.
 
 ## 7.215
 ? Räkna på en kvadratmeter is. Hur mycket energi tar den upp?
@@ -1135,7 +1135,7 @@ $ m=\frac{6 480 000}{334 000}\approx19,4~kg
 # Densitet: \(m=\rho Ah\), lös ut \(h\)
 Arean är 1 m².
 $ h=\frac{19,4}{917\cdot1}\approx0,021~m
-= 0,021 m, alltså 2,1 cm.
+= 2,1 cm.
 
 ## 7.216
 ? Hur mycket energi avger kulorna när de svalnar?
@@ -1144,7 +1144,7 @@ Massan är 0,400 kg.
 $ E=0,90\cdot0,400\cdot30=10,8~kJ
 # Smältning: \(E=l_s m\), lös ut \(m\)
 $ m=\frac{10,8}{334}\approx0,032~kg
-= 0,032 kg, alltså 32 g.
+= 32 g.
 
 ## 7.217
 ? Hur mycket lägesenergi har bollen förlorat efter studsen?
@@ -1185,7 +1185,7 @@ $ E=4,18\cdot0,200\cdot20=16,72~kJ
 All is kräver 334 · 0,100 = 33,4 kJ, så bara en del smälter.
 # Smältning: \(E=l_s m\), lös ut \(m\)
 $ m=\frac{16,72}{334}\approx0,050~kg
-= 0,050 kg, alltså 50 g.
+= 50 g.
 
 ## 7.219
 ? Staven tar upp energi från vattnet. Vad händer då med vatten som redan är 0 °C?
@@ -1194,7 +1194,7 @@ Staven värms 130 K till 0 °C och har massan 0,250 kg.
 $ E=0,385\cdot0,250\cdot130\approx12,5~kJ
 # Vatten avger energin när det fryser: \(E=l_s m\), lös ut \(m\)
 $ m=\frac{12,5}{334}\approx0,037~kg
-= 0,037 kg, alltså 37 g.
+= 37 g.
 
 ## 7.220
 ? Räcker vattnets energi till att smälta all is?
@@ -1276,4 +1276,4 @@ $ E_2=0,235\cdot0,056\cdot862\approx11,34~kJ
 $ 4,18\cdot90+2260\approx2636~kJ/kg
 # Vattnets massa: energin delad med energin per kilogram
 $ m=\frac{5,88+11,34}{2636}\approx0,0065~kg
-= 0,0065 kg, alltså 6,5 g.
+= 6,5 g.

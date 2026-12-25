@@ -564,7 +564,7 @@ $ I=\frac{100}{230}\approx0,43~A
 b)
 # Effekt i en resistans: \(P=\dfrac{U^2}{R}\), lös ut \(R\)
 $ R=\frac{U^2}{P}=\frac{230^2}{40}\approx1320~Ω
-= 1 320 Ω, alltså 1,32 kΩ.
+= 1,32 kΩ.
 
 ## 8.676
 # Kortslutning: \(I=\dfrac{U}{R}\) med \(R\approx0\)

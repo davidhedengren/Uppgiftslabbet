@@ -526,7 +526,7 @@ $ v=150\cdot0,6667\approx100~m/s
 $ F_s=5,00\cdot9,82=49,1~N
 # Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\), lös ut \(\mu\)
 $ \mu=\frac{F_s}{v^2}=\frac{49,1}{100^2}=0,00491~kg/m
-= Trådens massa per längdenhet är 0,00491 kg/m, alltså 4,91 g/m.
+= Trådens massa per längdenhet är 4,91 g/m.
 ## 2.413
 ? Vilken hastighet ger varje vikt? Hur många fler bukar får den stående vågen med den lättare vikten?
 ?a Vilken hastighet ger varje vikt? Hur många fler bukar får den stående vågen med den lättare vikten?
@@ -579,7 +579,7 @@ $ v=260\cdot3,2=832~m/s
 $ \mu=\frac{F_s}{v^2}=\frac{1 200}{832^2}\approx0,001734~kg/m
 # Trådens massa: \(m=\mu L\)
 $ m=0,001734\cdot1,6\approx0,0028~kg
-= Tråden väger 0,0028 kg, alltså 2,8 g.
+= Tråden väger 2,8 g.
 ## 2.416
 ? Hur beror frekvensen på spännkraften när våglängden är densamma?
 ?a Vilken förändringsfaktor har frekvensen? Hur beror spännkraften på frekvensen?
@@ -663,7 +663,7 @@ $ \lambda=2\cdot0,65=1,30~m
 $ v=329,63\cdot1,30\approx428,5~m/s
 # Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\), lös ut \(\mu\)
 $ \mu=\frac{F_s}{v^2}=\frac{82}{428,5^2}\approx0,00045~kg/m
-= Strängens massa per längdenhet är 0,00045 kg/m, alltså 0,45 g/m.
+= Strängens massa per längdenhet är 0,45 g/m.
 ## 2.422
 ? Vilken hastighet ger grundtonen? Hur får du massan ur massan per meter?
 # Grundtonen har en buk: \(L=\dfrac{\lambda}{2}\)

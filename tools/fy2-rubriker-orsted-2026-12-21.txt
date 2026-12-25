@@ -211,7 +211,7 @@ $ I=\frac{2\pi\cdot0,12\cdot50\cdot10^{-6}}{4\pi\cdot10^{-7}}=30~A
 ? På vilket avstånd är fältet precis 1,7 mT?
 # Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\), lös ut \(r\)
 $ r=\frac{4\pi\cdot10^{-7}\cdot20,0}{2\pi\cdot1,7\cdot10^{-3}}\approx2,4\cdot10^{-3}~m
-= Personen kan komma så nära som 0,0024 m.
+= Personen kan komma så nära som 2,4 mm.
 ## 3.369
 ? Hur beror flödestätheten på strömmen och avståndet?
 # Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\), lös ut \(I\)
@@ -255,7 +255,7 @@ $ F=\frac{4\pi\cdot10^{-7}\cdot25\cdot25\cdot25}{2\pi\cdot0,040}\approx0,078~N
 Den magnetiska kraften på varje meter måste vara 0,080 N uppåt. Ledarna stöter alltså bort varandra, så strömmarna går åt motsatta håll.
 # Kraften per meter mellan parallella ledare: \(\dfrac{F}{l}=\dfrac{\mu_0I_1I_2}{2\pi r}\), lös ut \(r\)
 $ r=\frac{4\pi\cdot10^{-7}\cdot30,0\cdot60,0}{2\pi\cdot0,080}=4,5\cdot10^{-3}~m
-= Ledaren svävar på avståndet 0,0045 m.
+= Ledaren svävar på avståndet 4,5 mm.
 ## 3.375
 ? Vilken ström skapar fältet, och vilken ström går genom ledaren som påverkas?
 ?a Vilken ström skapar fältet? Hur långt är det till ledare 2?

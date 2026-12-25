@@ -659,7 +659,7 @@ $ V=\frac{F_L}{\rho g}=\frac{23,57}{998\cdot9,82}\approx0,00240~m^3
 # Arkimedes princip: \(F_L=\rho Vg\)
 Volymen är 3,0 cm³ = \(3,0\cdot10^{-6}\) m³.
 $ F_L=998\cdot3,0\cdot10^{-6}\cdot9,82\approx0,0294~N
-= 29,4 mN, alltså 0,0294 N.
+= 29,4 mN.
 
 ## 6.113
 ? Vilken volym har järnbiten? Den tränger undan lika mycket vatten.
@@ -1280,12 +1280,12 @@ a)
 Sidorna är lodräta, så andelen av höjden är lika stor som andelen av volymen.
 $ \frac{700}{1000}=0,70
 $ h_\text{under}=0,70\cdot0,100=0,070~m
-= 0,070 m, alltså 7,0 cm.
+= 7,0 cm.
 b)
 # Andel under ytan: \(\dfrac{h_\text{under}}{h}=\dfrac{\rho}{\rho_\text{vatten}}\)
 $ \frac{700}{1030}\approx0,680
 $ h_\text{under}=0,680\cdot0,100=0,0680~m
-= 0,0680 m, alltså 6,80 cm.
+= 6,80 cm.
 c)
 # Extra undanträngt vatten har samma massa som lasten
 300 ton är 300 000 kg.
@@ -1482,7 +1482,7 @@ $ F_L=1000\cdot0,00120\cdot9,82\approx11,78~N
 # Hookes lag: \(\Delta F=k\cdot\Delta l\), lös ut \(\Delta l\)
 Fjäderkraften minskar med lika mycket som lyftkraften.
 $ \Delta l=\frac{11,78}{450}\approx0,0262~m
-= 0,0262 m, alltså 2,62 cm.
+= 2,62 cm.
 
 ## 6.493
 ? Vid konstant fart är den resulterande kraften noll. Vilka krafter verkar uppåt?
@@ -1510,7 +1510,7 @@ $ F_g=5,0\cdot9,82=49,1~N
 $ F=75,5-49,1=26,4~N
 # Hookes lag: \(F=k\cdot\Delta l\), lös ut \(\Delta l\)
 $ \Delta l=\frac{26,4}{160}=0,165~m
-= 0,165 m, alltså 16,5 cm.
+= 16,5 cm.
 
 ## 6.495
 ? Både oljan och vattnet ger lyftkraft. Kalla höjden i oljan h. Hur stor är då höjden i vattnet?
@@ -1524,7 +1524,7 @@ $ 725h+1000(0,120-h)=\frac{7,00}{0,07069}\approx99,0
 # Lös ut \(h\)
 $ 120-275h=99,0
 $ h=\frac{120-99,0}{275}\approx0,0763~m
-= 0,0763 m, alltså 7,63 cm.
+= 7,63 cm.
 
 ## 6.496
 ? Skillnaden mellan mätningarna är lyftkraften. Föremålets volym är densamma i alla vätskor.
@@ -1551,7 +1551,7 @@ Kraftmätaren visar mindre i vatten, eftersom lyftkraften är större där.
 $ 15,2-13,7=1,5~N
 # Arkimedes princip: \((\rho_\text{vatten}-\rho_\text{etanol})Vg=1,5\)
 $ V=\frac{1,5}{(1000-790)\cdot9,82}\approx7,27\cdot10^{-4}~m^3
-= 7,27 · 10⁻⁴ m³, alltså 0,727 liter.
+= 0,727 liter.
 
 ## 6.497
 ? Hur stor massa kan en stock bära utöver sig själv?
@@ -1595,7 +1595,7 @@ $ m_\text{vatten}=1000\cdot0,30^3=27~kg
 # Vattnet i lådan: \(m=\rho Ah\), lös ut \(h\)
 Vattnet i lådan har massan 27 − 9,0 = 18 kg.
 $ h=\frac{18}{1000\cdot0,30^2}=0,20~m
-= 0,20 m, alltså 20 cm.
+= 20 cm.
 
 ## 6.501
 ? Räkna först ut accelerationen. Kalla myntets volym V.
@@ -1629,7 +1629,7 @@ $ 1000h+930(0,040-h)=960\cdot0,040
 # Lös ut \(h\)
 $ 70h+37,2=38,4
 $ h=\frac{38,4-37,2}{70}\approx0,0171~m
-= 0,0171 m, alltså 1,71 cm.
+= 1,71 cm.
 
 ## 6.504
 ? Järnet har samma massa som vattnet som hela bollen tränger undan.
@@ -1641,7 +1641,7 @@ $ 1-0,127=0,873
 Volymen är proportionell mot radien i kubik.
 $ r_i^3=0,873\cdot0,600^3
 $ r_i=0,600\cdot\sqrt[3]{0,873}\approx0,573~m
-= 0,573 m, alltså 57,3 cm.
+= 57,3 cm.
 
 ## 6.505
 ? Luften ger också en lyftkraft, precis som en vätska.

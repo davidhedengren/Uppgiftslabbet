@@ -597,7 +597,7 @@ $ \frac{(1,025-0,164)\cdot10^{-16}}{1,602\cdot10^{-19}}\approx540~eV
 c)
 # Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(B\)
 $ B=\frac{mv}{er}=\frac{9,109\cdot10^{-31}\cdot1,5\cdot10^7}{1,602\cdot10^{-19}\cdot0,050}\approx1,7\cdot10^{-3}~T
-= Flödestätheten är 0,0017 T.
+= Flödestätheten är 1,7 mT.
 ## 3.325
 ? Vilken fart har protonen i P och i Q? Hur hör farten ihop med banradien?
 # Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(v\)
@@ -680,7 +680,7 @@ $ \frac{m_A}{m_B}=\frac{R^2}{U}\cdot\frac{3U}{(2R)^2}=\frac{3}{4}
 # Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
 $ r=\frac{mv}{eB}=\frac{1,673\cdot10^{-27}\cdot5,0\cdot10^5}{1,602\cdot10^{-19}\cdot0,67}\approx7,79\cdot10^{-3}~m
 a)
-= Banradien är 0,0078 m.
+= Banradien är 7,8 mm.
 b)
 # Omloppstiden: \(T=\dfrac{2\pi r}{v}\)
 $ T=\frac{2\pi\cdot7,79\cdot10^{-3}}{5,0\cdot10^5}\approx9,8\cdot10^{-8}~s

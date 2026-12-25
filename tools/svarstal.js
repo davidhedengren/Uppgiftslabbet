@@ -4,6 +4,7 @@
    värdet, rätt avrundat till de siffror som visas, och i rätt enhet. Prefixet får skilja: 154 kN är samma svar som 154 000 N. */
 const PREFIX={p:1e-12,n:1e-9,'µ':1e-6,'μ':1e-6,m:1e-3,c:1e-2,d:1e-1,k:1e3,M:1e6,G:1e9};
 const UPPH={'⁰':0,'¹':1,'²':2,'³':3,'⁴':4,'⁵':5,'⁶':6,'⁷':7,'⁸':8,'⁹':9,'⁻':'-'};
+const ANDRA={'liter m³':1e-3,'minuter s':60,'minuter h':1/60};
 function platt(s){
  return String(s).replace(/<[^>]*>/g,' ').replace(/&nbsp;|\u00a0/g,' ').replace(/\{,\}/g,',').replace(/\\cdot/g,' · ').replace(/10\^\{?(-?\d+)\}?/g,(_,e)=>'10e'+e)
   .replace(/10([⁰¹²³⁴⁵⁶⁷⁸⁹⁻]+)/g,(_,e)=>'10e'+[...e].map(x=>UPPH[x]).join(''))
@@ -20,6 +21,7 @@ function forsta(rad){
 function faktor(fran,till){
  fran=String(fran||'');till=platt(till||'').replace(/[ .]/g,'');
  if(!till||!fran||fran===till)return 1;
+ if(ANDRA[fran+' '+till])return ANDRA[fran+' '+till];
  const dela=x=>{const p=x.match(/^([pnµμmcdkMG])([a-zA-ZΩ].*)$/);return p?[p[2],PREFIX[p[1]],/^m[²³]/.test(p[2])?Number({'²':2,'³':3}[p[2][1]]):1]:[x,1,1];};
  const [a,fa,na]=dela(fran),[b,fb,nb]=dela(till);
  if(a!==b)return till.length&&a===till?fa**na:b===fran?1/fb**nb:1;

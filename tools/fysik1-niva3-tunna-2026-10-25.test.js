@@ -2,7 +2,7 @@
 /* Fy1 nivå 3 i tunna områden (2026-10-25, lärarbeslut: fyll inte medicinska metoder, standardmodellen eller strålning möter materia).
    Ett block per område. Kontrollerar nivå, format, facitkrav (metodtext, svarsrad, svarsinstruktion, inga råa < >) och dubblettfacit. */
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
-const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'..','uppgifter.js'),'utf8'),c);
+const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'..','uppgifter.js'),'utf8'),c);require('./grundenheter.js')(c.window.BANK,'fy1');
 const B=JSON.parse(JSON.stringify(c.window.BANK));const get=id=>{const t=B.find(x=>x.id===id);assert.ok(t,id);return t;};
 const OMR={em_stralning:['9.576','9.577','9.578','9.579','9.580','9.581'],enheter:['2.359','2.360','2.361','2.362','2.363','2.364'],tyngdkraft:['4.897','4.898','4.899','4.900','4.901'],falt:['8.661','8.662','8.663','8.664','8.665','8.666'],strom:['8.667','8.668','8.669','8.670','8.671'],parallellkoppling:['8.672','8.673','8.674','8.675','8.676','8.677'],potential:['8.678','8.679','8.680','8.681','8.682','8.683'],sonderfall:['9.582','9.583','9.584','9.585','9.586']};
 const v=x=>JSON.stringify(x.rättSvar);

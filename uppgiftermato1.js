@@ -61779,6 +61779,11 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestämma koordinater och vinklar i enhetscirkeln"
+    ],
+    "svarEtiketter": [
+      "a) v",
+      "b) sin v",
+      "b) cos v"
     ]
   },
   {
@@ -65944,6 +65949,11 @@ window.BANKMATO1 = [
       null,
       null,
       "kr"
+    ],
+    "svarEtiketter": [
+      "a) Bord",
+      "a) Stolar",
+      "b) Vinst"
     ]
   },
   {

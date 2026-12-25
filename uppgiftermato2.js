@@ -15676,7 +15676,12 @@ window.BANKMATO2 = [
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vad blir uttrycket när \\(\\sin x\\) är 1, och när det är \\(-1\\)?</p>"
+        "ledtrad": "<p>Vad blir uttrycket när \\(\\sin x\\) är 1, och när det är \\(-1\\)?</p>",
+        "svarEtiketter": [
+          "Största värde",
+          "Minsta värde"
+        ],
+        "svarsstruktur": "ordnad"
       },
       {
         "etikett": "b",
@@ -15686,7 +15691,12 @@ window.BANKMATO2 = [
         "poang": "1/0/0",
         "traningsniva": 1,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilket värde på \\(\\cos x\\) gör \\(-5\\cos x\\) så stort som möjligt?</p>"
+        "ledtrad": "<p>Vilket värde på \\(\\cos x\\) gör \\(-5\\cos x\\) så stort som möjligt?</p>",
+        "svarEtiketter": [
+          "Största värde",
+          "Minsta värde"
+        ],
+        "svarsstruktur": "ordnad"
       },
       {
         "etikett": "c",
@@ -15696,7 +15706,12 @@ window.BANKMATO2 = [
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vilka värden kan \\(\\sin(3x)\\) ha? Har talet 3 någon betydelse här?</p>"
+        "ledtrad": "<p>Vilka värden kan \\(\\sin(3x)\\) ha? Har talet 3 någon betydelse här?</p>",
+        "svarEtiketter": [
+          "Största värde",
+          "Minsta värde"
+        ],
+        "svarsstruktur": "ordnad"
       },
       {
         "etikett": "d",
@@ -15706,7 +15721,12 @@ window.BANKMATO2 = [
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Vad blir uttrycket när \\(\\cos(2x)\\) är 1, och när det är \\(-1\\)?</p>"
+        "ledtrad": "<p>Vad blir uttrycket när \\(\\cos(2x)\\) är 1, och när det är \\(-1\\)?</p>",
+        "svarEtiketter": [
+          "Största värde",
+          "Minsta värde"
+        ],
+        "svarsstruktur": "ordnad"
       }
     ],
     "svarFormat": [
@@ -18835,7 +18855,13 @@ window.BANKMATO2 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "svarEtiketter": [
+          "Amplitud",
+          "Period",
+          "Medellinje y ="
+        ],
+        "svarsstruktur": "ordnad"
       },
       {
         "etikett": "b",
@@ -18844,7 +18870,13 @@ window.BANKMATO2 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "svarEtiketter": [
+          "Amplitud",
+          "Period",
+          "Medellinje y ="
+        ],
+        "svarsstruktur": "ordnad"
       },
       {
         "etikett": "c",
@@ -18854,7 +18886,13 @@ window.BANKMATO2 = [
         "poang": "1/0/0",
         "traningsniva": 2,
         "arbetsinsats": 1,
-        "ledtrad": "<p>Kan en amplitud vara negativ? Blir svängningen längre eller kortare när \\(x\\) delas med 2?</p>"
+        "ledtrad": "<p>Kan en amplitud vara negativ? Blir svängningen längre eller kortare när \\(x\\) delas med 2?</p>",
+        "svarEtiketter": [
+          "Amplitud",
+          "Period",
+          "Medellinje y ="
+        ],
+        "svarsstruktur": "ordnad"
       },
       {
         "etikett": "d",
@@ -18863,7 +18901,13 @@ window.BANKMATO2 = [
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "svarEtiketter": [
+          "Amplitud",
+          "Period",
+          "Medellinje y ="
+        ],
+        "svarsstruktur": "ordnad"
       }
     ],
     "svarFormat": [

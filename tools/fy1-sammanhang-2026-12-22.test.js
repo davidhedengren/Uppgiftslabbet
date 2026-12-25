@@ -5,7 +5,7 @@ const fs = require('fs');
 const path = require('path');
 
 const las = f => { const s = fs.readFileSync(path.join(__dirname, '..', f), 'utf8'); return JSON.parse(s.slice(s.indexOf('['), s.lastIndexOf(']') + 1)); };
-const F1 = Object.fromEntries(las('uppgifter.js').map(u => [u.id, u]));
+const F1 = Object.fromEntries(require('./grundenheter.js')(las('uppgifter.js'), 'fy1').map(u => [u.id, u]));
 const M4 = las('uppgiftermato2.js');
 const nara = (x, y, id) => a.ok(Math.abs(x - y) <= Math.abs(y) * 0.006, `${id}: ${x} ≠ ${y}`);
 

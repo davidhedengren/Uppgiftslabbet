@@ -2,7 +2,7 @@ const test=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const vm=require('node:vm');
-const c={window:{}};vm.runInNewContext(fs.readFileSync(require('node:path').join(__dirname,'../uppgifter.js'),'utf8'),c);
+const c={window:{}};vm.runInNewContext(fs.readFileSync(require('node:path').join(__dirname,'../uppgifter.js'),'utf8'),c);require('./grundenheter.js')(c.window.BANK,'fy1');
 const q=id=>c.window.BANK.find(q=>q.id===id);
 const g=9.82;
 // Oberoende beräkningar från uppgifternas givna värden.
@@ -71,7 +71,7 @@ test('De skrivna numeriska slutsvaren stämmer med beräkningarna',()=>{
  const m=answer.match(/([−+-]?\d+(?:[ \u00a0]\d{3})*(?:[,.]\d+)?)(?:\s*[·×]\s*10([⁻⁰¹²³⁴⁵⁶⁷⁸⁹]+))?/);
  let shown=m?Number(m[1].replace(/\s/g,'').replace('−','-').replace(',','.')):NaN;
  if(m&&m[2]){const digits={'⁻':'-','⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9'};shown*=10**Number([...m[2]].map(c=>digits[c]).join(''));}
- const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;
+ shown*=t.grundfaktor?.[i]??1;const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;
  /* 2026-12-22: svarsraden får vara avrundad till tre värdesiffror (KG-rättningen underkände 543,25 N och liknande). */
  const avrundat=[3,4].some(n=>Math.abs(shown-Number(v.toPrecision(n)))<=1e-9*Math.abs(v)); // omgång 131: högst fyra värdesiffror
  if(!avrundat&&!(Math.abs(shown-v)<=tol+1e-10*Math.max(1,Math.abs(v))))failures.push(`${id} del ${i}: skrivet ${shown}, beräknat ${v} ± ${tol}`);checked++;

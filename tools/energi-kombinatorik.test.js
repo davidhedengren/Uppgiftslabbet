@@ -7,6 +7,7 @@ const vm = require('node:vm');
 function bank(file, name) {
   const context = { window: {} };
   vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', file), 'utf8'), context);
+  if (name === 'BANK') require('./grundenheter.js')(context.window[name], 'fy1');
   return new Map(context.window[name].map(q => [q.id, q]));
 }
 const fy = bank('uppgifter.js', 'BANK');

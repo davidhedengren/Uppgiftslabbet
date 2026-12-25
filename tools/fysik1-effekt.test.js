@@ -1,6 +1,6 @@
 'use strict';
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
-const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../uppgifter.js'),'utf8'),c);
+const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../uppgifter.js'),'utf8'),c);require('./grundenheter.js')(c.window.BANK,'fy1');
 const q=id=>c.window.BANK.find(x=>x.id===id),g=9.82,sin=d=>Math.sin(d*Math.PI/180),cos=d=>Math.cos(d*Math.PI/180),asin=v=>Math.asin(v)*180/Math.PI,atan=v=>Math.atan(v)*180/Math.PI;
 const degrees=v=>v*180/Math.PI;
 // Givna värden har lästs från frågorna; uttrycken läser aldrig rättSvar eller facit.
@@ -127,7 +127,7 @@ test('Alla 183 numeriska slutsvar i lösningsförslagen stämmer med beräkninga
    const math=[...part.s.matchAll(/\\\[([\s\S]*?)\\\]|\\\(([\s\S]*?)\\\)/g)].map(x=>x[1]||x[2]).join(' ').replace(/(?<=\d)\\[, ](?=\d)/g,'');const hits=[...math.matchAll(/(?:\\approx|=)\s*([-+]?\d+(?:\{,\}\d+)?)(?:\\cdot10\^\{?([-+]?\d+)\}?)?/g)];
    const num=h=>Number(h[1].replace('{,}','.'))*10**Number(h[2]||0);
    // 2026-12-17: flera svar i ett kort utan delkort (2.362): närmaste värde i facit i stället för det sista
-   const last=!t.spelDelar&&vs.length>1&&hits.length?hits.reduce((a,h)=>Math.abs(num(h)-v)<Math.abs(num(a)-v)?h:a):hits.at(-1),shown=last?num(last):NaN;
+   const last=!t.spelDelar&&vs.length>1&&hits.length?hits.reduce((a,h)=>Math.abs(num(h)-v)<Math.abs(num(a)-v)?h:a):hits.at(-1),shown=last?num(last)*(t.grundfaktor?.[i]??1):NaN;
    const tol=Array.isArray(t.tolerans)?t.tolerans[i]:t.tolerans;
    if(!Number.isFinite(shown)) failures.push(`Ingen kontrollerbar slutsiffra i ${cardId}`);
    if(!(Math.abs(shown-v)<=tol+Number.EPSILON*32*Math.max(Math.abs(v),Math.abs(shown)))) failures.push(`${cardId}: facit visar ${shown}, fysisk beräkning ${v} ± ${tol}`); checked++;

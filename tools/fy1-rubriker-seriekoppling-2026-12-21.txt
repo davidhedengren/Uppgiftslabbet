@@ -151,7 +151,7 @@ b)
 # Ohms lag: \(I=\dfrac{U}{R}\)
 Ersättningsresistansen är 115 Ω.
 $ I=\frac{6,0}{115}\approx0,052~A
-= 0,052 A, alltså 52 mA.
+= 52 mA.
 c)
 # I en seriekrets går samma ström \(I\) genom alla delar
 Strömmen har bara en väg att gå. Därför är den lika stor genom båda resistorerna.
@@ -222,7 +222,7 @@ b)
 # Ohms lag: \(I=\dfrac{U}{R}\)
 Ersättningsresistansen är 550 Ω.
 $ I=\frac{9,0}{550}\approx0,01636~A
-= 0,0164 A, alltså 16,4 mA.
+= 16,4 mA.
 c)
 # Ohms lag: \(U=RI\) för varje resistor
 Samma ström, 0,0164 A, går genom båda resistorerna.
