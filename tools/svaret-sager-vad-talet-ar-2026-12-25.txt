@@ -40,7 +40,7 @@ mato1 1.564 | Den positiva lösningen är \(x=3\).
 mato1 3.1139 | \(a=5\)
 mato1 3.1171 | Vattennivån var som högst vid \(t=6\).
 mato1 2.1134 | \(y\)-koordinaten är 6.
-mato1 2.1213 | P motsvarar talet 316,2.
+mato1 2.1213 | \(P\) motsvarar talet 316,2.
 mato1 3.1272b | Det lokala minimivärdet är \(-27\).
 mato1 2.1500 | Produkten av lutningarna är \(-1\).
 mato1 2.1613 | Lutningen är 12 större för grafen till \(f\).

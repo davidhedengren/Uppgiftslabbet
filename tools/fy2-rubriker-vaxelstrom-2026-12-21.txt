@@ -90,7 +90,7 @@ $ P_{\text{förlust}}=4,0\cdot250^2=2,5\cdot10^5~W
 # Överföring vid 400 kV
 $ I=\frac{5,0\cdot10^6}{400\cdot10^3}=12,5~A
 $ P_{\text{förlust}}=4,0\cdot12,5^2=625~W
-# Jämför
+# Hög spänning ger liten ström och små förluster
 Spänningen är 20 gånger högre. Strömmen blir då 20 gånger mindre och förlusten \(20^2=400\) gånger mindre.
 = Förlusten är 0,25 MW vid 20 kV och 625 W vid 400 kV. Högre spänning ger mindre ström och därför mycket mindre förluster.
 ## 3.79

@@ -16,7 +16,7 @@ Kring maximipunkterna böjer grafen nedåt, så \(f''(x)\lt0\). Kring minimipunk
 = \(f'\) har tre nollställen och \(f''\) har två.
 ## 2.180
 ? Vilket tecken har derivatan strax före och strax efter \(x=0\)?
-# Derivera
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ f'(x)=3x^2
 # Undersök tecknet på båda sidor om \(x=0\)
 $ f'(-1)=3\gt0

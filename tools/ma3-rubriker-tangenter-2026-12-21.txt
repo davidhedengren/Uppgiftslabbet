@@ -79,7 +79,7 @@ $ \frac{1}{2}\cdot2a\cdot\frac{2A}{a}=2A
 \(a\) förkortas bort, så arean är alltid \(2A\).
 ## 2.153
 ? Beräkna \(f'(a)\) och \(f'(-a)\) och jämför dem.
-# Derivera
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ f'(x)=2x
 # Lutningarna är \(f'(a)\) och \(f'(-a)\)
 $ f'(a)=2a
@@ -178,7 +178,7 @@ $ 2^3-3\cdot2+2=4
 $ (-2)^3-3\cdot(-2)+2=0
 = \((-2, 0)\) och \((2, 4)\).
 ## 2.235
-# Derivera
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ y'=3x^2-12x+9
 # Lös \(y'=9\)
 $ 3x^2-12x+9=9\quad\Leftrightarrow\quad 3x(x-4)=0
@@ -212,7 +212,7 @@ $ 2a^2=6\quad\Leftrightarrow\quad a^2=3
 Eftersom \(a\gt0\) är \(a=\sqrt3\).
 ## 2.262
 ? Parallella tangenter har samma lutning. Vilket villkor får du om \(f'(1)=f'(3)\)?
-# Derivera
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ f'(x)=2ax+b
 # Lutningarna i \(x=1\) och \(x=3\)
 $ f'(1)=2a+b

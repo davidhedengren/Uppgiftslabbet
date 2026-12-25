@@ -608,7 +608,7 @@ $ f'\left(\frac{\pi}{4}\right)=\frac{\sqrt2}{2}-\frac{\sqrt2}{2}=0
 $ T'(t)=6\cdot0,4\cos(0,4t)=2,4\cos(0,4t)
 # Sätt in \(t=5\)
 $ T'(5)=2,4\cos2\approx-1,00
-# Tolka tecknet
+# Negativ derivata betyder minskning
 Derivatan är negativ, så temperaturen minskar.
 = \(T'(5)\approx-1,00\) °C/min. Temperaturen minskar med cirka 1,00 °C per minut.
 ## 2.132

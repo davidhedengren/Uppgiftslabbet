@@ -763,7 +763,7 @@ $ A=1,085\cdot10^{14}\cdot2^{-480/20,39}\approx8,89\cdot10^6~Bq
 # Sönderfallslagen: \(A=A_0\cdot2^{-t/T_{1/2}}\)
 Aktiviteten 0,37 GBq är \(3,7\cdot10^8\) Bq.
 $ A=3,7\cdot10^8\cdot2^{-365/5,01}\approx4,33\cdot10^{-14}~Bq
-# Tolka resultatet
+# Så låg aktivitet är i praktiken noll
 Det motsvarar mindre än ett sönderfall på en miljon år. I praktiken är alla kärnor borta.
 
 ## 9.347

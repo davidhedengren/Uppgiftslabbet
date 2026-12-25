@@ -113,7 +113,7 @@ Den går uppåt till toppen, nedåt till dalen och sedan uppåt igen.
 ## 2.274
 ? Lös \(3x^2=12\). Undersök sedan derivatans tecken mellan lösningarna.
 a)
-# Derivera
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ f'(x)=3x^2-12
 # Lös \(f'(x)=0\)
 $ 3x^2=12\quad\Leftrightarrow\quad x^2=4\quad\Leftrightarrow\quad x=\pm2
@@ -191,7 +191,7 @@ $ f'(3)=27-18=9\gt0
 ## 3.07
 ? Lös \(3x^2-12=0\). Positiv derivata betyder växande funktion och negativ derivata avtagande funktion.
 a)
-# Derivera
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ f'(x)=3x^2-12
 # Lös \(f'(x)=0\)
 $ 3x^2=12\quad\Leftrightarrow\quad x^2=4\quad\Leftrightarrow\quad x=\pm2

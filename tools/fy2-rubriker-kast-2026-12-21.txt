@@ -97,7 +97,7 @@ $ v_x=20\cdot\cos50^\circ\approx12,86~m/s
 # Lodrät hastighet: \(v_y=v_0\sin\theta-gt\)
 $ v_y=20\cdot\sin50^\circ-9,82\cdot2,1\approx-5,30~m/s
 a)
-# Tolka tecknet
+# Minustecknet visar riktningen
 Uppåt är positiv riktning. Den lodräta komposanten är negativ, så bollen är på väg nedåt.
 = Den vågräta komposanten är 13 m/s och den lodräta är −5,3 m/s.
 b)

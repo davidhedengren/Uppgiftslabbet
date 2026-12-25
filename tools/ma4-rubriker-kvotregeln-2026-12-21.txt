@@ -165,7 +165,7 @@ $ f'(x)=\frac{1}{1+\cos x}
 a)
 # Faktorisera täljaren och förkorta
 $ f(x)=\frac{(x-1)(x+1)}{x-1}=x+1,\qquad x\ne1
-# Derivera
+# Derivatan av \(x+1\) är 1
 $ f'(x)=1
 b)
 # Undersök nämnaren i den ursprungliga funktionen

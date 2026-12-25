@@ -177,7 +177,7 @@ $ A(4)=4\cdot6=24
 = Sidlängderna är 4 och 6 längdenheter. Den största arean är 24 areaenheter.
 ## 3.243
 ? Derivatan har nollställena 1 och 3. Skriv den i faktorform och jämför koefficienterna.
-# Derivera
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ f'(x)=3x^2+2ax+b
 # Faktorform: \(f'(x)=3(x-1)(x-3)\)
 Derivatan har nollställena 1 och 3, och koefficienten framför \(x^2\) är 3.

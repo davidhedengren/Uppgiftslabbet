@@ -332,7 +332,7 @@ $ V'(2)=6\cdot2+2=14
 $ T'(t)=4-t
 # Sätt in \(t=2\)
 $ T'(2)=4-2=2
-# Tolka derivatans värde
+# Positiv derivata betyder ökning
 Derivatan är positiv, så temperaturen stiger. Enheten är °C per timme.
 = \(T'(2)=2\). Efter 2 timmar stiger temperaturen med 2 °C per timme.
 ## 3.525

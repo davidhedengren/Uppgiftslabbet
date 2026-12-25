@@ -391,7 +391,7 @@ $ \frac{40(L+534)}{2}=16 680
 $ L+534=834
 $ L=300
 a)
-# Tolka resultatet
+# Den första termen är den första dagslönen
 \(L\) är lönen den första dagen.
 = \(L=300\).
 b)
@@ -494,7 +494,7 @@ $ 9X+72Y=9X+180 000+36Y+36 000
 $ 36Y=216 000
 $ Y=6 000
 a)
-# Tolka resultatet
+# Differensen är löneökningen per år
 Lönen ökar med \(Y\) kr per år i modell B.
 = \(Y=6 000\).
 b)

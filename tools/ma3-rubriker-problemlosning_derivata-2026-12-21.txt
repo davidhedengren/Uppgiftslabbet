@@ -40,7 +40,7 @@ Volymen är noll i båda ändarna av intervallet och 1024 cm³ för \(x=4\). Dä
 $ h'(t)=20-9,8t
 # Sätt in \(t=3\)
 $ h'(3)=20-9,8\cdot3=-9,4
-# Tolka: \(h'(t)\) är hastigheten i m/s
+# \(h'(t)\) är hastigheten i m/s
 Minustecknet visar att höjden minskar.
 = \(h'(3)=-9,4\) m/s. Efter 3 s är bollen på väg nedåt med farten 9,4 m/s.
 ## 3.266
@@ -90,14 +90,14 @@ $ h(\pm3)=0,03\cdot81-0,5\cdot9+4=1,93
 $ V'(t)=12-2t
 # Sätt in \(t=3\)
 $ V'(3)=12-2\cdot3=6
-# Tolka: \(V'(t)\) har enheten liter per minut
+# \(V'(t)\) har enheten liter per minut
 Derivatan är positiv, så vattenvolymen ökar.
 ## 3.559
 # Derivera intäkten
 $ f'(x)=-4x+120
 # Sätt in \(x=20\)
 $ f'(20)=-4\cdot20+120=40
-# Tolka: \(f'(x)\) har enheten kronor per planta
+# \(f'(x)\) har enheten kronor per planta
 Derivatan är positiv, så intäkten ökar när fler plantor säljs.
 = \(f'(20)=40\). När 20 plantor säljs ökar intäkten med cirka 40 kr för varje ytterligare planta.
 ## 3.560

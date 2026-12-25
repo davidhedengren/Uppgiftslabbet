@@ -996,15 +996,15 @@ $ m=1000\cdot0,0025=2,5~kg
 
 ## 6.316
 ? Vattnet bär en del av stenens tyngd. Tråden bär resten.
-# Kraftjämvikt: \(F+F_L=F_g\)
-$ F=20-7=13~N
+# Kraftjämvikt: \(F_s+F_L=F_g\)
+$ F_s=20-7=13~N
 
 ## 6.324
 ? Vattnet bär en del av föremålets tyngd. Tråden bär resten.
 # Tyngdkraft: \(F_g=mg\)
 $ F_g=2,0\cdot9,82=19,64~N
-# Kraftjämvikt: \(F+F_L=F_g\)
-$ F=19,64-7,0\approx12,6~N
+# Kraftjämvikt: \(F_s+F_L=F_g\)
+$ F_s=19,64-7,0\approx12,6~N
 = 12,6 N.
 
 ## 6.317
@@ -1139,8 +1139,8 @@ $ F_g=18 000\cdot9,82=176 760~N
 # Arkimedes princip: \(F_L=\rho Vg\)
 Volymen är 18 000/7850 ≈ 2,293 m³.
 $ F_L=1000\cdot2,293\cdot9,82\approx22 500~N
-# Konstant fart: \(F+F_L=F_g\)
-$ F=176 760-22 500\approx154 000~N
+# Konstant fart: \(F_s+F_L=F_g\)
+$ F_s=176 760-22 500\approx154 000~N
 = 154 kN.
 b)
 # Tyngdkraft: \(F_g=mg\)
@@ -1148,13 +1148,13 @@ $ F_g=70\cdot9,82=687,4~N
 # Arkimedes princip: \(F_L=\rho Vg\)
 Volymen är 30 liter = 0,030 m³.
 $ F_L=1000\cdot0,030\cdot9,82=294,6~N
-# Konstant fart: \(F+F_L=F_g\)
-$ F=687,4-294,6\approx393~N
+# Konstant fart: \(F_s+F_L=F_g\)
+$ F_s=687,4-294,6\approx393~N
 = 393 N.
 c)
 # Konstant fart: \(F=mg\)
 Statyn är ovanför vattnet, så vajern bär hela tyngden.
-$ F=70\cdot9,82\approx687~N
+$ F_s=70\cdot9,82\approx687~N
 = 687 N.
 
 ## 6.471

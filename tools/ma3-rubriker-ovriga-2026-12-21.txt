@@ -151,7 +151,7 @@ $ \frac{f(h)-f(0)}{h}=\frac{|h|}{h}
 $ \frac{|h|}{h}=\frac hh=1
 # Fall 2: \(h\lt0\)
 $ \frac{|h|}{h}=\frac{-h}{h}=-1
-# Tolka resultatet
+# Olika lutning på var sin sida om origo
 Lutningen är inte samma från båda håll. Därför finns ingen tangent i origo.
 ## 3.51
 # Högergränsvärdet: \(x\gt0\)
@@ -206,7 +206,7 @@ b)
 $ M'(t)=800\cdot0,18e^{0,18t}=144e^{0,18t}
 # Sätt in \(t=4\)
 $ M'(4)=144e^{0,72}\approx296
-# Tolka tecknet
+# Positiv derivata betyder ökning
 Derivatan är positiv, så mängden alger ökar.
 = Cirka 296 per timme. Tecknet är positivt, så mängden ökar.
 ## 2.72
@@ -220,7 +220,7 @@ b)
 $ M'(t)=12\cdot(-0,22)e^{-0,22t}=-2,64e^{-0,22t}
 # Sätt in \(t=3\)
 $ M'(3)=-2,64e^{-0,66}\approx-1,36
-# Tolka tecknet
+# Negativ derivata betyder minskning
 Derivatan är negativ, så mängden läkemedel minskar.
 = Cirka \(-1,36\) per timme. Tecknet är negativt, så mängden minskar.
 ## 2.164

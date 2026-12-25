@@ -165,7 +165,7 @@ b)
 $ \frac{10 000}{1+19e^{-0,085t}}=9 000
 $ 1+19e^{-0,085t}=\frac{10}{9}
 $ e^{-0,085t}=\frac{1}{171}
-# Logaritmera
+# Logaritmera båda leden
 $ -0,085t=-\ln171
 $ t=\frac{\ln171}{0,085}\approx60
 = Efter cirka 60 timmar.
@@ -196,7 +196,7 @@ $ y=\frac{6 000}{1+59e^{-0,012t}}
 $ \frac{6 000}{1+59e^{-0,012t}}=3 000
 $ 1+59e^{-0,012t}=2
 $ e^{-0,012t}=\frac{1}{59}
-# Logaritmera
+# Logaritmera båda leden
 $ t=\frac{\ln59}{0,012}\approx340
 = Efter cirka 340 veckor.
 c)
@@ -219,7 +219,7 @@ $ y=\frac{1 000}{1+49e^{-0,45t}}
 $ \frac{1 000}{1+49e^{-0,45t}}=40
 $ 1+49e^{-0,45t}=25
 $ e^{-0,45t}=\frac{24}{49}
-# Logaritmera
+# Logaritmera båda leden
 $ t=-\frac{\ln\frac{24}{49}}{0,45}\approx1,6
 = Cirka 1,6 år.
 ## 4.531
@@ -236,7 +236,7 @@ a)
 $ \frac{200}{1+199e^{-5k}}=68
 $ 199e^{-5k}=\frac{200}{68}-1\approx1,9412
 $ e^{-5k}\approx\frac{1,9412}{199}\approx0,009755
-# Logaritmera
+# Logaritmera båda leden
 $ k\approx-\frac{\ln0,009755}{5}\approx0,926
 = \(k\approx0,926\).
 b)
@@ -247,7 +247,7 @@ $ k\approx0,926
 $ \frac{200}{1+199e^{-0,926t}}=199
 $ 199e^{-0,926t}=\frac{200}{199}-1=\frac{1}{199}
 $ e^{-0,926t}=\frac{1}{199^2}
-# Logaritmera
+# Logaritmera båda leden
 $ t=\frac{\ln(199^2)}{0,926}\approx11,4
 = Efter cirka 11,4 dygn.
 ## 4.532
@@ -265,7 +265,7 @@ a)
 $ \frac{1 000}{1+124e^{-6k}}=150
 $ 124e^{-6k}=\frac{1 000}{150}-1=\frac{17}{3}
 $ e^{-6k}=\frac{17}{372}
-# Logaritmera
+# Logaritmera båda leden
 $ k=-\frac{\ln\frac{17}{372}}{6}\approx0,514
 = \(k\approx0,514\) per månad.
 b)
@@ -273,7 +273,7 @@ b)
 $ \frac{1 000}{1+124e^{-18k}}=999
 $ 124e^{-18k}=\frac{1 000}{999}-1=\frac{1}{999}
 $ e^{-18k}=\frac{1}{123 876}
-# Logaritmera
+# Logaritmera båda leden
 $ k=\frac{\ln123 876}{18}\approx0,652
 = \(k\approx0,652\) per månad.
 ## 4.533
@@ -299,7 +299,7 @@ $ y=\frac{1 000}{1+15,39e^{-0,3t}}
 $ \frac{1 000}{1+15,39e^{-0,3t}}=500
 $ 1+15,39e^{-0,3t}=2
 $ e^{-0,3t}=\frac{1}{15,39}
-# Logaritmera
+# Logaritmera båda leden
 $ t=\frac{\ln15,39}{0,3}\approx9,1
 = Efter cirka 9,1 år.
 c)
@@ -333,7 +333,7 @@ c)
 $ \frac{150}{1+24e^{-0,225t}}=100
 $ 1+24e^{-0,225t}=1,5
 $ e^{-0,225t}=\frac{0,5}{24}=\frac{1}{48}
-# Logaritmera
+# Logaritmera båda leden
 $ t=\frac{\ln48}{0,225}\approx17,2
 = Efter cirka 17,2 veckor.
 ## 4.535
@@ -354,7 +354,7 @@ b)
 $ \frac{250}{1+7,929e^{-0,1t}}=100
 $ 1+7,929e^{-0,1t}=2,5
 $ e^{-0,1t}=\frac{1,5}{7,929}\approx0,1892
-# Logaritmera
+# Logaritmera båda leden
 $ t\approx-\frac{\ln0,1892}{0,1}\approx16,7
 = Cirka 16,7 år, alltså under 1986.
 ## 4.536
@@ -376,7 +376,7 @@ c)
 $ \frac{0,90}{1+45e^{-0,15t}}=0,80
 $ 1+45e^{-0,15t}=1,125
 $ e^{-0,15t}=\frac{0,125}{45}=\frac{1}{360}
-# Logaritmera
+# Logaritmera båda leden
 $ t=\frac{\ln360}{0,15}\approx39
 = Efter cirka 39 dygn.
 d)
@@ -409,6 +409,6 @@ $ y=\frac{600}{2}=300
 $ \frac{600}{1+59e^{-0,1t}}=300
 $ 1+59e^{-0,1t}=2
 $ e^{-0,1t}=\frac{1}{59}
-# Logaritmera
+# Logaritmera båda leden
 $ t=\frac{\ln59}{0,1}\approx41
 = Efter cirka 41 dygn.

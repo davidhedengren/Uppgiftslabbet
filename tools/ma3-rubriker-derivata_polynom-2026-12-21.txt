@@ -28,7 +28,7 @@ Multiplicera båda leden med \(\frac23x^{1/2}\), som är positivt när \(x\gt0\)
 $ x=1
 ## 2.191
 ? När har ekvationen \(f'(x)=0\) två olika lösningar?
-# Derivera
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ f'(x)=3x^2-3a
 # Lös \(f'(x)=0\)
 $ 3x^2=3a\quad\Leftrightarrow\quad x^2=a
@@ -48,7 +48,7 @@ $ b=-3-2a=-3+12=9
 Konstanten \(c\) påverkar inte derivatan och kan ha vilket värde som helst.
 ## 2.195
 ? Vilken grad får derivatan? Hur bestämmer man symmetrilinjen till en andragradsfunktion?
-# Derivera
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ f'(x)=3x^2+2ax+b
 Derivatan har graden 2, så den är en andragradsfunktion.
 # Symmetrilinjen till \(Ax^2+Bx+C\) är \(x=-\frac{B}{2A}\)
@@ -56,12 +56,12 @@ Här är \(A=3\) och \(B=2a\).
 $ x=-\frac{2a}{2\cdot3}=-\frac a3
 ## 2.196
 ? Derivera och sätt in \(x=0\). Vad händer med termen som innehåller \(a\)?
-# Derivera
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ f'(x)=4x^3+2ax+1
 # Sätt in \(x=0\)
 $ f'(0)=0+0+1=1
 Det gäller för alla värden på \(a\).
-# Tolka konstanten
+# Lutningen vid \(x=0\) är densamma för alla \(a\)
 \(a\) påverkar grafens form, men inte lutningen i den punkt där \(x=0\).
 ## 2.197
 ? Skriv de båda villkoren som ekvationer med \(p\). Vad händer om du delar den ena med den andra?

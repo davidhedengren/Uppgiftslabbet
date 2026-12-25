@@ -332,9 +332,9 @@ $ \frac{F_\text{B}}{F_\text{A}}=\left(\frac{9,0}{6,0}\right)^2=2,25
 
 ## 6.56
 a)
-# Kraftjämvikt: \(F_N=mg\)
+# Kraftjämvikt: \(N=mg\)
 Lådan står stilla på ett vågrätt golv.
-$ F_N=25\cdot9,82=245,5~N
+$ N=25\cdot9,82=245,5~N
 = 246 N.
 b)
 # Tryck: \(p=\dfrac{F}{A}\)
