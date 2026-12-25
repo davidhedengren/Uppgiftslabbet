@@ -112,7 +112,7 @@ mato1 2.766 3887834887 | Koordinatsystem med x från −2 till 2 och y från −
 mato1 2.774 df4917e6e1 | Koordinatsystem med x från −2 till 5 och y från −10 till 0. Grafen är en kurva genom (0; 0), (1; −5), (2; −8), (3; −9), (4; −8) och (5; −5).
 mato1 3.1081 31517aaa1a | Koordinatsystem med x från −2 till 2 och y från −2 till 3. Grafen är en kurva genom (−1; −1), (0; 0) och (1; 1).
 mato1 2.1165 c5a0b19fcb | Koordinatsystem med x från −2 till 2 och y från 0 till 9. Grafen är en horisontell linje genom y = 7.
-mato1 3.1244 3640bb4a22 | Koordinatsystem med x från 0 till 4 och y från 0 till 4. Grafen består av raka delar mellan punkterna (0; 1), (2; 3) och (4; 2).
+mato1 3.1244 6c7d6840bf | Koordinatsystem med x från 0 till 4 och y från 0 till 4. Grafen består av raka delar mellan punkterna (0; 1), (2; 3) och (4; 2).
 mato2 1.59 8b441bd579 | Koordinatsystem med x från 0 till 6 och y från −1 till 5. Sinuskurvan har toppar i (2; 5) och (6; 5), bottnar i (0; −1) och (4; −1) och går genom (1; 2), (3; 2) och (5; 2).
 mato2 1.129 6bd189307f | Koordinatsystem med tiden från 0 till 24 min och höjden från 0 till 50 m. Kurvan går i vågor med en markerad topp i (4; 46), en markerad botten i (10; 10), en topp i (16; 46) och en botten i (22; 10).
 mato2 2.31 14c7507a17 | Koordinatsystem med x från −1 till 4 och y från 0 till 6. Kurvan går genom (0; 2), punkten P i (1; 2) och (2; 4). Tangenten i P är också ritad.
@@ -121,10 +121,10 @@ mato2 2.02 6478aa00f4 | Koordinatsystem med x från −4 till 5 och y från −2
 mato2 2.42 9dc6c80727 | Koordinatsystem med x från −3 till 4 och y från −4 till 8. Grafen är en kurva genom (−2; 4), (−1; 0), (0; −2), (1; −2), (2; 0) och (3; 4).
 mato2 3.121 889baab7d8 | Koordinatsystem med t (min) från 0 till 16 och q (liter/min) från 0 till 30. Grafen består av raka delar mellan punkterna (0; 15), (4; 30), (10; 30) och (16; 15).
 mato2 4.69 929fa11c9c | Komplext talplan från −3 till 3 på båda axlarna. En sträcka går från origo till talet z, som ligger ungefär 1,7 åt vänster och 1 uppåt.
-mato2 6.09 9cfafb184f | Koordinatsystem med x från 0 till 3 och y från 0 till 3. Grafen är en kurva genom (0; 0), (1; 1,4), (2; 2) och (3; 2,4).
-fy1 2.27 c666d353d4 | Tunn rektangulär guldfolie med arean 0,50 m² och massan 1,0 g. Tjockleken t är okänd.
-fy1 2.258 ee16110c9c | Tre likadana termometrar. En i smältande is, 0 °C, visar 0,8 °C. En i kokande vatten, 100 °C, visar 100,6 °C. Den tredje visar 50,7 °C.
-fy1 4.292 4cd3e585ea | Kula med massan 25 kg som hänger stilla i ett snöre.
+mato2 6.09 150c32d506 | Koordinatsystem med x från 0 till 3 och y från 0 till 3. Grafen är en kurva genom (0; 0), (1; 1,4), (2; 2) och (3; 2,4).
+fy1 2.27 87dc43df74 | Tunn rektangulär guldfolie med arean 0,50 m² och massan 1,0 g. Tjockleken t är okänd.
+fy1 2.258 e97d62bf0f | Tre likadana termometrar. En i smältande is, 0 °C, visar 0,8 °C. En i kokande vatten, 100 °C, visar 100,6 °C. Den tredje visar 50,7 °C.
+fy1 4.292 f12cd343b2 | Kula med massan 25 kg som hänger stilla i ett snöre.
 fy1 7.3 72672cc1a4 | Kärl med 4,0 liter vatten som har temperaturen 12 °C. En doppvärmare med effekten 400 W är nedsänkt i vattnet.
 fy1 7.12 4c2db720fb | Solen strålar 700 W/m² mot en solfångare med arean 4,0 m². Från solfångaren går 45 % vidare till vattnet.
 fy1 8.329 425b14455c | Parallella fältlinjer åt höger i ett homogent fält med fältstyrkan 3 500 V/m. Punkten B ligger 8,0 cm till höger om punkten A, längs en fältlinje.
@@ -135,10 +135,10 @@ fy1 3.462 d01f1f0dc9 | Drönarens väg från start: en pil 60 m åt höger, en p
 fy1 3.463 bd7819874a | Två pilar från samma punkt. Före stöten: 6 m/s österut. Efter stöten: 8 m/s norrut.
 fy1 3.464 2a71777402 | Ån sedd ovanifrån, 120 m bred. Strömmen är 3 m/s åt höger. Båtens hastighetspil 5 m/s pekar från södra stranden snett uppåt vänster.
 fy1 8.934 3ba0598b4c | En kopparledare går från en elcentral till ett vägguttag.
-fy2 4.21 6bd02a6cdf | Energinivåer för väte: n = 1, n = 2, n = 3 och n = 4. Avståndet mellan nivåerna minskar uppåt.
-fy2 4.37 f22e85ccf8 | En positiv partikel rör sig åt höger mellan två laddade plattor. Magnetfältet är riktat in i pappret och det elektriska fältet nedåt.
+fy2 4.21 d24fe7e59d | Energinivåer för väte: n = 1, n = 2, n = 3 och n = 4. Avståndet mellan nivåerna minskar uppåt.
+fy2 4.37 75e3e18711 | En positiv partikel rör sig åt höger mellan två laddade plattor. Magnetfältet är riktat in i pappret och det elektriska fältet nedåt.
 fy2 5.46 7dafb17052 | Strålningskurva med våglängder upp till 3 000 nm. Kurvan har sitt maximum vid 970 nm. Det synliga området är markerat.
-fy2 4.527 5e61578777 | Energinivåer för väte: n = 1, n = 2 och n = 3. Avståndet mellan nivåerna minskar uppåt.
+fy2 4.527 04d31248c5 | Energinivåer för väte: n = 1, n = 2 och n = 3. Avståndet mellan nivåerna minskar uppåt.
 ma1 0.01 8f2b2754f8 | Tallinje från 0,0 till 1,0 med 10 lika stora delar.
 ma1 0.04 b17fd4a4df | Tallinje från 0,20 till 0,30 med 10 lika stora delar.
 ma1 0.07 13df456b6e | Tallinje från 0,60 till 0,70 med 10 lika stora delar.
@@ -203,7 +203,7 @@ mato1 3.371 73f15aac7c | Koordinatsystem utan skala. Grafen är en parabel som f
 mato1 3.569 efc656b347 | Rektangel med sidorna x och y.
 mato1 3.573 0094897a71 | Rektangulär affisch med en mindre rektangel för trycket inuti. Affischens bredd och höjd är markerade.
 mato1 4.06 65611e1da9 | Enhetscirkel där en radie till punkten P bildar vinkeln 120° med den positiva x-axeln.
-mato1 4.11 c82fb5696f | Enhetscirkel där en radie till punkten P bildar vinkeln 210° med den positiva x-axeln.
+mato1 4.11 9717d315de | Enhetscirkel där en radie till punkten P bildar vinkeln 210° med den positiva x-axeln.
 mato1 4.16 c6cd0db4cb | Enhetscirkel där en radie till punkten P bildar vinkeln 300° med den positiva x-axeln.
 mato1 4.50 36e542ba96 | Geometrisk tillväxt: 800 visningar dag 1, sedan gånger 2,5 till dag 2 och gånger 2,5 till dag 3, och så vidare.
 mato1 4.104 49befd6fb9 | En 6,0 m lång stege lutar mot en vägg och bildar vinkeln 68° med marken. Stegen når höjden h på väggen.
@@ -244,8 +244,8 @@ mato1 1.898 8ed136d800 | Tabell med tre kända funktionsvärden: x = 0 ger 1, x 
 mato1 1.899 6c77a2fafc | Tabell över ett andragradspolynom: p(−1) = 6, p(0) = 3 och p(2) = 9.
 mato1 1.905 c3e8251d5d | Tabell med två nollställen: p(1) = 0 och p(−2) = 0.
 mato1 1.912 84b47f83a7 | Tabell med faktorer och nollställen: x − a ger nollstället a, x + 2 ger −2 och x − 4 ger 4.
-mato1 4.533 1dd86a85a0 | Triangel ABC där sidan AB är 60 m, vinkeln A är 55° och vinkeln B är 75°.
-mato1 4.556 3ece66743d | Triangel ABC där AB är 8 cm, AC är 6 cm och BC är 11 cm.
+mato1 4.533 0b2c45456f | Triangel ABC där sidan AB är 60 m, vinkeln A är 55° och vinkeln B är 75°.
+mato1 4.556 f2eed227c0 | Triangel ABC där AB är 8 cm, AC är 6 cm och BC är 11 cm.
 mato2 1.137 f0fa207c78 | Koordinatsystem med x från 0 till 2π och y från −1 till 3. Kurvan börjar i (0; −1), har sin topp i (π; 3) och slutar i (2π; −1).
 mato2 1.452 ddc27f5155 | Cirkelsektor med radien 4,5 cm och båglängden 6,3 cm. Medelpunktsvinkeln är okänd.
 mato2 1.453 a55528fbcb | Cirkelsektor med radien 5 cm och arean A. Medelpunktsvinkeln är okänd.
@@ -280,28 +280,28 @@ ma1 0.31 4db35d1d38 | Tallinje från 0,200 till 0,210 med 10 lika stora delar.
 ma1 0.37 80dad9cf74 | Tallinje från 0,300 till 0,310 med 10 lika stora delar.
 ma1 0.37 465cb9f580 | Tallinje från 0,30 till 0,40 med 10 lika stora delar.
 fy1 4.79 bb4e0fdfa6 | Skylten på sin fot. Tyngdkraften verkar nedåt mitt över foten, och tippkanten är markerad vid fotens högra kant.
-fy1 4.400 497cf161fc | Två lika långa pilar från en punkt: normalkraften N uppåt och tyngdkraften nedåt.
-fy1 4.401 575bb5dcb0 | Två lika långa pilar från en punkt: kraften från sladden uppåt och tyngdkraften nedåt.
-fy1 4.402 6d2788eff7 | En enda pil från en punkt: tyngdkraften nedåt.
-fy1 4.403 2e6b82262c | Två lika långa pilar från en punkt: lyftkraften uppåt och tyngdkraften nedåt.
-fy1 4.137 a89b5da8a2 | En bil som kör åt höger. Tyngdkraften verkar nedåt, en normalkraft uppåt vid varje hjulpar, drivkraften åt höger vid hjulet och motståndet åt vänster.
-fy1 4.404 11ae78da07 | Fyra pilar från en punkt: normalkraften uppåt och tyngdkraften nedåt är lika långa, drivkraften åt höger och motståndet åt vänster är lika långa.
-fy1 4.405 e61da0a905 | Fyra pilar från en punkt: tyngdkraften nedåt, en kortare normalkraft uppåt, kraften från repet snett uppåt åt höger och friktionen åt vänster.
-fy1 4.406 ec264e6493 | Två lika långa pilar från en punkt: normalkraften från vågen uppåt och tyngdkraften nedåt.
-fy1 4.407 a9ee4e51aa | Tre pilar från en punkt: tyngdkraften rakt nedåt, normalkraften vinkelrätt ut från planet och friktionen nedför planet.
-fy1 4.146 2233609f5c | Kloss mot en vägg till vänster. Handens kraft verkar åt vänster, väggens normalkraft åt höger, friktionen uppåt längs väggen och tyngdkraften nedåt.
-fy1 4.409 1f5638929f | Två lika långa pilar från en punkt: lyftkraften uppåt och tyngdkraften nedåt.
-fy1 4.410 16091e70f6 | Fyra pilar från en punkt: normalkraften uppåt och tyngdkraften nedåt är lika långa. Drivkraften åt höger är längre än luftmotståndet åt vänster.
-fy1 4.149 7bbf19ccbf | Fyra pilar från klossen: normalkraften uppåt och tyngdkraften nedåt är lika långa. Snörets kraft åt höger är längre än friktionen åt vänster.
-fy1 4.149 cff859c48e | Två pilar från den hängande vikten: tyngdkraften nedåt är längre än snörets kraft uppåt.
-fy1 4.411 a03c6c5a7d | Tre pilar från en punkt: normalkraften uppåt och tyngdkraften nedåt är lika långa, och motståndet verkar åt vänster.
-fy1 4.171 f1cc0fce28 | Ballong mot ett tak. Lyftkraften 70 mN verkar uppåt. Tyngdkraften 49,1 mN och takets normalkraft 20,9 mN verkar nedåt.
-fy1 4.412 8bd42f4d83 | Två pilar från en punkt: tyngdkraften nedåt är längre än normalkraften från vågen uppåt.
-fy1 4.200 a5f8492d74 | Två staplade böcker. På den övre verkar tyngdkraften nedåt och normalkraften från den undre boken uppåt.
-fy1 4.220 4c12f1a347 | Vågrät underarm med armbågen till vänster. Muskelkraften verkar uppåt 4,0 cm från armbågen, hantelns tyngdkraft nedåt 32 cm från armbågen.
-fy1 4.262 1723bf20aa | Kloss mot en vägg till vänster. Kraften F verkar åt vänster, väggens normalkraft åt höger, friktionen uppåt längs väggen och tyngdkraften nedåt.
+fy1 4.400 1cc8932dbe | Två lika långa pilar från en punkt: normalkraften N uppåt och tyngdkraften nedåt.
+fy1 4.401 38d1af40a4 | Två lika långa pilar från en punkt: kraften från sladden uppåt och tyngdkraften nedåt.
+fy1 4.402 38421947a7 | En enda pil från en punkt: tyngdkraften nedåt.
+fy1 4.403 1db0393bf7 | Två lika långa pilar från en punkt: lyftkraften uppåt och tyngdkraften nedåt.
+fy1 4.137 d5d1ed1c0a | En bil som kör åt höger. Tyngdkraften verkar nedåt, en normalkraft uppåt vid varje hjulpar, drivkraften åt höger vid hjulet och motståndet åt vänster.
+fy1 4.404 9511b218d3 | Fyra pilar från en punkt: normalkraften uppåt och tyngdkraften nedåt är lika långa, drivkraften åt höger och motståndet åt vänster är lika långa.
+fy1 4.405 c7082c9cb6 | Fyra pilar från en punkt: tyngdkraften nedåt, en kortare normalkraft uppåt, kraften från repet snett uppåt åt höger och friktionen åt vänster.
+fy1 4.406 d038808bca | Två lika långa pilar från en punkt: normalkraften från vågen uppåt och tyngdkraften nedåt.
+fy1 4.407 8160be4dda | Tre pilar från en punkt: tyngdkraften rakt nedåt, normalkraften vinkelrätt ut från planet och friktionen nedför planet.
+fy1 4.146 fbdfa9fbed | Kloss mot en vägg till vänster. Handens kraft verkar åt vänster, väggens normalkraft åt höger, friktionen uppåt längs väggen och tyngdkraften nedåt.
+fy1 4.409 92a89f6946 | Två lika långa pilar från en punkt: lyftkraften uppåt och tyngdkraften nedåt.
+fy1 4.410 05568698fa | Fyra pilar från en punkt: normalkraften uppåt och tyngdkraften nedåt är lika långa. Drivkraften åt höger är längre än luftmotståndet åt vänster.
+fy1 4.149 3808c67005 | Fyra pilar från klossen: normalkraften uppåt och tyngdkraften nedåt är lika långa. Snörets kraft åt höger är längre än friktionen åt vänster.
+fy1 4.149 0a2678b8f9 | Två pilar från den hängande vikten: tyngdkraften nedåt är längre än snörets kraft uppåt.
+fy1 4.411 949b6abbf7 | Tre pilar från en punkt: normalkraften uppåt och tyngdkraften nedåt är lika långa, och motståndet verkar åt vänster.
+fy1 4.171 ec4b7dab45 | Ballong mot ett tak. Lyftkraften 70 mN verkar uppåt. Tyngdkraften 49,1 mN och takets normalkraft 20,9 mN verkar nedåt.
+fy1 4.412 5da469d1aa | Två pilar från en punkt: tyngdkraften nedåt är längre än normalkraften från vågen uppåt.
+fy1 4.200 28207357e2 | Två staplade böcker. På den övre verkar tyngdkraften nedåt och normalkraften från den undre boken uppåt.
+fy1 4.220 6a94dbae42 | Vågrät underarm med armbågen till vänster. Muskelkraften verkar uppåt 4,0 cm från armbågen, hantelns tyngdkraft nedåt 32 cm från armbågen.
+fy1 4.262 71b7f79f46 | Kloss mot en vägg till vänster. Kraften F verkar åt vänster, väggens normalkraft åt höger, friktionen uppåt längs väggen och tyngdkraften nedåt.
 fy1 4.272 b0e613d01b | Stången i de två fjädrarna, 150 N/m till vänster och 250 N/m till höger. Vikten på 4,0 kg hänger 0,625L från vänster fäste, närmare den styvare fjädern.
-fy1 4.292 61bcae1100 | Kula med två lika långa pilar: kraften från snöret uppåt och tyngdkraften nedåt.
+fy1 4.292 305ffe2ff1 | Kula med två lika långa pilar: kraften från snöret uppåt och tyngdkraften nedåt.
 fy1 8.10 5acebbaa35 | Polspänningen U mot strömmen I. De fyra mätpunkterna ligger längs en rät linje som börjar i 1,5 V och sjunker till cirka 0,8 V vid 1,8 A.
 fy1 8.10 973208b4b0 | Linjen för polspänningen förlängd tills den skär strömaxeln vid 3,8 A, där spänningen är noll.
 fy1 8.13 cb999391dd | Effekten i den yttre resistorn mot resistansen R. Kurvan stiger snabbt till sitt största värde vid R = 0,60 Ω och sjunker sedan långsamt.
@@ -499,7 +499,7 @@ mato1 2.610 b2a0b268df | Grafen till f′ är en stigande rät linje som skär x
 mato1 2.617 390100df5c | Grafen till f′ är en parabel med en minimipunkt. Den skär x-axeln i x = −2 och x = 3.
 mato1 2.647 4b2e23dcc0 | Grafen till f′ är en parabel som ligger ovanför x-axeln och nuddar den i x = 1.
 mato1 2.655 30f24e34a7 | Grafen till f′ kommer nedifrån till vänster, skär x-axeln i x = −2, x = 0 och x = 3 och fortsätter uppåt till höger.
-mato1 3.1234 07d7e332fa | Grafen till f′ är en parabel genom (0, 3), (1, 0), (2, −1), (3, 0) och (4, 3).
+mato1 3.1234 8bc285247c | Grafen till f′ är en parabel genom (0, 3), (1, 0), (2, −1), (3, 0) och (4, 3).
 mato1 4.429 837daac0c1 | Enhetscirkel. En radie går till en punkt i andra kvadranten.
 mato1 4.434 8d057d247c | Enhetscirkel. En radie går rakt upp längs y-axeln.
 mato1 4.442 3ee42afcc9 | Enhetscirkel. En radie går till en punkt i första kvadranten, närmare x-axeln än y-axeln.
@@ -513,13 +513,13 @@ mato1 4.472 e8efc1590d | Enhetscirkel. En radie går åt vänster längs x-axeln
 mato1 4.174 f1b0ca59d2 | Enhetscirkel med punkten P i fjärde kvadranten.
 mato1 4.183 622fea249a | Enhetscirkel med punkten P i andra kvadranten.
 mato1 4.314 051e532eb0 | Två vägar går från samma korsning, 12 km respektive 9 km. Vinkeln mellan dem är 68°.
-mato1 5.10 130fc7c1fe | Rektangulärt odlingsland längs en vägg. Sidan längs väggen är x m och sidorna ut från väggen är y m.
-mato1 1.919 118ef46e40 | En sträcka från start till en mellanpunkt är (x + 1)/5 km och en sträcka därifrån till mål är (2x − 1)/5 km.
-mato1 1.921 2bdce63059 | En sträcka från start till en mellanpunkt är 6 km och körs med farten x km/h. Sträckan därifrån till mål är 6 km och körs med farten 2x km/h.
-mato1 4.534 ca35d4898e | Triangel ABC. Vinkeln A är 35° och vinkeln B är 65°. Sidan a är mitt emot A och sidan b är mitt emot B.
-mato1 4.535 016f2f0917 | Triangel ABC. Vinkeln A är 45°, vinkeln B är 60° och vinkeln C är 75°.
-mato1 4.541 a8a9bfd2dd | Triangel ABC. Vinkeln A är 60°, vinkeln B är 80° och sidan AB är 10 cm. En streckad linje går från C till punkten D på AB.
-mato1 4.552 c040f21a77 | Triangel ABC. Sidan AB är 14 cm, sidan AC är 10 cm och sidan BC är 12 cm. En streckad linje går från C till mittpunkten M på AB.
+mato1 5.10 a003b19b42 | Rektangulärt odlingsland längs en vägg. Sidan längs väggen är x m och sidorna ut från väggen är y m.
+mato1 1.919 3dee1566c5 | En sträcka från start till en mellanpunkt är (x + 1)/5 km och en sträcka därifrån till mål är (2x − 1)/5 km.
+mato1 1.921 4e25a0bdbb | En sträcka från start till en mellanpunkt är 6 km och körs med farten x km/h. Sträckan därifrån till mål är 6 km och körs med farten 2x km/h.
+mato1 4.534 068bfc86a5 | Triangel ABC. Vinkeln A är 35° och vinkeln B är 65°. Sidan a är mitt emot A och sidan b är mitt emot B.
+mato1 4.535 6fbc25848c | Triangel ABC. Vinkeln A är 45°, vinkeln B är 60° och vinkeln C är 75°.
+mato1 4.541 9774fc12b3 | Triangel ABC. Vinkeln A är 60°, vinkeln B är 80° och sidan AB är 10 cm. En streckad linje går från C till punkten D på AB.
+mato1 4.552 b34c351684 | Triangel ABC. Sidan AB är 14 cm, sidan AC är 10 cm och sidan BC är 12 cm. En streckad linje går från C till mittpunkten M på AB.
 ma1 4.02 8f2d540f9b | Rätvinklig triangel. Hypotenusan är 11 m och bildar vinkeln 41° med den vågräta kateten x.
 ma1 4.13 edc0d51a0d | Två rätvinkliga trianglar med gemensam lodrät katet x. Den stora har hypotenusan 120 cm och vinkeln 28° mot marken. Den lilla har den vågräta kateten y och vinkeln 42°.
 ma1 4.17 89ec21ce4a | Cirkel med medelpunkten O. En rätvinklig triangel har radien r som hypotenusa. Den vågräta kateten är 6,2 cm och bildar vinkeln 24° med radien.
@@ -544,7 +544,7 @@ ma1 7.101 5dd8033353 | En modellbil sedd från sidan. Modellen är 24 cm lång. 
 ma1 7.207 20338eb807 | Ritning av ett hus i skala 1:100. Långsidan är 12 m i verkligheten. Längden på ritningen har ett frågetecken.
 ma1 7.411 50add54c43 | Ritning av ett rum i skala 1:50. Väggen är 12 cm på ritningen.
 ma1 7.415 c6bc34e809 | En modellbåt sedd från sidan. Modellen är 45 cm lång. Skalan är 1:20.
-ma1 8.12 6727b4440b | Rätvinklig triangel. Den vågräta kateten är 8,0 m och den lodräta kateten är h. Vinkeln mot marken är 25°.
+ma1 8.12 526964efdd | Rätvinklig triangel. Den vågräta kateten är 8,0 m och den lodräta kateten är h. Vinkeln mot marken är 25°.
 matf1 1.07 8c6fdec780 | Venndiagram i grundmängden U. Cirklarna A, B och C överlappar varandra så att det också finns ett område som ligger i alla tre.
 matf1 1.09 8c6fdec780 | Venndiagram i grundmängden U. Cirklarna A, B och C överlappar varandra så att det också finns ett område som ligger i alla tre.
 matf1 1.13 dbd797d2b3 | Venndiagram i grundmängden U. Cirklarna A, B och C överlappar varandra så att det också finns ett område som ligger i alla tre.
@@ -581,15 +581,15 @@ mato2 3.77 dbe73d7da0 | Grafen till f(x) = 3(4 − x²)/16 från x = 0 till x = 
 mato2 3.116 b4683c4f3e | Området under den räta linjen y = x + 1 från x = 0 till x = 2 är färgat.
 mato2 4.166 a45b952511 | Polynomdivision av 2x³ + 3x² − 8x − 12 med x + 2. Kvotens tre termer är rutorna A, B och C. Först subtraheras D, sedan återstår −x² − 8x. Därefter subtraheras E, sedan återstår −6x − 12. Till sist subtraheras F och resten är 0.
 mato2 4.172 a0ff9ede2f | Polynomdivision av x³ + 2x² − 5x + 1 med x − 2. Kvoten är x² plus ruta A gånger x plus ruta B. Först subtraheras x³ − 2x², sedan återstår 4x² − 5x. Därefter subtraheras 4x² − 8x, sedan återstår 3x + 1. Till sist subtraheras 3x − 6 och resten är ruta C.
-mato2 6.03 9f2c28a5e6 | Det komplexa talplanet. Punkten z har realdelen −3 och imaginärdelen 4.
-fy1 2.2 457d814ce2 | Två kuber av samma metall. Den lilla har sidan 2,0 cm och massan 84 g. Den stora har sidan 4,0 cm.
-fy1 2.137 1e81bc2f4b | Två lika stora kuber med sidan 6,0 cm, en av trä och en av aluminium.
-fy1 2.147 462ed1d19f | Två lika stora kuber, en av titan och en av aluminium.
-fy1 4.220 32e9a1ff55 | En vågrät underarm med en hantel i handen. Muskeln fäster 4,0 cm från armbågen och hantelns tyngdpunkt är 32 cm från armbågen.
-fy1 6.8 1c30c63782 | En punkt i vatten, 15 m under vattenytan.
-fy1 6.67 2cfbf2036c | En punkt i vatten, 6,5 m under vattenytan.
-fy1 6.70 f52f3f4da6 | En punkt i vatten, 30 m under vattenytan.
-fy1 6.128 b798adea98 | En luftbubbla i vatten, 12,0 m under vattenytan.
+mato2 6.03 81400fff65 | Det komplexa talplanet. Punkten z har realdelen −3 och imaginärdelen 4.
+fy1 2.2 4a9f2e3a19 | Två kuber av samma metall. Den lilla har sidan 2,0 cm och massan 84 g. Den stora har sidan 4,0 cm.
+fy1 2.137 59c5be005f | Två lika stora kuber med sidan 6,0 cm, en av trä och en av aluminium.
+fy1 2.147 bf31d8085f | Två lika stora kuber, en av titan och en av aluminium.
+fy1 4.220 0b599b32e7 | En vågrät underarm med en hantel i handen. Muskeln fäster 4,0 cm från armbågen och hantelns tyngdpunkt är 32 cm från armbågen.
+fy1 6.8 51cf27493c | En punkt i vatten, 15 m under vattenytan.
+fy1 6.67 70ae7067ae | En punkt i vatten, 6,5 m under vattenytan.
+fy1 6.70 292cd8d0b7 | En punkt i vatten, 30 m under vattenytan.
+fy1 6.128 d532ac541d | En luftbubbla i vatten, 12,0 m under vattenytan.
 fy1 6.10 c93db627fd | Hydraulisk press. Pumpkolven har radien 1,5 cm och trycks ner med 100 N. Lyftkolven har radien 5,0 cm. Kraften F på arbetsstycket har ett frågetecken.
 fy1 6.242 dddf2bfc36 | Hydraulisk press. Pumpkolven har diametern 2,0 cm och trycks ner med 120 N. Lyftkolven har diametern 8,0 cm. Kraften F på arbetsstycket har ett frågetecken.
 fy1 6.42 309773ac16 | Hydraulisk domkraft. Pumpkolven har arean 4,0 cm² och trycks ner 25 cm. Lyftkolven har arean 120 cm² och bär en bil som ska lyftas 15 cm.
@@ -607,27 +607,27 @@ fy1 6.49 b3d84ee739 | En ballong med 520 m³ helium bär en korg med last.
 fy1 6.78 a1baf4fa23 | En heliumballong med radien 20 cm bär en last.
 fy1 6.282 49cc9c3806 | En ballong med 0,030 m³ gas bär en last.
 fy1 6.285 ded62a4778 | En heliumballong bär en last på 20,0 g. Ballongens volym har ett frågetecken.
-fy1 6.111 9cea8c4a20 | En planka på 2,4 kg flyter i vatten. En del av plankan är under vattenytan.
+fy1 6.111 60015ae1ec | En planka på 2,4 kg flyter i vatten. En del av plankan är under vattenytan.
 fy1 7.2 2996d01df0 | Ett hus med 95 m² vägg och 18 m² fönster. Det är 20 °C inne och 2 °C ute.
 fy1 7.37 5e34839b30 | Energiflöden i en motor. Bränsle tillförs, 40 kW blir nyttig effekt och resten blir spillvärme.
 fy1 5.233 f6c2e13b2d | En fjäder med fjäderkonstanten 25,0 N/m är utdragen 0,450 m från sitt ospända läge av kraften F.
 fy1 5.341 81a57f3694 | En fjäder med fjäderkonstanten 80 N/m är utdragen 0,20 m från sitt ospända läge.
 fy1 5.355 bf01e3223b | En fjäder är utdragen 0,10 m från sitt ospända läge. Fjäderkonstanten k har ett frågetecken.
-fy2 2.17 33cec640d5 | Sinuskurva med tiden t på den horisontella axeln. Perioden T är markerad mellan två toppar.
-fy2 2.19 33cec640d5 | Sinuskurva med tiden t på den horisontella axeln. Perioden T är markerad mellan två toppar.
-fy2 2.20 33cec640d5 | Sinuskurva med tiden t på den horisontella axeln. Perioden T är markerad mellan två toppar.
-fy2 2.21 33cec640d5 | Sinuskurva med tiden t på den horisontella axeln. Perioden T är markerad mellan två toppar.
-fy2 2.27 33cec640d5 | Sinuskurva med tiden t på den horisontella axeln. Perioden T är markerad mellan två toppar.
-fy2 2.48 33cec640d5 | Sinuskurva med tiden t på den horisontella axeln. Perioden T är markerad mellan två toppar.
-fy2 2.46 afabcad9fd | Sinuskurva med sträckan x på den horisontella axeln. Våglängden λ är markerad mellan två toppar.
-fy2 2.47 afabcad9fd | Sinuskurva med sträckan x på den horisontella axeln. Våglängden λ är markerad mellan två toppar.
-fy2 2.71 afabcad9fd | Sinuskurva med sträckan x på den horisontella axeln. Våglängden λ är markerad mellan två toppar.
-fy2 2.106 afabcad9fd | Sinuskurva med sträckan x på den horisontella axeln. Våglängden λ är markerad mellan två toppar.
-fy2 2.109 afabcad9fd | Sinuskurva med sträckan x på den horisontella axeln. Våglängden λ är markerad mellan två toppar.
-fy2 2.113 afabcad9fd | Sinuskurva med sträckan x på den horisontella axeln. Våglängden λ är markerad mellan två toppar.
-fy2 1.67 0cc84fa972 | Början av bollens bana från marken mot en mur. Målet är 23 m från bollen och ribban är 2,44 m upp. Höjdskalan är förstorad.
-fy2 1.71 bea44140ec | En boll sparkas med farten v₀ i vinkeln θ mot en mur. Målet är 23 m från bollen och ribban är 2,44 m upp. Höjdskalan är förstorad.
-fy2 1.74 1a258a020c | Början av bollens bana från en punkt ovanför marken. Målet är 24 m från bollen och ribban är 2,44 m upp. Höjdskalan är förstorad.
+fy2 2.17 ad521ee024 | Sinuskurva med tiden t på den horisontella axeln. Perioden T är markerad mellan två toppar.
+fy2 2.19 ad521ee024 | Sinuskurva med tiden t på den horisontella axeln. Perioden T är markerad mellan två toppar.
+fy2 2.20 ad521ee024 | Sinuskurva med tiden t på den horisontella axeln. Perioden T är markerad mellan två toppar.
+fy2 2.21 ad521ee024 | Sinuskurva med tiden t på den horisontella axeln. Perioden T är markerad mellan två toppar.
+fy2 2.27 ad521ee024 | Sinuskurva med tiden t på den horisontella axeln. Perioden T är markerad mellan två toppar.
+fy2 2.48 ad521ee024 | Sinuskurva med tiden t på den horisontella axeln. Perioden T är markerad mellan två toppar.
+fy2 2.46 32cc928efb | Sinuskurva med sträckan x på den horisontella axeln. Våglängden λ är markerad mellan två toppar.
+fy2 2.47 32cc928efb | Sinuskurva med sträckan x på den horisontella axeln. Våglängden λ är markerad mellan två toppar.
+fy2 2.71 32cc928efb | Sinuskurva med sträckan x på den horisontella axeln. Våglängden λ är markerad mellan två toppar.
+fy2 2.106 32cc928efb | Sinuskurva med sträckan x på den horisontella axeln. Våglängden λ är markerad mellan två toppar.
+fy2 2.109 32cc928efb | Sinuskurva med sträckan x på den horisontella axeln. Våglängden λ är markerad mellan två toppar.
+fy2 2.113 32cc928efb | Sinuskurva med sträckan x på den horisontella axeln. Våglängden λ är markerad mellan två toppar.
+fy2 1.67 32d05460cd | Början av bollens bana från marken mot en mur. Målet är 23 m från bollen och ribban är 2,44 m upp. Höjdskalan är förstorad.
+fy2 1.71 526c9991a1 | En boll sparkas med farten v₀ i vinkeln θ mot en mur. Målet är 23 m från bollen och ribban är 2,44 m upp. Höjdskalan är förstorad.
+fy2 1.74 a33b9f735c | Början av bollens bana från en punkt ovanför marken. Målet är 24 m från bollen och ribban är 2,44 m upp. Höjdskalan är förstorad.
 fy2 6.329 d9222fa390 | Ett rymdskepp rör sig åt höger med farten 0,80c. I skeppet är det 1,0 s mellan hjärtslagen.
 fy2 3.517 61ddfd1cc0 | Tabell med mätningar med samma stav. Vid 1,0 m/s är spänningen 50 mV, vid 2,0 m/s är den 100 mV och vid 3,0 m/s är den 150 mV.
 mato1 2.85 d00af8554e | Grafen till f kommer nedifrån, går genom (−1, 2), (0, 0) och (1, −2) och fortsätter uppåt.
@@ -644,3 +644,156 @@ mato1 2.175 75744c3fdf | Grafen till f kommer nedifrån, går genom (−2, 0), (
 mato1 2.180 ae19e837f8 | Grafen till f kommer nedifrån, går genom (−1, −1), (0, 0) och (1, 1) och fortsätter uppåt. Den är flack nära origo.
 mato1 3.155 94afbe3de6 | Grafen till f är en rät linje från (0, −2) till (5, 3). Den skär x-axeln i x = 2.
 fy1 9.70 a143941393 | Diagram över bindningsenergin per nukleon i MeV mot masstalet A. Kurvan går från (2; 1,1) brant upp till (4; 7,1) och sedan genom (12; 7,7), (26; 8,5), (56; 8,8), (100; 8,5), (150; 8,2) och (238; 7,6).
+fy1 4.51 e178d585fe | Vågrät bom som är 4,0 m lång, med en axel i vänstra änden. Bommens tyngdkraft är ritad 2,0 m till höger om axeln. En motvikt m sitter 0,50 m till vänster om axeln.
+fy1 4.72 bf9e184cbf | Vev och trumma på samma axel. Handkraften F pekar nedåt, vinkelrätt mot veven, 0,35 m från axeln. Trumman har radien 0,080 m och hinken på 12 kg hänger i ett rep från trummans kant.
+fy1 4.219 6bddc5686c | Gungbräda med stödet i mitten. Barnet på 45 kg sitter 3,0 m till vänster om stödet och barnet på 35 kg 3,0 m till höger. Barnet på 25 kg sitter på det okända avståndet x från stödet, på den högra sidan.
+fy1 4.251 9a2d8d8a28 | Kran med en motvikt på 9500 kg till vänster om leden och en last på 2800 kg 7,7 m till höger. Avståndet till motvikten är x.
+fy1 4.288 660dbf3cdf | Gungbräda med stödet i mitten. Barnet på 35 kg sitter 1,5 m till vänster om stödet. Ett barn med okänd massa m sitter 1,0 m till höger.
+fy1 4.505 b2e9711046 | En 3,0 m lång gungbräda med stödet i mitten. Anna, 18 kg, sitter längst ut på sin sida, 1,5 m från stödet. Britta, 24 kg, sitter på andra sidan på ett okänt avstånd från stödet.
+fy1 4.1005 1217913c19 | En vagn med två krafter åt höger, 18 N och 7 N, och kraften F åt vänster.
+fy1 4.1457 035276c7ef | En bil kör uppför en rak backe som lutar 12 grader. Farten är konstant.
+fy1 5.611 70b6968bcf | Energistaplar för två lägen. I läge A är lägesenergin 40 J och rörelseenergin 20 J, totalt 60 J. I läge B är lägesenergin 15 J och rörelseenergin okänd, totalt 60 J.
+fy1 5.821 b8072428c0 | Två skridskoåkare står stilla på isen och skjuter ifrån varandra. Alice, 50 kg, får farten 3,0 m/s åt vänster. Bo, 75 kg, åker åt höger med okänd fart.
+fy1 6.549 fbf89045a0 | Samma kloss i två lägen. I båda trycker den på bordet med 12 N. I läge A är kontaktytan 0,04 m² och i läge B 0,02 m².
+fy1 4.754 4e165b2e96 | Två vagnar med en hoptryckt fjäder mellan sig. Pilen B på A pekar åt vänster från vagn A och pilen A på B åt höger från vagn B. Båda är 8 N.
+fy1 6.35 ace5c5f2b3 | Ett flöte i vattenytan med en tredjedel av volymen ovanför ytan. Under flötet hänger ett blysänke och ett bete, båda helt under vattnet.
+fy1 6.83 8b2738be9e | En stängd spruta. Före kompressionen är volymen 20 ml och efter 8,0 ml.
+fy1 8.18 11992b7053 | Krets med ett batteri på 12 V. Strömmen går först genom R₁ på 100 Ω. Sedan ligger R₂ på 200 Ω parallellt med en gren som bara har en brytare. Brytaren är ritad öppen.
+fy1 8.90 b37df4ab4d | Krets med ett batteri på 12 V. Strömmen går först genom R₁ på 40 Ω. Sedan ligger R₂ på 60 Ω parallellt med en gren som bara har en brytare. Brytaren är ritad öppen.
+fy1 8.134 a0e703a787 | Krets med ett batteri med okänd spänning U. Strömmen går först genom R₁ på 150 Ω och delar sig sedan mellan R₂ på 300 Ω och R₃ på 600 Ω. Amperemetern sitter i serie med R₃.
+fy1 8.154 ac2490282d | Krets med ett batteri på 12 V. Strömmen går först genom R₁ på 100 Ω och delar sig sedan mellan R₂ på 200 Ω, R₃ på 300 Ω och R₄ på 600 Ω.
+fy1 8.33 836c82fbbd | Tre laddade kulor i en rät vinkel. Den vänstra har laddningen +5,0 nC och ligger 4,0 cm till vänster om den övre högra, som har +3,0 nC. Den nedre har +5,0 nC och ligger 3,0 cm rakt under den övre högra.
+fy1 8.160 ec92a57342 | Tre laddade kulor i en rät vinkel. Den vänstra har laddningen +4,0 nC och ligger 3,0 cm till vänster om den nedre högra, som har +5,0 nC. Den övre har −6,0 nC och ligger 4,0 cm rakt ovanför den nedre högra.
+fy1 8.348 5cf92b5876 | Laddningen +2,0 µC till vänster och laddningen −2,0 µC till höger, 0,20 m från varandra. Punkten P ligger mitt emellan dem.
+fy1 8.350 7b5a51101d | Två fält i punkten P: 1600 N/C åt höger och 1000 N/C uppåt. Det resulterande fältet E pekar snett uppåt höger och är okänt.
+fy1 8.353 96c0ff8471 | Två fält i punkten P: 1500 N/C åt höger och 900 N/C uppåt. Det resulterande fältet E pekar snett uppåt höger och är okänt.
+fy1 8.356 1cdebd5f13 | Två fält i punkten P: 1800 N/C åt höger och 1200 N/C uppåt. Det resulterande fältet E pekar snett uppåt höger och är okänt.
+fy1 8.359 74a6a291e7 | Två fält i punkten P: 1700 N/C åt höger och 1100 N/C uppåt. Det resulterande fältet E pekar snett uppåt höger och är okänt.
+fy1 8.351 5bb2e54adb | Laddningen +3,0 µC ligger 0,34 m till vänster om punkten P och laddningen −3,0 µC 0,34 m till höger om P.
+fy1 8.354 9b4da941a3 | Laddningen +3,0 µC ligger 0,32 m till vänster om punkten P och laddningen −3,0 µC 0,32 m till höger om P.
+fy1 8.357 b54e2eb457 | Laddningen +3,0 µC ligger 0,30 m till vänster om punkten P och en likadan laddning +3,0 µC 0,30 m till höger om P.
+fy1 8.360 2cd29b90d9 | Laddningen +3,0 µC ligger 0,36 m till vänster om punkten P och laddningen −3,0 µC 0,36 m till höger om P.
+fy1 8.316 d79362b993 | Tre laddningar på rad: +4,0 µC till vänster, +1,0 nC i mitten och +8,0 µC till höger. Det är 0,32 m mellan den mittersta och var och en av de yttre.
+fy1 8.520 c880e64b8c | Tre laddade kulor. O i origo har laddningen +2,0 nC. A ligger 0,20 m till vänster om O och har +3,0 nC. B ligger 0,30 m ovanför O och har −4,0 nC.
+fy1 8.529 93cacd0470 | Två parallella grenar kopplade till 12 V. Den vänstra har 6,0 Ω överst och 3,0 Ω underst. Den högra har den okända resistansen R överst och 4,0 Ω underst. En amperemeter mellan grenarnas mittpunkter visar 0,00 A.
+fy1 8.730 c549ccf8cf | Batteri A har ems 12 V och inre resistans 0,20 Ω. Batteri B har ems 12 V och inre resistans 1,0 Ω. Den yttre resistorn är 4,0 Ω.
+fy2 2.11 4b38b1f796 | En kloss trycker ihop en fjäder 8,0 cm. När fjädern släpps glider klossen uppför en ramp som lutar 30 grader och når höjden h.
+fy2 2.93 2bc656fa14 | Lodrätt rör som är öppet upptill och har vatten i botten. Vattenytan är markerad i två lägen, 0,185 m och 0,555 m under den öppna änden.
+fy2 2.135 5444d3b5cc | Tre pipor. Pipa A är 0,80 m lång och öppen i båda ändar. Den har buk i båda ändar och en nod i mitten. Pipa B är 0,60 m lång och stängd nedtill. Den har nod nedtill, buk upptill och ytterligare en nod däremellan. Pipa C är 0,45 m lång och stängd nedtill. Den har nod nedtill och buk upptill.
+fy2 3.100 5d4844dc0f | Två raka ledare med strömmen riktad ut ur pappret. Den ena ligger 3,0 cm rakt ovanför punkten A och den andra 4,5 cm till höger om A.
+fy2 3.573 69be520263 | Böjd ledare från A till B i ett fält in i pappret. Ledaren går först i en båge uppåt och sedan i en båge nedåt. B ligger på samma höjd som A, tre skalstreck längre åt höger. Ett skalstreck är 1,0 cm.
+fy2 3.579 83eca10650 | En rak ledare med strömmen I åt höger genom två fältzoner. I den vänstra zonen, som är 12 cm lång, är fältet 30 mT in i pappret. I den högra, som är 8,0 cm lång, är fältet 20 mT ut ur pappret.
+ma1 4.116 fc3a77f2ad | Rätvinklig triangel med kateterna 8,0 cm och 6,0 cm och hypotenusan 10,0 cm. Vinkeln v ligger mellan kateten på 8,0 cm och hypotenusan.
+ma1 4.122 248517ffaf | Rätvinklig triangel med kateterna 8,0 cm och 6,0 cm och hypotenusan 10,0 cm. Vinkeln v ligger mellan kateten på 8,0 cm och hypotenusan, och vinkeln u mellan kateten på 6,0 cm och hypotenusan.
+ma1 5.601 85495cb74f | Träddiagram för två lottningar. Första grenen tjej har en okänd sannolikhet och kille har 2/5. Efter tjej är sannolikheten 5/9 för tjej och 4/9 för kille. Efter kille är den 6/9 för tjej och 3/9 för kille.
+mato1 4.04 b1a28c67a2 | Tillåtet område med hörnen (0, 0), (0, 6), (4, 4) och (6, 0).
+mato1 4.09 b935b7082a | Tillåtet område med hörnen (0, 0), (0, 5), (3, 5), (7, 1) och (7, 0).
+mato1 4.302 58b443a8d2 | Tillåtet område med hörnen (0, 0), (0, 4), (2, 6), (6, 2) och (7, 0).
+mato1 4.300 ea790b70fa | Tillåtet område med hörnen (0, 0), (0, 6), (4, 4) och (8, 0).
+mato1 4.270 c62f2746cb | Triangel med sidorna 8 cm och 11 cm och vinkeln 37 grader mellan dem. Den tredje sidan är okänd.
+mato1 4.271 71cb855a99 | Triangel med sidorna 7 cm och 10 cm och vinkeln 52 grader mellan dem. Den tredje sidan är okänd.
+mato1 4.272 e9a0fdc49e | Triangel med sidorna 6 cm och 9 cm och vinkeln 68 grader mellan dem. Den tredje sidan är okänd.
+mato1 4.296 e2f4f5ca70 | Mönster i fyra steg. Steg 1 har 1 ruta, steg 2 har 2 rutor, steg 3 har 4 rutor och steg 4 har 8 rutor.
+mato1 4.232 db3183ed30 | Mönster i fyra steg. Steg 1 har 1 ruta, steg 2 har 2 rutor, steg 3 har 4 rutor och steg 4 har 8 rutor.
+mato1 4.306 3e3ec749a3 | Tillåtet område med hörnen (0, 0), (0, 4), (4, 2) och (6, 0).
+mato1 4.408 c26d8d3296 | Tillåtet område med hörnen (0, 0), (0, 4), (3, 2) och (5, 0).
+mato1 4.301 3068163bba | Tillåtet område med hörnen (0, 0), (0, 5), (3, 5) och (7, 0).
+mato1 4.303 b47c250791 | Tillåtet område med hörnen (0, 0), (0, 8), (5, 3) och (7, 0).
+mato1 4.199 02211421ef | Tillåtet område med hörnen (0, 0), (0, 9), (6, 6) och (9, 0).
+mato1 4.220 6884255b28 | Tillåtet område för bageriet med hörnen (0, 0), (0, 20), (10, 10) och (15, 0).
+mato1 4.222 ec81c0388b | Tillåtet område för de två produkterna med hörnen (0; 0), (0; 7), (4,4; 4,8) och (6; 0).
+mato1 4.257 4e4dfab02e | Tillåtet område ovanför båda begränsningslinjerna. Hörnen är (0; 15), (3,6; 4,2) och (12; 0), och området fortsätter uppåt och åt höger.
+mato1 4.260 8761b94575 | Tillåtet område ovanför båda begränsningslinjerna. Hörnen är (0; 12), (4,2; 3,6) och (15; 0), och området fortsätter uppåt och åt höger.
+mato1 3.20 bc18cd6370 | Rektangel med sidorna x och 20 − x.
+mato1 3.341 5977dc8fa4 | Rektangel med sidorna x och 14 − x.
+mato1 3.406 4e00095300 | Rektangel med sidorna x och 36 − x och diagonalen d.
+mato1 3.387 4c983921cb | Två lika stora hagar bredvid varandra mot en vägg. Djupet är x och den yttre sidan längs med väggen är 96 − 3x.
+mato1 3.405 622ab8d5eb | Tre lika stora rastgårdar bredvid varandra mot en vägg. Djupet är x och den yttre sidan längs med väggen är 120 − 4x.
+mato1 3.247 4dd3ca6e39 | Den räta linjen f(x) = x + 2 från (0, 2) till (4, 6). Området mellan linjen och x-axeln är skuggat.
+mato1 4.505 72727e4d24 | Vinkeln A är 35 grader, sidan b är 10 och sidan a är 7. Från C når sidan a strålen från A i två lägen, B₁ och B₂.
+ma1 5.606 33fe2b9770 | Hugos träddiagram. Första dragningen: röd 5/8 och blå 3/8. Efter röd: röd 5/8 och blå 3/7. Efter blå: röd 5/7 och blå 2/7.
+mato2 1.14 3a319f40b3 | Sinuskurva med största värdet 3 vid x = −π/2, π/2 och 3π/2 och minsta värdet −1 vid x = 0 och π.
+mato2 1.100 7d9a137dad | Sinuskurva med största värdet 5 vid x = π/4 och minsta värdet 1 vid x = 3π/4. En streckad vågrät linje är ritad vid y = 3.
+mato2 1.37 b1f91e09d9 | Sinuskurva med största värdet 3 vid x = 5π/6 och minsta värdet −1 vid x = 11π/6.
+mato2 1.322 c0374374d8 | Kurva med största värdet 3 vid x = 0, π och 2π och minsta värdet −1 vid x = π/2 och 3π/2.
+mato2 3.44 183f0c8800 | Graf av räta linjestycken från origo till (2, 2), vidare till (5, −2) och till (8, 1).
+mato2 1.179 cbab90d4bc | Tomt koordinatsystem för egen skiss, med x från 0 till 2π och y från −3 till 3.
+mato2 1.180 d6af022076 | Tomt koordinatsystem för egen skiss, med x från 0 till 4π och y från −3 till 3.
+mato2 1.187 4a41bd99ba | Koordinatsystem med x från 0 till 2π och y från −3 till 3. Kurvan y = sin x är streckad, och det finns plats för en egen skiss.
+mato2 1.188 041fb90362 | Koordinatsystem med x från 0 till 4π och y från −3 till 3. Kurvan y = cos x är streckad, och det finns plats för en egen skiss.
+fy1 3.314 11bd586cdc | Kraften F på 25 N ritad från origo snett uppåt höger. Vinkeln v mellan kraften och den positiva x-axeln är 58°.
+fy1 3.315 d0c551449f | Kraften F på 17 N ritad från origo snett uppåt höger. Vinkeln v mellan kraften och den positiva x-axeln är 25°.
+fy1 3.316 403a7aacc8 | Kraften F på 25 N ritad från origo snett uppåt höger. Vinkeln v mellan kraften och den positiva x-axeln är 74°.
+fy1 3.321 9343b32cfa | Kraften F på 23 N ritad från origo snett uppåt vänster. Vinkeln v mellan kraften och den negativa x-axeln är 45°.
+fy1 3.323 51b9f08d19 | Kraften F på 11 N ritad från origo snett nedåt vänster. Vinkeln v mellan kraften och den negativa x-axeln är 41°.
+fy1 3.325 801a66a9ab | Kraften F på 27 N ritad från origo snett nedåt höger. Vinkeln v mellan kraften och den positiva x-axeln är 57°.
+fy1 3.322 63eed0a0af | Kraften F på 24 N ritad från origo snett uppåt vänster. Vinkeln v är 152° och mäts moturs från den positiva x-axeln.
+fy1 3.324 4eb9a7e0bf | Kraften F på 23 N ritad från origo snett nedåt vänster. Vinkeln v är 257° och mäts moturs från den positiva x-axeln.
+fy1 3.334 4862b76bfd | Två krafter från origo. F₁ är 19 N och pekar längs den positiva x-axeln. F₂ är 27 N och pekar snett uppåt höger, 51° från den positiva x-axeln.
+fy1 3.335 d42044f671 | Två krafter från origo. F₁ är 19 N och pekar längs den positiva x-axeln. F₂ är 27 N och pekar snett uppåt vänster, 51° från den negativa x-axeln.
+fy1 3.336 a4a1316c0e | Två krafter från origo. F₁ är 24 N och pekar snett uppåt höger, 33° från den positiva x-axeln. F₂ är 22 N och pekar rakt uppåt.
+fy1 3.337 9dd41ab5f9 | Två krafter från origo. F₁ är 18 N och pekar längs den positiva x-axeln. F₂ är 18 N och pekar snett nedåt vänster, 45° från den negativa x-axeln.
+fy1 3.341 3cd5186c4f | Två krafter från origo. F₁ är 32 N och pekar snett uppåt höger, 18° från den positiva x-axeln. F₂ är 37 N och är vriden ytterligare 53° moturs från F₁.
+fy1 3.342 16456fb01f | Två krafter från origo. F₁ är 23 N och pekar snett uppåt höger, 65° från den positiva x-axeln. F₂ är 21 N och är vriden ytterligare 76° moturs från F₁.
+fy1 3.343 a896570f66 | Två krafter från origo. F₁ är 20 N och pekar snett nedåt höger, 30° från den negativa y-axeln. F₂ är 20 N och pekar snett nedåt vänster, 60° från den negativa y-axeln.
+fy1 3.344 b91d5762f7 | Två krafter från origo. F₁ är 330 N och pekar snett uppåt höger, 52° från den positiva x-axeln. F₂ är 361 N och pekar snett nedåt höger, 19° från den positiva x-axeln.
+fy1 8.747 02f1dd588b | Grenen R₁–R₂ parallellt med R₃ och en voltmeter, i serie med R₄. Batteriet ger 12 V.
+fy1 8.749 c58503add1 | R₁ i serie med tre parallellkopplade resistorer R₂, R₃ och R₄. Batteriet ger 6,0 V.
+fy1 8.754 82d7819dab | Två slingor 20 Ω och 30 Ω parallellt, i serie med 8,0 Ω. Batteriet ger 24 V.
+fy1 8.756 c00d0cf03b | L₁ i serie med L₂, parallellt med L₃, alla 12 Ω. Batteriet ger 4,5 V.
+fy1 8.762 290e42e6f1 | L₁ i serie med parallellkopplade L₂ och L₃. Batteriet ger 4,5 V.
+fy1 8.763 877f5106e1 | L₁, L₂ och L₃ i serie, brytare parallellt med L₃. Batteriet ger 4,5 V.
+fy1 8.779 c93e7b3d41 | L₁ i serie med parallellkopplade L₂ och L₃. Batteriet ger 6,0 V.
+fy1 8.782 9c8f6a47e9 | R₁ i serie med R₂ och R₃, som är parallellkopplade. Batteriet ger 6,0 V.
+fy1 8.783 08fa1e3ee9 | R₁ i en gren, R₂ och R₃ i serie i den andra. Batteriet ger 9,0 V.
+fy1 8.785 015b49fcd0 | Amperemetern A₁ i huvudledningen, R₁ = 10 Ω med A₂ och R₂ = 20 Ω med A₃ i var sin gren. Batteriet ger 6,0 V.
+fy1 8.786 3d13e8d7b1 | R₁ i serie med R₂ och R₃ parallellt, och R₄ med en brytare som tredje gren. Batteriet ger 12 V.
+fy1 8.789 a469c89975 | A₁ i huvudledningen, R₂ med A₂ parallellt med R₃, R₁ i serie. Batteriet ger 9,0 V.
+fy1 8.793 afcdb5675f | R₁ i en gren, R₂ och R₃ i serie i den andra. Batteriet ger 6,0 V.
+fy1 8.799 817a81e2d5 | R₁ i serie med L₁ och L₂ i en gren parallellt med L₃ = 15 Ω. Batteriet ger 12 V.
+fy1 8.802 220951b9f9 | L₁ = 18 Ω i serie med tre parallellkopplade lampor på 18 Ω. Batteriet ger 12 V.
+fy1 8.809 a306366f09 | L₁ i serie med L₄ parallellt med L₂ = 8,0 Ω och L₃ = 4,0 Ω i serie. Batteriet ger 9,0 V.
+fy1 8.660 e7034f435f | Seriekrets med ett batteri och tre likadana lampor, numrerade 1, 2 och 3. Batteriet ger 9,0 V.
+fy1 8.800 aef97a819e | Säkring i serie med kokplatta, kaffebryggare och brödrost parallellt. Kretsen är kopplad till 230 V.
+fy1 4.222 25413f95e2 | Krafter på en kloss i vila på ett lutande plan. Kontaktkrafterna angriper där planet möter klossen.
+fy1 6.46 887f048c48 | En sten vägs med kraftmätare. I luft visar den 5,6 N och helt nedsänkt i vatten 3,4 N.
+fy1 6.72 b57efff6bc | En sten vägs med kraftmätare. I luft visar den 12,0 N och helt nedsänkt i vatten 7,5 N.
+fy1 6.276 1bf9b1cdde | En stenbit vägs med kraftmätare. I luft visar den 9,8 N och helt nedsänkt i vatten 6,3 N.
+fy1 6.278 fbe825b3f7 | En sten vägs med kraftmätare. I luft visar den 11,5 N och helt nedsänkt i vatten 6,5 N.
+fy1 6.323 489592a95a | En stenbit vägs med kraftmätare. I luft visar den 8,0 N och helt nedsänkt i vatten 5,5 N.
+fy1 6.113 f5c8f6f12c | En järnbit hänger i en kraftmätare och är helt nedsänkt i vatten. Kraftmätarens värde är okänt.
+fy1 6.132 c7d8e4511f | En stålmutter hänger i en kraftmätare och är helt nedsänkt i vatten. Kraftmätaren visar 0,550 N.
+fy1 6.283 03b4eb374a | Ett träblock hålls under vattenytan av ett snöre som är fäst i botten.
+fy1 2.151 75748b1db8 | En träbit med densiteten 0,75 g/cm³ flyter stilla i en okänd vätska med 60 procent av sin volym under ytan.
+fy1 5.207 afb7b075fd | En tvättkorg dras 5,0 m åt höger med kraften 85 N, riktad snett uppåt höger. Vinkeln mot golvet är okänd.
+fy1 5.208 b62e00dec3 | En kälke dras åt höger med kraften 240 N, riktad 30,0° snett uppåt.
+fy1 5.229 a13f9ec3af | En kloss dras 4,5 m åt höger med kraften 40 N, riktad 30° snett uppåt.
+fy1 5.211 19516d1ace | En vagn dras 26 m uppför en ramp som lutar 20°. Dragkraften F pekar uppför rampen och friktionen på 40 N nedför.
+fy1 4.851 5d6a9fcfdb | En pulka i en backe. Tyngdkraftens komposant 36 N är ritad nedför backen och friktionskraften f, som är okänd, uppför backen längs underlaget.
+fy1 3.714 62cfc2f501 | Ett barn på 30 kg i en rutschkana som lutar 35 grader, ritat som en låda. Tyngdkraften mg pekar rakt nedåt.
+fy1 3.716 20b904fa54 | En pallyft på 250 kg på en ramp som lutar 15 grader, ritad som en låda. Tyngdkraften mg pekar rakt nedåt.
+fy2 1.25 70e410c15b | En lina skjuts ut snett uppåt från en 28 m hög klippkant.
+fy1 4.980 31ddc6f678 | Friläggning av klossen på 1,0 kg. Normalkraften pekar uppåt, tyngdkraften nedåt och snörkraften åt höger.
+fy1 4.981 eb36f28e49 | Friläggning av klossen på 1,0 kg. Normalkraften pekar uppåt, tyngdkraften nedåt och snörkraften åt höger.
+fy1 4.981 295d1a4765 | Friläggning av klossarna på 1,0 kg och 2,0 kg, var för sig. På klossen på 2,0 kg pekar snörkraften Fs1 åt vänster och Fs2 åt höger.
+fy1 4.983 1f5cfcffb1 | Friläggning av klossen på 1,0 kg. Normalkraften pekar uppåt, tyngdkraften nedåt och snörkraften åt höger. Friktionskraften pekar åt vänster längs underlaget.
+fy1 4.984 d857af64af | Friläggning av klossen på 1,0 kg. Snörkraften pekar uppåt och tyngdkraften nedåt.
+fy1 4.985 00b97911e2 | Friläggning av klossen på 1,0 kg. Snörkraften pekar uppåt och tyngdkraften nedåt.
+fy1 4.985 29b4ca0083 | Friläggning av den nedersta klossen, 4,0 kg. Snörkraften pekar uppåt och tyngdkraften nedåt.
+fy1 4.986 a3a8fcff09 | Friläggning av klossen på 2,0 kg. Normalkraften pekar uppåt, tyngdkraften nedåt och snörkraften åt höger.
+fy1 4.987 de4fb711ce | Friläggning av klossen på 2,0 kg. Normalkraften pekar uppåt, tyngdkraften nedåt och snörkraften åt höger.
+fy1 4.987 70f25db699 | Friläggning av den nedersta klossen, 3,0 kg. Snörkraften pekar uppåt och tyngdkraften nedåt.
+fy1 4.988 e7c129bc7c | Friläggning av klossen på 3,0 kg. Normalkraften pekar uppåt, tyngdkraften nedåt och snörkraften åt höger.
+fy1 4.988 f531adb3a9 | Friläggning av den hängande klossen på 1,0 kg. Snörkraften pekar uppåt och tyngdkraften nedåt.
+fy1 4.989 3d398269da | Friläggning av klossen på 1,0 kg. Normalkraften pekar uppåt, tyngdkraften nedåt och snörkraften åt höger. Friktionskraften pekar åt vänster längs underlaget.
+fy1 4.990 6cb418957a | Friläggning av klossen på 1,0 kg. Normalkraften pekar uppåt, tyngdkraften nedåt och snörkraften åt höger. Friktionskraften pekar åt vänster längs underlaget.
+fy1 4.990 7163f2a033 | Friläggning av den nedersta klossen, 2,0 kg. Snörkraften pekar uppåt och tyngdkraften nedåt.
+fy1 4.991 ea95181602 | Friläggning av klossen på 1,0 kg. Snörkraften pekar uppåt och tyngdkraften nedåt.
+fy1 4.992 42b278b583 | Friläggning av klossen på 1,0 kg. Snörkraften pekar uppåt och tyngdkraften nedåt.
+fy1 4.992 53f0f86b82 | Friläggning av klossen på 3,0 kg. Snörkraften pekar uppåt och tyngdkraften nedåt.
+fy1 4.993 066ceae59c | Friläggning av klossen på 2,0 kg. Snörkraften pekar uppåt och tyngdkraften nedåt.
+fy1 4.993 d23becd51b | Friläggning av klossen på 3,0 kg. Snörkraften pekar uppåt och tyngdkraften nedåt.
+fy1 4.998 ea53f801ed | Friläggning av hinken på 18 kg. Repkraften pekar uppåt och tyngdkraften nedåt.
+fy1 4.999 50216be187 | Friläggning av den hängande vikten på 2,0 kg. Snörkraften pekar uppåt och tyngdkraften nedåt.
+fy1 4.1001 57d0056a40 | Friläggning av klossarna m och 3m, var för sig. På båda pekar snörkraften uppåt och tyngdkraften nedåt.
+fy1 8.897 ad65823ab5 | Tre bilder av samma två kulor med laddningarna +2 nC och −6 nC. Bild 1 har lika långa pilar inåt. Bild 2 har olika långa pilar inåt. Bild 3 har lika långa pilar utåt.

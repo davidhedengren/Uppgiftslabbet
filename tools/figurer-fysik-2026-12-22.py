@@ -55,7 +55,7 @@ FJARDE = [('x="0" y="39" ' + _IBM + 'S₁', 'x="-24" y="4" ' + _IBM.replace('mid
 # (gammalt, nytt) i figurerna
 BYT = {
     ('fy1', '9.7'): [('aria-label="Papper stoppar alfa, aluminium stoppar beta och bly dämpar gamma"', 'aria-label="Alfa-, beta- och gammastrålning riktas mot papper, aluminium och bly"'),
-                     ('<title>Förenklad jämförelse av strålskydd</title>', '<title>Strålning mot papper, aluminium och bly</title>'),
+                     ('<title>Förenklad jämförelse av strålskydd</title>', '<title>Alfa-, beta- och gammastrålning riktas mot papper, aluminium och bly</title>'),
                      ('>Förenklad jämförelse av strålskydd</text>', '>Strålning mot tre material</text>'),
                      ('x2="292" y2="137"', 'x2="192" y2="137"'), ('points="302,137 292,132 292,142"', 'points="202,137 192,132 192,142"'),
                      ('x2="435" y2="194"', 'x2="192" y2="194"'), ('points="445,194 435,189 435,199"', 'points="202,194 192,189 192,199"'),
