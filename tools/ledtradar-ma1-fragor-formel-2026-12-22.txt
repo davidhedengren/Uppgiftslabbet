@@ -7346,7 +7346,7 @@
 
 ## 3.127
 ? Hur många betalningar blir det på 10 år? Hur stor del av 1 350 är 780?
-?b Hur mycket större är 162 000 än lånet?
+?b Hur många betalningar blir det på 10 år? Hur mycket större är summan än lånet?
 
 ## 3.256
 ? Hur mycket ränta ger varje konto? Vad är kvar på B när avgiften är dragen?

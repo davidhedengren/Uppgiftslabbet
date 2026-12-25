@@ -93,7 +93,7 @@
 ## 2.168
 ? Vad händer med de tre villkoren om \(a=0\)? Vilken lutning får linjen annars?
 ## 2.170
-? Vad kostar resan innan bilen har börjat rulla? Hur mycket kostar själva kilometrarna?
+? Vad kostar leveransen innan budet har börjat cykla? Hur mycket kostar själva kilometrarna?
 ## 2.171
 ? Hur mycket ändras funktionsvärdet när \(x\) ökar med 3? Vad säger \(f(0)\) om funktionen?
 ## 2.174
@@ -169,7 +169,7 @@
 ## 2.333
 ? Vilken del av uttrycket är värdet vid start? Vilket tecken ska ändringen ha?
 ## 2.334
-? Vad kostar resan innan bilen har börjat rulla? Vilken del av priset beror på sträckan?
+? Vad kostar leveransen innan budet har börjat cykla? Vilken del av priset beror på sträckan?
 ## 2.358
 ? Vad ska stå i stället för \(x\), och vad ska uttrycket bli lika med?
 ## 2.359

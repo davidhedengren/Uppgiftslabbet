@@ -152,13 +152,13 @@
 4.396 1 | Kraftens lodräta komposant är riktad uppåt och bär en del av tyngden. Normalkraften är därför mindre än tyngdkraften.
 4.398a 1 | Kraftens lodräta komposant är riktad uppåt och bär en del av tyngden. Normalkraften är därför mindre än tyngdkraften.
 4.449 1 | Kraftens lodräta komposant är riktad uppåt och bär en del av tyngden. Normalkraften är därför mindre än tyngdkraften.
-4.545d 1 | Kraftens lodräta komposant är riktad uppåt och bär en del av tyngden. Normalkraften är därför mindre än tyngdkraften.
+4.545d 1 | Kraftens lodräta komposant är riktad uppåt och bär en del av tyngden. Normalkraften är därför mindre än tyngdkraften, som är \(25{,}0\cdot9{,}82=245{,}5\) N.
 4.546b 1 | Kraftens lodräta komposant är riktad uppåt och bär en del av tyngden. Normalkraften är därför mindre än tyngdkraften.
 4.549a 1 | Kraftens lodräta komposant är riktad uppåt och bär en del av tyngden. Normalkraften är därför mindre än tyngdkraften.
 4.549b 1 | Kraftens lodräta komposant är riktad uppåt och bär en del av tyngden. Normalkraften är därför mindre än tyngdkraften.
 4.551b 2 | Kraftens lodräta komposant är riktad uppåt och bär en del av tyngden. Normalkraften är därför mindre än tyngdkraften.
 4.398b 1 | Kraftens lodräta komposant är riktad nedåt och trycker mot underlaget. Normalkraften är därför större än tyngdkraften.
-4.545c 1 | Kraftens lodräta komposant är riktad nedåt och trycker mot underlaget. Normalkraften är därför större än tyngdkraften.
+4.545c 1 | Kraftens lodräta komposant är riktad nedåt och trycker mot underlaget. Normalkraften är därför större än tyngdkraften, som är \(25{,}0\cdot9{,}82=245{,}5\) N.
 4.547b 1 | Kraftens lodräta komposant är riktad nedåt och trycker mot underlaget. Normalkraften är därför större än tyngdkraften.
 4.550 1 | Kraftens lodräta komposant är riktad nedåt och trycker mot underlaget. Normalkraften är därför större än tyngdkraften.
 4.551a 1 | Kraftens lodräta komposant är riktad nedåt och trycker mot underlaget. Normalkraften är därför större än tyngdkraften.
@@ -207,7 +207,7 @@
 4.646b 1 | Det övre snöret bär båda vikterna och belastas därför mest. Tillsammans har de massan 7,00 kg.
 
 # Omgång 255: energi, drivkraft och fjädrar i serie
-4.181d 1 | Båda fjädrarna dras ut med samma kraft.
+4.181d 1 | Båda fjädrarna dras ut med samma kraft, \(0{,}50\cdot9{,}82=4{,}91\) N.
 4.340 1 | Båda fjädrarna dras ut med samma kraft.
 4.275 2 | Båda fjädrarna dras ut med samma kraft.
 4.306 1 | Båda fjädrarna dras ut med samma kraft. Den totala fjäderkonstanten blir därför mindre än var och en av dem.
@@ -226,7 +226,7 @@
 5.574a 1 | Cyklisten trampar inte. Luftmotståndet är då lika stort som tyngdkraftens komposant nedför.
 5.574b 1 | Både luftmotståndet och tyngdkraftens komposant är riktade bakåt.
 5.575b 1 | Både motståndskraften och tyngdkraftens komposant är riktade bakåt.
-5.575c 2 | Både motståndskraften och tyngdkraftens komposant är riktade bakåt.
+5.575c 2 | Både motståndskraften och tyngdkraftens komposant är riktade bakåt. Komposanten är \(60\cdot9{,}82\sin4{,}0^\circ\approx41{,}10\) N.
 5.582b 1 | Drivkraften och tyngdkraftens komposant är båda riktade nedför. Tillsammans är de lika stora som motståndskraften.
 5.583a 1 | Vid konstant fart är dragkraften lika stor som tyngdkraftens komposant längs rälsen.
 5.584 1 | På plan väg finns bara luftmotståndet. I backen tillkommer tyngdkraftens komposant.
@@ -251,7 +251,7 @@
 5.550 3 | Dragkraften tillför energi. Lägesenergin som byggs upp och friktionens värme dras ifrån.
 5.216a 1 | På väg upp blir rörelseenergin både lägesenergi och värme genom luftmotståndet.
 5.537a 1 | På väg upp blir rörelseenergin både lägesenergi och värme genom luftmotståndet.
-5.216b 1 | På väg ner blir en del av lägesenergin värme genom luftmotståndet. Resten blir rörelseenergi.
+5.216b 1 | På väg upp var luftmotståndets arbete \(\dfrac{2{,}0\cdot20^2}{2}-294{,}6=105{,}4\) J, där 294,6 J är \(mgh\). Kraften är alltså \(\dfrac{105{,}4}{15}\approx7{,}027\) N. På väg ner blir en del av lägesenergin värme genom luftmotståndet. Resten blir rörelseenergi.
 5.537b 1 | På väg ner blir en del av lägesenergin värme genom luftmotståndet. Resten blir rörelseenergi.
 5.496 3 | På väg upp blir rörelseenergin lägesenergi och värme. Resten är kvar som rörelseenergi på toppen.
 5.493c 1 | På väg upp blir rörelseenergin lägesenergi och värme. Resten är kvar som rörelseenergi på toppen.

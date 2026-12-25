@@ -9,7 +9,7 @@ const cases=[
 ];
 test('Kretsar: numeriska svar följer oberoende beräkningar från frågornas givna data',()=>{for(const[id,value]of cases)near(q(id).rättSvar,value,id);assert.equal(cases.length,66);});
 test('Fristående kort räknas från egna avrundade data',()=>{
- for(const[id,part,v]of[['8.8',1,.573*10],['8.8',2,.573*100],['8.28',1,1.72e-8*8/1.96e-7],['8.28',2,.701*3],['8.61',1,.0541*.15],['8.157',1,885/30],['8.424',1,2*Math.sqrt(1.116e-7/2.56/Math.PI)*1e3],['8.436',1,.095*.0877/(.0552+.0877)]])near(q(id).spelDelar[part].rättSvar,v,id);
+ for(const[id,part,v]of[['8.8',1,.573*10],['8.8',2,.573*100],['8.28',1,1.72e-8*8/1.96e-7],['8.28',2,.70*3],['8.61',1,.0541*.15],['8.157',1,885/30],['8.424',1,2*Math.sqrt(1.116e-7/2.56/Math.PI)*1e3],['8.436',1,.095*.0877/(.0552+.0877)]])near(q(id).spelDelar[part].rättSvar,v,id);
  for(const id of ['8.8','8.28','8.61','8.76','8.80','8.82','8.84','8.157','8.158','8.416','8.424','8.435','8.436','8.473'])for(const p of q(id).spelDelar){assert.ok(p.t);assert.ok(p.ledtrad);assert.doesNotMatch(p.t,/från [ab]\)|föregående del|svaret ovan/);}
 });
 test('Diameterformlerna kvadrerar hela radien och lampan använder kabelns ström',()=>{
