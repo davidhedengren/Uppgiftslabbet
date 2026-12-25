@@ -318,7 +318,7 @@ Kvoten \(\dfrac{N}{l}\), strömmen och spiken är desamma. Fältet är då lika 
 ## 3.388
 ? Vilken formel gäller för en lång spole, och vilken gäller för en platt?
 ?a Vilka storheter bestämmer fältet i en lång spole?
-?b Hur starkt är fältet i solenoiden? Vilken formel gäller för en platt spole?
+?b Vilken formel gäller för en platt spole? Hur stor är spolens radie?
 # Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\)
 Solenoiden har ingen järnkärna, så \(\mu_r=1\).
 $ B=\frac{4\pi\cdot10^{-7}\cdot550\cdot1,50}{0,250}\approx4,147\cdot10^{-3}~T
@@ -391,7 +391,7 @@ $ r_2=0,120\cdot\frac{3,00}{5,00}=0,0720~m
 ## 3.397
 ? Hur många varv behövs? Hur mycket plats får varje varv?
 ?a Vilka storheter bestämmer fältet i en lång spole? Vilken av dem är okänd?
-?b Hur många varv har spolen? Hur lång tråd går åt till ett varv?
+?b Hur lång tråd går åt till ett varv?
 ?c Hur många varv ska få plats bredvid varandra på spolens längd?
 # Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\), lös ut \(N\)
 $ N=\frac{25\cdot10^{-3}\cdot1,0}{4\pi\cdot10^{-7}\cdot30}\approx663

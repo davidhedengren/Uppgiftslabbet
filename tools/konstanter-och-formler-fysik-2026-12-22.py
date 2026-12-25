@@ -34,7 +34,8 @@ VARDEN = [
     ('fy2', re.compile(r'1\{,\}496\\cdot ?10\^\{11\}'), re.compile(r'1,496'), '1 AU är 1,496·10¹¹ m.'),
     ('fy1', re.compile(r'1\{,\}496\\cdot ?10\^\{11\}'), re.compile(r'1,49|1,50'), 'Avståndet mellan jorden och solen är 1,496·10¹¹ m.'),
     ('fy2', re.compile(r'9\{,\}46\d?\\cdot ?10\^\{15\}'), re.compile(r'9,46'), '1 ljusår är 9,461·10¹⁵ m.'),
-    ('fy1', re.compile(r'9\{,\}46\d?\\cdot ?10\^\{15\}'), re.compile(r'9,46'), '1 ljusår är 9,461·10¹⁵ m.'),
+    # 3.132 a frågar efter ljusåret
+    ('fy1', re.compile(r'9\{,\}46\d?\\cdot ?10\^\{15\}'), re.compile(r'9,46|meter är ett ljusår'), '1 ljusår är 9,461·10¹⁵ m.'),
     ('fy2', re.compile(r'1\{,\}90\\cdot ?10\^\{27\}'), re.compile(r'1,90'), 'Jupiters massa är 1,90·10²⁷ kg.'),
     ('fy2', re.compile(r'6\{,\}371?\\cdot ?10\^6'), re.compile(r'6,37|6[ \u00a0]?37'), 'Jordens radie är 6,371·10⁶ m.'),
     ('fy1', re.compile(r'6\{,\}371?\\cdot ?10\^\{?6'), re.compile(r'6,37|6[ \u00a0]?37'), 'Jordens radie är 6,37·10⁶ m.'),

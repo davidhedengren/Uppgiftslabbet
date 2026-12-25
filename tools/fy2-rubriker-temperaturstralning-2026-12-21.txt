@@ -4,7 +4,7 @@
 $ \lambda_{\text{max}}=\frac{2,898\cdot10^{-3}}{3000}=966\cdot10^{-9}~m
 = Strålningen är starkast vid 970 nm. Det är infraröd strålning, utanför det synliga området.
 ## 4.8
-? Hur många gånger högre är temperaturen hos B? Hur beror våglängden och effekten på temperaturen?
+? Hur många gånger så hög är temperaturen hos B? Hur beror våglängden och effekten på temperaturen?
 # Wiens förskjutningslag: \(\lambda_{\text{max}}T=2,898\cdot10^{-3}\)
 Temperaturen hos B är dubbelt så hög. Våglängden är omvänt proportionell mot temperaturen och blir därför hälften så lång.
 # Stefan–Boltzmanns lag: \(P=\sigma AT^4\)

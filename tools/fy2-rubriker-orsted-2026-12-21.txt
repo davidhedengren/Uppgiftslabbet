@@ -20,7 +20,7 @@ $ \frac{1,6\cdot10^{-4}}{2}=8,0\cdot10^{-5}~T
 Mittpunkten ligger 6,0 cm från båda ledarna.
 $ B_1=\frac{4\pi\cdot10^{-7}\cdot8,0}{2\pi\cdot0,060}\approx2,67\cdot10^{-5}~T
 # Högerhandsregeln ger fältens riktning
-Strömmarna går åt motsatta håll, och punkten ligger på var sin sida om ledarna. Därför pekar båda fälten åt samma håll mellan ledarna, och de adderas.
+Strömmarna går åt motsatta håll, och ledarna ligger på var sin sida om punkten. Därför pekar båda fälten åt samma håll mellan ledarna, och de adderas.
 $ B=2\cdot2,67\cdot10^{-5}\approx5,3\cdot10^{-5}~T
 = Magnetfältet mitt emellan ledarna är 5,3·10⁻⁵ T. Bidragen adderas eftersom de har samma riktning.
 ## 3.43
@@ -29,6 +29,7 @@ $ B=2\cdot2,67\cdot10^{-5}\approx5,3\cdot10^{-5}~T
 Kalla avståndet från den svagare ledaren för \(x\) cm. Avståndet till den andra är då \(20-x\).
 $ \frac{6,0}{x}=\frac{10,0}{20-x}
 $ 6,0(20-x)=10,0x
+$ 16x=120
 $ x=\frac{120}{16}=7,5~cm
 # Fältens riktningar
 Mellan ledarna är fälten motsatt riktade och kan ta ut varandra. Utanför ledarna pekar båda fälten åt samma håll, så där kan fältet inte bli noll.
@@ -75,6 +76,7 @@ Bara där kan fälten bli lika stora.
 Avståndet till den högra ledaren är \(x\) cm och till den vänstra \(10+x\).
 $ \frac{6,0}{10+x}=\frac{1,5}{x}
 $ 6,0x=1,5(10+x)
+$ 4,5x=15
 $ x=\frac{15}{4,5}\approx3,3~cm
 = Avståndet x är 3,3 cm. Mellan ledarna pekar fälten åt samma håll, så nollpunkten måste ligga utanför.
 ## 3.145
@@ -197,6 +199,7 @@ Strömmarna går åt samma håll. Fältet är noll där de två fälten är lika
 Kalla avståndet från ledaren med 8,0 A för \(x\) cm. Avståndet till den andra är då \(10-x\).
 $ \frac{8,0}{x}=\frac{12}{10-x}
 $ 8,0(10-x)=12x
+$ 20x=80
 $ x=\frac{80}{20}=4,0~cm
 = Fältet är noll 4,0 cm från ledaren med strömmen 8,0 A.
 ## 3.367
@@ -208,7 +211,7 @@ $ I=\frac{2\pi\cdot0,12\cdot50\cdot10^{-6}}{4\pi\cdot10^{-7}}=30~A
 ? På vilket avstånd är fältet precis 1,7 mT?
 # Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\), lös ut \(r\)
 $ r=\frac{4\pi\cdot10^{-7}\cdot20,0}{2\pi\cdot1,7\cdot10^{-3}}\approx2,4\cdot10^{-3}~m
-= Personen kan komma så nära som 0,0024 m.
+= Personen kan komma så nära som 2,4 mm.
 ## 3.369
 ? Hur beror flödestätheten på strömmen och avståndet?
 # Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\), lös ut \(I\)
@@ -228,7 +231,7 @@ $ B=\frac{4\pi\cdot10^{-7}\cdot4,0\cdot10^{-10}}{2\pi\cdot1,5}\approx5,3\cdot10^
 $ I=\frac{9,0}{0,75}=12~A
 # Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\)
 $ B=\frac{4\pi\cdot10^{-7}\cdot12}{2\pi\cdot0,020}=1,2\cdot10^{-4}~T
-= Flödestätheten är 0,00012 T.
+= Flödestätheten är \(1,2\cdot10^{-4}\) T.
 ## 3.373
 ? Hur stort är fältet från den ena ledaren vid den andra? Vilken kraft ger det fältet?
 ?a Hur stort är fältet från den ena ledaren vid den andra? Vilken kraft per meter ger det fältet?
@@ -252,7 +255,7 @@ $ F=\frac{4\pi\cdot10^{-7}\cdot25\cdot25\cdot25}{2\pi\cdot0,040}\approx0,078~N
 Den magnetiska kraften på varje meter måste vara 0,080 N uppåt. Ledarna stöter alltså bort varandra, så strömmarna går åt motsatta håll.
 # Kraften per meter mellan parallella ledare: \(\dfrac{F}{l}=\dfrac{\mu_0I_1I_2}{2\pi r}\), lös ut \(r\)
 $ r=\frac{4\pi\cdot10^{-7}\cdot30,0\cdot60,0}{2\pi\cdot0,080}=4,5\cdot10^{-3}~m
-= Ledaren svävar på avståndet 0,0045 m.
+= Ledaren svävar på avståndet 4,5 mm.
 ## 3.375
 ? Vilken ström skapar fältet, och vilken ström går genom ledaren som påverkas?
 ?a Vilken ström skapar fältet? Hur långt är det till ledare 2?

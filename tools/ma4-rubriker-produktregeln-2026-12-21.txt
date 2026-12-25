@@ -78,7 +78,7 @@ $ g'(x)=1\cdot e^{3x}+x\cdot3e^{3x}
 $ g'(x)=e^{3x}(1+3x)
 c)
 # Kedjeregeln: \(\left(\ln u\right)'=\frac{u'}{u}\)
-$ h'(x)=\frac{2x}{x^2+4}
+$ h'(x)=\frac{6x}{3x^2+1}
 ## 2.53
 ? Jämför de två termerna med \(u'v+uv'\). Vilka funktioner kan \(u\) och \(v\) vara?
 # Jämför med produktregeln: \((uv)'=u'v+uv'\)

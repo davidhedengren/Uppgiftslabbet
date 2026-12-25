@@ -9,7 +9,7 @@
 ## 2.103
 ? Hur hör ljudnivån ihop med intensiteten? Över vilken yta har ljudet spridits på 6,0 m avstånd?
 ## 2.105
-? Hur många decibel skiljer det mellan punkterna? Hur många gånger större är då intensiteten i den närmaste?
+? Hur många decibel skiljer det mellan punkterna? Hur många gånger så stor är då intensiteten i den närmaste?
 ## 3.2
 ? Hur hör fältstyrkan ihop med spänningen och avståndet mellan plattorna? Vad är avståndet i meter?
 ?a Hur många volt faller spänningen för varje meter mellan plattorna?
@@ -32,11 +32,11 @@
 ## 6.34
 ? Hur många joule är 1,0 MeV? Hur hör viloenergin ihop med massan?
 ## 6.42
-? Hur stor är gammafaktorn vid den farten? Vad har protonen för viloenergi?
+? Hur stor är gammafaktorn vid den farten? Vad säger den om totalenergin jämfört med viloenergin?
 ## 6.43
 ? Vilka två delar består den totala energin av? Hur stor är gammafaktorn?
 ## 6.45
-? Hur många gånger större än viloenergin är rörelseenergin? Vad säger det om gammafaktorn?
+? Hur många gånger så stor som viloenergin är rörelseenergin? Vad säger det om gammafaktorn?
 ## 6.48
 ? Hur stor rörelseenergi får elektronen, i keV? Hur stor är den jämfört med viloenergin?
 ## 6.50
@@ -71,7 +71,7 @@
 ? Vad säger rödförskjutningen om farten? Hur hör farten ihop med avståndet?
 ?a Vilken av storheterna får du direkt av rödförskjutningen? Vilken lag ger sedan avståndet?
 ## 5.347
-? Hur definieras enheten parsec? Hur många ljusår är en parsec?
+? Hur definieras enheten parsec? Blir antalet ljusår större eller mindre än antalet parsec?
 ## 2.394
 ? Hur många våglängder får plats på strängen i grundtonen? Hur lång är våglängden?
 ## 2.179
@@ -79,7 +79,7 @@
 ?a Hur stor del av våglängden får plats i en öppen pipa i grundtonen? Hur lång är våglängden?
 ?b Vad måste finnas vid den stängda änden, en buk eller en nod? Hur stor del av våglängden får då plats?
 ## 6.66
-? Vilken viloenergi har elektronen? Hur många gånger större är den totala energin?
+? Hur många gånger så stor som viloenergin är den totala energin? Vilken del av den är rörelseenergi?
 ## 6.65
 ? Vad är 2,0 mg i kilogram? Hur hör massa och energi ihop?
 ## 6.67

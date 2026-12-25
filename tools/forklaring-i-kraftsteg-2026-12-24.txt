@@ -1,0 +1,289 @@
+# Omgång 253: kort, steg | förklaring som står mellan rubriken och uträkningen
+4.88b 1 | Klossarna rör sig tillsammans och kan ses som en enda kropp med massan 5,0 kg. Kraften 20 N är den enda yttre kraften längs underlaget.
+4.88c 1 | Båda klossarna har accelerationen \(\dfrac{20}{5{,}0}=4\) m/s². Den högra klossen har massan 2,0 kg.
+4.106 2 | Vikterna sitter ihop, så båda massorna ska accelereras. Skillnaden mellan tyngdkrafterna driver rörelsen.
+4.108 2 | När klossarna följs åt är \(F\) den enda yttre vågräta kraften på dem.
+4.110 2 | Drivkraften är den enda yttre kraften längs spåret, och den ska accelerera hela tåget.
+4.110 3 | Bakom koppel 1 finns två vagnar på 20 ton vardera, alltså 40 ton.
+4.110 4 | Bakom koppel 2 finns bara en vagn. Halva massan med samma acceleration ger halva kraften.
+4.160a 1 | Bilen och släpet har samma acceleration. Kraftsumman ska därför räcka till båda massorna.
+4.162 1 | Klossarna har samma acceleration, och fjädern är en inre del av systemet. Dragkraften 20 N är den enda yttre vågräta kraften.
+4.173c 1 | Snörkraften är den enda vågräta kraften på klossen. Accelerationen är \(\dfrac{9{,}82}{4{,}0}\) m/s², eftersom viktens tyngd 1,0 · 9,82 N accelererar både klossen och vikten, alltså 4,0 kg.
+4.234a 1 | Klossarna rör sig tillsammans, så kraften 24 N ska accelerera båda massorna.
+4.234b 1 | Kontaktkraften är den enda vågräta kraften på klossen. Båda klossarna har accelerationen \(\dfrac{24}{8{,}0}=3\) m/s².
+4.239 2 | Halva kedjan har massan 6,0 kg. Den bakre halvan dras framåt bara av spännkraften mitt på kedjan.
+4.284a 1 | Viktens tyngd driver rörelsen och friktionen på klossen bromsar. Snörets krafter på klossen och vikten är inre krafter och räknas inte med.
+4.284b 1 | Klossen och vikten har samma acceleration. Viktens tyngd driver rörelsen och friktionen på klossen bromsar.
+4.284c 1 | Farten bestäms av accelerationen. Viktens tyngd driver rörelsen och friktionen på klossen bromsar.
+4.284d 1 | Falltiden bestäms av accelerationen. Viktens tyngd driver rörelsen och friktionen på klossen bromsar.
+4.435 1 | Dragkraften verkar framåt och friktionen på båda lådorna bakåt. Kraften i snöret mellan lådorna är en inre kraft och räknas inte med.
+4.437 1 | Lådorna har samma acceleration. Dragkraften verkar framåt och friktionen på båda lådorna bakåt.
+4.439 1 | Snörkraften verkar mellan lådorna och är en inre kraft. Kvar är dragkraften \(F\) framåt och friktionen på båda lådorna bakåt.
+4.439 4 | Varje låda har sin egen friktion, \(\mu_1m_1g\) och \(\mu_2m_2g\).
+4.443 1 | Viktens tyngd driver rörelsen och friktionen på lådan bromsar. Både lådan och vikten ska accelereras.
+4.496 1 | Lådorna rör sig tillsammans, så kraften 20 N ska accelerera båda, alltså 10 kg.
+4.501 1 | Båda vagnarna ska accelereras, alltså 80 ton.
+4.501 2 | Bakom den kopplingen finns bara den sista vagnen på 40 ton.
+4.559a 2 | Dragkraften 160 N verkar framåt och friktionen 153,2 N bakåt. Snörets krafter på lådorna är inre krafter och räknas inte med.
+4.559b 1 | Lådorna har samma acceleration. Dragkraften verkar framåt och friktionen på båda lådorna bakåt.
+4.559c 1 | Krafterna är konstanta, så accelerationen är också konstant. Dragkraften verkar framåt och friktionen bakåt.
+4.560a 2 | Dragkraften 57 N verkar framåt. Friktionen på båda lådorna verkar bakåt.
+4.560b 2 | Lådorna har samma acceleration. Dragkraften verkar framåt och friktionen på båda lådorna bakåt.
+4.561 2 | Hunden ska både accelerera slädarna, tillsammans 180 kg, och övervinna friktionen på dem.
+4.564a 2 | Lådorna rör sig tillsammans. Kraften 650 N verkar framåt och friktionen på båda lådorna bakåt.
+4.564b 1 | Lådorna har samma acceleration. Kraften 650 N verkar framåt och friktionen på båda lådorna bakåt.
+4.565a 1 | Klossarna rör sig tillsammans, så kraften 48 N ska accelerera alla tre.
+4.565b 1 | Alla klossarna har accelerationen \(\dfrac{48}{13}\) m/s². Framför kontaktytan finns klossarna på 1,0 kg och 8,0 kg.
+4.565c 1 | Alla klossarna har accelerationen \(\dfrac{48}{13}\) m/s². Framför kontaktytan finns bara klossen på 8,0 kg.
+4.569b 2 | Hinkens tyngd 294,6 N driver rörelsen och friktionen 275,0 N bromsar. Både lådan och hinken ska accelereras, alltså 100 kg.
+4.570a 1 | Den hängande viktens tyngd driver rörelsen och friktionen på stenplattan bromsar. Båda massorna ska accelereras.
+4.570b 1 | Stenplattan och vikten har samma acceleration. Viktens tyngd driver rörelsen och friktionen på stenplattan bromsar.
+4.570c 1 | Den hängande vikten på 5,0 kg driver rörelsen med sin tyngd. Friktionen verkar på stenplattan, som har massan 3,0 kg.
+4.571a 1 | Tyngden hos vikten på 25 kg driver rörelsen. Tyngden hos vikten på 10 kg och friktionen på lådan håller emot. Alla tre ska accelereras, tillsammans 115 kg.
+4.574a 1 | Den hängande viktens tyngd driver rörelsen och friktionen på de två lådorna bromsar. Alla tre ska accelereras, tillsammans 3,0 kg.
+4.575a 1 | B och C har tillsammans massan 50 kg, och deras tyngd driver rörelsen. Friktionen på A bromsar.
+4.596a 2 | Tyngdkraftens komposant drar säcken nedför. Friktionen och den hängande viktens tyngd håller emot.
+4.596c 2 | Den hängande viktens tyngd driver rörelsen. Tyngdkraftens komposant på säcken och friktionen är riktade nedför och håller emot.
+4.597a 2 | Den hängande viktens tyngd driver rörelsen. Tyngdkraftens komposant på träbiten och friktionen är riktade nedför och håller emot.
+4.599 3 | Viktens tyngd drar stocken uppför. Tyngdkraftens komposant på stocken och friktionen är riktade nedför och håller emot.
+4.632a 1 | Den hängande viktens tyngd drar vagnen uppför. Tyngdkraftens komposant längs planet, \(mg\sin34^\circ\), håller emot.
+4.632c 1 | Den hängande viktens tyngd är 3,0 · 9,82 N och drar vagnen uppför. Tyngdkraftens komposant på vagnen, som har massan 5,0 kg, håller emot.
+4.648a 1 | B är tyngst och rör sig nedåt. Tyngdkraften på A och luftmotståndet på båda kulorna håller emot.
+4.649a 1 | \(F\) verkar åt vänster och 30 N åt höger. Snörets krafter på klossarna är inre krafter. Klossarna har tillsammans massan 10 kg.
+4.649c 1 | Kraften 30 N verkar åt höger och \(F\) åt vänster. Klossarna har tillsammans massan 10 kg.
+4.651 2 | Kulans tyngd drar klossen uppför. Tyngdkraftens komposant på klossen och friktionen är riktade nedför och håller emot.
+4.652a 2 | Den drivande kraften är riktad uppför. De bromsande krafterna och tyngdkraftens komposant är riktade nedför.
+4.653a 1 | Den drivande kraften verkar framåt och luftmotståndet på bilen och släpet bakåt. Tillsammans har de massan 2,5 ton.
+4.654b 1 | Släpet har accelerationen \(\dfrac{200-100}{500}=0{,}2\) m/s², och bilen har samma acceleration. Luftmotståndet är 300 N + 100 N = 400 N.
+4.654c 1 | Alla krafter är riktade bakåt: bromskraften på bilen och luftmotståndet på bilen och släpet.
+4.655c 1 | Den drivande kraften ska accelerera båda fordonen och dessutom övervinna de bromsande krafterna.
+4.656a 1 | B är tyngst och rör sig nedåt. Tyngdkraften på B driver rörelsen och tyngdkraften på A håller emot.
+4.658a 1 | Loket drar framåt med 425 N. Loket och de två vagnarna bromsas med 100 N var.
+4.658b 1 | Vagnarna bakom kopplingen har tillsammans massan 500 kg och bromsas med 2 · 100 N.
+4.658c 1 | Bakom kopplingen finns bara den sista vagnen. Den har massan 200 kg och bromsas med 100 N.
+4.659a 1 | A är tyngst och rör sig nedåt. Tyngdkraften på B och luftmotståndet på båda kulorna håller emot.
+4.660a 1 | Bilen och husvagnen har samma acceleration. Luftmotståndet på dem är tillsammans 500 N.
+4.661a 1 | Tyngdkraften på B driver rörelsen. Tyngdkraften på A och friktionen på C håller emot. Alla tre har tillsammans massan 14 kg.
+4.662a 1 | Kulans tyngd drar klossen uppför. Tyngdkraftens komposant på klossen och friktionskraften 10,5 N är riktade nedför och håller emot.
+4.663 2 | A rör sig uppåt, så B är tyngst. Skillnaden mellan tyngdkrafterna accelererar båda vikterna.
+4.664 1 | Kulans tyngd driver rörelsen och accelererar både kulan och lådan, alltså 5,0 kg.
+4.664 2 | Kulans tyngd, 2,0 · 9,82 = 19,64 N, är mindre än friktionen på lådan. Farten minskar alltså.
+4.666 1 | Staven och vikterna rör sig tillsammans. Kraften 6,0 N verkar uppåt och tyngdkraften på båda vikterna nedåt.
+4.667a 1 | Viktens tyngd driver rörelsen och friktionen på lådan bromsar. Båda ska accelereras, tillsammans 12,5 kg.
+4.668 1 | Tyngdkraftens komposant drar klossen nedför. Friktionen på klossen och kulans tyngd håller emot.
+4.670 1 | A är tyngst och faller. Skillnaden mellan tyngdkrafterna accelererar båda kulorna.
+4.896 1 | Pulkorna rör sig tillsammans, så kraften 90 N ska accelerera båda, alltså 30 kg.
+
+# Omgång 254: lutande plan, sneda krafter och hissar
+4.47 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är riktad nedför och friktionen \(\mu mg\cos\alpha\) uppför. Massan förkortas bort.
+4.104 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är riktad nedför och friktionen \(\mu mg\cos\alpha\) uppför. Massan förkortas bort.
+4.104 2 | Tyngdkraftens komposant \(mg\sin\alpha\) är riktad nedför och friktionen \(\mu mg\cos\alpha\) uppför. Massan förkortas bort.
+4.392 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är riktad nedför och friktionen \(\mu mg\cos\alpha\) uppför. Massan förkortas bort.
+4.395 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är riktad nedför och friktionen \(\mu mg\cos\alpha\) uppför. Massan förkortas bort.
+4.582b 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är riktad nedför och friktionen \(\mu mg\cos\alpha\) uppför. Massan förkortas bort.
+4.583c 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är riktad nedför och friktionen \(\mu mg\cos\alpha\) uppför. Massan förkortas bort.
+4.606 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är riktad nedför och friktionen \(\mu mg\cos\alpha\) uppför. Massan förkortas bort.
+4.607 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är riktad nedför och friktionen \(\mu mg\cos\alpha\) uppför. Massan förkortas bort.
+4.608 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är riktad nedför och friktionen \(\mu mg\cos\alpha\) uppför. Massan förkortas bort.
+4.610a 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är riktad nedför och friktionen \(\mu mg\cos\alpha\) uppför. Massan förkortas bort.
+4.612b 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är riktad nedför och friktionen \(\mu mg\cos\alpha\) uppför. Massan förkortas bort.
+4.394 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är riktad nedför och friktionen \(\mu mg\cos\alpha\) uppför. Massan förkortas bort.
+4.585b 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är riktad nedför och friktionen \(\mu mg\cos\alpha\) uppför. Massan förkortas bort.
+4.589 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är riktad nedför och friktionen \(\mu mg\cos\alpha\) uppför. Massan förkortas bort.
+4.614c 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är riktad nedför och friktionen \(\mu mg\cos\alpha\) uppför. Massan förkortas bort.
+4.615 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är riktad nedför och friktionen \(\mu mg\cos\alpha\) uppför. Massan förkortas bort.
+4.622 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är riktad nedför och friktionen \(\mu mg\cos\alpha\) uppför. Massan förkortas bort.
+4.168a 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är den enda kraften längs planet. Massan förkortas bort.
+4.226a 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är den enda kraften längs planet. Massan förkortas bort.
+4.612a 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är den enda kraften längs planet. Massan förkortas bort.
+4.168b 1 | Farten bestäms av accelerationen. Tyngdkraftens komposant \(mg\sin\alpha\) är den enda kraften längs planet.
+4.226b 1 | Farten bestäms av accelerationen. Tyngdkraftens komposant \(mg\sin\alpha\) är den enda kraften längs planet.
+4.168c 1 | Accelerationen är konstant. Tyngdkraftens komposant \(mg\sin\alpha\) är den enda kraften längs planet.
+4.226c 1 | Accelerationen är konstant. Tyngdkraftens komposant \(mg\sin\alpha\) är den enda kraften längs planet.
+4.585a 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är den enda kraften längs backen. Massan förkortas bort.
+4.619a 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är den enda kraften längs backen. Massan förkortas bort.
+4.623c 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är den enda kraften längs backen. Massan förkortas bort.
+4.624b 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är den enda kraften längs backen. Massan förkortas bort.
+4.633a 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är den enda kraften längs backen. Massan förkortas bort.
+4.633b 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är den enda kraften längs backen. Massan förkortas bort.
+4.490 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är den enda kraften längs rampen. Massan förkortas bort.
+4.635b 1 | Tyngdkraftens komposant \(mg\sin\alpha\) är riktad nedför och är den enda kraften längs backen. Farten minskar tills den är noll.
+4.26 1 | Vid glidgränsen är tyngdkraftens komposant längs backen lika stor som den största friktionen.
+4.588 1 | Vid glidgränsen är tyngdkraftens komposant längs backen lika stor som den största friktionen. Massan förkortas bort.
+4.27 1 | Vid glidgränsen är tyngdkraftens komposant längs flaket lika stor som den största friktionen. Massan förkortas bort.
+4.46b 2 | Vid glidgränsen är tyngdkraftens komposant längs underlaget lika stor som den största friktionen. Massan förkortas bort.
+4.58 1 | Vid glidgränsen är tyngdkraftens komposant längs underlaget lika stor som den största friktionen.
+4.103 1 | Vid glidgränsen är tyngdkraftens komposant längs underlaget lika stor som den största friktionen.
+4.397 1 | Vid glidgränsen är tyngdkraftens komposant längs underlaget lika stor som den största friktionen. Massan förkortas bort.
+4.592 1 | Vid glidgränsen är tyngdkraftens komposant längs underlaget lika stor som den största friktionen. Massan förkortas bort.
+4.614a 1 | Både tyngdkraftens komposant och friktionen är riktade nedför, mot rörelsen. Med positiv riktning uppför blir accelerationen negativ.
+4.614b 1 | Både tyngdkraftens komposant och friktionen är riktade nedför, mot rörelsen. Med positiv riktning uppför blir accelerationen negativ.
+4.616a 2 | Både tyngdkraftens komposant och friktionen är riktade nedför, mot rörelsen. Med positiv riktning uppför blir accelerationen negativ.
+4.616b 2 | Både tyngdkraftens komposant och friktionen är riktade nedför, mot rörelsen. Med positiv riktning uppför blir accelerationen negativ.
+4.620a 1 | Både tyngdkraftens komposant och friktionen är riktade nedför, mot rörelsen. Med positiv riktning uppför blir accelerationen negativ.
+4.319 1 | Både tyngdkraftens komposant och friktionen är riktade nedför, mot rörelsen. Med positiv riktning uppför blir accelerationen negativ.
+4.610b 1 | Både tyngdkraftens komposant och friktionen är riktade nedför, mot rörelsen. Med positiv riktning uppför blir accelerationen negativ.
+4.613 1 | Både tyngdkraftens komposant och friktionen är riktade nedför, mot rörelsen. Med positiv riktning uppför blir accelerationen negativ.
+4.67 2 | Tyngdkraftens komposant och friktionen är båda riktade nedför. Kraften uppför ska vara lika stor som de två tillsammans.
+4.124c 1 | Tyngdkraftens komposant och friktionen är båda riktade nedför. Kraften uppför ska vara lika stor som de två tillsammans.
+4.441 1 | Tyngdkraftens komposant och friktionen är båda riktade nedför. Kraften uppför ska vara lika stor som de två tillsammans.
+4.580b 1 | Tyngdkraftens komposant och friktionen är båda riktade nedför. Kraften uppför ska vara lika stor som de två tillsammans.
+4.593a 1 | Tyngdkraftens komposant och friktionen är båda riktade nedför. Kraften uppför ska vara lika stor som de två tillsammans.
+4.584b 1 | Tyngdkraftens komposant och friktionen är båda riktade nedför. Kraften uppför ska vara lika stor som de två tillsammans.
+4.594 1 | Tyngdkraftens komposant och friktionen är båda riktade nedför. Dragkraften uppför är lika stor som de två tillsammans.
+4.320 1 | Tyngdkraftens komposant är riktad nedför. Både \(F\) och friktionen är riktade uppför.
+4.444 1 | Tyngdkraftens komposant är riktad nedför. Både \(F\) och friktionen är riktade uppför.
+4.176a 1 | Friktionen är riktad uppför och är lika stor som tyngdkraftens komposant nedför planet.
+4.579b 1 | Friktionen är riktad uppför och är lika stor som tyngdkraftens komposant nedför planet.
+4.209 1 | Friktionen är riktad uppför och är lika stor som tyngdkraftens komposant nedför planet.
+4.578b 1 | Friktionen är riktad uppför och är lika stor som tyngdkraftens komposant nedför backen.
+4.176b 1 | Friktionen \(\mu mg\cos\alpha\) är lika stor som tyngdkraftens komposant \(mg\sin\alpha\). Då blir \(\mu=\dfrac{\sin\alpha}{\cos\alpha}\).
+4.209 2 | Friktionen \(\mu mg\cos\alpha\) är lika stor som tyngdkraftens komposant \(mg\sin\alpha\). Då blir \(\mu=\dfrac{\sin\alpha}{\cos\alpha}\).
+4.579c 1 | Friktionen \(\mu mg\cos\alpha\) är lika stor som tyngdkraftens komposant \(mg\sin\alpha\). Då blir \(\mu=\dfrac{\sin\alpha}{\cos\alpha}\).
+4.582c 1 | Friktionen \(\mu mg\cos\alpha\) är lika stor som tyngdkraftens komposant \(mg\sin\alpha\). Då blir \(\mu=\dfrac{\sin\alpha}{\cos\alpha}\).
+4.578c 1 | Friktionen \(\mu mg\cos\alpha\) är lika stor som tyngdkraftens komposant \(mg\sin\alpha\). Då blir \(\mu=\dfrac{\sin\alpha}{\cos\alpha}\).
+4.585c 1 | Friktionen \(\mu mg\cos\alpha\) är lika stor som tyngdkraftens komposant \(mg\sin\alpha\). Då blir \(\mu=\dfrac{\sin\alpha}{\cos\alpha}\).
+4.583a 1 | Dragkraften 18 N är riktad uppför. Tyngdkraftens komposant och friktionen är riktade nedför.
+4.584a 1 | Kraften uppför ska vara lika stor som tyngdkraftens komposant nedför backen.
+4.625a 1 | Kraften uppför ska vara lika stor som tyngdkraftens komposant nedför backen.
+4.626 1 | Dragkraften uppför är lika stor som tyngdkraftens komposant nedför planet.
+4.627 2 | Dragkraften uppför är lika stor som tyngdkraftens komposant nedför planet.
+4.590a 1 | Tyngdkraftens komposant är riktad nedför, så den bromsande kraften är lika stor och riktad uppför.
+4.396 1 | Kraftens lodräta komposant är riktad uppåt och bär en del av tyngden. Normalkraften är därför mindre än tyngdkraften.
+4.398a 1 | Kraftens lodräta komposant är riktad uppåt och bär en del av tyngden. Normalkraften är därför mindre än tyngdkraften.
+4.449 1 | Kraftens lodräta komposant är riktad uppåt och bär en del av tyngden. Normalkraften är därför mindre än tyngdkraften.
+4.545d 1 | Kraftens lodräta komposant är riktad uppåt och bär en del av tyngden. Normalkraften är därför mindre än tyngdkraften, som är \(25{,}0\cdot9{,}82=245{,}5\) N.
+4.546b 1 | Kraftens lodräta komposant är riktad uppåt och bär en del av tyngden. Normalkraften är därför mindre än tyngdkraften.
+4.549a 1 | Kraftens lodräta komposant är riktad uppåt och bär en del av tyngden. Normalkraften är därför mindre än tyngdkraften.
+4.549b 1 | Kraftens lodräta komposant är riktad uppåt och bär en del av tyngden. Normalkraften är därför mindre än tyngdkraften.
+4.551b 2 | Kraftens lodräta komposant är riktad uppåt och bär en del av tyngden. Normalkraften är därför mindre än tyngdkraften.
+4.398b 1 | Kraftens lodräta komposant är riktad nedåt och trycker mot underlaget. Normalkraften är därför större än tyngdkraften.
+4.545c 1 | Kraftens lodräta komposant är riktad nedåt och trycker mot underlaget. Normalkraften är därför större än tyngdkraften, som är \(25{,}0\cdot9{,}82=245{,}5\) N.
+4.547b 1 | Kraftens lodräta komposant är riktad nedåt och trycker mot underlaget. Normalkraften är därför större än tyngdkraften.
+4.550 1 | Kraftens lodräta komposant är riktad nedåt och trycker mot underlaget. Normalkraften är därför större än tyngdkraften.
+4.551a 1 | Kraftens lodräta komposant är riktad nedåt och trycker mot underlaget. Normalkraften är därför större än tyngdkraften.
+4.555a 1 | Väggens normalkraft är lika stor som kraftens vågräta komposant in mot väggen.
+4.555b 1 | Väggens normalkraft är lika stor som kraftens vågräta komposant in mot väggen.
+4.556a 1 | Klossen är nära att glida nedåt, så friktionen är riktad uppåt. Normalkraften från väggen är \(F\cos\alpha\).
+4.556b 1 | Klossen är nära att glida uppåt, så friktionen är riktad nedåt. Normalkraften från väggen är \(F\cos\alpha\).
+4.605a 1 | Ryggsäcken är nära att glida nedför, så friktionen är riktad uppför. Tillsammans ska \(F\) och friktionen vara lika stora som tyngdkraftens komposant.
+4.605b 1 | Ryggsäcken är nära att glida uppför, så friktionen är riktad nedför. \(F\) ska vara lika stor som friktionen och tyngdkraftens komposant tillsammans.
+4.600 1 | Den vågräta kraften har en komposant som trycker mot underlaget. Den gör normalkraften större.
+4.631b 2 | Den vågräta kraften har en komposant som trycker mot underlaget. Den gör normalkraften större.
+4.601 1 | Den vågräta kraften har en komposant som trycker mot underlaget. Den gör normalkraften större.
+4.600 2 | Bara komposanten \(F\cos\alpha\) är riktad uppför. Tyngdkraftens komposant och friktionen är riktade nedför.
+4.601 2 | Bara komposanten \(F\cos\alpha\) är riktad uppför. Tyngdkraftens komposant och friktionen är riktade nedför.
+4.631a 1 | Bara den del av den vågräta kraften som är riktad längs planet, \(F\cos\alpha\), håller emot tyngdkraftens komposant.
+4.631b 1 | Bara den del av den vågräta kraften som är riktad längs planet, \(F\cos\alpha\), håller emot tyngdkraftens komposant.
+4.602 1 | Kraften \(F\) trycker rakt in mot planet och gör normalkraften större.
+4.602 2 | Friktionen \(\mu N\) är riktad uppför och ska vara lika stor som tyngdkraftens komposant nedför planet.
+4.603 1 | Repet drar snett ut från planet. Komposanten \(F_s\sin20^\circ\) gör normalkraften mindre.
+4.603 2 | Komposanten \(F_s\cos20^\circ\) drar uppför. Tyngdkraftens komposant och friktionen är riktade nedför.
+4.629a 1 | Bara komposanten \(F_s\cos31{,}0^\circ\) drar uppför backen. Tyngdkraftens komposant är riktad nedför.
+4.629b 1 | Vajern drar snett ut från backen. Komposanten \(F_s\sin31{,}0^\circ\) gör normalkraften mindre.
+4.204 1 | Fjäderkraften \(kx\) är riktad uppför och är lika stor som tyngdkraftens komposant nedför planet.
+4.628 1 | Fjäderkraften \(kx\) är riktad uppför och är lika stor som tyngdkraftens komposant nedför planet.
+4.492 1 | Kraftmätaren drar uppför med lika stor kraft som tyngdkraftens komposant nedför rampen.
+4.21 3 | Normalkraften ska både bära upp tyngden och ge accelerationen uppåt. Den är därför större än tyngdkraften.
+4.39 2 | Normalkraften ska både bära upp tyngden och ge accelerationen uppåt. Den är därför större än tyngdkraften.
+4.480 1 | Normalkraften ska både bära upp tyngden och ge accelerationen uppåt. Den är därför större än tyngdkraften.
+4.115b 1 | Normalkraften ska både bära upp tyngden och ge accelerationen uppåt. Den är därför större än tyngdkraften.
+4.36 3 | När hissen bromsar på väg nedåt är accelerationen riktad uppåt. Normalkraften är därför större än tyngdkraften.
+4.115c 1 | Accelerationen är riktad nedåt och är därför negativ. Normalkraften blir mindre än tyngdkraften.
+4.481 1 | Accelerationen är riktad nedåt och är därför negativ. Normalkraften blir mindre än tyngdkraften.
+4.217 2 | Vågen visar normalkraften 736,5 N, som är riktad uppåt. Tyngdkraften är riktad nedåt.
+4.484 1 | Vågen visar normalkraften 715 N, som är riktad uppåt. Tyngdkraften är riktad nedåt.
+4.1117 1 | Vid den största accelerationen är normalkraften 520 N uppåt. Tyngdkraften är riktad nedåt.
+4.153b 2 | Kraften uppåt ska både bära upp tyngden och ge accelerationen uppåt. Den är därför större än tyngdkraften.
+4.155b 2 | Kraften uppåt ska både bära upp tyngden och ge accelerationen uppåt. Den är därför större än tyngdkraften.
+4.169a 1 | Kraften uppåt ska både bära upp tyngden och ge accelerationen uppåt. Den är därför större än tyngdkraften.
+4.641 2 | Kraften uppåt ska både bära upp tyngden och ge accelerationen uppåt. Den är därför större än tyngdkraften.
+4.636b 1 | Kraften uppåt ska både bära upp tyngden och ge accelerationen uppåt. Den är därför större än tyngdkraften.
+4.636c 1 | Accelerationen är riktad nedåt och är därför negativ. Spännkraften är då mindre än tyngdkraften.
+4.638 1 | Accelerationen är riktad nedåt och är därför negativ. Spännkraften är då mindre än tyngdkraften.
+4.640a 1 | Accelerationen är riktad uppåt när hissen ökar farten uppåt eller bromsar på väg nedåt.
+4.640b 1 | Accelerationen är riktad nedåt när hissen ökar farten nedåt eller bromsar på väg uppåt.
+4.646a 1 | Det övre snöret bär båda vikterna, tillsammans 7,00 kg.
+4.646b 1 | Det övre snöret bär båda vikterna och belastas därför mest. Tillsammans har de massan 7,00 kg.
+
+# Omgång 255: energi, drivkraft och fjädrar i serie
+4.181d 1 | Båda fjädrarna dras ut med samma kraft, \(0{,}50\cdot9{,}82=4{,}91\) N.
+4.340 1 | Båda fjädrarna dras ut med samma kraft.
+4.275 2 | Båda fjädrarna dras ut med samma kraft.
+4.306 1 | Båda fjädrarna dras ut med samma kraft. Den totala fjäderkonstanten blir därför mindre än var och en av dem.
+5.120a 1 | Farten är konstant. Drivkraften uppför är då lika stor som tyngdkraftens komposant och motståndskraften tillsammans.
+5.566b 1 | Farten är konstant. Drivkraften uppför är då lika stor som tyngdkraftens komposant och motståndskraften tillsammans.
+5.566c 1 | Farten är konstant. Drivkraften uppför är då lika stor som tyngdkraftens komposant och motståndskraften tillsammans.
+5.570a 1 | Farten är konstant. Drivkraften uppför är då lika stor som tyngdkraftens komposant och motståndskraften tillsammans.
+5.120b 1 | Farten är konstant. Drivkraften uppför är då lika stor som tyngdkraftens komposant och motståndskraften tillsammans.
+5.120c 1 | Farten är konstant. Drivkraften uppför är då lika stor som tyngdkraftens komposant och motståndskraften tillsammans.
+5.568 3 | I den brantaste backen räcker drivkraften precis till tyngdkraftens komposant och motståndskraften.
+5.570b 2 | Drivkraften är lika stor som tyngdkraftens komposant och motståndskraften tillsammans.
+5.562b 2 | Vid konstant fart är motståndskraften lika stor som drivkraften.
+5.567a 1 | På plan väg med konstant fart är motståndskraften lika stor som drivkraften.
+5.567a 2 | I backen måste cyklisten också övervinna tyngdkraftens komposant längs vägen.
+5.567b 1 | I backen måste cyklisten också övervinna tyngdkraftens komposant längs vägen.
+5.574a 1 | Cyklisten trampar inte. Luftmotståndet är då lika stort som tyngdkraftens komposant nedför.
+5.574b 1 | Både luftmotståndet och tyngdkraftens komposant är riktade bakåt.
+5.575b 1 | Både motståndskraften och tyngdkraftens komposant är riktade bakåt.
+5.575c 2 | Både motståndskraften och tyngdkraftens komposant är riktade bakåt. Komposanten är \(60\cdot9{,}82\sin4{,}0^\circ\approx41{,}10\) N.
+5.582b 1 | Drivkraften och tyngdkraftens komposant är båda riktade nedför. Tillsammans är de lika stora som motståndskraften.
+5.583a 1 | Vid konstant fart är dragkraften lika stor som tyngdkraftens komposant längs rälsen.
+5.584 1 | På plan väg finns bara luftmotståndet. I backen tillkommer tyngdkraftens komposant.
+5.586 1 | Tyngdkraftens komposant är riktad bakåt och medvinden framåt.
+5.113 1 | Vid konstant effekt minskar drivkraften när farten ökar.
+5.167 1 | Vid konstant effekt minskar drivkraften när farten ökar.
+5.518a 1 | All rörelseenergi blir lägesenergi. Höjden är \(s\sin\alpha\) och massan förkortas bort.
+5.518b 1 | Rörelseenergin blir både lägesenergi och värme genom friktionen. Massan förkortas bort.
+5.102 1 | Lägesenergin minskar med \(mgs\sin\alpha\). En del blir värme genom friktionen, resten blir rörelseenergi.
+5.223 2 | Lägesenergin blir rörelseenergi och värme genom friktionen. Massan förkortas bort.
+5.541b 1 | Lägesenergin blir rörelseenergi och värme genom friktionen. Massan förkortas bort.
+5.542c 2 | Lägesenergin blir rörelseenergi och värme genom friktionen. Massan förkortas bort.
+5.224a 1 | Klossen bromsas av både tyngdkraftens komposant och kraften \(F\). De två krafterna tar all rörelseenergi på sträckan \(s\).
+5.543a 1 | Klossen bromsas av både tyngdkraftens komposant och kraften \(F\). De två krafterna tar all rörelseenergi på sträckan \(s\).
+5.224b 1 | Klossen bromsas av både tyngdkraftens komposant och kraften \(F\). De två krafterna tar all rörelseenergi på sträckan \(s\).
+5.543b 1 | Klossen bromsas av både tyngdkraftens komposant och kraften \(F\). De två krafterna tar all rörelseenergi på sträckan \(s\).
+5.123a 1 | Dragkraftens arbete ger rörelseenergi, lägesenergi och värme genom friktionen.
+5.123b 1 | Dragkraftens arbete ger rörelseenergi, lägesenergi och värme genom friktionen.
+5.238 1 | Dragkraften tillför energi. Lägesenergin som byggs upp och friktionens värme dras ifrån.
+5.545 1 | Dragkraften tillför energi. Lägesenergin som byggs upp och friktionens värme dras ifrån.
+5.244 2 | Dragkraften tillför energi. Lägesenergin som byggs upp och friktionens värme dras ifrån.
+5.550 3 | Dragkraften tillför energi. Lägesenergin som byggs upp och friktionens värme dras ifrån.
+5.216a 1 | På väg upp blir rörelseenergin både lägesenergi och värme genom luftmotståndet.
+5.537a 1 | På väg upp blir rörelseenergin både lägesenergi och värme genom luftmotståndet.
+5.216b 1 | På väg upp var luftmotståndets arbete \(\dfrac{2{,}0\cdot20^2}{2}-294{,}6=105{,}4\) J, där 294,6 J är \(mgh\). Kraften är alltså \(\dfrac{105{,}4}{15}\approx7{,}027\) N. På väg ner blir en del av lägesenergin värme genom luftmotståndet. Resten blir rörelseenergi.
+5.537b 1 | På väg ner blir en del av lägesenergin värme genom luftmotståndet. Resten blir rörelseenergi.
+5.496 3 | På väg upp blir rörelseenergin lägesenergi och värme. Resten är kvar som rörelseenergi på toppen.
+5.493c 1 | På väg upp blir rörelseenergin lägesenergi och värme. Resten är kvar som rörelseenergi på toppen.
+5.519 2 | Lägesenergin blir rörelseenergi, utom den del som friktionen gör till värme.
+5.220 3 | Motorns arbete ger rörelseenergi, lägesenergi och förluster. Det som blir kvar är lägesenergin.
+5.540 3 | Motorns arbete ger rörelseenergi, lägesenergi och förluster. Det som blir kvar är lägesenergin.
+5.539 1 | Vägen går nedåt, så lägesenergin minskar och \(\Delta E_p\) är negativ.
+5.106 3 | Rörelseenergin som är kvar efter friktionssträckan lagras i fjädern.
+4.342 4 | En del av fjäderenergin blir värme genom friktionen. Resten blir rörelseenergi.
+5.99b 1 | All fjäderenergi blir rörelseenergi hos den första vagnen.
+5.172 2 | I lägsta punkten är farten noll. All lägesenergi har blivit fjäderenergi i repet.
+5.449 2 | Efter stöten blir rörelseenergin lägesenergi. Massan förkortas bort.
+5.451 2 | Efter stöten blir rörelseenergin lägesenergi. Massan förkortas bort.
+5.461a 2 | Efter stöten blir rörelseenergin lägesenergi. Massan förkortas bort.
+5.464a 2 | Efter stöten blir rörelseenergin lägesenergi. Massan förkortas bort.
+5.466 2 | Efter stöten blir rörelseenergin lägesenergi. Massan förkortas bort.
+5.458 3 | Efter stöten blir rörelseenergin lägesenergi. Massan förkortas bort.
+5.734 1 | Efter stöten blir rörelseenergin lägesenergi. Massan förkortas bort.
+5.103 3 | Efter stöten blir rörelseenergin lägesenergi. Massan förkortas bort.
+5.134 2 | I det högsta läget har klossen och rampen samma fart. Resten av rörelseenergin har blivit lägesenergi.
+5.484b 2 | Kulan faller 0,60 m till det lägsta läget. De två uttrycken för \(v^2\) är lika.
+5.717 1 | Massan förkortas bort. Lägesenergin på toppen blir rörelseenergi.
+5.718 1 | Massan förkortas bort. En del av rörelseenergin blir lägesenergi.
+5.60b 1 | Friktionens arbete är lika stort som rörelseenergin vid backens fot.
+5.60c 1 | Friktionens arbete är lika stort som rörelseenergin vid backens fot.
+5.64b 1 | Bromsens arbete är lika stort som den lägesenergi som hissen förlorar.
+5.94 2 | Spiken bromsar hammaren. Arbetet är lika stort som rörelseenergin.
+5.98a 1 | Friktionens arbete är lika stort som minskningen av rörelseenergin.
+5.98b 1 | Friktionens arbete är lika stort som minskningen av rörelseenergin.
+5.99c 2 | Bromskraftens arbete är lika stort som vagnarnas rörelseenergi efter krocken.
+5.100a 2 | Plankans arbete på kulan är lika stort som kulans rörelseenergi.
+5.112a 1 | Friktionens arbete är lika stort som rörelseenergin från början. Massan förkortas bort.
+5.133c 1 | Den bromsande kraftens arbete är lika stort som rörelseenergin före inbromsningen.
+5.101 3 | Friktionens arbete är lika stort som klossarnas rörelseenergi efter stöten.
+5.246 2 | Viktens lägesenergi minskar. Den blir lägesenergi hos klossen, värme genom friktionen och rörelseenergi.

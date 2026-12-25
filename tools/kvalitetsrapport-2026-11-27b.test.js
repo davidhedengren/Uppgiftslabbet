@@ -37,6 +37,6 @@ test('Flyttade etiketter', () => {
     assert.doesNotMatch(s, /x="391.60" y="(?:192.67|207.86)"[^>]*>f</, `${f} ${id}`);
     assert.match(s, /text-anchor="end"[^>]*>f<\/text>/, `${f} ${id}`);
   }
-  assert.match(svg(hitta('uppgiftermato1.js', '3.501')), /<text x="250" y="62" text-anchor="end"[^>]*>2x\+1<\/text>/);
+  assert.match(svg(hitta('uppgiftermato1.js', '3.501')), /<text x="250" y="62" text-anchor="end"[^>]*>2x ?\+ ?1<\/text>/);
   assert.match(svg(hitta('uppgiftermato2.js', '4.589')), /<text x="164.7" y="128.0" text-anchor="middle"[^>]*font-weight="bold"[^>]*>−3<\/text>/);
 });

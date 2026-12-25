@@ -175,7 +175,7 @@ $ v=0,0399\cdot3,00\cdot10^5\approx1,20\cdot10^4~km/s
 $ d=\frac{1,20\cdot10^4}{70}\approx171~Mpc
 = Rödförskjutningen är 0,040, farten 1,2·10⁴ km/s och avståndet 171 Mpc.
 ## 5.467
-? Hur många gånger större har universum blivit? Vad har då hänt med våglängden?
+? Hur många gånger så stort har universum blivit? Vad har då hänt med våglängden?
 # Våglängden växer lika mycket som avstånden
 $ \frac{\lambda}{\lambda_0}=\frac{1}{0,80}=1,25
 # Den observerade våglängden

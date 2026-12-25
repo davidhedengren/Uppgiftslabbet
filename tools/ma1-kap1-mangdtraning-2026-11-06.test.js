@@ -101,7 +101,7 @@ test('delarna blir svårare a → d, egen ledtråd och FACITMALL-facit med uppgi
       for (const d of u.spelDelar) { assert.match(d.s, /facit-steglista/); assert.match(d.s, /facit-svar/); assert.ok(d.ledtrad); }
     }
     for (const r of u.s.match(/<p class="facit-rubrik">.*?<\/p>/g)) assert.match(r, /\d|\\\(/, `${id}: ${r}`);
-    assert.doesNotMatch(u.s, /Steg \d|(?<![\d,])0[a-z]|[+-]0(?![\d,.])|\\frac\{11\}\{2\}/, id);
+    assert.doesNotMatch(u.s, /Steg \d|(?<![\d,])0[a-z]|[+-]0(?![\d,.])|\\[dt]?frac\{11\}\{2\}/, id);
   }
 });
 

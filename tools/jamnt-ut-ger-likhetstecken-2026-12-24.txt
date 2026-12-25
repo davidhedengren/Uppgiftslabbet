@@ -1,0 +1,65 @@
+# fy1
+4.6 | \frac{4{,}0\cdot9{,}82\cdot0{,}60}{0{,}30}\approx78{,}56\ \mathrm N
+4.7 | \frac{250\cdot0{,}035}{0{,}14}\approx62{,}5\ \mathrm N
+4.44 | 1{,}5\cdot9{,}82-3{,}5\approx11{,}23\ \mathrm N
+4.63 | \frac{3{,}0\cdot9{,}82}{600}\approx0{,}0491\ \mathrm m
+4.63 | \frac{29{,}46}{600}\approx0{,}0491\ \mathrm m
+4.106 | (1{,}2-0{,}80)\cdot9{,}82\approx3{,}928\ \mathrm N
+4.153 | 700(9{,}82+0{,}80)\approx7434\ \mathrm N
+4.753 | 6{,}67\cdot10^{-11}\cdot\frac{200\cdot50}{1{,}00^2}\approx0{,}667\cdot10^{-6}\ \mathrm N
+4.272 | 150\cdot0{,}0982\approx14{,}73\ \mathrm N
+4.275 | \frac{24{,}55}{200}+\frac{24{,}55}{200}\approx0{,}2455\ \mathrm m
+4.279 | 0{,}25\cdot18\cdot9{,}82\approx44{,}19\ \mathrm N
+4.1279 | \frac{60-2{,}5\cdot9{,}82}{2{,}5}\approx14{,}18\ \mathrm{m/s^2}
+4.530 | 51\cdot0{,}75\approx38{,}25\ \mathrm N
+4.298 | \frac{52-39{,}28}{4{,}0}\approx3{,}18\ \mathrm{m/s^2}
+4.568 | 0{,}40\cdot2{,}0\cdot9{,}82\approx7{,}856\ \mathrm N
+4.575 | 40(9{,}82-5{,}401)\approx176{,}76\ \mathrm N
+4.575 | 50(9{,}82-5{,}401)\approx220{,}95\ \mathrm N
+4.661 | \frac{7{,}0\cdot9{,}82-3{,}0\cdot9{,}82-0{,}65\cdot4{,}0\cdot9{,}82}{14}\approx0{,}982\ \mathrm{m/s^2}
+4.664 | 2\cdot3{,}928\cdot2{,}5\approx19{,}64
+4.675 | 6{,}00\cdot10^{-6}\cdot20{,}5\approx1{,}23\cdot10^{-4}\ \mathrm N
+4.714 | 0{,}300\cdot9{,}82\approx2{,}946\ \mathrm N
+4.718 | \frac{2{,}5\cdot9{,}82-21}{2{,}5}\approx1{,}42\ \mathrm{m/s^2}
+4.718 | \frac{2{,}5\cdot9{,}82+21}{2{,}5}\approx18{,}22\ \mathrm{m/s^2}
+4.724 | \frac{80\cdot9{,}82-500}{80}\approx3{,}57\ \mathrm{m/s^2}
+6.273 | 40\cdot0{,}0025\cdot9{,}82\approx0{,}982\ \mathrm N
+8.161 | 8{,}99\cdot10^{9}\cdot\frac{(5{,}0\cdot10^{-6})^2}{0{,}050^2}\approx89{,}9\ \mathrm{N}
+9.12 | 60\cdot10^3\cdot1{,}602\cdot10^{-19}\approx9{,}612\cdot10^{-15}\ \mathrm{J}
+6.181 | \frac{2\,500}{8{,}0}\approx312{,}5\ \mathrm{min}
+6.184 | 1\,173{,}15\cdot\frac{100}{300}\approx391{,}05\ \mathrm{K}
+6.209 | 10^6\cdot1{,}38\cdot10^{-23}\cdot3{,}0\approx4{,}14\cdot10^{-17}\ \mathrm{Pa}
+5.557 | 0{,}84\cdot1{,}10\approx0{,}924\ \mathrm{kr}
+5.493 | \frac{75\cdot8{,}0^2}{2}-75\cdot9{,}82\cdot1{,}8-80\cdot8{,}0\approx434{,}3\ \mathrm J
+9.350 | 315\cdot3{,}7\cdot10^{10}\approx1{,}1655\cdot10^{13}\ \mathrm{Bq}
+9.359 | 40\cdot3{,}156\cdot10^7\approx1{,}2624\cdot10^9\ \mathrm{s}
+9.366 | 950\cdot10^3\cdot1{,}602\cdot10^{-19}\approx1{,}5219\cdot10^{-13}\ \mathrm{J}
+9.377 | 1{,}50\cdot0{,}075\cdot0{,}250\approx0{,}028125\ \mathrm{J}
+9.379 | 1{,}85\cdot10^6\cdot86\,400\approx1{,}5984\cdot10^{11}
+9.379 | 0{,}550\cdot10^6\cdot1{,}602\cdot10^{-19}\approx8{,}811\cdot10^{-14}\ \mathrm{J}
+3.310 | \sqrt{18^2+80^2}\approx82\ \mathrm{m/s}
+4.484 | \frac{715}{65}-9{,}82\approx1{,}18\ \mathrm{m/s^2}
+4.619 | \frac{78{,}56}{2\cdot0{,}40\cdot9{,}82}\approx10{,}0\ \mathrm m
+9.323 | \frac{6{,}63\cdot10^{-34}\cdot3{,}00\cdot10^8}{650\cdot10^{-9}}\approx3{,}06\cdot10^{-19}\ \mathrm{J}
+9.327 | \frac{6{,}63\cdot10^{-34}\cdot3{,}00\cdot10^8}{650\cdot10^{-9}}\approx3{,}06\cdot10^{-19}\ \mathrm{J}
+4.1166 | 120\cdot0{,}085\approx10{,}2\ \mathrm N
+3.634 | 196{,}4\sin30^\circ\approx98{,}2\ \mathrm N
+9.708 | \frac{6{,}63\cdot10^{-34}\cdot3{,}00\cdot10^{8}}{600\cdot10^{-9}}\ \mathrm J\approx3{,}315\cdot10^{-19}\ \mathrm J
+8.772 | \frac{230}{80}\approx2{,}875\ \mathrm A
+5.768 | \frac{40\cdot9{,}82\cdot6{,}0}{8{,}0}\approx294{,}6\ \mathrm W
+4.976 | 40\cdot\sin30^\circ\approx20{,}0\ \mathrm{N}
+6.732 | (1{,}29-0{,}18)\cdot3{,}0\approx3{,}33\ \mathrm{kg}
+5.823 | \dfrac{400\cdot9{,}82\cdot15\ \text{J}}{20\ \text{s}}\approx2\,946\ \text{W}
+4.1393 | \dfrac{536\ \text{N}}{80\ \text{kg}}\approx6{,}7\ \text{m/s}^2
+# fy2
+1.28 | \frac{9{,}82\cdot30}{20^2}\approx0{,}7365
+4.17 | 1{,}602\cdot10^{-19}\cdot5{,}0\cdot10^3\approx8{,}01\cdot10^{-16}\ \mathrm{J}
+4.30 | 1{,}602\cdot10^{-19}\cdot60\cdot10^3\approx9{,}612\cdot10^{-15}\ \mathrm{J}
+2.405 | \frac{0{,}375}{12{,}0}\approx0{,}03125\ \mathrm{kg/m}
+4.475 | \frac{2{,}898\cdot10^{-3}}{750\cdot10^{-9}}\approx3\,864\ \mathrm K
+4.372 | \frac{1{,}33\cdot150}{3{,}00\cdot10^8}\approx6{,}65\cdot10^{-7}\ \mathrm s
+# ma1
+2.418 | 80\cdot0{,}614125\approx49{,}13
+3.223 | 7\,500\cdot1{,}018^2\approx7\,772{,}43
+# mato1
+4.658 | \frac{100^2+85^2-70^2}{2\cdot100\cdot85}\approx0{,}7250

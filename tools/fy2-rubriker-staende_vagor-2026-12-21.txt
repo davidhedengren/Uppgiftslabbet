@@ -217,7 +217,7 @@ $ v=80\cdot0,55=44~m/s
 ## 2.388
 ? Hur många halva våglängder ryms på strängen? Vad är lika när frekvensen ändras?
 ?a Hur många halva våglängder ryms på strängen?
-?b Vilken våglängd har vågen? Hur hör den ihop med hastigheten?
+?b Hur hör våglängden och frekvensen ihop med hastigheten?
 ?c Vilken våglängd ger fem bukar? Ändras våghastigheten?
 a)
 # Varje buk är en halv våglängd: \(L=4\cdot\dfrac{\lambda}{2}\)
@@ -377,7 +377,7 @@ Två resonanser som följer på varandra skiljer sig därför med grundtonens fr
 $ f_1=1 040-780=260~Hz
 = Grundtonens frekvens är 260 Hz.
 ## 2.401
-? Hur många gånger högre är frekvensen vid det tredje bandet? Hur ändras då längden på den svängande delen?
+? Hur många gånger så hög är frekvensen vid det tredje bandet? Hur ändras då längden på den svängande delen?
 # Frekvensen höjs tre gånger
 $ 1,0595^3\approx1,1893
 # Frekvensen är omvänt proportionell mot längden: \(v=f\cdot2L\)
@@ -389,7 +389,7 @@ $ 64,8-54,5=10,3~cm
 ## 2.402
 ? Hur lång sträcka går pulsen på 0,600 s? Vilket samband innehåller hastigheten och spännkraften?
 ?a Hur lång sträcka går pulsen på 0,600 s?
-?b Vilken hastighet har pulsen? Hur stor är ledningens massa per meter?
+?b Hur stor är ledningens massa per meter? Vilket samband innehåller både hastigheten och spännkraften?
 # Pulsens hastighet: \(v=\dfrac{s}{t}\)
 Fram och tillbaka är det 8,00 m.
 $ v=\frac{8,00}{0,600}\approx13,33~m/s
@@ -414,7 +414,7 @@ $ F_s=\mu v^2=0,0175\cdot50^2\approx44~N
 ## 2.404
 ? Vad bestämmer hastigheten i tråden? Hur lång sträcka är det fram och tillbaka?
 ?a Vad bestämmer hastigheten i tråden? Hur stor är trådens massa per meter?
-?b Vilken hastighet har pulsen? Hur lång sträcka är det fram och tillbaka?
+?b Hur lång sträcka är det fram och tillbaka?
 # Massan per meter: \(\mu=\dfrac{m}{L}\)
 $ \mu=\frac{0,150}{6,30}\approx0,02381~kg/m
 # Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\)
@@ -428,7 +428,7 @@ $ t=\frac{2\cdot6,30}{22,45}\approx0,561~s
 ## 2.405
 ? Hur lång sträcka går pulsen på 2,96 s? Vilket samband innehåller hastigheten och spännkraften?
 ?a Hur lång sträcka går pulsen på 2,96 s?
-?b Vilken hastighet har pulsen? Hur stor är linans massa per meter?
+?b Hur stor är linans massa per meter? Vilket samband innehåller både hastigheten och spännkraften?
 # Pulsens hastighet: \(v=\dfrac{s}{t}\)
 Tre gånger fram och tillbaka är \(3\cdot24,0=72,0\) m.
 $ v=\frac{72,0}{2,96}\approx24,32~m/s
@@ -526,11 +526,11 @@ $ v=150\cdot0,6667\approx100~m/s
 $ F_s=5,00\cdot9,82=49,1~N
 # Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\), lös ut \(\mu\)
 $ \mu=\frac{F_s}{v^2}=\frac{49,1}{100^2}=0,00491~kg/m
-= Trådens massa per längdenhet är 0,00491 kg/m, alltså 4,91 g/m.
+= Trådens massa per längdenhet är 4,91 g/m.
 ## 2.413
 ? Vilken hastighet ger varje vikt? Hur många fler bukar får den stående vågen med den lättare vikten?
 ?a Vilken hastighet ger varje vikt? Hur många fler bukar får den stående vågen med den lättare vikten?
-?b Hur många bukar har den stående vågen när hastigheten är som störst? Vilken frekvens har vibratorn?
+?b Hur många bukar har den stående vågen med 25,0 kg? Hur många har den när hastigheten är som störst?
 # Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}=\sqrt{\dfrac{mg}{\mu}}\)
 $ v_1=\sqrt{\frac{25,0\cdot9,82}{0,00200}}\approx350,4~m/s
 $ v_2=\sqrt{\frac{16,0\cdot9,82}{0,00200}}\approx280,3~m/s
@@ -579,7 +579,7 @@ $ v=260\cdot3,2=832~m/s
 $ \mu=\frac{F_s}{v^2}=\frac{1 200}{832^2}\approx0,001734~kg/m
 # Trådens massa: \(m=\mu L\)
 $ m=0,001734\cdot1,6\approx0,0028~kg
-= Tråden väger 0,0028 kg, alltså 2,8 g.
+= Tråden väger 2,8 g.
 ## 2.416
 ? Hur beror frekvensen på spännkraften när våglängden är densamma?
 ?a Vilken förändringsfaktor har frekvensen? Hur beror spännkraften på frekvensen?
@@ -610,7 +610,7 @@ $ f=\frac{v}{\lambda}=\frac{156,7}{2\cdot5,00}\approx15,7~Hz
 ## 2.418
 ? Vad bestämmer hastigheten i strängen? Hur många bukar har varje ton?
 ?a Vad bestämmer hastigheten i strängen? Hur lång är grundtonens våglängd?
-?b Vilken frekvens har grundtonen? Hur många bukar har andra övertonen?
+?b Hur många bukar har andra övertonen? Hur många har grundtonen?
 # Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\)
 $ v=\sqrt{\frac{20,0}{9,00\cdot10^{-3}}}\approx47,14~m/s
 # Grundtonen har en buk, så våglängden är \(2L\)
@@ -635,7 +635,7 @@ $ F_s=\mu v^2=0,001094\cdot281,6^2\approx87~N
 ## 2.420
 ? Vilken storhet är densamma för vågen i strängen och ljudet i luften?
 ?a Hur lång är grundtonens våglängd på strängen?
-?b Vilken hastighet har vågorna? Vilket samband innehåller spännkraften?
+?b Vilket samband innehåller både våghastigheten och spännkraften? Vad är 25,0 mg/m i kg/m?
 ?c Vilken storhet är densamma för vågen i strängen och ljudet i luften?
 a)
 # Grundtonen har en buk: \(L=\dfrac{\lambda}{2}\)
@@ -663,7 +663,7 @@ $ \lambda=2\cdot0,65=1,30~m
 $ v=329,63\cdot1,30\approx428,5~m/s
 # Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\), lös ut \(\mu\)
 $ \mu=\frac{F_s}{v^2}=\frac{82}{428,5^2}\approx0,00045~kg/m
-= Strängens massa per längdenhet är 0,00045 kg/m, alltså 0,45 g/m.
+= Strängens massa per längdenhet är 0,45 g/m.
 ## 2.422
 ? Vilken hastighet ger grundtonen? Hur får du massan ur massan per meter?
 # Grundtonen har en buk: \(L=\dfrac{\lambda}{2}\)

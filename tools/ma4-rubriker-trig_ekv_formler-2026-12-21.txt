@@ -10,7 +10,7 @@ $ 3\cdot2=6
 = 6 lösningar.
 ## 1.517
 ? Skriv \(\cos2x\) med \(\sin x\). Vilken sorts ekvation får du i \(\sin x\)?
-# Dubbla vinkeln: \(\cos2x=1-2\sin^2x\)
+# Dubbla vinkeln för cosinus: \(\cos2x=1-2\sin^2x\)
 $ \sin x=1-2\sin^2x
 $ 2\sin^2x+\sin x-1=0
 # Sätt \(t=\sin x\) och använd pq-formeln

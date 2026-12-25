@@ -1,6 +1,6 @@
 'use strict';
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
-const c={window:{}};vm.createContext(c);for(const f of ['uppgifterma2.js','uppgifter.js'])vm.runInContext(fs.readFileSync(require('node:path').join(__dirname,'..',f),'utf8'),c);
+const c={window:{}};vm.createContext(c);for(const f of ['uppgifterma2.js','uppgifter.js'])vm.runInContext(fs.readFileSync(require('node:path').join(__dirname,'..',f),'utf8'),c);require('./grundenheter.js')(c.window.BANK,'fy1');
 const ma=id=>c.window.BANKMA2.find(t=>t.id===id),fy=id=>c.window.BANK.find(t=>t.id===id);
 const close=(x,y)=>assert.ok(Math.abs(x-y)<1e-9,`${x} != ${y}`);
 function pearson(x,y){const mean=v=>v.reduce((a,b)=>a+b,0)/v.length,mx=mean(x),my=mean(y);return x.reduce((s,a,i)=>s+(a-mx)*(y[i]-my),0)/Math.sqrt(x.reduce((s,a)=>s+(a-mx)**2,0)*y.reduce((s,b)=>s+(b-my)**2,0));}

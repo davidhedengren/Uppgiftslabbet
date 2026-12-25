@@ -10,7 +10,7 @@ test('56 nya kort: progression, spår, verktyg och rättningsformat',()=>{
   assert.equal(q.miniräknare,false);assert.equal(q.geogebra,false);assert.equal(q.spelDelning,undefined);
   assert.ok(['förenklat_polynom','numeriskt'].includes(q.svarFormat));
   if(q.traningsniva>=4)assert.match(q.t,/\\frac\{[^}]*\}\{[^}]*x/);
-  if(q.traningsniva<=2){assert.doesNotMatch(q.t,/[()]/);assert.doesNotMatch(q.t,/\\frac\{[^}]*[+−-][^}]*\}/);}
+  if(q.traningsniva<=2){assert.doesNotMatch(q.t,/[()]/);assert.doesNotMatch(q.t,/\\[dt]?frac\{[^}]*[+−-][^}]*\}/);}
  }
  assert.deepEqual(levels,{1:8,2:30,3:7,4:8,5:3});
  assert.equal(qs.filter(q=>q.familj==='Bråk i uttryck').length,28);

@@ -381,7 +381,7 @@ Den fjärde ligger över 1 500 Hz.
 ## 2.374
 ? Hur stor del av en våglängd skiljer det mellan två resonanser efter varandra?
 ?a Hur stor del av en våglängd skiljer det mellan två resonanser efter varandra?
-?b Vilken våglängd har ljudet? Hur hör den ihop med hastigheten?
+?b Hur hör våglängden och frekvensen ihop med hastigheten?
 # Mellan två resonanser skiljer det en halv våglängd: \(L_2-L_1=\dfrac{\lambda}{2}\)
 $ \frac{\lambda}{2}=31,25-9,75=21,5~cm
 $ \lambda=2\cdot21,5=43,0~cm
@@ -408,7 +408,7 @@ $ f_2=261,5\cdot\frac{331}{340}\approx255~Hz
 ## 2.378
 ? Hur stor är skillnaden mellan resonanserna? Är pipan öppen eller halvöppen?
 ?a Hur stor är skillnaden mellan resonanserna? Vilken grundton passar till alla tre?
-?b Är pipan öppen eller halvöppen? Vilken grundton har den?
+?b Vilken våglängd har grundtonen? Hur stor del av den ryms i en halvöppen pipa?
 # Pröva en öppen pipa: \(f_n=n\cdot f_1\)
 Skillnaden mellan två resonanser är då \(f_1\).
 $ f_1=390-234=156~Hz
@@ -463,7 +463,7 @@ $ \frac{f_B}{f_A}=\frac{3}{4}
 ? Vilken ljudhastighet gäller vid varje temperatur? Hur stor del av en våglängd ryms i pipan?
 ?a Vilken ljudhastighet gäller vid 20 °C? Hur stor del av en våglängd ryms i pipan?
 ?b Ändras våglängden i pipan när luften värms?
-?c Hur lång måste pipan vara vid 32 °C? Hur lång var den från början?
+?c Hur lång måste pipan vara vid 32 °C för att ge samma ton?
 # Ljudhastigheten vid 20 °C: \(v=331+0,6T\)
 $ v=331+0,6\cdot20=343~m/s
 # Våglängden vid 440 Hz: \(v=f\lambda\)

@@ -104,7 +104,7 @@ Flödet är störst. Just då vänder det från att öka till att minska, så de
 = Flödet omväxlande ökar och minskar, så spänningen växlar tecken två gånger per varv. Den är störst när slingans plan är parallellt med fältet och noll när planet är vinkelrätt mot fältet.
 ## 3.89
 ? Hur stor är vinkelhastigheten? Vilka storheter bestämmer toppvärdet?
-# Vinkelhastigheten: \(\omega=2\pi f\)
+# Vinkelhastighet: \(\omega=2\pi f\)
 $ \omega=2\pi\cdot50\approx314~rad/s
 # Toppvärdet för en roterande spole: \(\hat u=NBA\omega\)
 $ \hat u=200\cdot0,25\cdot40\cdot10^{-4}\cdot314\approx62,8~V
@@ -189,7 +189,7 @@ Ett starkare magnetfält eller en större spolarea ger större flödesändring.
 = Toppvärdet ökar till exempel om spolen får fler varv eller roterar snabbare, eftersom båda ger större flödesändring per sekund genom hela spolen.
 ## 3.400
 ? Hur stor är vinkelhastigheten? Vilka storheter bestämmer toppvärdet?
-# Vinkelhastigheten: \(\omega=2\pi f\)
+# Vinkelhastighet: \(\omega=2\pi f\)
 Spolen roterar 1 500 varv på 60 s.
 $ \omega=2\pi\cdot\frac{1500}{60}\approx157~rad/s
 # Toppvärdet för en roterande spole: \(\hat u=NBA\omega\)
@@ -197,7 +197,7 @@ $ \hat u=100\cdot20,0\cdot10^{-6}\cdot0,200^2\cdot157\approx0,0126~V
 = Toppvärdet är 0,0126 V.
 ## 3.401
 ? Hur stor är vinkelhastigheten? Vilka storheter bestämmer toppvärdet?
-# Vinkelhastigheten: \(\omega=2\pi f\)
+# Vinkelhastighet: \(\omega=2\pi f\)
 $ \omega=2\pi\cdot60\approx377~rad/s
 # Toppvärdet för en roterande spole: \(\hat u=NBA\omega\)
 $ \hat u=1000\cdot0,20\cdot0,10\cdot377=7540~V
@@ -207,7 +207,7 @@ $ \hat u=1000\cdot0,20\cdot0,10\cdot377=7540~V
 ?a Hur stor är vinkelhastigheten? Vilka storheter bestämmer toppvärdet?
 ?b Hur många varv har spolen roterat efter 0,50 s?
 ?c Hur beskriver man spänningen som funktion av tiden? Vilken vinkel ger 30 V?
-# Vinkelhastigheten: \(\omega=2\pi f\)
+# Vinkelhastighet: \(\omega=2\pi f\)
 Spolen roterar 120 varv på 60 s, alltså 2,0 varv per sekund.
 $ \omega=2\pi\cdot2,0\approx12,57~rad/s
 a)
@@ -236,16 +236,16 @@ $ \hat u=12,7\cdot\frac{2500}{1100}\approx28,9~V
 ## 3.404
 ? Hur stor är vinkelhastigheten? Vilka storheter bestämmer toppvärdet?
 ?a Hur stor är vinkelhastigheten? Vilka storheter bestämmer toppvärdet?
-?b Hur stort är toppvärdet? Hur hör effektivvärdet ihop med det?
+?b Hur hör effektivvärdet ihop med toppvärdet?
 ?c Hur beror spänningen på hur snabbt spolen roterar?
 a)
-# Vinkelhastigheten: \(\omega=2\pi f\)
+# Vinkelhastighet: \(\omega=2\pi f\)
 $ \omega=2\pi\cdot120\approx754~rad/s
 # Toppvärdet för en roterande spole: \(\hat u=NBA\omega\)
 $ \hat u=550\cdot0,55\cdot\pi\cdot0,080^2\cdot754\approx4590~V
 = Toppvärdet är 4 590 V.
 b)
-# Vinkelhastigheten: \(\omega=2\pi f\)
+# Vinkelhastighet: \(\omega=2\pi f\)
 $ \omega=2\pi\cdot120\approx754~rad/s
 # Toppvärdet för en roterande spole: \(\hat u=NBA\omega\)
 $ \hat u=550\cdot0,55\cdot\pi\cdot0,080^2\cdot754\approx4590~V
@@ -268,7 +268,7 @@ $ \hat\imath=\sqrt2\cdot70,0\approx99,0~A
 b)
 # Toppvärdet är \(\sqrt2\) gånger effektivvärdet: \(\hat u=\sqrt2\,U\)
 $ \hat u=\sqrt2\cdot150\approx212~V
-# Vinkelhastigheten: \(\omega=2\pi f\)
+# Vinkelhastighet: \(\omega=2\pi f\)
 $ \omega=2\pi\cdot85\approx534~rad/s
 # Toppvärdet för en roterande spole: \(\hat u=NBA\omega\), lös ut \(A\)
 $ A=\frac{212}{950\cdot0,030\cdot534}\approx0,0139~m^2
@@ -282,7 +282,7 @@ a)
 $ \hat u=\sqrt2\cdot12,0\approx16,97~V
 # Toppvärdet för en roterande spole: \(\hat u=NBA\omega\), lös ut \(\omega\)
 $ \omega=\frac{16,97}{85\cdot0,65\cdot0,060^2}\approx85,3~rad/s
-# Vinkelhastigheten: \(\omega=2\pi f\), lös ut \(f\)
+# Vinkelhastighet: \(\omega=2\pi f\), lös ut \(f\)
 $ f=\frac{85,3}{2\pi}\approx13,6
 = Spolen ska rotera 14 varv per sekund.
 b)
@@ -298,15 +298,15 @@ $ U=12,0+1,268\cdot2,083\approx14,64~V
 $ \hat u=\sqrt2\cdot14,64\approx20,70~V
 # Toppvärdet för en roterande spole: \(\hat u=NBA\omega\), lös ut \(\omega\)
 $ \omega=\frac{20,70}{85\cdot0,65\cdot0,060^2}\approx104~rad/s
-# Vinkelhastigheten: \(\omega=2\pi f\), lös ut \(f\)
+# Vinkelhastighet: \(\omega=2\pi f\), lös ut \(f\)
 $ f=\frac{104}{2\pi}\approx16,6
 = Det krävs 17 varv per sekund.
 ## 3.407
 ? Hur stor är vinkelhastigheten när ett kvarts varv tar 0,335 s?
 ?a Hur många radianer är 90°? Vilka storheter bestämmer toppvärdet?
-?b Hur stort är spänningens toppvärde? Hur hör effektivvärdet ihop med det?
-?c Hur stort är spänningens toppvärde? Vilket samband finns mellan spänning, resistans och ström?
-?d Hur stort är strömmens toppvärde? Hur hör effektivvärdet ihop med det?
+?b Hur hör effektivvärdet ihop med toppvärdet?
+?c Vilket samband finns mellan spänning, resistans och ström?
+?d Hur hör effektivvärdet ihop med toppvärdet?
 # Vinkelhastigheten: \(\omega=\dfrac{\Delta v}{\Delta t}\)
 Vinkeln 90° är \(\dfrac{\pi}{2}\) radianer.
 $ \omega=\frac{\pi/2}{0,335}\approx4,69~rad/s
@@ -332,7 +332,7 @@ $ I=\frac{0,165}{\sqrt2}\approx0,117~A
 ? Hur stort är spänningens toppvärde? Vilka storheter bestämmer det?
 # Toppvärdet är \(\sqrt2\) gånger effektivvärdet: \(\hat u=\sqrt2\,U\)
 $ \hat u=\sqrt2\cdot120\approx169,7~V
-# Vinkelhastigheten: \(\omega=2\pi f\)
+# Vinkelhastighet: \(\omega=2\pi f\)
 $ \omega=2\pi\cdot60,0\approx377~rad/s
 # Toppvärdet för en roterande spole: \(\hat u=NBA\omega\), lös ut \(B\)
 $ B=\frac{169,7}{500\cdot26\cdot10^{-4}\cdot377}\approx0,35~T
@@ -357,7 +357,7 @@ $ s=\sqrt{0,02249}\approx0,150~m
 ? Hur stort är spänningens toppvärde? Hur stor är arean i kvadratmeter?
 # Toppvärdet är \(\sqrt2\) gånger effektivvärdet: \(\hat u=\sqrt2\,U\)
 $ \hat u=\sqrt2\cdot230\approx325~V
-# Vinkelhastigheten: \(\omega=2\pi f\)
+# Vinkelhastighet: \(\omega=2\pi f\)
 $ \omega=2\pi\cdot50,0\approx314~rad/s
 # Toppvärdet för en roterande spole: \(\hat u=NBA\omega\), lös ut \(N\)
 Arean 2,2 dm² är 0,022 m².
@@ -367,7 +367,7 @@ $ N=\frac{325}{69\cdot10^{-6}\cdot0,022\cdot314}\approx6,8\cdot10^5
 ? Hur stort är spänningens toppvärde? Vilken area ger det toppvärdet?
 # Toppvärdet är \(\sqrt2\) gånger effektivvärdet: \(\hat u=\sqrt2\,U\)
 $ \hat u=\sqrt2\cdot230\approx325~V
-# Vinkelhastigheten: \(\omega=2\pi f\)
+# Vinkelhastighet: \(\omega=2\pi f\)
 $ \omega=2\pi\cdot50,0\approx314~rad/s
 # Toppvärdet för en roterande spole: \(\hat u=NBA\omega\), lös ut \(A\)
 $ A=\frac{325}{100\cdot0,50\cdot314}\approx0,0207~m^2

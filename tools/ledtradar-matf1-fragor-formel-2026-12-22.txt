@@ -429,7 +429,7 @@
 ## 4.558
 ? Vilken funktion beskriver antalet lodjur? Vilken storhet är okänd i den andra delen?
 ?a Hur ser funktionen ut med startantalet 14 och det givna \(k\)?
-?b Hur många gånger fler lodjur finns efter sju år? Hur löser du ut en exponent?
+?b Hur många gånger så många lodjur finns det efter sju år? Hur löser du ut en exponent?
 ## 4.559
 ? Hur många år gick det mellan inventeringarna? Hur många gånger så många par blev det?
 ## 4.560

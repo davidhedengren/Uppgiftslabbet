@@ -3,9 +3,9 @@
 ## 0.760
 ? Hur skriver du 35 % i decimalform? Vad är det hela i uppgiften?
 ## 0.772
-? Hur många gånger större är \(y\) än \(x\)?
+? Hur många gånger så stort är \(y\) som \(x\)?
 ## 0.800
-? Vad gäller alltid för grafen till ett proportionellt samband? Hur många gånger större är \(y\) än \(x\) i punkten?
+? Vad gäller alltid för grafen till ett proportionellt samband? Hur många gånger så stort är \(y\) som \(x\) i punkten?
 ## 2.07
 ? Var skär linjen \(y\)-axeln? Hur mycket ändras \(y\) när du går ett steg åt höger?
 ## 2.10
@@ -93,7 +93,7 @@
 ## 2.168
 ? Vad händer med de tre villkoren om \(a=0\)? Vilken lutning får linjen annars?
 ## 2.170
-? Vad kostar resan innan bilen har börjat rulla? Hur mycket kostar själva kilometrarna?
+? Vad kostar leveransen innan budet har börjat cykla? Hur mycket kostar själva kilometrarna?
 ## 2.171
 ? Hur mycket ändras funktionsvärdet när \(x\) ökar med 3? Vad säger \(f(0)\) om funktionen?
 ## 2.174
@@ -169,7 +169,7 @@
 ## 2.333
 ? Vilken del av uttrycket är värdet vid start? Vilket tecken ska ändringen ha?
 ## 2.334
-? Vad kostar resan innan bilen har börjat rulla? Vilken del av priset beror på sträckan?
+? Vad kostar leveransen innan budet har börjat cykla? Vilken del av priset beror på sträckan?
 ## 2.358
 ? Vad ska stå i stället för \(x\), och vad ska uttrycket bli lika med?
 ## 2.359
@@ -195,7 +195,7 @@
 ## 2.447
 ? Vad säger punkten på \(y\)-axeln om formeln? Vilken koordinat är noll på \(x\)-axeln?
 ## 2.453
-? Hur många gånger fler celler är det efter fyra timmar? Hur många gånger har samma faktor då använts?
+? Hur många gånger så många celler är det efter fyra timmar? Hur många gånger har samma faktor då använts?
 ## 2.482
 ? Hur mycket ändras \(y\) mellan punkterna, och hur mycket ändras \(x\)? Vad händer när du subtraherar ett negativt tal?
 ## 2.483
@@ -293,7 +293,7 @@
 ## 6.66
 ? Vilka värden har modellerna vid \(t=0\)? Vilken graf ligger överst mellan skärningarna?
 ## 6.68
-? Hur stort är beloppet \(L\) efter 8 år? Hur många gånger större än startvärdet är det?
+? Hur stort är beloppet \(L\) efter 8 år? Hur många gånger så stort som startvärdet är det?
 ## 6.71
 ? Vad visar grafen till vänsterledet, och var når den höjden 180?
 ## 6.83
@@ -334,7 +334,7 @@
 ## 0.986
 ? Vad blir \(y\) när \(x=0\)? Vad händer med \(y\) när \(x\) fördubblas?
 ## 0.987
-? Hur många gånger större är \(y\) än \(x\) i den första kolumnen?
+? Hur många gånger så stort är \(y\) som \(x\) i den första kolumnen?
 ## 0.994
 ? Vad måste \(b\) vara när \(c=20\)?
 ## 1.1156
@@ -362,7 +362,7 @@
 ## 4.721
 ? Är det radien eller diametern du känner till? Vad ska kvadreras?
 ## 4.722
-? Är det radien eller diametern du känner till? Ungefär hur många gånger längre än diametern är omkretsen?
+? Är det radien eller diametern du känner till? Ungefär hur många gånger så lång som diametern är omkretsen?
 ## 4.723
 ? Vilket av måtten är vinkelrätt mot basen?
 ## 4.759
@@ -378,7 +378,7 @@
 ## 2.606
 ? Vad blir \(x^n\) när \(x=1\)? Hur många gånger större blir \(y\) när \(x\) fördubblas?
 ## 2.609
-? Hur många gånger större blir hastigheten? Vad händer när den ökningen upphöjs till 3?
+? Hur många gånger så hög blir hastigheten? Vad händer när den ökningen upphöjs till 3?
 ## 3.655
 ? Vilken förändringsfaktor har varje år? Vad ska produkten av dem vara?
 ## 6.433

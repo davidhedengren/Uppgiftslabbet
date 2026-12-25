@@ -1,0 +1,123 @@
+fy1 2.52 | Hur många gånger större blir volymen? Blir radien också så många gånger större? | Hur många gånger så stor blir volymen? Växer radien med samma faktor?
+fy1 2.56 | Hur många gånger större volym har aluminiumklotet? | Hur många gånger så stor volym har aluminiumklotet som järnklotet?
+fy1 3.6 | Hur många gånger större är accelerationen än \(g\)? | Hur många gånger så stor som \(g\) är accelerationen?
+fy1 3.120 | Hur många gånger större än 9,82 är den? | Hur många gånger så stor som 9,82 m/s² är den?
+fy1 3.161 | Hur många gånger längre tid ger dubbla sträckan? | Hur många gånger så lång tid ger dubbla sträckan?
+fy1 3.202 | Hur många gånger större än 9,82 m/s² är accelerationen? | Hur många gånger så stor som 9,82 m/s² är accelerationen?
+fy1 3.363 | Hur många gånger större är 120 än 90? | Hur många gånger så stort är 120 som 90?
+fy1 4.20 | Hur många gånger större är 6,0 N? | Hur många gånger så stor är 6,0 N?
+fy1 4.62 | Hur många gånger längre är handens momentarm? | Hur många gånger så lång är handens momentarm?
+fy1 4.73 | Hur många gånger större är 1,2 kg än 500 g? | Hur många gånger så stor är massan 1,2 kg som 500 g?
+fy1 4.76 | Hur många gånger längre från axeln sitter den ena vikten i fall c? | Hur många gånger så långt från axeln sitter den ena vikten som den andra?
+fy1 4.741 | Hur många gånger större blir avståndet till jordens centrum på toppen? | Hur många gånger så stort blir avståndet till jordens centrum på toppen?
+fy1 4.251 | Hur många gånger tyngre är motvikten? | Hur många gånger så tung som lasten är motvikten?
+fy1 4.271 | Hur många gånger större är 100 kg än 75 kg? | Hur många gånger så stor är massan 100 kg som 75 kg?
+fy1 4.522 | Hur många gånger tyngre blir lådan? | Hur många gånger så tung blir lådan?
+fy1 4.1238 | Hur många gånger längre från jordens mitt är satelliten? | Hur många gånger så långt från jordens mitt är satelliten?
+fy1 4.1250 | Hur många gånger längre från mitten ligger den kända vikten? | Hur många gånger så långt från mitten ligger den kända vikten som den okända?
+fy1 5.399 | Hur många gånger längre är fallet än bromssträckan? | Hur många gånger så långt är fallet som bromssträckan?
+fy1 5.429 | Hur många gånger tyngre är dotterkärnan? | Hur många gånger så tung som alfapartikeln är dotterkärnan?
+fy1 5.488 | Hur många gånger längre blir bromssträckan med böjda knän än med raka ben? | Hur många gånger så lång blir bromssträckan med böjda knän som med raka ben?
+fy1 5.508 | Hur många gånger större är \(v_B^2\) än \(v_A^2\)? | Hur många gånger så stort är \(v_B^2\) som \(v_A^2\)?
+fy1 5.532 | Hur många gånger längre är rampen än lyfthöjden? | Hur många gånger så lång är rampen som lyfthöjden?
+fy1 6.21 | Hur många gånger större blir trycket? | Hur många gånger så stort blir trycket?
+fy1 6.21 | Hur många gånger högre blir den absoluta temperaturen? | Hur många gånger så hög blir den absoluta temperaturen?
+fy1 6.42 | Hur många gånger större är lyftkolvens area? | Hur många gånger så stor är lyftkolvens area?
+fy1 6.50 | Hur många gånger större blir volymen? | Hur många gånger så stor blir volymen?
+fy1 6.234 | Hur många gånger större är diametern i press B? Hur många gånger större blir då arean? | Hur många gånger så stor är diametern i press B som i press A? Hur många gånger så stor blir då arean?
+fy1 6.57 | Hur många gånger större är den stora kolvens area? | Hur många gånger så stor är den stora kolvens area?
+fy1 6.58 | Hur många gånger större är den stora kolvens area? | Hur många gånger så stor är den stora kolvens area?
+fy1 6.238 | Hur många gånger större måste lyftkolvens area vara? | Hur många gånger så stor måste lyftkolvens area vara?
+fy1 6.87 | Hur många gånger större blir luftens volym när trycket | Hur många gånger så stor blir luftens volym när trycket
+fy1 6.88 | Hur många gånger större blir tryck gånger volym? | Hur många gånger så stor blir produkten av tryck och volym?
+fy1 6.298 | Hur många gånger större är lyftkolvens area? | Hur många gånger så stor är lyftkolvens area?
+fy1 6.102 | Hur många gånger större måste kraften bli? | Hur många gånger så stor måste kraften bli?
+fy1 6.125 | Hur många gånger större har trycket blivit? | Hur många gånger så stort har trycket blivit?
+fy1 6.161 | Hur många gånger högre blir trycket? | Hur många gånger så högt blir trycket?
+fy1 6.164 | Hur många gånger större blir volymen? | Hur många gånger så stor blir volymen?
+fy1 6.167 | Hur många gånger större blir trycket? | Hur många gånger så stort blir trycket?
+fy1 6.181 | Hur många gånger högre än 101,3 kPa är trycket i tuben? | Hur många gånger så högt som 101,3 kPa är trycket i tuben?
+fy1 6.182 | Hur många gånger högre är det än vid ytan? | Hur många gånger så högt är det som vid ytan?
+fy1 6.219 | Hur många gånger högre blir temperaturen, mätt i kelvin? | Hur många gånger så hög blir temperaturen, mätt i kelvin?
+fy1 6.365 | Hur många gånger större är 450 K än 300 K? | Hur många gånger så hög är temperaturen 450 K som 300 K?
+fy1 6.367 | Hur många gånger större är den stora kolvens area? | Hur många gånger så stor är den stora kolvens area?
+fy1 6.425 | Hur många gånger större är arean under kvinnans stol? | Hur många gånger så stor är arean under kvinnans stol?
+fy1 6.442 | Hur många gånger högre måste en vinpelare vara? | Hur många gånger så hög måste en vinpelare vara?
+fy1 6.448 | Hur många gånger större är den stora arean? | Hur många gånger så stor är den stora arean?
+fy1 6.448 | Hur många gånger större måste kraften bli? | Hur många gånger så stor måste kraften bli?
+fy1 6.449 | Hur många gånger större ska kraften bli? | Hur många gånger så stor ska kraften bli?
+fy1 6.450 | Hur många gånger större är en bromskolvs area än den lilla kolvens? | Hur många gånger så stor är en bromskolvs area som den lilla kolvens?
+fy1 6.523 | Hur många gånger större är sluttemperaturen? | Hur många gånger så hög är sluttemperaturen?
+fy1 6.538 | Hur många gånger större blir bubblan? | Hur många gånger så stor blir bubblan?
+fy1 6.538 | Hur många gånger högre är trycket på 15 m djup? | Hur många gånger så högt är trycket på 15 m djup?
+fy1 6.728 | Hur många gånger större är nyckelns tyngdkraft? | Hur många gånger så stor är nyckelns tyngdkraft?
+fy1 6.763 | Hur många gånger högre blir temperaturen? | Hur många gånger så hög blir temperaturen?
+fy1 6.764 | Hur många gånger högre blir temperaturen i den stängda burken? | Hur många gånger så hög blir temperaturen i den stängda burken?
+fy1 6.782 | Hur många gånger större är tyngdkraften? | Hur många gånger så stor är tyngdkraften?
+fy1 2.178 | Hur många gånger större massa har det andra föremålet? | Hur många gånger så stor massa har det andra föremålet?
+fy1 8.179 | Hur många gånger större blir spänningen? | Hur många gånger så stor blir spänningen?
+fy1 8.435 | Hur många gånger större resistans har järnstaven? | Hur många gånger så stor resistans har järnstaven som kopparstaven?
+fy1 8.442 | Hur många gånger större är resistansen när lampan lyser? | Hur många gånger så stor är resistansen när lampan lyser?
+fy1 8.604 | Hur många gånger större är \(R_2\) än \(R_1\)? | Hur många gånger så stor är \(R_2\) som \(R_1\)?
+fy1 8.987 | Hur många gånger större är fältet nu? | Hur stor del av den kraften är kvar när fältet har minskat?
+fy1 9.19 | Hur många gånger större massa har spiken än ett gram järn? | Hur många gånger så stor massa som ett gram järn har spiken?
+fy1 9.374 | Hur många gånger längre blir då avståndet? | Hur många gånger så långt blir då avståndet?
+fy2 2.105 | Hur många gånger större är då intensiteten i den närmaste? | Hur många gånger så stor är då intensiteten i den närmaste?
+fy2 2.331 | Hur många gånger längre bort ligger Rodriguez? | Hur många gånger så långt bort ligger Rodriguez?
+fy2 2.346 | Hur många gånger större är intensiteten vid 109 dB? | Hur många gånger så stor är intensiteten vid 109 dB?
+fy2 2.401 | Hur många gånger högre är frekvensen vid det tredje bandet? | Hur många gånger så hög är frekvensen vid det tredje bandet?
+fy2 3.45 | Hur många gånger större är den än tyngdkraften? | Hur många gånger så stor som tyngdkraften är den?
+fy2 3.111 | Hur många gånger längre blir då avståndet? | Hur många gånger så långt blir då avståndet?
+fy2 3.641 | Hur många gånger större är 320 Hz? | Hur många gånger så stor är frekvensen 320 Hz?
+fy2 4.8 | Hur många gånger högre är temperaturen hos B? | Hur många gånger så hög är temperaturen hos B?
+fy2 4.18 | Hur många gånger större är atomen än våglängden? | Hur många gånger så stor är atomen som våglängden?
+fy2 4.382 | Hur många gånger längre blir våglängden i luften? | Hur många gånger så lång blir våglängden i luften?
+fy2 4.468 | Hur många gånger högre är 34,0 °C än 20,0 °C i kelvin? | Hur många gånger så hög är 34,0 °C som 20,0 °C, räknat i kelvin?
+fy2 4.485 | Hur många gånger högre frekvens har FM-sändaren? | Hur många gånger så hög frekvens har FM-sändaren?
+fy2 5.29 | Hur många gånger längre bort motsvarar det? | Hur många gånger så långt bort motsvarar det?
+fy2 5.30 | Hur många gånger större är effekten än solens? | Hur många gånger så stor är effekten som solens?
+fy2 5.32 | Hur många gånger större luminositet än solen har stjärnan? | Hur många gånger så stor luminositet som solen har stjärnan?
+fy2 5.37 | Hur många gånger större luminositet har B? | Hur många gånger så stor luminositet har B?
+fy2 5.39 | Hur många gånger större luminositet än solen har Procyon? | Hur många gånger så stor luminositet som solen har Procyon?
+fy2 5.355 | Hur många gånger längre bort motsvarar det? | Hur många gånger så långt bort motsvarar det?
+fy2 5.359 | Hur många gånger större blir luminositeten när magnituden minskar med 1? | Hur många gånger så stor blir luminositeten när magnituden minskar med 1?
+fy2 5.360 | Hur många gånger större luminositet än solen har stjärnan? | Hur många gånger så stor luminositet som solen har stjärnan?
+fy2 5.467 | Hur många gånger större har universum blivit? | Hur många gånger så stort har universum blivit?
+fy2 6.45 | Hur många gånger större än viloenergin är rörelseenergin? | Hur många gånger så stor som viloenergin är rörelseenergin?
+ma1 0.772 | Hur många gånger större är \(y\) än \(x\)? | Hur många gånger så stort är \(y\) som \(x\)?
+ma1 0.800 | Hur många gånger större är \(y\) än \(x\) i punkten? | Hur många gånger så stort är \(y\) som \(x\) i punkten?
+ma1 0.801 | är \(y\) lika många gånger större än \(x\) i varje kolumn? | är \(y\) lika många gånger så stort som \(x\) i varje kolumn?
+ma1 0.830 | Hur många gånger större är 13,5 än 3? | Hur många gånger så stort är 13,5 som 3?
+ma1 0.937 | hur många gånger fler är 6 personer än 4? | hur många gånger så många är 6 personer som 4?
+ma1 0.974 | Hur många gånger större än 16 är bredden i det här fallet? | Bredden motsvarar 16 lika stora delar. Hur många av delarna är höjden?
+ma1 0.987 | Hur många gånger större är \(y\) än \(x\) i den första kolumnen? | Hur många gånger så stort är \(y\) som \(x\) i den första kolumnen?
+ma1 0.992 | Hur många gånger större är 1,35 m än 18 cm? | Hur många gånger så stort är djupet 1,35 m som 18 cm?
+ma1 0.1038 | Hur många gånger längre är 42 km än 15 km? | Hur många gånger så lång är sträckan 42 km som 15 km?
+ma1 0.1259 | Hur många gånger större får bredden bli? Hur många gånger större får höjden bli? | Hur många gånger så stor får bredden bli? Hur många gånger så stor får höjden bli?
+ma1 0.1394 | Hur många gånger större är mätarens värde än den verkliga halten? | Hur många gånger så stort är mätarens värde som den verkliga halten?
+ma1 2.413 | Hur många gånger större blir \(y\) när \(x\) multipliceras med 1,5? | Hur många gånger så stort blir \(y\) när \(x\) multipliceras med 1,5?
+ma1 2.453 | Hur många gånger fler celler är det efter fyra timmar? | Hur många gånger så många celler är det efter fyra timmar?
+ma1 2.455 | Hur många gånger större är 105 än 70? | Hur många gånger så stort är 105 som 70?
+ma1 4.142 | Hur många gånger längre är den ena? | Hur många gånger så lång är den ena som den andra?
+ma1 4.142 | Hur många gånger längre än \(\vec u\) ska vektorn vara? | Hur många gånger så lång som \(\vec u\) ska vektorn vara?
+ma1 4.722 | Ungefär hur många gånger längre än diametern är omkretsen? | Ungefär hur många gånger så lång som diametern är omkretsen?
+ma1 6.68 | Hur många gånger större än startvärdet är det? | Hur många gånger så stort som startvärdet är det?
+ma1 6.86 | Hur många gånger större är 605 än 500? | Hur många gånger så stort är 605 som 500?
+ma1 7.01 | Hur många gånger fler portioner är 30 än 12? | Hur många gånger så många portioner är 30 som 12?
+ma1 7.93 | Hur många gånger större är den stora skyltens area? | Hur många gånger så stor är den stora skyltens area?
+ma1 7.142 | Hur många gånger fler portioner är 15 än 6? | Hur många gånger så många portioner är 15 som 6?
+ma1 7.417 | Hur många gånger längre är 10 cm än 4 cm? | Hur många gånger så lång är sidan 10 cm som sidan 4 cm?
+matf1 4.485 | Hur många gånger fler bakterier finns det efter 8,0 h? | Hur många gånger så många bakterier finns det efter 8,0 h?
+matf1 4.558 | Hur många gånger fler lodjur finns efter sju år? | Hur många gånger så många lodjur finns det efter sju år?
+fy1 4.365 | Hur många gånger större måste avståndet i kvadrat vara? | Hur många gånger så stort måste avståndet i kvadrat vara?
+fy1 6.87 | Hur många gånger högre är trycket i flaskan än 1,00 bar? | Hur många gånger så högt som 1,00 bar är trycket i flaskan?
+fy1 6.750 | Hur många gånger större är den stora kolvens area? | Hur många gånger så stor är den stora kolvens area?
+fy1 6.751 | Hur många gånger större är den stora kolven? | Hur många gånger så stor area har den stora kolven?
+fy1 9.91 | Hur många gånger längre blir då avståndet? | Hur många gånger så långt blir då avståndet?
+fy1 9.96 | Hur många gånger längre är avståndet nu? | Hur många gånger så långt är avståndet nu?
+fy1 9.96 | Hur många gånger längre blir då avståndet? | Hur många gånger så långt blir då avståndet?
+ma1 0.803 | Hur många gånger större är \(y\) än \(x\) i den markerade punkten? | Hur många gånger så stort är \(y\) som \(x\) i den markerade punkten?
+ma1 7.702 | Hur många gånger större är den stora triangeln? | Hur många gånger så långa är sidorna i den stora triangeln?
+ma1 7.726 | alltid lika många gånger större än \(x\)? | alltid lika många gånger så stort som \(x\)?
+mato1 2.258 | Hur många gånger fler bakterier är det efter sex timmar? | Hur många gånger så många bakterier är det efter sex timmar?
+mato1 2.1164 | Hur många gånger större är det ena än det andra? | Hur många gånger så stort är det ena som det andra?

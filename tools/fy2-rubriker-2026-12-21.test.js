@@ -27,11 +27,14 @@ test('varje steg har en rubrik och varje del ett svar', () => {
   assert.deepEqual(fel, []);
 });
 
+// Delkorten i omgång 231 börjar i det värde som frågan ger, så där behövs inte stegen före a).
+const givet = fs.readFileSync(path.join(__dirname, 'delfacit-fran-givet-varde-2026-12-24.py'), 'utf8');
+
 test('steg före a) följer med till varje delkort', () => {
   for (const q of kort) {
     const fore = q.s.match(/^<div class="facit-v2 facit-stegvis"><ol[^>]*>(.*?)<\/ol><div class="facit-del">/s);
     if (!fore) continue;
-    for (const d of q.spelDelar || []) assert.ok(d.s.includes(fore[1]), q.id);
+    for (const d of q.spelDelar || []) assert.ok(d.s.includes(fore[1]) || givet.includes(`'${q.id} ${d.etikett}'`), q.id);
   }
 });
 

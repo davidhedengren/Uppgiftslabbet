@@ -13,7 +13,7 @@ Figuren visar \(y=2\cos^2x-\sin x\) och linjerna \(y=a\) för \(a=\frac{17}{8}\)
 [G 1.24]
 ## 1.32
 ? Skriv om \(\sin2x\) och faktorisera. Hur många nya lösningar kan den andra faktorn ge?
-# Dubbla vinkeln: \(\sin2x=2\sin x\cos x\)
+# Dubbla vinkeln för sinus: \(\sin2x=2\sin x\cos x\)
 $ 2\sin x\cos x-a\sin x=0
 $ \sin x(2\cos x-a)=0
 # Första faktorn: \(\sin x=0\)
@@ -131,7 +131,7 @@ $ \cos v=\sqrt{0,64}=0,8
 ? Vilken formel finns för \(\sin2v\)? Bestäm först \(\cos v\).
 # Trigonometriska ettan: \(\sin^2v+\cos^2v=1\)
 $ \cos v=\sqrt{1-0,6^2}=0,8
-# Dubbla vinkeln: \(\sin2v=2\sin v\cos v\)
+# Dubbla vinkeln för sinus: \(\sin2v=2\sin v\cos v\)
 $ \sin2v=2\cdot0,6\cdot0,8=0,96
 ## 1.691
 ? Räkna skärningspunkterna i figuren. Hur många finns det per period?

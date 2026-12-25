@@ -132,7 +132,7 @@
 ?b Hur många ljusår är avståndet? Hur långt hinner ljuset på ett år?
 ?c Vad händer med rummet, och därmed med ljusets våglängd, medan ljuset är på väg?
 ## 5.346
-? Vilken enhet får avståndet när parallaxen är given i bågsekunder? Hur många ljusår är en parsec?
+? Vilken enhet får avståndet när parallaxen är given i bågsekunder? Blir antalet ljusår större eller mindre?
 ## 5.348
 ? Hur många parsec är 10,8 ljusår? Hur hör avståndet i parsec ihop med parallaxen?
 ## 5.353
@@ -140,7 +140,7 @@
 ## 5.354
 ? Hur långt bort är stjärnan enligt parallaxen? Ska den absoluta magnituden bli större eller mindre än \(-0,27\)?
 ## 5.359
-? Hur många gånger större blir luminositeten när magnituden minskar med 1? Vad händer när den minskar med 3,83?
+? Hur många gånger så stor blir luminositeten när magnituden minskar med 1? Vad händer när den minskar med 3,83?
 ## 2.427
 ? Vilken frekvens har vågen när korken guppar två gånger per sekund? Hur fort rör sig då ett vågberg?
 ## 2.430
@@ -189,7 +189,7 @@
 ## 2.345
 ? Hur många gånger längre bort är pappans öra? Vad blir kvoten mellan intensiteterna?
 ## 2.346
-? Vad är det som adderas när flera vrålar samtidigt, intensiteterna eller ljudnivåerna? Hur många gånger större är intensiteten vid 109 dB?
+? Vad är det som adderas när flera vrålar samtidigt, intensiteterna eller ljudnivåerna? Hur många gånger så stor är intensiteten vid 109 dB?
 ## 6.301
 ? Vad är \(v/c\) här? Vad blir kvadraten på den kvoten?
 ## 5.321
@@ -213,7 +213,7 @@
 ## 4.453
 ? Vilken strålning tar kroppen emot från omgivningen? Hur får du energi ur effekt och tid?
 ## 4.454
-? Vilken form har trådens yta, och hur stor är den? Vad betyder det att tråden strålar 60 % av vad en svart kropp gör?
+? Vilken form har trådens yta, och hur stor är den? Vad betyder det att tråden strålar 60 % av vad en svartkropp gör?
 ## 4.455
 ? Vilka två temperaturer behövs, och i vilken enhet? Hur stor yta har en meter av röret?
 ## 4.456

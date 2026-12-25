@@ -391,15 +391,15 @@ $ \frac{dF}{dt}\approx1,6\cdot10^{-11}
 ## 3.529
 ? Bestäm först temperaturen vid 60 W. Effekten och temperaturen beror båda på tiden.
 # Lös ut temperaturen ur \(P=\sigma AT^4\)
-$ T=\left(\frac{60}{5,67\cdot10^{-8}\cdot1,5\cdot10^{-6}}\right)^{1/4}\approx5154
+$ T=\left(\frac{60}{5,67\cdot10^{-8}\cdot2,0\cdot10^{-5}}\right)^{1/4}\approx2697
 # Derivera med avseende på tiden med kedjeregeln
 $ \frac{dP}{dt}=4\sigma AT^3\cdot\frac{dT}{dt}
 # Förenkla med \(\sigma AT^4=P\)
 $ 4\sigma AT^3=\frac{4P}{T}
 $ \frac{dT}{dt}=\frac{T}{4P}\cdot\frac{dP}{dt}
 # Sätt in \(\frac{dP}{dt}=0,10\)
-$ \frac{dT}{dt}\approx\frac{5154}{4\cdot60}\cdot0,10\approx2,147
-= Temperaturen ökar med cirka 2,1 K/s.
+$ \frac{dT}{dt}\approx\frac{2697}{4\cdot60}\cdot0,10\approx1,124
+= Temperaturen ökar med cirka 1,1 K/s.
 ## 3.530
 ? Både arean och volymen beror på radien. Vilken förändringshastighet kan du bestämma först?
 # Areans ökning ger radiens ökning

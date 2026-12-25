@@ -110,6 +110,7 @@ $ \frac{4,0}{x^2}=\frac{9,0}{(20-x)^2}
 # Dra roten ur båda leden
 $ \frac{2}{x}=\frac{3}{20-x}
 $ 2(20-x)=3x
+$ 5x=40
 $ x=\frac{40}{5}=8,0~cm
 # Fälten utanför laddningarna
 Där pekar båda fälten åt samma håll, bort från laddningarna. De kan därför inte ta ut varandra.
@@ -188,7 +189,7 @@ $ U=\sqrt{\frac{2\cdot20\cdot10^{-3}}{100\cdot10^{-6}}}=20~V
 ## 3.111
 ? Hur beror fältstyrkan kring en punktladdning på laddningen och avståndet?
 ?a Hur beror fältstyrkan kring en punktladdning på laddningen och avståndet?
-?b Hur många gånger svagare ska fältet bli? Hur många gånger längre blir då avståndet?
+?b Hur många gånger svagare ska fältet bli? Hur många gånger så långt blir då avståndet?
 a)
 # Punktladdningens fält: \(E=k\dfrac{|Q|}{r^2}\), lös ut \(|Q|\)
 $ |Q|=\frac{4,5\cdot10^4\cdot0,080^2}{8,99\cdot10^9}\approx3,2\cdot10^{-8}~C
@@ -223,7 +224,7 @@ $ F=2,4-1,6=0,8~\mu N
 ## 3.353
 ? Vilka krafter verkar på droppen när den svävar? Hur stor är fältstyrkan mellan plattorna?
 ?a Vilka krafter verkar på droppen när den svävar? Hur stor är fältstyrkan mellan plattorna?
-?b Hur stor laddning har droppen? Hur stor är en elementarladdning?
+?b Hur stor är en elementarladdning?
 # Homogent fält mellan plattor: \(E=\dfrac{U}{d}\)
 $ E=\frac{120}{0,0050}=2,4\cdot10^4~V/m
 # Droppen svävar: \(F_{\text{upp}}=F_{\text{ned}}\)

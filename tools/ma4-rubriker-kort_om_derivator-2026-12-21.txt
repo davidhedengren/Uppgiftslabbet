@@ -15,7 +15,7 @@ Täljaren är \(e^x\) och nämnaren är \(x+1\).
 ## 2.59
 ? Vilka av funktionerna har en inre funktion? Glöm inte dess derivata.
 a)
-# Derivera: \(\left(x^n\right)'=nx^{n-1}\)
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ f'(x)=4x^3-6x
 b)
 # Kedjeregeln: \((\sin kx)'=k\cos kx\)
@@ -29,17 +29,17 @@ $ p'(x)=2e^{2x}
 ## 2.65
 ? Hur kan rötter och bråk skrivas som potenser av \(x\)? Derivera sedan term för term.
 a)
-# Derivera: \(\left(x^n\right)'=nx^{n-1}\)
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ f'(x)=3\cdot4x^3+2=12x^3+2
 b)
 # Skriv bråket som en potens
 $ g(x)=5x^{-1}+x^2
-# Derivera: \(\left(x^n\right)'=nx^{n-1}\)
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ g'(x)=-5x^{-2}+2x=-\frac{5}{x^2}+2x
 c)
 # Skriv roten och bråket som potenser
 $ h(x)=2x^{1/2}-x^{-3}
-# Derivera: \(\left(x^n\right)'=nx^{n-1}\)
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ h'(x)=x^{-1/2}+3x^{-4}=\frac{1}{\sqrt x}+\frac{3}{x^4}
 d)
 # Derivera: \(\left(e^x\right)'=e^x\)
@@ -51,7 +51,7 @@ a)
 # Kedjeregeln: yttre derivatan gånger inre derivatan
 $ f'(x)=5(3x-2)^4\cdot3=15(3x-2)^4
 b)
-# Produktregeln: \((fg)'=f'g+fg'\)
+# Produktregeln: \((uv)'=u'v+uv'\)
 $ g'(x)=2x\cdot e^x+x^2\cdot e^x=e^x(x^2+2x)
 c)
 # Logaritmlagen: \(\ln(ab)=\ln a+\ln b\)
@@ -64,7 +64,7 @@ $ p'(x)=3\cos3x
 ## 2.82
 ? Derivera först och sätt sedan in värdet. Hur skriver du roten och bråket som potenser?
 a)
-# Derivera: \(\left(x^n\right)'=nx^{n-1}\)
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ f'(x)=3x^2-2
 # Sätt in \(x=2\)
 $ f'(2)=3\cdot2^2-2=10
@@ -87,24 +87,24 @@ $ p'(x)=-3x^{-2}=-\frac{3}{x^2}
 $ p'(-1)=-\frac{3}{(-1)^2}=-3
 ## 2.492
 ? Potensregeln fungerar även för negativa exponenter och bråk.
-# Derivera: \(\left(x^n\right)'=nx^{n-1}\)
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ f'(x)=4\cdot5x^4-3\cdot(-2)x^{-3}+\frac12x^{-1/2}
 # Förenkla
 $ f'(x)=20x^4+\frac{6}{x^3}+\frac{1}{2\sqrt x}
 ## 2.107
 ? Hur kan rötter och bråk skrivas som potenser av \(x\)?
 a)
-# Derivera: \(\left(x^n\right)'=nx^{n-1}\)
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ f'(x)=6x^5-4\cdot3x^2=6x^5-12x^2
 b)
 # Skriv roten som en potens
 $ g(x)=3x^{1/2}
-# Derivera: \(\left(x^n\right)'=nx^{n-1}\)
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ g'(x)=\frac32x^{-1/2}=\frac{3}{2\sqrt x}
 c)
 # Skriv bråket som en potens
 $ h(x)=5x^{-2}
-# Derivera: \(\left(x^n\right)'=nx^{n-1}\)
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ h'(x)=-10x^{-3}=-\frac{10}{x^3}
 d)
 # Derivera: \(\left(e^x\right)'=e^x\)
@@ -126,7 +126,7 @@ $ y'(0)=2e^0=2
 ## 2.136
 ? Vilken av funktionerna är en produkt och vilken är en kvot? Vilka har en inre funktion?
 a)
-# Produktregeln: \((fg)'=f'g+fg'\)
+# Produktregeln: \((uv)'=u'v+uv'\)
 $ f'(x)=2x\cdot e^{3x}+(x^2+1)\cdot3e^{3x}
 # Bryt ut \(e^{3x}\)
 $ f'(x)=e^{3x}(3x^2+2x+3)
@@ -144,20 +144,20 @@ $ p'(x)=\frac{1}{1+e^x}\cdot e^x=\frac{e^x}{1+e^x}
 ## 2.189
 ? Hur kan bråket och roten skrivas som potenser av \(x\)?
 a)
-# Derivera: \(\left(x^n\right)'=nx^{n-1}\)
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ \left(x^4\right)'=4x^3
 b)
-# Derivera: \(\left(x^n\right)'=nx^{n-1}\)
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ \left(3x^5-2x^2\right)'=15x^4-4x
 c)
 # Skriv bråket som en potens
 $ \frac1x=x^{-1}
-# Derivera: \(\left(x^n\right)'=nx^{n-1}\)
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ \left(x^{-1}\right)'=-x^{-2}=-\frac{1}{x^2}
 d)
 # Skriv roten som en potens
 $ \sqrt x=x^{1/2}
-# Derivera: \(\left(x^n\right)'=nx^{n-1}\)
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ \left(x^{1/2}\right)'=\frac12x^{-1/2}=\frac{1}{2\sqrt x}
 ## 2.190
 ? Derivatorna står på formelbladet. Vilken av dem får ett minustecken?
@@ -175,14 +175,14 @@ d)
 $ (\ln x)'=\frac1x,\qquad x\gt0
 ## 2.493
 ? Derivera först och sätt sedan in \(x=-1\). Tänk på tecknet när ett negativt tal upphöjs till 3.
-# Derivera: \(\left(x^n\right)'=nx^{n-1}\)
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ f'(x)=4x^3-4x
 # Sätt in \(x=-1\)
 $ f'(-1)=4\cdot(-1)^3-4\cdot(-1)=-4+4=0
 Tangenten är vågrät i den punkten.
 ## 2.568
 ? Skriv \(f'(2)\) som ett uttryck i \(n\) och pröva några heltal.
-# Derivera: \(\left(x^n\right)'=nx^{n-1}\)
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ f'(x)=nx^{n-1}
 # Sätt in \(x=2\)
 $ n\cdot2^{n-1}=80
@@ -197,7 +197,7 @@ Uttrycket växer med \(n\), så det finns bara en lösning.
 $ y'=-ax^{-2}=-\frac{a}{x^2}
 # Bestäm punkten och lutningen för \(x=2\)
 $ y(2)=\frac a2\qquad y'(2)=-\frac a4
-# Enpunktsformeln: \(y-y_1=k(x-x_1)\)
+# Enpunktsformen: \(y-y_1=k(x-x_1)\)
 $ y-\frac a2=-\frac a4(x-2)
 # Sätt in \((0, 3)\)
 $ 3-\frac a2=-\frac a4\cdot(-2)
@@ -209,7 +209,7 @@ $ a=3
 ? Hur skriver du roten och bråket som potenser av \(x\)?
 # Skriv roten och bråket som potenser
 $ f(x)=3x^{1/2}-2x^{-2}
-# Derivera: \(\left(x^n\right)'=nx^{n-1}\)
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ f'(x)=\frac32x^{-1/2}+4x^{-3}=\frac{3}{2\sqrt x}+\frac{4}{x^3}
 # Sätt in \(x=4\)
 $ f'(4)=\frac{3}{2\cdot2}+\frac{4}{64}=0,75+0,0625=0,8125

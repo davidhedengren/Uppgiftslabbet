@@ -112,7 +112,7 @@ $ P\left(\frac{20}{3}\right)=\frac{20}{3}\cdot\left(\frac{40}{3}\right)^2=\frac{
 = Effekten är störst när \(v=\frac{20}{3}\approx6,67\). Den är då \(\frac{32000}{27}\approx1185\).
 ## 2.269
 ? Derivera och skriv om \(\cos(2v)\) så att ekvationen \(A'(v)=0\) bara innehåller \(\cos v\).
-# Formeln för dubbla vinkeln: \(\sin v\cos v=\frac12\sin(2v)\)
+# Dubbla vinkeln: \(\sin v\cos v=\frac12\sin(2v)\)
 $ A(v)=200\sin v+50\sin(2v)
 # Derivera och sätt \(A'(v)=0\)
 $ A'(v)=200\cos v+100\cos(2v)=0

@@ -348,7 +348,7 @@ Halva arean ger dubbelt så stort tryck.
 = 1 960 Pa, alltså dubbelt så stort tryck.
 
 ## 6.57
-? Hur många gånger större är den stora kolvens area? Vilken kraft ger det?
+? Hur många gånger så stor är den stora kolvens area? Vilken kraft ger det?
 # Samma tryck i hela vätskan: \(\dfrac{F_1}{A_1}=\dfrac{F_2}{A_2}\)
 Cirkelns area är proportionell mot diametern i kvadrat. Därför är areaförhållandet:
 $ \frac{A_2}{A_1}=\left(\frac{200}{25}\right)^2=64
@@ -364,7 +364,7 @@ Båda areorna är i cm², så enheten kan förkortas bort.
 $ F_1=2400\cdot\frac{5,0}{80}=150~N
 
 ## 6.58
-? Hur många gånger större är den stora kolvens area? Vad betyder det för kraften och för sträckan?
+? Hur många gånger så stor är den stora kolvens area? Vad betyder det för kraften och för sträckan?
 a)
 # Cirkelns area: \(A=\pi r^2\)
 Den lilla radien är 10 mm = 0,010 m.
@@ -421,7 +421,7 @@ $ \rho=\frac{6,0}{0,001024}\approx5860~kg/m^3
 = 5 860 kg/m³.
 
 ## 6.238
-? Hur många gånger större måste lyftkolvens area vara? Vad betyder det för diametern?
+? Hur många gånger så stor måste lyftkolvens area vara? Vad betyder det för diametern?
 # Samma tryck i hela vätskan: \(\dfrac{F_1}{A_1}=\dfrac{F_2}{A_2}\)
 Arean måste öka lika många gånger som kraften.
 $ \frac{A_2}{A_1}=\frac{1920}{120}=16
@@ -689,7 +689,7 @@ $ F=pA=80 000\cdot0,01131\approx905~N
 = 905 N.
 
 ## 6.102
-? Hur många gånger större måste kraften bli? Vad betyder det för arean och för radien?
+? Hur många gånger så stor måste kraften bli? Vad betyder det för arean och för radien?
 # Tyngdkraft: \(F_g=mg\)
 $ F_g=900\cdot9,82=8838~N
 # Samma tryck i hela vätskan: \(\dfrac{F_1}{A_1}=\dfrac{F_2}{A_2}\)
@@ -772,8 +772,8 @@ Nämnaren blir dubbelt så stor, men kraften är oförändrad. Då blir trycket 
 = Trycket halveras.
 
 ## 6.367
-? Hur många gånger större är den stora kolvens area?
-?a Hur stor är bilens tyngdkraft? Hur många gånger större är den stora kolvens area?
+? Hur många gånger så stor är den stora kolvens area?
+?a Hur stor är bilens tyngdkraft? Hur många gånger så stor är den stora kolvens area?
 ?b Lika stor volym vätska flyttas vid båda kolvarna. Vilken kolv måste då röra sig längst?
 a)
 # Tyngdkraft: \(F_g=mg\)
@@ -930,7 +930,7 @@ $ F=5065\cdot0,9625\approx4,88\cdot10^{3}~N
 = 4,88 · 10³ N.
 
 ## 6.425
-? Trycken är lika stora. Hur många gånger större är arean under kvinnans stol?
+? Trycken är lika stora. Hur många gånger så stor är arean under kvinnans stol?
 # Samma tryck: \(\dfrac{m_1g}{A_1}=\dfrac{m_2g}{A_2}\)
 Tyngdaccelerationen \(g\) kan förkortas bort. Massorna har därför samma förhållande som areorna.
 # Jämför areorna med \(A=\pi r^2\)
@@ -1079,8 +1079,8 @@ Vätskans höjd ändras inte. Därför ändras inte trycket från djupet.
 ? Tryckökningen är lika stor i hela vätskan. Vad betyder det för krafterna på de två kolvarna?
 ?a Hur stor är bilens tyngdkraft? Skriv den lilla arean i kvadratmeter.
 ?b Lika stor volym vätska flyttas vid båda kolvarna.
-?c Hur många gånger större är den stora arean? Jämför radierna i kvadrat.
-?d Hur många gånger större måste kraften bli?
+?c Hur många gånger så stor är den stora arean? Jämför radierna i kvadrat.
+?d Hur många gånger så stor måste kraften bli?
 a)
 # Samma tryck i hela vätskan: \(\dfrac{F_1}{A_1}=\dfrac{F_2}{A_2}\), lös ut \(F_1\)
 Bilens tyngdkraft är 1200 · 9,82 = 11 784 N. Den lilla arean är 0,250 dm² = 0,00250 m².
@@ -1100,7 +1100,7 @@ Bilens tyngdkraft är 1520 · 9,82 ≈ 14 930 N.
 $ \frac{A_2}{A_1}=\frac{14 930}{125}\approx119
 
 ## 6.449
-? Skriv areaförhållandet med hjälp av r. Hur många gånger större ska kraften bli?
+? Skriv areaförhållandet med hjälp av r. Hur många gånger så stor ska kraften bli?
 # Tyngdkraft: \(F_g=mg\)
 $ F_g=120\cdot9,82=1178,4~N
 # Samma tryck i hela vätskan: \(\dfrac{A_2}{A_1}=\dfrac{F_2}{F_1}\)
@@ -1115,7 +1115,7 @@ $ 2=2,433r
 $ r=\frac{2}{2,433}\approx0,822~cm
 
 ## 6.450
-? Hur många gånger större är en bromskolvs area än den lilla kolvens?
+? Hur många gånger så stor är en bromskolvs area som den lilla kolvens?
 # Samma tryck i hela vätskan: \(\dfrac{F_1}{A_1}=\dfrac{F_2}{A_2}\)
 Cirkelns area är proportionell mot radien i kvadrat. Radierna är 9,50 mm och 19 mm.
 $ \frac{A_2}{A_1}=\left(\frac{19}{9,50}\right)^2=4

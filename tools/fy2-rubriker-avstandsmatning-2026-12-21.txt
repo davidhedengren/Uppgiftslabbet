@@ -41,7 +41,7 @@ $ 2,690\cdot10^{-4}\cdot\frac{180}{\pi}\cdot3600\approx55,5''
 ## 5.19
 ? Hur många parsec är 62 kpc?
 ?a Hur många meter är en parsec?
-?b Hur många ljusår är en parsec?
+?b Blir antalet ljusår större eller mindre än antalet parsec?
 a)
 # Räkna om till meter: \(1~\text{pc}=3,086\cdot10^{16}~\text{m}\)
 $ d=62000\cdot3,086\cdot10^{16}\approx1,91\cdot10^{21}~m
@@ -56,14 +56,14 @@ $ d=62000\cdot3,26\approx2,02\cdot10^5~\text{ljusår}
 ?b Hur stort är avståndet i parsec? Hur många meter är en parsec?
 a)
 # Avståndet ur parallaxen: \(d=\dfrac{1}{p}\)
-$ d=\frac{1}{0,393}\approx2,54~pc
+$ d=\frac{1}{0,393}\approx2,5445~pc
 = Avståndet är 2,54 pc.
 b)
 # Räkna om till meter: \(1~\text{pc}=3,086\cdot10^{16}~\text{m}\)
-$ d=2,545\cdot3,086\cdot10^{16}\approx7,85\cdot10^{16}~m
+$ d=2,5445\cdot3,086\cdot10^{16}\approx7,85\cdot10^{16}~m
 = Avståndet är 7,85·10¹⁶ m.
 ## 5.21
-? Hur många ljusår är en parsec? Hur hör avståndet ihop med parallaxen?
+? Blir antalet parsec större eller mindre än antalet ljusår? Hur hör avståndet ihop med parallaxen?
 # Räkna om till parsec: \(1~\text{pc}=3,26~\text{ljusår}\)
 $ d=\frac{11,40}{3,26}\approx3,50~pc
 # Parallaxen ur avståndet: \(p=\dfrac{1}{d}\)
@@ -177,7 +177,7 @@ $ 3,026\cdot10^{-4}\cdot\frac{180}{\pi}\cdot3600\approx62''
 ## 5.343
 ? Hur stor är en parsec i de andra enheterna?
 ?a Hur många meter är en parsec?
-?b Hur många ljusår är en parsec?
+?b Blir antalet ljusår större eller mindre än antalet parsec?
 a)
 # Räkna om till meter: \(1~\text{pc}=3,086\cdot10^{16}~\text{m}\)
 $ d=50000\cdot3,086\cdot10^{16}\approx1,54\cdot10^{21}~m
@@ -199,8 +199,8 @@ b)
 $ d=5,68\cdot3,086\cdot10^{16}\approx1,75\cdot10^{17}~m
 = Avståndet är 1,75·10¹⁷ m.
 ## 5.345
-? Hur många ljusår är en parsec? Hur hör avståndet ihop med parallaxen?
-?a Hur många ljusår är en parsec?
+? Blir antalet parsec större eller mindre än antalet ljusår? Hur hör avståndet ihop med parallaxen?
+?a Blir antalet parsec större eller mindre än antalet ljusår?
 ?b Hur hör parallaxen ihop med avståndet?
 a)
 # Räkna om till parsec: \(1~\text{pc}=3,26~\text{ljusår}\)
@@ -253,7 +253,7 @@ Den ligger mellan riktningarna till solen och till jorden och står mot sträcka
 Halva parallaxen ger dubbla avståndet.
 = Stjärna Y ligger dubbelt så långt bort som X.
 ## 5.435
-? Hur många ljusår är en parsec?
+? Blir antalet ljusår större eller mindre än antalet parsec?
 # Räkna om till ljusår: \(1~\text{pc}=3,26~\text{ljusår}\)
 $ 2,4\cdot3,26\approx7,8~\text{ljusår}
 = Avståndet är 7,8 ljusår.

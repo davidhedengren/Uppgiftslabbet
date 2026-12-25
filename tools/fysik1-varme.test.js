@@ -2,7 +2,7 @@ const test=require('node:test');
 const {svarsrader,avvikelse}=require('./svarstal.js');
 const assert=require('node:assert/strict');
 const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
-const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../uppgifter.js'),'utf8'),c);
+const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../uppgifter.js'),'utf8'),c);require('./grundenheter.js')(c.window.BANK,'fy1');
 const q=id=>c.window.BANK.find(q=>q.id===id);
 const cases=[
  ["7.64",()=>(0.4*4180*15/1000)],

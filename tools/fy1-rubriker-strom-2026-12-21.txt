@@ -199,14 +199,14 @@ c)
 # Ström: \(I=\dfrac{Q}{t}\)
 Laddningen är 2 100 mAh = 2,1 Ah och tiden 2 dygn = 48 h.
 $ I=\frac{2,1}{48}\approx0,044~A
-= 0,044 A, alltså 44 mA.
+= 44 mA.
 
 ## 8.466
 ? Skriv tiden i sekunder. Hur stor laddning passerar per sekund?
 # Ström: \(I=\dfrac{Q}{t}\)
 Tiden är 0,20 ms = 0,00020 s.
 $ I=\frac{2,5}{0,00020}=12 500~A
-= 12 500 A, alltså 12,5 kA.
+= 12,5 kA.
 
 ## 8.467
 # Laddningen som lämnar kulan
@@ -226,7 +226,7 @@ $ Q_2=6,0\cdot10^{15}\cdot1,602\cdot10^{-19}\approx0,961\cdot10^{-3}~C
 # Ström: \(I=\dfrac{Q}{t}\)
 Negativ laddning åt vänster ger ström åt höger. Båda jonslagen ger alltså ström åt höger, och bidragen läggs ihop.
 $ I=\frac{1,602\cdot10^{-3}+0,961\cdot10^{-3}}{1}\approx0,0026~A
-= 0,0026 A åt höger, alltså 2,6 mA.
+= 2,6 mA åt höger.
 
 ## 8.469
 # Laddning och antal elementarladdningar: \(Q=ne\)
@@ -237,7 +237,7 @@ $ Q_2=1,2\cdot10^{16}\cdot1,602\cdot10^{-19}\approx1,92\cdot10^{-3}~C
 # Ström: \(I=\dfrac{Q}{t}\)
 Laddningarna har olika tecken och rör sig åt olika håll. Därför ger de ström åt samma håll, och bidragen läggs ihop.
 $ I=\frac{6,09\cdot10^{-3}+1,92\cdot10^{-3}}{1}\approx0,0080~A
-= 0,0080 A, alltså 8,0 mA.
+= 8,0 mA.
 
 ## 8.470
 ?a Hur stor laddning träffar målet på 15 s? Varje proton har laddningen \(e\).

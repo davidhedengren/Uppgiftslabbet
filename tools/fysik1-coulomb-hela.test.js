@@ -1,6 +1,6 @@
 'use strict';
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
-const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../uppgifter.js'),'utf8'),c);const q=id=>c.window.BANK.find(x=>x.id===id);
+const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../uppgifter.js'),'utf8'),c);require('./grundenheter.js')(c.window.BANK,'fy1');const q=id=>c.window.BANK.find(x=>x.id===id);
 const k=8.99e9,e=1.602e-19,g=9.82,force=(a,b,r)=>k*Math.abs(a*b)/r**2;
 const f33x=force(3e-9,5e-9,.04),f33y=force(3e-9,5e-9,.03),f160x=force(5e-9,4e-9,.03),f160y=force(5e-9,-6e-9,.04);
 const q58=Math.sqrt(.0005*.06**2/k)*1e9,f121a=force(5e-9,2e-9,.03)*1e6,f121b=force(4e-9,2e-9,.05)*1e6;

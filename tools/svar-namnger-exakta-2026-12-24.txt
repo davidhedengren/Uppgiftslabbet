@@ -93,25 +93,25 @@
 5.34b | Sannolikheten är \(6\,\%\).
 0.536 | Områdets verkliga area är \(400\,\mathrm{m}^2\).
 1.79 | Arean ökar med \(8x+8\) cm².
-0.03 | \(\frac23\) av rektangeln är blå.
-0.09 | P markerar talet \(\frac74\).
-0.48 | Talet är \(\frac54\).
-0.69 | \(\frac25\) av tomten används till grönsaker.
-0.93 | Det största värdet är \(\frac{11}{2}\).
-0.126 | Bråket är \(\frac{21}{36}\).
-0.759 | \(\frac25\) av kulorna är röda.
-0.787 | \(\frac4{11}\) av kulorna är röda.
+0.03 | \(\dfrac23\) av rektangeln är blå.
+0.09 | P markerar talet \(\dfrac74\).
+0.48 | Talet är \(\dfrac54\).
+0.69 | \(\dfrac25\) av tomten används till grönsaker.
+0.93 | Det största värdet är \(\dfrac{11}{2}\).
+0.126 | Bråket är \(\dfrac{21}{36}\).
+0.759 | \(\dfrac25\) av kulorna är röda.
+0.787 | \(\dfrac4{11}\) av kulorna är röda.
 5.43 | Vinstchansen är \(\dfrac13\).
-0.934 | \(\frac38\) av pizzan är kvar.
-0.951 | Talet är \(\frac5{12}\).
-0.1200 | \(\frac58\) av pajen har ätits upp.
-0.1201 | \(\frac3{10}\) av rektangeln är färgad.
-0.1203 | \(\frac34\) av pizzan har ätits.
-0.1204 | Det är \(\frac{11}4\) pajer.
-0.1212 | \(\frac14\) av den stora triangeln är färgad.
-0.1223 | \(\frac25\) av klassen är killar.
-0.1243 | Du äter \(\frac16\) av pizzan.
-0.1250 | \(\frac47\) av kakan finns kvar.
+0.934 | \(\dfrac38\) av pizzan är kvar.
+0.951 | Talet är \(\dfrac5{12}\).
+0.1200 | \(\dfrac58\) av pajen har ätits upp.
+0.1201 | \(\dfrac3{10}\) av rektangeln är färgad.
+0.1203 | \(\dfrac34\) av pizzan har ätits.
+0.1204 | Det är \(\dfrac{11}4\) pajer.
+0.1212 | \(\dfrac14\) av den stora triangeln är färgad.
+0.1223 | \(\dfrac25\) av klassen är killar.
+0.1243 | Du äter \(\dfrac16\) av pizzan.
+0.1250 | \(\dfrac47\) av kakan finns kvar.
 4.119 | Arean är \(\pi r^2\).
 4.500 | Vektorns längd är \(\sqrt2\approx1{,}41\).
 5.18 | Sannolikheten är cirka \(0{,}2213\).
@@ -139,10 +139,10 @@
 0.1077 | Batteriet lagrar \(61{,}6\,\mathrm{kJ}\).
 # matf1
 2.626c | Den totala arean är \(3\,145\,725\pi\) a.e.
-3.22 | Arean är \(\frac43\) areaenheter.
+3.22 | Arean är \(\dfrac43\) areaenheter.
 3.84a | Skärningspunkterna är \((0,0)\) och \((2,4)\).
-3.288 | Arean är \(\frac43\) areaenheter.
-1.482 | \(A=\{-1,0,1,2\}\)
+3.288 | Arean är \(\dfrac43\) areaenheter.
+1.482 | \(A=\{-1,\;0,\;1,\;2\}\)
 # mato1
 1.183 | Skärningspunkterna är \((3-\sqrt3,\,5-2\sqrt3)\) och \((3+\sqrt3,\,5+2\sqrt3)\).
 1.258 | Skärningspunkterna är \((-1{,}56;\ -2{,}56)\) och \((2{,}56;\ 1{,}56)\).
@@ -152,7 +152,7 @@
 2.213 | Punkterna är \((-1, 2)\) och \((1, -2)\).
 2.218 | Skärningspunkten är \((0{,}5;\,-4)\).
 2.228 | Tangeringspunkterna är \((-2, 0)\) och \((2, 4)\).
-2.232 | \(f^{\prime\prime}(4)=\tfrac14\)
+2.232 | \(f^{\prime\prime}(4)=\dfrac14\)
 2.260 | Arean är \(1{,}8\) areaenheter.
 2.315 | Punkterna är \(\left(1-\sqrt2, \sqrt2\right)\) och \(\left(1+\sqrt2, -\sqrt2\right)\), cirka \((-0{,}41;\ 1{,}41)\) och \((2{,}41;\ -1{,}41)\).
 2.334 | Punkterna är \((1, 6)\) och \((3, 2)\).
@@ -175,17 +175,17 @@
 3.464 | Integralens värde är \(2\pi\).
 3.646 | Arean är \(\dfrac16\) areaenheter.
 3.732 | Integralens värde är \(4\pi\).
-4.01a | \(\sin30^\circ=\tfrac12\)
-4.01b | \(\cos60^\circ=\tfrac12\)
-4.01c | \(\sin45^\circ=\tfrac{\sqrt2}{2}\)
-4.01d | \(\cos135^\circ=-\tfrac{\sqrt2}{2}\)
-4.06a | \(\cos 120^\circ=-\tfrac12\)
-4.06b | \(\sin 120^\circ=\tfrac{\sqrt3}{2}\)
+4.01a | \(\sin30^\circ=\dfrac12\)
+4.01b | \(\cos60^\circ=\dfrac12\)
+4.01c | \(\sin45^\circ=\dfrac{\sqrt2}{2}\)
+4.01d | \(\cos135^\circ=-\dfrac{\sqrt2}{2}\)
+4.06a | \(\cos 120^\circ=-\dfrac12\)
+4.06b | \(\sin 120^\circ=\dfrac{\sqrt3}{2}\)
 4.07 | Vinkeln är cirka \(91{,}6^\circ\).
-4.11a | \(\cos 210^\circ=-\tfrac{\sqrt3}{2}\)
-4.11b | \(\sin 210^\circ=-\tfrac12\)
-4.16a | \(\cos 300^\circ=\tfrac12\)
-4.16b | \(\sin 300^\circ=-\tfrac{\sqrt3}{2}\)
+4.11a | \(\cos 210^\circ=-\dfrac{\sqrt3}{2}\)
+4.11b | \(\sin 210^\circ=-\dfrac12\)
+4.16a | \(\cos 300^\circ=\dfrac12\)
+4.16b | \(\sin 300^\circ=-\dfrac{\sqrt3}{2}\)
 4.17 | Arean är cirka \(29{,}44\) cm².
 4.18 | Fästpunkten sitter cirka \(7{,}2\) m över marken.
 4.21 | \(v=315^\circ\)
@@ -272,57 +272,57 @@
 1.1102 | Förändringen är \(h^2-5h\).
 1.1229 | Lutningen är \(2+h\).
 # mato2
-1.430 | \(\cos 210^\circ=-\frac{\sqrt3}{2}\)
-1.431 | \(\sin 315^\circ=-\frac{\sqrt2}{2}\)
-1.432 | \(\tan 150^\circ=-\frac{\sqrt3}{3}\)
-1.433 | \(\cos 330^\circ=\frac{\sqrt3}{2}\)
-1.434 | \(\sin 240^\circ=-\frac{\sqrt3}{2}\)
-1.117b | \(\sin 2v=-\frac{\sqrt3}{2}\)
-1.435 | \(\cos 225^\circ=-\frac{\sqrt2}{2}\)
-1.412 | \(\cos(390^\circ)=\frac{\sqrt3}{2}\)
-1.418 | \(y\)-koordinaten är \(-\frac{\sqrt2}{2}\).
-1.560 | \(\cos 45^\circ=\frac{\sqrt2}{2}\)
-1.565 | \(\sin120^\circ=\frac{\sqrt3}{2}\)
-1.566 | \(\cos135^\circ=-\frac{\sqrt2}{2}\)
-1.537 | \(\sin\dfrac{\pi}{12}=\frac{\sqrt6-\sqrt2}{4}\)
-1.508 | \(\sin285^\circ=-\frac{\sqrt6+\sqrt2}{4}\)
-1.538 | \(\cos\dfrac{7\pi}{12}=\frac{\sqrt2-\sqrt6}{4}\)
-1.85a | \(\cos75^\circ=\frac{\sqrt6-\sqrt2}{4}\)
-1.85b | \(\sin15^\circ=\frac{\sqrt6-\sqrt2}{4}\)
-1.511 | \(\sin75^\circ\cos15^\circ-\cos75^\circ\sin15^\circ=\frac{\sqrt3}{2}\)
-1.255 | \(\sin^2 15^\circ=\frac{2-\sqrt3}{4}\)
+1.430 | \(\cos 210^\circ=-\dfrac{\sqrt3}{2}\)
+1.431 | \(\sin 315^\circ=-\dfrac{\sqrt2}{2}\)
+1.432 | \(\tan 150^\circ=-\dfrac{\sqrt3}{3}\)
+1.433 | \(\cos 330^\circ=\dfrac{\sqrt3}{2}\)
+1.434 | \(\sin 240^\circ=-\dfrac{\sqrt3}{2}\)
+1.117b | \(\sin 2v=-\dfrac{\sqrt3}{2}\)
+1.435 | \(\cos 225^\circ=-\dfrac{\sqrt2}{2}\)
+1.412 | \(\cos(390^\circ)=\dfrac{\sqrt3}{2}\)
+1.418 | \(y\)-koordinaten är \(-\dfrac{\sqrt2}{2}\).
+1.560 | \(\cos 45^\circ=\dfrac{\sqrt2}{2}\)
+1.565 | \(\sin120^\circ=\dfrac{\sqrt3}{2}\)
+1.566 | \(\cos135^\circ=-\dfrac{\sqrt2}{2}\)
+1.537 | \(\sin\dfrac{\pi}{12}=\dfrac{\sqrt6-\sqrt2}{4}\)
+1.508 | \(\sin285^\circ=-\dfrac{\sqrt6+\sqrt2}{4}\)
+1.538 | \(\cos\dfrac{7\pi}{12}=\dfrac{\sqrt2-\sqrt6}{4}\)
+1.85a | \(\cos75^\circ=\dfrac{\sqrt6-\sqrt2}{4}\)
+1.85b | \(\sin15^\circ=\dfrac{\sqrt6-\sqrt2}{4}\)
+1.511 | \(\sin75^\circ\cos15^\circ-\cos75^\circ\sin15^\circ=\dfrac{\sqrt3}{2}\)
+1.255 | \(\sin^2 15^\circ=\dfrac{2-\sqrt3}{4}\)
 1.258 | \(\tan15^\circ=2-\sqrt3\)
-1.539 | \(\cos105^\circ=\frac{\sqrt2-\sqrt6}{4}\)
-1.423 | \(\sin(2v)=\frac{\sqrt3}{2}\)
+1.539 | \(\cos105^\circ=\dfrac{\sqrt2-\sqrt6}{4}\)
+1.423 | \(\sin(2v)=\dfrac{\sqrt3}{2}\)
 1.334 | Skärningspunkterna är \((0{,}216;\ 1{,}483)\) och \((10{,}256;\ 1{,}483)\).
 1.585 | Perioden är \(360^\circ\).
 1.57 | Hjulet har roterat \(15\pi\) rad.
-1.453 | Sektorvinkeln är \(\frac\pi3\) rad.
-1.455 | Vinkelhastigheten är \(\frac{2\pi}{5}\) rad/s.
-1.460 | Visaren vrids \(\frac{2\pi}{3}\) rad.
+1.453 | Sektorvinkeln är \(\dfrac\pi3\) rad.
+1.455 | Vinkelhastigheten är \(\dfrac{2\pi}{5}\) rad/s.
+1.460 | Visaren vrids \(\dfrac{2\pi}{3}\) rad.
 1.463 | Arean är \(15\pi\) cm².
 1.173a | Hjulet roterar \(7\pi\) rad på en sekund.
-1.264 | Medelpunktsvinkeln är \(\frac{4\pi}{5}\) rad.
+1.264 | Medelpunktsvinkeln är \(\dfrac{4\pi}{5}\) rad.
 1.471 | Spetsen rör sig \(0{,}30\pi\) m.
-1.287a | Sektorvinkeln är \(\frac54\) rad.
-1.307 | Sektorvinkeln är \(\frac53\) rad.
-2.104 | Punkterna är \(\left(\frac\pi6,\,\frac32\right)\), \(\left(\frac\pi2,\,1\right)\), \(\left(\frac{5\pi}{6},\,\frac32\right)\) och \(\left(\frac{3\pi}{2},\,-3\right)\).
+1.287a | Sektorvinkeln är \(\dfrac54\) rad.
+1.307 | Sektorvinkeln är \(\dfrac53\) rad.
+2.104 | Punkterna är \(\left(\dfrac\pi6,\,\dfrac32\right)\), \(\left(\dfrac\pi2,\,1\right)\), \(\left(\dfrac{5\pi}{6},\,\dfrac32\right)\) och \(\left(\dfrac{3\pi}{2},\,-3\right)\).
 2.96d | Punkterna är \((-2, 16)\) och \((2, -16)\).
-3.141 | Integralens värde är \(\frac\pi2+2\).
+3.141 | Integralens värde är \(\dfrac\pi2+2\).
 3.148 | Integralens värde är \(e^2\).
 3.142 | Integralens värde är \(\pi\).
-3.146 | Integralens värde är \(\frac{\pi^2}{4}\).
-3.143 | Integralens värde är \(\frac\pi2+\frac12\).
+3.146 | Integralens värde är \(\dfrac{\pi^2}{4}\).
+3.143 | Integralens värde är \(\dfrac\pi2+\dfrac12\).
 3.149 | Integralens värde är \(-\pi\).
 3.147 | Integralens värde är \(1+2\ln2\).
-3.18 | Arean är \(\frac43\) areaenheter.
-3.418 | Arean är \(\frac{32}{3}\) areaenheter.
+3.18 | Arean är \(\dfrac43\) areaenheter.
+3.418 | Arean är \(\dfrac{32}{3}\) areaenheter.
 3.492 | Arean är \(e-1\) areaenheter.
-3.21 | Volymen är \(\frac{16\pi}{3}\) volymenheter.
+3.21 | Volymen är \(\dfrac{16\pi}{3}\) volymenheter.
 3.111 | Volymen är \(8\pi\) volymenheter.
 3.511 | Volymen är \(3\pi\) volymenheter.
 3.513 | Volymen är \(9\pi\) volymenheter.
-3.515 | Volymen är \(\frac{\pi}{2}\) volymenheter.
+3.515 | Volymen är \(\dfrac{\pi}{2}\) volymenheter.
 4.413 | Rotationen är \(90^\circ\) moturs.
 4.405 | Argumentet är \(135^\circ\).
 4.482 | Argumentet är \(30^\circ\).
@@ -338,15 +338,15 @@
 2.684 | Perioden är \(120^\circ\).
 2.702 | Perioden är \(30^\circ\).
 1.702 | \(x=45^\circ\)
-1.429 | \(\sin 150^\circ=\frac12\)
+1.429 | \(\sin 150^\circ=\dfrac12\)
 1.436 | \(\tan 120^\circ=-\sqrt3\)
-1.267b | \(\tan v=\frac43\)
-1.318b | \(\tan v=-\frac43\)
-1.411 | \(\sin(-30^\circ)=-\frac12\)
-1.413 | \(\sin(750^\circ)=\frac12\)
-1.535 | \(\cos^2x=\frac14\)
-1.512 | \(\tan2x=-\frac43\)
-1.698 | \(\frac1{\cos(180^\circ+v)}=-\frac54\)
-2.243c | Derivatans värde är \(\frac23\).
-4.407 | Realdelen är \(\frac12\).
+1.267b | \(\tan v=\dfrac43\)
+1.318b | \(\tan v=-\dfrac43\)
+1.411 | \(\sin(-30^\circ)=-\dfrac12\)
+1.413 | \(\sin(750^\circ)=\dfrac12\)
+1.535 | \(\cos^2x=\dfrac14\)
+1.512 | \(\tan2x=-\dfrac43\)
+1.698 | \(\dfrac1{\cos(180^\circ+v)}=-\dfrac54\)
+2.243c | Derivatans värde är \(\dfrac23\).
+4.407 | Realdelen är \(\dfrac12\).
 4.480 | Mittpunkten är \(4+i\).

@@ -1,7 +1,7 @@
 ## 9.19
 ? Hur stor är substansmängden? Hur många atomer finns i en mol?
 ?a Hur stor är substansmängden? Hur många atomer finns i en mol?
-?b Hur många gånger större massa har spiken än ett gram järn?
+?b Hur många gånger så stor massa som ett gram järn har spiken?
 a)
 # Substansmängd: \(n=\frac{m}{M}\)
 $ n=\frac{1,0}{55,85}\approx0,01791~mol
@@ -82,7 +82,7 @@ $ E=4,002602\cdot931,5\approx3 728~MeV
 
 ## 9.31
 ? Vilken massa har deuteriumatomens delar när de är fria?
-?a Vilken massa har en väteatom? Vilken massa har en neutron?
+?a Hur får du en gemensam massa av två? Varför behöver du behålla alla decimaler?
 ?b Jämför de fria delarnas massa med atomens massa.
 ?c Hur många MeV motsvarar 1 u?
 ?d Hur många nukleoner har kärnan?
@@ -110,7 +110,7 @@ $ \frac{2,224}{2}=1,112~MeV
 ?c Hur många nukleoner ska dela på energin?
 a)
 # Bindningsenergi: \(E_b=\Delta m\cdot931,5\ \mathrm{MeV/u}\), lös ut \(\Delta m\)
-$ \Delta m=\frac{492}{931,5}\approx0,5282~u
+$ \Delta m=\frac{492}{931,5}\approx0,52818~u
 b)
 # Från u till kilogram: \(1\ \mathrm u=1,66054\cdot10^{-27}\ \mathrm{kg}\)
 Massdefekten är 0,52818 u.

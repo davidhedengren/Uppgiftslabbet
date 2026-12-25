@@ -123,7 +123,7 @@ test('procent, andra omgången: fem lösningar har rubriker, korta formelrader o
 test('index: inga mallfacit eller kloner, egna sammanhang och rätt svar', () => {
   const omr = bank.filter(q => q.omr === 'index');
   for (const k of omr.flatMap(q => [q, ...(q.spelDelar || [])])) {
-    assert.doesNotMatch(k.s || '', /Index: \\\(\\frac\{\\text\{värde\}\}|Jämför två index med en kvot|Nytt basår: dela med|Steg 1:|Läs av i diagrammet Högst/);
+    assert.doesNotMatch(k.s || '', /Index: \\\(\\d?frac\{\\text\{värde\}\}|Jämför två index med en kvot|Nytt basår: dela med|Steg 1:|Läs av i diagrammet Högst/);
     assert.doesNotMatch(k.ledtrad || '', /I c behöver du|I b ska den verkliga/);
   }
   // Klonserierna har egna texter och ledtrådar.
@@ -158,7 +158,7 @@ test('ranta: inga mallfacit eller kloner, hela uppgifter på papper och exakta s
   assert.equal(id('3.83').alternativ, undefined);
   nara(id('3.83').rättSvar, 24);
   // 3.186: trasig formel \frac{100}{4}{,}2 rättad i uppgiften och i delkortet.
-  for (const t of [id('3.186').t, id('3.186').spelDelar[2].t]) assert.match(t, /\\frac\{100\}\{4\{,\}2\}/);
+  for (const t of [id('3.186').t, id('3.186').spelDelar[2].t]) assert.match(t, /\\d?frac\{100\}\{4\{,\}2\}/);
   // Exakta svar så att både exakt och korrekt avrundat godtas.
   nara(id('3.522').rättSvar, 20000 * 1.04 ** 3 - 20000);
   nara(id('3.524').rättSvar, 150000 * 1.035 ** 4 - 150000);
@@ -665,7 +665,7 @@ test('risk_sakerhet: rubriker i varje steg, nya tal i kloner, egna ledtrådar oc
   assert.deepEqual(id('5.40').rättSvar, [4, 18000, 'C']); assert.match(text(id('5.40').t), /solcellspark/);
   assert.equal(id('5.570').rättSvar, '19/118'); assert.equal(id('5.570').svarFormat, 'sannolikhet');
   assert.equal(id('5.640').svarFormat, 'vinst_forlust');
-  assert.match(id('5.68').s, /3\\cdot\\tfrac16\\cdot\\tfrac56\\cdot\\tfrac56/);
+  assert.match(id('5.68').s, /3\\cdot\\[dt]?frac16\\cdot\\[dt]?frac56\\cdot\\[dt]?frac56/);
 });
 
 test('korrelation: rubriker i varje steg, nya sammanhang i kloner och egna ledtrådar', () => {
@@ -942,7 +942,7 @@ test('matfel_felmarginal: rubriker, egna ledtrådar, figurer utan svaret och egn
     for (const s of [q.s, ...(q.spelDelar || []).map(d => d.s || '')]) {
       assert.ok((s.match(/<li>/g) || []).length > 0, q.id);
       assert.equal((s.match(/<li>/g) || []).length, (s.match(/class="facit-rubrik"/g) || []).length, q.id);
-      assert.doesNotMatch(s, /Intervall: mätvärdet minus och plus osäkerheten|Relativt fel: \\\(\\frac\{\\text\{absolut/, q.id);
+      assert.doesNotMatch(s, /Intervall: mätvärdet minus och plus osäkerheten|Relativt fel: \\\(\\d?frac\{\\text\{absolut/, q.id);
     }
     assert.doesNotMatch(text(q.t), /Svara i meter/, q.id);
   }
@@ -1318,7 +1318,7 @@ test('brakrakning: rubriker i alla steg, inga mallrubriker och egna ledtrådar',
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
   assert.doesNotMatch(id('0.137').t, /återstår \./);
   assert.match(text(id('0.152').s), /Erik har räknat ut en produkt/);
-  for (const [i, svar] of [['0.949', '\\frac14'], ['0.952', '\\frac14'], ['0.954', '\\frac9{10}']])
+  for (const [i, svar] of [['0.949', '\\dfrac14'], ['0.952', '\\dfrac14'], ['0.954', '\\dfrac9{10}']])
     assert.match(id(i).s, new RegExp('facit-svar"><strong>Svar:</strong> [^<]*' + svar.replace(/\\/g, '\\\\').replace(/[{}]/g, '\\$&')), i);
 });
 
@@ -1356,7 +1356,7 @@ test('forhallanden: rubriker i alla steg och egna ledtrådar', () => {
     }
   }
   for (const [k, v] of lt) assert.equal(v.length, 1, `${v}: ${k}`);
-  assert.match(id('0.825').s, /\\tfrac\{15\}\{31\}/);
+  assert.match(id('0.825').s, /\\[dt]?frac\{15\}\{31\}/);
 });
 
 test('proportionalitet_grunder: rubriker i alla steg och egna ledtrådar', () => {

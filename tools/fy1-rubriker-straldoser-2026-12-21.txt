@@ -82,7 +82,7 @@ $ w_R=\frac{15}{1,5}=10
 ## 9.91
 ? Vad händer med dosen per timme när avståndet blir tre gånger så stort?
 ?a Vad händer med dosen per timme när avståndet blir tre gånger så stort?
-?b Hur många gånger mindre ska dosen per timme bli? Hur många gånger längre blir då avståndet?
+?b Hur många gånger mindre ska dosen per timme bli? Hur många gånger så långt blir då avståndet?
 ?c Vad påverkar hur mycket strålning kroppen tar emot?
 a)
 # Dosen avtar med avståndet i kvadrat: \(\dot H_2=\dot H_1\left(\frac{r_1}{r_2}\right)^2\)
@@ -105,7 +105,7 @@ $ H=10\cdot0,45=4,5~mSv
 ? Du vet dosen för ett år. Hur får du dosen för en annan tid?
 ?a Hur stor blir dosen om samma dos kommer 40 år i rad?
 ?b Skriv dosen i mikrosievert. Hur många dygn ska den fördelas på?
-?c Hur stor är bakgrundsdosen för ett dygn?
+?c Vilka två stråldoser jämförs? Hur många gånger ryms den ena i den andra?
 a)
 # Total dos: \(H=\text{antal år}\cdot\text{årsdosen}\)
 $ H=40\cdot2,4=96~mSv
@@ -120,13 +120,13 @@ $ \frac{30}{6,58}\approx4,56
 = Cirka 4,6 dygn.
 
 ## 9.182
-? Den absorberade dosen är lika stor. Vad skiljer då de ekvivalenta doserna åt?
+? Hur stor är den ekvivalenta dosen från varje sorts strålning? Vilken roll spelar viktfaktorn?
 # Ekvivalent dos: \(H=w_R\cdot D\)
 Viktfaktorn är 1 för gammastrålning och 20 för alfastrålning.
-$ H_\gamma=1\cdot2,4=2,4~mSv
-$ H_\alpha=20\cdot2,4=48~mSv
+$ H_\gamma=1\cdot4,8=4,8~mSv
+$ H_\alpha=20\cdot1,2=24~mSv
 # Jämför doserna
-$ \frac{48}{2,4}=20
+$ \frac{24}{4,8}=5
 
 ## 9.95
 ? Vad ska den absorberade dosen multipliceras med för att ge ekvivalent dos?
@@ -165,8 +165,8 @@ $ H=20+4=24~mSv
 ## 9.96
 ? Vad händer med dosen per timme när avståndet fördubblas?
 ?a Vad händer med dosen per timme när avståndet fördubblas?
-?b Hur många gånger längre är avståndet nu?
-?c Hur många gånger mindre ska dosen per timme bli? Hur många gånger längre blir då avståndet?
+?b Hur många gånger så långt är avståndet nu?
+?c Hur många gånger mindre ska dosen per timme bli? Hur många gånger så långt blir då avståndet?
 a)
 # Dosen avtar med avståndet i kvadrat: \(\dot H_2=\dot H_1\left(\frac{r_1}{r_2}\right)^2\)
 $ \dot H=200\cdot\left(\frac{1,0}{2,0}\right)^2=50~µSv/h
@@ -208,8 +208,8 @@ $ H=27,5\cdot1,25\approx34,4~µSv
 ## 9.98
 ? Skriv årsdosen i mikrosievert. Hur många dygn ska den fördelas på?
 ?a Skriv årsdosen i mikrosievert. Hur många dygn ska den fördelas på?
-?b Hur stor är bakgrundsdosen för ett dygn?
-?c Hur stor är bakgrundsdosen för ett dygn?
+?b Vilka två stråldoser jämförs? Hur många gånger ryms den ena i den andra?
+?c Vilka två stråldoser jämförs? Har de samma enhet?
 a)
 # Dosen per dygn: \(\frac{\text{årsdosen}}{365}\)
 Årsdosen 2,4 mSv är 2 400 µSv.
@@ -328,7 +328,7 @@ $ \frac{50 000}{2 000}=25~µSv
 ## 9.374
 ? Hur hänger dos, dos per timme och tid ihop?
 ?a Hur stor ekvivalent dos ger gammastrålningen varje timme?
-?b Hur många gånger mindre ska dosen per timme bli? Hur många gånger längre blir då avståndet?
+?b Hur många gånger mindre ska dosen per timme bli? Hur många gånger så långt blir då avståndet?
 a)
 # Ekvivalent dos: \(H=w_R\cdot D\)
 Gammastrålning har viktfaktorn 1, så 1,25 mGy per timme ger 1,25 mSv per timme.

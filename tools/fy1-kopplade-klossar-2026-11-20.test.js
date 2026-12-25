@@ -8,7 +8,7 @@ const path = require('node:path');
 
 const ROT = path.join(__dirname, '..');
 const src = fs.readFileSync(path.join(ROT, 'uppgifter.js'), 'utf8');
-const bank = JSON.parse(src.slice(src.indexOf('['), src.lastIndexOf(']') + 1));
+const bank = require('./grundenheter.js')(JSON.parse(src.slice(src.indexOf('['), src.lastIndexOf(']') + 1)), 'fy1');
 const IDS = Array.from({ length: 26 }, (_, i) => `4.${979 + i}`);
 const Q = Object.fromEntries(bank.filter((q) => IDS.includes(q.id)).map((q) => [q.id, q]));
 const g = 9.82;

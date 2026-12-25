@@ -1,0 +1,93 @@
+# fy1
+3.386 b | Vilket samband mellan fart, acceleration och sträcka klarar sig utan tiden?
+4.390 | Vad betyder det att friktionstalet är 0,30?
+4.678 b | Vilken fart hade Pelle från början? Hur mycket ändras farten på 1,50 s?
+4.679 b | Vilken fart hade cyklisten från början? Hur mycket ändras farten på 8,0 s?
+4.682 c | Hur hör accelerationen ihop med kraften? Vilken massa accelereras?
+4.683 c | Hur hör retardationen ihop med kraften? Åt vilket håll är kraften riktad?
+4.684 b | Hur hör retardationen ihop med kraften? Åt vilket håll är kraften riktad?
+4.686 c | Hur hör accelerationen ihop med kraften? Vad är kraften i newton?
+4.687 b | Hur många m/s ska bromsas bort? Hur mycket minskar farten varje sekund?
+4.687 c | Vilket samband mellan fart, acceleration och sträcka klarar sig utan tiden?
+4.724 b | Vilken fart hade brandmannen från början? Vilket samband klarar sig utan tiden?
+4.724 c | På hur lång sträcka bromsas farten bort? Hur hör accelerationen ihop med kraftsumman?
+7.13 a | Hur många grader ökar vattnets temperatur? Vilket samband ger energin?
+9.94 c | Vilka två stråldoser jämförs? Hur många gånger ryms den ena i den andra?
+9.98 b | Vilka två stråldoser jämförs? Hur många gånger ryms den ena i den andra?
+9.98 c | Vilka två stråldoser jämförs? Har de samma enhet?
+4.689 | Hur stor acceleration ger kraften? Vilken fart får protonen, och hur hänger den ihop med sträckan?
+4.689 a | Hur hör massan ihop med kraften och accelerationen?
+5.16 | Hur stor rörelsemängd har 30 kg vid farten 1 m/s? Vad händer med tiopotenserna när du multiplicerar?
+5.16 b | Vad händer med tiopotenserna när du multiplicerar?
+9.31 a | Hur får du en gemensam massa av två? Varför behöver du behålla alla decimaler?
+9.389 a | Vilka två produkter ska du lägga ihop?
+9.415 b | Hur beror rörelseenergin på farten? Vad ska du lösa ut?
+# fy2
+1.73 b | Vilken del av farten i markplanet är riktad rakt mot mållinjen? Vilken av komposanterna avgör tiden?
+1.77 c | Rita farten i markplanet som hypotenusa. Vilken katet är riktad längs mittlinjen?
+1.119 b | Hur mycket ändras hastigheten på 5,0 s? Vad betyder det om hastigheten blir negativ?
+1.122 c | Vilken fart har raketen i den högsta punkten? Vilken acceleration har den på vägen ned?
+1.133 b | Vilken fart har hopparen vågrätt? Ändras den farten under fallet?
+2.162 b | Hur stor är vägskillnaden? Hur många våglängder är det?
+2.321 b | Över hur stor yta har effekten spridits på 3,1 m avstånd?
+2.321 c | Hur hör energi och effekt ihop? Hur många sekunder är en timme?
+2.322 b | Hur stor effekt träffar trumhinnan? Vad betyder enheten W/m²?
+2.322 c | Hur många sekunder behövs det för 1,0 J? Hur många sekunder går det på ett år?
+2.325 b | Hur hör rörelseenergi och fart ihop? Vad är 2,0 mg i kilogram?
+2.326 b | Hur hör rörelseenergi och fart ihop? Vad är 2,0 mg i kilogram?
+2.335 c | Kan man addera decibeltal? Hur räknar du om en intensitet till ljudnivå?
+2.339 b | Vilken intensitet jämför man med? Hur räknar du om en intensitet till ljudnivå?
+2.350 b | Över hur stor yta har effekten spridits 1,00 km bort?
+2.350 c | Hur många decibel dämpas ljudet på 1,00 km?
+2.370 b | Vilka multipler av grundtonen är möjliga i ett halvöppet rör? Vilken är den sista under 1 500 Hz?
+2.374 b | Hur hör våglängden och frekvensen ihop med hastigheten?
+2.378 b | Vilken våglängd har grundtonen? Hur stor del av den ryms i en halvöppen pipa?
+2.383 c | Hur lång måste pipan vara vid 32 °C för att ge samma ton?
+2.388 b | Hur hör våglängden och frekvensen ihop med hastigheten?
+2.395 b | Hur hör våglängden och frekvensen ihop med hastigheten?
+2.402 b | Hur stor är ledningens massa per meter? Vilket samband innehåller både hastigheten och spännkraften?
+2.404 b | Hur lång sträcka är det fram och tillbaka?
+2.405 b | Hur stor är linans massa per meter? Vilket samband innehåller både hastigheten och spännkraften?
+2.413 b | Hur många bukar har den stående vågen med 25,0 kg? Hur många har den när hastigheten är som störst?
+2.418 b | Hur många bukar har andra övertonen? Hur många har grundtonen?
+2.420 b | Vilket samband innehåller både våghastigheten och spännkraften? Vad är 25,0 mg/m i kg/m?
+2.424 b | Hur hör frekvensen och våglängden ihop med hastigheten?
+2.428 b | Hur långt kommer vågen på en period?
+2.432 c | Var är farten i en harmonisk svängning störst? Hur beror den på amplituden och perioden?
+2.436 b | Hur lång tid behöver S-vågorna för samma sträcka?
+2.440 b | Hur stor kraft motsvarar hoptryckningen 0,34 cm? Vilken kraft är den lika stor som?
+2.449 b | Hur hör kraften och förlängningen ihop för en fjäder?
+2.453 c | Hur stor del av energin får pilen? Vilken sorts energi har pilen när den lämnar bågen?
+2.461 b | Vilken massa rör sig efter träffen? Vad har rörelseenergin blivit när klossen stannar?
+2.466 b | Hur lång tid tar en svängning? Hur många svängningar hinns med på en sekund?
+2.472 b | Vilken storhet är annorlunda för flaskan? Hur påverkar den frekvensen?
+2.484 b | Vilken massa svänger? Hur beror perioden på massan?
+2.488 b | Hur många svängningar hinns med på en sekund?
+2.492 b | Hur löser du ut längden ur formeln för perioden?
+2.505 d | Vilka krafter verkar på kulan i den lägsta punkten? Åt vilket håll är accelerationen riktad där?
+2.528 c | Hur beror perioden på fjäderkonstanten och massan? Hur får du frekvensen ur perioden?
+2.537 c | I vilket läge är hela energin fjäderenergi? Hur är energin fördelad 5,0 cm från jämviktsläget?
+3.320 b | Vilken kraft håller elektronen i cirkelbanan? Vad är den kraften lika med?
+3.324 b | Hur stor är rörelseenergin före och efter? Hur många joule är en elektronvolt?
+3.328 b | Hur beror rörelseenergin på farten? Hur många joule är en megaelektronvolt?
+3.328 c | Hur mycket energi får en laddning när den passerar en spänning? Hur många joule är 6,8 MeV?
+3.333 b | Vilken kraft håller jonen i cirkelbanan? Hur stor är jonens laddning?
+3.353 b | Hur stor är en elementarladdning?
+3.388 b | Vilken formel gäller för en platt spole? Hur stor är spolens radie?
+3.397 b | Hur lång tråd går åt till ett varv?
+3.404 b | Hur hör effektivvärdet ihop med toppvärdet?
+3.407 b | Hur hör effektivvärdet ihop med toppvärdet?
+3.407 c | Vilket samband finns mellan spänning, resistans och ström?
+3.407 d | Hur hör effektivvärdet ihop med toppvärdet?
+4.48 c | Hur stor massa har en proton, en deuteron och en alfapartikel i atommassenheter?
+4.423 b | Hur stort kan \(\sin\alpha\) vara som mest? Finns det maximum på båda sidor om mitten?
+4.433 b | Hur långt från mitten hamnar den högsta ordningen på skärmen? Behövs lika mycket plats på båda sidor?
+4.499 b | Vilken acceleration ger kraften? Hur många sekunder är 24 h?
+5.19 b | Blir antalet ljusår större eller mindre än antalet parsec?
+5.343 b | Blir antalet ljusår större eller mindre än antalet parsec?
+5.435 | Blir antalet ljusår större eller mindre än antalet parsec?
+5.345 a | Blir antalet parsec större eller mindre än antalet ljusår?
+5.345 | Blir antalet parsec större eller mindre än antalet ljusår? Hur hör avståndet ihop med parallaxen?
+5.21 | Blir antalet parsec större eller mindre än antalet ljusår? Hur hör avståndet ihop med parallaxen?
+5.346 | Vilken enhet får avståndet när parallaxen är given i bågsekunder? Blir antalet ljusår större eller mindre?
+5.347 | Hur definieras enheten parsec? Blir antalet ljusår större eller mindre än antalet parsec?

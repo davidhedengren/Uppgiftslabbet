@@ -49,5 +49,5 @@ test('Avrundade slutsvar stämmer med oberoende beräkningar och avvisar närmas
 test('Densitet: beräkningar och enheter stämmer utan sönderbrutna enhetsbråk',()=>{
  assert.ok(Math.abs(7.87*Math.PI*1.425**2*85.8/1000-4.31)<.005);
  assert.equal(19.3*35-21.5*31,9);
- for(const task of c.window.BANK.filter(x=>x.kap===2))assert.doesNotMatch(task.s,/\\frac\{[^]+? g\}\{c\} m\^\{3\}/,task.id);
+ for(const task of c.window.BANK.filter(x=>x.kap===2))assert.doesNotMatch(task.s,/\\[dt]?frac\{[^]+? g\}\{c\} m\^\{3\}/,task.id);
 });

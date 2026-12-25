@@ -228,7 +228,7 @@ $ m=8960\cdot7,854\cdot10^{-7}\cdot2,00\approx0,01407~kg
 # Tråden svävar: \(F_{\text{upp}}=F_{\text{ned}}\)
 $ BIl=mg
 $ B=\frac{0,01407\cdot9,82}{34,6\cdot2,00}\approx0,0020~T
-= Flödestätheten är 0,0020 T.
+= Flödestätheten är 2,0 mT.
 ## 3.460
 ? Vilken vinkel bildar ledaren med fältet? Vilka storheter bestämmer kraften?
 # Kraften på en ledare vinkelrätt mot fältet: \(F=BIl\)

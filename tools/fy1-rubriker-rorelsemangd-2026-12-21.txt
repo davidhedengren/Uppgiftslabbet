@@ -387,7 +387,7 @@ $ F\Delta t=480 000\cdot(24,3-29,5)=-2 496 000~Ns
 # Lös ut \(F\)
 $ F=\frac{-2 496 000}{12,0}=-208 000~N
 Minustecknet betyder att kraften bromsar planet.
-= 208 000 N mot rörelsen.
+= 208 kN mot rörelsen.
 
 ## 5.373
 a)
@@ -599,6 +599,7 @@ $ s=5\cdot120=600~m
 Räkna pulkans riktning som positiv.
 $ F\cdot0,50=0-35\cdot1,5
 # Lös ut \(F\)
+$ 0,50F=-52,5
 $ F=\frac{-52,5}{0,50}=-105~N
 Minustecknet betyder att kraften är riktad mot rörelsen.
 
@@ -616,6 +617,7 @@ $ m=\frac{I}{\Delta v}=\frac{4,0}{24}\approx0,167~kg
 Räkna klotets riktning som positiv.
 $ F\cdot0,018=0-5,9\cdot8,9
 # Lös ut \(F\)
+$ 0,018F=-52,51
 $ F=\frac{-52,51}{0,018}\approx-2920~N
 Minustecknet betyder att kraften är riktad mot rörelsen.
 = 2 920 N mot rörelsen.
@@ -631,7 +633,7 @@ $ F\cdot25=0,20\cdot50
 # Lös ut \(F\)
 $ F=\frac{0,20\cdot50}{25}=0,40~MN
 Halva tiden kräver dubbelt så stor kraft. 0,40 MN = 400 000 N.
-= 400 000 N, alltså 0,40 MN.
+= 0,40 MN.
 b)
 # Impulslagen: \(F\Delta t=\Delta p\)
 Tåget förlorar lika stor rörelsemängd i alla försök. Därför är impulsen \(F\Delta t\) lika stor varje gång.
@@ -646,7 +648,7 @@ Räkna bollens nya riktning som positiv. Då är hastigheten −20 m/s före sla
 $ I=0,060\cdot50-0,060\cdot(-20)=4,2~Ns
 # Impuls: \(I=F\Delta t\), lös ut \(\Delta t\)
 $ \Delta t=\frac{I}{F}=\frac{4,2}{840}=0,0050~s
-= 0,0050 s, alltså 5,0 ms.
+= 5,0 ms.
 
 ## 5.394
 # Farten före och efter studsen: \(mgh=\dfrac{mv^2}{2}\) ger \(v=\sqrt{2gh}\)
@@ -679,7 +681,7 @@ $ v=\sqrt{2\cdot9,82\cdot1,0}\approx4,432~m/s
 # Sträcka med medelhastighet: \(s=\tfrac{v_0+v}{2}\cdot t\)
 Farten minskar från 4,432 m/s till 0 på 10 ms = 0,010 s.
 $ s=\frac{4,432+0}{2}\cdot0,010\approx0,0222~m
-= 0,0222 m, alltså 2,22 cm.
+= 2,22 cm.
 
 ## 5.396
 # Farten vid marken: \(mgh=\dfrac{mv^2}{2}\) ger \(v^2=2gh\)

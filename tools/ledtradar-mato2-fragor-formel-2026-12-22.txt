@@ -173,7 +173,7 @@
 ## 1.194
 ? Vad blir \(\cos x\) när det står ensamt? Vilka två punkter på enhetscirkeln har den x-koordinaten?
 ## 1.529
-? Hur lång är signalens period? Hur många nollställen har cosinus på en period?
+? Hur stor är signalens period? Hur många nollställen har cosinus på en period?
 ## 1.203
 ? Vad händer om du samlar allt i ett led och skriver om \(\sin2x\)? Vilken faktor är gemensam?
 ## 1.204
@@ -1150,7 +1150,7 @@
 ## 4.533
 ? Vilken funktion har derivatan \(3x^2\)? Vilka gränser gäller?
 ## 4.534
-? Vilka gränser motsvarar "högst 3", och vilka motsvarar "minst 2"?
+? Vilka gränser motsvarar ”högst 3”, och vilka motsvarar ”minst 2”?
 ?a Vilka värden på \(x\) är högst 3? Vilka gränser får integralen?
 ?b Vilka värden på \(x\) är minst 2? Är det enklare att räkna ut sannolikheten för de andra?
 ## 4.535
@@ -1567,7 +1567,7 @@
 ## 4.456
 ? Vilka termer saknas i täljaren? Vad ska \(x\) multipliceras med för att ge \(x^3\)?
 ## 4.458
-? Vilka två tal har summan 5 och produkten 6? Vad kan sedan förkortas?
+? Vad ska \(x\) multipliceras med för att ge \(x^2\)? Vad är sedan kvar att dividera?
 ## 4.464
 ? Vad får du när \(x=-2\) sätts in i polynomet? Vad ska det vara lika med?
 ## 4.497

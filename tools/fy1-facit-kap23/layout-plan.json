@@ -183,8 +183,8 @@
   },
   {
     "id": "3.145",
-    "old": "A_{\\text{fram}}=\\frac{6\\cdot8}{2}+4\\cdot8+\\frac{2{,}46\\cdot8}{2}\\approx65{,}85\\ \\mathrm m",
-    "new": "\\begin{aligned}A_{\\text{fram}}&=\\frac{6\\cdot8}{2}+4\\cdot8+\\frac{2{,}46\\cdot8}{2}\\\\&\\approx65{,}85\\ \\mathrm m\\end{aligned}"
+    "old": "A_{\\text{fram}}=\\frac{6\\cdot8}{2}+4\\cdot8+\\frac{2{,}46\\cdot8}{2}\\approx65{,}84\\ \\mathrm m",
+    "new": "\\begin{aligned}A_{\\text{fram}}&=\\frac{6\\cdot8}{2}+4\\cdot8+\\frac{2{,}46\\cdot8}{2}\\\\&\\approx65{,}84\\ \\mathrm m\\end{aligned}"
   },
   {
     "id": "3.145",
@@ -240,13 +240,13 @@
   },
   {
     "id": "3.172",
-    "old": "v^2=22{,}22^2+2\\cdot(-7{,}0)\\cdot8{,}89\\approx369{,}4",
-    "new": "\\begin{aligned}v^2&=22{,}22^2+2\\cdot(-7{,}0)\\cdot8{,}89\\\\&\\approx369{,}4\\end{aligned}"
+    "old": "v^2=22{,}22^2+2\\cdot(-7{,}0)\\cdot8{,}89\\approx369{,}3",
+    "new": "\\begin{aligned}v^2&=22{,}22^2+2\\cdot(-7{,}0)\\cdot8{,}89\\\\&\\approx369{,}3\\end{aligned}"
   },
   {
     "id": "3.172",
-    "old": "v=\\sqrt{369{,}4}\\approx19{,}22\\ \\mathrm{m/s}=19{,}22\\cdot3{,}6\\approx69\\ \\mathrm{km/h}",
-    "new": "\\begin{aligned}v&=\\sqrt{369{,}4}\\\\&\\approx19{,}22\\ \\mathrm{m/s}\\\\&=19{,}22\\cdot3{,}6\\\\&\\approx69\\ \\mathrm{km/h}\\end{aligned}"
+    "old": "v=\\sqrt{369{,}3}\\approx19{,}22\\ \\mathrm{m/s}=19{,}22\\cdot3{,}6\\approx69\\ \\mathrm{km/h}",
+    "new": "\\begin{aligned}v&=\\sqrt{369{,}3}\\\\&\\approx19{,}22\\ \\mathrm{m/s}\\\\&=19{,}22\\cdot3{,}6\\\\&\\approx69\\ \\mathrm{km/h}\\end{aligned}"
   },
   {
     "id": "3.192",
@@ -300,8 +300,8 @@
   },
   {
     "id": "3.216",
-    "old": "a_m=\\frac{30-(-30)}{0{,}0047}=\\frac{60}{0{,}0047}\\approx+12\\,765{,}96\\ \\mathrm{m/s^2}",
-    "new": "\\begin{aligned}a_m&=\\frac{30-(-30)}{0{,}0047}\\\\&=\\frac{60}{0{,}0047}\\\\&\\approx+12\\,765{,}96\\ \\mathrm{m/s^2}\\end{aligned}"
+    "old": "a_m=\\frac{30-(-30)}{0{,}0047}=\\frac{60}{0{,}0047}\\approx1{,}3\\cdot10^4\\ \\mathrm{m/s^2}",
+    "new": "\\begin{aligned}a_m&=\\frac{30-(-30)}{0{,}0047}\\\\&=\\frac{60}{0{,}0047}\\\\&\\approx1{,}3\\cdot10^4\\ \\mathrm{m/s^2}\\end{aligned}"
   },
   {
     "id": "3.222",
@@ -321,8 +321,8 @@
   },
   {
     "id": "3.373",
-    "old": "s=\\frac{v^2-v_0^2}{2a}=\\frac{20{,}83^2-12{,}5^2}{2\\cdot1{,}4}\\approx99{,}21\\ \\mathrm m",
-    "new": "\\begin{aligned}s&=\\frac{v^2-v_0^2}{2a}\\\\&=\\frac{20{,}83^2-12{,}5^2}{2\\cdot1{,}4}\\\\&\\approx99{,}21\\ \\mathrm m\\end{aligned}"
+    "old": "s=\\frac{v^2-v_0^2}{2a}=\\frac{(75/3{,}6)^2-12{,}5^2}{2\\cdot1{,}4}\\approx99{,}21\\ \\mathrm m",
+    "new": "\\begin{aligned}s&=\\frac{v^2-v_0^2}{2a}\\\\&=\\frac{(75/3{,}6)^2-12{,}5^2}{2\\cdot1{,}4}\\\\&\\approx99{,}21\\ \\mathrm m\\end{aligned}"
   },
   {
     "id": "3.379",
@@ -352,8 +352,8 @@
   },
   {
     "id": "3.389",
-    "old": "s_1=4{,}0\\cdot16{,}47+0{,}375\\cdot16{,}47^2\\approx167{,}64\\ \\mathrm m",
-    "new": "\\begin{aligned}s_1&=4{,}0\\cdot16{,}47+0{,}375\\cdot16{,}47^2\\\\&\\approx167{,}64\\ \\mathrm m\\end{aligned}"
+    "old": "s_1=4{,}0\\cdot16{,}47+0{,}375\\cdot16{,}47^2\\approx167{,}6\\ \\mathrm m",
+    "new": "\\begin{aligned}s_1&=4{,}0\\cdot16{,}47+0{,}375\\cdot16{,}47^2\\\\&\\approx167{,}6\\ \\mathrm m\\end{aligned}"
   },
   {
     "id": "3.389",

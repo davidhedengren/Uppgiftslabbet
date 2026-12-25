@@ -30,7 +30,7 @@ TEXT = {
     'uppgifter2.js': {
         '4.13': [('Bestäm energin hos en foton med våglängden 500 nm. Ange svaret både i joule och i elektronvolt.',
                   'En foton har våglängden 500 nm. Bestäm dess energi i joule och i elektronvolt.')],
-        '6.9': [('</em>och läser', '</em> och läser'), ('Hur mycket längre bort från jorden hinner rymdskeppet under tiden? Ange svaret både enligt oss på jorden och enligt Pelle.',
+        '6.9': [('Hur mycket längre bort från jorden hinner rymdskeppet under tiden? Ange svaret både enligt oss på jorden och enligt Pelle.',
                                                        'Hur långt färdas skeppet i jordens system under läsningen? Hur långt rör sig jorden under samma läsning i Pelles system?')],
         '1.81': [(' Ange svaret också i km/h.', '')],
         **{i: [(' Ange svaret i mN.', '')] for i in ('3.571', '3.578')},
@@ -97,7 +97,7 @@ DELAR = {
                           {'1.696': ('c', 'Svara med ett heltal.'), '1.708': ('cd', 'Svara med ett heltal.'), '1.725': ('b', 'Svara med ett heltal.'),
                            '1.728': ('c', 'Svara med ett heltal.')},
                           {'2.699': ('b', 'Avrunda till två värdesiffror.')}],
-    'uppgiftermato1.js': [{'2.25': ('a', 'Svara med f, a och h.')}],
+    'uppgiftermato1.js': [{'2.25': ('a', 'Svara med \\\\(f\\\\), \\\\(a\\\\) och \\\\(h\\\\).')}],
     'uppgiftermato2.js': [{'1.487': ('b', 'Svara exakt.'), '2.282': (['negativ', 'positiv'], 'Avrunda till tre decimaler.'),
                            '2.109': ('abcd', 'Skriv den vågräta asymptotens \\\\(y\\\\)-värde.')}],
 }

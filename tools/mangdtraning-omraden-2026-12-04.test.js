@@ -1913,7 +1913,7 @@ test('Fy1 standardmodellen: 9.775–9.784 på nivå 1–2, laddningar bara i fac
     assert.ok(q, `9.${n}`);
     assert.ok(['Elementarpartiklar och kvarkar', 'Kvarkarnas laddning'].includes(q.familj), q.id);
     assert.equal(q.tillagd, 'mängdträning 2026-12-04');
-    assert.doesNotMatch(q.t, /2\/3|1\/3|\\tfrac|\\frac/, `${q.id}: kvarkladdning i frågan`);
+    assert.doesNotMatch(q.t, /2\/3|1\/3|\\tfrac|\\[dt]?frac/, `${q.id}: kvarkladdning i frågan`);
     niva[q.traningsniva]++;
   }
   assert.deepEqual(niva, { 1: 4, 2: 6 });
@@ -3090,7 +3090,7 @@ test('Fy1 fission: 9.905–9.912, fem på nivå 1 och tre på nivå 2 (2026-12-0
 test('Fy1 standardmodellen: 9.913–9.920, ingen nivå 3 (2026-12-09)', () => {
   const qf = omgang('standardmodellen', 9, 913, 920, ['9.917', '9.920'], { 1: 5, 2: 3 });
   const ratt = (id) => qf(id).alternativ.find((a) => a.ratt).txt;
-  assert.equal(ratt('9.913'), '\\(-\\tfrac23e\\)');
+  assert.equal(ratt('9.913'), '\\(-\\dfrac23e\\)');
   near(qf('9.914').rättSvar, 1777 / 106, 1e-12, '9.914');
   assert.equal(ratt('9.915'), '\\(+e\\)');
   assert.equal(ratt('9.916'), 'Generation 2');

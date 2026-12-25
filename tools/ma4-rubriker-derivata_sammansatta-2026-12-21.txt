@@ -2,7 +2,7 @@
 a)
 # Sätt in \(g(x)=3x-2\) i \(f\)
 $ f(g(x))=(3x-2)^2+1
-# Utveckla med andra kvadreringsregeln
+# Utveckla med kvadreringsregeln
 $ 9x^2-12x+4+1=9x^2-12x+5
 b)
 # Sätt in \(f(x)=x^2+1\) i \(g\)
@@ -244,7 +244,7 @@ $ f(g(x))=(\sin x)^2+1=\sin^2x+1
 b)
 # Kedjeregeln: \(\left(u^2\right)'=2u\cdot u'\)
 $ \left(\sin^2x+1\right)'=2\sin x\cos x
-# Formeln för dubbla vinkeln: \(\sin2x=2\sin x\cos x\)
+# Dubbla vinkeln för sinus: \(\sin2x=2\sin x\cos x\)
 $ 2\sin x\cos x=\sin2x
 ## 2.210
 a)

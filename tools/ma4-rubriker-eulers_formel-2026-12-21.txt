@@ -56,7 +56,7 @@ Talet ligger i andra kvadranten.
 $ \cos v=-\frac12\qquad\sin v=\frac{\sqrt3}{2}
 $ v=\frac{2\pi}{3}
 b)
-# Potensregeln: \(\left(re^{iv}\right)^n=r^ne^{inv}\)
+# De Moivres formel: \(\left(re^{iv}\right)^n=r^ne^{inv}\)
 $ z^3=\left(2e^{i2\pi/3}\right)^3=2^3e^{i2\pi}
 # Ett helt varv: \(e^{i2\pi}=1\)
 $ z^3=8\cdot1=8
@@ -144,7 +144,7 @@ $ \left|3e^{2i}\right|=3\cdot\left|e^{2i}\right|=3\cdot1=3
 Vinkeln 2 radianer bestämmer bara riktningen.
 ## 4.574
 ? Vad händer med absolutbeloppet och argumentet när talet upphöjs till 3?
-# Potensregeln: \(\left(re^{iv}\right)^n=r^ne^{inv}\)
+# De Moivres formel: \(\left(re^{iv}\right)^n=r^ne^{inv}\)
 $ z^3=2^3e^{i3\pi/6}=8e^{i\pi/2}
 # Eulers formel: \(e^{iv}=\cos v+i\sin v\)
 $ 8e^{i\pi/2}=8\left(\cos\frac\pi2+i\sin\frac\pi2\right)=8i

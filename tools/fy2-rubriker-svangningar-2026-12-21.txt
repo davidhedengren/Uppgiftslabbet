@@ -140,7 +140,7 @@ d)
 $ v_\text{max}=0,020\cdot10=0,20~m/s
 # I jämviktsläget är hela energin rörelseenergi: \(E=\dfrac{mv_\text{max}^2}{2}\)
 $ E=\frac{0,050\cdot0,20^2}{2}=0,0010~J
-= Den totala energin är 0,0010 J.
+= Den totala energin är 1,0 mJ.
 e)
 # Sätt in tiden i funktionen
 Räknaren ska vara inställd på radianer.
@@ -196,7 +196,7 @@ b)
 # Största hastigheten: \(v_\text{max}=A\omega\), lös ut \(A\)
 Jämför med \(v=A\omega\cos\omega t\). Här är \(v_\text{max}=0,036\) m/s och \(\omega=4,71\) rad/s.
 $ A=\frac{0,036}{4,71}\approx0,0076~m
-= Amplituden är cirka 0,0076 m, alltså 7,6 mm.
+= Amplituden är cirka 7,6 mm.
 c)
 # Vinkelfrekvens i en fjäder: \(\omega=\sqrt{\dfrac{k}{m}}\), lös ut \(k\)
 Jämför med \(v=A\omega\cos\omega t\). Här är \(\omega=4,71\) rad/s.
@@ -387,7 +387,7 @@ $ t=\frac{\pi}{6}\cdot\frac{0,900}{2\pi}=\frac{0,900}{12}=0,0750~s
 ## 2.466
 ? Vilka två storheter bestämmer perioden för en vikt i en fjäder?
 ?a Vilka två storheter bestämmer perioden för en vikt i en fjäder?
-?b Vilken period har svängningen? Hur många svängningar hinns med på en sekund?
+?b Hur lång tid tar en svängning? Hur många svängningar hinns med på en sekund?
 ?c Hur många radianer motsvarar en hel svängning?
 # Period i en fjäder: \(T=2\pi\sqrt{\dfrac{m}{k}}\)
 $ T=2\pi\sqrt{\frac{0,450}{55,2}}\approx0,567~s
@@ -421,7 +421,7 @@ $ \frac{T}{4}=\frac{0,929}{4}\approx0,232~s
 ## 2.472
 ? Vilket samband finns mellan frekvens, massa och fjäderkonstant? Vad är lika för flötet och flaskan?
 ?a Vilken vinkelfrekvens har flötet? Hur hör den ihop med massan och fjäderkonstanten?
-?b Vilken fjäderkonstant motsvarar vattnet? Vilken storhet är annorlunda för flaskan?
+?b Vilken storhet är annorlunda för flaskan? Hur påverkar den frekvensen?
 # Vinkelfrekvens: \(\omega=2\pi f\)
 $ \omega=2\pi\cdot3,0\approx18,85~rad/s
 # Vinkelfrekvens i en fjäder: \(\omega=\sqrt{\dfrac{k}{m}}\), lös ut \(k\)
@@ -569,7 +569,7 @@ $ A=\frac{2,00\cdot9,82}{165}\approx0,119~m
 ## 2.484
 ? Vilken kraft trycker ihop fjädringen när föraren sätter sig? Vilken massa svänger sedan?
 ?a Vilken kraft trycker ihop fjädringen 5,0 mm?
-?b Vilken fjäderkonstant har bilen? Vilken massa svänger?
+?b Vilken massa svänger? Hur beror perioden på massan?
 # Förarens tyngd trycker ihop fjädringen: \(kx=mg\)
 Hoptryckningen är 5,0 mm = 0,0050 m.
 $ k=\frac{66,0\cdot9,82}{0,0050}\approx129 600~N/m
@@ -635,7 +635,7 @@ $ k=0,080\cdot12^2=11,52~N/m
 # I vändläget är hela energin fjäderenergi: \(E=\dfrac{kA^2}{2}\)
 Amplituden är 0,035 m.
 $ E=\frac{11,52\cdot0,035^2}{2}\approx0,0071~J
-= Kulans totala energi är cirka 0,0071 J.
+= Kulans totala energi är cirka 7,1 mJ.
 d)
 # Sätt in tiden i funktionen
 Räknaren ska vara inställd på radianer.
@@ -776,7 +776,7 @@ $ \omega=2\pi\cdot1,3\approx8,17~rad/s
 a)
 # Största accelerationen: \(a_\text{max}=A\omega^2\), lös ut \(A\)
 $ A=\frac{0,20}{8,17^2}\approx0,0030~m
-= Amplituden är cirka 0,0030 m, alltså 3,0 mm.
+= Amplituden är cirka 3,0 mm.
 b)
 # Största accelerationen: \(a_\text{max}=v_\text{max}\cdot\omega\), lös ut \(v_\text{max}\)
 $ v_\text{max}=\frac{0,20}{8,17}\approx0,024~m/s
@@ -890,7 +890,7 @@ a)
 $ \omega=2\pi\cdot120\approx754,0~rad/s
 # Största accelerationen: \(a_\text{max}=A\omega^2\), lös ut \(A\)
 $ A=\frac{98,2}{754,0^2}\approx0,000173~m
-= Amplituden är 0,000173 m, alltså 0,173 mm.
+= Amplituden är 0,173 mm.
 b)
 # Vinkelfrekvens: \(\omega=2\pi f\)
 $ \omega=2\pi\cdot120\approx754,0~rad/s
@@ -922,7 +922,7 @@ $ 60\cdot2,465\approx148
 ? Vilken fart har vikten i startläget och i det nedre vändläget? Var ligger jämviktsläget?
 ?a Vilken fart har vikten i startläget? Var ligger jämviktsläget?
 ?b Hur mycket är fjädern förlängd i jämviktsläget? Vad vet du om krafterna där?
-?c Vilken fjäderkonstant har fjädern? Hur hör den ihop med perioden?
+?c Hur beror perioden på fjäderkonstanten och massan? Hur får du frekvensen ur perioden?
 a)
 # Startläget är det övre vändläget
 Vikten är stilla när den släpps. Avståndet mellan vändlägena är 20 cm, och amplituden är hälften.
@@ -1020,7 +1020,7 @@ Rörelseenergin är proportionell mot \(v^2\), och \((\dfrac{1}{2})^2=\dfrac{1}{
 # Resten är fjäderenergi: \(\dfrac{ky^2}{2}=\dfrac{3}{4}\cdot\dfrac{kA^2}{2}\)
 $ \begin{aligned}&y^2=\frac{3A^2}{4}\\&y=\frac{\sqrt{3}\cdot A}{2}\end{aligned}
 $ y=\frac{\sqrt{3}\cdot3,00}{2}\approx2,60~cm
-= Elongationen är 0,0260 m, alltså 2,60 cm.
+= Elongationen är 2,60 cm.
 ## 2.535
 ? Vilken fjäderkonstant har fjädern? Vilka två sorters energi har vikten i det kända ögonblicket?
 ?a Vilka två sorters energi har vikten i ögonblicket? Vilken har den i vändläget?
@@ -1036,12 +1036,12 @@ $ A=\sqrt{\frac{2E}{k}}
 $ A=\sqrt{\frac{2\cdot0,00485}{3,158}}\approx0,055~m
 = Amplituden är cirka 0,055 m.
 b)
-= Den totala energin är cirka 0,0048 J.
+= Den totala energin är cirka 4,8 mJ.
 ## 2.537
 ? Hur långt dras fjädern ut av kraften? Hur är energin fördelad 5,0 cm från jämviktsläget?
 ?a Hur långt dras fjädern ut av kraften?
 ?b Vilka två storheter bestämmer perioden?
-?c Hur stor är amplituden? Hur är energin fördelad 5,0 cm från jämviktsläget?
+?c I vilket läge är hela energin fjäderenergi? Hur är energin fördelad 5,0 cm från jämviktsläget?
 a)
 # Hookes lag: \(F=kx\), lös ut \(x\)
 Vikten släpps från vila, så startläget är ett vändläge.

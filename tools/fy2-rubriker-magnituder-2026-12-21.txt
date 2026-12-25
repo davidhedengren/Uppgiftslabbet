@@ -66,7 +66,7 @@ $ d=10\cdot10^1=100~pc
 $ p=\frac{1}{100}=0,0100''
 = A: d = 10,0 pc och M = +1,00. B: p = 0,0400″ och M = +2,01. C: d = 20,0 pc och m = 0,01. D: d = 100 pc och p = 0,0100″.
 ## 5.29
-? Hur mycket får magnituden öka? Hur många gånger längre bort motsvarar det?
+? Hur mycket får magnituden öka? Hur många gånger så långt bort motsvarar det?
 # Samma stjärna på två avstånd: \(m_2-m_1=5\lg\dfrac{d_2}{d_1}\)
 $ \lg\frac{d_2}{d_1}=\frac{6,0-(-26,74)}{5}=6,548
 $ \frac{d_2}{d_1}=10^{6,548}\approx3,532\cdot10^6
@@ -79,7 +79,7 @@ $ d_2=17,12\cdot3,26\approx55,8~\text{ljusår}
 ## 5.30
 ? Hur stor är skillnaden i magnitud mellan stjärnan och solen?
 ?a Hur hör skillnaden i absolut magnitud ihop med stjärnornas effekter?
-?b Hur många gånger större är effekten än solens? Hur stor är solens effekt?
+?b Hur många gånger så stor är effekten som solens? Hur stor är solens effekt?
 a)
 # Absolut magnitud jämfört med solen: \(M=4,74-2,5\lg\dfrac{L}{L_\odot}\), lös ut \(\dfrac{L}{L_\odot}\)
 $ \lg\frac{L}{L_\odot}=\frac{4,74-0,58}{2,5}=1,664
@@ -129,7 +129,7 @@ $ \frac{T_A}{T_B}=2,51^{0,25}\approx1,26
 ## 5.37
 ? Hur beror luminositeten på radien och på temperaturen?
 ?a Hur beror luminositeten på radien och på temperaturen?
-?b Hur många gånger större luminositet har B? Vad betyder det i magnituder?
+?b Hur många gånger så stor luminositet har B? Vad betyder det i magnituder?
 a)
 # Stefan–Boltzmanns lag: \(L=4\pi R^2\sigma T^4\)
 Luminositeten är proportionell mot \(R^2T^4\).
@@ -296,7 +296,7 @@ b)
 $ m=10,89+5\lg\frac{4,00}{10}\approx8,90
 = Den apparenta magnituden är +8,90.
 ## 5.355
-? Hur mycket får magnituden öka? Hur många gånger längre bort motsvarar det?
+? Hur mycket får magnituden öka? Hur många gånger så långt bort motsvarar det?
 # Samma stjärna på två avstånd: \(m_2-m_1=5\lg\dfrac{d_2}{d_1}\)
 $ \lg\frac{d_2}{d_1}=\frac{9,0-(-26,74)}{5}=7,148
 $ \frac{d_2}{d_1}=10^{7,148}\approx1,406\cdot10^7

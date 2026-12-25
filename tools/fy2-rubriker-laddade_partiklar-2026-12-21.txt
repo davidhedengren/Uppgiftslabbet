@@ -40,7 +40,7 @@ $ T=\frac{2\pi\cdot1,67\cdot10^{-27}}{1,602\cdot10^{-19}\cdot1,5}\approx4,37\cdo
 $ f=\frac{1}{4,37\cdot10^{-8}}\approx2,3\cdot10^7~Hz
 = Omloppstiden beror inte på farten. Protonen gör 2,3·10⁷ varv per sekund.
 ## 3.45
-? Hur stor är den magnetiska kraften? Hur många gånger större är den än tyngdkraften?
+? Hur stor är den magnetiska kraften? Hur många gånger så stor som tyngdkraften är den?
 # Magnetisk kraft på en laddning vinkelrätt mot fältet: \(F=evB\)
 $ F=1,602\cdot10^{-19}\cdot3,0\cdot10^6\cdot0,25\approx1,20\cdot10^{-13}~N
 # Tyngdkraften: \(F_g=mg\)
@@ -371,7 +371,7 @@ $ 10,4~mm\gt3,0~mm
 ? Vad gäller för de två krafterna när partikeln går rakt fram? Vilken kraft håller den i cirkelbanan?
 ?a Vad gäller för de två krafterna när partikeln går rakt fram?
 ?b Vilken fart har partikeln? Vilken kraft håller den i cirkelbanan?
-?c Hur stor massa har partikeln? Hur många atommassenheter är det?
+?c Hur stor massa har en proton, en deuteron och en alfapartikel i atommassenheter?
 # Partikeln går rakt fram: \(qE=qvB_1\), lös ut \(v\)
 $ v=\frac{E}{B_1}=\frac{15\cdot10^3}{5,0\cdot10^{-3}}=3,0\cdot10^6~m/s
 a)
@@ -516,8 +516,8 @@ Kraften verkar då åt motsatt håll.
 ## 3.312
 ? Vilken laddning har elektronen? Vilken vinkel bildar hastigheten med fältet?
 # Magnetisk kraft på en laddning vinkelrätt mot fältet: \(F=evB\)
-$ F=1,602\cdot10^{-19}\cdot3,0\cdot10^6\cdot1,2\cdot10^3\approx5,8\cdot10^{-10}~N
-= Den magnetiska kraften är 5,8·10⁻¹⁰ N.
+$ F=1,602\cdot10^{-19}\cdot3,0\cdot10^6\cdot1,2\cdot10^{-3}\approx5,8\cdot10^{-16}~N
+= Den magnetiska kraften är 5,8·10⁻¹⁶ N.
 ## 3.313
 ? Vilken del av hastigheten är vinkelrät mot fältet?
 # Magnetisk kraft på en laddning: \(F=evB\sin\alpha\)
@@ -556,7 +556,7 @@ $ B=\frac{6,64\cdot10^{-13}}{2\cdot1,602\cdot10^{-19}\cdot2,0\cdot10^6}\approx1,
 ## 3.320
 ? Hur hör rörelseenergin ihop med farten? Vilken kraft håller elektronen i cirkelbanan?
 ?a Hur hör rörelseenergin ihop med farten?
-?b Vilken fart har elektronen? Vilken kraft håller den i cirkelbanan?
+?b Vilken kraft håller elektronen i cirkelbanan? Vad är den kraften lika med?
 # Rörelseenergi: \(E_k=\dfrac{mv^2}{2}\), lös ut \(v\)
 $ v=\sqrt{\frac{2\cdot3,30\cdot10^{-19}}{9,109\cdot10^{-31}}}\approx8,51\cdot10^5~m/s
 a)
@@ -573,11 +573,11 @@ $ E_k=5,0\cdot1,602\cdot10^{-19}=8,01\cdot10^{-19}~J
 $ v=\sqrt{\frac{2\cdot8,01\cdot10^{-19}}{9,109\cdot10^{-31}}}\approx1,33\cdot10^6~m/s
 # Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(B\)
 $ B=\frac{mv}{er}=\frac{9,109\cdot10^{-31}\cdot1,33\cdot10^6}{1,602\cdot10^{-19}\cdot0,045}\approx1,7\cdot10^{-4}~T
-= Flödestätheten är 0,00017 T.
+= Flödestätheten är \(1,7\cdot10^{-4}\) T.
 ## 3.324
 ? Hur beror banradien på farten när fältet är detsamma?
 ?a Hur beror banradien på farten när fältet är detsamma?
-?b Vilken fart har elektronen i slutet? Hur stor är rörelseenergin före och efter?
+?b Hur stor är rörelseenergin före och efter? Hur många joule är en elektronvolt?
 ?c Vilken kraft håller elektronen i banan? Vilken fart och radie är kända?
 a)
 # Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
@@ -597,7 +597,7 @@ $ \frac{(1,025-0,164)\cdot10^{-16}}{1,602\cdot10^{-19}}\approx540~eV
 c)
 # Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(B\)
 $ B=\frac{mv}{er}=\frac{9,109\cdot10^{-31}\cdot1,5\cdot10^7}{1,602\cdot10^{-19}\cdot0,050}\approx1,7\cdot10^{-3}~T
-= Flödestätheten är 0,0017 T.
+= Flödestätheten är 1,7 mT.
 ## 3.325
 ? Vilken fart har protonen i P och i Q? Hur hör farten ihop med banradien?
 # Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(v\)
@@ -615,7 +615,7 @@ $ \frac{(7,67-5,54)\cdot10^{-20}}{1,602\cdot10^{-19}}\approx0,133~eV
 $ v=\sqrt{\frac{2\cdot1,602\cdot10^{-19}\cdot154}{9,109\cdot10^{-31}}}\approx7,36\cdot10^6~m/s
 # Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(B\)
 $ B=\frac{mv}{er}=\frac{9,109\cdot10^{-31}\cdot7,36\cdot10^6}{1,602\cdot10^{-19}\cdot0,193}\approx2,17\cdot10^{-4}~T
-= Flödestätheten är 0,000217 T.
+= Flödestätheten är \(2,17\cdot10^{-4}\) T.
 ## 3.327
 ? Vilken fart får jonen av spänningen? Vilken kraft håller den i cirkelbanan?
 # Fältets arbete blir rörelseenergi: \(eU=\dfrac{mv^2}{2}\), lös ut \(v\)
@@ -626,8 +626,8 @@ $ r=\frac{mv}{eB}=\frac{2,50\cdot10^{-26}\cdot5,66\cdot10^4}{1,602\cdot10^{-19}\
 ## 3.328
 ? Vilken kraft håller alfapartikeln i cirkelbanan? Hur hör farten ihop med rörelseenergin?
 ?a Vilken kraft håller alfapartikeln i cirkelbanan?
-?b Vilken fart har alfapartikeln? Hur många joule är en megaelektronvolt?
-?c Hur stor är rörelseenergin i joule? Hur mycket energi får en laddning av en spänning?
+?b Hur beror rörelseenergin på farten? Hur många joule är en megaelektronvolt?
+?c Hur mycket energi får en laddning när den passerar en spänning? Hur många joule är 6,8 MeV?
 # Den magnetiska kraften är centripetalkraften: \(qvB=\dfrac{mv^2}{r}\), lös ut \(v\)
 $ v=\frac{qBr}{m}=\frac{3,2\cdot10^{-19}\cdot1,5\cdot0,25}{6,64\cdot10^{-27}}\approx1,807\cdot10^7~m/s
 a)
@@ -680,7 +680,7 @@ $ \frac{m_A}{m_B}=\frac{R^2}{U}\cdot\frac{3U}{(2R)^2}=\frac{3}{4}
 # Den magnetiska kraften är centripetalkraften: \(evB=\dfrac{mv^2}{r}\), lös ut \(r\)
 $ r=\frac{mv}{eB}=\frac{1,673\cdot10^{-27}\cdot5,0\cdot10^5}{1,602\cdot10^{-19}\cdot0,67}\approx7,79\cdot10^{-3}~m
 a)
-= Banradien är 0,0078 m.
+= Banradien är 7,8 mm.
 b)
 # Omloppstiden: \(T=\dfrac{2\pi r}{v}\)
 $ T=\frac{2\pi\cdot7,79\cdot10^{-3}}{5,0\cdot10^5}\approx9,8\cdot10^{-8}~s
@@ -688,7 +688,7 @@ $ T=\frac{2\pi\cdot7,79\cdot10^{-3}}{5,0\cdot10^5}\approx9,8\cdot10^{-8}~s
 ## 3.333
 ? Vilken energi får jonen av spänningen? Vilken kraft håller den i cirkelbanan?
 ?a Vilken energi får jonen av spänningen? Vilken laddning har den?
-?b Vilken fart har jonen? Vilken kraft håller den i cirkelbanan?
+?b Vilken kraft håller jonen i cirkelbanan? Hur stor är jonens laddning?
 ?c Hur stor är banradien? Hur långt rör sig jonen på ett varv?
 # Fältets arbete blir rörelseenergi: \(qU=\dfrac{mv^2}{2}\), lös ut \(v\)
 Laddningen är \(2e\).
@@ -721,7 +721,7 @@ $ T=\frac{2\pi\cdot5,24\cdot10^{-5}}{2,12\cdot10^6}\approx1,55\cdot10^{-10}~s
 # Längs fältet är hastigheten konstant: \(s=vT\)
 $ v_{\text{längs}}=3,0\cdot10^6\cdot\cos45^\circ\approx2,12\cdot10^6~m/s
 $ s=2,12\cdot10^6\cdot1,55\cdot10^{-10}\approx3,3\cdot10^{-4}~m
-= Avståndet mellan två varv är 0,00033 m.
+= Avståndet mellan två varv är \(3,3\cdot10^{-4}\) m.
 ## 3.484
 ? Vilken laddning har elektronen? Vilka storheter bestämmer kraften?
 # Magnetisk kraft på en laddning vinkelrätt mot fältet: \(F=evB\)

@@ -179,7 +179,7 @@ $ m=\frac{E}{c\Delta T}=\frac{84 000}{4200\cdot20}=1,0~kg
 
 ## 7.13
 ? Hur stor massa har vattnet som används under duschen?
-?a Hur stor massa har vattnet, och hur mycket ökar temperaturen?
+?a Hur många grader ökar vattnets temperatur? Vilket samband ger energin?
 ?b Vad kostar en kilowattimme?
 ?c Hur många minuter kortare blir duschen varje dag?
 a)
@@ -367,7 +367,7 @@ Temperaturen ökar med 80 − 20 = 60 K.
 $ E=4180\cdot0,80\cdot60=200 640~J
 # Effekt: \(P=\dfrac{E}{t}\)
 $ P=\frac{200 640}{180}\approx1115~W
-= 1 115 W, alltså cirka 1,1 kW.
+= 1,1 kW.
 
 ## 7.33
 ? Hur mycket ökar vattnets temperatur?
@@ -420,7 +420,7 @@ Järn har den specifika värmekapaciteten 450 J/(kg·K), och det ligger närmast
 ?b Vilka tre värden behöver du för att räkna ut energin?
 ?c Du vet energin och effekten. Räkna om sekunderna till minuter på slutet.
 a)
-# Densitet: \(m=\rho V\)
+# Massa: \(m=\rho V\)
 $ m=1,2\cdot12=14,4~kg
 = 14,4 kg.
 b)
@@ -694,7 +694,7 @@ $ E=4180\cdot2,2\cdot70=643 720~J
 $ P_\text{nyttig}=\frac{643 720}{390}\approx1651~W
 # Verkningsgrad: \(\eta=\dfrac{P_\text{nyttig}}{P_\text{tillförd}}\), lös ut \(P_\text{tillförd}\)
 $ P_\text{tillförd}=\frac{1651}{0,75}\approx2200~W
-= 2 200 W, alltså 2,2 kW.
+= 2,2 kW.
 
 ## 7.61
 ? Hur stor del av elenergin går till vattnet?
@@ -790,7 +790,7 @@ En ändring med 1 °C är lika stor som en ändring med 1 K.
 ? 500 W betyder 500 J varje sekund.
 # Tillförd energi: \(E=Pt\)
 $ E=500\cdot20=10 000~J
-= 10 000 J, alltså 10 kJ.
+= 10 kJ.
 
 ## 7.124
 ? Hur mycket energi överförs varje sekund?
@@ -830,7 +830,7 @@ a)
 # Energi vid temperaturändring: \(E=cm\Delta T\)
 Temperaturen ökar med 95 − 15 = 80 K.
 $ E=4180\cdot34,0\cdot80\approx11 400 000~J
-= 1,14 · 10⁷ J, alltså 11,4 MJ.
+= 11,4 MJ.
 b)
 # Energi vid temperaturändring: \(E=cm\Delta T\), lös ut \(\Delta T\)
 Energin är 8,2 kJ = 8 200 J.
@@ -840,7 +840,7 @@ c)
 # Energi vid temperaturändring: \(E=cm\Delta T\)
 18,0 liter vatten har massan 18,0 kg. Temperaturen ökar med 95 − 15 = 80 K.
 $ E=4180\cdot18,0\cdot80\approx6 020 000~J
-= 6,02 · 10⁶ J, alltså 6,02 MJ.
+= 6,02 MJ.
 
 ## 7.138
 ? Hur många grader ändras temperaturen när energin är 1200 J?
@@ -891,7 +891,7 @@ a)
 # Energi vid temperaturändring: \(E=cm\Delta T\)
 Temperaturen sjunker med 30 K och massan är 0,200 kg.
 $ E=2200\cdot0,200\cdot30=13 200~J
-= 13 200 J, alltså 13,2 kJ.
+= 13,2 kJ.
 b)
 # Energi vid temperaturändring: \(E=cm\Delta T\)
 Temperaturen ökar med 357 − 20 = 337 K och massan är 0,020 kg.
@@ -915,7 +915,7 @@ $ \frac{M}{m}=\frac{385}{4180}\approx0,092
 
 ## 7.142
 ? Räkna först ut hur mycket energi vattnet avger.
-# Densitet: \(m=\rho V\)
+# Massa: \(m=\rho V\)
 $ m=1000\cdot0,20=200~kg
 # Energi vid temperaturändring: \(E=cm\Delta T\)
 Temperaturen sjunker med 35 − 22 = 13 K.
@@ -923,7 +923,7 @@ $ E=4180\cdot200\cdot13=10 868 000~J
 # Effekt: \(P=\dfrac{E}{t}\)
 Tiden är 35 · 60 = 2 100 s.
 $ P=\frac{10 868 000}{2100}\approx5180~W
-= 5,18 kW, alltså 5 180 W.
+= 5,18 kW.
 
 ## 7.143
 ? Hur mycket sjönk temperaturen? Var burken varmare eller kallare från början?
@@ -965,7 +965,7 @@ $ E_2=4180\cdot6,5\cdot92=2 499 640~J
 $ E=14 490+2 499 640=2 514 130~J
 # Kolets massa: energin delad med energin per kilogram
 $ m=\frac{2 514 130}{30 000 000}\approx0,084~kg
-= 0,084 kg, alltså 84 g.
+= 84 g.
 
 ## 7.148
 ? Både kastrullen och vattnet värms. Räkna ut energierna var för sig.
@@ -980,7 +980,7 @@ Vattnet:
 $ E_2=4180\cdot0,25\cdot60=62 700~J
 # Total energi
 $ E=27 000+62 700=89 700~J
-= 89 700 J, alltså 89,7 kJ.
+= 89,7 kJ.
 b)
 # Vattnets andel: \(\dfrac{E_\text{vatten}}{E}\)
 Vattnet tar upp 62 700 J av totalt 89 700 J.
@@ -1005,7 +1005,7 @@ a)
 # Energi vid temperaturändring: \(E=cm\Delta T\)
 Massan är 245 kg. Temperaturen ökar med 45 − 10 = 35 K.
 $ E=4180\cdot245\cdot35\approx35 800 000~J
-= 3,58 · 10⁷ J, alltså 35,8 MJ.
+= 35,8 MJ.
 b)
 # Effekt: \(P=\dfrac{E}{t}\), lös ut \(t\)
 Energin är 35 843 500 J och effekten 9 500 W.
@@ -1102,7 +1102,7 @@ Vattnet:
 $ E_2=4180\cdot2,00\cdot85=710 600~J
 # Total energi
 $ E=30 600+710 600=741 200~J
-= 741 kJ, alltså 741 000 J.
+= 741 kJ.
 
 ## 7.159
 ? Hur mycket energi får vattnet varje sekund?
@@ -1254,7 +1254,7 @@ $ E=4180\cdot0,100\cdot5,5=2299~J
 # Kopparn avger lika mycket: lös ut \(m\)
 Kopparns temperatur sjunker med 300 − 25,5 = 274,5 K.
 $ m=\frac{E}{c\Delta T}=\frac{2299}{385\cdot274,5}\approx0,0218~kg
-= 0,022 kg, alltså 22 g.
+= 22 g.
 
 ## 7.169
 ? Hur mycket energi tar vattnet upp?
@@ -1408,7 +1408,7 @@ $ E=2400\cdot0,237\cdot12\approx6826~J
 # Vattnet avger lika mycket: lös ut \(m\)
 Vattnets temperatur sjunker med 55 − 32 = 23 K.
 $ m=\frac{E}{c\Delta T}=\frac{6826}{4180\cdot23}\approx0,071~kg
-= 0,071 kg, alltså 71 g.
+= 71 g.
 
 ## 7.179
 ? Det varma vattnet värmer både det kalla vattnet och kärlet.

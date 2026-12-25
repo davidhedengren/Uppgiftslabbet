@@ -6,7 +6,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const las = (fil) => { const w = {}; new Function('window', fs.readFileSync(path.join(__dirname, '..', fil + '.js'), 'utf8'))(w); return Object.values(w)[0].filter((q) => !q.historisk); };
 const BANKER = ['uppgifter', 'uppgifter2', 'uppgifterma1', 'uppgiftermatf1', 'uppgiftermato1', 'uppgiftermato2'];
-const ren = (x) => x.replace(/\\left|\\right|\\,|\\;|\\ |\\qquad|\\quad|\s|\\displaystyle|\\begin\{aligned\}|\\end\{aligned\}|&/g, '').replace(/\\[dt]frac/g, '\\frac').replace(/\\prime/g, "'").replace(/\\lt/g, '<').replace(/\\gt/g, '>').replace(/[{}.^]/g, '');
+const ren = (x) => x.replace(/\\left|\\right|\\,|\\;|\\ |\\qquad|\\quad|\s|\\displaystyle|\\begin\{aligned\}|\\end\{aligned\}|&/g, '').replace(/\\[dt]?frac/g, '\\frac').replace(/\\prime/g, "'").replace(/\\lt/g, '<').replace(/\\gt/g, '>').replace(/[{}.^]/g, '');
 
 test('en ensam formelrad upprepar inte formeln i rubriken', () => {
   for (const b of BANKER) for (const q of las(b)) for (const li of String(q.s || '').split('<li>').slice(1)) {

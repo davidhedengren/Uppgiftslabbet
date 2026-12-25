@@ -824,7 +824,7 @@ def u_paketbud():
              step('A*', 'Från S: f(A) = 13 + 14 = 27, f(B) = 9 + 14 = 23 och f(E) = 29. B tas ut, och D får '
                   'f(D) = 17 + 8 = 25. D tas ut, och M får f(M) = 28. A tas ut med f(A) = 27, och sedan M med '
                   'f(M) = 28. Vägen är S → B → D → M, 28 km.'),
-             step('Skillnaden', '35 − 28 = 7 km.')],
+             step('Den giriga vägen är längre', '35 − 28 = 7 km.')],
             'Kör A* och ta alltid ut platsen med lägst f(n). Jämför längden med vägen runt berget.', niva='C', tn=3,
             enhet='km'),
     ], 'Girig bäst först ser bara fågelvägen kvar. Den ser inte att vägen till E går runt berget.',
@@ -1139,12 +1139,12 @@ def u_fyra_metoder():
         vag_och_langd('Vilken väg hittar BFS, och hur lång är den?', vb, 31, 'km',
                       [step('Färst vägsträckor', 'När A tas ut läggs M in i kön med A som föregångare. När M senare '
                             'tas ut är vägen S → A → M, med bara två vägsträckor.'),
-                       step('Längden', 'S → A → M är 10 + 21 = 31 km.')],
+                       step('Längden på vägen som BFS hittar', 'S → A → M är 10 + 21 = 31 km.')],
                       'BFS letar efter vägen med färst vägsträckor. Finns det en väg till M med bara två?',
                       niva='E', tn=2),
         vag_och_langd('Vilken väg hittar DFS, och hur lång är den?', vd, 33, 'km',
                       [step('Djupet först', 'S → A, A:s första granne D och sedan D:s granne M.'),
-                       step('Längden', '10 + 11 + 12 = 33 km.')],
+                       step('Längden på vägen som DFS hittar', '10 + 11 + 12 = 33 km.')],
                       'Följ den första grannen i bokstavsordning från varje plats tills M nås.', niva='E', tn=2),
         vag_och_langd('Vilken väg hittar girig bäst först, och hur lång är den?', vg, 32, 'km',
                       [step('Från S', 'h(B) = 14 är lägst. A och C har h(n) = 15.'),
@@ -1194,11 +1194,11 @@ def u_bfs_lika():
     return uppgift('2.204', F_BILLIG, intro, [
         tal('Hur lång är vägen som BFS hittar på karta 1?', 8,
             [step('Färst vägsträckor', 'S → A → M har 2 vägsträckor och S → B → C → M har 3. BFS hittar S → A → M.'),
-             step('Längden', '2 · 4 = 8 km.')],
+             step('Längden på karta 1', '2 · 4 = 8 km.')],
             'BFS hittar vägen med färst vägsträckor. Hur många har vägen via A?', tn=1, enhet='km'),
         tal('Hur lång är vägen som BFS hittar på karta 2?', 15,
             [step('Samma väg', 'BFS bryr sig inte om längderna, så den hittar S → A → M även här.'),
-             step('Längden', '3 + 12 = 15 km.')],
+             step('Längden på karta 2', '3 + 12 = 15 km.')],
             'Ändrar längderna vilken väg BFS hittar?', tn=2, enhet='km'),
         tal('Hur lång är den kortaste vägen från S till M på karta 2?', 8,
             [step('Via B och C', 'S → B → C → M är 2 + 3 + 3 = 8 km.'),
@@ -1240,12 +1240,12 @@ def u_dfs_ordning():
         vag_och_langd('Vilken väg hittar DFS med bokstavsordning, och hur lång är den?', v1, 36, 'km',
                       [step('Djupet först', 'S → A, eftersom A kommer före D. A:s första granne är B, B:s är C och C:s '
                             'är M.'),
-                       step('Längden', '10 + 9 + 9 + 8 = 36 km.')],
+                       step('Längden med bokstavsordning', '10 + 9 + 9 + 8 = 36 km.')],
                       'Välj alltid grannen som kommer först i alfabetet.', niva='E', tn=2),
         vag_och_langd('Vilken väg hittar DFS med omvänd bokstavsordning, och hur lång är den?', v2, 26, 'km',
                       [step('Djupet först', 'S → D, eftersom D kommer före A i omvänd ordning. D:s grannar i omvänd '
                             'ordning är S, E och A. S är besökt, så DFS går till E och sedan till M.'),
-                       step('Längden', '9 + 9 + 8 = 26 km.')],
+                       step('Längden med omvänd bokstavsordning', '9 + 9 + 8 = 26 km.')],
                       'Välj alltid grannen som kommer sist i alfabetet, och hoppa över platser som redan är besökta.',
                       niva='E', tn=2),
         tal('Hur lång är den kortaste vägen från S till M?', 26,
@@ -1361,10 +1361,10 @@ def u_elbil():
                   '14 kWh.')],
             'Lägg ihop talen längs varje väg i tabellen.', tn=1),
         tal('Hur många kWh förbrukar bilen på den väg som förbrukar minst?', 12,
-            [step('Väg 2', '4 + 3 + 5 = 12 kWh.')],
+            [step('Väg 2 förbrukar minst', '4 + 3 + 5 = 12 kWh.')],
             'Det är summan för den väg du valde nyss.', tn=1, enhet='kWh'),
         tal('Hur många kWh mindre förbrukar väg 2 än väg 1?', 3,
-            [step('Skillnaden', '15 − 12 = 3 kWh.')],
+            [step('Väg 1 minus väg 2', '15 − 12 = 3 kWh.')],
             'Räkna ut förbrukningen för väg 1 och dra bort förbrukningen för väg 2.', tn=1, enhet='kWh'),
     ], 'Summan längs en väg är vägens kostnad.', ['procedur'], omr='viktade_vagar')
 
@@ -1456,15 +1456,15 @@ def u_dronare():
         'sträcka. Den startar med fulladdat batteri.')
     return uppgift('2.211', F_BILLIG, intro, [
         tal('Hur många procent av batteriet använder drönaren på vägen S → A → M?', 65,
-            [step('Lägg ihop', '30 + 35 = 65 %.')],
+            [step('Batteriet på vägen S → A → M', '30 + 35 = 65 %.')],
             'Lägg ihop talen på sträckorna S–A och A–M.', tn=1, enhet='%'),
         vag_kost('Vilken väg använder minst batteri, och hur många procent?', ['S', 'B', 'C', 'M'], 57, '%', 'Batteri',
-                 [step('Vägarna', 'S → A → M: 65 %. S → C → M: 45 + 22 = 67 %. S → A → C → M: 30 + 10 + 22 = 62 %. '
+                 [step('Batteriet på varje väg', 'S → A → M: 65 %. S → C → M: 45 + 22 = 67 %. S → A → C → M: 30 + 10 + 22 = 62 %. '
                        'S → B → C → M: 20 + 15 + 22 = 57 %.'),
-                  step('Minst', 'S → B → C → M använder 57 %.')],
+                  step('Vägen som använder minst batteri', 'S → B → C → M använder 57 %.')],
                  'Alla vägar till M går in via A eller C. Vilken väg till C är billigast?'),
         tal('Hur många procent av batteriet har drönaren kvar när den kommer fram den väg som använder minst?', 43,
-            [step('Kvar', 'Drönaren började på 100 %. 100 − 57 = 43 %.')],
+            [step('Det som är kvar av batteriet', 'Drönaren började på 100 %. 100 − 57 = 43 %.')],
             'Fulladdat är 100 %. Dra bort det som vägen använder.', tn=2, enhet='%'),
     ], 'Lägg ihop procenten längs varje väg och välj den minsta summan.', ['procedur'], omr='viktade_vagar')
 
@@ -1483,13 +1483,13 @@ def u_falla():
                  'Energi',
                  [step('Jämför vägarna', 'S → B → M: 2 + 5 = 7. S → B → C → M: 2 + 2 + 4 = 8. S → A → C → M: 3 + 4 + '
                        '4 = 11. S → A → M: 3 + 9 = 12.'),
-                  step('Billigast', 'S → B → M kostar 7 poäng.')],
+                  step('Den billigaste vägen före fällan', 'S → B → M kostar 7 poäng.')],
                  'Räkna energin för de vägar som går via B och jämför med vägarna via A.'),
         vag_kost('En fälla gör gången mellan B och M 6 poäng dyrare. Vilken väg kostar nu minst, och hur många poäng '
                  'kostar den?', ['S', 'B', 'C', 'M'], 8, 'poäng', 'Energi',
                  [step('Den nya kostnaden', 'B–M kostar nu 5 + 6 = 11, så S → B → M kostar 2 + 11 = 13.'),
                   step('Andra vägar', 'S → B → C → M kostar fortfarande 8, och S → A → C → M kostar 11.'),
-                  step('Billigast nu', 'S → B → C → M med 8 poäng.')],
+                  step('Den billigaste vägen med fällan', 'S → B → C → M med 8 poäng.')],
                  'Bara vägar som använder gången B–M blir dyrare. Vilken väg var näst billigast förut?', niva='C', tn=3),
     ], 'När en gång blir dyrare kan en annan väg bli billigast.', ['procedur'], omr='viktade_vagar')
 
@@ -1535,7 +1535,7 @@ def u_lastbil():
                   'Börja med den plats som är billigast att nå. Kan den vägen göra en annan plats billigare?'),
         tal('Hur många liter går det åt på den billigaste vägen till M?', 14,
             [step('Två sätt att komma in i M', 'Via C: 10 + 4 = 14 liter. Via A: 5 + 12 = 17 liter.'),
-             step('Billigast', '14 liter, längs S → B → A → C → M.')],
+             step('Den billigaste vägen till M', '14 liter, längs S → B → A → C → M.')],
             'Använd kostnaderna till A och C och lägg till den sista sträckan in i M.', tn=2, enhet='liter'),
     ], 'Den billigaste vägen till en plats kan gå via en annan plats, fast det finns en direkt väg.', ['procedur'],
         omr='viktade_vagar')
@@ -1553,7 +1553,7 @@ def u_orientering():
                                                      'minuter det tar att springa varje stig.')
     return uppgift('2.215', F_BILLIG, intro, [
         tal('Hur lång tid tar vägen S → A → M?', 23,
-            [step('Lägg ihop', '9 + 14 = 23 min.')], 'Två stigar. Lägg ihop deras tider.', tn=1, enhet='min'),
+            [step('Tiden för S → A → M', '9 + 14 = 23 min.')], 'Två stigar. Lägg ihop deras tider.', tn=1, enhet='min'),
         vag_kost('Vilken väg från S till M är snabbast, och hur lång tid tar den?', ['S', 'B', 'C', 'D', 'M'], 16,
                  'min', 'Tid',
                  [step('Längs södra delen', 'S → B → C → D → M tar 4 + 5 + 3 + 4 = 16 min.'),
@@ -1577,7 +1577,7 @@ def u_sjukhusrobot():
         'genom varje korridor.')
     return uppgift('2.216', F_BILLIG, intro, [
         tal('Hur lång tid tar vägen S → A → C → M?', 19,
-            [step('Lägg ihop', '5 + 6 + 8 = 19 min.')], 'Lägg ihop tiderna för korridorerna S–A, A–C och C–M.',
+            [step('Tiden för S → A → C → M', '5 + 6 + 8 = 19 min.')], 'Lägg ihop tiderna för korridorerna S–A, A–C och C–M.',
             tn=1, enhet='min'),
         val('Vilken av vägarna S → A → C → M och S → B → C → M går fortast?', [
             alt('S → B → C → M', True, 'Den tar 7 + 3 + 8 = 18 min, en minut mindre än vägen via A.'),
@@ -1604,13 +1604,13 @@ def u_paketpris():
               ) + tabell(['Mellan', 'Pris (kr)'], [[f'{u} och {v}', c] for u, v, c in k])
     return uppgift('2.217', F_BILLIG, intro, [
         tal('Vad kostar det att skicka paketet S → A → M?', 70,
-            [step('Lägg ihop', '40 + 30 = 70 kr.')], 'Leta upp priserna för S och A och för A och M i tabellen.',
+            [step('Priset för S → A → M', '40 + 30 = 70 kr.')], 'Leta upp priserna för S och A och för A och M i tabellen.',
             tn=1, enhet='kr'),
         vag_kost('Vilken väg är billigast, och vad kostar den?', ['S', 'B', 'A', 'M'], 65, 'kr', 'Pris',
                  [step('Rita gärna en graf', 'Lagren är noder och raderna i tabellen är kanter med priser.'),
                   step('Jämför vägarna', 'S → A → M: 70 kr. S → B → M: 25 + 60 = 85 kr. S → B → A → M: 25 + 10 + 30 '
                        '= 65 kr. S → A → B → M: 40 + 10 + 60 = 110 kr.'),
-                  step('Billigast', 'S → B → A → M kostar 65 kr.')],
+                  step('Den billigaste vägen går via B och A', 'S → B → A → M kostar 65 kr.')],
                  'Rita lagren som punkter och raderna i tabellen som linjer. Kan det löna sig att gå via två lager?'),
     ], 'En tabell med priser mellan platser kan ritas som en graf.', ['procedur'], omr='viktade_vagar')
 

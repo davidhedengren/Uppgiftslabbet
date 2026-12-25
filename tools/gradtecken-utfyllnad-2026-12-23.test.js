@@ -20,7 +20,7 @@ test('intervall i grader har gradtecken även på nollan', () => {
 });
 
 test('svarsraden skriver inte samma bråk två gånger', () => {
-  const norm = (x) => x.replace(/\\[dt]frac/g, '\\frac').replace(/[{}\s]/g, '');
+  const norm = (x) => x.replace(/\\[dt]?frac/g, '\\frac').replace(/[{}\s]/g, '');
   for (const { b, q } of kort) for (const s of texter(q)) {
     for (const m of s.matchAll(/\\\(([^()]*frac[^()]*)\\\) \(\\\(([^()]*frac[^()]*)\\\)\)/g)) {
       assert.notEqual(norm(m[1]), norm(m[2]), `${b} ${q.id}`);

@@ -14,7 +14,7 @@ test('En rad som börjar med & har inget mer & i aligned', () => {
 });
 
 test('De sju flervalskorten har fyra alternativ med olika värde', () => {
-  const NYA = {ma1: {'0.402': '1,081', '1.1097': '\\(\\frac{x^2}{18}\\)', '1.1328': '\\(8+2x\\)', '1.1365': '\\(\\dfrac{2}{x}\\)'}, matf1: {'1.795': '\\(2^3\\)'},
+  const NYA = {ma1: {'0.402': '1,081', '1.1097': '\\(\\dfrac{x^2}{18}\\)', '1.1328': '\\(8+2x\\)', '1.1365': '\\(\\dfrac{2}{x}\\)'}, matf1: {'1.795': '\\(2^3\\)'},
     mato1: {'2.1528': '\\(y=-\\ln x\\)'}, mato2: {'2.754': '\\(f(x)=-\\sin x-\\cos x\\)'}};
   for (const k in NYA) { const B = new Map(bank(FILER[k]).map(q => [q.id, q]));
     for (const [id, txt] of Object.entries(NYA[k])) { const a = B.get(id).alternativ.find(a => a.txt === txt); assert.ok(a && !a.ratt && a.kommentar, `${k} ${id}`); } }

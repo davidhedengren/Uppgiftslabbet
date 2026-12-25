@@ -63,7 +63,7 @@
 ? Vilken volym har 15 kg bly? Vilken radie har ett klot med den volymen?
 ?a Hur många gram är 15 kg? Hur många kubikcentimeter bly blir det?
 ?b Vilken volym har klotet? Vad måste radien upphöjd till 3 då vara?
-?c Hur många gånger större blir volymen? Blir radien också så många gånger större?
+?c Hur många gånger så stor blir volymen? Växer radien med samma faktor?
 
 ## 2.53
 ? Vad väger 60 cm³ koppar och 40 cm³ zink tillsammans? Hur stor är volymen?
@@ -77,7 +77,7 @@
 ?a Vad ska 30 multipliceras med för att det ska bli 267?
 
 ## 2.56
-? Hur många gånger större volym har aluminiumklotet? Vad säger det om radien?
+? Hur många gånger så stor volym har aluminiumklotet som järnklotet? Vad säger det om radien?
 ?a Hur många gånger tätare är järn än aluminium? Vilken rot ska du dra ur det för att få radien?
 ?b Hur många gånger så stor är aluminiumklotets radie? Hur mycket mer än 1 är det?
 
@@ -284,7 +284,7 @@
 ? Hur stor volym har 3,4 kg koppar? Vad väger lika stor volym bly?
 
 ## 2.178
-? Vilken densitet har kulan? Hur många gånger större massa har det andra föremålet?
+? Vilken densitet har kulan? Hur många gånger så stor massa har det andra föremålet?
 
 ## 2.179
 ? Hur stora är de två radierna? Hur stor volym metall finns mellan dem?
@@ -632,7 +632,7 @@
 ? Hur stor är sängens tyngdkraft? Hur stor yta ska den delas på i varje fall?
 
 ## 6.42
-? Hur många gånger större är lyftkolvens area? Hur mycket vätska flyttas vid varje tryck med pumpen?
+? Hur många gånger så stor är lyftkolvens area? Hur mycket vätska flyttas vid varje tryck med pumpen?
 ?a Hur många gånger går pumpkolvens area i lyftkolvens?
 
 ## 6.230
@@ -656,7 +656,7 @@
 ?c Hur stor är tyngdkraften på elefanten? Vilken yta ska den delas på?
 
 ## 6.234
-? Hur många gånger större är diametern i press B? Hur många gånger större blir då arean?
+? Hur många gånger så stor är diametern i press B som i press A? Hur många gånger så stor blir då arean?
 
 ## 6.235
 ? Hur stor är personens tyngdkraft? Hur många kvadratmeter är 220 cm²?
@@ -671,7 +671,7 @@
 ? Hur stor kraft ger lufttrycket på sugkoppens area? Vilken massa har lika stor tyngdkraft?
 
 ## 6.298
-? Hur många gånger större är lyftkolvens area?
+? Hur många gånger så stor är lyftkolvens area?
 
 ## 6.95
 ? Hur stor är varje tyngdkraft? Hur många kvadratmeter är 1,0 cm² och 800 cm²?
@@ -751,10 +751,10 @@
 ? Hur stor kraft bär varje däck? Vilken area ger trycket 400 kPa med den kraften?
 
 ## 6.750
-? Hur många gånger större är den stora kolvens area?
+? Hur många gånger så stor är den stora kolvens area?
 
 ## 6.751
-? Hur många gånger större är den stora kolven? Vilken massa har så stor tyngdkraft?
+? Hur många gånger så stor area har den stora kolven? Vilken massa har så stor tyngdkraft?
 
 ## 6.753
 ? Hur stor volym trycks undan under den lilla kolven? Hur högt når den under den stora?
@@ -911,7 +911,7 @@
 ?b Hur mycket större är trycket på Venus än lufttrycket på jorden? Hur djupt vatten ger den skillnaden?
 
 ## 6.442
-? Hur många meter är 760 mm? Hur många gånger högre måste en vinpelare vara?
+? Hur många meter är 760 mm? Hur många gånger så hög måste en vinpelare vara?
 ?a Hur många meter är 760 mm? Vilken densitet har kvicksilver?
 
 ## 6.443
@@ -1111,7 +1111,7 @@
 ? Vad väger sandpåsen, och vad väger vattnet den tränger undan? Hur stor kraft är kvar åt snöret?
 
 ## 6.114
-?a Vilken densitet har etanol enligt tabellen? Vad händer med ett föremål som är tätare?
+?a Vad händer om plastbiten är tätare än etanolen? Vad väger 1 cm³ etanol?
 ?b Vad väger 1 cm³ av trät? Hur mycket etanol väger lika mycket?
 
 ## 6.115
@@ -1259,7 +1259,7 @@
 ? Vad väger 2,0 dm³ vatten? Hur mycket av 30 N bär det?
 
 ## 6.728
-? Hur stor är lyftkraften? Hur många gånger större är nyckelns tyngdkraft?
+? Hur stor är lyftkraften? Hur många gånger så stor är nyckelns tyngdkraft?
 
 ## 6.729
 ? Hur stor del av 1000 är 640?
@@ -1292,7 +1292,7 @@
 ? Vad visar kraftmätaren under vattnet? Hur mycket hjälper vattnet till?
 
 ## 6.782
-? Hur stor är lyftkraften på varje föremål? Hur många gånger större är tyngdkraften?
+? Hur stor är lyftkraften på varje föremål? Hur många gånger så stor är tyngdkraften?
 
 ## 3.1
 ? Hur många sekunder tar ett varv? Hur många meter blir det varje sekund?
@@ -1616,7 +1616,7 @@
 ?b Hur mycket minskar farten totalt? Vad blir det på en hel sekund?
 
 ## 3.202
-? Hur stor är hastighetsändringen i varje fall? Hur många gånger större än 9,82 m/s² är accelerationen?
+? Hur stor är hastighetsändringen i varje fall? Hur många gånger så stor som 9,82 m/s² är accelerationen?
 ?a Vad är 282 m/s delat på 5,00 s?
 ?b Hur stor är ändringen från 282 m/s till stillastående? Vilket tecken får den?
 ?c Vilken var accelerationen under starten? Hur många gånger går 9,82 i den?
@@ -1709,7 +1709,7 @@
 ? Hur mycket ändras hastigheten, med tecken? Hur många sekunder tar det?
 
 ## 3.363
-? Hur många gånger större är 120 än 90? Vad händer med bromssträckan när farten blir så mycket större?
+? Hur många gånger så stort är 120 som 90? Vad händer med bromssträckan när farten blir så mycket större?
 
 ## 3.368
 ? Hur mycket ändras farten i varje fall? Vad är medelfarten under tiden?
@@ -1819,7 +1819,7 @@
 ? Hur långt kör cyklisten innan bromsen tar? Vad händer med de två delarna när farten fördubblas?
 
 ## 3.64
-? Vad är medelfarten under inbromsningen? Hur lång tid tar det då att åka 4,0 m?
+? Vilken är slutfarten? Vilket samband innehåller farter, acceleration och sträcka?
 ?a Vilken är slutfarten? Vilket samband innehåller farter, acceleration och sträcka?
 ?b Vad är medelfarten under inbromsningen? Hur många gånger går den i 4,0?
 
@@ -1956,7 +1956,7 @@
 ? Hur mycket ändras hastigheten på 3,0 s? Vad är medelfarten under tiden?
 ?a Vad är sluthastigheten minus starthastigheten? Vilket tecken får den?
 ?b Vilken fart ligger mitt emellan 55 och 6,0 m/s?
-?c Vad blev accelerationen, utan tecken? Hur många gånger större än 9,82 är den?
+?c Vad blev accelerationen, utan tecken? Hur många gånger så stor som 9,82 m/s² är den?
 ?d Hur mycket minskar farten varje sekund?
 
 ## 3.121
@@ -2009,7 +2009,7 @@
 ?c Hur mycket kortare tid tar det nu? Vad är medelfarten under den tiden?
 
 ## 3.161
-? Hur långt faller stenen på 2,0 s? Hur många gånger längre tid ger dubbla sträckan?
+? Hur långt faller stenen på 2,0 s? Hur många gånger så lång tid ger dubbla sträckan?
 
 ## 3.162
 ? Hur långt faller linjalen på 0,10 s? Hur långt faller den på 0,20 s?
@@ -2563,7 +2563,7 @@
 ? Vilken linje ger hastigheten just vid 2 s? Vilka två lägen behövs för medelhastigheten?
 
 ## 3.743
-? Hur långt cyklar personen åt varje håll? Var slutar resan jämfört med starten?
+? Hur långt kommer cyklisten åt varje håll? Var slutar resan jämfört med starten?
 
 ## 3.744
 ? Var är varje bil vid \(t=0\), och hur mycket ändras läget varje sekund?
@@ -3295,13 +3295,13 @@
 
 ## 4.687
 ? Hur många m/s är 100 km/h? Hur många newton får varje kilogram?
-?b Hur stor är retardationen? Hur många m/s ska bromsas bort?
+?b Hur många m/s ska bromsas bort? Hur mycket minskar farten varje sekund?
 
 ## 4.688
 ? Hur mycket minskar farten varje sekund? Hur många kilogram ska bromsas?
 
 ## 4.689
-? Vilken massa har en proton? Vilken fart får den, och hur hänger den ihop med sträckan?
+? Hur stor acceleration ger kraften? Vilken fart får protonen, och hur hänger den ihop med sträckan?
 
 ## 4.690
 ? Hur mycket minskar farten varje sekund? Hur stor kraft kräver det per kilogram?
@@ -3626,7 +3626,7 @@
 ? Vilka krafter verkar på hästen? Vad gör marken när hästen trycker ifrån?
 
 ## 4.1044
-? Hur stor kraft drar jorden i äpplet med? Hur stor är kraften tillbaka på jorden?
+? Med hur stor kraft drar jorden i äpplet? Hur stor är kraften tillbaka på jorden?
 
 ## 4.1353
 ? Beror krafternas storlek på vilket föremål som går sönder?
@@ -3873,7 +3873,7 @@
 ? Vilket värde har \(g\) på varje planet?
 
 ## 4.1062
-? Hur många gånger större är 24,8 än jordens tyngdacceleration?
+? Hur stort är 24,8 jämfört med jordens tyngdacceleration?
 
 ## 4.1066
 ? Hur mycket mindre drar Mars i varje kilogram än jorden gör?
@@ -5187,7 +5187,7 @@
 ?b Hjälper eller motverkar tyngdkraften inbromsningen i nedförsbacke?
 
 ## 4.621
-? Hur mycket energi har åkaren överst? Var tar den energin vägen?
+? Hur stor är accelerationen i backen, och hur stor är den på marken? Var är farten densamma?
 
 ## 4.622
 ? Vilken fart har Olle vid backens fot? Vad bromsar på den horisontella marken?
@@ -5224,7 +5224,7 @@
 ?b Vilka två krafter trycker klossen mot planet?
 
 ## 4.634
-? Hur mycket lägesenergi får varje kilogram på 2,5 m? Hur mycket rörelseenergi är kvar?
+? Hur stor är accelerationen längs en friktionsfri backe? Hur lång är backen, uttryckt i höjden?
 
 ## 4.635
 ?a Hur stor är accelerationen när farten blir 19,0 m/s på 40,0 m? Vilken lutning ger den?
@@ -5320,7 +5320,7 @@
 
 ## 4.20
 ?a Hur många kilogram är 250 g? Hur hårt drar jorden i den massan?
-?c Hur stor kraft gav 4,0 cm? Hur många gånger större är 6,0 N?
+?c Hur stor kraft gav 4,0 cm? Hur många gånger så stor är 6,0 N?
 
 ## 4.63
 ?c Vilken kraft trycker ihop fjädern? Hur många newton krävs för varje meter?
@@ -5336,7 +5336,7 @@
 ## 4.73
 ? Hur mycket längre blir fjädern med vikten? Vilken kraft gav den förlängningen?
 ?a Hur lång är fjädern med vikten och utan den?
-?d Hur många gånger större är 1,2 kg än 500 g? Hur mycket längre blir då fjädern?
+?d Hur många gånger så stor är massan 1,2 kg som 500 g? Hur mycket längre blir då fjädern?
 
 ## 4.181
 ?d Hur stor kraft drar i varje fjäder? Hur mycket förlängs var och en?
@@ -5371,7 +5371,7 @@
 ## 4.271
 ? Hur stor del av personens tyngd får varje fjäder? Hur mycket trycks den ihop?
 ?b Hur stor extra kraft får en fjäder? Hur många meter är 4,0 cm?
-?c Hur många gånger större är 100 kg än 75 kg?
+?c Hur många gånger så stor är massan 100 kg som 75 kg?
 
 ## 4.340
 ? Hur stor är kraften i varje fjäder? Hur mycket förlängs var och en av den?
@@ -5463,13 +5463,13 @@
 
 ## 4.62
 ? Hur långt från stödet verkar korkens kraft, och hur långt från det verkar handens?
-?a Vilken motståndskraft är minst? Hur många gånger längre är handens momentarm?
+?a Vilken motståndskraft är minst? Hur många gånger så lång är handens momentarm?
 
 ## 4.76
 ? Var ligger axeln? Vilket moment ger den kända vikten i varje fall?
 ?a Hur stort är momentet på den sida där massan är känd i fall a?
 ?b Vilket avstånd har den okända massan i fall b? Vad ska den balansera?
-?c Hur många gånger längre från axeln sitter den ena vikten i fall c?
+?c Hur många gånger så långt från axeln sitter den ena vikten som den andra?
 
 ## 4.127
 ?a Är kraften vinkelrät mot nyckeln? Vad är då momentarmen?
@@ -5502,7 +5502,7 @@
 ?b Hur stort moment ger 120 N på 18 cm? Hur stor del av 18 cm är 12 cm?
 
 ## 4.251
-?a Hur långt från leden hänger lasten? Hur många gånger tyngre är motvikten?
+?a Hur långt från leden hänger lasten? Hur många gånger så tung som lasten är motvikten?
 
 ## 4.252
 ? Vad motverkar lastens moment i besmanet? Hur ändras det när motvikten flyttas?
@@ -5618,7 +5618,7 @@
 ? Vad vrider kring det högra stödet? Hur långt bort verkar plankans tyngd?
 
 ## 4.1250
-? Hur många gånger längre från mitten ligger den kända vikten?
+? Hur många gånger så långt från mitten ligger den kända vikten som den okända?
 
 ## 4.1251
 ? Hur stort moment ger varje kraft? Åt vilket håll vrider de?
@@ -6038,7 +6038,7 @@
 ? Blir arbetet olika stort i de två fallen? Vad skiljer i kraft och sträcka?
 ?a Hur stor är lådans tyngdkraft? Hur högt ska den?
 ?b Vilken sida i triangeln är 5,00 m? Vilken är 1,00 m?
-?c Hur många gånger längre är rampen än lyfthöjden? Vad gör det med kraften?
+?c Hur många gånger så lång är rampen som lyfthöjden? Vad gör det med kraften?
 ?d Hur mycket lägesenergi får lådan? Försvinner någon energi på vägen?
 
 ## 5.533
@@ -6469,7 +6469,7 @@
 ? Hur ändras lägesenergin och rörelseenergin från A till C? Vad tar motståndet?
 
 ## 5.226
-?b Hur stort arbete gör kraften på kvasten? Vilket tecken har friktionens arbete?
+?b Hur stort arbete uträttar kraften på kvasten? Vilket tecken har friktionens arbete?
 
 ## 5.338
 ? Vad är 10 i kvadrat? Hur mycket är hälften av massan gånger det?
@@ -6493,7 +6493,7 @@
 ? Vad är 4,0 i kvadrat? Vilken massa ger då 24 J?
 
 ## 5.356
-? Hur stort arbete gör dragkraften? Hur stort är friktionens, och vilket tecken har det?
+? Hur stort arbete uträttar dragkraften? Hur stort är friktionens, och vilket tecken har det?
 
 ## 5.473
 ?c Hur mycket av 563 J är rörelseenergi?
@@ -6585,7 +6585,7 @@
 
 ## 5.508
 ?a Hur förhåller sig \(v_B^2\) till \(v_A^2\) från början? Vad gäller efter fartökningen?
-?b Hur många gånger större är \(v_B^2\) än \(v_A^2\)?
+?b Hur många gånger så stort är \(v_B^2\) som \(v_A^2\)?
 
 ## 5.509
 ?a Hur många m/s är 95 km/h? Hur mycket rörelseenergi är kvar när bilen står still?
@@ -6616,7 +6616,7 @@
 
 ## 5.517
 ?a Hur stor är friktionen? Hur stort är arbetet av båda krafterna tillsammans?
-?b Hur stort arbete gör dragkraften? Hur mycket av det blev rörelseenergi?
+?b Hur stort arbete uträttar dragkraften? Hur mycket av det blev rörelseenergi?
 
 ## 5.518
 ?a Hur högt kommer klossen med 5,0 m/s? Hur lång sträcka är det längs planet?
@@ -6637,13 +6637,13 @@
 ?b Hur mycket lägesenergi förlorar föremålet? Hur mycket av den tar luften?
 
 ## 5.538
-? Hur stort arbete gör repet längs golvet? Hur mycket ökar rörelseenergin?
+? Hur stort arbete uträttar repet längs golvet? Hur mycket ökar rörelseenergin?
 
 ## 5.539
 ? Hur ändras cyklistens lägesenergi och rörelseenergi? Hur mycket tar motståndet?
 
 ## 5.540
-? Hur stort arbete gör motorn på en minut? Vilka tre poster delas det på?
+? Hur stort arbete uträttar motorn på en minut? Vilka tre poster delas det på?
 
 ## 5.541
 ? Hur stor är friktionens arbete på 3,0 m? Hjälper eller bromsar tyngdkraften i varje fall?
@@ -6663,7 +6663,7 @@
 ? Hur mycket energi har fallet gett? På vilken sträcka ska kraften ta bort den?
 ?a Hur långt faller personen totalt? Hur stor del av den sträckan bromsar seglet?
 ?b Hur lång är bromssträckan med raka ben? Vad ska golvet göra mer än att bära personen?
-?c Hur många gånger längre blir bromssträckan med böjda knän än med raka ben?
+?c Hur många gånger så lång blir bromssträckan med böjda knän som med raka ben?
 ?d Hur mycket lägesenergi förlorar huvudet? På hur många meter bromsar hjälmen?
 
 ## 5.542
@@ -6682,7 +6682,7 @@
 ?b Hur många meter sjunker Petra på 180 m väg? Hur mycket energi tar motståndet?
 
 ## 5.545
-? Hur stort arbete gör dragkraften, tyngdkraften och friktionen på 4,0 m?
+? Hur stort arbete uträttar dragkraften, tyngdkraften och friktionen på 4,0 m?
 
 ## 5.546
 ? Vad ska motorns arbete räcka till? Hur många joule uträttas varje sekund?
@@ -6690,7 +6690,7 @@
 ?b Hur många joule är 2,1 MJ?
 
 ## 5.548
-?b Hur stort arbete gör motorn på 10 s? Hur mycket är kvar till sträckan när farten har ökat?
+?b Hur stort arbete uträttar motorn på 10 s? Hur mycket är kvar till sträckan när farten har ökat?
 
 ## 5.549
 ? Hur mycket energi ger motorn på 10 s? Hur mycket blir lägesenergi och rörelseenergi?
@@ -6739,7 +6739,7 @@
 ? Hur stor är rörelseenergin vid 20 m/s? Hur stor var den vid 10 m/s?
 
 ## 5.710
-? Hur stort arbete gör kraften på 1,5 m? Vart tar energin vägen?
+? Hur stort arbete uträttar kraften på 1,5 m? Vart tar energin vägen?
 
 ## 5.711
 ? Hur mycket lägesenergi har varje kilogram överst? Vad blir den till?
@@ -6933,18 +6933,18 @@
 ? Vilka energier tillförs, och vilka försvinner? Vad är lika oavsett vägens form?
 
 ## 5.220
-? Hur stort arbete gör motorn på en minut? Hur mycket är kvar till höjden?
+? Hur stort arbete uträttar motorn på en minut? Hur mycket är kvar till höjden?
 
 ## 5.225
 ?b Hur många meter sjunker Petra? Vilket tecken har motståndets arbete?
 
 ## 5.238
-? Hur stort arbete gör dragkraften? Hur mycket går till höjden och friktionen?
+? Hur stort arbete uträttar dragkraften? Hur mycket går till höjden och friktionen?
 
 ## 5.239
 ? Hur många meter stiger bilen? Vilka tre poster ska motorn täcka?
 ?a Vad är sinus för en vinkel med tangens 0,225? Hur mycket högre upp kommer bilen?
-?b Hur stort arbete gör motorn varje sekund under de 50 s?
+?b Hur stort arbete uträttar motorn varje sekund under de 50 s?
 
 ## 5.240
 ? Hur stort är arbetet av båda krafterna? Hur många gånger större är rörelseenergin till slut?
@@ -7053,7 +7053,7 @@
 ? Hur många kilogram är 250 g?
 
 ## 5.16
-?b Vilken massa har en proton? Vad händer med tiopotenserna när du multiplicerar?
+?b Vad händer med tiopotenserna när du multiplicerar?
 
 ## 5.279
 ? Hur många gånger går 0,30 i 3,6?
@@ -7211,7 +7211,7 @@
 ?b Hur stor impuls ger 900 N varje sekund?
 
 ## 5.399
-? Vilken fart har vikten efter 12 m? Hur många gånger längre är fallet än bromssträckan?
+? Vilken fart har vikten efter 12 m? Hur många gånger så långt är fallet som bromssträckan?
 ?b Vilken medelfart har vikten på de sista 0,30 m?
 
 ## 5.400
@@ -7422,7 +7422,7 @@
 ? Hur stor rörelsemängd hade hela kärnan? Hur mycket av den har dotterkärnan?
 
 ## 5.429
-? Hur många m/s är 5,0 % av ljusets fart? Hur många gånger tyngre är dotterkärnan?
+? Hur många m/s är 5,0 % av ljusets fart? Hur många gånger så tung som alfapartikeln är dotterkärnan?
 
 ## 5.430
 ? Hur skriver du rörelsemängden före och efter med massan \(m\)?
@@ -7643,7 +7643,7 @@
 ?b Vad måste \(I^2\) vara för att 800 Ω ska ge 20 W?
 
 ## 8.210
-? Hur många volt försvinner inne i batteriet? Vilken ström ger det över 0,3 Ω?
+? Hur många volt försvinner inne i batteriet? Vilken ström ger det över 0,30 Ω?
 
 ## 8.211
 ? Hur stort blir spänningsfallet \(Ir\) när strömmen är noll?
@@ -8093,9 +8093,9 @@
 ? Vad är det absoluta trycket från början? Vad är temperaturerna i kelvin?
 
 ## 6.21
-? Vad är 20,0 °C och 60,0 °C i kelvin? Hur många gånger större blir trycket?
-?a Hur många gånger högre blir den absoluta temperaturen?
-?b Hur många gånger större blir trycket? Hur många procents ökning är det?
+? Vad är 20,0 °C och 60,0 °C i kelvin? Hur många gånger så stort blir trycket?
+?a Hur många gånger så hög blir den absoluta temperaturen?
+?b Hur många gånger så stort blir trycket? Hur många procents ökning är det?
 
 ## 6.38
 ?a Vad är 0 °C i kelvin? Hur mycket varmare är 37,0 °C?
@@ -8106,7 +8106,7 @@
 ? Hur många gånger lägre blir trycket? Vad händer då med volymen?
 
 ## 6.50
-? Vad är temperaturerna i kelvin? Hur många gånger större blir volymen?
+? Vad är temperaturerna i kelvin? Hur många gånger så stor blir volymen?
 
 ## 6.54
 ? Vad gör ett lägre tryck med volymen? Vad gör kylan?
@@ -8126,15 +8126,15 @@
 ? Vilket tryck har luften i däcket egentligen? Vad drar mätaren bort?
 
 ## 6.87
-?a Hur många gånger högre är trycket i flaskan än 1,00 bar?
+?a Hur många gånger så högt som 1,00 bar är trycket i flaskan?
 ?b Hur mycket luft är kvar i flaskan vid 2,90 bar, räknat vid 1,00 bar?
-?c Hur många gånger större blir luftens volym när trycket sjunker från 2,90 bar till 1,00 bar?
+?c Hur många gånger så stor blir luftens volym när trycket sjunker från 2,90 bar till 1,00 bar?
 ?d Hur mycket luft går att använda? Hur mycket går åt varje minut, räknat vid samma tryck?
 
 ## 6.88
 ? Vilka storheter ändras i varje fall, och vilken är konstant?
 ?a Vad händer med volymen när trycket fördubblas?
-?c Hur många gånger större blir tryck gånger volym?
+?c Hur många gånger så stor blir produkten av tryck och volym?
 
 ## 6.89
 ?a Vilket tal skiljer kelvin från grader Celsius?
@@ -8151,7 +8151,7 @@
 ? Hur stor kraft ger vikten? Hur många m² är 15,0 cm²?
 ?a Vad är viktens tyngdkraft? Hur stor area fördelas den på?
 ?b Vilket tryck fanns redan innan vikten lades på?
-?c Hur många gånger större har trycket blivit? Vad gör det med 500 mL?
+?c Hur många gånger så stort har trycket blivit? Vad gör det med 500 mL?
 
 ## 6.126
 ?b Hur många pascal är 200 bar? Hur många m² är 3,00 cm²?
@@ -8200,7 +8200,7 @@
 ? Vad blir den nya volymen? Hur mycket skiljer den från 75,0 cm³?
 
 ## 6.219
-? Hur många gånger högre blir temperaturen, mätt i kelvin?
+? Hur många gånger så hög blir temperaturen, mätt i kelvin?
 
 ## 6.220
 ? Hur stor volym skulle all gas ta vid 1,00 atm? Hur mycket fanns där från början?
@@ -8211,13 +8211,13 @@
 ? Vad är 20,0 °C och 70,0 °C i kelvin? Kan gasen utvidga sig i lampan?
 
 ## 6.161
-? Hur många gånger högre blir trycket? Vad är starttemperaturen i kelvin?
+? Hur många gånger så högt blir trycket? Vad är starttemperaturen i kelvin?
 
 ## 6.162
 ? Vad är däckets absoluta tryck? Vad visar mätaren när lufttrycket räknas bort?
 
 ## 6.164
-? Hur många gånger större blir volymen? Vad är 20,0 °C i kelvin?
+? Hur många gånger så stor blir volymen? Vad är 20,0 °C i kelvin?
 
 ## 6.166
 ? Hur stor del av trycket är kvar? Vad är 29,0 °C i kelvin?
@@ -8241,11 +8241,11 @@
 ? Vad ger volymen för faktor, och vad ger temperaturen? Är båda större än 1?
 
 ## 6.181
-?a Hur många gånger högre än 101,3 kPa är trycket i tuben?
+?a Hur många gånger så högt som 101,3 kPa är trycket i tuben?
 ?b Hur många liter stannar kvar i tuben? Hur många liter andas patienten varje minut?
 
 ## 6.182
-? Hur stort är det absoluta trycket på 5,00 m djup? Hur många gånger högre är det än vid ytan?
+? Hur stort är det absoluta trycket på 5,00 m djup? Hur många gånger så högt är det som vid ytan?
 
 ## 6.183
 ?a Hur stort är trycket på 2,0 m djup? Hur mycket luft stannar kvar i flaskan?
@@ -8312,8 +8312,8 @@
 
 ## 6.538
 ?a Hur mycket högre är trycket på 9,0 m djup än vid ytan?
-?b Vad är trycket på 4,5 m djup? Hur många gånger större blir bubblan?
-?c Hur stor är bollens volym vid ytan? Hur många gånger högre är trycket på 15 m djup?
+?b Vad är trycket på 4,5 m djup? Hur många gånger så stor blir bubblan?
+?c Hur stor är bollens volym vid ytan? Hur många gånger så högt är trycket på 15 m djup?
 
 ## 6.565
 ? Vilka krafter verkar på kolven? Hjälper kolvens tyngd luften eller tvärtom när cylindern vänds?
@@ -8325,10 +8325,10 @@
 ? Hur många gånger högre är trycket nere i vattnet? Vad gör det med ballongen?
 
 ## 6.763
-? Hur många gånger högre blir temperaturen?
+? Hur många gånger så hög blir temperaturen?
 
 ## 6.764
-? Hur många gånger högre blir temperaturen i den stängda burken?
+? Hur många gånger så hög blir temperaturen i den stängda burken?
 
 ## 6.765
 ? Hur stor del av trycket är kvar? Blir volymen större eller mindre?
@@ -8556,7 +8556,7 @@
 ? Hur många newton verkar på varje coulomb? Hur stor del av en coulomb har du?
 
 ## 8.30
-? Hur många meter är 4 mm? Hur många volt blir det på en hel meter?
+? Hur många meter är 4,0 mm? Hur många volt blir det på en hel meter?
 
 ## 8.326
 ? Hur stor kraft skulle en hel coulomb få i samma fält?
@@ -8589,7 +8589,7 @@
 ?b Hur stor är laddningen i coulomb? Påverkar minustecknet kraftens storlek?
 
 ## 8.333
-? Hur många meter är 3 cm? Hur många volt per meter blir 600 V på den sträckan?
+? Hur många meter är 3,0 cm? Hur många volt per meter blir 600 V på den sträckan?
 
 ## 8.335
 ? Hur stor är droppens laddning i coulomb? Vad händer med tiopotenserna?
@@ -8721,7 +8721,7 @@
 ? Hur många volt är 70 mV? Hur många meter är 7,0 nm?
 
 ## 8.987
-? Vilken kraft balanserade tyngden från början? Hur många gånger större är fältet nu?
+? Vilken kraft balanserade tyngden från början? Hur stor del av den kraften är kvar när fältet har minskat?
 
 ## 7.18
 ?b Hur många kilowatt är 63,36 W? Under hur många timmar pågår det?
@@ -8912,7 +8912,7 @@
 ?a Var på linjen är strömmen 30 mA? Vilken spänning är det?
 
 ## 8.179
-? Hur många gånger större blir spänningen? Vad gör det med strömmen?
+? Hur många gånger så stor blir spänningen? Vad gör det med strömmen?
 
 ## 8.180
 ? Hur många ampere är 75 mA? Hur många volt går det på varje ampere?
@@ -8967,7 +8967,7 @@
 
 ## 8.435
 ? Vilken stav har störst resistans? Hur delas spänningen i serie, och hur delas strömmen parallellt?
-?a Hur många gånger större resistans har järnstaven? Hur delas då 12 V?
+?a Hur många gånger så stor resistans har järnstaven som kopparstaven? Hur delas då 12 V?
 
 ## 8.436
 ? Hur stor resistans har varje del? Vilken ström driver 95 mV genom dem?
@@ -8987,7 +8987,7 @@
 ? Hur stor del ökar resistansen med? På hur många grader?
 
 ## 8.442
-? Hur många gånger större är resistansen när lampan lyser? Hur stor är då temperaturökningen?
+? Hur många gånger så stor är resistansen när lampan lyser? Hur stor är då temperaturökningen?
 
 ## 8.443
 ? Vad betyder ett negativt \(\alpha\) när temperaturen stiger? Hur många grader ger 15,0 %?
@@ -9048,7 +9048,7 @@
 ? Vad drar solen i förutom månen? Hur stor acceleration får jorden och månen av solen?
 
 ## 4.365
-? Hur många gånger större måste avståndet i kvadrat vara? Varifrån mäts det?
+? Hur många gånger så stort måste avståndet i kvadrat vara? Varifrån mäts det?
 
 ## 4.74
 ?a Hur långt är det från centrum till ytan? Hur långt är det sedan till satelliten?
@@ -9080,7 +9080,7 @@
 ? Hur långt från jordens centrum är stationen, i meter?
 
 ## 4.741
-? Hur många gånger större blir avståndet till jordens centrum på toppen? Vad blir det i kvadrat?
+? Hur många gånger så stort blir avståndet till jordens centrum på toppen? Vad blir det i kvadrat?
 
 ## 4.742
 ?a Hur många meter är 1737 km? Vad blir det i kvadrat?
@@ -9518,7 +9518,7 @@
 
 ## 9.389
 ? Vad väger delarna var för sig? Hur mycket lättare är den färdiga atomen?
-?a Vad väger en väteatom, och vad väger en neutron? Hur många är det av varje?
+?a Vilka två produkter ska du lägga ihop?
 ?b Hur mycket mindre väger atomen än sina fria delar?
 
 ## 9.570
@@ -9750,7 +9750,7 @@
 ? Hur många volt ger 6,40 mA över 2,3 kΩ? Hur många ger den över 1,8 kΩ?
 
 ## 8.604
-? Hur många gånger större är \(R_2\) än \(R_1\)? Vad gör det med spänningen?
+? Hur många gånger så stor är \(R_2\) som \(R_1\)? Vad gör det med spänningen?
 
 ## 8.612
 ? Vilka resistorer ligger mellan voltmeterns två anslutningar? Vilken ström går genom dem?

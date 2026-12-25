@@ -71,8 +71,8 @@ $ t^2-4t+3=0\quad\Rightarrow\quad t=2\pm\sqrt{4-3}=2\pm1
 $ v(0)=3
 $ v(2)=4-8+3=-1
 $ v(4)=16-16+3=3
-Hastigheten går från positiv till negativ vid \(t=1\) och från negativ till positiv vid \(t=3\). Bilen byter riktning båda gångerna.
-= Bilen byter riktning vid \(t=1\) s och \(t=3\) s.
+Hastigheten går från positiv till negativ vid \(t=1\) och från negativ till positiv vid \(t=3\). Partikeln byter riktning båda gångerna.
+= Partikeln byter riktning vid \(t=1\) s och \(t=3\) s.
 ## 3.172
 # Integralen \(\int_0^6v(t)\,dt\) ger förflyttningen
 När hastigheten är negativ rör sig föremålet bakåt. De delarna räknas som negativa i integralen. Resultatet är skillnaden mellan slutläge och startläge.
@@ -92,7 +92,7 @@ $ 30-27,05=2,95
 $ \int_0^5(3t^2-12t+9)\,dt=\left[t^3-6t^2+9t\right]_0^5=125-150+45=20
 # Hastighetens nollställen: \(v(t)=0\)
 $ t^2-4t+3=0\quad\Rightarrow\quad t=2\pm\sqrt{4-3}=2\pm1
-Bilen byter riktning vid \(t=1\) och \(t=3\).
+Partikeln byter riktning vid \(t=1\) och \(t=3\).
 # Beräkna varje delsträcka med \(F(t)=t^3-6t^2+9t\)
 $ F(1)-F(0)=4-0=4
 $ F(3)-F(1)=0-4=-4

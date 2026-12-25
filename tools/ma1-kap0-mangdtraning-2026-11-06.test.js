@@ -14,7 +14,7 @@ const bratal = v => typeof v === 'string' && v.includes('/') ? v.split('/').map(
 const nara = (a, b) => Math.abs(a - b) <= 1e-9 * Math.max(1, Math.abs(b));
 
 function raknaUttryck(tex) {
-  const js = tex.replace(/\\frac\{(\d+)\}\{(\d+)\}/g, '($1/$2)').replace(/\{,\}/g, '.').replace(/\\cdot/g, '*')
+  const js = tex.replace(/\\d?frac\{(\d+)\}\{(\d+)\}/g, '($1/$2)').replace(/\{,\}/g, '.').replace(/\\cdot/g, '*')
     .replace(/\\div/g, '/').replace(/\^\{?(\d+)\}?/g, '**$1').replace(/\\[ ,]/g, '').replace(/\s+/g, '');
   assert.match(js, /^[-+*/().\d]+$/, tex);
   // -6**2 är inte giltig JS; skriv det som -(6**2) precis som matematiken läser det.

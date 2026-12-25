@@ -44,7 +44,7 @@
 ? Vilket tecken har derivatan för \(x=-1\), \(x=1\) och \(x=3\)?
 
 ## 3.219
-? Hur kan du faktorisera derivatan när \(a\) är en konstant? Vilka funktionsvärden får du i extrempunkterna?
+? För vilka \(x\) är derivatan noll när \(a\) är en konstant? Vilka funktionsvärden får du i extrempunkterna?
 
 ## 3.223
 ? Hur kan du faktorisera \(x^2-1\)? Vilket tecken har derivatan i de tre intervallen?
@@ -564,7 +564,7 @@
 ? Hur skriver du skillnaden mellan cyklisternas sträckor? När är den som störst, oavsett vem som leder?
 
 ## 3.410
-? Hur kan du faktorisera derivatan? Vilket tecken har den på var sida om nollstället i intervallet?
+? Var är derivatan noll? Vilket tecken har den på var sida om nollstället i intervallet?
 
 ## 3.452
 ? Vad är kostnaden där derivatan är noll? Vad är den i intervallets ändpunkter?
@@ -2017,7 +2017,7 @@
 ? Vad händer med en produkt när den ena faktorn blir dubbelt så stor?
 
 ## 2.1164
-? Vilka två värden har den markerade punkten? Hur många gånger större är det ena än det andra?
+? Vilka två värden har den markerade punkten? Hur många gånger så stort är det ena som det andra?
 
 ## 2.1276
 ? Vad blir \(M'(t)\) när massan är 40 g? Behöver du veta tiden?
@@ -3527,7 +3527,7 @@
 ? Vad händer med tecknen när hela \((5+h)^2\) dras bort? Vad är \(f(5)\)?
 
 ## 2.1646
-? Hur långt rullar cyklisten från \(t=2\) till \(t=2+h\)? Vad blir medelfarten när \(h\) går mot 0?
+? Hur långt åker skidåkaren från \(t=2\) till \(t=2+h\)? Vad blir medelfarten när \(h\) går mot 0?
 
 ## 2.1647
 ? Hur mycket ändras funktionsvärdet mellan de två punkterna? Hur stor är ändringen i \(x\)?
@@ -3656,7 +3656,7 @@
 ? Vad blir motorcykelns hastighet som funktion av tiden? Vad är den när \(t=2\)?
 
 ## 3.850
-? Vad blir tågets hastighet som funktion av tiden? Vad är den när \(t=3\)?
+? Vad blir motorcykelns hastighet som funktion av tiden? Vad är den när \(t=3\)?
 
 ## 3.939
 ? Hur får du skidåkarens hastighet av läget? Vad blir den när \(t=1\)?
@@ -3665,7 +3665,7 @@
 ? Hur får du pulkans hastighet av läget? Vad blir den när \(t=1\)?
 
 ## 3.941
-? Hur får du bobens hastighet av läget? Vad blir den när \(t=3\)?
+? Hur får du dragsterns hastighet av läget? Vad blir den när \(t=3\)?
 
 ## 3.952
 ? Vad är derivatan av temperaturen? Vad blir den när \(t=2\)?
@@ -3803,7 +3803,7 @@
 ? Vad är skillnaden mellan funktionsvärdena vid \(x=1{,}01\) och \(x=0{,}99\)? Blir den positiv eller negativ?
 
 ## 2.96
-? Hur långt har cyklisten kört vid \(t=1\) och vid \(t=3\)? Hur lång tid går det mellan dem?
+? Hur långt har bilen kört vid \(t=1\) och vid \(t=3\)? Hur lång tid går det mellan dem?
 
 ## 2.136
 ? Var är partikeln vid intervallets två ändpunkter? Vad är derivatan i en enda tidpunkt?
@@ -3869,7 +3869,7 @@
 ? Hur mycket vatten rinner till under de tre minuterna? Hur mycket fanns det redan?
 
 ## 2.1184
-? Vad blir förändringskvoten, uttryckt i \(b\)? Vad ska den vara lika med?
+? Vad blir ändringskvoten, uttryckt i \(b\)? Vad ska den vara lika med?
 
 ## 5.03
 ? Hur mycket har volymen ändrats, och på hur många minuter? Vilket tecken får en minskning?
@@ -3902,7 +3902,7 @@
 ? Hur långt kör bussen mellan de två tidpunkterna? Hur stor del av en timme tar det?
 
 ## 2.1461
-? Vad blir förändringskvoten i vart och ett av intervallen? Tänk på tecknen: vilken är störst?
+? Vad blir ändringskvoten i vart och ett av intervallen? Tänk på tecknen: vilken är störst?
 
 ## 2.1463
 ? Hur mycket vatten rinner ut under varje period? Hur många minuter är varje period?
@@ -3914,7 +3914,7 @@
 ? Vad blir \((a+2)^2-a^2\) när du förenklar? Vad ska det delas med?
 
 ## 2.1468
-? När blir en förändringskvot 0? Vad säger det om \(V(x)\) och \(V(x+5)\)?
+? När blir en ändringskvot 0? Vad säger det om \(V(x)\) och \(V(x+5)\)?
 
 ## 2.1469
 ? Vilka \(y\)-värden har punkterna? Vad blir sekantens lutning, uttryckt i \(a\)?
@@ -5228,10 +5228,10 @@
 ? Vilken funktion har derivatan \(3x^2-2x\)? Vad är \(F(2)\) och \(F(0)\)?
 
 ## 3.716
-? Vad är \(F'(x)\) enligt huvudsatsen? Var byter den tecken?
+? Vad är \(F'(x)\) enligt integralkalkylens huvudsats? Var byter den tecken?
 
 ## 3.717
-? Vad säger huvudsatsen om \(G'(x)\)? Vad blir det när \(x=3\)?
+? Vad säger integralkalkylens huvudsats om \(G'(x)\)? Vad blir det när \(x=3\)?
 
 ## 3.725
 ? För vilka \(x\) är \(4-x^2=x+2\)? Vilken graf ligger överst däremellan?
@@ -6046,8 +6046,8 @@
 ?c Vad blir derivatan av \(K(x)\)? Vad är den när \(x=100\)?
 
 ## 2.784
-? Hur kan du skriva \(e^{0{,}12t}\) som en potens upphöjd till \(t\)? Vad säger basen om ökningen per vecka?
-?a Hur kan du skriva \(e^{0{,}12t}\) som en potens upphöjd till \(t\)?
+? Hur kan du skriva \(e^{0{,}11t}\) som en potens upphöjd till \(t\)? Vad säger basen om ökningen per vecka?
+?a Hur kan du skriva \(e^{0{,}11t}\) som en potens upphöjd till \(t\)?
 ?b Vilken förändringsfaktor har en vecka? Hur mycket större än 1 är den?
 ?c Vad blir derivatan av \(F(t)\)? Vad är den när \(t=4\)?
 
@@ -6934,7 +6934,7 @@
 ? Hur många gånger får flödet plats i volymen? Vad händer med \(x\)?
 
 ## 1.883
-? Vad ska det totala priset delas med? Vad händer då med nämnaren?
+? Vad ska den totala vikten delas med? Vad händer då med nämnaren?
 
 ## 1.884
 ? Vilken faktor finns i både täljaren och nämnaren? Vad blir kvar?
@@ -7183,37 +7183,37 @@
 
 ## 1.1086
 ? Vilka faktorer har täljaren och nämnaren? Vilken har de gemensamt?
-?a Vilka två tal har produkten \(-6\) och summan 1? Vilka faktorer har nämnaren?
+?a Vilka nollställen har täljaren och nämnaren? Vilken faktor får de gemensamt?
 ?b Vilka två \(x\) gör \(x^2-6x+8\) till noll?
 ?c Vilken ekvation får du när du har förkortat bråket? Är lösningen tillåten i det ursprungliga uttrycket?
 
 ## 1.1087
 ? Vilka faktorer har täljaren och nämnaren? Vilken har de gemensamt?
-?a Vilka två tal har produkten \(-4\) och summan \(-3\)? Vilka faktorer har nämnaren?
+?a Vilka nollställen har täljaren och nämnaren? Vilken faktor får de gemensamt?
 ?b Vilka två \(x\) gör \(x^2-x-2\) till noll?
 ?c Vilken ekvation får du när du har förkortat bråket? Är lösningen tillåten i det ursprungliga uttrycket?
 
 ## 1.1088
 ? Vilka faktorer har täljaren och nämnaren? Vilken har de gemensamt?
-?a Vilka två tal har produkten 3 och summan \(-4\)? Vilka faktorer har nämnaren?
+?a Vilka nollställen har täljaren och nämnaren? Vilken faktor får de gemensamt?
 ?b Vilka två \(x\) gör \(x^2-x-6\) till noll?
 ?c Vilken ekvation får du när du har förkortat bråket? Är lösningen tillåten i det ursprungliga uttrycket?
 
 ## 1.1089
 ? Vilka faktorer har täljaren och nämnaren? Vilken har de gemensamt?
-?a Vilka två tal har produkten 4 och summan 5? Vilka faktorer har nämnaren?
+?a Vilka nollställen har täljaren och nämnaren? Vilken faktor får de gemensamt?
 ?b Vilka två \(x\) gör \(x^2+3x-4\) till noll?
 ?c Vilken ekvation får du när du har förkortat bråket? Är lösningen tillåten i det ursprungliga uttrycket?
 
 ## 1.1090
 ? Vilka faktorer har täljaren och nämnaren? Vilken har de gemensamt?
-?a Vilka två tal har produkten \(-30\) och summan 1? Vilka faktorer har nämnaren?
+?a Vilka nollställen har täljaren och nämnaren? Vilken faktor får de gemensamt?
 ?b Vilka två \(x\) gör \(x^2-8x+15\) till noll?
 ?c Vilken ekvation får du när du har förkortat bråket? Är lösningen tillåten i det ursprungliga uttrycket?
 
 ## 1.1091
 ? Vilka faktorer har täljaren och nämnaren? Vilken har de gemensamt?
-?a Vilka två tal har produkten \(-5\) och summan 4? Vilka faktorer har nämnaren?
+?a Vilka nollställen har täljaren och nämnaren? Vilken faktor får de gemensamt?
 ?b Vilka två \(x\) gör \(x^2+2x-3\) till noll?
 ?c Vilken ekvation får du när du har förkortat bråket? Är lösningen tillåten i det ursprungliga uttrycket?
 
@@ -7236,7 +7236,7 @@
 ? Hur faktoriserar du \(x^2-100\)? Vad kan du bryta ut ur nämnaren?
 
 ## 1.1381
-? Vilka två tal har produkten \(-12\) och summan \(-1\)?
+? Vilka nollställen har täljaren? Vilka faktorer ger de?
 
 ## 1.1382
 ? Vilken kvadrat är täljaren? Hur faktoriserar du nämnaren?
@@ -7897,7 +7897,7 @@
 ? När är någon av faktorerna noll? Vilken av lösningarna är positiv?
 
 ## 1.541
-? Vilka två tal har produkten 12 och summan 8?
+? Vilka två tal har produkten 12 och summan \(-8\)? Vilka nollställen ger de?
 
 ## 1.564
 ? Vilket \(x\) gör \(x-3\) till noll, och vilket gör \(x+4\) till noll?
@@ -8046,22 +8046,22 @@
 ? Vad blir produkten och summan av talen i varje alternativ?
 
 ## 1.1030
-?d Vilka två tal har produkten \(-12\) och summan \(-1\)?
+?d För vilka \(x\) är uttrycket lika med noll? Vilken faktor ger varje nollställe?
 
 ## 1.1032
-?d Vilka två tal har produkten \(-10\) och summan \(-3\)?
+?d För vilka \(x\) är uttrycket lika med noll? Vilken faktor ger varje nollställe?
 
 ## 1.1034
-?d Vilka två tal har produkten 15 och summan \(-8\)?
+?d För vilka \(x\) är uttrycket lika med noll? Vilken faktor ger varje nollställe?
 
 ## 1.1036
-?d Vilka två tal har produkten \(-24\) och summan \(-2\)?
+?d För vilka \(x\) är uttrycket lika med noll? Vilken faktor ger varje nollställe?
 
 ## 1.1307
 ? Vilket tal och vilken potens av \(x\) finns i båda termerna?
 
 ## 1.1309
-? Vilka två tal har produkten \(-6\) och summan \(-1\)?
+? För vilka \(x\) är uttrycket lika med noll? Vilken faktor ger varje nollställe?
 
 ## 1.1310
 ? Vilken faktor blir noll när \(x=1\)? Vilken blir noll när \(x=-4\)?
@@ -8079,7 +8079,7 @@
 ? Vad blir varje parentes när \(x=0\)?
 
 ## 1.1318
-? Vad blir kvar när du bryter ut 3? Vilka två tal har rätt produkt och summa då?
+? Vad blir kvar när du bryter ut 3? Vilka nollställen har parentesen?
 
 ## 1.1322
 ? Vilka faktorer ger nollställena? Vad ger punkten \((0,20)\) för konstanten framför dem?
@@ -8091,7 +8091,7 @@
 ? Vilken faktor hör till nollstället \(x=1\)? Vilken andragradsfaktor blir kvar?
 
 ## 1.1330
-? Vad kan du bryta ut? Vilka två tal har produkten 6 och summan 5?
+? Vad kan du bryta ut? Vilka nollställen har andragradsuttrycket som blir kvar?
 
 ## 1.1331
 ? Vilket positivt tal har kvadraten 9? Hur stor blir då den dubbla produkten?

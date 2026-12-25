@@ -9,6 +9,7 @@ $ 1000h_v=1250h_t
 $ h_t=\frac{1000h_v}{1250}=0,80h_v
 # Summan av höjderna: \(h_v+h_t=24,0\)
 $ h_v+0,80h_v=24,0
+$ 1,80h_v=24,0
 $ h_v=\frac{24,0}{1,80}\approx13,3~cm
 = 13,3 cm.
 b)
@@ -17,6 +18,7 @@ $ 1000h_v=1250h_t
 $ h_v=\frac{1250h_t}{1000}=1,25h_t
 # Summan av höjderna: \(h_v+h_t=24,0\)
 $ 1,25h_t+h_t=24,0
+$ 2,25h_t=24,0
 $ h_t=\frac{24,0}{2,25}\approx10,7~cm
 = 10,7 cm.
 
@@ -30,7 +32,7 @@ $ \Delta p=13 600\cdot9,82\cdot0,018\approx2400~Pa
 ## 6.251
 # Vätsketryck: \(\Delta p=\rho gh\)
 $ \Delta p=1000\cdot9,82\cdot1,5=14 730~Pa
-= 14 730 Pa, alltså cirka 14,7 kPa.
+= 14,7 kPa.
 
 ## 6.8
 ? Hur mycket bidrar vattnet med? Vilket tryck finns redan vid ytan?
@@ -61,23 +63,23 @@ $ \rho_x=\frac{998\cdot7,5}{9,0}\approx832~kg/m^3
 ## 6.252
 # Vätsketryck: \(\Delta p=\rho gh\)
 $ \Delta p=1000\cdot9,82\cdot2,0=19 640~Pa
-= 19 640 Pa, alltså cirka 19,6 kPa.
+= 19,6 kPa.
 
 ## 6.300
 # Vätsketryck: \(\Delta p=\rho gh\)
 $ \Delta p=800\cdot9,82\cdot1,0=7856~Pa
-= 7 856 Pa, alltså cirka 7,9 kPa.
+= 7,9 kPa.
 
 ## 6.301
 # Vätsketryck: \(\Delta p=\rho gh\)
 $ \Delta p=1000\cdot9,82\cdot0,50=4910~Pa
-= 4 910 Pa, alltså cirka 4,9 kPa.
+= 4,9 kPa.
 
 ## 6.304
 ? Sätt in vätskans densitet och djupet i sambandet för vätsketryck.
 # Vätsketryck: \(\Delta p=\rho gh\)
 $ \Delta p=1200\cdot9,82\cdot0,25=2946~Pa
-= 2 946 Pa, alltså cirka 2,9 kPa.
+= 2,9 kPa.
 
 ## 6.150
 ? Oljans och vattnets pelare över gränsytans nivå ger lika stort tryck.
@@ -257,7 +259,7 @@ $ \Delta p=p-p_0=125-101=24~kPa
 # Vätsketryck för höjdskillnaden: \(\Delta p=\rho g\Delta h\)
 $ \Delta h=2,0-0,50=1,5~m
 $ \Delta p=800\cdot9,82\cdot1,5=11 784~Pa
-= 11 784 Pa, alltså cirka 11,8 kPa.
+= 11,8 kPa.
 
 ## 6.44
 ? Dela den vertikala sidan i smala, vågräta remsor. Jämför två remsor som ligger lika långt över och under mitten.
@@ -782,13 +784,13 @@ c)
 Medeltryckskillnaden är hälften av 14 700 Pa, alltså 7350 Pa.
 $ A=2,0\cdot1,5=3,0~m^2
 $ F=7350\cdot3,0=22 050~N
-= 22 050 N, alltså cirka 22 kN.
+= 22 kN.
 
 ## 6.307
 # Vätsketryck: \(\Delta p=\rho gh\)
 Djupet är 80 cm = 0,80 m.
 $ \Delta p=1000\cdot9,82\cdot0,80=7856~Pa
-= 7 856 Pa, alltså cirka 7,9 kPa.
+= 7,9 kPa.
 
 ## 6.354
 ? Kilo betyder tusen.
@@ -851,13 +853,13 @@ b)
 # Vätsketryck: \(\Delta p=\rho gh\)
 Djupet är 3,2 km = 3200 m.
 $ \Delta p=1025\cdot9,82\cdot3200\approx3,22\cdot10^{7}~Pa
-= 3,22 · 10⁷ Pa, alltså 32,2 MPa.
+= 32,2 MPa.
 c)
 # Vattnets bidrag: \(\Delta p=1000p_0-p_0=999p_0\)
 $ \Delta p=999\cdot101 300\approx1,012\cdot10^{8}~Pa
 # Vätsketryck: \(\Delta p=\rho gh\), lös ut \(h\)
 $ h=\frac{1,012\cdot10^{8}}{1025\cdot9,82}\approx10 100~m
-= 10 100 m, alltså cirka 10 km.
+= 10,1 km.
 
 ## 6.438
 ? Räkna på luften som på en vätska med konstant densitet.
@@ -873,7 +875,7 @@ a)
 # Vätsketryck: \(\Delta p=\rho gh\)
 Djupet är 0,50 km = 500 m. På Mars är g = 3,71 m/s².
 $ \Delta p=998\cdot3,71\cdot500\approx1,85\cdot10^{6}~Pa
-= 1,85 · 10⁶ Pa, alltså 1,85 MPa.
+= 1,85 MPa.
 b)
 # Lika stor tryckökning: \(\rho g_\text{jorden}h=\rho g_\text{Mars}h_\text{Mars}\)
 Densiteten är densamma och kan förkortas bort.
@@ -904,7 +906,7 @@ Radien är 1,00 cm = 0,0100 m. Volymen är 100 ml = 0,000100 m³.
 $ h=\frac{V}{\pi r^2}=\frac{0,000100}{\pi\cdot0,0100^2}\approx0,3183~m
 # Vätsketryck: \(\Delta p=\rho gh\)
 $ \Delta p=1000\cdot9,82\cdot0,3183\approx3130~Pa
-= 3 130 Pa, alltså 3,13 kPa.
+= 3,13 kPa.
 
 ## 6.442
 ? Räkna på kvicksilvret och vinet som på vilken vätska som helst.
@@ -1044,7 +1046,7 @@ b)
 # Tryckskillnad i luft: \(\Delta p=\rho gh\), lös ut \(h\)
 Tryckminskningen är 28 kPa = 28 000 Pa.
 $ h=\frac{28 000}{0,80\cdot9,82}\approx3560~m
-= 3 560 m, alltså cirka 3,6 km.
+= 3,6 km.
 
 ## 6.456
 ? Lufttrycket är lika på båda sidor av proppen. Vad är det då som ger tryckskillnaden?
@@ -1079,7 +1081,7 @@ Träbiten flyter och tränger undan vatten med samma massa som den själv, 0,100
 $ V=\frac{0,100}{1000}=1,00\cdot10^{-4}~m^3
 # Höjdökningen: \(\Delta h=\dfrac{V}{A}\)
 $ \Delta h=\frac{1,00\cdot10^{-4}}{0,0040}=0,025~m
-= 0,025 m, alltså 2,5 cm.
+= 2,5 cm.
 
 ## 6.458
 ? Varje lager ger sin egen tryckökning.
@@ -1107,7 +1109,7 @@ c)
 # Vätsketryck i sirapen: \(\Delta p=\rho gh\), lös ut \(h\)
 Den gamla vätskan ger lika stort tryck som förut. Sirapen ska alltså ge lika mycket till, 1,02 kPa = 1020 Pa.
 $ h=\frac{1020}{1300\cdot9,82}\approx0,0799~m
-= 0,0799 m, alltså cirka 8,0 cm.
+= 7,99 cm.
 
 ## 6.459
 ? Hur stort tryck ska vätskorna ge tillsammans? Kalla kvicksilvrets tjocklek h. Hur tjockt är då vattnet?
@@ -1128,14 +1130,14 @@ $ 780\cdot5,0=1000h_v
 $ h_v=\frac{780\cdot5,0}{1000}=3,9~cm
 # Höjdskillnaden: \(\Delta h=h_o-h_v\)
 $ \Delta h=5,0-3,9=1,1~cm
-= 0,011 m, alltså 1,1 cm.
+= 1,1 cm.
 
 ## 6.461
 ? Räkna på luften som på en vätska med konstant densitet.
 # Tryckskillnad i luft: \(\Delta p=\rho gh\), lös ut \(h\)
 Trycket ökar från noll till 101,3 kPa = 101 300 Pa.
 $ h=\frac{\Delta p}{\rho g}=\frac{101 300}{0,645\cdot9,82}\approx16 000~m
-= 16 000 m, alltså 16 km.
+= 16 km.
 
 ## 6.462
 ? Hur högt står kvicksilvret i högra sidan över gränsytans nivå?
@@ -1145,7 +1147,7 @@ $ 13 600h_\text{Hg}=1000\cdot15,0
 $ h_\text{Hg}=\frac{1000\cdot15,0}{13 600}\approx1,10~cm
 # Höjdskillnaden: \(\Delta h=h_v-h_\text{Hg}\)
 $ \Delta h=15,0-1,10=13,9~cm
-= 0,139 m, alltså 13,9 cm.
+= 13,9 cm.
 
 ## 6.463
 ? Vattnets tryck balanseras av nivåskillnaden i kvicksilvret.
@@ -1157,7 +1159,7 @@ Vattnets densitet är 1,00 g/cm³.
 $ V=\frac{100}{1,00}=100~cm^3
 # Pelarens höjd: \(h=\dfrac{V}{A}\)
 $ h=\frac{100}{5,00}=20,0~cm
-= 0,200 m, alltså 20,0 cm.
+= 20,0 cm.
 b)
 # Nivåskillnaden i kvicksilvret: \(\rho_\text{Hg}\Delta h=\rho_vh_v\)
 Vattenpelaren är 100/5,00 = 20,0 cm hög.
@@ -1169,7 +1171,7 @@ $ x=2y
 # Nivåskillnaden: \(\Delta h=x+y\)
 $ 3y=1,471
 $ y=\frac{1,471}{3}\approx0,490~cm
-= 0,00490 m, alltså 4,90 mm.
+= 4,90 mm.
 
 ## 6.464
 ? På vilken sida är trycket störst? Där står kvicksilvret lägst.

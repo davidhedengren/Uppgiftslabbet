@@ -17,6 +17,6 @@ test('Fy1: momentarm och kraftmoment', () => {
 });
 test('rubrikerna för fjädern och pendeln är lika i alla kort', () => {
   for (const q of las('uppgifter2')) for (const [, r] of String(q.s || '').matchAll(/<p class="facit-rubrik">([^<]*T=2\\pi\\sqrt[^<]*)/g)) {
-    assert.doesNotMatch(r, /\\frac (mk|lg)/, q.id);
+    assert.doesNotMatch(r, /\\[dt]?frac (mk|lg)/, q.id);
   }
 });

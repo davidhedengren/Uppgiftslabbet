@@ -59,7 +59,7 @@ a)
 # Ohms lag: \(I=\dfrac{U}{R}\)
 $ I=\frac{1,5}{400}=0,00375~A
 0,00375 A = 3,75 mA.
-= 0,00375 A, alltså 3,75 mA.
+= 3,75 mA.
 b)
 # Ohms lag: \(R=\dfrac{U}{I}\)
 $ R=\frac{230}{0,50}=460~Ω
@@ -80,7 +80,7 @@ b)
 Trådens resistans är 0,0541 Ω.
 $ U=0,0541\cdot0,15\approx0,0081~V
 0,0081 V = 8,1 mV.
-= 0,0081 V, alltså 8,1 mV.
+= 8,1 mV.
 
 ## 8.76
 a)
@@ -156,7 +156,7 @@ $ A=\frac{\rho l}{R}=\frac{1,68\cdot10^{-8}\cdot16}{0,336}=8,0\cdot10^{-7}~m^2
 
 ## 8.84
 a)
-# Effekt: \(P=UI\), lös ut \(I\)
+# Elektrisk effekt: \(P=UI\), lös ut \(I\)
 $ I=\frac{P}{U}=\frac{24}{12}=2,0~A
 b)
 # Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
@@ -382,7 +382,7 @@ Strömmen går bara genom kopparn, inte genom hålet. Radierna är 0,0250 m och 
 $ A=\pi\cdot0,0250^2-\pi\cdot0,0150^2\approx1,257\cdot10^{-3}~m^2
 # Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
 $ R=\frac{1,7\cdot10^{-8}\cdot10,0}{1,257\cdot10^{-3}}\approx1,35\cdot10^{-4}~Ω
-= 0,000135 Ω, alltså 0,135 mΩ.
+= 0,135 mΩ.
 
 ## 8.423
 # Resistansen är proportionell mot längden: \(R=\dfrac{\rho l}{A}\)
@@ -438,7 +438,7 @@ $ A=\pi\cdot(5,0\cdot10^{-4})^2\approx7,85\cdot10^{-7}~m^2
 $ R=\frac{1,7\cdot10^{-8}\cdot0,20}{7,85\cdot10^{-7}}\approx0,00433~Ω
 # Ohms lag: \(U=RI\)
 $ U=0,00433\cdot3,0\approx0,013~V
-= 0,013 V, alltså 13 mV.
+= 13 mV.
 
 ## 8.428
 # Cirkelns area: \(A=\pi r^2\)
@@ -485,7 +485,7 @@ Räkna på biten mellan fötterna. Den är 2,0 cm = 0,020 m lång.
 $ R=\frac{2,7\cdot10^{-8}\cdot0,020}{3,14\cdot10^{-4}}\approx1,72\cdot10^{-6}~Ω
 # Ohms lag: \(U=RI\)
 $ U=1,72\cdot10^{-6}\cdot150\approx2,58\cdot10^{-4}~V
-= 2,58 · 10⁻⁴ V, alltså 0,258 mV.
+= 0,258 mV.
 
 ## 8.433
 # Densitet: \(\rho=\dfrac{m}{V}\), lös ut volymen \(V\)
@@ -546,7 +546,7 @@ $ I=\frac{0,095}{0,0552+0,0877}\approx0,665~A
 # Ohms lag: \(U=RI\) för aluminiumdelen
 Strömmen är lika stor i hela kabeln.
 $ U=0,0877\cdot0,665\approx0,0583~V
-= 0,0583 V, alltså 58,3 mV.
+= 58,3 mV.
 
 ## 8.437
 # Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
@@ -559,7 +559,7 @@ $ I=\frac{230}{15+1,046}\approx14,33~A
 $ U=1,046\cdot14,33\approx15,0~V
 
 ## 8.438
-# Effekt: \(P=UI\), lös ut \(I\)
+# Elektrisk effekt: \(P=UI\), lös ut \(I\)
 Lampan ska ha spänningen 200 V.
 $ I=\frac{P}{U}=\frac{60}{200}=0,30~A
 # Ohms lag: \(R=\dfrac{U}{I}\) för kabeln
@@ -625,7 +625,7 @@ $ R=0,25\cdot10^{-6}\cdot0,040=1,0\cdot10^{-8}~Ω
 # Ohms lag: \(U=RI\)
 Strömmen är 4,1 kA = 4100 A.
 $ U=1,0\cdot10^{-8}\cdot4100=4,1\cdot10^{-5}~V
-= 4,1 · 10⁻⁵ V, alltså 41 µV.
+= 41 µV.
 
 ## 8.473
 a)

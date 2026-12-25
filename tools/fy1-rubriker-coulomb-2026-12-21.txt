@@ -594,7 +594,7 @@ $ F_e=0,15-0,0442\approx0,106~N
 $ r=\sqrt{\frac{k|q_1q_2|}{F_e}}
 $ r=\sqrt{\frac{8,99\cdot10^{9}\cdot45,0\cdot10^{-9}\cdot78,0\cdot10^{-9}}{0,106}}\approx0,017~m
 Ett mindre avstånd ger en större elektrisk kraft, och då går tråden av.
-= 0,017 m, alltså 1,7 cm.
+= 1,7 cm.
 
 ## 8.483
 ? Den andra kulan gör att fjädern förlängs. Vilken kraft motsvarar den extra förlängningen?

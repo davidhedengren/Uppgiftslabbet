@@ -1,6 +1,6 @@
 // Fy1 kap 7 Värme, manuell granskning 2026-12-01 (agent/FY1_GRANSKNING_2026-11-27.md).
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('fs'),vm=require('vm');
-const c={window:{}};vm.runInNewContext(fs.readFileSync('uppgifter.js','utf8'),c);
+const c={window:{}};vm.runInNewContext(fs.readFileSync('uppgifter.js','utf8'),c);require('./grundenheter.js')(c.window.BANK,'fy1');
 const q=id=>c.window.BANK.find(u=>u.id===id);
 
 test('g = 9,81 och 9,8 m/s² godtas via svarTabell',()=>{

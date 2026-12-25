@@ -24,7 +24,7 @@
 4.586a Hur stor del av tyngdkraften verkar längs backen? Hur stor är den delen för ett kilogram?
 4.1370 Hur mycket ökar accelerationen när kraften ökar med 0,20 N?
 5.322 Hur många joule uträttar motorn varje sekund?
-5.16 Hur stor rörelsemängd har 30 kg vid farten 1 m/s? Vilken massa har en proton?
+5.16 Hur stor rörelsemängd har 30 kg vid farten 1 m/s? Vad händer med tiopotenserna när du multiplicerar?
 5.16a Hur stor rörelsemängd har 30 kg vid farten 1 m/s?
 5.301 Hur stor rörelsemängd skulle lådan ha vid farten 1 m/s?
 5.312 Hur stor rörelsemängd skulle bollen ha vid farten 1 m/s?
@@ -165,7 +165,7 @@
 4.180 Vilken sida i den rätvinkliga triangeln är radien? Ligger 5,4 cm mitt emot vinkeln eller intill den?
 4.183a Diagonalen delar kvadraten i två lika trianglar. Hur långa är kateterna? Hur förenklas roten?
 4.183b Hur långa är båda kateterna i en likbent rätvinklig triangel? Hur kan roten förenklas?
-4.186 Vilka katetlängder kan ge \(\tan v=\frac5{12}\)? Vad händer med förhållandet om alla sidor blir dubbelt så långa?
+4.186 Vilka katetlängder kan ge \(\tan v=\dfrac5{12}\)? Vad händer med förhållandet om alla sidor blir dubbelt så långa?
 4.199 Vilken sida måste vara hypotenusa om triangeln är rätvinklig? Stämmer Pythagoras sats då?
 4.200 Grindens höjd och ribban är två sidor i en rätvinklig triangel. Vilken av dem är hypotenusan?
 4.204 Vilken sida i triangeln är linan? Blir avståndet längs marken längre eller kortare än den?

@@ -33,7 +33,7 @@
 ## 2.395
 ? Hur stor del av en våglängd får plats på strängen i grundtonen?
 ?a Hur stor del av en våglängd får plats på strängen i grundtonen?
-?b Vilken våglängd har grundtonen? Hur hör den ihop med frekvensen och hastigheten?
+?b Hur hör våglängden och frekvensen ihop med hastigheten?
 ## 3.381
 ? Vilka enheter ska strömmen och radien ha i formeln?
 ## 4.422
@@ -67,6 +67,6 @@
 ## 4.478
 ? Har en foton med hög energi lång eller kort våglängd? Hur hör energin och våglängden ihop?
 ## 4.485
-? Hur många gånger högre frekvens har FM-sändaren? Vad betyder det för fotonernas energi?
+? Hur många gånger så hög frekvens har FM-sändaren? Vad betyder det för fotonernas energi?
 ## 4.495
 ? Hur hör en fotons energi ihop med våglängden? Hur räknar du om till elektronvolt?

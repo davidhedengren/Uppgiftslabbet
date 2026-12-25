@@ -14,7 +14,7 @@
 2.517a | Den största farten är \(1{,}85\) m/s.
 2.517b | Den största accelerationen är \(2{,}27\cdot10^{3}\) m/s².
 2.520 | Frekvensen är 1,01 Hz.
-2.536 | Farten är 30,3 m/s.
+2.536 | Farten är 3,03 m/s.
 3.2a | Fältstyrkan är \(8{,}0\cdot10^4\,\text{N/C}\).
 3.8 | Strömmen måste vara \(1{,}2\) A (\(1{,}18\) A).
 3.123 | Ledarens magnetfält är 40 µT.
@@ -48,7 +48,7 @@
 1.92 | Vinkelhastigheten är 26 rad/s.
 1.98 | Accelerationen är \(7{,}6\cdot10^4\) m/s².
 1.100 | Vinkelhastigheten är 2,3 rad/s.
-1.101 | Kraften blir 215 N.
+1.101 | Kraften blir 2,15 kN.
 3.316 | Farten är \(1{,}5\cdot10^7\) m/s.
 3.321a | Farten är \(1{,}58\cdot10^{6}\) m/s.
 3.321b | Rörelseenergin är \(2{,}09\cdot10^{-15}\) J.
@@ -124,7 +124,7 @@
 4.475 | Temperaturen är 3 864 K.
 4.476 | Våglängden är \(2{,}6\cdot10^{-6}\) m.
 4.449 | Frekvensen är \(5{,}50\cdot10^{14}\) Hz.
-4.496 | Våglängden är högst 0,075 m.
+4.496 | Antennen är högst 0,075 m lång.
 4.497 | Det tar 760 s (cirka 12,7 min).
 4.372 | Det tar 0,665 µs.
 4.375 | Våglängden är 444 nm.

@@ -6,7 +6,7 @@ const path = require('path');
 
 const las = f => { const s = fs.readFileSync(path.join(__dirname, '..', f), 'utf8'); return JSON.parse(s.slice(s.indexOf('['), s.lastIndexOf(']') + 1)); };
 const norm = h => String(h || '').replace(/<svg[\s\S]*?<\/svg>/g, m => m).replace(/<(?!\/?(svg|path|line|text|circle|rect|poly))[^>]+>/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
-  .replace(/&nbsp;|[\u00a0\u202f]/g, ' ').replace(/\\(,|;|!|quad|qquad|left|right|displaystyle|limits|big|Big)(?![a-z])/g, '').replace(/\\[dt]frac/g, '\\frac')
+  .replace(/&nbsp;|[\u00a0\u202f]/g, ' ').replace(/\\(,|;|!|quad|qquad|left|right|displaystyle|limits|big|Big)(?![a-z])/g, '').replace(/\\[dt]?frac/g, '\\frac')
   .replace(/\\(lt|gt)(?![a-z])/g, (m, x) => (x === 'lt' ? '<' : '>')).replace(/\\[()[\]]/g, '').replace(/[{}\s.,:?]/g, '').toLowerCase();
 const svar = h => [...String(h).matchAll(/Svar:<\/strong>([\s\S]*?)<\/p>/g)].map(m => m[1].replace(/<[^>]+>/g, '').replace(/[\s\u00a0.]/g, ''));
 const BANKER = ['uppgifter', 'uppgifter2', 'uppgifterma1', 'uppgiftermatf1', 'uppgiftermato1', 'uppgiftermato2'];

@@ -1,0 +1,44 @@
+fy1 5.239 | tan \(\theta=0{,}225\) | \(\tan\theta=0{,}225\)
+fy1 5.242 | sin \(\theta=0{,}10\) | \(\sin\theta=0{,}10\)
+fy1 5.546 | tan \(\theta=0{,}105\) | \(\tan\theta=0{,}105\)
+fy1 4.111 | \(F_s\) ≈ 196 N | \(F_s\approx196\) N
+fy1 6.113 | 998 · \(1{,}144\cdot10^{-5}\) · 9,82 ≈ 0,112 N | \(998\cdot1{,}144\cdot10^{-5}\cdot9{,}82\approx0{,}112\) N
+fy1 6.118 | 1000 · \(2{,}5\cdot10^{-5}\) · 9,82 = 0,2455 N | \(1000\cdot2{,}5\cdot10^{-5}\cdot9{,}82=0{,}2455\) N
+fy1 6.468 | 7870 · \(1{,}131\cdot10^{-4}\) · 9,82 ≈ 8,74 N | \(7870\cdot1{,}131\cdot10^{-4}\cdot9{,}82\approx8{,}74\) N
+fy1 4.642 | \(F_s\) = 54 N | \(F_s=54\) N
+fy1 4.646 | \(F_s\) = 115 N | \(F_s=115\) N
+fy1 6.426 | 0,030 · 0,040 · 0,050 = \(6{,}0\cdot10^{-5}\) m³ | \(0{,}030\cdot0{,}040\cdot0{,}050=6{,}0\cdot10^{-5}\) m³
+fy1 6.466 | 0,10 · 0,050 · 0,020 = \(1{,}0\cdot10^{-4}\) m³ | \(0{,}10\cdot0{,}050\cdot0{,}020=1{,}0\cdot10^{-4}\) m³
+fy1 6.510 | 0,25 · 0,060 · 0,040 = \(6{,}00\cdot10^{-4}\) m³ | \(0{,}25\cdot0{,}060\cdot0{,}040=6{,}00\cdot10^{-4}\) m³
+fy1 2.271 | mindre än 2u och | mindre än \(2u\) och
+fy1 5.144 | blir täljaren 4v² + 2gh: höjdbidraget | blir täljaren \(4v^2+2gh\): höjdbidraget
+fy1 7.10 | så massan är 1,29h kg | så massan är \(1{,}29h\) kg
+fy2 3.357 | sin \(\alpha=1\) | \(\sin\alpha=1\)
+fy2 6.2 | anges som 0,600c? | anges som \(0{,}600c\)?
+fy2 6.16 | Farten 0,95c motsvarar | Farten \(0{,}95c\) motsvarar
+fy2 6.41 | Farten 0,95c påverkar | Farten \(0{,}95c\) påverkar
+fy2 6.42 | Gammafaktorn vid 0,95c: | Gammafaktorn vid \(0{,}95c\):
+fy2 6.43 | För 0,95c är | För \(0{,}95c\) är
+fy2 6.52 | Gammafaktorn vid 0,800c: | Gammafaktorn vid \(0{,}800c\):
+fy2 6.60 | reser med farten 0,95c. | reser med farten \(0{,}95c\).
+fy2 6.60 | röra sig med 0,95c och | röra sig med \(0{,}95c\) och
+fy2 6.66 | Gammafaktorn vid 0,80c: | Gammafaktorn vid \(0{,}80c\):
+fy2 6.343 | gammafaktor vid 0,80c: | gammafaktor vid \(0{,}80c\):
+fy2 6.344 | gammafaktor vid 0,60c: | gammafaktor vid \(0{,}60c\):
+fy2 1.100 | accelerationen 6g? | accelerationen \(6g\)?
+fy2 1.108 | överstiga 6g. | överstiga \(6g\).
+fy2 1.108 | Accelerationen i lägsta punkten är 6g. | Accelerationen i lägsta punkten är \(6g\).
+fy2 1.108 | Accelerationen är 6g även | Accelerationen är \(6g\) även
+ma1 1.73 | med 2B | med \(2B\)
+ma1 1.105 | är då 2v km/h | är då \(2v\) km/h
+ma1 1.210 | och +2n tar | och \(+2n\) tar
+ma1 1.1122 | Dela 2d med | Dela \(2d\) med
+mato1 4.273 | \(AB\) = 120 m | \(AB=120\) m
+mato1 2.1492 | Skriv 2e som | Skriv \(2e\) som
+mato2 1.675 | hamnar 2v i | hamnar \(2v\) i
+fy2 6.23 | myonen med 0,998c. | myonen med \(0{,}998c\).
+fy2 6.24 | rör sig med 0,998c. | rör sig med \(0{,}998c\).
+fy2 6.62 | med farten 0,8c. | med farten \(0{,}8c\).
+fy2 6.62 | passerar med 0,8c. | passerar med \(0{,}8c\).
+fy2 6.63 | med farten 0,9c. | med farten \(0{,}9c\).
+fy2 6.59 | med farten 0,8c. | med farten \(0{,}8c\).

@@ -133,6 +133,21 @@ i kapitlet håller sig under 240 tecken (`ai-speltrad-kortare-2026-12-01`).
   delkortens facit, och stegens text är oförändrad. `tools/sprak/ai_facitrubriker_2026-12-23.py` för de äldre uppgifterna;
   för 1.115–1.135 och 2.195–2.216 står de nya rubrikerna direkt i `bygg-ai-grafer-2026-12-23.py`, som körs i kedjan.
 
+## Omgång 11: fler allmänna rubriker, ledtrådar som ger svaret (klar, 2026-12-24)
+
+- 58 facitsteg till hade rubriker som bara var ett ord eller två utan innehåll (”Resten”, ”Antal”, ”Summera”, ”Lägg ihop”,
+  ”Längden”, ”Billigast”, ”Skillnaden”, ”Definitionen”, ”Ordningen”, ”Varför” …). De har fått rubriker för steget, till
+  exempel ”Noderna som aldrig tas ut”, ”Rutorna utan lera kostar 1 var” och ”Den billigaste vägen före fällan”.
+  `ai_facitrubriker_2026-12-23.py` har nu 130 steg; rubrikerna i 1.127 och 2.196–2.217 står direkt i
+  `bygg-ai-grafer-2026-12-23.py` och `bygg-ai-presentation-2026-12-23.py`. 1.91 skrev ”H: 1 noder”, nu ”1 nod” (också
+  i `bygg-ai-mangdtraning-2026-11-12.py`).
+- Tre ledtrådar gav svaret: 2.87d (”Vilken väg till M ger g(n) = 5?”), 3.58a (”… sämre än 6 när 6 finns?”) och 4.110
+  (”Pröva x = 2 och x = 3.”). De pekar nu mot metoden.
+- Kontrollerat utan fynd: pappersdelar som avslöjar en tidigare dels svar (bara sammanträffanden med invärden) och
+  ledtrådar som innehåller det rätta alternativets text.
+- Lämnat med flit: ”Roten” och ”Grenen till A” i spelträdens facit, och ”Räkna stegen” och ”Summera kostnaderna” i
+  labyrinterna. Rubrikerna följer trädets eller vägens delar och säger vad steget gör.
+
 ## Lägestabell
 
 | Område | Läst | Åtgärdat | Kvar |

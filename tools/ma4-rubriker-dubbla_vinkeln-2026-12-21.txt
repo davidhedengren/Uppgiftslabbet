@@ -10,7 +10,7 @@ Där vänsterledet är definierat är \(\sin x\ne0\), så förkortningen är til
 = Vänsterledet kan skrivas om till \(\frac{2\sin^2x}{2\sin x\cos x}=\tan x\), som är högerledet.
 ## 1.42
 ? Vilken variant av formeln för \(\cos2x\) kan faktoriseras med konjugatregeln?
-# Dubbla vinkeln: \(\cos2x=\cos^2x-\sin^2x\)
+# Dubbla vinkeln för cosinus: \(\cos2x=\cos^2x-\sin^2x\)
 $ \frac{\cos2x}{\cos x-\sin x}=\frac{\cos^2x-\sin^2x}{\cos x-\sin x}
 # Konjugatregeln: \(a^2-b^2=(a+b)(a-b)\)
 $ \frac{(\cos x+\sin x)(\cos x-\sin x)}{\cos x-\sin x}=\cos x+\sin x
@@ -38,7 +38,7 @@ $ 2\sin x\cos x=\sin2x
 = Vänsterledet kan skrivas om till \(2\sin x\cos x=\sin2x\), som är högerledet.
 ## 1.120
 ? Vilken formel finns för \(\sin2x\)? Vilken faktor kan sedan förkortas, och när är det tillåtet?
-# Dubbla vinkeln: \(\sin2x=2\sin x\cos x\)
+# Dubbla vinkeln för sinus: \(\sin2x=2\sin x\cos x\)
 $ \frac{\sin2x}{2\cos x}=\frac{2\sin x\cos x}{2\cos x}
 # Förkorta med \(2\cos x\)
 $ \frac{2\sin x\cos x}{2\cos x}=\sin x
@@ -96,7 +96,7 @@ Förenklingen ändrar inte villkoret. Det ursprungliga uttrycket saknar fortfara
 $ \cos^4x-\sin^4x=\left(\cos^2x-\sin^2x\right)\left(\cos^2x+\sin^2x\right)
 # Trigonometriska ettan: \(\sin^2x+\cos^2x=1\)
 $ \left(\cos^2x-\sin^2x\right)\cdot1=\cos^2x-\sin^2x
-# Dubbla vinkeln: \(\cos2x=\cos^2x-\sin^2x\)
+# Dubbla vinkeln för cosinus: \(\cos2x=\cos^2x-\sin^2x\)
 $ \cos^2x-\sin^2x=\cos2x
 = Vänsterledet kan skrivas om till \(\cos^2x-\sin^2x=\cos2x\), som är högerledet.
 ## 1.282

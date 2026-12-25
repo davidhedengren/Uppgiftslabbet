@@ -65,7 +65,7 @@ test('Delkort som bara består av en formel har samma formel som arbetsbladet', 
 
 test('Inledningen till delkorten har samma formler och figur som uppgiften', () => {
   // Kunskapsgymmet visar spelIntro + delens fråga. 2026-12-22 låg gamla funktioner kvar där när uppgiften hade fått nya tal.
-  const norm = (s) => s.replace(/<svg.*?<\/svg>/gs, '').replace(/<[^>]+>/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&')
+  const norm = (s) => s.replace(/<svg.*?<\/svg>/gs, '').replace(/\\[dt]?frac/g, '\\frac').replace(/<[^>]+>/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&')
     .replace(/\{,\}/g, ',').replace(/\\(?:text|mathrm)\s*\{?C\}?/g, 'C').replace(/\\frac(\d)(?=\D)/g, '\\frac{$1}').replace(/\\[,;]/g, '').replace(/\s+/g, '');
   const svg = (s) => s.match(/<svg.*?<\/svg>/gs) || [];
   const fel = [];
