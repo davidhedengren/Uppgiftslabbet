@@ -49,3 +49,15 @@ villkor och fick bara ”Tippgräns: tyngdpunkten rakt över kanten: \(\tan\thet
 - `tools/fysik1-kapitel4.test.js` och `tools/fysik1-kap4-figurer-2026-11-19.test.js` går igenom.
 - 4.317, 4.316, 4.236, 4.97, 4.500 och stickprov (4.1, 4.2, 4.6, 4.79, 4.107, 4.175, 4.453, 4.594)
   renderades med KaTeX och lästes igenom: uppgift, figur, ledtråd och facit. Inga KaTeX-fel.
+
+## Efterjustering enligt lärarens val (2026-12-21, senare samma dag)
+
+Läraren valde för kraftjämvikt utan ekvation i rubriken formlerna \(F_{\text{upp}}=F_{\text{ned}}\),
+\(F_{\text{höger}}=F_{\text{vänster}}\) och \(F_{\text{uppför}}=F_{\text{nedför}}\), inte \(F_{\text{res}}=0\) och
+inte bara ord. Därför ändrades 4.97, 4.99, 4.134, 4.236, 4.261, 4.264, 4.500, 4.595 och 5.888 (”krafterna tar ut
+varandra både vågrätt och lodrätt”, ”Jämvikt vågrätt och lodrätt”, ”Jämvikt: \(F_{\text{res}}=0\) …” och
+”krafterna längs planet tar ut varandra i båda fallen”). 5.73 och 5.91 (fordon med konstant fart) fick
+\(F_{\text{framåt}}=F_{\text{bakåt}}\). Rubriker som redan har jämviktsekvationen (”Konstant fart, så krafterna längs
+planet tar ut varandra: \(F=mg\sin\alpha\)”) och Newtons första lag med \(F_{\text{res}}=0\) står kvar. Byggskripten för
+moment (`bygg-fy1-gravitation-moment-2026-12-04.py`, `mangd_2026_12_04/fy1_moment.py`) skriver nu
+\(M_\text{medurs}=M_\text{moturs}\). Skydd: `tools/fy1-jamvikt-upp-ned-2026-12-21.test.js`.
