@@ -2,7 +2,7 @@
 a)
 # Sätt in \(g(x)=3x-2\) i \(f\)
 $ f(g(x))=(3x-2)^2+1
-# Utveckla med andra kvadreringsregeln
+# Utveckla med kvadreringsregeln
 $ 9x^2-12x+4+1=9x^2-12x+5
 b)
 # Sätt in \(f(x)=x^2+1\) i \(g\)

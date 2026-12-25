@@ -5228,10 +5228,10 @@
 ? Vilken funktion har derivatan \(3x^2-2x\)? Vad är \(F(2)\) och \(F(0)\)?
 
 ## 3.716
-? Vad är \(F'(x)\) enligt huvudsatsen? Var byter den tecken?
+? Vad är \(F'(x)\) enligt integralkalkylens huvudsats? Var byter den tecken?
 
 ## 3.717
-? Vad säger huvudsatsen om \(G'(x)\)? Vad blir det när \(x=3\)?
+? Vad säger integralkalkylens huvudsats om \(G'(x)\)? Vad blir det när \(x=3\)?
 
 ## 3.725
 ? För vilka \(x\) är \(4-x^2=x+2\)? Vilken graf ligger överst däremellan?

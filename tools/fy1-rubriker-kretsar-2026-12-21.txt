@@ -156,7 +156,7 @@ $ A=\frac{\rho l}{R}=\frac{1,68\cdot10^{-8}\cdot16}{0,336}=8,0\cdot10^{-7}~m^2
 
 ## 8.84
 a)
-# Effekt: \(P=UI\), lös ut \(I\)
+# Elektrisk effekt: \(P=UI\), lös ut \(I\)
 $ I=\frac{P}{U}=\frac{24}{12}=2,0~A
 b)
 # Resistans och resistivitet: \(R=\dfrac{\rho l}{A}\)
@@ -559,7 +559,7 @@ $ I=\frac{230}{15+1,046}\approx14,33~A
 $ U=1,046\cdot14,33\approx15,0~V
 
 ## 8.438
-# Effekt: \(P=UI\), lös ut \(I\)
+# Elektrisk effekt: \(P=UI\), lös ut \(I\)
 Lampan ska ha spänningen 200 V.
 $ I=\frac{P}{U}=\frac{60}{200}=0,30~A
 # Ohms lag: \(R=\dfrac{U}{I}\) för kabeln

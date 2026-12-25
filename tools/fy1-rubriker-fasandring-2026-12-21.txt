@@ -189,7 +189,7 @@ $ m=\frac{E}{l_å}=\frac{271,2}{2260}=0,120~kg
 ? Hur stor massa har iskuben?
 # Kubens volym: \(V=s^3\)
 $ V=3,0^3=27~cm^3
-# Densitet: \(m=\rho V\)
+# Massa: \(m=\rho V\)
 $ m=0,917\cdot27\approx24,76~g
 Det är 0,02476 kg.
 # Värm isen: \(E=cm\Delta T\)
@@ -1077,7 +1077,7 @@ $ m=\frac{331,2}{2260}\approx0,147~kg
 # Isens volym: \(V=Ah\)
 Arean är 2,2 km² = \(2,2\cdot10^6\) m².
 $ V=2,2\cdot10^6\cdot0,12=2,64\cdot10^5~m^3
-# Densitet: \(m=\rho V\)
+# Massa: \(m=\rho V\)
 $ m=917\cdot2,64\cdot10^5\approx2,42\cdot10^8~kg
 # Smältning: \(E=l_s m\)
 $ E=334 000\cdot2,42\cdot10^8\approx8,09\cdot10^{13}~J
@@ -1132,7 +1132,7 @@ Tiden är 6,0 · 3600 = 21 600 s.
 $ E=300\cdot21 600=6 480 000~J
 # Smältning: \(E=l_s m\), lös ut \(m\)
 $ m=\frac{6 480 000}{334 000}\approx19,4~kg
-# Densitet: \(m=\rho Ah\), lös ut \(h\)
+# Massa: \(m=\rho Ah\), lös ut \(h\)
 Arean är 1 m².
 $ h=\frac{19,4}{917\cdot1}\approx0,021~m
 = 2,1 cm.

@@ -274,7 +274,7 @@ $ \alpha_2\approx16,7^\circ
 a)
 # Ljusets fart i glaset: \(n=\dfrac{c}{v}\), lös ut \(v\)
 $ v=\frac{3,00\cdot10^8}{1,52}\approx1,974\cdot10^8~m/s
-# Vågekvationen: \(v=f\lambda\), lös ut \(\lambda\)
+# Vågens hastighet: \(v=f\lambda\), lös ut \(\lambda\)
 $ \lambda=\frac{1,974\cdot10^8}{5,80\cdot10^{14}}\approx340\cdot10^{-9}~m
 = Våglängden i glaset är 340 nm.
 b)

@@ -2563,7 +2563,7 @@
 ? Vilken linje ger hastigheten just vid 2 s? Vilka två lägen behövs för medelhastigheten?
 
 ## 3.743
-? Hur långt cyklar personen åt varje håll? Var slutar resan jämfört med starten?
+? Hur långt kommer cyklisten åt varje håll? Var slutar resan jämfört med starten?
 
 ## 3.744
 ? Var är varje bil vid \(t=0\), och hur mycket ändras läget varje sekund?

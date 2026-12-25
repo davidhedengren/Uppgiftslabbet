@@ -54,7 +54,7 @@ a)
 $ V=250\cdot10^{-6}=2,50\cdot10^{-4}~m^3
 = 2,50 · 10⁻⁴ m³, alltså 0,000250 m³.
 b)
-# Densitet: \(m=\rho V\)
+# Massa: \(m=\rho V\)
 Volymen är 250 cm³ = \(2,50\cdot10^{-4}\) m³.
 $ m=998\cdot2,50\cdot10^{-4}\approx0,250~kg
 = 0,250 kg.
@@ -124,12 +124,12 @@ $ F_L=800\cdot0,00175\cdot9,82\approx13,7~N
 a)
 # Svävar stilla: \(F_L=F_g\)
 Det undanträngda vattnet har samma massa som föremålet, 2,0 kg.
-# Densitet: \(V=\dfrac{m}{\rho}\)
+# Volym: \(V=\dfrac{m}{\rho}\)
 $ V=\frac{2,0}{998}\approx0,00200~m^3
 0,00200 m³ = 2,00 liter.
 = 2,00 liter.
 b)
-# Densitet: \(V=\dfrac{m}{\rho}\)
+# Volym: \(V=\dfrac{m}{\rho}\)
 $ V=\frac{2,0}{7870}\approx0,000254~m^3
 0,000254 m³ = 0,254 liter.
 = 0,254 liter.
@@ -149,10 +149,10 @@ $ 0,002004-0,000254=0,00175~m^3
 ?b Vilken densitet har luften inne i ballongen?
 ?c Den undanträngda luften ska bära både den varma luften och lasten.
 a)
-# Densitet: \(m=\rho V\)
+# Massa: \(m=\rho V\)
 $ m=1,29\cdot3,0=3,87~kg
 b)
-# Densitet: \(m=\rho V\)
+# Massa: \(m=\rho V\)
 $ m=1,00\cdot3,0=3,0~kg
 = 3,0 kg.
 c)
@@ -273,7 +273,7 @@ $ \rho_vV_f\gt m_f+m_b\left(1-\frac{\rho_v}{\rho_b}\right)
 
 ## 6.36
 ? Den undanträngda luften ska bära heliumet, höljet och utrustningen.
-# Densitet: \(m=\rho V\)
+# Massa: \(m=\rho V\)
 Undanträngd luft:
 $ m_\text{luft}=1,29\cdot8,0=10,32~kg
 Helium:
@@ -352,7 +352,7 @@ $ \rho=\frac{F_L}{Vg}=\frac{21,6}{0,00275\cdot9,82}\approx800~kg/m^3
 ## 6.49
 ? Den undanträngda luften ska bära heliumet och all övrig massa.
 a)
-# Densitet: \(m=\rho V\)
+# Massa: \(m=\rho V\)
 Undanträngd luft:
 $ m_\text{luft}=1,29\cdot520=670,8~kg
 Helium:
@@ -464,7 +464,7 @@ a)
 $ F_L=998\cdot0,80\cdot9,82\approx7840~N
 = 7,84 kN.
 b)
-# Densitet: \(m=\rho V\)
+# Massa: \(m=\rho V\)
 $ m=25\cdot0,80=20~kg
 # Tyngdkraft: \(F_g=mg\)
 $ F_g=20\cdot9,82=196,4~N
@@ -502,12 +502,12 @@ Radien är 0,70 mm = \(7,0\cdot10^{-4}\) m.
 $ V=\pi\cdot(7,0\cdot10^{-4})^2\cdot27\approx4,156\cdot10^{-5}~m^3
 = 41,6 cm³.
 b)
-# Densitet: \(m=\rho V\)
+# Massa: \(m=\rho V\)
 Volymen är 41,56 cm³ = \(4,156\cdot10^{-5}\) m³.
 $ m=850\cdot4,156\cdot10^{-5}\approx0,0353~kg
 = 35,3 g.
 c)
-# Densitet: \(m=\rho V\)
+# Massa: \(m=\rho V\)
 Volymen är 41,56 cm³ = \(4,156\cdot10^{-5}\) m³.
 $ m=1200\cdot4,156\cdot10^{-5}\approx0,0499~kg
 = 49,9 g.
@@ -537,7 +537,7 @@ a)
 Volymen är 350 cm³ = \(3,50\cdot10^{-4}\) m³.
 $ F_L=998\cdot3,50\cdot10^{-4}\cdot9,82\approx3,43~N
 b)
-# Densitet: \(m=\rho V\)
+# Massa: \(m=\rho V\)
 Volymen är 350 cm³ = \(3,50\cdot10^{-4}\) m³.
 $ m=998\cdot3,50\cdot10^{-4}\approx0,349~kg
 Det är vattnets massa, inte stenens.
@@ -547,7 +547,7 @@ Det är vattnets massa, inte stenens.
 ? Den undanträngda luften ska bära heliumet, höljet och lasten.
 # Klotets volym: \(V=\dfrac{4\pi r^3}{3}\)
 $ V=\frac{4\pi\cdot0,20^3}{3}\approx0,0335~m^3
-# Densitet: \(m=\rho V\)
+# Massa: \(m=\rho V\)
 Undanträngd luft:
 $ m_\text{luft}=1,29\cdot0,0335\approx0,0432~kg
 Helium:
@@ -617,7 +617,7 @@ Densiteten är inte en linjär funktion av x. För lika stora steg i densitet li
 ## 6.90
 ? Ubåten är i jämvikt när dess massa är lika stor som massan av det undanträngda vattnet.
 a)
-# Densitet: \(m=\rho V\)
+# Massa: \(m=\rho V\)
 Undanträngt havsvatten:
 $ m=1025\cdot2000=2 050 000~kg
 # Vatten som ska tas in
@@ -627,7 +627,7 @@ b)
 # Resulterande kraft nedåt: \(F_g\gt F_L\)
 Vid 250 000 kg är krafterna lika stora och den resulterande kraften noll. Ubåten måste ta in mer vatten än så för att accelerera nedåt.
 c)
-# Densitet: \(m=\rho V\)
+# Massa: \(m=\rho V\)
 Volymen är densamma, men sötvatten har lägre densitet.
 $ m=1000\cdot2000=2 000 000~kg
 $ 2 000 000-1 800 000=200 000~kg
@@ -667,7 +667,7 @@ $ F_L=998\cdot3,0\cdot10^{-6}\cdot9,82\approx0,0294~N
 ?b Skriv järnbitens volym i m³.
 ?c Vattnet bär en del av järnbitens tyngd. Kraftmätaren visar resten.
 a)
-# Densitet: \(V=\dfrac{m}{\rho}\)
+# Volym: \(V=\dfrac{m}{\rho}\)
 $ V=\frac{90}{7,87}\approx11,4~cm^3
 = 11,4 cm³.
 b)
@@ -773,7 +773,7 @@ $ F_\text{res}=0,2455-0,1768\approx0,069~N
 
 ## 6.282
 ? Den undanträngda luften ska bära gasen, höljet och lasten.
-# Densitet: \(m=\rho V\)
+# Massa: \(m=\rho V\)
 Undanträngd luft:
 $ m_\text{luft}=1,20\cdot0,030=0,0360~kg
 Gasen i ballongen:
@@ -790,12 +790,12 @@ $ m_\text{last}=36,0-6,9-12=17,1~g
 ?c Vattnet bär en del av viktens tyngd. Kraftmätaren visar resten.
 ?d Vattnet bär en del av viktens tyngd. Kraftmätaren visar resten.
 a)
-# Densitet: \(V=\dfrac{m}{\rho}\)
+# Volym: \(V=\dfrac{m}{\rho}\)
 Blyets densitet är 11,34 g/cm³.
 $ V=\frac{8,0}{11,34}\approx0,705~cm^3
 = 0,705 cm³.
 b)
-# Densitet: \(V=\dfrac{m}{\rho}\)
+# Volym: \(V=\dfrac{m}{\rho}\)
 Volframets densitet är 19,30 g/cm³.
 $ V=\frac{8,0}{19,30}\approx0,415~cm^3
 = 0,415 cm³.
@@ -990,7 +990,7 @@ $ m=\frac{49,1}{9,82}=5,0~kg
 ? Föremålet har samma massa som det undanträngda vattnet.
 # Flyter stilla: \(F_g=F_L\)
 Det undanträngda vattnet har samma massa som föremålet.
-# Densitet: \(m=\rho V\)
+# Massa: \(m=\rho V\)
 Volymen är 2,5 liter = 0,0025 m³.
 $ m=1000\cdot0,0025=2,5~kg
 
@@ -1745,7 +1745,7 @@ $ F_L=1000\cdot6,805\cdot10^{-4}\cdot9,82\approx6,68~N
 
 ## 6.509
 ? Den undanträngda luften kan bära heliumet, ballongen och muttern.
-# Densitet: \(m=\rho V\)
+# Massa: \(m=\rho V\)
 Volymen är 11,0 liter = 0,0110 m³.
 Undanträngd luft:
 $ m_\text{luft}=1,29\cdot0,0110=0,01419~kg

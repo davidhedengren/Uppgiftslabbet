@@ -33,7 +33,7 @@ $ E=20\cdot100\cdot10^{6}=2,0\cdot10^{9}~J
 b)
 # Omvandla till kilowattimmar: \(1\ \text{kWh}=3,6\cdot10^{6}\ \text{J}\)
 $ \frac{2,0\cdot10^{9}}{3,6\cdot10^{6}}\approx556
-# Effekt: \(E=Pt\)
+# Energi: \(E=Pt\)
 En apparat med effekten 1 kW använder 1 kWh på en timme. Den skulle kunna gå i 556 timmar, cirka 23 dygn.
 = 556 kWh. Det räcker till exempel för att driva en apparat på 1 kW i 556 timmar.
 c)
@@ -249,7 +249,7 @@ $ U=14-12=2~V
 # Ohms lag: \(I=\dfrac{U}{R}\)
 $ I=\frac{2}{20}=0,10~A
 b)
-# Effekt: \(P=UI\)
+# Elektrisk effekt: \(P=UI\)
 Strömmen är 0,10 A. Laddaren avger:
 $ P=14\cdot0,10=1,4~W
 Batteriet tar upp:
@@ -380,7 +380,7 @@ $ I_2=\frac{10-150\cdot0,060}{50}=0,020~A
 $ I_3=0,060+0,020=0,080~A
 = \(I_1=60\) mA, \(I_2=20\) mA och \(I_3=80\) mA.
 b)
-# Effekt: \(P=UI\)
+# Elektrisk effekt: \(P=UI\)
 Strömmen 80 mA = 0,080 A går in i batteriets pluspol. Batteriet tar då upp energi och laddas.
 $ P=2,0\cdot0,080=0,16~W
 Resistorn i samma gren ska inte räknas med. Dess effekt blir värme.

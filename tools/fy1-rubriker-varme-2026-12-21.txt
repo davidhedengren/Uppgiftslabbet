@@ -420,7 +420,7 @@ Järn har den specifika värmekapaciteten 450 J/(kg·K), och det ligger närmast
 ?b Vilka tre värden behöver du för att räkna ut energin?
 ?c Du vet energin och effekten. Räkna om sekunderna till minuter på slutet.
 a)
-# Densitet: \(m=\rho V\)
+# Massa: \(m=\rho V\)
 $ m=1,2\cdot12=14,4~kg
 = 14,4 kg.
 b)
@@ -915,7 +915,7 @@ $ \frac{M}{m}=\frac{385}{4180}\approx0,092
 
 ## 7.142
 ? Räkna först ut hur mycket energi vattnet avger.
-# Densitet: \(m=\rho V\)
+# Massa: \(m=\rho V\)
 $ m=1000\cdot0,20=200~kg
 # Energi vid temperaturändring: \(E=cm\Delta T\)
 Temperaturen sjunker med 35 − 22 = 13 K.

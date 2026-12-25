@@ -26,7 +26,7 @@ $ (2+3i)(4-i)=8-2i+12i-3i^2
 # Använd \(i^2=-1\)
 $ 8+10i+3=11+10i
 b)
-# Utveckla med andra kvadreringsregeln
+# Utveckla med kvadreringsregeln
 $ (1-2i)^2=1^2-2\cdot 1\cdot 2i+(2i)^2
 # Använd \(i^2=-1\)
 $ 1-4i-4=-3-4i
@@ -116,7 +116,7 @@ $ (3+2i)(4-i)=12-3i+8i-2i^2
 # Använd \(i^2=-1\)
 $ 12+5i+2=14+5i
 b)
-# Utveckla med andra kvadreringsregeln
+# Utveckla med kvadreringsregeln
 $ (3-i)^2=3^2-2\cdot 3\cdot i+i^2
 # Använd \(i^2=-1\)
 $ 9-6i-1=8-6i
@@ -276,7 +276,7 @@ $ (4+2i)(1-3i)=4-12i+2i-6i^2
 # Använd \(i^2=-1\)
 $ 4-10i+6=10-10i
 c)
-# Utveckla med andra kvadreringsregeln
+# Utveckla med kvadreringsregeln
 $ (2-i)^2=2^2-2\cdot 2\cdot i+i^2
 # Använd \(i^2=-1\)
 $ 4-4i-1=3-4i
@@ -384,7 +384,7 @@ $ (4-i)(1-2i)=4-8i-i+2i^2
 # Använd \(i^2=-1\)
 $ 4-9i-2=2-9i
 d)
-# Utveckla med andra kvadreringsregeln
+# Utveckla med kvadreringsregeln
 $ (2-3i)^2=2^2-2\cdot 2\cdot 3i+(3i)^2
 # Använd \(i^2=-1\)
 $ 4-12i-9=-5-12i
@@ -879,7 +879,7 @@ $ (3-2i)(1+4i)=3+12i-2i-8i^2
 # Använd \(i^2=-1\)
 $ 3+10i+8=11+10i
 c)
-# Utveckla med andra kvadreringsregeln
+# Utveckla med kvadreringsregeln
 $ (2-i)^2=2^2-2\cdot 2\cdot i+i^2
 # Använd \(i^2=-1\)
 $ 4-4i-1=3-4i

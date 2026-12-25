@@ -62,7 +62,7 @@ $ \frac AR=\frac{\frac{4ar}{3}}{2ar}=\frac23
 = \(\frac AR=\frac23\).
 ## 3.269
 ? Hur beräknar man en bestämd integral när man känner till en primitiv funktion?
-# Integralkalkylens fundamentalsats: \(\int_a^bf(x)\,dx=F(b)-F(a)\)
+# Integralkalkylens huvudsats: \(\int_a^bf(x)\,dx=F(b)-F(a)\)
 $ \int_1^5f(x)\,dx=F(5)-F(1)=11-3=8
 = Integralen är 8. Integralkalkylens fundamentalsats används.
 ## 3.419

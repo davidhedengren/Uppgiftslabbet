@@ -51,7 +51,7 @@ a)
 # Kedjeregeln: yttre derivatan gånger inre derivatan
 $ f'(x)=5(3x-2)^4\cdot3=15(3x-2)^4
 b)
-# Produktregeln: \((fg)'=f'g+fg'\)
+# Produktregeln: \((uv)'=u'v+uv'\)
 $ g'(x)=2x\cdot e^x+x^2\cdot e^x=e^x(x^2+2x)
 c)
 # Logaritmlagen: \(\ln(ab)=\ln a+\ln b\)
@@ -126,7 +126,7 @@ $ y'(0)=2e^0=2
 ## 2.136
 ? Vilken av funktionerna är en produkt och vilken är en kvot? Vilka har en inre funktion?
 a)
-# Produktregeln: \((fg)'=f'g+fg'\)
+# Produktregeln: \((uv)'=u'v+uv'\)
 $ f'(x)=2x\cdot e^{3x}+(x^2+1)\cdot3e^{3x}
 # Bryt ut \(e^{3x}\)
 $ f'(x)=e^{3x}(3x^2+2x+3)
@@ -197,7 +197,7 @@ Uttrycket växer med \(n\), så det finns bara en lösning.
 $ y'=-ax^{-2}=-\frac{a}{x^2}
 # Bestäm punkten och lutningen för \(x=2\)
 $ y(2)=\frac a2\qquad y'(2)=-\frac a4
-# Enpunktsformeln: \(y-y_1=k(x-x_1)\)
+# Enpunktsformen: \(y-y_1=k(x-x_1)\)
 $ y-\frac a2=-\frac a4(x-2)
 # Sätt in \((0, 3)\)
 $ 3-\frac a2=-\frac a4\cdot(-2)

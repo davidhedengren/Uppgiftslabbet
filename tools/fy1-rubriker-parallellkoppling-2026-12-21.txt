@@ -244,7 +244,7 @@ a)
 Båda lamporna sitter direkt mellan batteriets poler och har batteriets spänning.
 = 12 V över var och en.
 b)
-# Effekt: \(P=UI\), lös ut \(I\)
+# Elektrisk effekt: \(P=UI\), lös ut \(I\)
 $ I_1=\frac{24}{12}=2,0~A
 $ I_2=\frac{12}{12}=1,0~A
 = 2,0 A genom lampan på 24 W och 1,0 A genom lampan på 12 W.
@@ -428,7 +428,7 @@ $ R_2=\frac{9,0}{0,030}=300~Ω
 ? Alla lampor har spänningen 12 V. Hur stor är deras totala effekt?
 # Den totala effekten: \(P=P_1+P_2+P_3\)
 $ P=2,4+3,6+6,0=12,0~W
-# Effekt: \(P=UI\), lös ut \(I\)
+# Elektrisk effekt: \(P=UI\), lös ut \(I\)
 $ I=\frac{12,0}{12}=1,0~A
 
 ## 8.620
@@ -511,7 +511,7 @@ Varje lampa har batteriets spänning och drar sin egen ström. Fler lampor ger s
 Spänningen är densamma. När strömmen ökar är ersättningsresistansen mindre.
 
 ## 8.647
-# Effekt: \(P=UI\), lös ut \(I\)
+# Elektrisk effekt: \(P=UI\), lös ut \(I\)
 $ I=\frac{1200}{230}\approx5,22~A
 # Strömmen i huvudledningen: \(I=I_1+I_2+I_3+\dots\)
 Tre apparater:
@@ -557,7 +557,7 @@ $ R_2=\frac{6,0}{0,60}=10~Ω
 
 ## 8.675
 a)
-# Effekt: \(P=UI\), lös ut \(I\)
+# Elektrisk effekt: \(P=UI\), lös ut \(I\)
 Båda lamporna har spänningen 230 V och utvecklar 40 W och 60 W. Tillsammans blir det 100 W.
 $ I=\frac{100}{230}\approx0,43~A
 = 0,43 A.

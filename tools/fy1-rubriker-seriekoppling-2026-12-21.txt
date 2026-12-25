@@ -37,7 +37,7 @@ $ P_1=220\cdot0,020^2=0,088~W
 $ P_2=330\cdot0,020^2=0,132~W
 = 0,088 W i 220 Ω och 0,132 W i 330 Ω.
 d)
-# Effekt: \(P=UI\)
+# Elektrisk effekt: \(P=UI\)
 $ P=11\cdot0,020=0,22~W
 = 0,22 W.
 
@@ -96,7 +96,7 @@ b)
 Strömmen är 40 mA = 0,040 A.
 $ R=\frac{12}{0,040}=300~Ω
 c)
-# Effekt: \(P=UI\)
+# Elektrisk effekt: \(P=UI\)
 $ P=12\cdot0,040=0,48~W
 
 ## 8.248
