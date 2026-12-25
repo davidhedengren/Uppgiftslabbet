@@ -21,10 +21,11 @@ test('fy2 3.161–3.172: ledaren syns i figuren och facit följer F = IL × B',(
 });
 
 test('fy2 spolar och slingor: pilarna i figuren går åt samma håll som texten',()=>{
-  const ids=[185,186,187,188,189,190,191,192,...Array.from({length:12},(_,i)=>209+i)].map(k=>`3.${k}`);
+  const ids=[185,186,187,188,189,190,191,192,209,210,211,212,215,217,218,219,220].map(k=>`3.${k}`); // 3.213, 3.214 och 3.216 har ingen figur sedan omgång 333
   for(const id of ids){
-    const t=hitta(fy2,id),text=utanSvg(t.t);
-    const medurs=/medurs/.test(text);assert.notEqual(medurs,/moturs/.test(text),id);
+    const t=hitta(fy2,id),text=utanSvg(t.t),namn=t.t.match(/aria-label="([^"]*)"/)[1];
+    const medurs=/medurs/.test(namn);assert.notEqual(medurs,/moturs/.test(namn),id);
+    if(/medurs|moturs/.test(text))assert.equal(/medurs/.test(text),medurs,id); // texten och figurens beskrivning säger samma sak
     const c=t.t.match(/<circle cx="(\d+)" cy="(\d+)" r="66"/);assert.ok(c,id);
     const [cx,cy]=[+c[1],+c[2]];
     const pilar=[...t.t.matchAll(/<polygon points="([^"]+)" fill="#b54b42"/g)].map(m=>m[1].split(' ').map(p=>p.split(',').map(Number)));

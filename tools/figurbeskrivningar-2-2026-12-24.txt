@@ -883,8 +883,6 @@ mato1 1.955 989cb95aad | Portokostnad med hopp efter två kilogram. Den första 
 fy2 2.18 4e965d5eb4 | Läge-tid-diagram för en harmonisk svängning. Kurvan börjar i 0 vid t = 0, når 6 cm vid 0,3 s och −6 cm vid 0,9 s och når 6 cm igen vid 1,5 s.
 fy2 3.221 ab03c54b0b | En spole sedd rakt framifrån. Den synliga änden är märkt N, och punkten P är i spolens mitt.
 fy2 3.222 a9f7e3f616 | En spole sedd rakt framifrån. Den synliga änden är märkt S, och punkten P är i spolens mitt.
-fy2 3.223 c384c7a933 | En strömslinga sedd rakt framifrån. Den synliga sidan är märkt N, och punkten P är i slingans mitt.
-fy2 3.224 d880b37444 | En strömslinga sedd rakt framifrån. Den synliga sidan är märkt S, och punkten P är i slingans mitt.
 fy2 3.229 5fd27f9abe | En stångmagnet med N till vänster och S till höger. Punkten P ligger till vänster om magneten.
 fy1 2.92 1c85e8556f | Åtta mätpunkter med volymen i cm³ först och massan i g sedan: (2,9; 11,2), (5,5; 13,1), (8,4; 19,4), (11,3; 32,9), (14,2; 37,5), (17; 49,5), (19,9; 50,6) och (22,6; 61,7).
 fy1 2.93 b230442595 | Åtta mätpunkter med volymen i cm³ först och massan i g sedan: (1,7; 14,8), (3,2; 17,1), (4,9; 39,7), (6,6; 43,6), (8,3; 53,5), (9,9; 73,6), (11,6; 79) och (13,2; 94,2).

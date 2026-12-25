@@ -75,23 +75,25 @@ Mitt nedanför magneten går fältet från den vänstra nordpolen mot den högra
 # Nordänden pekar i fältets riktning
 = Kompassnålens nordände pekar åt höger.
 ## 3.233
-? Hur går fältet utanför en stavmagnet? Åt vilket håll går det i punkten P?
+? Vilken pol ligger närmast kompassen? Går fältet ut från den polen eller in mot den?
 # Fältet utanför en stavmagnet går från N till S
-Till vänster om sydpolen går fältet in mot magneten.
+Kompassen ligger bredvid S. Där går fältet in mot magneten.
 # Nordänden pekar i fältets riktning
-= Kompassnålens nordände pekar åt höger.
+Alvas svar hade stämt om N hade legat närmast kompassen.
+= Nej, nordänden pekar åt höger, mot magneten.
 ## 3.234
-? Hur går fältet utanför en stavmagnet? Åt vilket håll går det i punkten P?
-# Fältet utanför en stavmagnet går från N till S
-Till höger om nordpolen går fältet ut från magneten.
+? Vilken pol ligger närmast kompassen när magneten har vänts? Hur går fältet vid den polen?
+# Efter vändningen ligger S närmast kompassen
+Fältet utanför en stavmagnet går från N till S. Vid S går det in mot magneten.
 # Nordänden pekar i fältets riktning
-= Kompassnålens nordände pekar åt höger.
+Magneten ligger till vänster om P, så nålen vänder ett halvt varv.
+= Nordänden pekar åt vänster.
 ## 3.235
-? Hur går fältet utanför en stavmagnet? Åt vilket håll går det i punkten P?
+? Från vilken pol till vilken går fältet utanför magneten? Är det någon skillnad mellan de två sidorna?
 # Fältet utanför en stavmagnet går från N till S
-Mitt ovanför magneten går fältet från den högra nordpolen mot den vänstra sydpolen.
+N ligger till höger och S till vänster. Fältet går därför åt vänster på båda sidor om magneten.
 # Nordänden pekar i fältets riktning
-= Kompassnålens nordände pekar åt vänster.
+= Nordänden pekar åt vänster både i P och i Q.
 ## 3.236
 ? Hur går fältet utanför en stavmagnet? Åt vilket håll går det i punkten P?
 # Fältet utanför en stavmagnet går från N till S
@@ -111,11 +113,12 @@ Nedanför sydpolen i bilden går fältet in mot magneten.
 # Nordänden pekar i fältets riktning
 = Kompassnålens nordände pekar uppåt.
 ## 3.239
-? Hur går fältet utanför en stavmagnet? Åt vilket håll går det i punkten P?
-# Fältet utanför en stavmagnet går från N till S
-Till vänster om magnetens mitt går fältet från nordpolen överst mot sydpolen nederst.
-# Nordänden pekar i fältets riktning
-= Kompassnålens nordände pekar nedåt.
+? Hur går fältet vid N och vid S? Hur går det vid sidan av magneten?
+# Vid polerna går fältet ut från N och in mot S
+I A går fältet uppåt, bort från N. I C går det också uppåt, in mot S.
+# Vid magnetens sidor går fältet från N till S
+I B och D går fältet därför nedåt.
+= Nordänden pekar uppåt i A och C.
 ## 3.240
 ? Hur går fältet utanför en stavmagnet? Åt vilket håll går det i punkten P?
 # Fältet utanför en stavmagnet går från N till S

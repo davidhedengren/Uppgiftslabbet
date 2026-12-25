@@ -71,7 +71,6 @@ TEXT = {
         '3.1600': [(' Svara i areaenheter.', '')],
     },
     'uppgiftermato2.js': {
-        **{i: [('. Svara i intervallet', ' i intervallet')] for i in ('4.151', '4.152', '4.153', '4.154', '4.155')},
         **{i: [('. Svara i polär form.', ' i polär form.')] for i in ('4.259', '4.260', '4.261', '4.262')},
         '1.138': [('<p>Bestäm tecknet på uttrycket. Svara med <strong>+</strong> eller <strong>−</strong>.</p>',
                    '<p>Bestäm tecknet på uttrycket.</p>')],

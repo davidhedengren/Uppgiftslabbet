@@ -523,9 +523,9 @@
 ## 1.524
 ? Har de tre i arbetslaget olika roller? Vad betyder det för ordningen?
 ## 1.526
-? Vad är \(n\) och vad är \(k\) i binomialkoefficienten? Finns det lika många sätt att välja bort 3 klubbor?
+? Vad är \(n\) och vad är \(k\) i binomialkoefficienten? Finns det lika många sätt att välja vilka som tar bussen?
 ## 1.527
-? Hur många ordnade urval finns det? Hur många av dem ger samma grupp?
+? Hur många ordnade urval finns det? Hur många av dem ger samma kryss?
 ## 1.528
 ? Hur många par får du om ordningen räknas? Hur många gånger räknas varje par då?
 ## 1.529

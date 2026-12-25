@@ -19,25 +19,31 @@ Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur pappret
 Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i pappret.
 = Magnetfältet pekar in i pappret.
 ## 3.189
-? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?
-# Högerhandsregeln för en spole
-Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur pappret.
-= Magnetfältet pekar ut ur pappret.
+? Lägg höger hand på bordet så att fingrarna följer strömmen. Åt vilket håll pekar tummen?
+# Högerhandsregeln för en slinga
+Sett ovanifrån böjs fingrarna moturs längs strömmen. Tummen pekar då rakt upp från bordet.
+= Magnetfältet pekar rakt uppåt.
 ## 3.190
-? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?
+? Vad visar fingrarna i högerhandsregeln, och vad visar tummen?
 # Högerhandsregeln för en spole
 Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i pappret.
+# Strömmen går runt, men fältet går rakt genom spolen
+Fältets riktning är tummens riktning, inte fingrarnas.
 = Magnetfältet pekar in i pappret.
 ## 3.191
-? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?
-# Högerhandsregeln för en spole
-Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur pappret.
-= Magnetfältet pekar ut ur pappret.
+? Vad bestämmer fältets riktning? Vad bestämmer bara hur starkt det är?
+# Högerhandsregeln för en slinga
+Fält in i pappret betyder att tummen pekar bort från dig. Då böjs fingrarna medurs.
+# Strömmen går moturs från början
+Strömmen måste alltså byta riktning. Strömmens storlek, antalet varv och radien ändrar bara fältets styrka.
+= Strömmens riktning ska vändas.
 ## 3.192
-? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?
-# Högerhandsregeln för en spole
+? Åt vilket håll går fältet genom slingan? På vilken sida av slingan står du nu?
+# Framifrån: högerhandsregeln för en slinga
 Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i pappret.
-= Magnetfältet pekar in i pappret.
+# Bakifrån ser du slingan från andra hållet
+Strömmen går då moturs. Fältet går från framsidan till baksidan, alltså mot dig.
+= Strömmen går moturs och magnetfältet pekar mot dig.
 ## 3.209
 ? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen? Vid vilken pol lämnar fältlinjerna spolen?
 # Högerhandsregeln för en spole
@@ -51,38 +57,44 @@ Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i p
 Vid sydpolen går fältlinjerna in i spolen.
 = Den synliga änden är en sydpol.
 ## 3.213
-? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen? Vid vilken pol lämnar fältlinjerna spolen?
-# Högerhandsregeln för en spole
-Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur pappret.
-Vid nordpolen går fältlinjerna ut ur spolen.
-= Den synliga änden är en nordpol.
+? Vid vilken pol lämnar fältlinjerna en magnet?
+# Fältlinjer går ut ur nordpolen och in i sydpolen
+Här går de ut.
+= Änden är en nordpol.
 ## 3.214
-? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen? Vid vilken pol lämnar fältlinjerna spolen?
+? Vad händer när två lika poler förs mot varandra? Vad händer med två olika?
+# Olika poler dras till varandra
+Stavmagnetens nordpol dras alltså mot en sydpol.
+= Änden är en sydpol.
+## 3.217
+? Vilken pol är den synliga änden? Vilka poler dras till varandra?
 # Högerhandsregeln för en spole
 Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i pappret.
-Vid sydpolen går fältlinjerna in i spolen.
-= Den synliga änden är en sydpol.
-## 3.217
-? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen? Vid vilken pol lämnar fältlinjerna spolen?
+Fältlinjerna går in i den synliga änden, som alltså är en sydpol.
+# Olika poler dras till varandra
+Spolens sydpol drar till sig nålens nordpol.
+= Nålens nordpol dras mot spolen.
+## 3.218
+? Vilken pol är den synliga änden? Vilka poler dras till varandra?
 # Högerhandsregeln för en spole
 Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur pappret.
-Vid nordpolen går fältlinjerna ut ur spolen.
-= Den synliga änden är en nordpol.
-## 3.218
-? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen? Vid vilken pol lämnar fältlinjerna spolen?
-# Högerhandsregeln för en spole
-Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i pappret.
-Vid sydpolen går fältlinjerna in i spolen.
-= Den synliga änden är en sydpol.
+Fältlinjerna går ut ur den synliga änden, som alltså är en nordpol.
+# Olika poler dras till varandra
+Spolens nordpol drar till sig nålens sydpol.
+= Nålens sydpol vänder sig mot spolen.
 ## 3.211
-? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?
+? Vad händer med fältets riktning när strömmen ökar? Åt vilket håll pekar höger tumme när fingrarna följer strömmen?
 # Högerhandsregeln för en spole
 Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur bildplanet.
+# Strömmen har samma riktning som förut
+Fältet blir dubbelt så starkt, men riktningen ändras inte.
 = Magnetfältet går ut ur bildplanet.
 ## 3.212
-? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?
+? Åt vilket håll går spolens eget fält? Förstärker järnet det fältet eller vänder det?
 # Högerhandsregeln för en spole
 Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i bildplanet.
+# Järnet magnetiseras längs spolens fält
+Fältet blir mycket starkare men behåller sin riktning.
 = Magnetfältet går in i bildplanet.
 ## 3.215
 ? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?
@@ -90,10 +102,10 @@ Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i b
 Fingrarna böjs moturs längs strömmen. Tummen pekar då mot dig, ut ur pappret.
 = Fältlinjerna går ut ur den synliga änden.
 ## 3.216
-? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?
-# Högerhandsregeln för en spole
-Fingrarna böjs medurs längs strömmen. Tummen pekar då bort från dig, in i pappret.
-= Fältlinjerna går in i den synliga änden.
+? Åt vilket håll går fältlinjerna utanför en stavmagnet, från vilken pol till vilken?
+# Fältlinjer går ut ur nordpolen och in i sydpolen
+Utanför magneten går de från nordpolen till sydpolen.
+= Fältlinjerna går in i sydpolen.
 ## 3.219
 ? Åt vilket håll går strömmen när den har vänts? Låt höger hands fingrar följa strömmen. Åt vilket håll pekar tummen?
 # Strömmen vänds
@@ -125,19 +137,19 @@ Där ska fältet alltså peka bort från dig.
 Tummen pekar bort från dig, in i pappret, längs fältet. Fingrarna böjs då medurs.
 = Strömmen måste gå medurs.
 ## 3.223
-? Åt vilket håll ska fältet peka vid den synliga änden? Hur böjs då höger hands fingrar?
-# Vid nordpolen går fältlinjerna ut ur slingan
-Där ska fältet alltså peka mot dig.
+? Vilken pol är slingans sida mot magneten? Åt vilket håll går fältlinjerna där?
+# Lika poler stöter bort varandra
+Slingans sida mot magneten är alltså en nordpol. Där går fältlinjerna ut ur slingan, mot magneten.
 # Högerhandsregeln för en slinga
-Tummen pekar ut mot dig längs fältet. Fingrarna böjs då moturs.
-= Strömmen måste gå moturs.
+Tummen pekar mot magneten längs fältet. Sett från magneten böjs fingrarna då moturs.
+= Strömmen går moturs sedd från magneten.
 ## 3.224
-? Åt vilket håll ska fältet peka vid den synliga änden? Hur böjs då höger hands fingrar?
-# Vid sydpolen går fältlinjerna in i slingan
-Där ska fältet alltså peka bort från dig.
+? Vilken pol är slingans sida mot magneten? Åt vilket håll går fältlinjerna där?
+# Olika poler dras till varandra
+Slingans sida mot magneten är alltså en sydpol. Där går fältlinjerna in i slingan, bort från magneten.
 # Högerhandsregeln för en slinga
-Tummen pekar bort från dig, in i pappret, längs fältet. Fingrarna böjs då medurs.
-= Strömmen måste gå medurs.
+Tummen pekar bort från magneten längs fältet. Sett från magneten böjs fingrarna då medurs.
+= Strömmen går medurs sedd från magneten.
 ## 3.225
 ? Rikta höger tumme längs fältet. Åt vilket håll böjs fingrarna?
 # Högerhandsregeln för en spole
@@ -149,15 +161,17 @@ Tummen pekar ut mot dig längs fältet. Fingrarna böjs då moturs.
 Tummen pekar bort från dig, in i pappret, längs fältet. Fingrarna böjs då medurs.
 = Strömmen går medurs.
 ## 3.227
-? Rikta höger tumme längs fältet. Åt vilket håll böjs fingrarna?
+? Rikta höger tumme uppåt. Åt vilket håll böjs fingrarna när du ser dem ovanifrån?
 # Högerhandsregeln för en slinga
-Tummen pekar ut mot dig längs fältet. Fingrarna böjs då moturs.
-= Strömmen går moturs.
+Tummen pekar rakt uppåt längs fältet. Sett ovanifrån böjs fingrarna då moturs.
+= Strömmen ska gå moturs.
 ## 3.228
-? Rikta höger tumme längs fältet. Åt vilket håll böjs fingrarna?
+? Åt vilket håll ska slingans eget fält peka? Åt vilket håll böjs höger hands fingrar när tummen pekar dit?
+# Slingans fält ska peka rakt nedåt i mitten
+Då läggs det till den nedåtriktade delen av jordens fält.
 # Högerhandsregeln för en slinga
-Tummen pekar bort från dig, in i pappret, längs fältet. Fingrarna böjs då medurs.
-= Strömmen går medurs.
+Tummen pekar nedåt, bort från den som ser slingan ovanifrån. Fingrarna böjs då medurs.
+= Strömmen ska gå medurs.
 ## 3.34
 ? Vilka storheter bestämmer fältet i en lång spole? Hur beror fältet på strömmen?
 # Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\)

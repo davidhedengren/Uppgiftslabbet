@@ -219,7 +219,7 @@
 4.443 | Sidan är \(10\) cm.
 4.448 | Den andra vinkeln är \(150^\circ\).
 4.449 | Avståndet är \(6\) m.
-4.450 | Arean är cirka \(24{,}2\) cm².
+4.450 | Glasbitens area är cirka \(24{,}2\) cm².
 4.451 | Arean är \(10\) cm².
 4.462 | Arean är cirka \(7{,}7\) cm².
 4.467 | Arean är \(3{,}0\) cm².

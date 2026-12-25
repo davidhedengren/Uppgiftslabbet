@@ -154,13 +154,13 @@ Strömmen skapar ett fält ut ur pappret.
 Tummen pekar ut ur pappret längs slingans eget fält. Fingrarna böjer sig då moturs.
 = Den inducerade strömmen går moturs.
 ## 3.196
-? Ökar eller minskar flödet genom slingan? Åt vilket håll måste slingans eget fält då peka?
-# Flödet in i pappret minskar
+? Vill slingan stöta bort magneten eller hålla kvar den? Vilken pol får då sidan närmast magneten?
+# Flödet genom slingan minskar när magneten avlägsnar sig
 # Lenz lag: strömmen motverkar flödesändringen
-Strömmen skapar ett fält in i pappret.
+Slingan drar i magneten för att hålla kvar den. Sidan mot magneten blir därför en sydpol, där fältet går in i slingan, bort från magneten.
 # Högerhandsregeln
-Tummen pekar in i pappret längs slingans eget fält. Fingrarna böjer sig då medurs.
-= Den inducerade strömmen går medurs.
+Tummen pekar bort från magneten. Sett från magneten böjer sig fingrarna då medurs.
+= Den inducerade strömmen går medurs sedd från magneten.
 ## 3.197
 ? Ändras flödet när slingans area ändras, även om fältstyrkan är konstant?
 # Flödet ut ur bilden ökar
@@ -203,45 +203,48 @@ Strömmen skapar ett fält ut ur bilden. Den går moturs.
 Strömmen byter riktning om flödet ökar i stället för att minska. En snabbare minskning eller en annan resistans ändrar bara strömmens storlek.
 = Fältet ska öka i stället för att minska.
 ## 3.203
-? Ökar eller minskar flödet genom slingan? Åt vilket håll måste slingans eget fält då peka?
+? Hur ändras flödet genom slingan när den dras in? Vilket fält motverkar den ändringen?
 # Flödet in i pappret ökar
+En allt större del av slingan ligger i fältet.
 # Lenz lag: strömmen motverkar flödesändringen
 Strömmen skapar ett fält ut ur pappret.
 # Högerhandsregeln
 Tummen pekar ut ur pappret längs slingans eget fält. Fingrarna böjer sig då moturs.
 = Den inducerade strömmen går moturs.
 ## 3.204
-? Ökar eller minskar flödet genom slingan? Åt vilket håll måste slingans eget fält då peka?
-# Flödet in i pappret minskar
+? Vad händer med flödet genom slingan när arean minskar? Vilket fält motverkar den ändringen?
+# Mindre area ger mindre flöde: \(\Phi=BA\)
+Flödet in i pappret minskar, trots att fältet är konstant.
 # Lenz lag: strömmen motverkar flödesändringen
 Strömmen skapar ett fält in i pappret.
 # Högerhandsregeln
 Tummen pekar in i pappret längs slingans eget fält. Fingrarna böjer sig då medurs.
 = Den inducerade strömmen går medurs.
 ## 3.205
-? Ökar eller minskar flödet genom slingan? Åt vilket håll måste slingans eget fält då peka?
-# Flödet ut ur pappret ökar
+? Vill slingan stöta bort magneten eller hålla kvar den? Vilken pol får då sidan närmast magneten?
+# Flödet genom slingan ökar när magneten närmar sig
 # Lenz lag: strömmen motverkar flödesändringen
-Strömmen skapar ett fält in i pappret.
+Slingan stöter bort magneten. Sidan mot magneten blir därför en sydpol, där fältet går in i slingan, bort från magneten.
 # Högerhandsregeln
-Tummen pekar in i pappret längs slingans eget fält. Fingrarna böjer sig då medurs.
-= Den inducerade strömmen går medurs.
+Tummen pekar bort från magneten. Sett från magneten böjer sig fingrarna då medurs.
+= Den inducerade strömmen går medurs sedd från magneten.
 ## 3.206
-? Ökar eller minskar flödet genom slingan? Åt vilket håll måste slingans eget fält då peka?
+? Hur ändras flödet genom slingan när den dras ut? Vilket fält motverkar den ändringen?
 # Flödet ut ur pappret minskar
+En allt mindre del av slingan ligger i fältet.
 # Lenz lag: strömmen motverkar flödesändringen
 Strömmen skapar ett fält ut ur pappret.
 # Högerhandsregeln
 Tummen pekar ut ur pappret längs slingans eget fält. Fingrarna böjer sig då moturs.
 = Den inducerade strömmen går moturs.
 ## 3.207
-? Ökar eller minskar flödet genom slingan? Åt vilket håll måste slingans eget fält då peka?
-# Flödet in i pappret ökar
+? Vill slingan stöta bort magneten eller hålla kvar den? Vilken pol får då sidan närmast magneten?
+# Flödet genom slingan ökar när magneten närmar sig
 # Lenz lag: strömmen motverkar flödesändringen
-Strömmen skapar ett fält ut ur pappret.
+Slingan stöter bort magneten. Sidan mot magneten blir därför en nordpol, där fältet går ut ur slingan, mot magneten.
 # Högerhandsregeln
-Tummen pekar ut ur pappret längs slingans eget fält. Fingrarna böjer sig då moturs.
-= Den inducerade strömmen går moturs.
+Tummen pekar mot magneten. Sett från magneten böjer sig fingrarna då moturs.
+= Den inducerade strömmen går moturs sedd från magneten.
 ## 3.208
 ? Ökar eller minskar flödet genom slingan? Åt vilket håll måste slingans eget fält då peka?
 # Flödet in i pappret minskar

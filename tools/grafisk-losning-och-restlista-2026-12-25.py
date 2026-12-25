@@ -22,8 +22,6 @@ AXELTAL = {'2.18': [('1,2', '156.4', '163.5'), ('2,4', '266.8', '274')], '2.28':
 NAMN = {
     '3.221': 'En spole sedd rakt framifrån. Den synliga änden är märkt N, och punkten P är i spolens mitt.',
     '3.222': 'En spole sedd rakt framifrån. Den synliga änden är märkt S, och punkten P är i spolens mitt.',
-    '3.223': 'En strömslinga sedd rakt framifrån. Den synliga sidan är märkt N, och punkten P är i slingans mitt.',
-    '3.224': 'En strömslinga sedd rakt framifrån. Den synliga sidan är märkt S, och punkten P är i slingans mitt.',
     '3.229': 'En stångmagnet med N till vänster och S till höger. Punkten P ligger till vänster om magneten.',
 }
 

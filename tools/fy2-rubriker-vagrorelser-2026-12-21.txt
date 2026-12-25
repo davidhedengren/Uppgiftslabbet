@@ -141,15 +141,15 @@ Inga vågtoppar försvinner eller skapas vid gränsen. Lika många toppar per se
 $ y=3,2+(-1,7)=1,5~cm
 = Utslaget är 1,5 cm.
 ## 2.187
-? Vad händer med utslagen när två pulser överlappar? Vad betyder minustecknet?
+? Vad händer med utslagen när två vågor överlappar? Vad betyder minustecknet?
 # Superpositionsprincipen: utslagen läggs ihop
 $ y=-2,5+(-4)=-6,5~cm
-= Utslaget är −6,5 cm.
+= Bojens utslag är −6,5 cm.
 ## 2.188
-? Vad händer med utslagen när två pulser överlappar?
+? Vad händer med utslagen när två vågor överlappar?
 # Superpositionsprincipen: utslagen läggs ihop
-$ y=5+2,5=7,5~cm
-= Utslaget är 7,5 cm.
+$ y=5,0+2,5=7,5~cm
+= Vattnet når 7,5 cm över den lugna ytan.
 ## 2.302
 ? Vilken storhet är densamma på båda sidor om gränsen? Hur hör vinklarna ihop med farterna?
 # Brytningslagen: \(\dfrac{\sin\alpha_1}{\sin\alpha_2}=\dfrac{v_1}{v_2}\)

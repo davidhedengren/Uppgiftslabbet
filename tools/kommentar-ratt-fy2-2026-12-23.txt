@@ -18,10 +18,10 @@
 3.186|Låt höger hands fingrar följa strömmen medurs. Då pekar tummen bort från dig.
 3.187|Fingrarna följer strömmen moturs, och tummen visar fältet mot dig.
 3.188|Fingrarna följer strömmen medurs, och tummen visar fältet bort från dig.
-3.189|Moturs ström ger ett fält mot dig genom spolens mitt.
+3.189|Fingrarna följer strömmen moturs, och tummen pekar upp från bordet.
 3.190|Medurs ström ger ett fält bort från dig genom öppningen.
-3.191|Moturs ström ger ett fält som kommer ut mot dig i slingans mitt.
-3.192|Medurs ström ger ett fält som går bort från dig i slingans mitt.
+3.191|Medurs ström ger ett fält in i pappret i slingans mitt.
+3.192|Moturs ström hör ihop med ett fält mot den som tittar, från vilken sida man än ser slingan.
 5.1|Högre temperatur ger kortare våglängd enligt Wiens lag.
 5.7|Kvar blir stjärnans lilla heta kärna, där fusionen har upphört.
 5.10|Alla linjer har flyttats mot längre våglängder, alltså rödförskjutning.
@@ -38,12 +38,12 @@
 3.231|Fältet går från nordpolen till vänster mot sydpolen till höger.
 3.232|Fältet i P går åt höger, från A mot B. Utanför magneten går fältet från nordpol till sydpol.
 3.233|Fältet går in mot sydpolen, som ligger till höger om kompassen.
-3.234|Fältet går ut från nordpolen och fortsätter åt höger.
-3.235|Fältet går från nordpolen till höger mot sydpolen till vänster.
+3.234|S ligger nu närmast kompassen, och fältet går in mot S.
+3.235|Fältet går från N till S på båda sidor om magneten.
 3.236|Fältet i P går åt vänster, från B mot A. Utanför magneten går fältet från nordpol till sydpol.
 3.237|Fältet går ut från nordpolen och fortsätter uppåt i bilden.
 3.238|Fältet i P går in mot B, så B är sydpol. Då är A nordpol.
-3.239|Vid sidan av magneten går fältet från nordpolen överst till sydpolen nederst.
+3.239|Fältet går uppåt från N i A och uppåt mot S i C.
 3.240|Fältet går nedåt på båda sidor om magneten, från N till S.
 3.173|Högerhandens tumme pekar åt höger och fingrarna mot dig. Handflatan vänds nedåt.
 3.174|Högerhandens tumme pekar uppåt och fingrarna mot dig. Handflatan vänds åt höger.

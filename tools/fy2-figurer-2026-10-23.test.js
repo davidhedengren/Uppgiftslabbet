@@ -9,6 +9,7 @@ const vectors=(q,color)=>[...q.t.matchAll(/<path\b[^>]*>/g)].map(m=>m[0]).filter
 test('Kompassernas facit följer fältet från N till S vid den utritade positionen',()=>{
  for(let n=230;n<=240;n++){
   if([232,236,238].includes(n))continue; // visar nålen och frågar efter polen sedan 2026-12-24, se tvillingkort-flerval-2026-12-24.test.js
+  if([233,234,235,239].includes(n))continue; // egna frågor sedan 2026-12-25, se kompass-vid-stavmagnet-2026-12-25.test.js
   const q=get(`3.${n}`),ts=texts(q),N=ts.find(t=>t.text==='N'),S=ts.find(t=>t.text==='S');
   const ring=[...q.t.matchAll(/<circle\b[^>]*>/g)].map(m=>m[0]).find(t=>attr(t,'r')==='23');assert.ok(ring,q.id);
   const P=[+attr(ring,'cx'),+attr(ring,'cy')];
@@ -17,7 +18,7 @@ test('Kompassernas facit följer fältet från N till S vid den utritade positio
   const contribution=(pole,sign)=>{const dx=P[0]-pole.x,dy=P[1]-(pole.y-offset),r=Math.hypot(dx,dy);return [sign*dx/r**3,sign*dy/r**3];};
   const a=contribution(N,1),b=contribution(S,-1),F=[a[0]+b[0],a[1]+b[1]];
   const answer=Math.abs(F[0])>Math.abs(F[1])?(F[0]>0?'höger':'vänster'):(F[1]>0?'nedåt':'uppåt');assert.equal(q.alternativ.find(a=>a.ratt).txt,answer,q.id); // flervalskort sedan 2026-10-24
-  assert.match(q.t,/ovanifrån/);assert.match(q.t,/Bortse från jordens magnetfält/);assert.match(q.t,/Kompassen visas utan nål/);
+  assert.match(q.t,/ovanifrån/);assert.match(q.t,/Bortse från jordens magnetfält/);assert.match(q.t,/ritad utan nål/);
  }
 });
 test('Hastighetsfiltret har motriktade krafter och riktningsfrågan har en centrerad jon',()=>{

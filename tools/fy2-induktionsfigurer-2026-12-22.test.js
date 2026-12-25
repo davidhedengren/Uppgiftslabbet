@@ -22,7 +22,7 @@ test('Örsted – strömsymbol och P ger rätt riktning med högerhandsregeln',(
 });
 
 test('Lenz lag – kryss och punkter stämmer med frågan och strömriktningen',()=>{
-  for(const n of [193,194,195,196,203,204,205,206,207,208]){
+  for(const n of [193,194,195,208]){ // 3.196 och 3.203–3.207 prövas i slingor-i-nya-situationer-2026-12-25.test.js
     const id='3.'+n, intro=q(id).t.split('<svg')[0], ut=intro.includes('ut ur');
     assert.equal((fig(id).match(/r="4"/g)||[]).length,ut?5:0,id);
     assert.equal((fig(id).match(/<line /g)||[]).length,ut?0:10,id);

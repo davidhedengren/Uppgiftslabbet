@@ -23,6 +23,6 @@ test('axeltalen i Fy2 2.18 och 2.28 ligger bredvid kurvan', () => {
 });
 
 test('polfigurerna i Fy2 har en beskrivning', () => {
-  for (const [id, ord] of [['3.221', /märkt N/], ['3.222', /märkt S/], ['3.223', /märkt N/], ['3.224', /märkt S/], ['3.229', /N till vänster/]])
+  for (const [id, ord] of [['3.221', /märkt N/], ['3.222', /märkt S/], ['3.223', /N närmast/], ['3.224', /N närmast/], ['3.229', /N till vänster/]])
     assert.match((svg(FY2.get(id)).match(/^<svg[^>]* aria-label="([^"]*)"/) || [])[1] || '', ord, id);
 });
