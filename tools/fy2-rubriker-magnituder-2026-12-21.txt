@@ -64,7 +64,7 @@ $ m=-1,50+5\lg\frac{20,0}{10}\approx0,0051
 $ \lg\frac{d}{10}=\frac{8,00-3,00}{5}=1
 $ d=10\cdot10^1=100~pc
 $ p=\frac{1}{100}=0,0100''
-= A: d = 10,0 pc och M = +1,00. B: p = 0,0400″ och M = +2,01. C: d = 20,0 pc och m = 0,01. D: d = 100 pc och p = 0,0100″.
+= A: d = 10,0 pc och M = +1,00. B: p = 0,0400″ och M = +2,01. C: d = 20,0 pc och m = +0,01. D: d = 100 pc och p = 0,0100″.
 ## 5.29
 ? Hur mycket får magnituden öka? Hur många gånger så långt bort motsvarar det?
 # Samma stjärna på två avstånd: \(m_2-m_1=5\lg\dfrac{d_2}{d_1}\)

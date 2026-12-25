@@ -28,7 +28,7 @@ BYT = {
         '4.720': [('Hur stort är luftmotståndet i varje fall?', 'Hur stort är luftmotståndet?')],
         '4.735': [('Beräkna gravitationskraften mellan föremålen i varje par. Avstånden mäts mellan tyngdpunkterna.', 'Beräkna gravitationskraften. Avståndet mäts mellan tyngdpunkterna.')],
         '4.736': [('Hur stor är gravitationskraften i varje fall?', 'Hur stor är gravitationskraften?')],
-        '4.742': [('För varje himlakropp anges massan \\(M\\) och radien \\(R\\).', 'Himlakroppen har massan \\(M\\) och radien \\(R\\).')],
+        '4.742': [('För varje himlakropp anges massan \\(M\\) och radien \\(R\\).', 'En himlakropp har massan \\(M\\) och radien \\(R\\).')],
         '4.747': [('Utgå från samma startläge i båda fallen. ', ''), (' Utgå från samma startläge i båda fallen.', '')],
         '4.751': [('Beräkna personens tyngd på var och en av följande planeter. Jämför massor och radier med jordens och bortse från rotationen.',
                    'Beräkna personens tyngd på en annan planet, där massan och radien jämförs med jordens. Bortse från rotationen.')],

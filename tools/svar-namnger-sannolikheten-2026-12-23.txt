@@ -320,7 +320,7 @@
 2.1454 | Den genomsnittliga förändringshastigheten är 1.
 2.1455 | Förändringskvoten är \(-1\).
 2.1456 | Den genomsnittliga förändringshastigheten är \(0{,}2\).
-2.1127 | \(f'(2)\approx4\).
+2.1127 | \(f'(3)\approx5\).
 2.1443 | Den genomsnittliga förändringshastigheten är 2.
 2.1446 | Förändringskvoten är \(-2\).
 2.1179 | Förändringskvoten är \(-3\).

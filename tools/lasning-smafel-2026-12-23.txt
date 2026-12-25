@@ -10,10 +10,10 @@
 2.185 | \[q=\frac{54}{162}=\frac13\] | \[k=\frac{54}{162}=\frac13\]
 2.185 | \(q=\frac13\). | \(k=\frac13\).
 # mato1
-2.725 | \(f'(x)=2ax\), alltså \(f'(2)=4a\)</p> | Tangentens lutning vid \(x=2\) är \(f'(2)\)</p>
-2.725 | \[4a=12\] | \[f'(x)=2ax\quad\Rightarrow\quad f'(2)=4a\]
-2.725 | Dela med 4</p> | Riktningskoefficienten är 12: \(f'(2)=12\)</p>
-2.725 | \[a=3\] | \[4a=12\quad\Rightarrow\quad a=3\]
+2.725 | \(f'(x)=2ax\), alltså \(f'(2)=4a\)</p> | Tangentens lutning vid \(x=3\) är \(f'(3)\)</p>
+2.725 | \[4a=12\] | \[f'(x)=2ax\quad\Rightarrow\quad f'(3)=6a\]
+2.725 | Dela med 4</p> | Riktningskoefficienten är 30: \(f'(3)=30\)</p>
+2.725 | \[a=3\] | \[6a=30\quad\Rightarrow\quad a=5\]
 2.726 | \(f'(-1)=2a\cdot(-1)=-2a\)</p> | Tangentens lutning vid \(x=-1\) är \(f'(-1)\)</p>
 2.726 | \[-2a=-8\] | \[f'(x)=2ax\quad\Rightarrow\quad f'(-1)=-2a\]
 2.726 | Dela med \(-2\)</p> | Riktningskoefficienten är \(-8\): \(f'(-1)=-8\)</p>

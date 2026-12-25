@@ -566,7 +566,7 @@ $ \lambda=\frac{2\cdot1,5}{3}=1,0~m
 $ v=500\cdot1,0=500~m/s
 # Våghastigheten: \(v=\sqrt{\dfrac{F_s}{\mu}}\), lös ut \(F_s\)
 $ F_s=\mu v^2=0,0012\cdot500^2=300~N
-= Spännkraften ska vara 300 N.
+= Spännkraften är 300 N.
 ## 2.415
 ? Vad kan du bestämma med två resonanser som följer på varandra? Vilken hastighet har vågen då?
 # Två resonanser som följer på varandra skiljer sig med grundtonen

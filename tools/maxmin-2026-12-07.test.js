@@ -71,7 +71,7 @@ test('tillämpningar räknas om', () => {
   nara(extrem((x) => x * (12 - 2 * x) ** 2, 0, 6).xmax, R('3.1344'), 1e-3);
   nara(extrem((I) => 12 * I - 2 * I * I, 0, 6).max, R('3.1345'));
   nara(extrem((p) => p * (600 - 4 * p), 0, 150).xmax, R('3.1346'), 1e-3);
-  nara(extrem((x) => x * (6 - 2 * x), 0, 3).max, R('3.1347'));
+  nara(extrem((x) => x * (12 - 4 * x), 0, 3).max, R('3.1347'));
 });
 
 test('stil och facitmall', () => {

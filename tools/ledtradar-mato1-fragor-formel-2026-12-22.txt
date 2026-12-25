@@ -957,7 +957,7 @@
 ? För vilket \(x\) är derivatan \(-2\)? Vad är \(f(x)\) där?
 
 ## 2.725
-? Vad är \(f'(2)\), uttryckt i \(a\)? Vad ska det vara lika med?
+? Vad är \(f'(3)\), uttryckt i \(a\)? Vad ska det vara lika med?
 
 ## 2.726
 ? Vad är \(f'(-1)\), uttryckt i \(a\)? Vad ska det vara lika med?
@@ -1861,7 +1861,7 @@
 ? Vad är derivatan när tangenten är horisontell? Vilken av lösningarna är positiv?
 
 ## 2.741
-? Vad är derivatan? För vilket \(x\) är den 8?
+? Vad är derivatan? För vilket \(x\) är den \(-14\)?
 
 ## 2.819
 ? Hur stor måste derivatan minst vara om funktionen alltid växer? För vilket \(x\) är derivatan minst?
@@ -3397,7 +3397,7 @@
 ? Vad är \(f(3{,}1)\)? Hur mycket större är det än \(f(3)\)?
 
 ## 2.1127
-? Hur mycket ökar funktionsvärdet från \(x=1{,}9\) till \(x=2{,}1\)?
+? Hur mycket ökar funktionsvärdet från \(x=2{,}9\) till \(x=3{,}1\)?
 
 ## 2.1129
 ? Vilken faktor finns i båda termerna i täljaren? Vad är kvar när \(h\) går mot 0?
