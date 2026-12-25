@@ -11,7 +11,7 @@
 3.206 | Uttrycken gäller samma positiva \(a\). Om \(a^{\frac{2}{3}}=16\), bestäm \(a^{\frac{1}{3}}\) och \(a\). | För ett positivt tal \(a\) gäller att \(a^{\frac{2}{3}}=16\). Bestäm \(a^{\frac{1}{3}}\) och \(a\).
 3.448 | Om 12 % av ett belopp är 30 kr, hur stort är då hela beloppet? | Tolv procent av ett belopp är 30 kr. Hur stort är hela beloppet?
 # matf1
-2.529 | Om \(a\equiv2\pmod 7\), vilken rest ger \(a+3\) vid division med 7? | För heltalet \(a\) gäller att \(a\equiv2\pmod 7\). Vilken rest får \(a+3\) vid division med 7?
+2.529 | Om \(a\equiv5\pmod 8\), vilken rest ger \(a+6\) vid division med 8? | För heltalet \(a\) gäller att \(a\equiv5\pmod 8\). Vilken rest får \(a+6\) vid division med 8?
 2.530 | Om \(a\equiv5\pmod 7\), vilken rest ger \(a+4\) vid division med 7? | Heltalet \(a\) ger resten 5 vid division med 7. Vilken rest ger \(a+4\) vid division med 7?
 2.531 | Om \(a\equiv3\pmod 6\), vilken rest ger \(2a\) vid division med 6? | För heltalet \(a\) gäller att \(a\equiv3\pmod 6\). Vilken rest får \(2a\) vid division med 6?
 2.532 | Om \(a\equiv4\pmod 9\), vilken rest ger \(a^2\) vid division med 9? | Heltalet \(a\) ger resten 4 vid division med 9. Vilken rest ger \(a^2\) vid division med 9?

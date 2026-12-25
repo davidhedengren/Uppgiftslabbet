@@ -202,7 +202,7 @@ Visa att om \(Q\) är falskt, så är \(P\) falskt. Det påståendet är logiskt
 = Visa \(\neg Q\Rightarrow\neg P\).
 ## 2.578
 ? Kan ett heltal vara både jämnt och udda?
-# Tolka resultatet
+# En motsägelse visar att antagandet är falskt
 Inget heltal är både jämnt och udda. Antagandet som ledde dit måste vara falskt.
 = Antagandet har lett till en motsägelse.
 ## 2.714

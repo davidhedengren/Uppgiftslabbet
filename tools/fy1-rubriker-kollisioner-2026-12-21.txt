@@ -42,7 +42,7 @@ Efter:
 $ \frac{0,50\cdot1,5^2}{2}+\frac{1,5\cdot1,5^2}{2}=2,25~J
 = Den lätta vagnen får hastigheten −1,5 m/s och den tunga 1,5 m/s. Rörelseenergin är 2,25 J både före och efter stöten.
 c)
-# Tolka minustecknet
+# Minustecknet visar riktningen
 Höger är positiv riktning. En negativ hastighet betyder att den lätta vagnen rullar åt vänster.
 # Varför den vänder: \(I=m\Delta v\)
 Båda vagnarna får lika stor impuls. Den lätta vagnens hastighet ändras därför tre gånger så mycket som den tungas. Ändringen räcker för att både stoppa och vända den.
@@ -148,7 +148,7 @@ Före krocken rör sig bara den första vagnen:
 $ E_k=\frac{3,0\cdot2,4^2}{2}=8,64~J
 Efter krocken rör sig bara den andra, med samma massa och samma fart:
 $ E_k=\frac{3,0\cdot2,4^2}{2}=8,64~J
-# Jämför
+# Jämför rörelseenergin före och efter
 Rörelseenergin är lika stor före och efter. Det är villkoret för en elastisk stöt.
 
 ## 5.34
@@ -398,7 +398,7 @@ $ u_1u_2=0
 # En av hastigheterna är noll
 Summan är 2,4 m/s, så den andra hastigheten är 2,4 m/s.
 c)
-# Tolka lösningarna
+# En lösning för läget före krocken och en för läget efter
 Om \(u_1=2,4\) m/s och \(u_2=0\) har ingenting ändrats. Det är läget före krocken.
 Om \(u_1=0\) och \(u_2=2,4\) m/s har vagn 1 stannat och vagn 2 rullar iväg. Vagnarna skiljs då åt.
 

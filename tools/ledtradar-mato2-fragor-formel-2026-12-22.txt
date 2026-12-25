@@ -1119,7 +1119,7 @@
 ## 3.504
 ? Hur bred är rektangeln mellan 2 och 6? Hur hög är den?
 ## 3.506
-? Hur hög är triangeln vid \(x=0,5\)? Vad är dess area?
+? Hur hög är triangeln vid \(x=0,3\)? Vad är dess area?
 ## 3.507
 ? Hur bred är rektangeln under grafen? Vilken area ska den ha?
 ## 3.508

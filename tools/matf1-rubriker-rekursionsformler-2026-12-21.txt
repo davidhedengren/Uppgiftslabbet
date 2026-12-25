@@ -303,11 +303,11 @@ $ S_{10}=\frac{10(10 400+8 240)}{2}=93 200
 ? Vad får du när du sätter in startvärdet i formeln?
 a)
 # Den rekursiva formeln ger nästa term ur den föregående
-$ B_1=1,15\cdot3 000-200=3 250
-$ B_2=1,15\cdot3 250-200=3 537,50
-$ B_3=1,15\cdot3 537,50-200\approx3 868
-Skulden växer eftersom räntan är större än betalningen.
-= Cirka 3 868 kr.
+$ B_1=1,015\cdot3 000-200=2 845
+$ B_2=1,015\cdot2 845-200\approx2 687,68
+$ B_3=1,015\cdot2 687,68-200\approx2 528
+Skulden minskar eftersom betalningen är större än räntan.
+= Cirka 2 528 kr.
 b)
 # Den rekursiva formeln ger nästa term ur den föregående
 $ p_1=1,03\cdot2 000+20=2 080

@@ -50,7 +50,7 @@ $ h=\sqrt2:\quad 2\sqrt2-3\sqrt2=-\sqrt2
 = \(\left(1-\sqrt2, \sqrt2\right)\) och \(\left(1+\sqrt2, -\sqrt2\right)\), ungefär \((-0,41;\ 1,41)\) och \((2,41;\ -1,41)\).
 ## 2.316
 ? Bestäm punkten och lutningen för varje tangent. Sätt sedan tangenternas uttryck lika.
-# Derivera
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ f'(x)=2x+2
 # Tangenten i \(x=-2\) med \(y-y_1=k(x-x_1)\)
 $ f(-2)=4-4-3=-3
@@ -311,7 +311,7 @@ $ (a+2)-(a-2)=4
 \(a\) tar ut sig, så avståndet är 4 oavsett \(a\).
 ## 2.349
 ? Den ena tangenten är horisontell. Bestäm båda ekvationerna och sätt \(y\)-värdena lika.
-# Derivera
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ f'(x)=3x^2-3
 # Tangenten i \(x=-1\)
 $ f(-1)=-1+3+1=3
@@ -448,7 +448,7 @@ Det största är 38 och det minsta är \(-4,25\).
 = Största värdet är 38 och minsta värdet är \(-4,25\).
 ## 2.369
 ? Lös \(f'(x)=0\) och beräkna funktionsvärdena där. Jämför dem med \(f(-1)\) och \(f(5)\).
-# Derivera
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ f'(x)=3x^2-8x+1
 # Dela med 3 och lös med pq-formeln
 $ x=\frac{4}{3}\pm\sqrt{\frac{16}{9}-\frac{1}{3}}=\frac{4}{3}\pm\sqrt{\frac{13}{9}}

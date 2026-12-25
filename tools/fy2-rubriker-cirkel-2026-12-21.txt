@@ -385,14 +385,14 @@ $ v_1=\sqrt{5\cdot9,82\cdot2,5}\approx11,1~m/s
 # Dela upp snörkraften i komposanter
 Lodrätt är krafterna lika stora:
 $ F_s\cos\theta=mg
-Den vågräta komposanten är centripetalkraft. Radien är \(r=L\sin\theta\).
-$ F_s\sin\theta=m\frac{4\pi^2L\sin\theta}{T^2}
+Den vågräta komposanten är centripetalkraft. Radien är \(r=l\sin\theta\).
+$ F_s\sin\theta=m\frac{4\pi^2l\sin\theta}{T^2}
 Dela båda leden med \(\sin\theta\).
-$ F_s=\frac{4\pi^2mL}{T^2}
+$ F_s=\frac{4\pi^2ml}{T^2}
 # Sätt in snörkraften i det lodräta sambandet
 Massan förkortas bort.
-$ \frac{4\pi^2L\cos\theta}{T^2}=g
-$ T=2\pi\sqrt{\frac{L\cos\theta}{g}}
+$ \frac{4\pi^2l\cos\theta}{T^2}=g
+$ T=2\pi\sqrt{\frac{l\cos\theta}{g}}
 $ T=2\pi\sqrt{\frac{0,75\cdot\cos30^\circ}{9,82}}\approx1,62~s
 = Omloppstiden är cirka 1,6 s.
 ## 1.80

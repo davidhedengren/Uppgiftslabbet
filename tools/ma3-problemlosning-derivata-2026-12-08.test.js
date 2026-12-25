@@ -70,7 +70,7 @@ test('talsvaren räknas om', () => {
 test('flervalen har rätt svar och figurerna finns', () => {
   const ratt = (id) => Q(id).alternativ.find((a) => a.ratt).txt;
   assert.match(ratt('3.1433'), /ökar volymen med 15 cm³ per minut/);
-  assert.equal(ratt('3.1439'), 'I punkten C');
+  assert.equal(ratt('3.1439'), 'I punkten \\(C\\)');
   assert.match(ratt('3.1444'), /0,6 liter per mil/);
   assert.equal(ratt('3.1452'), '\\(y=2x-1\\)');
   for (const id of ['3.1435', '3.1439', '3.1447', '3.1458', '3.1464']) assert.match(Q(id).t, /<svg/, id);

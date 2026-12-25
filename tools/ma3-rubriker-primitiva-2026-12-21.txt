@@ -155,7 +155,7 @@ $ x^2-1=0\quad\Leftrightarrow\quad x=\pm1
 # Beräkna \(y\)-koordinaterna
 $ F_C(-1)=-\frac13+1+C=C+\frac23
 $ F_C(1)=\frac13-1+C=C-\frac23
-# Tre nollställen: max ovanför och min under \(x\)-axeln
+# Tre nollställen: maximipunkten ovanför och minimipunkten under \(x\)-axeln
 $ C+\frac23\gt0\quad\Leftrightarrow\quad C\gt-\frac23
 $ C-\frac23\lt0\quad\Leftrightarrow\quad C\lt\frac23
 = \(-\frac23\lt C\lt\frac23\).

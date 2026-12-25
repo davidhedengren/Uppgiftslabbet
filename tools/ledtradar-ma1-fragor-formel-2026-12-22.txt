@@ -2046,7 +2046,7 @@
 ? Vad ger varje formel när \(x=1\)? Vad ger den när \(x=6\)?
 
 ## 2.711
-? Vad blir \(80-2x\) för vart och ett av dygnen?
+? Vad blir \(90-3x\) för vart och ett av dygnen?
 
 ## 2.713
 ?a Vad är \(3\cdot5\)? Vad ska läggas till?
@@ -5208,7 +5208,7 @@
 ? Vilken förändringsfaktor har priset, och vilken har antalet besökare? Vad blir produkten?
 
 ## 6.109
-? Hur många kubikmeter mindre blev det? Hur stor del av 250 är det?
+? Hur många kubikmeter mindre blev det? Hur stor del av 180 är det?
 
 ## 6.110
 ? Hur många ton återvinns i år och nästa år? Hur mycket avfall finns det då?

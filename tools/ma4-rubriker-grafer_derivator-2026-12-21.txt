@@ -63,7 +63,7 @@ Derivatan \(3x^2\) är positiv på båda sidor om 0 och byter inte tecken.
 = För \(a\lt0\) finns inga punkter där derivatan är 0. För \(a=0\) finns en, \(x=0\), men den är ingen extrempunkt. För \(a\gt0\) är \(x=-\sqrt a\) en maximipunkt och \(x=\sqrt a\) en minimipunkt.
 ## 2.39
 ? Grafen saknar extrempunkter om \(f_a'(x)\) aldrig byter tecken. Hur många olika nollställen får derivatan ha då?
-# Derivera
+# Potensregeln: \(D(x^n)=nx^{n-1}\)
 $ f_a'(x)=3x^2+2ax+12
 # Utan extrempunkter får derivatan inte byta tecken
 Derivatans graf är en parabel. Den byter bara tecken om den har två olika nollställen.

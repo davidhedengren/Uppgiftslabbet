@@ -22,7 +22,7 @@ $ |T_5|=\frac{1 000}{5}=200
 De 33 tal som är delbara med alla tre har först räknats tre gånger och sedan dragits bort tre gånger.
 $ 500+333+200-166-100-66+33=734
 a)
-# Tolka resultatet
+# Varje tal i unionen är nu räknat en gång
 Summan är antalet tal som är delbara med minst ett av talen 2, 3 och 5.
 = 734.
 b)

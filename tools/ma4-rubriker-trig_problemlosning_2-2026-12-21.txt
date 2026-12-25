@@ -10,7 +10,7 @@ $ v=\arctan1,5\approx0,9828
 # Vinkeln ökar med \(\frac{\pi}{12}\) rad/s: \(v=\frac{\pi}{12}t\)
 $ t=\frac{12v}{\pi}\approx\frac{12\cdot0,9828}{\pi}\approx3,75
 ## 1.55
-# Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden
+# Medellinjen är medelvärdet av det största och det minsta värdet, amplituden är halva skillnaden
 $ B=\frac{24+12}{2}=18
 $ A=\frac{24-12}{2}=6
 # Bestäm \(k\) ur perioden: \(k=\frac{2\pi}{T}\)
@@ -47,7 +47,7 @@ $ 12+4=16
 a)
 # Läs av i grafen
 Största höjden är 14 m, minsta höjden är 2 m och ett varv tar 12 s.
-# Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden
+# Medellinjen är medelvärdet av det största och det minsta värdet, amplituden är halva skillnaden
 $ B=\frac{14+2}{2}=8
 $ A=\frac{14-2}{2}=6
 # Bestäm \(k\) ur perioden: \(k=\frac{2\pi}{T}\)
@@ -66,7 +66,7 @@ $ 5-1=4
 $ 3,2-1,1=2,1
 ## 1.47
 a)
-# Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden
+# Medellinjen är medelvärdet av det största och det minsta värdet, amplituden är halva skillnaden
 $ \frac{22+10}{2}=16
 $ \frac{22-10}{2}=6
 # Bestäm \(k\) ur perioden: \(k=\frac{2\pi}{T}\)
@@ -116,7 +116,7 @@ $ t=\frac64=1,5
 a)
 # Läs av i grafen
 Största värdet är 11 och minsta värdet är 3. Maximipunkterna ligger vid \(t=2\) och \(t=14\), så perioden är 12.
-# Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden
+# Medellinjen är medelvärdet av det största och det minsta värdet, amplituden är halva skillnaden
 $ B=\frac{11+3}{2}=7
 $ A=\frac{11-3}{2}=4
 # Bestäm \(k\) ur perioden: \(k=\frac{2\pi}{T}\)
@@ -207,7 +207,7 @@ $ u=\arctan(3-\sqrt3)\approx0,903
 $ t=\frac{6u}{\pi}\approx1,72
 = Modellerna ger samma nivå första gången efter cirka 1,72 h.
 ## 1.488
-# Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden
+# Medellinjen är medelvärdet av det största och det minsta värdet, amplituden är halva skillnaden
 $ \frac{43+3}{2}=23
 $ \frac{43-3}{2}=20
 # Bestäm \(k\) ur perioden: \(k=\frac{2\pi}{T}\)
@@ -233,7 +233,7 @@ $ v_2\approx\pi-0,7647\approx2,3769
 $ t_2=80+\frac{365v_2}{2\pi}\approx218,1
 = Till dag 218.
 ## 1.489
-# Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden
+# Medellinjen är medelvärdet av det största och det minsta värdet, amplituden är halva skillnaden
 $ \frac{4,8+0,8}{2}=2,8
 $ \frac{4,8-0,8}{2}=2
 # Bestäm \(k\) ur perioden: \(k=\frac{2\pi}{T}\)
@@ -245,7 +245,7 @@ $ k=\frac{2\pi}{12}
 a)
 # Läs av i grafen
 Största höjden är 46 m och minsta höjden är 10 m.
-# Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden
+# Medellinjen är medelvärdet av det största och det minsta värdet, amplituden är halva skillnaden
 $ B=\frac{46+10}{2}=28
 $ A=\frac{46-10}{2}=18
 # Från maximum till minimum är det en halv period
@@ -325,7 +325,7 @@ $ \frac{2\pi}{365}(t-172)=0\quad\Leftrightarrow\quad t=172
 $ t=172+\frac{365}{2}=354,5
 = Cirka dag 355.
 ## 1.175
-# Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden
+# Medellinjen är medelvärdet av det största och det minsta värdet, amplituden är halva skillnaden
 $ m=\frac{18+6}{2}=12
 $ A=\frac{18-6}{2}=6
 # Bestäm \(k\) ur perioden: \(k=\frac{2\pi}{T}\)
@@ -402,7 +402,7 @@ $ T'(t)=7\cdot\frac{\pi}{12}\cos\left(\frac{\pi t}{12}\right)=\frac{7\pi}{12}\co
 # Sätt in \(t=6\) och använd \(\cos\frac{\pi}{2}=0\)
 $ T'(6)=\frac{7\pi}{12}\cos\frac{\pi}{2}=0
 ## 1.266
-# Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden
+# Medellinjen är medelvärdet av det största och det minsta värdet, amplituden är halva skillnaden
 $ a=\frac{24+12}{2}=18
 $ b=\frac{24-12}{2}=6
 # Bestäm \(c\) ur perioden: \(c=\frac{2\pi}{T}\)
@@ -468,8 +468,8 @@ $ \sin\left(\frac{\pi t}{20}\right)=\frac12
 $ \frac{\pi t}{20}=\frac{\pi}{6}
 $ t=\frac{10}{3}\approx3,33
 ## 1.501
-? Kalla medellinjen \(D\) och amplituden \(A\). Vilka två samband med max och min kan du ställa upp?
-# Medellinjen \(D\) och amplituden \(A\) ger max och min
+? Kalla medellinjen \(D\) och amplituden \(A\). Vilka två samband med det största och det minsta värdet kan du ställa upp?
+# Medellinjen \(D\) och amplituden \(A\) ger det största och det minsta värdet
 $ D+A=17
 $ D-A=5
 # Addera ekvationerna
@@ -504,8 +504,8 @@ $ H(t)\approx2,645
 I ändpunkterna är värdet mindre: \(H(0)=1,6\) och \(H(9)\approx1,62\).
 = Den största våghöjden är cirka 2,645, vid \(t\approx1,616\) s.
 ## 1.503
-# Tolka värdena: medellinje, max, medellinje, min
-# Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden
+# Tolka värdena: medellinje, största värde, medellinje, minsta värde
+# Medellinjen är medelvärdet av det största och det minsta värdet, amplituden är halva skillnaden
 $ \frac{8+(-4)}{2}=2
 $ \frac{8-(-4)}{2}=6
 # Bestäm \(k\) ur perioden: \(k=\frac{2\pi}{T}\)
@@ -540,7 +540,7 @@ c)
 # Sinus är störst när vinkeln är \(\frac{\pi}{2}\)
 $ \frac{\pi t}{4}=\frac{\pi}{2}\quad\Leftrightarrow\quad t=2
 ## 1.315
-# Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden
+# Medellinjen är medelvärdet av det största och det minsta värdet, amplituden är halva skillnaden
 $ \frac{18+6}{2}=12
 $ \frac{18-6}{2}=6
 # Bestäm \(k\) ur perioden: \(k=\frac{2\pi}{T}\)
@@ -572,7 +572,7 @@ $ T=\frac{2\pi}{\pi/4}=8
 $ g(t)=7+2\sin\left(\frac{\pi t}{4}+\frac{\pi}{2}\right)=7+2\sin\left(\frac{\pi}{4}(t+2)\right)=f(t+2)
 Förskjutningen är en fjärdedels period, \(\frac84=2\).
 ## 1.329
-# Medellinjen är medelvärdet av max och min, amplituden är halva skillnaden
+# Medellinjen är medelvärdet av det största och det minsta värdet, amplituden är halva skillnaden
 $ \frac{20+8}{2}=14
 $ \frac{20-8}{2}=6
 # Bestäm \(k\) ur perioden: \(k=\frac{2\pi}{T}\)
@@ -608,7 +608,7 @@ $ f'\left(\frac{\pi}{4}\right)=\frac{\sqrt2}{2}-\frac{\sqrt2}{2}=0
 $ T'(t)=6\cdot0,4\cos(0,4t)=2,4\cos(0,4t)
 # Sätt in \(t=5\)
 $ T'(5)=2,4\cos2\approx-1,00
-# Tolka tecknet
+# Negativ derivata betyder minskning
 Derivatan är negativ, så temperaturen minskar.
 = \(T'(5)\approx-1,00\) °C/min. Temperaturen minskar med cirka 1,00 °C per minut.
 ## 2.132

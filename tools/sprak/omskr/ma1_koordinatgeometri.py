@@ -12,7 +12,6 @@ R = {
     '4.462': {'t': '<p>Hur långt är det från (0, −3) till (6, 1)?</p>', 'kg': 'Avrunda till två decimaler.'},
     '4.580': {'ers': [(r'I en parallellogram delar diagonalerna varandra mitt itu. Använd det för att bestämma \(D\).', r'Använd diagonalernas mittpunkt för att bestämma koordinaterna för \(D\).')]},
     '4.811': {'t': r'<p>På en karta ligger skolan i \((1,\ 2)\) och simhallen i \((9,\ 17)\). Varje steg längs en koordinataxel motsvarar 1 km. Hur långt är det fågelvägen från skolan till simhallen?</p>'},
-    '4.812': {'ers': [('Två vänner bor i', 'På en karta bor två vänner i punkterna')]},
     '4.815': {'ers': [('Vilket påstående stämmer?', 'Vilket påstående om triangeln stämmer?')], 'extra': {'visaAlternativ': True}},
     '4.816': {'ers': [(' (Svara med två decimaler.)', '')], 'kg': 'Avrunda till två decimaler.'},
     '4.819': {'ers': [(r'Bestäm \(B\).', r'Vilka koordinater har \(B\)?')]},

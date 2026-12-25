@@ -92,7 +92,7 @@ Nu ändras hastigheten från 12 m/s till −12 m/s.
 $ F=\frac{2,5\cdot(-12)-2,5\cdot12}{1}=-60~N
 # Newtons tredje lag
 Vattnet trycker på skivan med 60 N framåt.
-# Jämför
+# Dubbelt så stor hastighetsändring ger dubbelt så stor kraft
 Hastighetsändringen är 24 m/s i stället för 12 m/s. Därför blir kraften dubbelt så stor.
 = 60 N i strålens riktning. Vattnet både stoppas och skickas tillbaka, så ändringen i rörelsemängd blir dubbelt så stor.
 

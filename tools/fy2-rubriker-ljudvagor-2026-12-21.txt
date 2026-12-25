@@ -509,7 +509,7 @@ b)
 $ \lambda=\frac{340}{4000}=0,0850~m
 # Grundton i en öppen pipa: \(L=\dfrac{\lambda}{2}\)
 $ L=\frac{0,0850}{2}=0,0425~m
-= Den effektiva längden ska vara 0,0425 m.
+= Den effektiva längden är 0,0425 m.
 ## 2.386
 ? Vilken ton är den lägsta i ett öppet rör? Hur stor del av våglängden ryms då i tunneln?
 # Grundton i ett öppet rör: \(L=\dfrac{\lambda}{2}\)

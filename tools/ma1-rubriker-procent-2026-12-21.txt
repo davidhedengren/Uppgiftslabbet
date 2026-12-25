@@ -142,7 +142,7 @@ Efter sänkningen med 20 % är 80 % av priset kvar. Efter nästa sänkning är 6
 $ 0,80\cdot0,65=0,52
 # Resten är rabatt
 $ 100\ \%-52\ \%=48\ \%
-# Bedöm påståendet
+# Procentsatserna kan inte adderas
 Wilma har adderat \(20\ \%+35\ \%=55\ \%\). Den andra sänkningen räknas på ett lägre pris och är därför mindre i kronor än hon tror.
 = Den totala rabatten är 48 %. Wilma har fel.
 ## 3.218
@@ -151,7 +151,7 @@ Wilma har adderat \(20\ \%+35\ \%=55\ \%\). Den andra sänkningen räknas på et
 Arean ska bli 69 % större, så dess faktor är 1,69.
 $ \begin{aligned}&q^2=1,69\\&q=\sqrt{1,69}=1,30\end{aligned}
 En förändringsfaktor är positiv, så den negativa roten används inte.
-# Tolka förändringsfaktorn
+# Från förändringsfaktor till procent
 Faktorn 1,30 betyder en ökning med 30 %.
 = Varje sida måste bli 30 % längre.
 ## 3.238

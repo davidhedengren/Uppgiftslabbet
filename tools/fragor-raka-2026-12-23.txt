@@ -81,7 +81,7 @@
 3.62 | Bestäm när avståndet mellan dem är störst då \(0\le t\le3\). | När är avståndet mellan dem störst då \(0\le t\le3\)?
 3.164 | Bestäm när bilen byter färdriktning. | När byter bilen färdriktning?
 3.266 | Bestäm när avståndet mellan åkarna är som störst under intervallet \(0\le t\le3\), och hur stort avståndet då är. | När är avståndet mellan åkarna som störst i intervallet \(0\le t\le3\), och hur stort är det då?
-3.331 | Bestäm hur långt vardera löparen har sprungit efter 6 s. | Hur långt har var och en av löparna sprungit efter 6 s?
+3.331 | Bestäm hur långt vardera löparen har sprungit efter 6 s. | Hur långt har var och en av cyklisterna kört efter 6 s?
 3.431 | Bestäm hur mycket vatten som tillförs under perioden. | Hur mycket vatten tillförs under perioden?
 3.492 | Bestäm hur många bilar som passerar under perioden. | Hur många bilar passerar under perioden?
 3.518 | Bestäm när effekten är störst och hur stor den är. | När är effekten störst, och hur stor är den då?

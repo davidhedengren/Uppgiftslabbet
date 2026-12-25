@@ -220,7 +220,7 @@ Visaren står två smådelar efter 6 V.
 $ U=6+2\cdot0,2=6,4~V
 
 ## 8.633
-# Tolka resistansen
+# En hel säkring har nästan ingen resistans
 0,3 Ω är nästan ingen resistans. Säkringen leder alltså ström. En trasig säkring har ett avbrott, och då visar mätaren OL.
 
 ## 8.634

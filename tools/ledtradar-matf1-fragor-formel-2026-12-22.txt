@@ -660,7 +660,7 @@
 ## 2.528
 ? Hur många hela gånger går 11 i 125? Mellan vilka värden måste resten ligga?
 ## 2.529
-? Vilket tal kan du räkna med i stället för \(a\)? Är summan mindre än 7?
+? Vilket tal kan du räkna med i stället för \(a\)? Är summan mindre än 8?
 ## 2.530
 ? Vad blir summan av resterna? Vad gör du om den är större än 6?
 ## 2.531

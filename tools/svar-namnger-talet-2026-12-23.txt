@@ -176,7 +176,7 @@
 2.526 | Resten är 3.
 2.527 | Resten är 2.
 2.528 | Resten är 4.
-2.529 | Resten är 5.
+2.529 | Resten är 3.
 2.530 | Resten är 2.
 2.531 | Resten är 0.
 2.532 | Resten är 7.

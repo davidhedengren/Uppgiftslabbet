@@ -399,7 +399,7 @@ $ t=\frac{2,121\cdot10^{-2}}{2,00\cdot10^8}\approx1,06\cdot10^{-10}~s
 # Vid gränsvinkeln är brytningsvinkeln 90°: \(n_1\sin\alpha_g=n_2\sin90^\circ\)
 Oljan har sitt största möjliga brytningsindex när 57,2° är precis gränsvinkeln.
 $ n_2=\frac{1,52\cdot\sin57,2^\circ}{\sin90^\circ}\approx1,28
-= Oljan kan ha brytningsindex högst 1,28.
+= Oljans brytningsindex kan vara högst 1,28.
 ## 4.393
 ? Rita strålen från bottnens kant och strålen från myntet. Vilken vinkel har de mot normalen vid glasets kant?
 # Strålens riktning i luften: \(\tan\alpha_1=\dfrac{10,0}{8,0}\)
@@ -435,7 +435,7 @@ $ 90^\circ-30^\circ=60^\circ
 # Vid gränsvinkeln är brytningsvinkeln 90°: \(n_1\sin\alpha_g=n_2\sin90^\circ\)
 Vätskan har sitt största möjliga brytningsindex när 60° är precis gränsvinkeln.
 $ n_2=\frac{1,62\cdot\sin60^\circ}{\sin90^\circ}\approx1,40
-= Vätskan kan ha brytningsindex högst 1,40.
+= Vätskans brytningsindex kan vara högst 1,40.
 ## 4.396
 ? Hur stor är medelpunktsvinkeln som hör till cirkelbågen \(S\)? Vilken vinkel har strålen mot vattenytans normal?
 # Medelpunktsvinkeln i radianer: \(\alpha=\dfrac{S}{r}\)
@@ -676,7 +676,7 @@ $ \tan\alpha_2=\sin34,0^\circ
 $ \alpha_2\approx29,21^\circ
 # Vätskans brytningsindex
 $ n=1,55\cdot\cos29,21^\circ\approx1,35
-= Vätskan kan ha brytningsindex högst 1,35.
+= Vätskans brytningsindex kan vara högst 1,35.
 ## 4.413
 ? Vad säger gränsvinkeln om vätskans brytningsindex? Hur fort går ljuset i vätskan?
 # Vid gränsvinkeln är brytningsvinkeln 90°: \(n_1\sin\alpha_g=n_2\sin90^\circ\), lös ut \(n_1\)

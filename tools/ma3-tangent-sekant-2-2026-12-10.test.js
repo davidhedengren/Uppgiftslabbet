@@ -75,7 +75,7 @@ test('sekantlutningar och medelförändringar stämmer', () => {
   nara(Q('1.1545').rättSvar, (1 - 5) / (3 - -3));
   nara(Q('1.1547').rättSvar, (480 - 300) / 6);
   nara(Q('1.1548').rättSvar, sek((x) => x ** 3 - x, 2, 4));
-  assert.equal(Q('1.1533').rättSvar, 'Punkten A');
+  assert.equal(Q('1.1533').rättSvar, 'Punkten \\(A\\)');
   assert.equal(Q('1.1534').rättSvar, 'En sekant');
   assert.equal(Q('1.1537').rättSvar, -0.6);
 });

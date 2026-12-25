@@ -283,14 +283,14 @@ fy1 4.79 bb4e0fdfa6 | Skylten på sin fot. Tyngdkraften verkar nedåt mitt över
 fy1 4.400 1cc8932dbe | Två lika långa pilar från en punkt: normalkraften N uppåt och tyngdkraften nedåt.
 fy1 4.401 38d1af40a4 | Två lika långa pilar från en punkt: kraften från sladden uppåt och tyngdkraften nedåt.
 fy1 4.402 38421947a7 | En enda pil från en punkt: tyngdkraften nedåt.
-fy1 4.403 1db0393bf7 | Två lika långa pilar från en punkt: lyftkraften uppåt och tyngdkraften nedåt.
+fy1 4.403 5a2fc64a91 | Två lika långa pilar från en punkt: lyftkraften uppåt och tyngdkraften nedåt.
 fy1 4.137 d5d1ed1c0a | En bil som kör åt höger. Tyngdkraften verkar nedåt, en normalkraft uppåt vid varje hjulpar, drivkraften åt höger vid hjulet och motståndet åt vänster.
 fy1 4.404 9511b218d3 | Fyra pilar från en punkt: normalkraften uppåt och tyngdkraften nedåt är lika långa, drivkraften åt höger och motståndet åt vänster är lika långa.
 fy1 4.405 c7082c9cb6 | Fyra pilar från en punkt: tyngdkraften nedåt, en kortare normalkraft uppåt, kraften från repet snett uppåt åt höger och friktionen åt vänster.
 fy1 4.406 d038808bca | Två lika långa pilar från en punkt: normalkraften från vågen uppåt och tyngdkraften nedåt.
 fy1 4.407 8160be4dda | Tre pilar från en punkt: tyngdkraften rakt nedåt, normalkraften vinkelrätt ut från planet och friktionen nedför planet.
 fy1 4.146 fbdfa9fbed | Kloss mot en vägg till vänster. Handens kraft verkar åt vänster, väggens normalkraft åt höger, friktionen uppåt längs väggen och tyngdkraften nedåt.
-fy1 4.409 92a89f6946 | Två lika långa pilar från en punkt: lyftkraften uppåt och tyngdkraften nedåt.
+fy1 4.409 ae04473a98 | Två lika långa pilar från en punkt: lyftkraften uppåt och tyngdkraften nedåt.
 fy1 4.410 05568698fa | Fyra pilar från en punkt: normalkraften uppåt och tyngdkraften nedåt är lika långa. Drivkraften åt höger är längre än luftmotståndet åt vänster.
 fy1 4.149 3808c67005 | Fyra pilar från klossen: normalkraften uppåt och tyngdkraften nedåt är lika långa. Snörets kraft åt höger är längre än friktionen åt vänster.
 fy1 4.149 0a2678b8f9 | Två pilar från den hängande vikten: tyngdkraften nedåt är längre än snörets kraft uppåt.

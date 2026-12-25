@@ -117,7 +117,7 @@ När A är på en vågtopp är B i en vågdal.
 $ v=\frac{0,90}{0,30}=3,0~m/s
 # Linans punkter följer inte med pulsen
 Punkterna rör sig upp och ned när pulsen passerar. Det är bara vågmönstret som rör sig åt höger.
-= Våghastigheten är 3,0 m/s.
+= Våghastigheten är 3,0 m/s. Linans punkter har bara rört sig upp och ned.
 ## 2.68
 ? Hur hör vinklarna ihop med hastigheterna? Ska brytningsvinkeln bli större eller mindre än infallsvinkeln?
 # Brytningslagen: \(\dfrac{\sin\alpha_1}{\sin\alpha_2}=\dfrac{v_1}{v_2}\)

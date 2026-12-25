@@ -206,7 +206,7 @@ $ x=\frac{80}{20}=4,0~cm
 ? Hur beror flödestätheten på strömmen och avståndet?
 # Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\), lös ut \(I\)
 $ I=\frac{2\pi\cdot0,12\cdot50\cdot10^{-6}}{4\pi\cdot10^{-7}}=30~A
-= Strömmen måste vara 30 A.
+= Strömmen är 30 A.
 ## 3.368
 ? På vilket avstånd är fältet precis 1,7 mT?
 # Fältet kring en lång rak ledare: \(B=\dfrac{\mu_0I}{2\pi r}\), lös ut \(r\)

@@ -4,7 +4,7 @@ $ f'(x)=3x^2-4
 $ g'(x)=3x^2-4
 # Extrempunkter: \(f'(x)=0\) och teckenbyte
 Derivatorna är lika. De är alltså noll och byter tecken för samma \(x\)-värden.
-# Tolka konstanten
+# En konstant flyttar grafen i höjdled
 \(g(x)=f(x)+12\). Grafen till \(g\) är grafen till \(f\) flyttad 12 steg uppåt, så \(x\)-värdena ändras inte.
 ## 2.184
 ? Derivera varje potens med potensregeln. Vad är \(4^{3/2}\) och \(4^{-1/2}\)?

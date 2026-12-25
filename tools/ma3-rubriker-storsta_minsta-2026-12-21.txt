@@ -38,7 +38,7 @@ $ f(5)=-25+30-5=0
 # Lös \(f'(x)=0\)
 $ f'(x)=-2x+6
 $ -2x+6=0\quad\Leftrightarrow\quad x=3
-# Max om \(f''(x)\lt0\)
+# Maximipunkt om \(f''(x)\lt0\)
 $ f''(x)=-2\lt0
 # Beräkna funktionsvärdet
 $ f(3)=-9+18+1=10
@@ -48,7 +48,7 @@ $ f(3)=-9+18+1=10
 # Lös \(f'(x)=0\)
 $ f'(x)=4x-8
 $ 4x-8=0\quad\Leftrightarrow\quad x=2
-# Min om \(f''(x)\gt0\)
+# Minimipunkt om \(f''(x)\gt0\)
 $ f''(x)=4\gt0
 # Beräkna funktionsvärdet
 $ f(2)=8-16+3=-5

@@ -216,7 +216,7 @@ $ N=\frac{6,0\cdot10^{-3}\cdot0,30}{4\pi\cdot10^{-7}\cdot1,5}\approx955
 ? Vilka storheter bestämmer fältet i en lång spole?
 # Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\)
 $ B=\frac{4\pi\cdot10^{-7}\cdot600\cdot2,5}{0,30}\approx6,3\cdot10^{-3}~T
-= Magnetfältet inuti spolen är 6,3 mT.
+= Flödestätheten mitt i spolen är 6,3 mT.
 ## 3.302
 ? Hur beror fältet på antalet varv och på strömmen?
 # Fältet i en lång spole: \(B=\dfrac{\mu_0NI}{l}\)

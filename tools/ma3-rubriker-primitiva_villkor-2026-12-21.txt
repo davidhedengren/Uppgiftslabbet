@@ -6,7 +6,7 @@ $ f(x)=\frac{x^3}{3}-x+C
 $ C=4
 # Möjliga extrempunkter: \(f'(x)=0\)
 $ x^2-1=0\quad\Leftrightarrow\quad x=\pm1
-# Max om \(f''(x)\lt0\), min om \(f''(x)\gt0\)
+# Maximipunkt om \(f''(x)\lt0\), minimipunkt om \(f''(x)\gt0\)
 $ f''(x)=2x
 $ f''(-1)=-2\lt0
 $ f''(1)=2\gt0
@@ -84,7 +84,7 @@ $ f'(x)=x^2-3ax-ax+3a^2=x^2-4ax+3a^2
 # \(f\) är en primitiv funktion till \(f'\)
 $ f(x)=\frac{x^3}{3}-2ax^2+3a^2x+C
 \(f(0)=0\) ger \(C=0\).
-# Max om \(f''(x)\lt0\), min om \(f''(x)\gt0\)
+# Maximipunkt om \(f''(x)\lt0\), minimipunkt om \(f''(x)\gt0\)
 Derivatan är noll för \(x=a\) och \(x=3a\).
 $ f''(x)=2x-4a
 $ f''(a)=-2a\lt0

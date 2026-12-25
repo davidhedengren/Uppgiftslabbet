@@ -777,7 +777,7 @@ test('samhallsliv: rubriker, nya sammanhang i stället för kloner, svarsenheter
   assert.doesNotMatch(text(id('6.24').t), /tredubbl/); assert.match(id('6.24').t, /<svg/);
   // Svaren räknas om här.
   nara(id('6.103').rättSvar, 14 / 42 * 100); nara(id('6.106').rättSvar, (1 - 0.75 ** (1 / 8) / 1.015) * 100);
-  nara(id('6.108').rättSvar, (1 - 0.88 * 1.1) * 100); nara(id('6.109').rättSvar, 35 / 250 * 100);
+  nara(id('6.108').rättSvar, (1 - 0.88 * 1.1) * 100); nara(id('6.109').rättSvar, 27 / 180 * 100);
   nara(id('6.98').rättSvar, 1.5 * 0.5 * 100); nara(id('6.117').rättSvar, 4680 / (3 * 52));
   nara(id('6.112').rättSvar[1], (0.5 * 1200 * 0.75 + 0.3 * 1200 * 0.6 + 0.2 * 1200 * 0.9 - 840) / 216 * 100);
   const forsta = (f, grans) => { let t = 0; while (!(f(t) > grans)) t++; return t; };
