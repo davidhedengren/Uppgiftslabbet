@@ -102,7 +102,7 @@ const RATT = {
   '8.24a': ['Kulorna stöter bort varandra.'],
   '8.57a': ['Kulorna stöter bort varandra.'],
   '8.74a': ['Kulorna stöter bort varandra.'],
-  '8.159b': ['Kulorna stöter bort varandra.'],
+  '8.159b': ['Partiklarna stöter bort varandra.'],
   '8.67c': ['Kulorna stöter bort varandra.'],
   '8.144b': ['40 mA, från A till B.'],
   '8.150c': ['20 mA, från A till B.'],
