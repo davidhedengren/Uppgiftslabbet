@@ -1,5 +1,7 @@
 # Uppgiftslabbet – instruktioner för Claude
 
+För **AI-banken (ARTI1000X)**, läs [arbetsgången för AI](agent/AI_ARBETSGANG.md) och följ dess progressionslogg innan du fortsätter.
+
 Claude är agenten som underhåller Uppgiftslabbet och Kunskapsgymmet. Innan du granskar, ändrar, synkroniserar eller levererar något i detta repo **ska** du läsa och följa:
 
 1. `agent/ARBETSINSTRUKTION.md` – övergripande arbetsgång och modellbudget

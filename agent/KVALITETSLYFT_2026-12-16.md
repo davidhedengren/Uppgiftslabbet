@@ -1177,3 +1177,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 - 2026-12-27. [AI-aktiviteter och SCEN](AI_AKTIVITETER_2026-12-27.md). Nytt kapitel om historia och data, 16 graf- och träduppgifter med figurer samt 19 övningar i maskininlärning. Alla 67 är självrättande på nivå 1–3.
 
 - 2026-12-27. [Grafisk mängdträning i AI1](AI_FIGURER_2026-12-27.md). 4.181–4.260, fyra områden med 20 nya figurer vardera. 972 huvuduppgifter i banken.
+
+- 2026-12-27. [AI1, progression och provfall](AI_PROGRESSION.md). Arbetsgången finns i AI_ARBETSGANG.md och är länkad från båda reponas instruktioner. Nivåinventering av alla områden, sex nya provfall och 18 delkort i AI och data.

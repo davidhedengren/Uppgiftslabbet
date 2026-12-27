@@ -123,8 +123,8 @@ DELMOMENT.update({
 DELMOMENT.update({
     'Idéer och genombrott': ('historia', ' '.join(f'0.{i}' for i in range(68, 76))),
     'Händelser på tidslinjen': ('historia', ' '.join(f'0.{i}' for i in range(76, 83)) + ' 0.113'),
-    'Digitala spår och exempel': ('ai_data', ' '.join(f'0.{i}' for i in range(83, 91))),
-    'Bias och rättvisa': ('ai_data', ' '.join(f'0.{i}' for i in range(91, 98)) + ' 0.114'),
+    'Digitala spår och exempel': ('ai_data', ' '.join(f'0.{i}' for i in range(83, 91)) + ' 0.116 0.117 0.118'),
+    'Bias och rättvisa': ('ai_data', ' '.join(f'0.{i}' for i in range(91, 98)) + ' 0.114 0.119 0.120 0.121'),
     'Noder, kanter och vikter': ('grafer_trad', ' '.join(f'0.{i}' for i in range(98, 106))),
     'Rot, barn och löv': ('grafer_trad', ' '.join(f'0.{i}' for i in range(106, 113)) + ' 0.115'),
 })

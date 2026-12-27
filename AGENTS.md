@@ -1,5 +1,7 @@
 # Instruktioner för alla AI-agenter
 
+För **AI-banken (ARTI1000X)**, läs [arbetsgången för AI](agent/AI_ARBETSGANG.md) och följ dess progressionslogg innan du fortsätter.
+
 Läs `agent/ARBETSINSTRUKTION.md` och dess kompletterande regler före arbete.
 
 Läs också `CLAUDE.md`: dess regler gäller alla AI-agenter i repot, inte bara Claude. Pågående stort arbete: kvalitetslyftet i

@@ -1,5 +1,7 @@
 # Arbetsinstruktion för Uppgiftslabbet
 
+För **AI-banken (ARTI1000X)**, läs [arbetsgången för AI](AI_ARBETSGANG.md) och följ dess progressionslogg innan du fortsätter.
+
 Detta dokument är den övergripande instruktionen för agentarbete i Uppgiftslabbet. Det ska läsas före granskning, ändring, synkronisering eller Git-leverans.
 
 Kompletterande regler:
