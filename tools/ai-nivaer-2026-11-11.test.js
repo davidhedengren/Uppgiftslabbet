@@ -23,7 +23,7 @@ test('alfa–beta-beskärning är A-nivå, rot- och nodvärden är vanlig minima
   const n=+u.id.split('.')[1];if(u.id.startsWith('3.')&&n>=81&&n<=255){a.equal(d.niva,d.traningsniva===3?'C':'A',u.id+d.etikett);continue;}
   if(value||stod)a.notEqual(d.niva,'A',u.id+d.etikett);else a.equal(d.niva,'A',u.id+d.etikett);}
  // Kapitel 4 (maskininlärning) använder α för inlärningstakten i gradientnedstigning (2026-11-12).
- for(const{u,d}of parts.filter(x=>x.u.omr!=='alfa_beta'&&!x.u.id.startsWith('4.')))a.doesNotMatch(d.fraga,/beskär|α|β/,u.id+d.etikett);
+ for(const{u,d}of parts.filter(x=>x.u.omr!=='alfa_beta'&&!x.u.id.startsWith('4.')))a.doesNotMatch(d.fraga ?? d.t,/beskär|α|β/,u.id+d.etikett);
 });
 test('många E-uppgifter',()=>{
  const n=k=>parts.filter(x=>x.d.niva===k).length;a.ok(n('E')/parts.length>=0.55,'minst 55 % E');a.ok(n('A')>0&&n('C')>0);

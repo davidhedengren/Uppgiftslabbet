@@ -16,10 +16,10 @@ test('struktur: sju områden med två delmoment och minst tio uppgifter per delm
  a.equal(c.window.KAPNAMNAI[3],'Maskininlärning');
  a.equal(JSON.stringify(Object.keys(c.window.OMRAI[3])),JSON.stringify(['ml_grunder','beslutstrad','logistisk_regression','klassmatris','regression','knn_kmeans','neurala']));
  a.equal(c.window.OMRAI[3].neurala,'Fördjupning: neurala nätverk');
- // Fyra områden fick fyra fristående uppgifter var den 4 december. Ytterligare 50 tillkom 23 december.
+ // Fyra områden fick fyra fristående uppgifter var den 4 december. Ytterligare 50 tillkom 23 december och 19 den 27 december.
  a.equal(ml.filter(u=>u.spelDelning==='deluppgifter').length,84);
  const egna=Array.from(ml.filter(u=>!u.spelDelning),u=>u.id);
- a.deepEqual(egna.sort(),Array.from({length:66},(_,i)=>'4.'+(96+i)).sort());
+ a.deepEqual(egna.sort(),Array.from({length:85},(_,i)=>'4.'+(96+i)).sort());
  const fam={};for(const u of ml){a.ok(c.window.OMRAI[u.kap][u.omr],u.id);a.equal(u.kap,3,u.id);((fam[u.omr]??={})[u.familj]??=[]).push(u.id);}
  a.equal(Object.keys(fam).length,7);
  for(const [omr,f] of Object.entries(fam)){a.equal(Object.keys(f).length,2,omr);for(const [n,ids] of Object.entries(f))a.ok(ids.length>=10,omr+' '+n);}

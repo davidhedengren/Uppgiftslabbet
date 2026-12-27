@@ -25,9 +25,11 @@ STRUKTUR = 'strukturai.js'
 # (tidigare bankens kapitel 1–3), kapitel 3 är maskininlärning (tidigare kapitel 4). Id:na är oförändrade, så id:ts
 # prefix (1., 2., 3., 4.) anger fortfarande det gamla kapitlet; byggskript och tester som menar det använder prefixet.
 # kap sätts här efter området. Det nya området Agenter och miljöer har id 0.xx och ligger först i kapitel 2.
-KAPITEL = {'2': 'Agenter, miljöer och sökalgoritmer', '3': 'Maskininlärning'}
+KAPITEL = {'1': 'AI:s historia och data', '2': 'Agenter, miljöer och sökalgoritmer', '3': 'Maskininlärning'}
 OMRADEN = {
+    '1': {'historia': 'AI:s historia', 'ai_data': 'AI och data'},
     '2': {'agenter_miljoer': 'Agenter och miljöer', 'sokproblem': 'Sökproblem och val av algoritm',
+          'grafer_trad': 'Grafer och träd',
           'ko_stack': 'Köer och stackar', 'bfs': 'Bredden först (BFS)', 'dfs': 'Djupet först (DFS)',
           'prioritetsko': 'Prioritetsköer', 'astar_varden': 'Heuristik och f-värden',
           'astar_sokning': 'Girig bäst först och A*', 'viktade_vagar': 'Viktade vägar',
@@ -86,7 +88,7 @@ def _ids(a, b):
 
 # Kapitel 4 Maskininlärning (bygg-ai-maskininlarning-2026-11-12.py), lärarens planering v. 2–12
 DELMOMENT.update({
-    'Typer av inlärning': ('ml_grunder', _ids(1, 8) + ' 4.96 4.99'),
+    'Typer av inlärning': ('ml_grunder', _ids(1, 8) + ' 4.96 4.99' + ' ' + _ids(162, 164) + ' ' + _ids(177, 180)),
     'Träning, test och överanpassning': ('ml_grunder', _ids(9, 16) + ' 4.97 4.98 ' + _ids(152, 157)),
     'Följ ett beslutsträd': ('beslutstrad', _ids(112, 121)),
     'Bygg och testa beslutsträd': ('beslutstrad', _ids(122, 131)),
@@ -94,10 +96,10 @@ DELMOMENT.update({
     'Jämför med facit': ('logistisk_regression', _ids(142, 151)),
     'Beräkna utvärderingsmått': ('klassmatris', _ids(20, 29)),
     'Tolka klassificeringsmatrisen': ('klassmatris', _ids(30, 39)),
-    'Linjär regression': ('regression', _ids(40, 47) + ' 4.100 4.101 ' + _ids(158, 161)),
+    'Linjär regression': ('regression', _ids(40, 47) + ' 4.100 4.101 ' + _ids(158, 161) + ' ' + _ids(167, 171)),
     'Gradientnedstigning': ('regression', _ids(48, 55) + ' 4.102 4.103'),
-    'Klassificera med kNN': ('knn_kmeans', _ids(60, 67) + ' 4.104 4.105'),
-    'Klustring med k-means': ('knn_kmeans', _ids(68, 75) + ' 4.106 4.107'),
+    'Klassificera med kNN': ('knn_kmeans', _ids(60, 67) + ' 4.104 4.105' + ' ' + _ids(165, 166)),
+    'Klustring med k-means': ('knn_kmeans', _ids(68, 75) + ' 4.106 4.107' + ' ' + _ids(172, 176)),
     'Viktad summa och bias': ('neurala', _ids(80, 87) + ' 4.108 4.111'),
     'Aktiveringsfunktioner': ('neurala', _ids(88, 95) + ' 4.109 4.110'),
 })
@@ -109,6 +111,17 @@ DELMOMENT.update({
     # Sökproblem och val av algoritm (bygg-ai-sokproblem-2026-12-01.py), efter Agenter och miljöer.
     'Formulera ett sökproblem': ('sokproblem', ' '.join(f'0.{i}' for i in range(45, 57))),
     'Välj och jämför sökalgoritmer': ('sokproblem', ' '.join(f'0.{i}' for i in range(57, 68))),
+})
+
+
+# SCEN och AI-aktiviteter. ID 0.68–0.97 hör till kapitel 1.
+DELMOMENT.update({
+    'Idéer och genombrott': ('historia', ' '.join(f'0.{i}' for i in range(68, 76))),
+    'Händelser på tidslinjen': ('historia', ' '.join(f'0.{i}' for i in range(76, 83)) + ' 0.113'),
+    'Digitala spår och exempel': ('ai_data', ' '.join(f'0.{i}' for i in range(83, 91))),
+    'Bias och rättvisa': ('ai_data', ' '.join(f'0.{i}' for i in range(91, 98)) + ' 0.114'),
+    'Noder, kanter och vikter': ('grafer_trad', ' '.join(f'0.{i}' for i in range(98, 106))),
+    'Rot, barn och löv': ('grafer_trad', ' '.join(f'0.{i}' for i in range(106, 113)) + ' 0.115'),
 })
 
 

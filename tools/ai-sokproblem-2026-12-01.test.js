@@ -10,7 +10,7 @@ const del=(id,et)=>q(id).spelDelar.find(d=>d.etikett===et),rätt=d=>d.svarstyp==
 
 test('struktur: 23 uppgifter i två delmoment, efter Agenter och miljöer',()=>{
  same(sp.map(u=>u.id),Array.from({length:23},(_,i)=>'0.'+(45+i)));
- same(Object.keys(c.window.OMRAI[2]).slice(0,3),['agenter_miljoer','sokproblem','ko_stack']);
+ same(Object.keys(c.window.OMRAI[2]).slice(0,4),['agenter_miljoer','sokproblem','grafer_trad','ko_stack']);
  a.equal(c.window.OMRAI[2].sokproblem,'Sökproblem och val av algoritm');
  const fam={};for(const u of sp){a.equal(u.kap,2);(fam[u.familj]??=[]).push(u.id);}
  same(Object.keys(fam),['Formulera ett sökproblem','Välj och jämför sökalgoritmer']);a.equal(fam['Formulera ett sökproblem'].length,12);
