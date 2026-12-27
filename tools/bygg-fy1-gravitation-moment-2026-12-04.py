@@ -32,7 +32,7 @@ TT = ('Tyngdpunkt och tippning', 'moment__tyngdpunkt_och_tippning')
 GLAG = 'Gravitationslagen: \\(F=G\\dfrac{m_1m_2}{r^2}\\)'
 GYTA = 'Tyngdacceleration: \\(g=\\dfrac{GM}{r^2}\\)'
 MOM = 'Kraftmoment: \\(M=Fl\\)'
-MJV = 'Momentjämvikt: \\(\\sum M_{\\text{medurs}}=\\sum M_{\\text{moturs}}\\)'
+MJV = 'Momentjämvikt: \\(M_{\\text{medurs}}=M_{\\text{moturs}}\\)'
 JORD = 'Jordens massa är 5,97·10²⁴ kg och jordens radie är 6 371 km.'
 
 
