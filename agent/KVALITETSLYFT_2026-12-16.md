@@ -1175,3 +1175,5 @@ Bilderna visar dagens vy bredvid förslaget. Lokala tester av Uppgiftslabbet e86
 - 2026-12-23. [AI jämfört med åtta SCEN-presentationer](AI_SCEN_2026-12-23.md). 50 nya fristående uppgifter på nivå 1–3, 4.112–4.161. Beslutsträd och logistisk regression har fått egna områden. Även datakvalitet och huspriser med två egenskaper.
 
 - 2026-12-27. [AI-aktiviteter och SCEN](AI_AKTIVITETER_2026-12-27.md). Nytt kapitel om historia och data, 16 graf- och träduppgifter med figurer samt 19 övningar i maskininlärning. Alla 67 är självrättande på nivå 1–3.
+
+- 2026-12-27. [Grafisk mängdträning i AI1](AI_FIGURER_2026-12-27.md). 4.181–4.260, fyra områden med 20 nya figurer vardera. 972 huvuduppgifter i banken.

@@ -37,7 +37,12 @@ OMRADEN = {
     '3': {'ml_grunder': 'Grunder i maskininlärning',
           'beslutstrad': 'Beslutsträd', 'logistisk_regression': 'Logistisk regression',
           'klassmatris': 'Klassificeringsmatris och utvärdering',
-          'regression': 'Linjär regression och gradientnedstigning', 'knn_kmeans': 'kNN och k-means', 'neurala': 'Fördjupning: neurala nätverk'},
+          'regression': 'Linjär regression och gradientnedstigning', 'knn_kmeans': 'kNN och k-means', 'neurala': 'Fördjupning: neurala nätverk',
+          'granser': 'Beslutsgränser',
+          'q_learning': 'Q-learning',
+          'bild_nat': 'Fördjupning: bilder och neuroner',
+          'ord_modell': 'Fördjupning: språkmodeller och Naïve Bayes',
+          },
 }
 
 # delmoment: (område, uppgifter)
@@ -122,6 +127,19 @@ DELMOMENT.update({
     'Bias och rättvisa': ('ai_data', ' '.join(f'0.{i}' for i in range(91, 98)) + ' 0.114'),
     'Noder, kanter och vikter': ('grafer_trad', ' '.join(f'0.{i}' for i in range(98, 106))),
     'Rot, barn och löv': ('grafer_trad', ' '.join(f'0.{i}' for i in range(106, 113)) + ' 0.115'),
+})
+
+
+# Grafiska övningar från AI-aktiviteter.
+DELMOMENT.update({
+    'Läs av klassen': ('granser', _ids(181, 190)),
+    'Kontrollera modellen': ('granser', _ids(191, 200)),
+    'Välj drag med Q-värden': ('q_learning', _ids(201, 210)),
+    'Räkna belöningar': ('q_learning', _ids(211, 220)),
+    'Pixlar och filter': ('bild_nat', _ids(221, 230)),
+    'Vikter och neuroner': ('bild_nat', _ids(231, 240)),
+    'Nästa ord': ('ord_modell', _ids(241, 250)),
+    'Skräppost med Naïve Bayes': ('ord_modell', _ids(251, 260)),
 })
 
 

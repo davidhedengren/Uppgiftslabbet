@@ -4173,3 +4173,5 @@ Fy2, spolar från sidan (2026-12-21). Rita lindningen som spole 1 i 3.97: främr
 2026-12-23. [AI och SCEN](AI_SCEN_2026-12-23.md). Ange alltid klassgränsen. I genomgångens exempel ger exakt 50 % klass 0. Ange även vilken gren som besöks först vid DFS. Skilj sneda urval i data från bias som parameter i en modell.
 
 2026-12-27. [AI-aktiviteter och SCEN](AI_AKTIVITETER_2026-12-27.md). AI har nu fristående kort även i kapitel 1 och 2. Läs frågan ur t för dessa, fraga för delkort. Utgå från kap och omr, inte ID-prefix. I NIM förlorar den som tar sista pinnen.
+
+2026-12-27. [AI-figurer](AI_FIGURER_2026-12-27.md). Skilj formens facit från områdets klass. Kontrollera avståndet till den ritade gränsen och räkna om svar från de synliga talen. Håll isär givna Q-värden och summerade belöningar.
